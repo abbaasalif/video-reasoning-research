@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><head><title>Seeing across time · Study 02</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--ink:#142e3a;--green:#006e62;--sub:#48616c;--rule:#cfdad8;--paper:#f7f8f5;--red:#a44526}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:28px 4vw 70px}h1,h2,h3,p{margin:0 0 14px}
+h1,h2{font:normal clamp(36px,6.6vw,76px)/1.06 Georgia,serif;letter-spacing:-.045em}h1{margin-top:32px}h2{font-size:clamp(29px,4vw,42px);margin-top:10px}h3{font-size:20px;margin-top:25px}
+a,b,.ok{color:var(--green)}a{text-underline-offset:4px}a:hover{color:#943519}
+header,nav,.toolbar,.info{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+header{justify-content:space-between;border-top:5px solid var(--green);padding-top:14px}
+.eyebrow,header,.legend{font-size:12px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+p{max-width:84ch}.lead{font-size:clamp(18px,2vw,22px);max-width:72ch}.note,small{color:var(--sub);font-size:14px}
+nav{font-size:14px;padding:17px 0}section{border-top:1px solid #9db7b4;margin-top:32px;padding-top:23px}
+.scroll{overflow:auto;margin:15px 0 19px}table{font-variant-numeric:tabular-nums;font-size:14px;width:100%;border-collapse:collapse;white-space:nowrap}
+td,th{text-align:right;padding:7px 9px;border-bottom:1px solid var(--rule)}th{font-weight:650;background:#e2ecea;color:#304d56}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:var(--paper);font-weight:600}th:first-child{background:#e2ecea}
+td:has(.heat){padding:3px}.heat{display:block;text-align:center;font-weight:650;min-width:42px;padding:6px 9px;border-radius:3px}
+tr:hover td{background:#edf1e8}details{border-bottom:1px solid var(--rule)}summary{font-weight:650;cursor:pointer;padding:13px 0}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:20px 0}
+.metrics div{padding:16px 10px 16px 0}.metrics strong{display:block;font:normal clamp(26px,4vw,44px)/1.2 Georgia;color:var(--green)}
+.metrics span{font-size:14px;color:var(--sub)}.box{border-left:4px solid #087f74;padding:12px 18px;background:#e5efec;margin:22px 0}
+.screens{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:630px;margin:16px auto;text-align:center}.screens img{width:100%;display:block;background:#000;border-radius:4px}.screens div{font-size:13px;color:var(--sub)}
+button,select,input{accent-color:var(--green);font:inherit;border:1px solid #aac1bd;border-radius:5px;background:white;color:var(--ink);padding:6px 10px}button{cursor:pointer;background:var(--green);color:#fff;border-color:var(--green)}input{max-width:100%;flex:1;min-width:110px}
+.toolbar{gap:10px 14px;padding:8px 0;font-size:14px}.info{font-size:14px}.bad{color:var(--red)}.ok{font-weight:650}
+#strip{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:12px 0}#strip button{padding:0;border:2px solid transparent;border-radius:0;background:transparent}#strip img{display:block;width:100%}#strip .cur{border-color:#008072;outline:2px solid #008072}
+@media(max-width:550px){main{padding:16px}.metrics span{font-size:12px}td,th{font-size:13px;padding:6px}.toolbar select{max-width:100%}}
+@media print{body{background:white;font-size:11px}nav,.toolbar,#strip{display:none}td,th{font-size:9px;padding:3px}.scroll{overflow:visible}.screens{max-width:360px}h2{break-after:avoid}table{break-inside:avoid}details{break-inside:avoid}}
+.trace{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;margin:4px 0 12px;background:#eef3f2;font:14px/1.5 ui-monospace,monospace}
+</style></head><body><main>
+<header><span>Vision experiments &nbsp; / &nbsp; Study 02</span><span>23 December 2026</span></header>
+<h1>Seeing across time</h1>
+<p class="lead">A static code can be recovered by combining visible pixels. To decide which disk crossed a line first, a model has to preserve their order. We tested how well models handle both problems and when they choose the right OpenCV operation.</p>
+<div class="metrics"><div><strong>48 + 16</strong><span>main and control clips · 768 frames</span></div><div><strong>@@count@@</strong><span>multimodal models</span></div><div><strong>@@trials@@</strong><span>main trials + @@additional@@ motion controls + 192 timing probes</span></div></div>
+<nav><a href="#outcomes">Results</a><a href="#viewer">Clip explorer</a><a href="#time">Motion</a><a href="#operations">Tool choices</a><a href="#detail">Full scores</a><a href="#protocol">Protocol</a></nav>
+<section id="outcomes"><div class="eyebrow">01 &nbsp; / &nbsp; Common test set</div>
+<h2>What the models could recover</h2>
+<p>GPT, Claude and Gemini all missed the exact code on every masked sequence when given ordered PNGs. After pixelwise maximum fusion, each read all 16 code cases correctly. The same operation erases motion order, so the two versions of a reversed trajectory become identical.</p>
+@@overview@@
+<p class="note">Correct out of 48. Darker cells indicate more correct answers. A dash indicates a condition we did not run. Video uses a native video input. Matched functions add callable schemas to the text menu. The short prompt variants and first-frame control are in <a href="#detail">full scores</a>.</p>
+<h3>Separating code reading, counting and motion</h3>
+@@breakdown@@
+<p class="note">The first three scores use ordered images, each out of 16. “Both ways” counts forward/reverse pairs solved in both directions, out of eight. The final columns use restored stills, each out of 16. Each static source appears in four mask conditions.</p>
+<div class="box"><b>Why a single accuracy number can mislead</b><br>Gemini got 15 of 16 motion clips right through video and 8 of 16 with ordered PNGs. Its static score was 1 of 32 in each format. The entire seven-question improvement came from motion.</div>
+<h3>Length and overlap on ordered PNGs</h3>
+@@control@@
+<p>Repeating regions helped GPT recover some letters without solving an entire code. With eight frames, it placed 1 of 32 letters correctly when each tile appeared once and 15 of 32 when it appeared twice. With 16 frames the corresponding scores were 3 and 5. Each comparison uses only four strings, and the amount of visual evidence changes with repetition.</p>
+<p class="note">Each column contains eight clips. “Once” exposes each pixel in exactly one frame. “Twice” repeats it in one additional, different frame. The four static columns use the same eight source images. Length changes how many unique tiles appear per frame. The two motion lengths have different base trajectories.</p>
+<details><summary>Did the models recover individual letters or get close to the counts?</summary>
+<p>For ordered frames, each of the first four columns gives the number of letters in the correct position across four codes, out of 32. Unparsed codes earn zero letters. Count MAE measures the mean absolute error per color among parseable count pairs. Lower is better. Read it alongside the number of valid replies. These exploratory measures have no effect on the exact scores.</p>
+@@partial@@
+</details>
+<details><summary>How does this compare with the four-quadrant pilot?</summary>
+<p>Both columns use ordered PNGs, including the multi-image conditions for Qwen. The pilot’s familiar words are excluded. Its two object-count tasks are combined. The new study changes mask pattern, content, image size and length together. These figures show where performance changed but cannot isolate the cause.</p>
+@@pilot@@
+<p class="note">The low pilot counting scores leave little room for a further drop. To isolate mask effects in another study, use the same sources in a four-quadrant condition and vary tile size gradually.</p></details>
+</section>
+<section id="viewer"><div class="eyebrow">02 &nbsp; / &nbsp; Clip explorer</div>
+<h2>Inspect a failure</h2>
+<p>Select a clip and experiment to see how each model answered. The image on the right always shows the maximum across all frames for comparison. It only enters the model when the condition or chosen operation calls for fusion.</p>
+<div class="toolbar"><label>Clip <select id="clip"></select></label><label>Experiment <select id="arm"></select></label><button id="reverse" type="button">Reverse partner</button><button id="twin" type="button">Swap crossing times</button></div>
+<p class="note">S clips are static. T clips are the original motion set. C clips swap crossing times while keeping both endpoints identical. The C clips have ordered-image and video results only.</p>
+<div class="toolbar"><label>Find errors by model <select id="focus"></select></label><button id="miss" type="button">Next error</button><span class="note" aria-live="polite" id="errorCount"></span></div>
+<div class="info" id="info"></div>
+<div class="screens"><div><img id="frame" alt="Current masked or moving frame"><span id="num"></span></div><div><img id="merged" alt="Maximum across frames">Pixelwise maximum</div></div>
+<div class="toolbar"><button id="play" type="button">Play</button><input id="scrub" aria-label="Frame number" type="range" min="0" max="7" value="0"><label>Speed <select id="speed"><option value="250">4 fps</option><option value="500">2 fps</option><option value="1000">1 fps</option></select></label></div>
+<div id="strip"></div>
+<div class="scroll"><table><thead><tr><th>Model</th><th>Prediction</th><th>Selection</th><th>Path</th><th>Outcome</th></tr></thead><tbody id="answers"></tbody></table></div>
+<p class="note">A question mark marks an unparsable answer. Only tested models appear. “Direct” means no operation was executed. Expand a model below to inspect each prompt, tool selection and reply.</p>
+<div id="traces"></div>
+</section>
+<section id="time"><div class="eyebrow">03 &nbsp; / &nbsp; Error analysis</div>
+<h2>Did the answer change with time order?</h2>
+@@motion@@
+<p>Gemini got both directions right on seven of eight native-video pairs. Both Qwen models scored 8/16 on video but neither solved both directions of a single pair. Both red and blue are correct on precisely half of these clips. A constant answer therefore earns 8/16 and zero complete pairs.</p>
+<h3>Can a single frame give away the answer?</h3>
+<p>In the original clips a simple rule gets 16/16. Choose the lower disk when both start on the left, and the upper disk when they start on the right. This correlation was discovered after generation. It makes even the reversal score ambiguous. We have no evidence that a model explicitly learned this rule.</p>
+<p>We made 16 more clips by exchanging the crossing schedules. Each new clip has the <b>same first and last frames</b> as the original, down to the pixel, and the opposite answer. The rule now scores 0/16. The pooled set balances the two possible answers for each starting image.</p>
+@@swaps@@
+<p class="note">Both counts original and swapped clips answered correctly as a pair. All four requires the original, its reverse, the swapped clip and its reverse. The 16 original predictions are reused. Only the swapped clips are new trials. Correct pairs require information beyond the endpoints for a deterministic rule, but a model could still exploit a middle frame or guess.</p>
+<p>Gemini video answered 26/32 overall and got 10/16 matched pairs right. It solved all four versions of just two of the eight trajectories. Try comparing T05-1 with C05-1 using the swap button.</p>
+<p>Muse Glimmer on ordered frames answered 25/32 with nine matched pairs and four complete groups. Its video processor produced 23/32, seven pairs and three complete groups. The eight trajectory groups are too few to rank models reliably. The original tool conditions have no swapped controls, so use them to inspect tool behavior on the original trajectories only.</p>
+<p>Qwen3 answered RED on all 32 video trials. Qwen2.5 video solved eight matched pairs but no complete group. SmolVLM2 video solved three pairs and one complete group. These cases show why a score near half needs a breakdown by answer and trajectory.</p>
+<h3>Correct tracking, wrong answer</h3>
+<p>Each hosted model chose TRACK on all 16 motion trials when native functions were offered with the full menu. The tracker reported the correct two times on every clip. GPT converted those times into 11 correct answers, Claude 13 and Gemini eight. In this setup Gemini performed better on raw video than after the tool returned its measurements.</p>
+<p>In T05-1 the OpenCV tracker found red crossing at frame 12 and blue at frame 6. Claude’s matched function call selected the tracker but returned RED. To isolate the last step, we sent only verified frame numbers and the question, changed which color came first in the text and optionally reminded the model that the smaller number means earlier.</p>
+@@timing@@
+<p>Each column contains 16 answers. The correct color is balanced. Without the reminder, GPT chose blue all 16 times when blue was listed first, scoring 8/16. The reminder lifted this to 14/16. The trajectories reuse some crossing times, so repeated prompts contribute to these counts.</p>
+<p class="note">This was an exploratory follow-up after observing a failure, with no images or selectable tools. “First” in this table means listed first in text. Results are saved separately.</p>
+</section>
+<section id="operations"><div class="eyebrow">04 &nbsp; / &nbsp; Selecting an operation</div>
+<h2>Where the tool chain breaks</h2>
+<p>The menu offered fusion, a grid, counting after fusion, summing per-frame counts and tracking. The table shows how often the model chose the task-specific operation, out of 16 opportunities per task. Direct answers and total correct are out of 48.</p>
+@@tools@@
+<p>Claude used fusion on all 16 counting clips with matched functions and got four counts right. Gemini selected the specialized counting operation on 10 of 16. Qwen3 requested the tracker 41 times with the plain text menu, even though only 16 questions involved movement.</p>
+<p>Qwen2.5 chose the component counter for 13 shape questions with the text menu. All 13 final answers were wrong even though the result included the correct count. In S05-08-1 the tool returned 5,4 and the model replied 10,8. The follow-up repeated the task, which may have encouraged the model to recompute the result.</p>
+<p>Muse Glimmer answered 12/48 with ordered images. All 12 were motion answers. It used FUSE for 15 of 16 codes and all 16 counting questions with the text menu and got 15 codes and eight counts right. It answered every motion question directly and got 11 right. Its combined menu score was 34/48. This is a 4-bit run of the 30B checkpoint with a 32-token direct-answer budget.</p>
+<h3>Can the model implement the operation?</h3>
+<p>Each hosted model wrote a Python function from the task description, then wrote a second version with a strategy hint. We reviewed all 12 functions and tested them unchanged. Merge requires pixel-perfect recovery. Crossing requires the exact winning color.</p>
+@@programs@@
+<p>Gemini’s first tracker checked when each disk was on the right side of the line. Both disks can start there. It missed four right-to-left clips. The hint prompted it to detect a change of side and it solved all 16. GPT’s first merger searched many tile sizes and passed every case but took a median of about 12 seconds per clip on this machine. Its hinted version copied visible pixels in a single pass over frames.</p>
+<p>We also ran the six crossing functions unchanged on the 16 new clips with swapped event times. GPT and Claude each scored 16/16 with both programs. Gemini again scored 12/16 without the hint and 16/16 with it. Across the balanced set, all three hinted trackers scored 32/32. The programs received the known colors and line geometry in their task description.</p>
+<p class="note">One function per prompt. The original clips supplied 288 executions, and the new clips supplied another 96. These code prompts used no images. Runtime for the original tests was measured during concurrent local execution and varies with the machine.</p>
+<h3>What if the operation is chosen in advance?</h3>
+@@route@@
+<p class="note">Out of 48. Fixed routing is a separate offline diagnostic. It reuses model predictions for fused codes, counts isolated colored objects with OpenCV, and compares the two measured crossing times in code. It assumes the task type and the known scene conventions. No model chose a tool or interpreted numbers in the last two tasks. This measures how much failure a specialized pipeline could avoid here.</p>
+</section>
+<section id="detail"><div class="eyebrow">05 &nbsp; / &nbsp; Scorecards</div>
+<h2>All experiments by model</h2>
+<p>SmolVLM2 scored zero on the grid. None of its 48 grid replies matched the required answer format, and 16 reached the output limit. Searching the prose for a unique answer raises that score to 7/48. This is one reason to inspect format failures separately from wrong predictions.</p>
+<p>Code, count and motion each use 16 questions. Both ways counts complete pairs out of eight. All other columns use the 48 clips. Strict requires the whole normalized response to match. Unparsed and capped counts can overlap. Every trial remains in the denominator.</p>
+<p class="note">Relaxed is a post hoc check. For an unparsed reply it accepts a single distinct color, comma-separated pair or uppercase eight-letter token anywhere in the response. This can credit a mention rather than a conclusion. Only the original scoring rule is used in the main tables.</p>
+@@all@@
+<h3>Usage</h3>
+@@cost@@
+<p class="note">Hosted estimate of <b>$@@bill@@</b> for the logged calls, based on provider token metadata and published rates. The GPU rows show generated samples, which may share a batch. Colab units are separate. Providers tokenize images differently. See the README for environment details and pricing links.</p>
+</section>
+<section id="protocol"><div class="eyebrow">06 &nbsp; / &nbsp; Protocol</div>
+<h2>What the 48 cases and 16 controls test</h2>
+<p><b>32 static clips.</b> Four eight-letter codes and four counting scenes each have four variants. Random 16 × 16 pixel tiles reveal every source pixel once or twice over 8 or 16 frames. The base tile assignment is shared within a scene. Overlap increases visible evidence. More frames spread that evidence more thinly.</p>
+<p><b>16 moving clips.</b> Two disks cross a central dashed line at different times. Yellow distractors move independently. Reversing the eight base clips gives eight counterfactuals with exactly the same frames and opposite answers. The task tests event order under simple motion. It leaves natural video, complex occlusions and identity switches untested.</p>
+<p><b>Controls.</b> Each request starts fresh. When an operation is selected, a second request sees only the result and the task. The one-operation limit makes general fusion a poor counting strategy when a specialized count is available. Fixed routing estimates a separate deterministic alternative.</p>
+<p><b>Interpretation.</b> A code or color must match exactly after normalization. For counts both integers must be correct. The parser accepts the last standalone answer-shaped line. Reused scenes, single generations and different token budgets limit ranking claims. A correct guess on a motion clip is possible without tracking. The pair score is more informative.</p>
+<p class="note">An independent extension of the <a href="https://arxiv.org/pdf/2602.11244v2#page=24">REVEAL sequential mosaic experiment</a>. All inputs are synthetic. The downloadable archive includes source code, clips, hashes, prompts, scored predictions, error labels, and raw response records.</p>
+</section></main>
+<script>
+const cases=@@cases@@, models=@@models@@, arms=@@labels@@, results=@@predictions@@;
+const $=id=>document.getElementById(id);
+let timer, active;
+for(const c of cases) $('clip').add(new Option(c.id+' · '+c.kind,c.id));
+for(const [a,v] of Object.entries(arms)) $('arm').add(new Option(v,a));
+for(const [m,v] of Object.entries(models)) $('focus').add(new Option(v,m));
+$('focus').value='claude';
+function misses(){
+ const m=$('focus').value,a=$('arm').value;
+ const tested=cases.filter(c=>results[[c.id,m,a].join('|')]);
+ const wrong=tested.filter(c=>!results[[c.id,m,a].join('|')][3]);
+ $('errorCount').textContent=tested.length?wrong.length+' misses in '+tested.length+' trials'+(tested.length>48?' including controls':''):'This model was not tested in this condition.';
+ $('miss').disabled=!wrong.length;
+ return wrong
+}
+$('focus').onchange=misses;
+$('miss').onclick=()=>{
+ const wrong=misses();if(!wrong.length)return;
+ const next=wrong.find(c=>cases.indexOf(c)>cases.indexOf(active))||wrong[0];
+ $('clip').value=next.id;load();
+ for(const detail of $('traces').children)detail.open=detail.id==='trace-'+$('focus').value;
+};
+function show(k){
+ $('scrub').value=k;$('frame').src=active.frames[k];$('num').textContent='Frame '+(k+1)+' of '+active.n;
+ Array.from($('strip').children).forEach((b,i)=>b.classList.toggle('cur',i===k));
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='Play'}
+function play(){if(timer){stop();return} $('play').textContent='Pause';timer=setInterval(()=>show((+$('scrub').value+1)%active.n),+$('speed').value)}
+function answers(){
+ if(active.id.startsWith('C')&&!['frames','video'].includes($('arm').value))$('arm').value='frames';
+ misses();
+ $('answers').replaceChildren();$('traces').replaceChildren();
+ for(const [m,title] of Object.entries(models)){
+  const r=results[[active.id,m,$('arm').value].join('|')];if(!r)continue;
+  const row=$('answers').insertRow();
+  for(const v of [title,r[0],r[2],r[1],r[4]])row.insertCell().textContent=v;
+  row.cells[1].className=r[3]?'ok':'bad';
+  const detail=document.createElement('details'),label=document.createElement('summary'),trace=document.createElement('pre');
+  label.textContent=title+' · '+r[4];trace.textContent=r[5];trace.className='trace';
+  detail.id='trace-'+m;detail.append(label);detail.append(trace);$('traces').append(detail);
+ }
+}
+function load(){
+ stop();active=cases.find(c=>c.id===$('clip').value);$('scrub').max=active.n-1;
+ $('merged').src=active.fused;$('info').textContent='Target '+active.answer+'  ·  '+active.n+' frames  ·  '+(active.track||active.copies+' observation(s) per pixel');
+ $('reverse').hidden=active.kind!=='motion';$('twin').hidden=active.kind!=='motion';$('strip').replaceChildren();
+ for(const opt of Array.from($('arm').options||[]))opt.disabled=active.id.startsWith('C')&&!['frames','video'].includes(opt.value);
+ active.frames.forEach((f,i)=>{const b=document.createElement('button'),im=new Image();im.alt='Frame '+(i+1);im.src=f;b.append(im);b.onclick=()=>{stop();show(i)};$('strip').append(b)});
+ show(0);answers()
+}
+$('arm').onchange=answers;$('clip').onchange=load;$('play').onclick=play;
+$('scrub').oninput=()=>{stop();show(+$('scrub').value)};
+$('speed').onchange=()=>{if(timer){stop();play()}};
+$('reverse').onclick=()=>{$('clip').value=active.id.slice(0,-1)+(active.id.endsWith('0')?'1':'0');load()};
+$('twin').onclick=()=>{$('clip').value=(active.id.startsWith('T')?'C':'T')+active.id.slice(1);load()};
+$('clip').value='T05-1';$('arm').value='native';load();
+</script></body></html>

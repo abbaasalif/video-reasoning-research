@@ -1,0 +1,21 @@
+{
+ "scope": "main",
+ "unit": "strict",
+ "baseline": "estimate",
+ "comparison": "exact",
+ "recordings": 160,
+ "n": 640,
+ "before": 131,
+ "after": 160,
+ "fixed": 29,
+ "lost": 0,
+ "net": 29,
+ "delta_pp": 4.5312,
+ "low_pp": 3.125,
+ "high_pp": 6.0938,
+ "p_signflip": 3.7252903e-09,
+ "videos_better": 29,
+ "videos_worse": 0,
+ "videos_tied": 131,
+ "clears_material_threshold": false
+}

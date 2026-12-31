@@ -1,0 +1,78 @@
+﻿split,method,base,n,hits,ref,gain,loss,pp,low,high
+all,hybrid,direct,832,497,442,59,4,6.61,4.66,8.65
+all,focus,direct,832,445,442,92,89,0.36,-3.15,3.97
+all,retry,recheck,832,488,456,40,8,3.85,2.25,5.42
+all,force_focus,forced,832,554,539,32,17,1.8,0.12,3.67
+all,hybrid,forced,832,497,539,19,61,-5.05,-7.18,-2.95
+all,hybrid,retry,832,497,488,14,5,1.08,-0.12,2.26
+all,forced,direct,832,539,442,97,0,11.66,9.31,14.03
+original,hybrid,direct,320,173,159,14,0,4.38,1.97,7.27
+original,focus,direct,320,163,159,32,28,1.25,-4.39,6.55
+original,retry,recheck,320,173,166,10,3,2.19,0.61,3.82
+original,force_focus,forced,320,184,184,5,5,0.0,-1.92,2.03
+original,hybrid,forced,320,173,184,4,15,-3.44,-5.65,-1.25
+original,hybrid,retry,320,173,173,0,0,0.0,0.0,0.0
+original,forced,direct,320,184,159,25,0,7.81,4.46,11.61
+authored,hybrid,direct,512,324,283,45,4,8.01,5.27,10.74
+authored,focus,direct,512,282,283,60,61,-0.2,-4.49,4.69
+authored,retry,recheck,512,315,290,30,5,4.88,2.73,7.23
+authored,force_focus,forced,512,370,355,27,12,2.93,0.59,5.66
+authored,hybrid,forced,512,324,355,15,46,-6.05,-9.18,-2.93
+authored,hybrid,retry,512,324,315,14,5,1.76,-0.2,3.71
+authored,forced,direct,512,355,283,72,0,14.06,11.13,16.99
+before,hybrid,direct,288,180,157,24,1,7.99,4.86,11.11
+before,focus,direct,288,155,157,28,30,-0.69,-6.94,5.9
+before,retry,recheck,288,175,164,15,4,3.82,1.39,6.6
+before,force_focus,forced,288,202,199,12,9,1.04,-2.08,4.17
+before,hybrid,forced,288,180,199,6,25,-6.6,-9.72,-3.47
+before,hybrid,retry,288,180,175,7,2,1.74,-0.35,3.82
+before,forced,direct,288,199,157,42,0,14.58,10.76,18.4
+after,hybrid,direct,544,317,285,35,3,5.88,3.86,7.97
+after,focus,direct,544,290,285,64,59,0.92,-2.84,4.6
+after,retry,recheck,544,313,292,25,4,3.86,2.14,5.7
+after,force_focus,forced,544,352,340,20,8,2.21,0.18,4.41
+after,hybrid,forced,544,317,340,13,36,-4.23,-6.62,-1.89
+after,hybrid,retry,544,317,313,7,3,0.74,-0.53,2.02
+after,forced,direct,544,340,285,55,0,10.11,7.65,12.86
+original before,hybrid,direct,32,10,8,2,0,6.25,0.0,18.75
+original before,focus,direct,32,14,8,6,0,18.75,6.25,31.25
+original before,retry,recheck,32,10,9,1,0,3.12,0.0,9.38
+original before,force_focus,forced,32,12,11,1,0,3.12,0.0,9.38
+original before,hybrid,forced,32,10,11,0,1,-3.12,-9.38,0.0
+original before,hybrid,retry,32,10,10,0,0,0.0,0.0,0.0
+original before,forced,direct,32,11,8,3,0,9.38,0.0,28.12
+original after,hybrid,direct,288,163,151,12,0,4.17,1.74,7.14
+original after,focus,direct,288,149,151,26,28,-0.69,-5.9,4.64
+original after,retry,recheck,288,163,157,9,3,2.08,0.35,3.82
+original after,force_focus,forced,288,172,173,4,5,-0.35,-2.5,2.08
+original after,hybrid,forced,288,163,173,4,14,-3.47,-5.92,-1.04
+original after,hybrid,retry,288,163,163,0,0,0.0,0.0,0.0
+original after,forced,direct,288,173,151,22,0,7.64,4.29,11.46
+authored before,hybrid,direct,256,170,149,22,1,8.2,5.08,11.33
+authored before,focus,direct,256,141,149,22,30,-3.12,-9.38,3.91
+authored before,retry,recheck,256,165,155,14,4,3.91,1.17,7.03
+authored before,force_focus,forced,256,190,188,11,9,0.78,-2.73,4.3
+authored before,hybrid,forced,256,170,188,6,24,-7.03,-10.55,-3.52
+authored before,hybrid,retry,256,170,165,7,2,1.95,-0.39,4.3
+authored before,forced,direct,256,188,149,39,0,15.23,11.33,19.15
+authored after,hybrid,direct,256,154,134,23,3,7.81,4.69,10.94
+authored after,focus,direct,256,141,134,38,31,2.73,-2.35,7.81
+authored after,retry,recheck,256,150,135,16,1,5.86,2.73,8.98
+authored after,force_focus,forced,256,180,167,16,3,5.08,1.95,8.59
+authored after,hybrid,forced,256,154,167,9,22,-5.08,-9.38,-1.16
+authored after,hybrid,retry,256,154,150,7,3,1.56,-0.78,4.3
+authored after,forced,direct,256,167,134,33,0,12.89,9.77,16.41
+NExT-QA,hybrid,direct,544,316,287,31,2,5.33,3.08,7.89
+NExT-QA,focus,direct,544,286,287,51,52,-0.18,-4.29,3.92
+NExT-QA,retry,recheck,544,314,298,23,7,2.94,1.12,4.82
+NExT-QA,force_focus,forced,544,354,350,15,11,0.74,-0.89,2.43
+NExT-QA,hybrid,forced,544,316,350,12,46,-6.25,-8.9,-3.65
+NExT-QA,hybrid,retry,544,316,314,5,3,0.37,-0.7,1.31
+NExT-QA,forced,direct,544,350,287,63,0,11.58,8.57,14.74
+Video-MME,hybrid,direct,288,181,155,28,2,9.03,5.65,12.17
+Video-MME,focus,direct,288,159,155,41,37,1.39,-5.07,8.45
+Video-MME,retry,recheck,288,174,158,17,1,5.56,3.04,8.13
+Video-MME,force_focus,forced,288,200,189,17,6,3.82,0.33,7.99
+Video-MME,hybrid,forced,288,181,189,7,15,-2.78,-5.77,0.74
+Video-MME,hybrid,retry,288,181,174,9,2,2.43,-0.33,5.21
+Video-MME,forced,direct,288,189,155,34,0,11.81,8.2,15.36

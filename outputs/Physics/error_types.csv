@@ -1,0 +1,2305 @@
+tag,cohort,query,clip,arm,pred,reference,audit,strict,audit_correct,pattern
+gpt,hosted,after,r01,blind,B,A,B,0,0,skipped neighbor
+gpt,hosted,before,r02,blind,A,C,A,0,0,skipped neighbor
+gpt,hosted,before,r03,blind,B,C,B,0,0,skipped neighbor
+gpt,hosted,duration,r04,blind,C,C,C,1,1,correct
+gpt,hosted,before,r05,blind,D,B,D,0,0,skipped neighbor
+gpt,hosted,duration,r06,blind,C,D,C,0,0,other duration error
+gpt,hosted,duration,r07,blind,B,C,B,0,0,chose shortest duration
+gpt,hosted,duration,r08,blind,C,A,C,0,0,other duration error
+gpt,hosted,duration,r09,blind,C,D,C,0,0,chose shortest duration
+gpt,hosted,before,r10,blind,B,B,B,1,1,correct
+gpt,hosted,after,r11,blind,B,C,B,0,0,skipped neighbor
+gpt,hosted,after,r12,blind,B,B,B,1,1,correct
+gpt,hosted,after,r13,blind,A,A,A,1,1,correct
+gpt,hosted,duration,r14,blind,C,B,C,0,0,chose shortest duration
+gpt,hosted,before,r15,blind,D,A,D,0,0,other side
+gpt,hosted,after,r16,blind,B,B,B,1,1,correct
+gpt,hosted,before,r17,blind,B,D,B,0,0,opposite neighbor
+gpt,hosted,before,r18,blind,A,D,A,0,0,opposite neighbor
+gpt,hosted,before,r19,blind,C,A,C,0,0,skipped neighbor
+gpt,hosted,after,r20,blind,B,D,B,0,0,skipped neighbor
+gpt,hosted,duration,r21,blind,C,B,C,0,0,other duration error
+gpt,hosted,after,r22,blind,C,D,C,0,0,other side
+gpt,hosted,after,r23,blind,A,C,A,0,0,opposite neighbor
+gpt,hosted,duration,r24,blind,B,A,B,0,0,chose shortest duration
+gpt,hosted,after,r01,direct,A,A,A,1,1,correct
+gpt,hosted,before,r02,direct,D,C,D,0,0,opposite neighbor
+gpt,hosted,before,r03,direct,D,C,D,0,0,opposite neighbor
+gpt,hosted,duration,r04,direct,D,C,D,0,0,other duration error
+gpt,hosted,before,r05,direct,B,B,B,1,1,correct
+gpt,hosted,duration,r06,direct,C,D,C,0,0,other duration error
+gpt,hosted,duration,r07,direct,A,C,A,0,0,other duration error
+gpt,hosted,duration,r08,direct,C,A,C,0,0,other duration error
+gpt,hosted,duration,r09,direct,C,D,C,0,0,chose shortest duration
+gpt,hosted,before,r10,direct,C,B,C,0,0,other side
+gpt,hosted,after,r11,direct,B,C,B,0,0,skipped neighbor
+gpt,hosted,after,r12,direct,A,B,A,0,0,opposite neighbor
+gpt,hosted,after,r13,direct,A,A,A,1,1,correct
+gpt,hosted,duration,r14,direct,B,B,B,1,1,correct
+gpt,hosted,before,r15,direct,A,A,A,1,1,correct
+gpt,hosted,after,r16,direct,A,B,A,0,0,chose anchor
+gpt,hosted,before,r17,direct,C,D,C,0,0,skipped neighbor
+gpt,hosted,before,r18,direct,A,D,A,0,0,opposite neighbor
+gpt,hosted,before,r19,direct,A,A,A,1,1,correct
+gpt,hosted,after,r20,direct,A,D,A,0,0,opposite neighbor
+gpt,hosted,duration,r21,direct,C,B,C,0,0,other duration error
+gpt,hosted,after,r22,direct,A,D,A,0,0,chose anchor
+gpt,hosted,after,r23,direct,D,C,D,0,0,skipped neighbor
+gpt,hosted,duration,r24,direct,B,A,B,0,0,chose shortest duration
+gpt,hosted,after,r01,adaptive,B,A,B,0,0,skipped neighbor
+gpt,hosted,before,r02,adaptive,A,C,A,0,0,skipped neighbor
+gpt,hosted,before,r03,adaptive,D,C,D,0,0,opposite neighbor
+gpt,hosted,duration,r04,adaptive,A,C,A,0,0,other duration error
+gpt,hosted,before,r05,adaptive,B,B,B,1,1,correct
+gpt,hosted,duration,r06,adaptive,D,D,D,1,1,correct
+gpt,hosted,duration,r07,adaptive,A,C,A,0,0,other duration error
+gpt,hosted,duration,r08,adaptive,C,A,C,0,0,other duration error
+gpt,hosted,duration,r09,adaptive,B,D,B,0,0,other duration error
+gpt,hosted,before,r10,adaptive,C,B,C,0,0,other side
+gpt,hosted,after,r11,adaptive,A,C,A,0,0,opposite neighbor
+gpt,hosted,after,r12,adaptive,B,B,B,1,1,correct
+gpt,hosted,after,r13,adaptive,D,A,D,0,0,skipped neighbor
+gpt,hosted,duration,r14,adaptive,D,B,D,0,0,other duration error
+gpt,hosted,before,r15,adaptive,A,A,A,1,1,correct
+gpt,hosted,after,r16,adaptive,D,B,D,0,0,skipped neighbor
+gpt,hosted,before,r17,adaptive,B,D,B,0,0,opposite neighbor
+gpt,hosted,before,r18,adaptive,C,D,C,0,0,skipped neighbor
+gpt,hosted,before,r19,adaptive,A,A,A,1,1,correct
+gpt,hosted,after,r20,adaptive,B,D,B,0,0,skipped neighbor
+gpt,hosted,duration,r21,adaptive,D,B,D,0,0,chose shortest duration
+gpt,hosted,after,r22,adaptive,D,D,D,1,1,correct
+gpt,hosted,after,r23,adaptive,A,C,A,0,0,opposite neighbor
+gpt,hosted,duration,r24,adaptive,D,A,D,0,0,other duration error
+gpt,hosted,after,r01,dense,D,A,D,0,0,skipped neighbor
+gpt,hosted,before,r02,dense,D,C,D,0,0,opposite neighbor
+gpt,hosted,before,r03,dense,B,C,B,0,0,skipped neighbor
+gpt,hosted,duration,r04,dense,B,C,B,0,0,chose shortest duration
+gpt,hosted,before,r05,dense,B,B,B,1,1,correct
+gpt,hosted,duration,r06,dense,D,D,D,1,1,correct
+gpt,hosted,duration,r07,dense,D,C,D,0,0,chose last finisher
+gpt,hosted,duration,r08,dense,C,A,C,0,0,other duration error
+gpt,hosted,duration,r09,dense,C,D,C,0,0,chose shortest duration
+gpt,hosted,before,r10,dense,C,B,C,0,0,other side
+gpt,hosted,after,r11,dense,B,C,B,0,0,skipped neighbor
+gpt,hosted,after,r12,dense,C,B,C,0,0,skipped neighbor
+gpt,hosted,after,r13,dense,D,A,D,0,0,skipped neighbor
+gpt,hosted,duration,r14,dense,A,B,A,0,0,other duration error
+gpt,hosted,before,r15,dense,A,A,A,1,1,correct
+gpt,hosted,after,r16,dense,B,B,B,1,1,correct
+gpt,hosted,before,r17,dense,B,D,B,0,0,opposite neighbor
+gpt,hosted,before,r18,dense,A,D,A,0,0,opposite neighbor
+gpt,hosted,before,r19,dense,A,A,A,1,1,correct
+gpt,hosted,after,r20,dense,B,D,B,0,0,skipped neighbor
+gpt,hosted,duration,r21,dense,D,B,D,0,0,chose shortest duration
+gpt,hosted,after,r22,dense,C,D,C,0,0,other side
+gpt,hosted,after,r23,dense,D,C,D,0,0,skipped neighbor
+gpt,hosted,duration,r24,dense,D,A,D,0,0,other duration error
+gpt,hosted,after,r01,event,B,A,B,0,0,skipped neighbor
+gpt,hosted,before,r02,event,D,C,D,0,0,opposite neighbor
+gpt,hosted,before,r03,event,B,C,B,0,0,skipped neighbor
+gpt,hosted,duration,r04,event,D,C,D,0,0,other duration error
+gpt,hosted,before,r05,event,B,B,B,1,1,correct
+gpt,hosted,duration,r06,event,D,D,D,1,1,correct
+gpt,hosted,duration,r07,event,D,C,D,0,0,chose last finisher
+gpt,hosted,duration,r08,event,D,A,D,0,0,other duration error
+gpt,hosted,duration,r09,event,D,D,D,1,1,correct
+gpt,hosted,before,r10,event,C,B,C,0,0,other side
+gpt,hosted,after,r11,event,B,C,B,0,0,skipped neighbor
+gpt,hosted,after,r12,event,A,B,A,0,0,opposite neighbor
+gpt,hosted,after,r13,event,A,A,A,1,1,correct
+gpt,hosted,duration,r14,event,D,B,D,0,0,other duration error
+gpt,hosted,before,r15,event,A,A,A,1,1,correct
+gpt,hosted,after,r16,event,D,B,D,0,0,skipped neighbor
+gpt,hosted,before,r17,event,B,D,B,0,0,opposite neighbor
+gpt,hosted,before,r18,event,A,D,A,0,0,opposite neighbor
+gpt,hosted,before,r19,event,A,A,A,1,1,correct
+gpt,hosted,after,r20,event,B,D,B,0,0,skipped neighbor
+gpt,hosted,duration,r21,event,D,B,D,0,0,chose shortest duration
+gpt,hosted,after,r22,event,D,D,D,1,1,correct
+gpt,hosted,after,r23,event,D,C,D,0,0,skipped neighbor
+gpt,hosted,duration,r24,event,D,A,D,0,0,other duration error
+gpt,hosted,after,r01,identity,B,A,B,0,0,skipped neighbor
+gpt,hosted,before,r02,identity,C,C,C,1,1,correct
+gpt,hosted,before,r03,identity,D,C,D,0,0,opposite neighbor
+gpt,hosted,duration,r04,identity,D,C,D,0,0,other duration error
+gpt,hosted,before,r05,identity,B,B,B,1,1,correct
+gpt,hosted,duration,r06,identity,B,D,B,0,0,other duration error
+gpt,hosted,duration,r07,identity,C,C,C,1,1,correct
+gpt,hosted,duration,r08,identity,C,A,C,0,0,other duration error
+gpt,hosted,duration,r09,identity,B,D,B,0,0,other duration error
+gpt,hosted,before,r10,identity,D,B,D,0,0,opposite neighbor
+gpt,hosted,after,r11,identity,C,C,C,1,1,correct
+gpt,hosted,after,r12,identity,A,B,A,0,0,opposite neighbor
+gpt,hosted,after,r13,identity,A,A,A,1,1,correct
+gpt,hosted,duration,r14,identity,B,B,B,1,1,correct
+gpt,hosted,before,r15,identity,D,A,D,0,0,other side
+gpt,hosted,after,r16,identity,B,B,B,1,1,correct
+gpt,hosted,before,r17,identity,B,D,B,0,0,opposite neighbor
+gpt,hosted,before,r18,identity,C,D,C,0,0,skipped neighbor
+gpt,hosted,before,r19,identity,A,A,A,1,1,correct
+gpt,hosted,after,r20,identity,A,D,A,0,0,opposite neighbor
+gpt,hosted,duration,r21,identity,C,B,C,0,0,other duration error
+gpt,hosted,after,r22,identity,D,D,D,1,1,correct
+gpt,hosted,after,r23,identity,A,C,A,0,0,opposite neighbor
+gpt,hosted,duration,r24,identity,D,A,D,0,0,other duration error
+gpt,hosted,after,r01,timeline,A,A,A,1,1,correct
+gpt,hosted,before,r02,timeline,A,C,A,0,0,skipped neighbor
+gpt,hosted,before,r03,timeline,B,C,B,0,0,skipped neighbor
+gpt,hosted,duration,r04,timeline,B,C,B,0,0,chose shortest duration
+gpt,hosted,before,r05,timeline,B,B,B,1,1,correct
+gpt,hosted,duration,r06,timeline,D,D,D,1,1,correct
+gpt,hosted,duration,r07,timeline,C,C,C,1,1,correct
+gpt,hosted,duration,r08,timeline,A,A,A,1,1,correct
+gpt,hosted,duration,r09,timeline,D,D,D,1,1,correct
+gpt,hosted,before,r10,timeline,B,B,B,1,1,correct
+gpt,hosted,after,r11,timeline,C,C,C,1,1,correct
+gpt,hosted,after,r12,timeline,A,B,A,0,0,opposite neighbor
+gpt,hosted,after,r13,timeline,A,A,A,1,1,correct
+gpt,hosted,duration,r14,timeline,D,B,D,0,0,other duration error
+gpt,hosted,before,r15,timeline,A,A,A,1,1,correct
+gpt,hosted,after,r16,timeline,B,B,B,1,1,correct
+gpt,hosted,before,r17,timeline,C,D,C,0,0,skipped neighbor
+gpt,hosted,before,r18,timeline,D,D,D,1,1,correct
+gpt,hosted,before,r19,timeline,D,A,D,0,0,skipped neighbor
+gpt,hosted,after,r20,timeline,A,D,A,0,0,opposite neighbor
+gpt,hosted,duration,r21,timeline,C,B,C,0,0,other duration error
+gpt,hosted,after,r22,timeline,D,D,D,1,1,correct
+gpt,hosted,after,r23,timeline,A,C,A,0,0,opposite neighbor
+gpt,hosted,duration,r24,timeline,D,A,D,0,0,other duration error
+gpt,hosted,after,r01,memory,D,A,D,0,0,skipped neighbor
+gpt,hosted,before,r02,memory,C,C,C,1,1,correct
+gpt,hosted,before,r03,memory,D,C,D,0,0,opposite neighbor
+gpt,hosted,duration,r04,memory,B,C,B,0,0,chose shortest duration
+gpt,hosted,before,r05,memory,D,B,D,0,0,skipped neighbor
+gpt,hosted,duration,r06,memory,D,D,D,1,1,correct
+gpt,hosted,duration,r07,memory,B,C,B,0,0,chose shortest duration
+gpt,hosted,duration,r08,memory,C,A,C,0,0,other duration error
+gpt,hosted,duration,r09,memory,D,D,D,1,1,correct
+gpt,hosted,before,r10,memory,D,B,D,0,0,opposite neighbor
+gpt,hosted,after,r11,memory,B,C,B,0,0,skipped neighbor
+gpt,hosted,after,r12,memory,A,B,A,0,0,opposite neighbor
+gpt,hosted,after,r13,memory,D,A,D,0,0,skipped neighbor
+gpt,hosted,duration,r14,memory,A,B,A,0,0,other duration error
+gpt,hosted,before,r15,memory,C,A,C,0,0,opposite neighbor
+gpt,hosted,after,r16,memory,C,B,C,0,0,opposite neighbor
+gpt,hosted,before,r17,memory,B,D,B,0,0,opposite neighbor
+gpt,hosted,before,r18,memory,A,D,A,0,0,opposite neighbor
+gpt,hosted,before,r19,memory,C,A,C,0,0,skipped neighbor
+gpt,hosted,after,r20,memory,B,D,B,0,0,skipped neighbor
+gpt,hosted,duration,r21,memory,D,B,D,0,0,chose shortest duration
+gpt,hosted,after,r22,memory,D,D,D,1,1,correct
+gpt,hosted,after,r23,memory,A,C,A,0,0,opposite neighbor
+gpt,hosted,duration,r24,memory,B,A,B,0,0,chose shortest duration
+astra,hosted,after,r01,blind,B,A,B,0,0,skipped neighbor
+astra,hosted,before,r02,blind,C,C,C,1,1,correct
+astra,hosted,before,r03,blind,C,C,C,1,1,correct
+astra,hosted,duration,r04,blind,D,C,D,0,0,other duration error
+astra,hosted,before,r05,blind,B,B,B,1,1,correct
+astra,hosted,duration,r06,blind,C,D,C,0,0,other duration error
+astra,hosted,duration,r07,blind,C,C,C,1,1,correct
+astra,hosted,duration,r08,blind,D,A,D,0,0,other duration error
+astra,hosted,duration,r09,blind,C,D,C,0,0,chose shortest duration
+astra,hosted,before,r10,blind,C,B,C,0,0,other side
+astra,hosted,after,r11,blind,B,C,B,0,0,skipped neighbor
+astra,hosted,after,r12,blind,B,B,B,1,1,correct
+astra,hosted,after,r13,blind,C,A,C,0,0,opposite neighbor
+astra,hosted,duration,r14,blind,D,B,D,0,0,other duration error
+astra,hosted,before,r15,blind,D,A,D,0,0,other side
+astra,hosted,after,r16,blind,B,B,B,1,1,correct
+astra,hosted,before,r17,blind,B,D,B,0,0,opposite neighbor
+astra,hosted,before,r18,blind,C,D,C,0,0,skipped neighbor
+astra,hosted,before,r19,blind,C,A,C,0,0,skipped neighbor
+astra,hosted,after,r20,blind,B,D,B,0,0,skipped neighbor
+astra,hosted,duration,r21,blind,D,B,D,0,0,chose shortest duration
+astra,hosted,after,r22,blind,C,D,C,0,0,other side
+astra,hosted,after,r23,blind,C,C,C,1,1,correct
+astra,hosted,duration,r24,blind,C,A,C,0,0,other duration error
+astra,hosted,after,r01,direct,A,A,A,1,1,correct
+astra,hosted,before,r02,direct,C,C,C,1,1,correct
+astra,hosted,before,r03,direct,C,C,C,1,1,correct
+astra,hosted,duration,r04,direct,C,C,C,1,1,correct
+astra,hosted,before,r05,direct,B,B,B,1,1,correct
+astra,hosted,duration,r06,direct,D,D,D,1,1,correct
+astra,hosted,duration,r07,direct,C,C,C,1,1,correct
+astra,hosted,duration,r08,direct,A,A,A,1,1,correct
+astra,hosted,duration,r09,direct,D,D,D,1,1,correct
+astra,hosted,before,r10,direct,B,B,B,1,1,correct
+astra,hosted,after,r11,direct,C,C,C,1,1,correct
+astra,hosted,after,r12,direct,B,B,B,1,1,correct
+astra,hosted,after,r13,direct,A,A,A,1,1,correct
+astra,hosted,duration,r14,direct,B,B,B,1,1,correct
+astra,hosted,before,r15,direct,A,A,A,1,1,correct
+astra,hosted,after,r16,direct,B,B,B,1,1,correct
+astra,hosted,before,r17,direct,D,D,D,1,1,correct
+astra,hosted,before,r18,direct,D,D,D,1,1,correct
+astra,hosted,before,r19,direct,A,A,A,1,1,correct
+astra,hosted,after,r20,direct,D,D,D,1,1,correct
+astra,hosted,duration,r21,direct,B,B,B,1,1,correct
+astra,hosted,after,r22,direct,D,D,D,1,1,correct
+astra,hosted,after,r23,direct,C,C,C,1,1,correct
+astra,hosted,duration,r24,direct,A,A,A,1,1,correct
+astra,hosted,after,r01,adaptive,A,A,A,1,1,correct
+astra,hosted,before,r02,adaptive,C,C,C,1,1,correct
+astra,hosted,before,r03,adaptive,C,C,C,1,1,correct
+astra,hosted,duration,r04,adaptive,C,C,C,1,1,correct
+astra,hosted,before,r05,adaptive,B,B,B,1,1,correct
+astra,hosted,duration,r06,adaptive,D,D,D,1,1,correct
+astra,hosted,duration,r07,adaptive,C,C,C,1,1,correct
+astra,hosted,duration,r08,adaptive,A,A,A,1,1,correct
+astra,hosted,duration,r09,adaptive,D,D,D,1,1,correct
+astra,hosted,before,r10,adaptive,B,B,B,1,1,correct
+astra,hosted,after,r11,adaptive,C,C,C,1,1,correct
+astra,hosted,after,r12,adaptive,B,B,B,1,1,correct
+astra,hosted,after,r13,adaptive,A,A,A,1,1,correct
+astra,hosted,duration,r14,adaptive,B,B,B,1,1,correct
+astra,hosted,before,r15,adaptive,A,A,A,1,1,correct
+astra,hosted,after,r16,adaptive,B,B,B,1,1,correct
+astra,hosted,before,r17,adaptive,D,D,D,1,1,correct
+astra,hosted,before,r18,adaptive,D,D,D,1,1,correct
+astra,hosted,before,r19,adaptive,A,A,A,1,1,correct
+astra,hosted,after,r20,adaptive,D,D,D,1,1,correct
+astra,hosted,duration,r21,adaptive,B,B,B,1,1,correct
+astra,hosted,after,r22,adaptive,D,D,D,1,1,correct
+astra,hosted,after,r23,adaptive,C,C,C,1,1,correct
+astra,hosted,duration,r24,adaptive,A,A,A,1,1,correct
+astra,hosted,after,r01,dense,A,A,A,1,1,correct
+astra,hosted,before,r02,dense,C,C,C,1,1,correct
+astra,hosted,before,r03,dense,C,C,C,1,1,correct
+astra,hosted,duration,r04,dense,C,C,C,1,1,correct
+astra,hosted,before,r05,dense,B,B,B,1,1,correct
+astra,hosted,duration,r06,dense,D,D,D,1,1,correct
+astra,hosted,duration,r07,dense,C,C,C,1,1,correct
+astra,hosted,duration,r08,dense,A,A,A,1,1,correct
+astra,hosted,duration,r09,dense,D,D,D,1,1,correct
+astra,hosted,before,r10,dense,B,B,B,1,1,correct
+astra,hosted,after,r11,dense,C,C,C,1,1,correct
+astra,hosted,after,r12,dense,B,B,B,1,1,correct
+astra,hosted,after,r13,dense,A,A,A,1,1,correct
+astra,hosted,duration,r14,dense,B,B,B,1,1,correct
+astra,hosted,before,r15,dense,A,A,A,1,1,correct
+astra,hosted,after,r16,dense,B,B,B,1,1,correct
+astra,hosted,before,r17,dense,D,D,D,1,1,correct
+astra,hosted,before,r18,dense,D,D,D,1,1,correct
+astra,hosted,before,r19,dense,A,A,A,1,1,correct
+astra,hosted,after,r20,dense,D,D,D,1,1,correct
+astra,hosted,duration,r21,dense,B,B,B,1,1,correct
+astra,hosted,after,r22,dense,D,D,D,1,1,correct
+astra,hosted,after,r23,dense,C,C,C,1,1,correct
+astra,hosted,duration,r24,dense,A,A,A,1,1,correct
+astra,hosted,after,r01,event,A,A,A,1,1,correct
+astra,hosted,before,r02,event,C,C,C,1,1,correct
+astra,hosted,before,r03,event,C,C,C,1,1,correct
+astra,hosted,duration,r04,event,C,C,C,1,1,correct
+astra,hosted,before,r05,event,B,B,B,1,1,correct
+astra,hosted,duration,r06,event,D,D,D,1,1,correct
+astra,hosted,duration,r07,event,C,C,C,1,1,correct
+astra,hosted,duration,r08,event,A,A,A,1,1,correct
+astra,hosted,duration,r09,event,D,D,D,1,1,correct
+astra,hosted,before,r10,event,B,B,B,1,1,correct
+astra,hosted,after,r11,event,C,C,C,1,1,correct
+astra,hosted,after,r12,event,B,B,B,1,1,correct
+astra,hosted,after,r13,event,A,A,A,1,1,correct
+astra,hosted,duration,r14,event,B,B,B,1,1,correct
+astra,hosted,before,r15,event,A,A,A,1,1,correct
+astra,hosted,after,r16,event,B,B,B,1,1,correct
+astra,hosted,before,r17,event,D,D,D,1,1,correct
+astra,hosted,before,r18,event,D,D,D,1,1,correct
+astra,hosted,before,r19,event,A,A,A,1,1,correct
+astra,hosted,after,r20,event,D,D,D,1,1,correct
+astra,hosted,duration,r21,event,B,B,B,1,1,correct
+astra,hosted,after,r22,event,D,D,D,1,1,correct
+astra,hosted,after,r23,event,C,C,C,1,1,correct
+astra,hosted,duration,r24,event,A,A,A,1,1,correct
+astra,hosted,after,r01,identity,A,A,A,1,1,correct
+astra,hosted,before,r02,identity,C,C,C,1,1,correct
+astra,hosted,before,r03,identity,C,C,C,1,1,correct
+astra,hosted,duration,r04,identity,C,C,C,1,1,correct
+astra,hosted,before,r05,identity,B,B,B,1,1,correct
+astra,hosted,duration,r06,identity,D,D,D,1,1,correct
+astra,hosted,duration,r07,identity,C,C,C,1,1,correct
+astra,hosted,duration,r08,identity,A,A,A,1,1,correct
+astra,hosted,duration,r09,identity,D,D,D,1,1,correct
+astra,hosted,before,r10,identity,B,B,B,1,1,correct
+astra,hosted,after,r11,identity,C,C,C,1,1,correct
+astra,hosted,after,r12,identity,B,B,B,1,1,correct
+astra,hosted,after,r13,identity,A,A,A,1,1,correct
+astra,hosted,duration,r14,identity,B,B,B,1,1,correct
+astra,hosted,before,r15,identity,A,A,A,1,1,correct
+astra,hosted,after,r16,identity,B,B,B,1,1,correct
+astra,hosted,before,r17,identity,D,D,D,1,1,correct
+astra,hosted,before,r18,identity,D,D,D,1,1,correct
+astra,hosted,before,r19,identity,A,A,A,1,1,correct
+astra,hosted,after,r20,identity,D,D,D,1,1,correct
+astra,hosted,duration,r21,identity,B,B,B,1,1,correct
+astra,hosted,after,r22,identity,D,D,D,1,1,correct
+astra,hosted,after,r23,identity,C,C,C,1,1,correct
+astra,hosted,duration,r24,identity,A,A,A,1,1,correct
+astra,hosted,after,r01,timeline,A,A,A,1,1,correct
+astra,hosted,before,r02,timeline,C,C,C,1,1,correct
+astra,hosted,before,r03,timeline,C,C,C,1,1,correct
+astra,hosted,duration,r04,timeline,C,C,C,1,1,correct
+astra,hosted,before,r05,timeline,B,B,B,1,1,correct
+astra,hosted,duration,r06,timeline,D,D,D,1,1,correct
+astra,hosted,duration,r07,timeline,C,C,C,1,1,correct
+astra,hosted,duration,r08,timeline,A,A,A,1,1,correct
+astra,hosted,duration,r09,timeline,D,D,D,1,1,correct
+astra,hosted,before,r10,timeline,B,B,B,1,1,correct
+astra,hosted,after,r11,timeline,C,C,C,1,1,correct
+astra,hosted,after,r12,timeline,B,B,B,1,1,correct
+astra,hosted,after,r13,timeline,A,A,A,1,1,correct
+astra,hosted,duration,r14,timeline,B,B,B,1,1,correct
+astra,hosted,before,r15,timeline,A,A,A,1,1,correct
+astra,hosted,after,r16,timeline,B,B,B,1,1,correct
+astra,hosted,before,r17,timeline,D,D,D,1,1,correct
+astra,hosted,before,r18,timeline,D,D,D,1,1,correct
+astra,hosted,before,r19,timeline,A,A,A,1,1,correct
+astra,hosted,after,r20,timeline,D,D,D,1,1,correct
+astra,hosted,duration,r21,timeline,B,B,B,1,1,correct
+astra,hosted,after,r22,timeline,D,D,D,1,1,correct
+astra,hosted,after,r23,timeline,C,C,C,1,1,correct
+astra,hosted,duration,r24,timeline,A,A,A,1,1,correct
+astra,hosted,after,r01,memory,A,A,A,1,1,correct
+astra,hosted,before,r02,memory,C,C,C,1,1,correct
+astra,hosted,before,r03,memory,C,C,C,1,1,correct
+astra,hosted,duration,r04,memory,C,C,C,1,1,correct
+astra,hosted,before,r05,memory,B,B,B,1,1,correct
+astra,hosted,duration,r06,memory,D,D,D,1,1,correct
+astra,hosted,duration,r07,memory,C,C,C,1,1,correct
+astra,hosted,duration,r08,memory,A,A,A,1,1,correct
+astra,hosted,duration,r09,memory,D,D,D,1,1,correct
+astra,hosted,before,r10,memory,B,B,B,1,1,correct
+astra,hosted,after,r11,memory,C,C,C,1,1,correct
+astra,hosted,after,r12,memory,B,B,B,1,1,correct
+astra,hosted,after,r13,memory,A,A,A,1,1,correct
+astra,hosted,duration,r14,memory,B,B,B,1,1,correct
+astra,hosted,before,r15,memory,A,A,A,1,1,correct
+astra,hosted,after,r16,memory,B,B,B,1,1,correct
+astra,hosted,before,r17,memory,D,D,D,1,1,correct
+astra,hosted,before,r18,memory,D,D,D,1,1,correct
+astra,hosted,before,r19,memory,A,A,A,1,1,correct
+astra,hosted,after,r20,memory,D,D,D,1,1,correct
+astra,hosted,duration,r21,memory,B,B,B,1,1,correct
+astra,hosted,after,r22,memory,D,D,D,1,1,correct
+astra,hosted,after,r23,memory,C,C,C,1,1,correct
+astra,hosted,duration,r24,memory,A,A,A,1,1,correct
+claude,hosted,after,r01,blind,B,A,B,0,0,skipped neighbor
+claude,hosted,before,r02,blind,D,C,D,0,0,opposite neighbor
+claude,hosted,before,r03,blind,B,C,B,0,0,skipped neighbor
+claude,hosted,duration,r04,blind,B,C,B,0,0,chose shortest duration
+claude,hosted,before,r05,blind,D,B,D,0,0,skipped neighbor
+claude,hosted,duration,r06,blind,B,D,B,0,0,other duration error
+claude,hosted,duration,r07,blind,C,C,C,1,1,correct
+claude,hosted,duration,r08,blind,C,A,C,0,0,other duration error
+claude,hosted,duration,r09,blind,B,D,B,0,0,other duration error
+claude,hosted,before,r10,blind,B,B,B,1,1,correct
+claude,hosted,after,r11,blind,C,C,C,1,1,correct
+claude,hosted,after,r12,blind,C,B,C,0,0,skipped neighbor
+claude,hosted,after,r13,blind,A,A,A,1,1,correct
+claude,hosted,duration,r14,blind,C,B,C,0,0,chose shortest duration
+claude,hosted,before,r15,blind,D,A,D,0,0,other side
+claude,hosted,after,r16,blind,C,B,C,0,0,opposite neighbor
+claude,hosted,before,r17,blind,D,D,D,1,1,correct
+claude,hosted,before,r18,blind,C,D,C,0,0,skipped neighbor
+claude,hosted,before,r19,blind,C,A,C,0,0,skipped neighbor
+claude,hosted,after,r20,blind,B,D,B,0,0,skipped neighbor
+claude,hosted,duration,r21,blind,B,B,B,1,1,correct
+claude,hosted,after,r22,blind,C,D,C,0,0,other side
+claude,hosted,after,r23,blind,A,C,A,0,0,opposite neighbor
+claude,hosted,duration,r24,blind,C,A,C,0,0,other duration error
+claude,hosted,after,r01,direct,B,A,B,0,0,skipped neighbor
+claude,hosted,before,r02,direct,C,C,C,1,1,correct
+claude,hosted,before,r03,direct,B,C,B,0,0,skipped neighbor
+claude,hosted,duration,r04,direct,,C,A,0,0,invalid
+claude,hosted,before,r05,direct,C,B,C,0,0,skipped neighbor
+claude,hosted,duration,r06,direct,B,D,B,0,0,other duration error
+claude,hosted,duration,r07,direct,C,C,C,1,1,correct
+claude,hosted,duration,r08,direct,A,A,A,1,1,correct
+claude,hosted,duration,r09,direct,B,D,B,0,0,other duration error
+claude,hosted,before,r10,direct,,B,D,0,0,invalid
+claude,hosted,after,r11,direct,,C,A,0,0,invalid
+claude,hosted,after,r12,direct,B,B,B,1,1,correct
+claude,hosted,after,r13,direct,,A,A,0,1,invalid
+claude,hosted,duration,r14,direct,C,B,C,0,0,chose shortest duration
+claude,hosted,before,r15,direct,C,A,C,0,0,opposite neighbor
+claude,hosted,after,r16,direct,,B,B,0,1,invalid
+claude,hosted,before,r17,direct,C,D,C,0,0,skipped neighbor
+claude,hosted,before,r18,direct,A,D,A,0,0,opposite neighbor
+claude,hosted,before,r19,direct,C,A,C,0,0,skipped neighbor
+claude,hosted,after,r20,direct,,D,B,0,0,invalid
+claude,hosted,duration,r21,direct,C,B,C,0,0,other duration error
+claude,hosted,after,r22,direct,D,D,D,1,1,correct
+claude,hosted,after,r23,direct,D,C,D,0,0,skipped neighbor
+claude,hosted,duration,r24,direct,,A,A,0,1,invalid
+claude,hosted,after,r01,adaptive,D,A,D,0,0,skipped neighbor
+claude,hosted,before,r02,adaptive,C,C,C,1,1,correct
+claude,hosted,before,r03,adaptive,D,C,D,0,0,opposite neighbor
+claude,hosted,duration,r04,adaptive,A,C,A,0,0,other duration error
+claude,hosted,before,r05,adaptive,C,B,C,0,0,skipped neighbor
+claude,hosted,duration,r06,adaptive,B,D,B,0,0,other duration error
+claude,hosted,duration,r07,adaptive,A,C,A,0,0,other duration error
+claude,hosted,duration,r08,adaptive,C,A,C,0,0,other duration error
+claude,hosted,duration,r09,adaptive,A,D,A,0,0,other duration error
+claude,hosted,before,r10,adaptive,C,B,C,0,0,other side
+claude,hosted,after,r11,adaptive,B,C,B,0,0,skipped neighbor
+claude,hosted,after,r12,adaptive,,B,B,0,1,invalid
+claude,hosted,after,r13,adaptive,,A,A,0,1,invalid
+claude,hosted,duration,r14,adaptive,A,B,A,0,0,other duration error
+claude,hosted,before,r15,adaptive,,A,C,0,0,invalid
+claude,hosted,after,r16,adaptive,D,B,D,0,0,skipped neighbor
+claude,hosted,before,r17,adaptive,B,D,B,0,0,opposite neighbor
+claude,hosted,before,r18,adaptive,C,D,C,0,0,skipped neighbor
+claude,hosted,before,r19,adaptive,C,A,C,0,0,skipped neighbor
+claude,hosted,after,r20,adaptive,,D,A,0,0,invalid
+claude,hosted,duration,r21,adaptive,B,B,B,1,1,correct
+claude,hosted,after,r22,adaptive,D,D,D,1,1,correct
+claude,hosted,after,r23,adaptive,D,C,D,0,0,skipped neighbor
+claude,hosted,duration,r24,adaptive,,A,A,0,1,invalid
+claude,hosted,after,r01,dense,,A,B,0,0,invalid
+claude,hosted,before,r02,dense,,C,C,0,1,invalid
+claude,hosted,before,r03,dense,B,C,B,0,0,skipped neighbor
+claude,hosted,duration,r04,dense,C,C,C,1,1,correct
+claude,hosted,before,r05,dense,B,B,B,1,1,correct
+claude,hosted,duration,r06,dense,A,D,A,0,0,chose shortest duration
+claude,hosted,duration,r07,dense,A,C,A,0,0,other duration error
+claude,hosted,duration,r08,dense,A,A,A,1,1,correct
+claude,hosted,duration,r09,dense,A,D,A,0,0,other duration error
+claude,hosted,before,r10,dense,,B,D,0,0,invalid
+claude,hosted,after,r11,dense,B,C,B,0,0,skipped neighbor
+claude,hosted,after,r12,dense,A,B,A,0,0,opposite neighbor
+claude,hosted,after,r13,dense,D,A,D,0,0,skipped neighbor
+claude,hosted,duration,r14,dense,B,B,B,1,1,correct
+claude,hosted,before,r15,dense,D,A,D,0,0,other side
+claude,hosted,after,r16,dense,D,B,D,0,0,skipped neighbor
+claude,hosted,before,r17,dense,B,D,B,0,0,opposite neighbor
+claude,hosted,before,r18,dense,,D,A,0,0,invalid
+claude,hosted,before,r19,dense,,A,A,0,1,invalid
+claude,hosted,after,r20,dense,A,D,A,0,0,opposite neighbor
+claude,hosted,duration,r21,dense,D,B,D,0,0,chose shortest duration
+claude,hosted,after,r22,dense,B,D,B,0,0,opposite neighbor
+claude,hosted,after,r23,dense,A,C,A,0,0,opposite neighbor
+claude,hosted,duration,r24,dense,A,A,A,1,1,correct
+claude,hosted,after,r01,event,,A,B,0,0,invalid
+claude,hosted,before,r02,event,D,C,D,0,0,opposite neighbor
+claude,hosted,before,r03,event,D,C,D,0,0,opposite neighbor
+claude,hosted,duration,r04,event,A,C,A,0,0,other duration error
+claude,hosted,before,r05,event,C,B,C,0,0,skipped neighbor
+claude,hosted,duration,r06,event,D,D,D,1,1,correct
+claude,hosted,duration,r07,event,A,C,A,0,0,other duration error
+claude,hosted,duration,r08,event,C,A,C,0,0,other duration error
+claude,hosted,duration,r09,event,C,D,C,0,0,chose shortest duration
+claude,hosted,before,r10,event,D,B,D,0,0,opposite neighbor
+claude,hosted,after,r11,event,,C,B,0,0,invalid
+claude,hosted,after,r12,event,B,B,B,1,1,correct
+claude,hosted,after,r13,event,,A,A,0,1,invalid
+claude,hosted,duration,r14,event,B,B,B,1,1,correct
+claude,hosted,before,r15,event,C,A,C,0,0,opposite neighbor
+claude,hosted,after,r16,event,D,B,D,0,0,skipped neighbor
+claude,hosted,before,r17,event,C,D,C,0,0,skipped neighbor
+claude,hosted,before,r18,event,A,D,A,0,0,opposite neighbor
+claude,hosted,before,r19,event,A,A,A,1,1,correct
+claude,hosted,after,r20,event,A,D,A,0,0,opposite neighbor
+claude,hosted,duration,r21,event,C,B,C,0,0,other duration error
+claude,hosted,after,r22,event,,D,D,0,1,invalid
+claude,hosted,after,r23,event,D,C,D,0,0,skipped neighbor
+claude,hosted,duration,r24,event,,A,A,0,1,invalid
+claude,hosted,after,r01,identity,D,A,D,0,0,skipped neighbor
+claude,hosted,before,r02,identity,D,C,D,0,0,opposite neighbor
+claude,hosted,before,r03,identity,C,C,C,1,1,correct
+claude,hosted,duration,r04,identity,,C,D,0,0,invalid
+claude,hosted,before,r05,identity,,B,B,0,1,invalid
+claude,hosted,duration,r06,identity,C,D,C,0,0,other duration error
+claude,hosted,duration,r07,identity,D,C,D,0,0,chose last finisher
+claude,hosted,duration,r08,identity,B,A,B,0,0,chose shortest duration
+claude,hosted,duration,r09,identity,,D,B,0,0,invalid
+claude,hosted,before,r10,identity,,B,B,0,1,invalid
+claude,hosted,after,r11,identity,A,C,A,0,0,opposite neighbor
+claude,hosted,after,r12,identity,,B,A,0,0,invalid
+claude,hosted,after,r13,identity,A,A,A,1,1,correct
+claude,hosted,duration,r14,identity,B,B,B,1,1,correct
+claude,hosted,before,r15,identity,,A,A,0,1,invalid
+claude,hosted,after,r16,identity,C,B,C,0,0,opposite neighbor
+claude,hosted,before,r17,identity,B,D,B,0,0,opposite neighbor
+claude,hosted,before,r18,identity,,D,A,0,0,invalid
+claude,hosted,before,r19,identity,A,A,A,1,1,correct
+claude,hosted,after,r20,identity,,D,A,0,0,invalid
+claude,hosted,duration,r21,identity,C,B,C,0,0,other duration error
+claude,hosted,after,r22,identity,B,D,B,0,0,opposite neighbor
+claude,hosted,after,r23,identity,C,C,C,1,1,correct
+claude,hosted,duration,r24,identity,A,A,A,1,1,correct
+claude,hosted,after,r01,timeline,A,A,A,1,1,correct
+claude,hosted,before,r02,timeline,C,C,C,1,1,correct
+claude,hosted,before,r03,timeline,C,C,C,1,1,correct
+claude,hosted,duration,r04,timeline,C,C,C,1,1,correct
+claude,hosted,before,r05,timeline,B,B,B,1,1,correct
+claude,hosted,duration,r06,timeline,D,D,D,1,1,correct
+claude,hosted,duration,r07,timeline,C,C,C,1,1,correct
+claude,hosted,duration,r08,timeline,A,A,A,1,1,correct
+claude,hosted,duration,r09,timeline,D,D,D,1,1,correct
+claude,hosted,before,r10,timeline,B,B,B,1,1,correct
+claude,hosted,after,r11,timeline,C,C,C,1,1,correct
+claude,hosted,after,r12,timeline,B,B,B,1,1,correct
+claude,hosted,after,r13,timeline,A,A,A,1,1,correct
+claude,hosted,duration,r14,timeline,B,B,B,1,1,correct
+claude,hosted,before,r15,timeline,A,A,A,1,1,correct
+claude,hosted,after,r16,timeline,B,B,B,1,1,correct
+claude,hosted,before,r17,timeline,D,D,D,1,1,correct
+claude,hosted,before,r18,timeline,D,D,D,1,1,correct
+claude,hosted,before,r19,timeline,A,A,A,1,1,correct
+claude,hosted,after,r20,timeline,D,D,D,1,1,correct
+claude,hosted,duration,r21,timeline,B,B,B,1,1,correct
+claude,hosted,after,r22,timeline,D,D,D,1,1,correct
+claude,hosted,after,r23,timeline,C,C,C,1,1,correct
+claude,hosted,duration,r24,timeline,A,A,A,1,1,correct
+claude,hosted,after,r01,memory,B,A,B,0,0,skipped neighbor
+claude,hosted,before,r02,memory,C,C,C,1,1,correct
+claude,hosted,before,r03,memory,B,C,B,0,0,skipped neighbor
+claude,hosted,duration,r04,memory,A,C,A,0,0,other duration error
+claude,hosted,before,r05,memory,D,B,D,0,0,skipped neighbor
+claude,hosted,duration,r06,memory,C,D,C,0,0,other duration error
+claude,hosted,duration,r07,memory,B,C,B,0,0,chose shortest duration
+claude,hosted,duration,r08,memory,B,A,B,0,0,chose shortest duration
+claude,hosted,duration,r09,memory,A,D,A,0,0,other duration error
+claude,hosted,before,r10,memory,C,B,C,0,0,other side
+claude,hosted,after,r11,memory,B,C,B,0,0,skipped neighbor
+claude,hosted,after,r12,memory,C,B,C,0,0,skipped neighbor
+claude,hosted,after,r13,memory,C,A,C,0,0,opposite neighbor
+claude,hosted,duration,r14,memory,A,B,A,0,0,other duration error
+claude,hosted,before,r15,memory,A,A,A,1,1,correct
+claude,hosted,after,r16,memory,B,B,B,1,1,correct
+claude,hosted,before,r17,memory,C,D,C,0,0,skipped neighbor
+claude,hosted,before,r18,memory,A,D,A,0,0,opposite neighbor
+claude,hosted,before,r19,memory,C,A,C,0,0,skipped neighbor
+claude,hosted,after,r20,memory,B,D,B,0,0,skipped neighbor
+claude,hosted,duration,r21,memory,C,B,C,0,0,other duration error
+claude,hosted,after,r22,memory,D,D,D,1,1,correct
+claude,hosted,after,r23,memory,D,C,D,0,0,skipped neighbor
+claude,hosted,duration,r24,memory,D,A,D,0,0,other duration error
+sonnet,hosted,after,r01,blind,,A,,0,0,invalid
+sonnet,hosted,before,r02,blind,,C,,0,0,invalid
+sonnet,hosted,before,r03,blind,B,C,B,0,0,skipped neighbor
+sonnet,hosted,duration,r04,blind,,C,,0,0,invalid
+sonnet,hosted,before,r05,blind,,B,,0,0,invalid
+sonnet,hosted,duration,r06,blind,,D,,0,0,invalid
+sonnet,hosted,duration,r07,blind,B,C,B,0,0,chose shortest duration
+sonnet,hosted,duration,r08,blind,,A,,0,0,invalid
+sonnet,hosted,duration,r09,blind,A,D,A,0,0,other duration error
+sonnet,hosted,before,r10,blind,,B,,0,0,invalid
+sonnet,hosted,after,r11,blind,A,C,A,0,0,opposite neighbor
+sonnet,hosted,after,r12,blind,,B,,0,0,invalid
+sonnet,hosted,after,r13,blind,A,A,A,1,1,correct
+sonnet,hosted,duration,r14,blind,,B,,0,0,invalid
+sonnet,hosted,before,r15,blind,A,A,A,1,1,correct
+sonnet,hosted,after,r16,blind,B,B,B,1,1,correct
+sonnet,hosted,before,r17,blind,B,D,B,0,0,opposite neighbor
+sonnet,hosted,before,r18,blind,A,D,A,0,0,opposite neighbor
+sonnet,hosted,before,r19,blind,,A,A,0,1,invalid
+sonnet,hosted,after,r20,blind,,D,,0,0,invalid
+sonnet,hosted,duration,r21,blind,,B,,0,0,invalid
+sonnet,hosted,after,r22,blind,,D,,0,0,invalid
+sonnet,hosted,after,r23,blind,A,C,A,0,0,opposite neighbor
+sonnet,hosted,duration,r24,blind,,A,,0,0,invalid
+sonnet,hosted,after,r01,direct,A,A,A,1,1,correct
+sonnet,hosted,before,r02,direct,C,C,C,1,1,correct
+sonnet,hosted,before,r03,direct,C,C,C,1,1,correct
+sonnet,hosted,duration,r04,direct,C,C,C,1,1,correct
+sonnet,hosted,before,r05,direct,B,B,B,1,1,correct
+sonnet,hosted,duration,r06,direct,D,D,D,1,1,correct
+sonnet,hosted,duration,r07,direct,C,C,C,1,1,correct
+sonnet,hosted,duration,r08,direct,A,A,A,1,1,correct
+sonnet,hosted,duration,r09,direct,D,D,D,1,1,correct
+sonnet,hosted,before,r10,direct,B,B,B,1,1,correct
+sonnet,hosted,after,r11,direct,C,C,C,1,1,correct
+sonnet,hosted,after,r12,direct,B,B,B,1,1,correct
+sonnet,hosted,after,r13,direct,A,A,A,1,1,correct
+sonnet,hosted,duration,r14,direct,B,B,B,1,1,correct
+sonnet,hosted,before,r15,direct,A,A,A,1,1,correct
+sonnet,hosted,after,r16,direct,B,B,B,1,1,correct
+sonnet,hosted,before,r17,direct,D,D,D,1,1,correct
+sonnet,hosted,before,r18,direct,D,D,D,1,1,correct
+sonnet,hosted,before,r19,direct,A,A,A,1,1,correct
+sonnet,hosted,after,r20,direct,D,D,D,1,1,correct
+sonnet,hosted,duration,r21,direct,B,B,B,1,1,correct
+sonnet,hosted,after,r22,direct,D,D,D,1,1,correct
+sonnet,hosted,after,r23,direct,C,C,C,1,1,correct
+sonnet,hosted,duration,r24,direct,A,A,A,1,1,correct
+sonnet,hosted,after,r01,adaptive,A,A,A,1,1,correct
+sonnet,hosted,before,r02,adaptive,C,C,C,1,1,correct
+sonnet,hosted,before,r03,adaptive,C,C,C,1,1,correct
+sonnet,hosted,duration,r04,adaptive,C,C,C,1,1,correct
+sonnet,hosted,before,r05,adaptive,B,B,B,1,1,correct
+sonnet,hosted,duration,r06,adaptive,D,D,D,1,1,correct
+sonnet,hosted,duration,r07,adaptive,C,C,C,1,1,correct
+sonnet,hosted,duration,r08,adaptive,A,A,A,1,1,correct
+sonnet,hosted,duration,r09,adaptive,D,D,D,1,1,correct
+sonnet,hosted,before,r10,adaptive,B,B,B,1,1,correct
+sonnet,hosted,after,r11,adaptive,C,C,C,1,1,correct
+sonnet,hosted,after,r12,adaptive,B,B,B,1,1,correct
+sonnet,hosted,after,r13,adaptive,A,A,A,1,1,correct
+sonnet,hosted,duration,r14,adaptive,B,B,B,1,1,correct
+sonnet,hosted,before,r15,adaptive,A,A,A,1,1,correct
+sonnet,hosted,after,r16,adaptive,B,B,B,1,1,correct
+sonnet,hosted,before,r17,adaptive,D,D,D,1,1,correct
+sonnet,hosted,before,r18,adaptive,D,D,D,1,1,correct
+sonnet,hosted,before,r19,adaptive,A,A,A,1,1,correct
+sonnet,hosted,after,r20,adaptive,D,D,D,1,1,correct
+sonnet,hosted,duration,r21,adaptive,B,B,B,1,1,correct
+sonnet,hosted,after,r22,adaptive,D,D,D,1,1,correct
+sonnet,hosted,after,r23,adaptive,C,C,C,1,1,correct
+sonnet,hosted,duration,r24,adaptive,A,A,A,1,1,correct
+sonnet,hosted,after,r01,dense,A,A,A,1,1,correct
+sonnet,hosted,before,r02,dense,C,C,C,1,1,correct
+sonnet,hosted,before,r03,dense,C,C,C,1,1,correct
+sonnet,hosted,duration,r04,dense,C,C,C,1,1,correct
+sonnet,hosted,before,r05,dense,B,B,B,1,1,correct
+sonnet,hosted,duration,r06,dense,D,D,D,1,1,correct
+sonnet,hosted,duration,r07,dense,C,C,C,1,1,correct
+sonnet,hosted,duration,r08,dense,A,A,A,1,1,correct
+sonnet,hosted,duration,r09,dense,D,D,D,1,1,correct
+sonnet,hosted,before,r10,dense,B,B,B,1,1,correct
+sonnet,hosted,after,r11,dense,C,C,C,1,1,correct
+sonnet,hosted,after,r12,dense,B,B,B,1,1,correct
+sonnet,hosted,after,r13,dense,A,A,A,1,1,correct
+sonnet,hosted,duration,r14,dense,B,B,B,1,1,correct
+sonnet,hosted,before,r15,dense,A,A,A,1,1,correct
+sonnet,hosted,after,r16,dense,B,B,B,1,1,correct
+sonnet,hosted,before,r17,dense,D,D,D,1,1,correct
+sonnet,hosted,before,r18,dense,D,D,D,1,1,correct
+sonnet,hosted,before,r19,dense,A,A,A,1,1,correct
+sonnet,hosted,after,r20,dense,D,D,D,1,1,correct
+sonnet,hosted,duration,r21,dense,B,B,B,1,1,correct
+sonnet,hosted,after,r22,dense,D,D,D,1,1,correct
+sonnet,hosted,after,r23,dense,C,C,C,1,1,correct
+sonnet,hosted,duration,r24,dense,A,A,A,1,1,correct
+sonnet,hosted,after,r01,event,A,A,A,1,1,correct
+sonnet,hosted,before,r02,event,C,C,C,1,1,correct
+sonnet,hosted,before,r03,event,C,C,C,1,1,correct
+sonnet,hosted,duration,r04,event,C,C,C,1,1,correct
+sonnet,hosted,before,r05,event,B,B,B,1,1,correct
+sonnet,hosted,duration,r06,event,D,D,D,1,1,correct
+sonnet,hosted,duration,r07,event,C,C,C,1,1,correct
+sonnet,hosted,duration,r08,event,A,A,A,1,1,correct
+sonnet,hosted,duration,r09,event,D,D,D,1,1,correct
+sonnet,hosted,before,r10,event,B,B,B,1,1,correct
+sonnet,hosted,after,r11,event,C,C,C,1,1,correct
+sonnet,hosted,after,r12,event,B,B,B,1,1,correct
+sonnet,hosted,after,r13,event,A,A,A,1,1,correct
+sonnet,hosted,duration,r14,event,B,B,B,1,1,correct
+sonnet,hosted,before,r15,event,A,A,A,1,1,correct
+sonnet,hosted,after,r16,event,B,B,B,1,1,correct
+sonnet,hosted,before,r17,event,D,D,D,1,1,correct
+sonnet,hosted,before,r18,event,D,D,D,1,1,correct
+sonnet,hosted,before,r19,event,A,A,A,1,1,correct
+sonnet,hosted,after,r20,event,D,D,D,1,1,correct
+sonnet,hosted,duration,r21,event,B,B,B,1,1,correct
+sonnet,hosted,after,r22,event,D,D,D,1,1,correct
+sonnet,hosted,after,r23,event,C,C,C,1,1,correct
+sonnet,hosted,duration,r24,event,A,A,A,1,1,correct
+sonnet,hosted,after,r01,identity,A,A,A,1,1,correct
+sonnet,hosted,before,r02,identity,C,C,C,1,1,correct
+sonnet,hosted,before,r03,identity,C,C,C,1,1,correct
+sonnet,hosted,duration,r04,identity,C,C,C,1,1,correct
+sonnet,hosted,before,r05,identity,B,B,B,1,1,correct
+sonnet,hosted,duration,r06,identity,D,D,D,1,1,correct
+sonnet,hosted,duration,r07,identity,C,C,C,1,1,correct
+sonnet,hosted,duration,r08,identity,A,A,A,1,1,correct
+sonnet,hosted,duration,r09,identity,D,D,D,1,1,correct
+sonnet,hosted,before,r10,identity,B,B,B,1,1,correct
+sonnet,hosted,after,r11,identity,C,C,C,1,1,correct
+sonnet,hosted,after,r12,identity,B,B,B,1,1,correct
+sonnet,hosted,after,r13,identity,A,A,A,1,1,correct
+sonnet,hosted,duration,r14,identity,B,B,B,1,1,correct
+sonnet,hosted,before,r15,identity,A,A,A,1,1,correct
+sonnet,hosted,after,r16,identity,B,B,B,1,1,correct
+sonnet,hosted,before,r17,identity,D,D,D,1,1,correct
+sonnet,hosted,before,r18,identity,D,D,D,1,1,correct
+sonnet,hosted,before,r19,identity,A,A,A,1,1,correct
+sonnet,hosted,after,r20,identity,D,D,D,1,1,correct
+sonnet,hosted,duration,r21,identity,B,B,B,1,1,correct
+sonnet,hosted,after,r22,identity,D,D,D,1,1,correct
+sonnet,hosted,after,r23,identity,C,C,C,1,1,correct
+sonnet,hosted,duration,r24,identity,A,A,A,1,1,correct
+sonnet,hosted,after,r01,timeline,A,A,A,1,1,correct
+sonnet,hosted,before,r02,timeline,C,C,C,1,1,correct
+sonnet,hosted,before,r03,timeline,C,C,C,1,1,correct
+sonnet,hosted,duration,r04,timeline,C,C,C,1,1,correct
+sonnet,hosted,before,r05,timeline,B,B,B,1,1,correct
+sonnet,hosted,duration,r06,timeline,D,D,D,1,1,correct
+sonnet,hosted,duration,r07,timeline,C,C,C,1,1,correct
+sonnet,hosted,duration,r08,timeline,A,A,A,1,1,correct
+sonnet,hosted,duration,r09,timeline,D,D,D,1,1,correct
+sonnet,hosted,before,r10,timeline,B,B,B,1,1,correct
+sonnet,hosted,after,r11,timeline,C,C,C,1,1,correct
+sonnet,hosted,after,r12,timeline,B,B,B,1,1,correct
+sonnet,hosted,after,r13,timeline,A,A,A,1,1,correct
+sonnet,hosted,duration,r14,timeline,B,B,B,1,1,correct
+sonnet,hosted,before,r15,timeline,A,A,A,1,1,correct
+sonnet,hosted,after,r16,timeline,B,B,B,1,1,correct
+sonnet,hosted,before,r17,timeline,D,D,D,1,1,correct
+sonnet,hosted,before,r18,timeline,D,D,D,1,1,correct
+sonnet,hosted,before,r19,timeline,A,A,A,1,1,correct
+sonnet,hosted,after,r20,timeline,D,D,D,1,1,correct
+sonnet,hosted,duration,r21,timeline,B,B,B,1,1,correct
+sonnet,hosted,after,r22,timeline,D,D,D,1,1,correct
+sonnet,hosted,after,r23,timeline,C,C,C,1,1,correct
+sonnet,hosted,duration,r24,timeline,A,A,A,1,1,correct
+sonnet,hosted,after,r01,memory,A,A,A,1,1,correct
+sonnet,hosted,before,r02,memory,C,C,C,1,1,correct
+sonnet,hosted,before,r03,memory,C,C,C,1,1,correct
+sonnet,hosted,duration,r04,memory,C,C,C,1,1,correct
+sonnet,hosted,before,r05,memory,B,B,B,1,1,correct
+sonnet,hosted,duration,r06,memory,D,D,D,1,1,correct
+sonnet,hosted,duration,r07,memory,C,C,C,1,1,correct
+sonnet,hosted,duration,r08,memory,A,A,A,1,1,correct
+sonnet,hosted,duration,r09,memory,D,D,D,1,1,correct
+sonnet,hosted,before,r10,memory,B,B,B,1,1,correct
+sonnet,hosted,after,r11,memory,C,C,C,1,1,correct
+sonnet,hosted,after,r12,memory,B,B,B,1,1,correct
+sonnet,hosted,after,r13,memory,A,A,A,1,1,correct
+sonnet,hosted,duration,r14,memory,B,B,B,1,1,correct
+sonnet,hosted,before,r15,memory,A,A,A,1,1,correct
+sonnet,hosted,after,r16,memory,B,B,B,1,1,correct
+sonnet,hosted,before,r17,memory,D,D,D,1,1,correct
+sonnet,hosted,before,r18,memory,D,D,D,1,1,correct
+sonnet,hosted,before,r19,memory,A,A,A,1,1,correct
+sonnet,hosted,after,r20,memory,D,D,D,1,1,correct
+sonnet,hosted,duration,r21,memory,B,B,B,1,1,correct
+sonnet,hosted,after,r22,memory,D,D,D,1,1,correct
+sonnet,hosted,after,r23,memory,C,C,C,1,1,correct
+sonnet,hosted,duration,r24,memory,A,A,A,1,1,correct
+gemini,hosted,after,r01,blind,B,A,B,0,0,skipped neighbor
+gemini,hosted,before,r02,blind,C,C,C,1,1,correct
+gemini,hosted,before,r03,blind,C,C,C,1,1,correct
+gemini,hosted,duration,r04,blind,C,C,C,1,1,correct
+gemini,hosted,before,r05,blind,D,B,D,0,0,skipped neighbor
+gemini,hosted,duration,r06,blind,,D,,0,0,invalid
+gemini,hosted,duration,r07,blind,C,C,C,1,1,correct
+gemini,hosted,duration,r08,blind,D,A,D,0,0,other duration error
+gemini,hosted,duration,r09,blind,C,D,C,0,0,chose shortest duration
+gemini,hosted,before,r10,blind,C,B,C,0,0,other side
+gemini,hosted,after,r11,blind,C,C,C,1,1,correct
+gemini,hosted,after,r12,blind,B,B,B,1,1,correct
+gemini,hosted,after,r13,blind,A,A,A,1,1,correct
+gemini,hosted,duration,r14,blind,C,B,C,0,0,chose shortest duration
+gemini,hosted,before,r15,blind,D,A,D,0,0,other side
+gemini,hosted,after,r16,blind,C,B,C,0,0,opposite neighbor
+gemini,hosted,before,r17,blind,D,D,D,1,1,correct
+gemini,hosted,before,r18,blind,C,D,C,0,0,skipped neighbor
+gemini,hosted,before,r19,blind,C,A,C,0,0,skipped neighbor
+gemini,hosted,after,r20,blind,B,D,B,0,0,skipped neighbor
+gemini,hosted,duration,r21,blind,C,B,C,0,0,other duration error
+gemini,hosted,after,r22,blind,,D,,0,0,invalid
+gemini,hosted,after,r23,blind,A,C,A,0,0,opposite neighbor
+gemini,hosted,duration,r24,blind,C,A,C,0,0,other duration error
+gemini,hosted,after,r01,direct,D,A,D,0,0,skipped neighbor
+gemini,hosted,before,r02,direct,D,C,D,0,0,opposite neighbor
+gemini,hosted,before,r03,direct,C,C,C,1,1,correct
+gemini,hosted,duration,r04,direct,C,C,C,1,1,correct
+gemini,hosted,before,r05,direct,B,B,B,1,1,correct
+gemini,hosted,duration,r06,direct,B,D,B,0,0,other duration error
+gemini,hosted,duration,r07,direct,D,C,D,0,0,chose last finisher
+gemini,hosted,duration,r08,direct,A,A,A,1,1,correct
+gemini,hosted,duration,r09,direct,D,D,D,1,1,correct
+gemini,hosted,before,r10,direct,C,B,C,0,0,other side
+gemini,hosted,after,r11,direct,A,C,A,0,0,opposite neighbor
+gemini,hosted,after,r12,direct,A,B,A,0,0,opposite neighbor
+gemini,hosted,after,r13,direct,C,A,C,0,0,opposite neighbor
+gemini,hosted,duration,r14,direct,B,B,B,1,1,correct
+gemini,hosted,before,r15,direct,A,A,A,1,1,correct
+gemini,hosted,after,r16,direct,D,B,D,0,0,skipped neighbor
+gemini,hosted,before,r17,direct,B,D,B,0,0,opposite neighbor
+gemini,hosted,before,r18,direct,A,D,A,0,0,opposite neighbor
+gemini,hosted,before,r19,direct,C,A,C,0,0,skipped neighbor
+gemini,hosted,after,r20,direct,B,D,B,0,0,skipped neighbor
+gemini,hosted,duration,r21,direct,B,B,B,1,1,correct
+gemini,hosted,after,r22,direct,D,D,D,1,1,correct
+gemini,hosted,after,r23,direct,C,C,C,1,1,correct
+gemini,hosted,duration,r24,direct,A,A,A,1,1,correct
+gemini,hosted,after,r01,adaptive,D,A,D,0,0,skipped neighbor
+gemini,hosted,before,r02,adaptive,A,C,A,0,0,skipped neighbor
+gemini,hosted,before,r03,adaptive,C,C,C,1,1,correct
+gemini,hosted,duration,r04,adaptive,A,C,A,0,0,other duration error
+gemini,hosted,before,r05,adaptive,B,B,B,1,1,correct
+gemini,hosted,duration,r06,adaptive,D,D,D,1,1,correct
+gemini,hosted,duration,r07,adaptive,D,C,D,0,0,chose last finisher
+gemini,hosted,duration,r08,adaptive,A,A,A,1,1,correct
+gemini,hosted,duration,r09,adaptive,D,D,D,1,1,correct
+gemini,hosted,before,r10,adaptive,C,B,C,0,0,other side
+gemini,hosted,after,r11,adaptive,C,C,C,1,1,correct
+gemini,hosted,after,r12,adaptive,A,B,A,0,0,opposite neighbor
+gemini,hosted,after,r13,adaptive,C,A,C,0,0,opposite neighbor
+gemini,hosted,duration,r14,adaptive,C,B,C,0,0,chose shortest duration
+gemini,hosted,before,r15,adaptive,A,A,A,1,1,correct
+gemini,hosted,after,r16,adaptive,D,B,D,0,0,skipped neighbor
+gemini,hosted,before,r17,adaptive,C,D,C,0,0,skipped neighbor
+gemini,hosted,before,r18,adaptive,D,D,D,1,1,correct
+gemini,hosted,before,r19,adaptive,A,A,A,1,1,correct
+gemini,hosted,after,r20,adaptive,B,D,B,0,0,skipped neighbor
+gemini,hosted,duration,r21,adaptive,B,B,B,1,1,correct
+gemini,hosted,after,r22,adaptive,D,D,D,1,1,correct
+gemini,hosted,after,r23,adaptive,C,C,C,1,1,correct
+gemini,hosted,duration,r24,adaptive,A,A,A,1,1,correct
+gemini,hosted,after,r01,dense,D,A,D,0,0,skipped neighbor
+gemini,hosted,before,r02,dense,C,C,C,1,1,correct
+gemini,hosted,before,r03,dense,C,C,C,1,1,correct
+gemini,hosted,duration,r04,dense,C,C,C,1,1,correct
+gemini,hosted,before,r05,dense,A,B,A,0,0,chose anchor
+gemini,hosted,duration,r06,dense,D,D,D,1,1,correct
+gemini,hosted,duration,r07,dense,B,C,B,0,0,chose shortest duration
+gemini,hosted,duration,r08,dense,A,A,A,1,1,correct
+gemini,hosted,duration,r09,dense,D,D,D,1,1,correct
+gemini,hosted,before,r10,dense,B,B,B,1,1,correct
+gemini,hosted,after,r11,dense,A,C,A,0,0,opposite neighbor
+gemini,hosted,after,r12,dense,B,B,B,1,1,correct
+gemini,hosted,after,r13,dense,A,A,A,1,1,correct
+gemini,hosted,duration,r14,dense,B,B,B,1,1,correct
+gemini,hosted,before,r15,dense,A,A,A,1,1,correct
+gemini,hosted,after,r16,dense,C,B,C,0,0,opposite neighbor
+gemini,hosted,before,r17,dense,B,D,B,0,0,opposite neighbor
+gemini,hosted,before,r18,dense,C,D,C,0,0,skipped neighbor
+gemini,hosted,before,r19,dense,C,A,C,0,0,skipped neighbor
+gemini,hosted,after,r20,dense,A,D,A,0,0,opposite neighbor
+gemini,hosted,duration,r21,dense,B,B,B,1,1,correct
+gemini,hosted,after,r22,dense,B,D,B,0,0,opposite neighbor
+gemini,hosted,after,r23,dense,C,C,C,1,1,correct
+gemini,hosted,duration,r24,dense,A,A,A,1,1,correct
+gemini,hosted,after,r01,event,B,A,B,0,0,skipped neighbor
+gemini,hosted,before,r02,event,C,C,C,1,1,correct
+gemini,hosted,before,r03,event,C,C,C,1,1,correct
+gemini,hosted,duration,r04,event,C,C,C,1,1,correct
+gemini,hosted,before,r05,event,B,B,B,1,1,correct
+gemini,hosted,duration,r06,event,D,D,D,1,1,correct
+gemini,hosted,duration,r07,event,D,C,D,0,0,chose last finisher
+gemini,hosted,duration,r08,event,D,A,D,0,0,other duration error
+gemini,hosted,duration,r09,event,D,D,D,1,1,correct
+gemini,hosted,before,r10,event,B,B,B,1,1,correct
+gemini,hosted,after,r11,event,C,C,C,1,1,correct
+gemini,hosted,after,r12,event,B,B,B,1,1,correct
+gemini,hosted,after,r13,event,C,A,C,0,0,opposite neighbor
+gemini,hosted,duration,r14,event,B,B,B,1,1,correct
+gemini,hosted,before,r15,event,A,A,A,1,1,correct
+gemini,hosted,after,r16,event,D,B,D,0,0,skipped neighbor
+gemini,hosted,before,r17,event,D,D,D,1,1,correct
+gemini,hosted,before,r18,event,D,D,D,1,1,correct
+gemini,hosted,before,r19,event,C,A,C,0,0,skipped neighbor
+gemini,hosted,after,r20,event,B,D,B,0,0,skipped neighbor
+gemini,hosted,duration,r21,event,B,B,B,1,1,correct
+gemini,hosted,after,r22,event,D,D,D,1,1,correct
+gemini,hosted,after,r23,event,D,C,D,0,0,skipped neighbor
+gemini,hosted,duration,r24,event,A,A,A,1,1,correct
+gemini,hosted,after,r01,identity,B,A,B,0,0,skipped neighbor
+gemini,hosted,before,r02,identity,D,C,D,0,0,opposite neighbor
+gemini,hosted,before,r03,identity,C,C,C,1,1,correct
+gemini,hosted,duration,r04,identity,D,C,D,0,0,other duration error
+gemini,hosted,before,r05,identity,B,B,B,1,1,correct
+gemini,hosted,duration,r06,identity,C,D,C,0,0,other duration error
+gemini,hosted,duration,r07,identity,D,C,D,0,0,chose last finisher
+gemini,hosted,duration,r08,identity,D,A,D,0,0,other duration error
+gemini,hosted,duration,r09,identity,D,D,D,1,1,correct
+gemini,hosted,before,r10,identity,D,B,D,0,0,opposite neighbor
+gemini,hosted,after,r11,identity,A,C,A,0,0,opposite neighbor
+gemini,hosted,after,r12,identity,A,B,A,0,0,opposite neighbor
+gemini,hosted,after,r13,identity,A,A,A,1,1,correct
+gemini,hosted,duration,r14,identity,B,B,B,1,1,correct
+gemini,hosted,before,r15,identity,C,A,C,0,0,opposite neighbor
+gemini,hosted,after,r16,identity,D,B,D,0,0,skipped neighbor
+gemini,hosted,before,r17,identity,C,D,C,0,0,skipped neighbor
+gemini,hosted,before,r18,identity,A,D,A,0,0,opposite neighbor
+gemini,hosted,before,r19,identity,A,A,A,1,1,correct
+gemini,hosted,after,r20,identity,A,D,A,0,0,opposite neighbor
+gemini,hosted,duration,r21,identity,B,B,B,1,1,correct
+gemini,hosted,after,r22,identity,D,D,D,1,1,correct
+gemini,hosted,after,r23,identity,C,C,C,1,1,correct
+gemini,hosted,duration,r24,identity,B,A,B,0,0,chose shortest duration
+gemini,hosted,after,r01,timeline,A,A,A,1,1,correct
+gemini,hosted,before,r02,timeline,C,C,C,1,1,correct
+gemini,hosted,before,r03,timeline,C,C,C,1,1,correct
+gemini,hosted,duration,r04,timeline,C,C,C,1,1,correct
+gemini,hosted,before,r05,timeline,B,B,B,1,1,correct
+gemini,hosted,duration,r06,timeline,D,D,D,1,1,correct
+gemini,hosted,duration,r07,timeline,C,C,C,1,1,correct
+gemini,hosted,duration,r08,timeline,A,A,A,1,1,correct
+gemini,hosted,duration,r09,timeline,D,D,D,1,1,correct
+gemini,hosted,before,r10,timeline,B,B,B,1,1,correct
+gemini,hosted,after,r11,timeline,C,C,C,1,1,correct
+gemini,hosted,after,r12,timeline,B,B,B,1,1,correct
+gemini,hosted,after,r13,timeline,A,A,A,1,1,correct
+gemini,hosted,duration,r14,timeline,B,B,B,1,1,correct
+gemini,hosted,before,r15,timeline,A,A,A,1,1,correct
+gemini,hosted,after,r16,timeline,B,B,B,1,1,correct
+gemini,hosted,before,r17,timeline,D,D,D,1,1,correct
+gemini,hosted,before,r18,timeline,D,D,D,1,1,correct
+gemini,hosted,before,r19,timeline,A,A,A,1,1,correct
+gemini,hosted,after,r20,timeline,D,D,D,1,1,correct
+gemini,hosted,duration,r21,timeline,B,B,B,1,1,correct
+gemini,hosted,after,r22,timeline,D,D,D,1,1,correct
+gemini,hosted,after,r23,timeline,C,C,C,1,1,correct
+gemini,hosted,duration,r24,timeline,A,A,A,1,1,correct
+gemini,hosted,after,r01,memory,D,A,D,0,0,skipped neighbor
+gemini,hosted,before,r02,memory,A,C,A,0,0,skipped neighbor
+gemini,hosted,before,r03,memory,C,C,C,1,1,correct
+gemini,hosted,duration,r04,memory,D,C,D,0,0,other duration error
+gemini,hosted,before,r05,memory,B,B,B,1,1,correct
+gemini,hosted,duration,r06,memory,D,D,D,1,1,correct
+gemini,hosted,duration,r07,memory,B,C,B,0,0,chose shortest duration
+gemini,hosted,duration,r08,memory,A,A,A,1,1,correct
+gemini,hosted,duration,r09,memory,D,D,D,1,1,correct
+gemini,hosted,before,r10,memory,C,B,C,0,0,other side
+gemini,hosted,after,r11,memory,A,C,A,0,0,opposite neighbor
+gemini,hosted,after,r12,memory,A,B,A,0,0,opposite neighbor
+gemini,hosted,after,r13,memory,A,A,A,1,1,correct
+gemini,hosted,duration,r14,memory,B,B,B,1,1,correct
+gemini,hosted,before,r15,memory,A,A,A,1,1,correct
+gemini,hosted,after,r16,memory,D,B,D,0,0,skipped neighbor
+gemini,hosted,before,r17,memory,C,D,C,0,0,skipped neighbor
+gemini,hosted,before,r18,memory,C,D,C,0,0,skipped neighbor
+gemini,hosted,before,r19,memory,C,A,C,0,0,skipped neighbor
+gemini,hosted,after,r20,memory,B,D,B,0,0,skipped neighbor
+gemini,hosted,duration,r21,memory,A,B,A,0,0,other duration error
+gemini,hosted,after,r22,memory,D,D,D,1,1,correct
+gemini,hosted,after,r23,memory,C,C,C,1,1,correct
+gemini,hosted,duration,r24,memory,A,A,A,1,1,correct
+neon,hosted,after,r01,blind,B,A,B,0,0,skipped neighbor
+neon,hosted,before,r02,blind,A,C,A,0,0,skipped neighbor
+neon,hosted,before,r03,blind,B,C,B,0,0,skipped neighbor
+neon,hosted,duration,r04,blind,B,C,B,0,0,chose shortest duration
+neon,hosted,before,r05,blind,B,B,B,1,1,correct
+neon,hosted,duration,r06,blind,C,D,C,0,0,other duration error
+neon,hosted,duration,r07,blind,B,C,B,0,0,chose shortest duration
+neon,hosted,duration,r08,blind,B,A,B,0,0,chose shortest duration
+neon,hosted,duration,r09,blind,C,D,C,0,0,chose shortest duration
+neon,hosted,before,r10,blind,C,B,C,0,0,other side
+neon,hosted,after,r11,blind,B,C,B,0,0,skipped neighbor
+neon,hosted,after,r12,blind,A,B,A,0,0,opposite neighbor
+neon,hosted,after,r13,blind,A,A,A,1,1,correct
+neon,hosted,duration,r14,blind,B,B,B,1,1,correct
+neon,hosted,before,r15,blind,D,A,D,0,0,other side
+neon,hosted,after,r16,blind,B,B,B,1,1,correct
+neon,hosted,before,r17,blind,B,D,B,0,0,opposite neighbor
+neon,hosted,before,r18,blind,C,D,C,0,0,skipped neighbor
+neon,hosted,before,r19,blind,C,A,C,0,0,skipped neighbor
+neon,hosted,after,r20,blind,B,D,B,0,0,skipped neighbor
+neon,hosted,duration,r21,blind,A,B,A,0,0,other duration error
+neon,hosted,after,r22,blind,B,D,B,0,0,opposite neighbor
+neon,hosted,after,r23,blind,A,C,A,0,0,opposite neighbor
+neon,hosted,duration,r24,blind,B,A,B,0,0,chose shortest duration
+neon,hosted,after,r01,direct,A,A,A,1,1,correct
+neon,hosted,before,r02,direct,C,C,C,1,1,correct
+neon,hosted,before,r03,direct,C,C,C,1,1,correct
+neon,hosted,duration,r04,direct,C,C,C,1,1,correct
+neon,hosted,before,r05,direct,B,B,B,1,1,correct
+neon,hosted,duration,r06,direct,D,D,D,1,1,correct
+neon,hosted,duration,r07,direct,C,C,C,1,1,correct
+neon,hosted,duration,r08,direct,A,A,A,1,1,correct
+neon,hosted,duration,r09,direct,D,D,D,1,1,correct
+neon,hosted,before,r10,direct,B,B,B,1,1,correct
+neon,hosted,after,r11,direct,C,C,C,1,1,correct
+neon,hosted,after,r12,direct,B,B,B,1,1,correct
+neon,hosted,after,r13,direct,A,A,A,1,1,correct
+neon,hosted,duration,r14,direct,B,B,B,1,1,correct
+neon,hosted,before,r15,direct,A,A,A,1,1,correct
+neon,hosted,after,r16,direct,B,B,B,1,1,correct
+neon,hosted,before,r17,direct,D,D,D,1,1,correct
+neon,hosted,before,r18,direct,D,D,D,1,1,correct
+neon,hosted,before,r19,direct,A,A,A,1,1,correct
+neon,hosted,after,r20,direct,D,D,D,1,1,correct
+neon,hosted,duration,r21,direct,B,B,B,1,1,correct
+neon,hosted,after,r22,direct,D,D,D,1,1,correct
+neon,hosted,after,r23,direct,C,C,C,1,1,correct
+neon,hosted,duration,r24,direct,A,A,A,1,1,correct
+neon,hosted,after,r01,adaptive,A,A,A,1,1,correct
+neon,hosted,before,r02,adaptive,C,C,C,1,1,correct
+neon,hosted,before,r03,adaptive,C,C,C,1,1,correct
+neon,hosted,duration,r04,adaptive,C,C,C,1,1,correct
+neon,hosted,before,r05,adaptive,B,B,B,1,1,correct
+neon,hosted,duration,r06,adaptive,D,D,D,1,1,correct
+neon,hosted,duration,r07,adaptive,C,C,C,1,1,correct
+neon,hosted,duration,r08,adaptive,A,A,A,1,1,correct
+neon,hosted,duration,r09,adaptive,D,D,D,1,1,correct
+neon,hosted,before,r10,adaptive,B,B,B,1,1,correct
+neon,hosted,after,r11,adaptive,C,C,C,1,1,correct
+neon,hosted,after,r12,adaptive,B,B,B,1,1,correct
+neon,hosted,after,r13,adaptive,A,A,A,1,1,correct
+neon,hosted,duration,r14,adaptive,B,B,B,1,1,correct
+neon,hosted,before,r15,adaptive,A,A,A,1,1,correct
+neon,hosted,after,r16,adaptive,B,B,B,1,1,correct
+neon,hosted,before,r17,adaptive,D,D,D,1,1,correct
+neon,hosted,before,r18,adaptive,D,D,D,1,1,correct
+neon,hosted,before,r19,adaptive,A,A,A,1,1,correct
+neon,hosted,after,r20,adaptive,D,D,D,1,1,correct
+neon,hosted,duration,r21,adaptive,B,B,B,1,1,correct
+neon,hosted,after,r22,adaptive,D,D,D,1,1,correct
+neon,hosted,after,r23,adaptive,C,C,C,1,1,correct
+neon,hosted,duration,r24,adaptive,A,A,A,1,1,correct
+neon,hosted,after,r01,dense,A,A,A,1,1,correct
+neon,hosted,before,r02,dense,C,C,C,1,1,correct
+neon,hosted,before,r03,dense,C,C,C,1,1,correct
+neon,hosted,duration,r04,dense,C,C,C,1,1,correct
+neon,hosted,before,r05,dense,B,B,B,1,1,correct
+neon,hosted,duration,r06,dense,D,D,D,1,1,correct
+neon,hosted,duration,r07,dense,C,C,C,1,1,correct
+neon,hosted,duration,r08,dense,A,A,A,1,1,correct
+neon,hosted,duration,r09,dense,D,D,D,1,1,correct
+neon,hosted,before,r10,dense,B,B,B,1,1,correct
+neon,hosted,after,r11,dense,C,C,C,1,1,correct
+neon,hosted,after,r12,dense,B,B,B,1,1,correct
+neon,hosted,after,r13,dense,A,A,A,1,1,correct
+neon,hosted,duration,r14,dense,B,B,B,1,1,correct
+neon,hosted,before,r15,dense,A,A,A,1,1,correct
+neon,hosted,after,r16,dense,B,B,B,1,1,correct
+neon,hosted,before,r17,dense,D,D,D,1,1,correct
+neon,hosted,before,r18,dense,D,D,D,1,1,correct
+neon,hosted,before,r19,dense,A,A,A,1,1,correct
+neon,hosted,after,r20,dense,D,D,D,1,1,correct
+neon,hosted,duration,r21,dense,B,B,B,1,1,correct
+neon,hosted,after,r22,dense,D,D,D,1,1,correct
+neon,hosted,after,r23,dense,C,C,C,1,1,correct
+neon,hosted,duration,r24,dense,A,A,A,1,1,correct
+neon,hosted,after,r01,event,A,A,A,1,1,correct
+neon,hosted,before,r02,event,C,C,C,1,1,correct
+neon,hosted,before,r03,event,C,C,C,1,1,correct
+neon,hosted,duration,r04,event,C,C,C,1,1,correct
+neon,hosted,before,r05,event,B,B,B,1,1,correct
+neon,hosted,duration,r06,event,D,D,D,1,1,correct
+neon,hosted,duration,r07,event,C,C,C,1,1,correct
+neon,hosted,duration,r08,event,A,A,A,1,1,correct
+neon,hosted,duration,r09,event,D,D,D,1,1,correct
+neon,hosted,before,r10,event,B,B,B,1,1,correct
+neon,hosted,after,r11,event,C,C,C,1,1,correct
+neon,hosted,after,r12,event,B,B,B,1,1,correct
+neon,hosted,after,r13,event,A,A,A,1,1,correct
+neon,hosted,duration,r14,event,B,B,B,1,1,correct
+neon,hosted,before,r15,event,A,A,A,1,1,correct
+neon,hosted,after,r16,event,B,B,B,1,1,correct
+neon,hosted,before,r17,event,D,D,D,1,1,correct
+neon,hosted,before,r18,event,D,D,D,1,1,correct
+neon,hosted,before,r19,event,A,A,A,1,1,correct
+neon,hosted,after,r20,event,D,D,D,1,1,correct
+neon,hosted,duration,r21,event,B,B,B,1,1,correct
+neon,hosted,after,r22,event,D,D,D,1,1,correct
+neon,hosted,after,r23,event,C,C,C,1,1,correct
+neon,hosted,duration,r24,event,A,A,A,1,1,correct
+neon,hosted,after,r01,identity,A,A,A,1,1,correct
+neon,hosted,before,r02,identity,C,C,C,1,1,correct
+neon,hosted,before,r03,identity,C,C,C,1,1,correct
+neon,hosted,duration,r04,identity,C,C,C,1,1,correct
+neon,hosted,before,r05,identity,B,B,B,1,1,correct
+neon,hosted,duration,r06,identity,D,D,D,1,1,correct
+neon,hosted,duration,r07,identity,C,C,C,1,1,correct
+neon,hosted,duration,r08,identity,A,A,A,1,1,correct
+neon,hosted,duration,r09,identity,D,D,D,1,1,correct
+neon,hosted,before,r10,identity,B,B,B,1,1,correct
+neon,hosted,after,r11,identity,C,C,C,1,1,correct
+neon,hosted,after,r12,identity,B,B,B,1,1,correct
+neon,hosted,after,r13,identity,A,A,A,1,1,correct
+neon,hosted,duration,r14,identity,B,B,B,1,1,correct
+neon,hosted,before,r15,identity,A,A,A,1,1,correct
+neon,hosted,after,r16,identity,B,B,B,1,1,correct
+neon,hosted,before,r17,identity,D,D,D,1,1,correct
+neon,hosted,before,r18,identity,D,D,D,1,1,correct
+neon,hosted,before,r19,identity,A,A,A,1,1,correct
+neon,hosted,after,r20,identity,D,D,D,1,1,correct
+neon,hosted,duration,r21,identity,B,B,B,1,1,correct
+neon,hosted,after,r22,identity,D,D,D,1,1,correct
+neon,hosted,after,r23,identity,C,C,C,1,1,correct
+neon,hosted,duration,r24,identity,A,A,A,1,1,correct
+neon,hosted,after,r01,timeline,A,A,A,1,1,correct
+neon,hosted,before,r02,timeline,C,C,C,1,1,correct
+neon,hosted,before,r03,timeline,C,C,C,1,1,correct
+neon,hosted,duration,r04,timeline,C,C,C,1,1,correct
+neon,hosted,before,r05,timeline,B,B,B,1,1,correct
+neon,hosted,duration,r06,timeline,D,D,D,1,1,correct
+neon,hosted,duration,r07,timeline,C,C,C,1,1,correct
+neon,hosted,duration,r08,timeline,A,A,A,1,1,correct
+neon,hosted,duration,r09,timeline,D,D,D,1,1,correct
+neon,hosted,before,r10,timeline,B,B,B,1,1,correct
+neon,hosted,after,r11,timeline,C,C,C,1,1,correct
+neon,hosted,after,r12,timeline,B,B,B,1,1,correct
+neon,hosted,after,r13,timeline,A,A,A,1,1,correct
+neon,hosted,duration,r14,timeline,B,B,B,1,1,correct
+neon,hosted,before,r15,timeline,A,A,A,1,1,correct
+neon,hosted,after,r16,timeline,B,B,B,1,1,correct
+neon,hosted,before,r17,timeline,D,D,D,1,1,correct
+neon,hosted,before,r18,timeline,D,D,D,1,1,correct
+neon,hosted,before,r19,timeline,A,A,A,1,1,correct
+neon,hosted,after,r20,timeline,D,D,D,1,1,correct
+neon,hosted,duration,r21,timeline,B,B,B,1,1,correct
+neon,hosted,after,r22,timeline,D,D,D,1,1,correct
+neon,hosted,after,r23,timeline,C,C,C,1,1,correct
+neon,hosted,duration,r24,timeline,A,A,A,1,1,correct
+neon,hosted,after,r01,memory,A,A,A,1,1,correct
+neon,hosted,before,r02,memory,C,C,C,1,1,correct
+neon,hosted,before,r03,memory,C,C,C,1,1,correct
+neon,hosted,duration,r04,memory,C,C,C,1,1,correct
+neon,hosted,before,r05,memory,B,B,B,1,1,correct
+neon,hosted,duration,r06,memory,D,D,D,1,1,correct
+neon,hosted,duration,r07,memory,C,C,C,1,1,correct
+neon,hosted,duration,r08,memory,A,A,A,1,1,correct
+neon,hosted,duration,r09,memory,D,D,D,1,1,correct
+neon,hosted,before,r10,memory,B,B,B,1,1,correct
+neon,hosted,after,r11,memory,C,C,C,1,1,correct
+neon,hosted,after,r12,memory,B,B,B,1,1,correct
+neon,hosted,after,r13,memory,A,A,A,1,1,correct
+neon,hosted,duration,r14,memory,B,B,B,1,1,correct
+neon,hosted,before,r15,memory,A,A,A,1,1,correct
+neon,hosted,after,r16,memory,B,B,B,1,1,correct
+neon,hosted,before,r17,memory,D,D,D,1,1,correct
+neon,hosted,before,r18,memory,D,D,D,1,1,correct
+neon,hosted,before,r19,memory,A,A,A,1,1,correct
+neon,hosted,after,r20,memory,D,D,D,1,1,correct
+neon,hosted,duration,r21,memory,B,B,B,1,1,correct
+neon,hosted,after,r22,memory,D,D,D,1,1,correct
+neon,hosted,after,r23,memory,C,C,C,1,1,correct
+neon,hosted,duration,r24,memory,A,A,A,1,1,correct
+qwen25,open,after,r01,blind,B,A,B,0,0,skipped neighbor
+qwen25,open,before,r02,blind,D,C,D,0,0,opposite neighbor
+qwen25,open,before,r03,blind,B,C,B,0,0,skipped neighbor
+qwen25,open,duration,r04,blind,B,C,B,0,0,chose shortest duration
+qwen25,open,before,r05,blind,B,B,B,1,1,correct
+qwen25,open,duration,r06,blind,D,D,D,1,1,correct
+qwen25,open,duration,r07,blind,B,C,B,0,0,chose shortest duration
+qwen25,open,duration,r08,blind,B,A,B,0,0,chose shortest duration
+qwen25,open,duration,r09,blind,B,D,B,0,0,other duration error
+qwen25,open,before,r10,blind,B,B,B,1,1,correct
+qwen25,open,after,r11,blind,B,C,B,0,0,skipped neighbor
+qwen25,open,after,r12,blind,B,B,B,1,1,correct
+qwen25,open,after,r13,blind,D,A,D,0,0,skipped neighbor
+qwen25,open,duration,r14,blind,B,B,B,1,1,correct
+qwen25,open,before,r15,blind,D,A,D,0,0,other side
+qwen25,open,after,r16,blind,B,B,B,1,1,correct
+qwen25,open,before,r17,blind,B,D,B,0,0,opposite neighbor
+qwen25,open,before,r18,blind,D,D,D,1,1,correct
+qwen25,open,before,r19,blind,D,A,D,0,0,skipped neighbor
+qwen25,open,after,r20,blind,B,D,B,0,0,skipped neighbor
+qwen25,open,duration,r21,blind,D,B,D,0,0,chose shortest duration
+qwen25,open,after,r22,blind,B,D,B,0,0,opposite neighbor
+qwen25,open,after,r23,blind,D,C,D,0,0,skipped neighbor
+qwen25,open,duration,r24,blind,B,A,B,0,0,chose shortest duration
+qwen25,open,after,r01,direct,B,A,B,0,0,skipped neighbor
+qwen25,open,before,r02,direct,A,C,A,0,0,skipped neighbor
+qwen25,open,before,r03,direct,B,C,B,0,0,skipped neighbor
+qwen25,open,duration,r04,direct,D,C,D,0,0,other duration error
+qwen25,open,before,r05,direct,D,B,D,0,0,skipped neighbor
+qwen25,open,duration,r06,direct,B,D,B,0,0,other duration error
+qwen25,open,duration,r07,direct,B,C,B,0,0,chose shortest duration
+qwen25,open,duration,r08,direct,B,A,B,0,0,chose shortest duration
+qwen25,open,duration,r09,direct,D,D,D,1,1,correct
+qwen25,open,before,r10,direct,B,B,B,1,1,correct
+qwen25,open,after,r11,direct,B,C,B,0,0,skipped neighbor
+qwen25,open,after,r12,direct,B,B,B,1,1,correct
+qwen25,open,after,r13,direct,C,A,C,0,0,opposite neighbor
+qwen25,open,duration,r14,direct,B,B,B,1,1,correct
+qwen25,open,before,r15,direct,A,A,A,1,1,correct
+qwen25,open,after,r16,direct,B,B,B,1,1,correct
+qwen25,open,before,r17,direct,B,D,B,0,0,opposite neighbor
+qwen25,open,before,r18,direct,D,D,D,1,1,correct
+qwen25,open,before,r19,direct,D,A,D,0,0,skipped neighbor
+qwen25,open,after,r20,direct,B,D,B,0,0,skipped neighbor
+qwen25,open,duration,r21,direct,B,B,B,1,1,correct
+qwen25,open,after,r22,direct,B,D,B,0,0,opposite neighbor
+qwen25,open,after,r23,direct,C,C,C,1,1,correct
+qwen25,open,duration,r24,direct,B,A,B,0,0,chose shortest duration
+qwen25,open,after,r01,adaptive,B,A,B,0,0,skipped neighbor
+qwen25,open,before,r02,adaptive,A,C,A,0,0,skipped neighbor
+qwen25,open,before,r03,adaptive,B,C,B,0,0,skipped neighbor
+qwen25,open,duration,r04,adaptive,D,C,D,0,0,other duration error
+qwen25,open,before,r05,adaptive,D,B,D,0,0,skipped neighbor
+qwen25,open,duration,r06,adaptive,B,D,B,0,0,other duration error
+qwen25,open,duration,r07,adaptive,B,C,B,0,0,chose shortest duration
+qwen25,open,duration,r08,adaptive,B,A,B,0,0,chose shortest duration
+qwen25,open,duration,r09,adaptive,D,D,D,1,1,correct
+qwen25,open,before,r10,adaptive,B,B,B,1,1,correct
+qwen25,open,after,r11,adaptive,B,C,B,0,0,skipped neighbor
+qwen25,open,after,r12,adaptive,B,B,B,1,1,correct
+qwen25,open,after,r13,adaptive,C,A,C,0,0,opposite neighbor
+qwen25,open,duration,r14,adaptive,D,B,D,0,0,other duration error
+qwen25,open,before,r15,adaptive,A,A,A,1,1,correct
+qwen25,open,after,r16,adaptive,B,B,B,1,1,correct
+qwen25,open,before,r17,adaptive,B,D,B,0,0,opposite neighbor
+qwen25,open,before,r18,adaptive,C,D,C,0,0,skipped neighbor
+qwen25,open,before,r19,adaptive,D,A,D,0,0,skipped neighbor
+qwen25,open,after,r20,adaptive,B,D,B,0,0,skipped neighbor
+qwen25,open,duration,r21,adaptive,B,B,B,1,1,correct
+qwen25,open,after,r22,adaptive,B,D,B,0,0,opposite neighbor
+qwen25,open,after,r23,adaptive,C,C,C,1,1,correct
+qwen25,open,duration,r24,adaptive,D,A,D,0,0,other duration error
+qwen25,open,after,r01,dense,B,A,B,0,0,skipped neighbor
+qwen25,open,before,r02,dense,D,C,D,0,0,opposite neighbor
+qwen25,open,before,r03,dense,B,C,B,0,0,skipped neighbor
+qwen25,open,duration,r04,dense,D,C,D,0,0,other duration error
+qwen25,open,before,r05,dense,C,B,C,0,0,skipped neighbor
+qwen25,open,duration,r06,dense,A,D,A,0,0,chose shortest duration
+qwen25,open,duration,r07,dense,B,C,B,0,0,chose shortest duration
+qwen25,open,duration,r08,dense,B,A,B,0,0,chose shortest duration
+qwen25,open,duration,r09,dense,D,D,D,1,1,correct
+qwen25,open,before,r10,dense,B,B,B,1,1,correct
+qwen25,open,after,r11,dense,B,C,B,0,0,skipped neighbor
+qwen25,open,after,r12,dense,B,B,B,1,1,correct
+qwen25,open,after,r13,dense,C,A,C,0,0,opposite neighbor
+qwen25,open,duration,r14,dense,B,B,B,1,1,correct
+qwen25,open,before,r15,dense,D,A,D,0,0,other side
+qwen25,open,after,r16,dense,B,B,B,1,1,correct
+qwen25,open,before,r17,dense,C,D,C,0,0,skipped neighbor
+qwen25,open,before,r18,dense,C,D,C,0,0,skipped neighbor
+qwen25,open,before,r19,dense,C,A,C,0,0,skipped neighbor
+qwen25,open,after,r20,dense,B,D,B,0,0,skipped neighbor
+qwen25,open,duration,r21,dense,B,B,B,1,1,correct
+qwen25,open,after,r22,dense,B,D,B,0,0,opposite neighbor
+qwen25,open,after,r23,dense,C,C,C,1,1,correct
+qwen25,open,duration,r24,dense,B,A,B,0,0,chose shortest duration
+qwen25,open,after,r01,event,B,A,B,0,0,skipped neighbor
+qwen25,open,before,r02,event,D,C,D,0,0,opposite neighbor
+qwen25,open,before,r03,event,B,C,B,0,0,skipped neighbor
+qwen25,open,duration,r04,event,D,C,D,0,0,other duration error
+qwen25,open,before,r05,event,C,B,C,0,0,skipped neighbor
+qwen25,open,duration,r06,event,B,D,B,0,0,other duration error
+qwen25,open,duration,r07,event,B,C,B,0,0,chose shortest duration
+qwen25,open,duration,r08,event,B,A,B,0,0,chose shortest duration
+qwen25,open,duration,r09,event,D,D,D,1,1,correct
+qwen25,open,before,r10,event,B,B,B,1,1,correct
+qwen25,open,after,r11,event,B,C,B,0,0,skipped neighbor
+qwen25,open,after,r12,event,B,B,B,1,1,correct
+qwen25,open,after,r13,event,C,A,C,0,0,opposite neighbor
+qwen25,open,duration,r14,event,B,B,B,1,1,correct
+qwen25,open,before,r15,event,A,A,A,1,1,correct
+qwen25,open,after,r16,event,B,B,B,1,1,correct
+qwen25,open,before,r17,event,B,D,B,0,0,opposite neighbor
+qwen25,open,before,r18,event,C,D,C,0,0,skipped neighbor
+qwen25,open,before,r19,event,C,A,C,0,0,skipped neighbor
+qwen25,open,after,r20,event,D,D,D,1,1,correct
+qwen25,open,duration,r21,event,B,B,B,1,1,correct
+qwen25,open,after,r22,event,B,D,B,0,0,opposite neighbor
+qwen25,open,after,r23,event,C,C,C,1,1,correct
+qwen25,open,duration,r24,event,B,A,B,0,0,chose shortest duration
+qwen25,open,after,r01,identity,D,A,D,0,0,skipped neighbor
+qwen25,open,before,r02,identity,D,C,D,0,0,opposite neighbor
+qwen25,open,before,r03,identity,B,C,B,0,0,skipped neighbor
+qwen25,open,duration,r04,identity,D,C,D,0,0,other duration error
+qwen25,open,before,r05,identity,B,B,B,1,1,correct
+qwen25,open,duration,r06,identity,B,D,B,0,0,other duration error
+qwen25,open,duration,r07,identity,D,C,D,0,0,chose last finisher
+qwen25,open,duration,r08,identity,B,A,B,0,0,chose shortest duration
+qwen25,open,duration,r09,identity,B,D,B,0,0,other duration error
+qwen25,open,before,r10,identity,C,B,C,0,0,other side
+qwen25,open,after,r11,identity,B,C,B,0,0,skipped neighbor
+qwen25,open,after,r12,identity,B,B,B,1,1,correct
+qwen25,open,after,r13,identity,C,A,C,0,0,opposite neighbor
+qwen25,open,duration,r14,identity,B,B,B,1,1,correct
+qwen25,open,before,r15,identity,C,A,C,0,0,opposite neighbor
+qwen25,open,after,r16,identity,B,B,B,1,1,correct
+qwen25,open,before,r17,identity,B,D,B,0,0,opposite neighbor
+qwen25,open,before,r18,identity,A,D,A,0,0,opposite neighbor
+qwen25,open,before,r19,identity,A,A,A,1,1,correct
+qwen25,open,after,r20,identity,D,D,D,1,1,correct
+qwen25,open,duration,r21,identity,B,B,B,1,1,correct
+qwen25,open,after,r22,identity,B,D,B,0,0,opposite neighbor
+qwen25,open,after,r23,identity,C,C,C,1,1,correct
+qwen25,open,duration,r24,identity,D,A,D,0,0,other duration error
+qwen25,open,after,r01,timeline,D,A,D,0,0,skipped neighbor
+qwen25,open,before,r02,timeline,A,C,A,0,0,skipped neighbor
+qwen25,open,before,r03,timeline,C,C,C,1,1,correct
+qwen25,open,duration,r04,timeline,D,C,D,0,0,other duration error
+qwen25,open,before,r05,timeline,D,B,D,0,0,skipped neighbor
+qwen25,open,duration,r06,timeline,D,D,D,1,1,correct
+qwen25,open,duration,r07,timeline,D,C,D,0,0,chose last finisher
+qwen25,open,duration,r08,timeline,D,A,D,0,0,other duration error
+qwen25,open,duration,r09,timeline,C,D,C,0,0,chose shortest duration
+qwen25,open,before,r10,timeline,D,B,D,0,0,opposite neighbor
+qwen25,open,after,r11,timeline,C,C,C,1,1,correct
+qwen25,open,after,r12,timeline,B,B,B,1,1,correct
+qwen25,open,after,r13,timeline,D,A,D,0,0,skipped neighbor
+qwen25,open,duration,r14,timeline,B,B,B,1,1,correct
+qwen25,open,before,r15,timeline,A,A,A,1,1,correct
+qwen25,open,after,r16,timeline,D,B,D,0,0,skipped neighbor
+qwen25,open,before,r17,timeline,D,D,D,1,1,correct
+qwen25,open,before,r18,timeline,D,D,D,1,1,correct
+qwen25,open,before,r19,timeline,D,A,D,0,0,skipped neighbor
+qwen25,open,after,r20,timeline,D,D,D,1,1,correct
+qwen25,open,duration,r21,timeline,D,B,D,0,0,chose shortest duration
+qwen25,open,after,r22,timeline,D,D,D,1,1,correct
+qwen25,open,after,r23,timeline,D,C,D,0,0,skipped neighbor
+qwen25,open,duration,r24,timeline,D,A,D,0,0,other duration error
+qwen25,open,after,r01,memory,B,A,B,0,0,skipped neighbor
+qwen25,open,before,r02,memory,A,C,A,0,0,skipped neighbor
+qwen25,open,before,r03,memory,B,C,B,0,0,skipped neighbor
+qwen25,open,duration,r04,memory,D,C,D,0,0,other duration error
+qwen25,open,before,r05,memory,B,B,B,1,1,correct
+qwen25,open,duration,r06,memory,D,D,D,1,1,correct
+qwen25,open,duration,r07,memory,D,C,D,0,0,chose last finisher
+qwen25,open,duration,r08,memory,D,A,D,0,0,other duration error
+qwen25,open,duration,r09,memory,D,D,D,1,1,correct
+qwen25,open,before,r10,memory,C,B,C,0,0,other side
+qwen25,open,after,r11,memory,B,C,B,0,0,skipped neighbor
+qwen25,open,after,r12,memory,B,B,B,1,1,correct
+qwen25,open,after,r13,memory,C,A,C,0,0,opposite neighbor
+qwen25,open,duration,r14,memory,D,B,D,0,0,other duration error
+qwen25,open,before,r15,memory,A,A,A,1,1,correct
+qwen25,open,after,r16,memory,B,B,B,1,1,correct
+qwen25,open,before,r17,memory,B,D,B,0,0,opposite neighbor
+qwen25,open,before,r18,memory,D,D,D,1,1,correct
+qwen25,open,before,r19,memory,D,A,D,0,0,skipped neighbor
+qwen25,open,after,r20,memory,B,D,B,0,0,skipped neighbor
+qwen25,open,duration,r21,memory,D,B,D,0,0,chose shortest duration
+qwen25,open,after,r22,memory,B,D,B,0,0,opposite neighbor
+qwen25,open,after,r23,memory,A,C,A,0,0,opposite neighbor
+qwen25,open,duration,r24,memory,D,A,D,0,0,other duration error
+qwen3,open,after,r01,blind,C,A,C,0,0,chose anchor
+qwen3,open,before,r02,blind,B,C,B,0,0,chose anchor
+qwen3,open,before,r03,blind,D,C,D,0,0,opposite neighbor
+qwen3,open,duration,r04,blind,A,C,A,0,0,other duration error
+qwen3,open,before,r05,blind,C,B,C,0,0,skipped neighbor
+qwen3,open,duration,r06,blind,C,D,C,0,0,other duration error
+qwen3,open,duration,r07,blind,B,C,B,0,0,chose shortest duration
+qwen3,open,duration,r08,blind,B,A,B,0,0,chose shortest duration
+qwen3,open,duration,r09,blind,A,D,A,0,0,other duration error
+qwen3,open,before,r10,blind,D,B,D,0,0,opposite neighbor
+qwen3,open,after,r11,blind,D,C,D,0,0,chose anchor
+qwen3,open,after,r12,blind,D,B,D,0,0,chose anchor
+qwen3,open,after,r13,blind,B,A,B,0,0,chose anchor
+qwen3,open,duration,r14,blind,B,B,B,1,1,correct
+qwen3,open,before,r15,blind,B,A,B,0,0,chose anchor
+qwen3,open,after,r16,blind,A,B,A,0,0,chose anchor
+qwen3,open,before,r17,blind,C,D,C,0,0,skipped neighbor
+qwen3,open,before,r18,blind,A,D,A,0,0,opposite neighbor
+qwen3,open,before,r19,blind,A,A,A,1,1,correct
+qwen3,open,after,r20,blind,C,D,C,0,0,chose anchor
+qwen3,open,duration,r21,blind,C,B,C,0,0,other duration error
+qwen3,open,after,r22,blind,A,D,A,0,0,chose anchor
+qwen3,open,after,r23,blind,B,C,B,0,0,chose anchor
+qwen3,open,duration,r24,blind,B,A,B,0,0,chose shortest duration
+qwen3,open,after,r01,direct,A,A,A,1,1,correct
+qwen3,open,before,r02,direct,A,C,A,0,0,skipped neighbor
+qwen3,open,before,r03,direct,B,C,B,0,0,skipped neighbor
+qwen3,open,duration,r04,direct,D,C,D,0,0,other duration error
+qwen3,open,before,r05,direct,A,B,A,0,0,chose anchor
+qwen3,open,duration,r06,direct,A,D,A,0,0,chose shortest duration
+qwen3,open,duration,r07,direct,D,C,D,0,0,chose last finisher
+qwen3,open,duration,r08,direct,D,A,D,0,0,other duration error
+qwen3,open,duration,r09,direct,D,D,D,1,1,correct
+qwen3,open,before,r10,direct,B,B,B,1,1,correct
+qwen3,open,after,r11,direct,D,C,D,0,0,chose anchor
+qwen3,open,after,r12,direct,D,B,D,0,0,chose anchor
+qwen3,open,after,r13,direct,A,A,A,1,1,correct
+qwen3,open,duration,r14,direct,D,B,D,0,0,other duration error
+qwen3,open,before,r15,direct,A,A,A,1,1,correct
+qwen3,open,after,r16,direct,A,B,A,0,0,chose anchor
+qwen3,open,before,r17,direct,D,D,D,1,1,correct
+qwen3,open,before,r18,direct,D,D,D,1,1,correct
+qwen3,open,before,r19,direct,D,A,D,0,0,skipped neighbor
+qwen3,open,after,r20,direct,A,D,A,0,0,opposite neighbor
+qwen3,open,duration,r21,direct,A,B,A,0,0,other duration error
+qwen3,open,after,r22,direct,A,D,A,0,0,chose anchor
+qwen3,open,after,r23,direct,A,C,A,0,0,opposite neighbor
+qwen3,open,duration,r24,direct,D,A,D,0,0,other duration error
+qwen3,open,after,r01,adaptive,A,A,A,1,1,correct
+qwen3,open,before,r02,adaptive,A,C,A,0,0,skipped neighbor
+qwen3,open,before,r03,adaptive,B,C,B,0,0,skipped neighbor
+qwen3,open,duration,r04,adaptive,D,C,D,0,0,other duration error
+qwen3,open,before,r05,adaptive,D,B,D,0,0,skipped neighbor
+qwen3,open,duration,r06,adaptive,A,D,A,0,0,chose shortest duration
+qwen3,open,duration,r07,adaptive,D,C,D,0,0,chose last finisher
+qwen3,open,duration,r08,adaptive,D,A,D,0,0,other duration error
+qwen3,open,duration,r09,adaptive,D,D,D,1,1,correct
+qwen3,open,before,r10,adaptive,B,B,B,1,1,correct
+qwen3,open,after,r11,adaptive,D,C,D,0,0,chose anchor
+qwen3,open,after,r12,adaptive,D,B,D,0,0,chose anchor
+qwen3,open,after,r13,adaptive,A,A,A,1,1,correct
+qwen3,open,duration,r14,adaptive,D,B,D,0,0,other duration error
+qwen3,open,before,r15,adaptive,A,A,A,1,1,correct
+qwen3,open,after,r16,adaptive,A,B,A,0,0,chose anchor
+qwen3,open,before,r17,adaptive,D,D,D,1,1,correct
+qwen3,open,before,r18,adaptive,D,D,D,1,1,correct
+qwen3,open,before,r19,adaptive,D,A,D,0,0,skipped neighbor
+qwen3,open,after,r20,adaptive,A,D,A,0,0,opposite neighbor
+qwen3,open,duration,r21,adaptive,D,B,D,0,0,chose shortest duration
+qwen3,open,after,r22,adaptive,A,D,A,0,0,chose anchor
+qwen3,open,after,r23,adaptive,A,C,A,0,0,opposite neighbor
+qwen3,open,duration,r24,adaptive,D,A,D,0,0,other duration error
+qwen3,open,after,r01,dense,A,A,A,1,1,correct
+qwen3,open,before,r02,dense,A,C,A,0,0,skipped neighbor
+qwen3,open,before,r03,dense,B,C,B,0,0,skipped neighbor
+qwen3,open,duration,r04,dense,D,C,D,0,0,other duration error
+qwen3,open,before,r05,dense,A,B,A,0,0,chose anchor
+qwen3,open,duration,r06,dense,A,D,A,0,0,chose shortest duration
+qwen3,open,duration,r07,dense,D,C,D,0,0,chose last finisher
+qwen3,open,duration,r08,dense,D,A,D,0,0,other duration error
+qwen3,open,duration,r09,dense,D,D,D,1,1,correct
+qwen3,open,before,r10,dense,B,B,B,1,1,correct
+qwen3,open,after,r11,dense,D,C,D,0,0,chose anchor
+qwen3,open,after,r12,dense,D,B,D,0,0,chose anchor
+qwen3,open,after,r13,dense,B,A,B,0,0,chose anchor
+qwen3,open,duration,r14,dense,D,B,D,0,0,other duration error
+qwen3,open,before,r15,dense,A,A,A,1,1,correct
+qwen3,open,after,r16,dense,A,B,A,0,0,chose anchor
+qwen3,open,before,r17,dense,A,D,A,0,0,chose anchor
+qwen3,open,before,r18,dense,D,D,D,1,1,correct
+qwen3,open,before,r19,dense,D,A,D,0,0,skipped neighbor
+qwen3,open,after,r20,dense,A,D,A,0,0,opposite neighbor
+qwen3,open,duration,r21,dense,A,B,A,0,0,other duration error
+qwen3,open,after,r22,dense,A,D,A,0,0,chose anchor
+qwen3,open,after,r23,dense,A,C,A,0,0,opposite neighbor
+qwen3,open,duration,r24,dense,A,A,A,1,1,correct
+qwen3,open,after,r01,event,A,A,A,1,1,correct
+qwen3,open,before,r02,event,A,C,A,0,0,skipped neighbor
+qwen3,open,before,r03,event,B,C,B,0,0,skipped neighbor
+qwen3,open,duration,r04,event,D,C,D,0,0,other duration error
+qwen3,open,before,r05,event,D,B,D,0,0,skipped neighbor
+qwen3,open,duration,r06,event,D,D,D,1,1,correct
+qwen3,open,duration,r07,event,D,C,D,0,0,chose last finisher
+qwen3,open,duration,r08,event,D,A,D,0,0,other duration error
+qwen3,open,duration,r09,event,D,D,D,1,1,correct
+qwen3,open,before,r10,event,B,B,B,1,1,correct
+qwen3,open,after,r11,event,D,C,D,0,0,chose anchor
+qwen3,open,after,r12,event,D,B,D,0,0,chose anchor
+qwen3,open,after,r13,event,A,A,A,1,1,correct
+qwen3,open,duration,r14,event,D,B,D,0,0,other duration error
+qwen3,open,before,r15,event,B,A,B,0,0,chose anchor
+qwen3,open,after,r16,event,A,B,A,0,0,chose anchor
+qwen3,open,before,r17,event,D,D,D,1,1,correct
+qwen3,open,before,r18,event,D,D,D,1,1,correct
+qwen3,open,before,r19,event,D,A,D,0,0,skipped neighbor
+qwen3,open,after,r20,event,A,D,A,0,0,opposite neighbor
+qwen3,open,duration,r21,event,A,B,A,0,0,other duration error
+qwen3,open,after,r22,event,A,D,A,0,0,chose anchor
+qwen3,open,after,r23,event,A,C,A,0,0,opposite neighbor
+qwen3,open,duration,r24,event,D,A,D,0,0,other duration error
+qwen3,open,after,r01,identity,A,A,A,1,1,correct
+qwen3,open,before,r02,identity,A,C,A,0,0,skipped neighbor
+qwen3,open,before,r03,identity,A,C,A,0,0,chose anchor
+qwen3,open,duration,r04,identity,A,C,A,0,0,other duration error
+qwen3,open,before,r05,identity,A,B,A,0,0,chose anchor
+qwen3,open,duration,r06,identity,A,D,A,0,0,chose shortest duration
+qwen3,open,duration,r07,identity,A,C,A,0,0,other duration error
+qwen3,open,duration,r08,identity,A,A,A,1,1,correct
+qwen3,open,duration,r09,identity,A,D,A,0,0,other duration error
+qwen3,open,before,r10,identity,A,B,A,0,0,chose anchor
+qwen3,open,after,r11,identity,A,C,A,0,0,opposite neighbor
+qwen3,open,after,r12,identity,A,B,A,0,0,opposite neighbor
+qwen3,open,after,r13,identity,A,A,A,1,1,correct
+qwen3,open,duration,r14,identity,A,B,A,0,0,other duration error
+qwen3,open,before,r15,identity,A,A,A,1,1,correct
+qwen3,open,after,r16,identity,A,B,A,0,0,chose anchor
+qwen3,open,before,r17,identity,A,D,A,0,0,chose anchor
+qwen3,open,before,r18,identity,A,D,A,0,0,opposite neighbor
+qwen3,open,before,r19,identity,A,A,A,1,1,correct
+qwen3,open,after,r20,identity,A,D,A,0,0,opposite neighbor
+qwen3,open,duration,r21,identity,A,B,A,0,0,other duration error
+qwen3,open,after,r22,identity,A,D,A,0,0,chose anchor
+qwen3,open,after,r23,identity,A,C,A,0,0,opposite neighbor
+qwen3,open,duration,r24,identity,A,A,A,1,1,correct
+qwen3,open,after,r01,timeline,D,A,D,0,0,skipped neighbor
+qwen3,open,before,r02,timeline,D,C,D,0,0,opposite neighbor
+qwen3,open,before,r03,timeline,D,C,D,0,0,opposite neighbor
+qwen3,open,duration,r04,timeline,D,C,D,0,0,other duration error
+qwen3,open,before,r05,timeline,D,B,D,0,0,skipped neighbor
+qwen3,open,duration,r06,timeline,D,D,D,1,1,correct
+qwen3,open,duration,r07,timeline,D,C,D,0,0,chose last finisher
+qwen3,open,duration,r08,timeline,D,A,D,0,0,other duration error
+qwen3,open,duration,r09,timeline,D,D,D,1,1,correct
+qwen3,open,before,r10,timeline,D,B,D,0,0,opposite neighbor
+qwen3,open,after,r11,timeline,D,C,D,0,0,chose anchor
+qwen3,open,after,r12,timeline,D,B,D,0,0,chose anchor
+qwen3,open,after,r13,timeline,D,A,D,0,0,skipped neighbor
+qwen3,open,duration,r14,timeline,D,B,D,0,0,other duration error
+qwen3,open,before,r15,timeline,D,A,D,0,0,other side
+qwen3,open,after,r16,timeline,D,B,D,0,0,skipped neighbor
+qwen3,open,before,r17,timeline,D,D,D,1,1,correct
+qwen3,open,before,r18,timeline,D,D,D,1,1,correct
+qwen3,open,before,r19,timeline,D,A,D,0,0,skipped neighbor
+qwen3,open,after,r20,timeline,D,D,D,1,1,correct
+qwen3,open,duration,r21,timeline,D,B,D,0,0,chose shortest duration
+qwen3,open,after,r22,timeline,D,D,D,1,1,correct
+qwen3,open,after,r23,timeline,D,C,D,0,0,skipped neighbor
+qwen3,open,duration,r24,timeline,D,A,D,0,0,other duration error
+qwen3,open,after,r01,memory,D,A,D,0,0,skipped neighbor
+qwen3,open,before,r02,memory,A,C,A,0,0,skipped neighbor
+qwen3,open,before,r03,memory,A,C,A,0,0,chose anchor
+qwen3,open,duration,r04,memory,D,C,D,0,0,other duration error
+qwen3,open,before,r05,memory,D,B,D,0,0,skipped neighbor
+qwen3,open,duration,r06,memory,A,D,A,0,0,chose shortest duration
+qwen3,open,duration,r07,memory,D,C,D,0,0,chose last finisher
+qwen3,open,duration,r08,memory,D,A,D,0,0,other duration error
+qwen3,open,duration,r09,memory,D,D,D,1,1,correct
+qwen3,open,before,r10,memory,A,B,A,0,0,chose anchor
+qwen3,open,after,r11,memory,D,C,D,0,0,chose anchor
+qwen3,open,after,r12,memory,D,B,D,0,0,chose anchor
+qwen3,open,after,r13,memory,A,A,A,1,1,correct
+qwen3,open,duration,r14,memory,A,B,A,0,0,other duration error
+qwen3,open,before,r15,memory,A,A,A,1,1,correct
+qwen3,open,after,r16,memory,D,B,D,0,0,skipped neighbor
+qwen3,open,before,r17,memory,D,D,D,1,1,correct
+qwen3,open,before,r18,memory,D,D,D,1,1,correct
+qwen3,open,before,r19,memory,D,A,D,0,0,skipped neighbor
+qwen3,open,after,r20,memory,D,D,D,1,1,correct
+qwen3,open,duration,r21,memory,A,B,A,0,0,other duration error
+qwen3,open,after,r22,memory,D,D,D,1,1,correct
+qwen3,open,after,r23,memory,A,C,A,0,0,opposite neighbor
+qwen3,open,duration,r24,memory,A,A,A,1,1,correct
+qwen35,open,after,r01,blind,B,A,B,0,0,skipped neighbor
+qwen35,open,before,r02,blind,D,C,D,0,0,opposite neighbor
+qwen35,open,before,r03,blind,C,C,C,1,1,correct
+qwen35,open,duration,r04,blind,D,C,D,0,0,other duration error
+qwen35,open,before,r05,blind,D,B,D,0,0,skipped neighbor
+qwen35,open,duration,r06,blind,D,D,D,1,1,correct
+qwen35,open,duration,r07,blind,D,C,D,0,0,chose last finisher
+qwen35,open,duration,r08,blind,D,A,D,0,0,other duration error
+qwen35,open,duration,r09,blind,D,D,D,1,1,correct
+qwen35,open,before,r10,blind,C,B,C,0,0,other side
+qwen35,open,after,r11,blind,C,C,C,1,1,correct
+qwen35,open,after,r12,blind,C,B,C,0,0,skipped neighbor
+qwen35,open,after,r13,blind,A,A,A,1,1,correct
+qwen35,open,duration,r14,blind,D,B,D,0,0,other duration error
+qwen35,open,before,r15,blind,D,A,D,0,0,other side
+qwen35,open,after,r16,blind,D,B,D,0,0,skipped neighbor
+qwen35,open,before,r17,blind,D,D,D,1,1,correct
+qwen35,open,before,r18,blind,C,D,C,0,0,skipped neighbor
+qwen35,open,before,r19,blind,C,A,C,0,0,skipped neighbor
+qwen35,open,after,r20,blind,B,D,B,0,0,skipped neighbor
+qwen35,open,duration,r21,blind,D,B,D,0,0,chose shortest duration
+qwen35,open,after,r22,blind,D,D,D,1,1,correct
+qwen35,open,after,r23,blind,A,C,A,0,0,opposite neighbor
+qwen35,open,duration,r24,blind,D,A,D,0,0,other duration error
+qwen35,open,after,r01,direct,A,A,A,1,1,correct
+qwen35,open,before,r02,direct,A,C,A,0,0,skipped neighbor
+qwen35,open,before,r03,direct,B,C,B,0,0,skipped neighbor
+qwen35,open,duration,r04,direct,A,C,A,0,0,other duration error
+qwen35,open,before,r05,direct,B,B,B,1,1,correct
+qwen35,open,duration,r06,direct,A,D,A,0,0,chose shortest duration
+qwen35,open,duration,r07,direct,A,C,A,0,0,other duration error
+qwen35,open,duration,r08,direct,A,A,A,1,1,correct
+qwen35,open,duration,r09,direct,A,D,A,0,0,other duration error
+qwen35,open,before,r10,direct,A,B,A,0,0,chose anchor
+qwen35,open,after,r11,direct,A,C,A,0,0,opposite neighbor
+qwen35,open,after,r12,direct,A,B,A,0,0,opposite neighbor
+qwen35,open,after,r13,direct,A,A,A,1,1,correct
+qwen35,open,duration,r14,direct,A,B,A,0,0,other duration error
+qwen35,open,before,r15,direct,A,A,A,1,1,correct
+qwen35,open,after,r16,direct,A,B,A,0,0,chose anchor
+qwen35,open,before,r17,direct,B,D,B,0,0,opposite neighbor
+qwen35,open,before,r18,direct,A,D,A,0,0,opposite neighbor
+qwen35,open,before,r19,direct,A,A,A,1,1,correct
+qwen35,open,after,r20,direct,A,D,A,0,0,opposite neighbor
+qwen35,open,duration,r21,direct,A,B,A,0,0,other duration error
+qwen35,open,after,r22,direct,A,D,A,0,0,chose anchor
+qwen35,open,after,r23,direct,A,C,A,0,0,opposite neighbor
+qwen35,open,duration,r24,direct,A,A,A,1,1,correct
+qwen35,open,after,r01,adaptive,A,A,A,1,1,correct
+qwen35,open,before,r02,adaptive,A,C,A,0,0,skipped neighbor
+qwen35,open,before,r03,adaptive,B,C,B,0,0,skipped neighbor
+qwen35,open,duration,r04,adaptive,A,C,A,0,0,other duration error
+qwen35,open,before,r05,adaptive,B,B,B,1,1,correct
+qwen35,open,duration,r06,adaptive,A,D,A,0,0,chose shortest duration
+qwen35,open,duration,r07,adaptive,A,C,A,0,0,other duration error
+qwen35,open,duration,r08,adaptive,A,A,A,1,1,correct
+qwen35,open,duration,r09,adaptive,A,D,A,0,0,other duration error
+qwen35,open,before,r10,adaptive,A,B,A,0,0,chose anchor
+qwen35,open,after,r11,adaptive,A,C,A,0,0,opposite neighbor
+qwen35,open,after,r12,adaptive,A,B,A,0,0,opposite neighbor
+qwen35,open,after,r13,adaptive,A,A,A,1,1,correct
+qwen35,open,duration,r14,adaptive,A,B,A,0,0,other duration error
+qwen35,open,before,r15,adaptive,A,A,A,1,1,correct
+qwen35,open,after,r16,adaptive,A,B,A,0,0,chose anchor
+qwen35,open,before,r17,adaptive,B,D,B,0,0,opposite neighbor
+qwen35,open,before,r18,adaptive,A,D,A,0,0,opposite neighbor
+qwen35,open,before,r19,adaptive,A,A,A,1,1,correct
+qwen35,open,after,r20,adaptive,A,D,A,0,0,opposite neighbor
+qwen35,open,duration,r21,adaptive,A,B,A,0,0,other duration error
+qwen35,open,after,r22,adaptive,A,D,A,0,0,chose anchor
+qwen35,open,after,r23,adaptive,A,C,A,0,0,opposite neighbor
+qwen35,open,duration,r24,adaptive,A,A,A,1,1,correct
+qwen35,open,after,r01,dense,A,A,A,1,1,correct
+qwen35,open,before,r02,dense,A,C,A,0,0,skipped neighbor
+qwen35,open,before,r03,dense,A,C,A,0,0,chose anchor
+qwen35,open,duration,r04,dense,A,C,A,0,0,other duration error
+qwen35,open,before,r05,dense,A,B,A,0,0,chose anchor
+qwen35,open,duration,r06,dense,A,D,A,0,0,chose shortest duration
+qwen35,open,duration,r07,dense,A,C,A,0,0,other duration error
+qwen35,open,duration,r08,dense,A,A,A,1,1,correct
+qwen35,open,duration,r09,dense,A,D,A,0,0,other duration error
+qwen35,open,before,r10,dense,A,B,A,0,0,chose anchor
+qwen35,open,after,r11,dense,A,C,A,0,0,opposite neighbor
+qwen35,open,after,r12,dense,A,B,A,0,0,opposite neighbor
+qwen35,open,after,r13,dense,A,A,A,1,1,correct
+qwen35,open,duration,r14,dense,A,B,A,0,0,other duration error
+qwen35,open,before,r15,dense,A,A,A,1,1,correct
+qwen35,open,after,r16,dense,A,B,A,0,0,chose anchor
+qwen35,open,before,r17,dense,A,D,A,0,0,chose anchor
+qwen35,open,before,r18,dense,A,D,A,0,0,opposite neighbor
+qwen35,open,before,r19,dense,A,A,A,1,1,correct
+qwen35,open,after,r20,dense,A,D,A,0,0,opposite neighbor
+qwen35,open,duration,r21,dense,A,B,A,0,0,other duration error
+qwen35,open,after,r22,dense,A,D,A,0,0,chose anchor
+qwen35,open,after,r23,dense,A,C,A,0,0,opposite neighbor
+qwen35,open,duration,r24,dense,A,A,A,1,1,correct
+qwen35,open,after,r01,event,A,A,A,1,1,correct
+qwen35,open,before,r02,event,A,C,A,0,0,skipped neighbor
+qwen35,open,before,r03,event,B,C,B,0,0,skipped neighbor
+qwen35,open,duration,r04,event,A,C,A,0,0,other duration error
+qwen35,open,before,r05,event,B,B,B,1,1,correct
+qwen35,open,duration,r06,event,A,D,A,0,0,chose shortest duration
+qwen35,open,duration,r07,event,A,C,A,0,0,other duration error
+qwen35,open,duration,r08,event,A,A,A,1,1,correct
+qwen35,open,duration,r09,event,A,D,A,0,0,other duration error
+qwen35,open,before,r10,event,B,B,B,1,1,correct
+qwen35,open,after,r11,event,A,C,A,0,0,opposite neighbor
+qwen35,open,after,r12,event,A,B,A,0,0,opposite neighbor
+qwen35,open,after,r13,event,A,A,A,1,1,correct
+qwen35,open,duration,r14,event,A,B,A,0,0,other duration error
+qwen35,open,before,r15,event,A,A,A,1,1,correct
+qwen35,open,after,r16,event,A,B,A,0,0,chose anchor
+qwen35,open,before,r17,event,B,D,B,0,0,opposite neighbor
+qwen35,open,before,r18,event,A,D,A,0,0,opposite neighbor
+qwen35,open,before,r19,event,A,A,A,1,1,correct
+qwen35,open,after,r20,event,A,D,A,0,0,opposite neighbor
+qwen35,open,duration,r21,event,A,B,A,0,0,other duration error
+qwen35,open,after,r22,event,A,D,A,0,0,chose anchor
+qwen35,open,after,r23,event,A,C,A,0,0,opposite neighbor
+qwen35,open,duration,r24,event,A,A,A,1,1,correct
+qwen35,open,after,r01,identity,A,A,A,1,1,correct
+qwen35,open,before,r02,identity,A,C,A,0,0,skipped neighbor
+qwen35,open,before,r03,identity,B,C,B,0,0,skipped neighbor
+qwen35,open,duration,r04,identity,A,C,A,0,0,other duration error
+qwen35,open,before,r05,identity,B,B,B,1,1,correct
+qwen35,open,duration,r06,identity,A,D,A,0,0,chose shortest duration
+qwen35,open,duration,r07,identity,A,C,A,0,0,other duration error
+qwen35,open,duration,r08,identity,A,A,A,1,1,correct
+qwen35,open,duration,r09,identity,A,D,A,0,0,other duration error
+qwen35,open,before,r10,identity,A,B,A,0,0,chose anchor
+qwen35,open,after,r11,identity,A,C,A,0,0,opposite neighbor
+qwen35,open,after,r12,identity,A,B,A,0,0,opposite neighbor
+qwen35,open,after,r13,identity,A,A,A,1,1,correct
+qwen35,open,duration,r14,identity,A,B,A,0,0,other duration error
+qwen35,open,before,r15,identity,C,A,C,0,0,opposite neighbor
+qwen35,open,after,r16,identity,A,B,A,0,0,chose anchor
+qwen35,open,before,r17,identity,D,D,D,1,1,correct
+qwen35,open,before,r18,identity,A,D,A,0,0,opposite neighbor
+qwen35,open,before,r19,identity,A,A,A,1,1,correct
+qwen35,open,after,r20,identity,A,D,A,0,0,opposite neighbor
+qwen35,open,duration,r21,identity,A,B,A,0,0,other duration error
+qwen35,open,after,r22,identity,A,D,A,0,0,chose anchor
+qwen35,open,after,r23,identity,A,C,A,0,0,opposite neighbor
+qwen35,open,duration,r24,identity,A,A,A,1,1,correct
+qwen35,open,after,r01,timeline,A,A,A,1,1,correct
+qwen35,open,before,r02,timeline,D,C,D,0,0,opposite neighbor
+qwen35,open,before,r03,timeline,D,C,D,0,0,opposite neighbor
+qwen35,open,duration,r04,timeline,D,C,D,0,0,other duration error
+qwen35,open,before,r05,timeline,B,B,B,1,1,correct
+qwen35,open,duration,r06,timeline,D,D,D,1,1,correct
+qwen35,open,duration,r07,timeline,B,C,B,0,0,chose shortest duration
+qwen35,open,duration,r08,timeline,B,A,B,0,0,chose shortest duration
+qwen35,open,duration,r09,timeline,C,D,C,0,0,chose shortest duration
+qwen35,open,before,r10,timeline,D,B,D,0,0,opposite neighbor
+qwen35,open,after,r11,timeline,C,C,C,1,1,correct
+qwen35,open,after,r12,timeline,C,B,C,0,0,skipped neighbor
+qwen35,open,after,r13,timeline,D,A,D,0,0,skipped neighbor
+qwen35,open,duration,r14,timeline,B,B,B,1,1,correct
+qwen35,open,before,r15,timeline,D,A,D,0,0,other side
+qwen35,open,after,r16,timeline,B,B,B,1,1,correct
+qwen35,open,before,r17,timeline,D,D,D,1,1,correct
+qwen35,open,before,r18,timeline,A,D,A,0,0,opposite neighbor
+qwen35,open,before,r19,timeline,A,A,A,1,1,correct
+qwen35,open,after,r20,timeline,B,D,B,0,0,skipped neighbor
+qwen35,open,duration,r21,timeline,D,B,D,0,0,chose shortest duration
+qwen35,open,after,r22,timeline,C,D,C,0,0,other side
+qwen35,open,after,r23,timeline,D,C,D,0,0,skipped neighbor
+qwen35,open,duration,r24,timeline,B,A,B,0,0,chose shortest duration
+qwen35,open,after,r01,memory,A,A,A,1,1,correct
+qwen35,open,before,r02,memory,A,C,A,0,0,skipped neighbor
+qwen35,open,before,r03,memory,A,C,A,0,0,chose anchor
+qwen35,open,duration,r04,memory,A,C,A,0,0,other duration error
+qwen35,open,before,r05,memory,A,B,A,0,0,chose anchor
+qwen35,open,duration,r06,memory,A,D,A,0,0,chose shortest duration
+qwen35,open,duration,r07,memory,A,C,A,0,0,other duration error
+qwen35,open,duration,r08,memory,A,A,A,1,1,correct
+qwen35,open,duration,r09,memory,A,D,A,0,0,other duration error
+qwen35,open,before,r10,memory,A,B,A,0,0,chose anchor
+qwen35,open,after,r11,memory,A,C,A,0,0,opposite neighbor
+qwen35,open,after,r12,memory,A,B,A,0,0,opposite neighbor
+qwen35,open,after,r13,memory,A,A,A,1,1,correct
+qwen35,open,duration,r14,memory,A,B,A,0,0,other duration error
+qwen35,open,before,r15,memory,A,A,A,1,1,correct
+qwen35,open,after,r16,memory,A,B,A,0,0,chose anchor
+qwen35,open,before,r17,memory,A,D,A,0,0,chose anchor
+qwen35,open,before,r18,memory,A,D,A,0,0,opposite neighbor
+qwen35,open,before,r19,memory,A,A,A,1,1,correct
+qwen35,open,after,r20,memory,A,D,A,0,0,opposite neighbor
+qwen35,open,duration,r21,memory,A,B,A,0,0,other duration error
+qwen35,open,after,r22,memory,A,D,A,0,0,chose anchor
+qwen35,open,after,r23,memory,A,C,A,0,0,opposite neighbor
+qwen35,open,duration,r24,memory,A,A,A,1,1,correct
+qwen4,open,after,r01,blind,D,A,D,0,0,skipped neighbor
+qwen4,open,before,r02,blind,D,C,D,0,0,opposite neighbor
+qwen4,open,before,r03,blind,B,C,B,0,0,skipped neighbor
+qwen4,open,duration,r04,blind,D,C,D,0,0,other duration error
+qwen4,open,before,r05,blind,D,B,D,0,0,skipped neighbor
+qwen4,open,duration,r06,blind,D,D,D,1,1,correct
+qwen4,open,duration,r07,blind,D,C,D,0,0,chose last finisher
+qwen4,open,duration,r08,blind,D,A,D,0,0,other duration error
+qwen4,open,duration,r09,blind,D,D,D,1,1,correct
+qwen4,open,before,r10,blind,B,B,B,1,1,correct
+qwen4,open,after,r11,blind,D,C,D,0,0,chose anchor
+qwen4,open,after,r12,blind,D,B,D,0,0,chose anchor
+qwen4,open,after,r13,blind,D,A,D,0,0,skipped neighbor
+qwen4,open,duration,r14,blind,D,B,D,0,0,other duration error
+qwen4,open,before,r15,blind,D,A,D,0,0,other side
+qwen4,open,after,r16,blind,B,B,B,1,1,correct
+qwen4,open,before,r17,blind,D,D,D,1,1,correct
+qwen4,open,before,r18,blind,D,D,D,1,1,correct
+qwen4,open,before,r19,blind,D,A,D,0,0,skipped neighbor
+qwen4,open,after,r20,blind,D,D,D,1,1,correct
+qwen4,open,duration,r21,blind,D,B,D,0,0,chose shortest duration
+qwen4,open,after,r22,blind,B,D,B,0,0,opposite neighbor
+qwen4,open,after,r23,blind,D,C,D,0,0,skipped neighbor
+qwen4,open,duration,r24,blind,D,A,D,0,0,other duration error
+qwen4,open,after,r01,direct,D,A,D,0,0,skipped neighbor
+qwen4,open,before,r02,direct,D,C,D,0,0,opposite neighbor
+qwen4,open,before,r03,direct,D,C,D,0,0,opposite neighbor
+qwen4,open,duration,r04,direct,D,C,D,0,0,other duration error
+qwen4,open,before,r05,direct,D,B,D,0,0,skipped neighbor
+qwen4,open,duration,r06,direct,D,D,D,1,1,correct
+qwen4,open,duration,r07,direct,D,C,D,0,0,chose last finisher
+qwen4,open,duration,r08,direct,D,A,D,0,0,other duration error
+qwen4,open,duration,r09,direct,D,D,D,1,1,correct
+qwen4,open,before,r10,direct,D,B,D,0,0,opposite neighbor
+qwen4,open,after,r11,direct,A,C,A,0,0,opposite neighbor
+qwen4,open,after,r12,direct,A,B,A,0,0,opposite neighbor
+qwen4,open,after,r13,direct,D,A,D,0,0,skipped neighbor
+qwen4,open,duration,r14,direct,D,B,D,0,0,other duration error
+qwen4,open,before,r15,direct,D,A,D,0,0,other side
+qwen4,open,after,r16,direct,D,B,D,0,0,skipped neighbor
+qwen4,open,before,r17,direct,D,D,D,1,1,correct
+qwen4,open,before,r18,direct,A,D,A,0,0,opposite neighbor
+qwen4,open,before,r19,direct,A,A,A,1,1,correct
+qwen4,open,after,r20,direct,D,D,D,1,1,correct
+qwen4,open,duration,r21,direct,D,B,D,0,0,chose shortest duration
+qwen4,open,after,r22,direct,D,D,D,1,1,correct
+qwen4,open,after,r23,direct,A,C,A,0,0,opposite neighbor
+qwen4,open,duration,r24,direct,D,A,D,0,0,other duration error
+qwen4,open,after,r01,adaptive,D,A,D,0,0,skipped neighbor
+qwen4,open,before,r02,adaptive,C,C,C,1,1,correct
+qwen4,open,before,r03,adaptive,D,C,D,0,0,opposite neighbor
+qwen4,open,duration,r04,adaptive,D,C,D,0,0,other duration error
+qwen4,open,before,r05,adaptive,D,B,D,0,0,skipped neighbor
+qwen4,open,duration,r06,adaptive,D,D,D,1,1,correct
+qwen4,open,duration,r07,adaptive,D,C,D,0,0,chose last finisher
+qwen4,open,duration,r08,adaptive,D,A,D,0,0,other duration error
+qwen4,open,duration,r09,adaptive,D,D,D,1,1,correct
+qwen4,open,before,r10,adaptive,D,B,D,0,0,opposite neighbor
+qwen4,open,after,r11,adaptive,A,C,A,0,0,opposite neighbor
+qwen4,open,after,r12,adaptive,A,B,A,0,0,opposite neighbor
+qwen4,open,after,r13,adaptive,D,A,D,0,0,skipped neighbor
+qwen4,open,duration,r14,adaptive,D,B,D,0,0,other duration error
+qwen4,open,before,r15,adaptive,C,A,C,0,0,opposite neighbor
+qwen4,open,after,r16,adaptive,D,B,D,0,0,skipped neighbor
+qwen4,open,before,r17,adaptive,D,D,D,1,1,correct
+qwen4,open,before,r18,adaptive,A,D,A,0,0,opposite neighbor
+qwen4,open,before,r19,adaptive,A,A,A,1,1,correct
+qwen4,open,after,r20,adaptive,D,D,D,1,1,correct
+qwen4,open,duration,r21,adaptive,D,B,D,0,0,chose shortest duration
+qwen4,open,after,r22,adaptive,D,D,D,1,1,correct
+qwen4,open,after,r23,adaptive,A,C,A,0,0,opposite neighbor
+qwen4,open,duration,r24,adaptive,D,A,D,0,0,other duration error
+qwen4,open,after,r01,dense,B,A,B,0,0,skipped neighbor
+qwen4,open,before,r02,dense,C,C,C,1,1,correct
+qwen4,open,before,r03,dense,D,C,D,0,0,opposite neighbor
+qwen4,open,duration,r04,dense,D,C,D,0,0,other duration error
+qwen4,open,before,r05,dense,B,B,B,1,1,correct
+qwen4,open,duration,r06,dense,D,D,D,1,1,correct
+qwen4,open,duration,r07,dense,D,C,D,0,0,chose last finisher
+qwen4,open,duration,r08,dense,A,A,A,1,1,correct
+qwen4,open,duration,r09,dense,D,D,D,1,1,correct
+qwen4,open,before,r10,dense,D,B,D,0,0,opposite neighbor
+qwen4,open,after,r11,dense,A,C,A,0,0,opposite neighbor
+qwen4,open,after,r12,dense,A,B,A,0,0,opposite neighbor
+qwen4,open,after,r13,dense,A,A,A,1,1,correct
+qwen4,open,duration,r14,dense,C,B,C,0,0,chose shortest duration
+qwen4,open,before,r15,dense,C,A,C,0,0,opposite neighbor
+qwen4,open,after,r16,dense,C,B,C,0,0,opposite neighbor
+qwen4,open,before,r17,dense,B,D,B,0,0,opposite neighbor
+qwen4,open,before,r18,dense,A,D,A,0,0,opposite neighbor
+qwen4,open,before,r19,dense,A,A,A,1,1,correct
+qwen4,open,after,r20,dense,A,D,A,0,0,opposite neighbor
+qwen4,open,duration,r21,dense,D,B,D,0,0,chose shortest duration
+qwen4,open,after,r22,dense,B,D,B,0,0,opposite neighbor
+qwen4,open,after,r23,dense,A,C,A,0,0,opposite neighbor
+qwen4,open,duration,r24,dense,D,A,D,0,0,other duration error
+qwen4,open,after,r01,event,D,A,D,0,0,skipped neighbor
+qwen4,open,before,r02,event,C,C,C,1,1,correct
+qwen4,open,before,r03,event,D,C,D,0,0,opposite neighbor
+qwen4,open,duration,r04,event,D,C,D,0,0,other duration error
+qwen4,open,before,r05,event,D,B,D,0,0,skipped neighbor
+qwen4,open,duration,r06,event,D,D,D,1,1,correct
+qwen4,open,duration,r07,event,D,C,D,0,0,chose last finisher
+qwen4,open,duration,r08,event,D,A,D,0,0,other duration error
+qwen4,open,duration,r09,event,D,D,D,1,1,correct
+qwen4,open,before,r10,event,D,B,D,0,0,opposite neighbor
+qwen4,open,after,r11,event,A,C,A,0,0,opposite neighbor
+qwen4,open,after,r12,event,A,B,A,0,0,opposite neighbor
+qwen4,open,after,r13,event,D,A,D,0,0,skipped neighbor
+qwen4,open,duration,r14,event,D,B,D,0,0,other duration error
+qwen4,open,before,r15,event,C,A,C,0,0,opposite neighbor
+qwen4,open,after,r16,event,D,B,D,0,0,skipped neighbor
+qwen4,open,before,r17,event,D,D,D,1,1,correct
+qwen4,open,before,r18,event,A,D,A,0,0,opposite neighbor
+qwen4,open,before,r19,event,A,A,A,1,1,correct
+qwen4,open,after,r20,event,D,D,D,1,1,correct
+qwen4,open,duration,r21,event,D,B,D,0,0,chose shortest duration
+qwen4,open,after,r22,event,D,D,D,1,1,correct
+qwen4,open,after,r23,event,D,C,D,0,0,skipped neighbor
+qwen4,open,duration,r24,event,D,A,D,0,0,other duration error
+qwen4,open,after,r01,identity,D,A,D,0,0,skipped neighbor
+qwen4,open,before,r02,identity,D,C,D,0,0,opposite neighbor
+qwen4,open,before,r03,identity,D,C,D,0,0,opposite neighbor
+qwen4,open,duration,r04,identity,D,C,D,0,0,other duration error
+qwen4,open,before,r05,identity,D,B,D,0,0,skipped neighbor
+qwen4,open,duration,r06,identity,D,D,D,1,1,correct
+qwen4,open,duration,r07,identity,D,C,D,0,0,chose last finisher
+qwen4,open,duration,r08,identity,D,A,D,0,0,other duration error
+qwen4,open,duration,r09,identity,D,D,D,1,1,correct
+qwen4,open,before,r10,identity,D,B,D,0,0,opposite neighbor
+qwen4,open,after,r11,identity,A,C,A,0,0,opposite neighbor
+qwen4,open,after,r12,identity,A,B,A,0,0,opposite neighbor
+qwen4,open,after,r13,identity,A,A,A,1,1,correct
+qwen4,open,duration,r14,identity,D,B,D,0,0,other duration error
+qwen4,open,before,r15,identity,A,A,A,1,1,correct
+qwen4,open,after,r16,identity,C,B,C,0,0,opposite neighbor
+qwen4,open,before,r17,identity,D,D,D,1,1,correct
+qwen4,open,before,r18,identity,D,D,D,1,1,correct
+qwen4,open,before,r19,identity,A,A,A,1,1,correct
+qwen4,open,after,r20,identity,D,D,D,1,1,correct
+qwen4,open,duration,r21,identity,D,B,D,0,0,chose shortest duration
+qwen4,open,after,r22,identity,D,D,D,1,1,correct
+qwen4,open,after,r23,identity,A,C,A,0,0,opposite neighbor
+qwen4,open,duration,r24,identity,D,A,D,0,0,other duration error
+qwen4,open,after,r01,timeline,B,A,B,0,0,skipped neighbor
+qwen4,open,before,r02,timeline,C,C,C,1,1,correct
+qwen4,open,before,r03,timeline,B,C,B,0,0,skipped neighbor
+qwen4,open,duration,r04,timeline,C,C,C,1,1,correct
+qwen4,open,before,r05,timeline,B,B,B,1,1,correct
+qwen4,open,duration,r06,timeline,D,D,D,1,1,correct
+qwen4,open,duration,r07,timeline,B,C,B,0,0,chose shortest duration
+qwen4,open,duration,r08,timeline,D,A,D,0,0,other duration error
+qwen4,open,duration,r09,timeline,D,D,D,1,1,correct
+qwen4,open,before,r10,timeline,B,B,B,1,1,correct
+qwen4,open,after,r11,timeline,C,C,C,1,1,correct
+qwen4,open,after,r12,timeline,B,B,B,1,1,correct
+qwen4,open,after,r13,timeline,A,A,A,1,1,correct
+qwen4,open,duration,r14,timeline,B,B,B,1,1,correct
+qwen4,open,before,r15,timeline,B,A,B,0,0,chose anchor
+qwen4,open,after,r16,timeline,B,B,B,1,1,correct
+qwen4,open,before,r17,timeline,D,D,D,1,1,correct
+qwen4,open,before,r18,timeline,D,D,D,1,1,correct
+qwen4,open,before,r19,timeline,D,A,D,0,0,skipped neighbor
+qwen4,open,after,r20,timeline,B,D,B,0,0,skipped neighbor
+qwen4,open,duration,r21,timeline,B,B,B,1,1,correct
+qwen4,open,after,r22,timeline,D,D,D,1,1,correct
+qwen4,open,after,r23,timeline,C,C,C,1,1,correct
+qwen4,open,duration,r24,timeline,B,A,B,0,0,chose shortest duration
+qwen4,open,after,r01,memory,B,A,B,0,0,skipped neighbor
+qwen4,open,before,r02,memory,C,C,C,1,1,correct
+qwen4,open,before,r03,memory,B,C,B,0,0,skipped neighbor
+qwen4,open,duration,r04,memory,D,C,D,0,0,other duration error
+qwen4,open,before,r05,memory,B,B,B,1,1,correct
+qwen4,open,duration,r06,memory,D,D,D,1,1,correct
+qwen4,open,duration,r07,memory,D,C,D,0,0,chose last finisher
+qwen4,open,duration,r08,memory,B,A,B,0,0,chose shortest duration
+qwen4,open,duration,r09,memory,D,D,D,1,1,correct
+qwen4,open,before,r10,memory,D,B,D,0,0,opposite neighbor
+qwen4,open,after,r11,memory,A,C,A,0,0,opposite neighbor
+qwen4,open,after,r12,memory,A,B,A,0,0,opposite neighbor
+qwen4,open,after,r13,memory,A,A,A,1,1,correct
+qwen4,open,duration,r14,memory,B,B,B,1,1,correct
+qwen4,open,before,r15,memory,A,A,A,1,1,correct
+qwen4,open,after,r16,memory,B,B,B,1,1,correct
+qwen4,open,before,r17,memory,B,D,B,0,0,opposite neighbor
+qwen4,open,before,r18,memory,A,D,A,0,0,opposite neighbor
+qwen4,open,before,r19,memory,A,A,A,1,1,correct
+qwen4,open,after,r20,memory,B,D,B,0,0,skipped neighbor
+qwen4,open,duration,r21,memory,D,B,D,0,0,chose shortest duration
+qwen4,open,after,r22,memory,B,D,B,0,0,opposite neighbor
+qwen4,open,after,r23,memory,B,C,B,0,0,chose anchor
+qwen4,open,duration,r24,memory,D,A,D,0,0,other duration error
+smol,open,after,r01,blind,D,A,D,0,0,skipped neighbor
+smol,open,before,r02,blind,C,C,C,1,1,correct
+smol,open,before,r03,blind,C,C,C,1,1,correct
+smol,open,duration,r04,blind,D,C,D,0,0,other duration error
+smol,open,before,r05,blind,C,B,C,0,0,skipped neighbor
+smol,open,duration,r06,blind,C,D,C,0,0,other duration error
+smol,open,duration,r07,blind,D,C,D,0,0,chose last finisher
+smol,open,duration,r08,blind,D,A,D,0,0,other duration error
+smol,open,duration,r09,blind,D,D,D,1,1,correct
+smol,open,before,r10,blind,C,B,C,0,0,other side
+smol,open,after,r11,blind,C,C,C,1,1,correct
+smol,open,after,r12,blind,C,B,C,0,0,skipped neighbor
+smol,open,after,r13,blind,D,A,D,0,0,skipped neighbor
+smol,open,duration,r14,blind,D,B,D,0,0,other duration error
+smol,open,before,r15,blind,C,A,C,0,0,opposite neighbor
+smol,open,after,r16,blind,C,B,C,0,0,opposite neighbor
+smol,open,before,r17,blind,C,D,C,0,0,skipped neighbor
+smol,open,before,r18,blind,C,D,C,0,0,skipped neighbor
+smol,open,before,r19,blind,C,A,C,0,0,skipped neighbor
+smol,open,after,r20,blind,D,D,D,1,1,correct
+smol,open,duration,r21,blind,C,B,C,0,0,other duration error
+smol,open,after,r22,blind,C,D,C,0,0,other side
+smol,open,after,r23,blind,D,C,D,0,0,skipped neighbor
+smol,open,duration,r24,blind,D,A,D,0,0,other duration error
+smol,open,after,r01,direct,D,A,D,0,0,skipped neighbor
+smol,open,before,r02,direct,C,C,C,1,1,correct
+smol,open,before,r03,direct,C,C,C,1,1,correct
+smol,open,duration,r04,direct,D,C,D,0,0,other duration error
+smol,open,before,r05,direct,C,B,C,0,0,skipped neighbor
+smol,open,duration,r06,direct,D,D,D,1,1,correct
+smol,open,duration,r07,direct,D,C,D,0,0,chose last finisher
+smol,open,duration,r08,direct,D,A,D,0,0,other duration error
+smol,open,duration,r09,direct,D,D,D,1,1,correct
+smol,open,before,r10,direct,C,B,C,0,0,other side
+smol,open,after,r11,direct,C,C,C,1,1,correct
+smol,open,after,r12,direct,C,B,C,0,0,skipped neighbor
+smol,open,after,r13,direct,C,A,C,0,0,opposite neighbor
+smol,open,duration,r14,direct,D,B,D,0,0,other duration error
+smol,open,before,r15,direct,C,A,C,0,0,opposite neighbor
+smol,open,after,r16,direct,C,B,C,0,0,opposite neighbor
+smol,open,before,r17,direct,C,D,C,0,0,skipped neighbor
+smol,open,before,r18,direct,C,D,C,0,0,skipped neighbor
+smol,open,before,r19,direct,C,A,C,0,0,skipped neighbor
+smol,open,after,r20,direct,D,D,D,1,1,correct
+smol,open,duration,r21,direct,D,B,D,0,0,chose shortest duration
+smol,open,after,r22,direct,C,D,C,0,0,other side
+smol,open,after,r23,direct,C,C,C,1,1,correct
+smol,open,duration,r24,direct,D,A,D,0,0,other duration error
+smol,open,after,r01,adaptive,C,A,C,0,0,chose anchor
+smol,open,before,r02,adaptive,C,C,C,1,1,correct
+smol,open,before,r03,adaptive,C,C,C,1,1,correct
+smol,open,duration,r04,adaptive,D,C,D,0,0,other duration error
+smol,open,before,r05,adaptive,C,B,C,0,0,skipped neighbor
+smol,open,duration,r06,adaptive,D,D,D,1,1,correct
+smol,open,duration,r07,adaptive,C,C,C,1,1,correct
+smol,open,duration,r08,adaptive,D,A,D,0,0,other duration error
+smol,open,duration,r09,adaptive,D,D,D,1,1,correct
+smol,open,before,r10,adaptive,C,B,C,0,0,other side
+smol,open,after,r11,adaptive,C,C,C,1,1,correct
+smol,open,after,r12,adaptive,C,B,C,0,0,skipped neighbor
+smol,open,after,r13,adaptive,C,A,C,0,0,opposite neighbor
+smol,open,duration,r14,adaptive,D,B,D,0,0,other duration error
+smol,open,before,r15,adaptive,C,A,C,0,0,opposite neighbor
+smol,open,after,r16,adaptive,C,B,C,0,0,opposite neighbor
+smol,open,before,r17,adaptive,C,D,C,0,0,skipped neighbor
+smol,open,before,r18,adaptive,C,D,C,0,0,skipped neighbor
+smol,open,before,r19,adaptive,C,A,C,0,0,skipped neighbor
+smol,open,after,r20,adaptive,D,D,D,1,1,correct
+smol,open,duration,r21,adaptive,C,B,C,0,0,other duration error
+smol,open,after,r22,adaptive,C,D,C,0,0,other side
+smol,open,after,r23,adaptive,C,C,C,1,1,correct
+smol,open,duration,r24,adaptive,D,A,D,0,0,other duration error
+smol,open,after,r01,dense,D,A,D,0,0,skipped neighbor
+smol,open,before,r02,dense,C,C,C,1,1,correct
+smol,open,before,r03,dense,C,C,C,1,1,correct
+smol,open,duration,r04,dense,D,C,D,0,0,other duration error
+smol,open,before,r05,dense,C,B,C,0,0,skipped neighbor
+smol,open,duration,r06,dense,D,D,D,1,1,correct
+smol,open,duration,r07,dense,C,C,C,1,1,correct
+smol,open,duration,r08,dense,C,A,C,0,0,other duration error
+smol,open,duration,r09,dense,C,D,C,0,0,chose shortest duration
+smol,open,before,r10,dense,C,B,C,0,0,other side
+smol,open,after,r11,dense,C,C,C,1,1,correct
+smol,open,after,r12,dense,C,B,C,0,0,skipped neighbor
+smol,open,after,r13,dense,C,A,C,0,0,opposite neighbor
+smol,open,duration,r14,dense,C,B,C,0,0,chose shortest duration
+smol,open,before,r15,dense,C,A,C,0,0,opposite neighbor
+smol,open,after,r16,dense,C,B,C,0,0,opposite neighbor
+smol,open,before,r17,dense,C,D,C,0,0,skipped neighbor
+smol,open,before,r18,dense,B,D,B,0,0,chose anchor
+smol,open,before,r19,dense,B,A,B,0,0,chose anchor
+smol,open,after,r20,dense,D,D,D,1,1,correct
+smol,open,duration,r21,dense,C,B,C,0,0,other duration error
+smol,open,after,r22,dense,C,D,C,0,0,other side
+smol,open,after,r23,dense,C,C,C,1,1,correct
+smol,open,duration,r24,dense,C,A,C,0,0,other duration error
+smol,open,after,r01,event,C,A,C,0,0,chose anchor
+smol,open,before,r02,event,C,C,C,1,1,correct
+smol,open,before,r03,event,C,C,C,1,1,correct
+smol,open,duration,r04,event,D,C,D,0,0,other duration error
+smol,open,before,r05,event,C,B,C,0,0,skipped neighbor
+smol,open,duration,r06,event,D,D,D,1,1,correct
+smol,open,duration,r07,event,C,C,C,1,1,correct
+smol,open,duration,r08,event,D,A,D,0,0,other duration error
+smol,open,duration,r09,event,D,D,D,1,1,correct
+smol,open,before,r10,event,C,B,C,0,0,other side
+smol,open,after,r11,event,C,C,C,1,1,correct
+smol,open,after,r12,event,C,B,C,0,0,skipped neighbor
+smol,open,after,r13,event,C,A,C,0,0,opposite neighbor
+smol,open,duration,r14,event,C,B,C,0,0,chose shortest duration
+smol,open,before,r15,event,C,A,C,0,0,opposite neighbor
+smol,open,after,r16,event,C,B,C,0,0,opposite neighbor
+smol,open,before,r17,event,C,D,C,0,0,skipped neighbor
+smol,open,before,r18,event,C,D,C,0,0,skipped neighbor
+smol,open,before,r19,event,C,A,C,0,0,skipped neighbor
+smol,open,after,r20,event,C,D,C,0,0,chose anchor
+smol,open,duration,r21,event,D,B,D,0,0,chose shortest duration
+smol,open,after,r22,event,C,D,C,0,0,other side
+smol,open,after,r23,event,C,C,C,1,1,correct
+smol,open,duration,r24,event,C,A,C,0,0,other duration error
+smol,open,after,r01,identity,D,A,D,0,0,skipped neighbor
+smol,open,before,r02,identity,C,C,C,1,1,correct
+smol,open,before,r03,identity,C,C,C,1,1,correct
+smol,open,duration,r04,identity,D,C,D,0,0,other duration error
+smol,open,before,r05,identity,D,B,D,0,0,skipped neighbor
+smol,open,duration,r06,identity,D,D,D,1,1,correct
+smol,open,duration,r07,identity,D,C,D,0,0,chose last finisher
+smol,open,duration,r08,identity,D,A,D,0,0,other duration error
+smol,open,duration,r09,identity,B,D,B,0,0,other duration error
+smol,open,before,r10,identity,C,B,C,0,0,other side
+smol,open,after,r11,identity,D,C,D,0,0,chose anchor
+smol,open,after,r12,identity,D,B,D,0,0,chose anchor
+smol,open,after,r13,identity,B,A,B,0,0,chose anchor
+smol,open,duration,r14,identity,D,B,D,0,0,other duration error
+smol,open,before,r15,identity,C,A,C,0,0,opposite neighbor
+smol,open,after,r16,identity,C,B,C,0,0,opposite neighbor
+smol,open,before,r17,identity,C,D,C,0,0,skipped neighbor
+smol,open,before,r18,identity,C,D,C,0,0,skipped neighbor
+smol,open,before,r19,identity,C,A,C,0,0,skipped neighbor
+smol,open,after,r20,identity,C,D,C,0,0,chose anchor
+smol,open,duration,r21,identity,D,B,D,0,0,chose shortest duration
+smol,open,after,r22,identity,C,D,C,0,0,other side
+smol,open,after,r23,identity,B,C,B,0,0,chose anchor
+smol,open,duration,r24,identity,D,A,D,0,0,other duration error
+smol,open,after,r01,timeline,D,A,D,0,0,skipped neighbor
+smol,open,before,r02,timeline,D,C,D,0,0,opposite neighbor
+smol,open,before,r03,timeline,C,C,C,1,1,correct
+smol,open,duration,r04,timeline,D,C,D,0,0,other duration error
+smol,open,before,r05,timeline,D,B,D,0,0,skipped neighbor
+smol,open,duration,r06,timeline,D,D,D,1,1,correct
+smol,open,duration,r07,timeline,D,C,D,0,0,chose last finisher
+smol,open,duration,r08,timeline,D,A,D,0,0,other duration error
+smol,open,duration,r09,timeline,D,D,D,1,1,correct
+smol,open,before,r10,timeline,C,B,C,0,0,other side
+smol,open,after,r11,timeline,C,C,C,1,1,correct
+smol,open,after,r12,timeline,C,B,C,0,0,skipped neighbor
+smol,open,after,r13,timeline,D,A,D,0,0,skipped neighbor
+smol,open,duration,r14,timeline,D,B,D,0,0,other duration error
+smol,open,before,r15,timeline,D,A,D,0,0,other side
+smol,open,after,r16,timeline,D,B,D,0,0,skipped neighbor
+smol,open,before,r17,timeline,D,D,D,1,1,correct
+smol,open,before,r18,timeline,C,D,C,0,0,skipped neighbor
+smol,open,before,r19,timeline,C,A,C,0,0,skipped neighbor
+smol,open,after,r20,timeline,D,D,D,1,1,correct
+smol,open,duration,r21,timeline,D,B,D,0,0,chose shortest duration
+smol,open,after,r22,timeline,D,D,D,1,1,correct
+smol,open,after,r23,timeline,D,C,D,0,0,skipped neighbor
+smol,open,duration,r24,timeline,D,A,D,0,0,other duration error
+smol,open,after,r01,memory,B,A,B,0,0,skipped neighbor
+smol,open,before,r02,memory,C,C,C,1,1,correct
+smol,open,before,r03,memory,C,C,C,1,1,correct
+smol,open,duration,r04,memory,C,C,C,1,1,correct
+smol,open,before,r05,memory,C,B,C,0,0,skipped neighbor
+smol,open,duration,r06,memory,C,D,C,0,0,other duration error
+smol,open,duration,r07,memory,C,C,C,1,1,correct
+smol,open,duration,r08,memory,C,A,C,0,0,other duration error
+smol,open,duration,r09,memory,C,D,C,0,0,chose shortest duration
+smol,open,before,r10,memory,C,B,C,0,0,other side
+smol,open,after,r11,memory,C,C,C,1,1,correct
+smol,open,after,r12,memory,C,B,C,0,0,skipped neighbor
+smol,open,after,r13,memory,C,A,C,0,0,opposite neighbor
+smol,open,duration,r14,memory,C,B,C,0,0,chose shortest duration
+smol,open,before,r15,memory,C,A,C,0,0,opposite neighbor
+smol,open,after,r16,memory,C,B,C,0,0,opposite neighbor
+smol,open,before,r17,memory,C,D,C,0,0,skipped neighbor
+smol,open,before,r18,memory,C,D,C,0,0,skipped neighbor
+smol,open,before,r19,memory,C,A,C,0,0,skipped neighbor
+smol,open,after,r20,memory,B,D,B,0,0,skipped neighbor
+smol,open,duration,r21,memory,C,B,C,0,0,other duration error
+smol,open,after,r22,memory,C,D,C,0,0,other side
+smol,open,after,r23,memory,C,C,C,1,1,correct
+smol,open,duration,r24,memory,C,A,C,0,0,other duration error
+muse,open,after,r01,blind,B,A,B,0,0,skipped neighbor
+muse,open,before,r02,blind,A,C,A,0,0,skipped neighbor
+muse,open,before,r03,blind,C,C,C,1,1,correct
+muse,open,duration,r04,blind,C,C,C,1,1,correct
+muse,open,before,r05,blind,B,B,B,1,1,correct
+muse,open,duration,r06,blind,B,D,B,0,0,other duration error
+muse,open,duration,r07,blind,C,C,C,1,1,correct
+muse,open,duration,r08,blind,C,A,C,0,0,other duration error
+muse,open,duration,r09,blind,C,D,C,0,0,chose shortest duration
+muse,open,before,r10,blind,C,B,C,0,0,other side
+muse,open,after,r11,blind,B,C,B,0,0,skipped neighbor
+muse,open,after,r12,blind,B,B,B,1,1,correct
+muse,open,after,r13,blind,B,A,B,0,0,chose anchor
+muse,open,duration,r14,blind,C,B,C,0,0,chose shortest duration
+muse,open,before,r15,blind,A,A,A,1,1,correct
+muse,open,after,r16,blind,B,B,B,1,1,correct
+muse,open,before,r17,blind,B,D,B,0,0,opposite neighbor
+muse,open,before,r18,blind,C,D,C,0,0,skipped neighbor
+muse,open,before,r19,blind,C,A,C,0,0,skipped neighbor
+muse,open,after,r20,blind,B,D,B,0,0,skipped neighbor
+muse,open,duration,r21,blind,B,B,B,1,1,correct
+muse,open,after,r22,blind,B,D,B,0,0,opposite neighbor
+muse,open,after,r23,blind,B,C,B,0,0,chose anchor
+muse,open,duration,r24,blind,C,A,C,0,0,other duration error
+muse,open,after,r01,direct,B,A,B,0,0,skipped neighbor
+muse,open,before,r02,direct,B,C,B,0,0,chose anchor
+muse,open,before,r03,direct,C,C,C,1,1,correct
+muse,open,duration,r04,direct,B,C,B,0,0,chose shortest duration
+muse,open,before,r05,direct,C,B,C,0,0,skipped neighbor
+muse,open,duration,r06,direct,B,D,B,0,0,other duration error
+muse,open,duration,r07,direct,B,C,B,0,0,chose shortest duration
+muse,open,duration,r08,direct,B,A,B,0,0,chose shortest duration
+muse,open,duration,r09,direct,B,D,B,0,0,other duration error
+muse,open,before,r10,direct,C,B,C,0,0,other side
+muse,open,after,r11,direct,B,C,B,0,0,skipped neighbor
+muse,open,after,r12,direct,B,B,B,1,1,correct
+muse,open,after,r13,direct,B,A,B,0,0,chose anchor
+muse,open,duration,r14,direct,B,B,B,1,1,correct
+muse,open,before,r15,direct,B,A,B,0,0,chose anchor
+muse,open,after,r16,direct,C,B,C,0,0,opposite neighbor
+muse,open,before,r17,direct,B,D,B,0,0,opposite neighbor
+muse,open,before,r18,direct,A,D,A,0,0,opposite neighbor
+muse,open,before,r19,direct,A,A,A,1,1,correct
+muse,open,after,r20,direct,B,D,B,0,0,skipped neighbor
+muse,open,duration,r21,direct,B,B,B,1,1,correct
+muse,open,after,r22,direct,C,D,C,0,0,other side
+muse,open,after,r23,direct,B,C,B,0,0,chose anchor
+muse,open,duration,r24,direct,B,A,B,0,0,chose shortest duration
+muse,open,after,r01,adaptive,B,A,B,0,0,skipped neighbor
+muse,open,before,r02,adaptive,B,C,B,0,0,chose anchor
+muse,open,before,r03,adaptive,C,C,C,1,1,correct
+muse,open,duration,r04,adaptive,B,C,B,0,0,chose shortest duration
+muse,open,before,r05,adaptive,C,B,C,0,0,skipped neighbor
+muse,open,duration,r06,adaptive,B,D,B,0,0,other duration error
+muse,open,duration,r07,adaptive,B,C,B,0,0,chose shortest duration
+muse,open,duration,r08,adaptive,B,A,B,0,0,chose shortest duration
+muse,open,duration,r09,adaptive,B,D,B,0,0,other duration error
+muse,open,before,r10,adaptive,C,B,C,0,0,other side
+muse,open,after,r11,adaptive,B,C,B,0,0,skipped neighbor
+muse,open,after,r12,adaptive,B,B,B,1,1,correct
+muse,open,after,r13,adaptive,B,A,B,0,0,chose anchor
+muse,open,duration,r14,adaptive,B,B,B,1,1,correct
+muse,open,before,r15,adaptive,B,A,B,0,0,chose anchor
+muse,open,after,r16,adaptive,C,B,C,0,0,opposite neighbor
+muse,open,before,r17,adaptive,C,D,C,0,0,skipped neighbor
+muse,open,before,r18,adaptive,A,D,A,0,0,opposite neighbor
+muse,open,before,r19,adaptive,A,A,A,1,1,correct
+muse,open,after,r20,adaptive,B,D,B,0,0,skipped neighbor
+muse,open,duration,r21,adaptive,B,B,B,1,1,correct
+muse,open,after,r22,adaptive,C,D,C,0,0,other side
+muse,open,after,r23,adaptive,B,C,B,0,0,chose anchor
+muse,open,duration,r24,adaptive,B,A,B,0,0,chose shortest duration
+muse,open,after,r01,dense,B,A,B,0,0,skipped neighbor
+muse,open,before,r02,dense,B,C,B,0,0,chose anchor
+muse,open,before,r03,dense,C,C,C,1,1,correct
+muse,open,duration,r04,dense,B,C,B,0,0,chose shortest duration
+muse,open,before,r05,dense,B,B,B,1,1,correct
+muse,open,duration,r06,dense,B,D,B,0,0,other duration error
+muse,open,duration,r07,dense,B,C,B,0,0,chose shortest duration
+muse,open,duration,r08,dense,B,A,B,0,0,chose shortest duration
+muse,open,duration,r09,dense,B,D,B,0,0,other duration error
+muse,open,before,r10,dense,C,B,C,0,0,other side
+muse,open,after,r11,dense,B,C,B,0,0,skipped neighbor
+muse,open,after,r12,dense,B,B,B,1,1,correct
+muse,open,after,r13,dense,B,A,B,0,0,chose anchor
+muse,open,duration,r14,dense,B,B,B,1,1,correct
+muse,open,before,r15,dense,B,A,B,0,0,chose anchor
+muse,open,after,r16,dense,B,B,B,1,1,correct
+muse,open,before,r17,dense,B,D,B,0,0,opposite neighbor
+muse,open,before,r18,dense,A,D,A,0,0,opposite neighbor
+muse,open,before,r19,dense,A,A,A,1,1,correct
+muse,open,after,r20,dense,B,D,B,0,0,skipped neighbor
+muse,open,duration,r21,dense,B,B,B,1,1,correct
+muse,open,after,r22,dense,B,D,B,0,0,opposite neighbor
+muse,open,after,r23,dense,B,C,B,0,0,chose anchor
+muse,open,duration,r24,dense,B,A,B,0,0,chose shortest duration
+muse,open,after,r01,event,B,A,B,0,0,skipped neighbor
+muse,open,before,r02,event,B,C,B,0,0,chose anchor
+muse,open,before,r03,event,C,C,C,1,1,correct
+muse,open,duration,r04,event,B,C,B,0,0,chose shortest duration
+muse,open,before,r05,event,C,B,C,0,0,skipped neighbor
+muse,open,duration,r06,event,B,D,B,0,0,other duration error
+muse,open,duration,r07,event,B,C,B,0,0,chose shortest duration
+muse,open,duration,r08,event,B,A,B,0,0,chose shortest duration
+muse,open,duration,r09,event,B,D,B,0,0,other duration error
+muse,open,before,r10,event,C,B,C,0,0,other side
+muse,open,after,r11,event,B,C,B,0,0,skipped neighbor
+muse,open,after,r12,event,B,B,B,1,1,correct
+muse,open,after,r13,event,B,A,B,0,0,chose anchor
+muse,open,duration,r14,event,B,B,B,1,1,correct
+muse,open,before,r15,event,B,A,B,0,0,chose anchor
+muse,open,after,r16,event,C,B,C,0,0,opposite neighbor
+muse,open,before,r17,event,B,D,B,0,0,opposite neighbor
+muse,open,before,r18,event,A,D,A,0,0,opposite neighbor
+muse,open,before,r19,event,C,A,C,0,0,skipped neighbor
+muse,open,after,r20,event,B,D,B,0,0,skipped neighbor
+muse,open,duration,r21,event,B,B,B,1,1,correct
+muse,open,after,r22,event,C,D,C,0,0,other side
+muse,open,after,r23,event,B,C,B,0,0,chose anchor
+muse,open,duration,r24,event,B,A,B,0,0,chose shortest duration
+muse,open,after,r01,identity,B,A,B,0,0,skipped neighbor
+muse,open,before,r02,identity,B,C,B,0,0,chose anchor
+muse,open,before,r03,identity,C,C,C,1,1,correct
+muse,open,duration,r04,identity,B,C,B,0,0,chose shortest duration
+muse,open,before,r05,identity,C,B,C,0,0,skipped neighbor
+muse,open,duration,r06,identity,B,D,B,0,0,other duration error
+muse,open,duration,r07,identity,B,C,B,0,0,chose shortest duration
+muse,open,duration,r08,identity,B,A,B,0,0,chose shortest duration
+muse,open,duration,r09,identity,B,D,B,0,0,other duration error
+muse,open,before,r10,identity,C,B,C,0,0,other side
+muse,open,after,r11,identity,B,C,B,0,0,skipped neighbor
+muse,open,after,r12,identity,B,B,B,1,1,correct
+muse,open,after,r13,identity,C,A,C,0,0,opposite neighbor
+muse,open,duration,r14,identity,B,B,B,1,1,correct
+muse,open,before,r15,identity,B,A,B,0,0,chose anchor
+muse,open,after,r16,identity,C,B,C,0,0,opposite neighbor
+muse,open,before,r17,identity,C,D,C,0,0,skipped neighbor
+muse,open,before,r18,identity,B,D,B,0,0,chose anchor
+muse,open,before,r19,identity,B,A,B,0,0,chose anchor
+muse,open,after,r20,identity,B,D,B,0,0,skipped neighbor
+muse,open,duration,r21,identity,B,B,B,1,1,correct
+muse,open,after,r22,identity,C,D,C,0,0,other side
+muse,open,after,r23,identity,C,C,C,1,1,correct
+muse,open,duration,r24,identity,B,A,B,0,0,chose shortest duration
+muse,open,after,r01,timeline,B,A,B,0,0,skipped neighbor
+muse,open,before,r02,timeline,C,C,C,1,1,correct
+muse,open,before,r03,timeline,C,C,C,1,1,correct
+muse,open,duration,r04,timeline,C,C,C,1,1,correct
+muse,open,before,r05,timeline,B,B,B,1,1,correct
+muse,open,duration,r06,timeline,D,D,D,1,1,correct
+muse,open,duration,r07,timeline,C,C,C,1,1,correct
+muse,open,duration,r08,timeline,C,A,C,0,0,other duration error
+muse,open,duration,r09,timeline,C,D,C,0,0,chose shortest duration
+muse,open,before,r10,timeline,B,B,B,1,1,correct
+muse,open,after,r11,timeline,C,C,C,1,1,correct
+muse,open,after,r12,timeline,B,B,B,1,1,correct
+muse,open,after,r13,timeline,A,A,A,1,1,correct
+muse,open,duration,r14,timeline,B,B,B,1,1,correct
+muse,open,before,r15,timeline,A,A,A,1,1,correct
+muse,open,after,r16,timeline,B,B,B,1,1,correct
+muse,open,before,r17,timeline,C,D,C,0,0,skipped neighbor
+muse,open,before,r18,timeline,D,D,D,1,1,correct
+muse,open,before,r19,timeline,C,A,C,0,0,skipped neighbor
+muse,open,after,r20,timeline,D,D,D,1,1,correct
+muse,open,duration,r21,timeline,B,B,B,1,1,correct
+muse,open,after,r22,timeline,D,D,D,1,1,correct
+muse,open,after,r23,timeline,C,C,C,1,1,correct
+muse,open,duration,r24,timeline,D,A,D,0,0,other duration error
+muse,open,after,r01,memory,B,A,B,0,0,skipped neighbor
+muse,open,before,r02,memory,C,C,C,1,1,correct
+muse,open,before,r03,memory,C,C,C,1,1,correct
+muse,open,duration,r04,memory,B,C,B,0,0,chose shortest duration
+muse,open,before,r05,memory,B,B,B,1,1,correct
+muse,open,duration,r06,memory,B,D,B,0,0,other duration error
+muse,open,duration,r07,memory,B,C,B,0,0,chose shortest duration
+muse,open,duration,r08,memory,B,A,B,0,0,chose shortest duration
+muse,open,duration,r09,memory,B,D,B,0,0,other duration error
+muse,open,before,r10,memory,C,B,C,0,0,other side
+muse,open,after,r11,memory,B,C,B,0,0,skipped neighbor
+muse,open,after,r12,memory,B,B,B,1,1,correct
+muse,open,after,r13,memory,B,A,B,0,0,chose anchor
+muse,open,duration,r14,memory,B,B,B,1,1,correct
+muse,open,before,r15,memory,C,A,C,0,0,opposite neighbor
+muse,open,after,r16,memory,B,B,B,1,1,correct
+muse,open,before,r17,memory,C,D,C,0,0,skipped neighbor
+muse,open,before,r18,memory,A,D,A,0,0,opposite neighbor
+muse,open,before,r19,memory,A,A,A,1,1,correct
+muse,open,after,r20,memory,B,D,B,0,0,skipped neighbor
+muse,open,duration,r21,memory,B,B,B,1,1,correct
+muse,open,after,r22,memory,C,D,C,0,0,other side
+muse,open,after,r23,memory,B,C,B,0,0,chose anchor
+muse,open,duration,r24,memory,B,A,B,0,0,chose shortest duration

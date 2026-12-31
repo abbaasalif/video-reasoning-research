@@ -1,0 +1,231 @@
+﻿tag,subset,arm,base,n,correct,baseline,wins,losses,change,low,high
+claude,all,semantic,direct,104,63,75,5,17,-11.54,-21.5,-2.78
+claude,all,semantic,persist,104,63,63,4,4,0.0,-5.0,5.61
+claude,all,semantic,focus,104,63,65,4,6,-1.92,-8.0,3.96
+claude,all,retry_semantic,direct,104,78,75,3,0,2.88,0.0,6.36
+claude,all,retry_semantic,retry_focus,104,78,80,1,3,-1.92,-5.88,1.87
+claude,original,semantic,direct,40,17,16,3,2,2.5,-8.11,13.05
+claude,original,semantic,persist,40,17,18,1,2,-2.5,-10.81,5.41
+claude,original,semantic,focus,40,17,18,2,3,-2.5,-13.51,7.89
+claude,original,retry_semantic,direct,40,18,16,2,0,5.0,0.0,11.9
+claude,original,retry_semantic,retry_focus,40,18,20,1,3,-5.0,-15.38,4.88
+claude,authored,semantic,direct,64,46,59,2,15,-20.31,-32.81,-7.81
+claude,authored,semantic,persist,64,46,45,3,2,1.56,-4.69,7.81
+claude,authored,semantic,focus,64,46,47,2,3,-1.56,-7.81,4.69
+claude,authored,retry_semantic,direct,64,60,59,1,0,1.56,0.0,4.69
+claude,authored,retry_semantic,retry_focus,64,60,60,0,0,0.0,0.0,0.0
+claude,both,semantic,direct,32,17,27,2,12,-31.25,-50.0,-12.5
+claude,both,semantic,persist,32,17,16,2,1,3.12,-6.25,12.5
+claude,both,semantic,focus,32,17,16,2,1,3.12,-6.25,12.5
+claude,both,retry_semantic,direct,32,28,27,1,0,3.12,0.0,9.38
+claude,both,retry_semantic,retry_focus,32,28,28,0,0,0.0,0.0,0.0
+sonnet,all,semantic,direct,104,84,84,7,7,0.0,-7.55,7.48
+sonnet,all,semantic,persist,104,84,87,3,6,-2.88,-8.49,2.86
+sonnet,all,semantic,focus,104,84,87,3,6,-2.88,-7.84,1.96
+sonnet,all,retry_semantic,direct,104,88,84,4,0,3.85,0.91,8.0
+sonnet,all,retry_semantic,retry_focus,104,88,87,2,1,0.96,0.0,3.09
+sonnet,original,semantic,direct,40,26,27,4,5,-2.5,-18.42,13.16
+sonnet,original,semantic,persist,40,26,29,2,5,-7.5,-19.51,5.26
+sonnet,original,semantic,focus,40,26,28,3,5,-5.0,-16.67,7.5
+sonnet,original,retry_semantic,direct,40,30,27,3,0,7.5,0.0,16.22
+sonnet,original,retry_semantic,retry_focus,40,30,29,2,1,2.5,0.0,8.11
+sonnet,authored,semantic,direct,64,58,57,3,2,1.56,-4.69,7.81
+sonnet,authored,semantic,persist,64,58,58,1,1,0.0,-4.69,4.69
+sonnet,authored,semantic,focus,64,58,59,0,1,-1.56,-4.69,0.0
+sonnet,authored,retry_semantic,direct,64,58,57,1,0,1.56,0.0,4.69
+sonnet,authored,retry_semantic,retry_focus,64,58,58,0,0,0.0,0.0,0.0
+sonnet,both,semantic,direct,32,26,27,1,2,-3.12,-15.62,6.25
+sonnet,both,semantic,persist,32,26,27,0,1,-3.12,-9.38,0.0
+sonnet,both,semantic,focus,32,26,27,0,1,-3.12,-9.38,0.0
+sonnet,both,retry_semantic,direct,32,27,27,0,0,0.0,0.0,0.0
+sonnet,both,retry_semantic,retry_focus,32,27,27,0,0,0.0,0.0,0.0
+qwen25,all,semantic,direct,104,63,64,10,11,-0.96,-9.0,7.27
+qwen25,all,semantic,persist,104,63,70,1,8,-6.73,-12.38,-1.87
+qwen25,all,semantic,focus,104,63,70,1,8,-6.73,-12.0,-1.85
+qwen25,all,retry_semantic,direct,104,64,64,0,0,0.0,0.0,0.0
+qwen25,all,retry_semantic,retry_focus,104,64,64,0,0,0.0,0.0,0.0
+qwen25,original,semantic,direct,40,22,25,1,4,-7.5,-17.95,2.63
+qwen25,original,semantic,persist,40,22,26,1,5,-10.0,-21.43,0.0
+qwen25,original,semantic,focus,40,22,23,1,2,-2.5,-10.53,5.41
+qwen25,original,retry_semantic,direct,40,25,25,0,0,0.0,0.0,0.0
+qwen25,original,retry_semantic,retry_focus,40,25,25,0,0,0.0,0.0,0.0
+qwen25,authored,semantic,direct,64,41,39,9,7,3.12,-9.38,14.06
+qwen25,authored,semantic,persist,64,41,44,0,3,-4.69,-9.38,0.0
+qwen25,authored,semantic,focus,64,41,47,0,6,-9.38,-17.19,-3.12
+qwen25,authored,retry_semantic,direct,64,39,39,0,0,0.0,0.0,0.0
+qwen25,authored,retry_semantic,retry_focus,64,39,39,0,0,0.0,0.0,0.0
+qwen25,both,semantic,direct,32,11,8,7,4,9.38,-9.38,28.12
+qwen25,both,semantic,persist,32,11,14,0,3,-9.38,-18.75,0.0
+qwen25,both,semantic,focus,32,11,16,0,5,-15.62,-28.12,-3.12
+qwen25,both,retry_semantic,direct,32,8,8,0,0,0.0,0.0,0.0
+qwen25,both,retry_semantic,retry_focus,32,8,8,0,0,0.0,0.0,0.0
+qwen3,all,semantic,direct,104,23,38,4,19,-14.42,-22.64,-6.12
+qwen3,all,semantic,persist,104,23,20,3,0,2.88,0.0,6.61
+qwen3,all,semantic,focus,104,23,19,4,0,3.85,0.9,7.92
+qwen3,all,retry_semantic,direct,104,39,38,1,0,0.96,0.0,3.0
+qwen3,all,retry_semantic,retry_focus,104,39,38,1,0,0.96,0.0,3.0
+qwen3,original,semantic,direct,40,19,19,3,3,0.0,-11.9,12.82
+qwen3,original,semantic,persist,40,19,16,3,0,7.5,0.0,16.67
+qwen3,original,semantic,focus,40,19,16,3,0,7.5,0.0,16.67
+qwen3,original,retry_semantic,direct,40,19,19,0,0,0.0,0.0,0.0
+qwen3,original,retry_semantic,retry_focus,40,19,19,0,0,0.0,0.0,0.0
+qwen3,authored,semantic,direct,64,4,19,1,16,-23.44,-34.38,-12.5
+qwen3,authored,semantic,persist,64,4,4,0,0,0.0,0.0,0.0
+qwen3,authored,semantic,focus,64,4,3,1,0,1.56,0.0,4.69
+qwen3,authored,retry_semantic,direct,64,20,19,1,0,1.56,0.0,4.69
+qwen3,authored,retry_semantic,retry_focus,64,20,19,1,0,1.56,0.0,4.69
+qwen3,both,semantic,direct,32,0,2,0,2,-6.25,-15.62,0.0
+qwen3,both,semantic,persist,32,0,0,0,0,0.0,0.0,0.0
+qwen3,both,semantic,focus,32,0,0,0,0,0.0,0.0,0.0
+qwen3,both,retry_semantic,direct,32,2,2,0,0,0.0,0.0,0.0
+qwen3,both,retry_semantic,retry_focus,32,2,2,0,0,0.0,0.0,0.0
+qwen35,all,semantic,direct,104,45,25,25,5,19.23,9.8,28.43
+qwen35,all,semantic,persist,104,45,42,9,6,2.88,-4.0,9.52
+qwen35,all,semantic,focus,104,45,46,6,7,-0.96,-7.55,5.46
+qwen35,all,retry_semantic,direct,104,48,25,23,0,22.12,14.68,29.9
+qwen35,all,retry_semantic,retry_focus,104,48,47,5,4,0.96,-3.92,5.94
+qwen35,original,semantic,direct,40,17,17,5,5,0.0,-15.79,15.0
+qwen35,original,semantic,persist,40,17,18,3,4,-2.5,-16.22,9.52
+qwen35,original,semantic,focus,40,17,19,1,3,-5.0,-14.63,4.65
+qwen35,original,retry_semantic,direct,40,20,17,3,0,7.5,0.0,16.67
+qwen35,original,retry_semantic,retry_focus,40,20,20,0,0,0.0,0.0,0.0
+qwen35,authored,semantic,direct,64,28,8,20,0,31.25,20.31,42.19
+qwen35,authored,semantic,persist,64,28,24,6,2,6.25,-1.56,14.06
+qwen35,authored,semantic,focus,64,28,27,5,4,1.56,-6.25,9.38
+qwen35,authored,retry_semantic,direct,64,28,8,20,0,31.25,20.31,42.19
+qwen35,authored,retry_semantic,retry_focus,64,28,27,5,4,1.56,-6.25,9.38
+qwen35,both,semantic,direct,32,4,1,3,0,9.38,0.0,18.75
+qwen35,both,semantic,persist,32,4,4,1,1,0.0,-9.38,9.38
+qwen35,both,semantic,focus,32,4,5,1,2,-3.12,-15.62,6.25
+qwen35,both,retry_semantic,direct,32,4,1,3,0,9.38,0.0,18.75
+qwen35,both,retry_semantic,retry_focus,32,4,5,1,2,-3.12,-15.62,6.25
+qwen4,all,semantic,direct,104,62,52,21,11,9.62,0.0,18.81
+qwen4,all,semantic,persist,104,62,56,10,4,5.77,-0.98,12.5
+qwen4,all,semantic,focus,104,62,53,11,2,8.65,2.04,16.04
+qwen4,all,retry_semantic,direct,104,69,52,17,0,16.35,10.1,22.73
+qwen4,all,retry_semantic,retry_focus,104,69,65,5,1,3.85,0.0,8.49
+qwen4,original,semantic,direct,40,22,23,4,5,-2.5,-15.79,10.53
+qwen4,original,semantic,persist,40,22,22,3,3,0.0,-13.16,11.9
+qwen4,original,semantic,focus,40,22,19,4,1,7.5,-2.63,18.42
+qwen4,original,retry_semantic,direct,40,26,23,3,0,7.5,0.0,15.56
+qwen4,original,retry_semantic,retry_focus,40,26,24,2,0,5.0,0.0,12.2
+qwen4,authored,semantic,direct,64,40,29,17,6,17.19,4.69,29.69
+qwen4,authored,semantic,persist,64,40,34,7,1,9.38,1.56,17.19
+qwen4,authored,semantic,focus,64,40,34,7,1,9.38,1.56,18.75
+qwen4,authored,retry_semantic,direct,64,43,29,14,0,21.88,14.06,29.69
+qwen4,authored,retry_semantic,retry_focus,64,43,41,3,1,3.12,-3.12,9.38
+qwen4,both,semantic,direct,32,12,8,8,4,12.5,-9.38,31.25
+qwen4,both,semantic,persist,32,12,8,4,0,12.5,3.12,25.0
+qwen4,both,semantic,focus,32,12,10,3,1,6.25,-6.25,18.75
+qwen4,both,retry_semantic,direct,32,14,8,6,0,18.75,6.25,31.25
+qwen4,both,retry_semantic,retry_focus,32,14,14,1,1,0.0,-9.38,9.38
+smol,all,semantic,direct,104,38,34,12,8,3.85,-4.43,12.5
+smol,all,semantic,persist,104,38,38,4,4,0.0,-4.72,4.72
+smol,all,semantic,focus,104,38,41,0,3,-2.88,-6.36,0.0
+smol,all,retry_semantic,direct,104,38,34,4,0,3.85,0.93,7.69
+smol,all,retry_semantic,retry_focus,104,38,39,0,1,-0.96,-3.0,0.0
+smol,original,semantic,direct,40,12,9,3,0,7.5,0.0,16.67
+smol,original,semantic,persist,40,12,14,0,2,-5.0,-11.9,0.0
+smol,original,semantic,focus,40,12,12,0,0,0.0,0.0,0.0
+smol,original,retry_semantic,direct,40,9,9,0,0,0.0,0.0,0.0
+smol,original,retry_semantic,retry_focus,40,9,9,0,0,0.0,0.0,0.0
+smol,authored,semantic,direct,64,26,25,9,8,1.56,-10.94,14.06
+smol,authored,semantic,persist,64,26,24,4,2,3.12,-3.12,9.38
+smol,authored,semantic,focus,64,26,29,0,3,-4.69,-9.38,0.0
+smol,authored,retry_semantic,direct,64,29,25,4,0,6.25,1.56,12.5
+smol,authored,retry_semantic,retry_focus,64,29,30,0,1,-1.56,-4.69,0.0
+smol,both,semantic,direct,32,6,1,5,0,15.62,3.12,28.12
+smol,both,semantic,persist,32,6,4,2,0,6.25,0.0,15.62
+smol,both,semantic,focus,32,6,7,0,1,-3.12,-9.38,0.0
+smol,both,retry_semantic,direct,32,3,1,2,0,6.25,0.0,15.62
+smol,both,retry_semantic,retry_focus,32,3,4,0,1,-3.12,-9.38,0.0
+muse,all,semantic,direct,104,69,69,9,9,0.0,-8.0,7.92
+muse,all,semantic,persist,104,69,72,2,5,-2.88,-7.84,1.9
+muse,all,semantic,focus,104,69,69,3,3,0.0,-4.72,4.72
+muse,all,retry_semantic,direct,104,70,69,1,0,0.96,0.0,3.0
+muse,all,retry_semantic,retry_focus,104,70,70,0,0,0.0,0.0,0.0
+muse,original,semantic,direct,40,23,25,1,3,-5.0,-15.38,4.76
+muse,original,semantic,persist,40,23,23,2,2,0.0,-10.26,10.0
+muse,original,semantic,focus,40,23,23,1,1,0.0,-7.89,6.67
+muse,original,retry_semantic,direct,40,25,25,0,0,0.0,0.0,0.0
+muse,original,retry_semantic,retry_focus,40,25,25,0,0,0.0,0.0,0.0
+muse,authored,semantic,direct,64,46,44,8,6,3.12,-7.81,14.06
+muse,authored,semantic,persist,64,46,49,0,3,-4.69,-10.94,0.0
+muse,authored,semantic,focus,64,46,46,2,2,0.0,-6.25,6.25
+muse,authored,retry_semantic,direct,64,45,44,1,0,1.56,0.0,4.69
+muse,authored,retry_semantic,retry_focus,64,45,45,0,0,0.0,0.0,0.0
+muse,both,semantic,direct,32,14,14,6,6,0.0,-21.88,21.88
+muse,both,semantic,persist,32,14,17,0,3,-9.38,-21.88,0.0
+muse,both,semantic,focus,32,14,14,2,2,0.0,-12.5,12.5
+muse,both,retry_semantic,direct,32,14,14,0,0,0.0,0.0,0.0
+muse,both,retry_semantic,retry_focus,32,14,14,0,0,0.0,0.0,0.0
+all,all,semantic,direct,832,447,441,93,87,0.72,-2.5,4.08
+all,all,semantic,persist,832,447,448,36,37,-0.12,-2.3,2.16
+all,all,semantic,focus,832,447,450,32,35,-0.36,-2.45,1.84
+all,all,retry_semantic,direct,832,494,441,53,0,6.37,4.72,8.05
+all,all,retry_semantic,retry_focus,832,494,490,14,10,0.48,-0.51,1.58
+all,original,semantic,direct,320,158,161,24,27,-0.94,-5.49,3.53
+all,original,semantic,persist,320,158,166,15,23,-2.5,-6.25,1.22
+all,original,semantic,focus,320,158,158,15,15,0.0,-3.75,3.75
+all,original,retry_semantic,direct,320,172,161,11,0,3.44,1.35,5.65
+all,original,retry_semantic,retry_focus,320,172,171,5,4,0.31,-1.32,1.88
+all,authored,semantic,direct,512,289,280,69,60,1.76,-2.54,6.45
+all,authored,semantic,persist,512,289,282,21,14,1.37,-1.17,4.1
+all,authored,semantic,focus,512,289,292,17,20,-0.59,-3.12,1.95
+all,authored,retry_semantic,direct,512,322,280,42,0,8.2,6.05,10.36
+all,authored,retry_semantic,retry_focus,512,322,319,9,6,0.59,-0.78,1.95
+all,both,semantic,direct,256,90,88,32,30,0.78,-5.08,7.03
+all,both,semantic,persist,256,90,90,9,9,0.0,-3.91,3.91
+all,both,semantic,focus,256,90,95,8,13,-1.95,-5.47,1.56
+all,both,retry_semantic,direct,256,100,88,12,0,4.69,2.34,7.42
+all,both,retry_semantic,retry_focus,256,100,102,2,4,-0.78,-2.73,1.56
+all,NExT-QA,semantic,direct,544,283,290,47,54,-1.29,-5.03,2.62
+all,NExT-QA,semantic,persist,544,283,278,31,26,0.92,-1.92,3.93
+all,NExT-QA,semantic,focus,544,283,285,26,28,-0.37,-3.27,2.46
+all,NExT-QA,retry_semantic,direct,544,317,290,27,0,4.96,2.98,7.03
+all,NExT-QA,retry_semantic,retry_focus,544,317,315,10,8,0.37,-0.92,1.58
+all,Video-MME,semantic,direct,288,164,151,46,33,4.51,-1.07,11.11
+all,Video-MME,semantic,persist,288,164,170,5,11,-2.08,-5.21,0.94
+all,Video-MME,semantic,focus,288,164,165,6,7,-0.35,-3.29,2.5
+all,Video-MME,retry_semantic,direct,288,177,151,26,0,9.03,6.25,11.86
+all,Video-MME,retry_semantic,retry_focus,288,177,175,4,2,0.69,-1.07,2.7
+all,before,semantic,direct,288,161,159,32,30,0.69,-5.9,7.99
+all,before,semantic,persist,288,161,157,10,6,1.39,-1.39,4.17
+all,before,semantic,focus,288,161,159,7,5,0.69,-2.08,3.82
+all,before,retry_semantic,direct,288,179,159,20,0,6.94,3.82,10.42
+all,before,retry_semantic,retry_focus,288,179,178,2,1,0.35,-0.69,1.39
+all,after,semantic,direct,544,286,282,61,57,0.74,-3.21,4.82
+all,after,semantic,persist,544,286,291,26,31,-0.92,-3.86,2.02
+all,after,semantic,focus,544,286,291,25,30,-0.92,-4.23,2.27
+all,after,retry_semantic,direct,544,315,282,33,0,6.07,4.17,8.21
+all,after,retry_semantic,retry_focus,544,315,312,12,9,0.55,-1.09,2.24
+all,original before,semantic,direct,32,11,10,2,1,3.12,-6.25,12.5
+all,original before,semantic,persist,32,11,15,0,4,-12.5,-21.88,-3.12
+all,original before,semantic,focus,32,11,14,0,3,-9.38,-18.75,0.0
+all,original before,retry_semantic,direct,32,10,10,0,0,0.0,0.0,0.0
+all,original before,retry_semantic,retry_focus,32,10,11,0,1,-3.12,-9.38,0.0
+all,original after,semantic,direct,288,147,151,22,26,-1.39,-6.43,3.41
+all,original after,semantic,persist,288,147,151,15,19,-1.39,-5.56,2.78
+all,original after,semantic,focus,288,147,144,15,12,1.04,-3.31,5.07
+all,original after,retry_semantic,direct,288,162,151,11,0,3.82,1.47,6.25
+all,original after,retry_semantic,retry_focus,288,162,160,5,3,0.69,-1.01,2.3
+all,original NExT-QA,semantic,direct,288,144,147,21,24,-1.04,-6.06,3.68
+all,original NExT-QA,semantic,persist,288,144,148,15,19,-1.39,-5.3,2.73
+all,original NExT-QA,semantic,focus,288,144,144,15,15,0.0,-4.17,4.17
+all,original NExT-QA,retry_semantic,direct,288,158,147,11,0,3.82,1.56,6.25
+all,original NExT-QA,retry_semantic,retry_focus,288,158,157,5,4,0.35,-1.47,2.08
+all,original Video-MME,semantic,direct,32,14,14,3,3,0.0,-9.38,9.38
+all,original Video-MME,semantic,persist,32,14,18,0,4,-12.5,-21.88,-3.12
+all,original Video-MME,semantic,focus,32,14,14,0,0,0.0,0.0,0.0
+all,original Video-MME,retry_semantic,direct,32,14,14,0,0,0.0,0.0,0.0
+all,original Video-MME,retry_semantic,retry_focus,32,14,14,0,0,0.0,0.0,0.0
+all,authored NExT-QA,semantic,direct,256,139,143,26,30,-1.56,-7.03,4.3
+all,authored NExT-QA,semantic,persist,256,139,130,16,7,3.52,-0.39,7.81
+all,authored NExT-QA,semantic,focus,256,139,141,11,13,-0.78,-4.69,3.12
+all,authored NExT-QA,retry_semantic,direct,256,159,143,16,0,6.25,3.12,9.77
+all,authored NExT-QA,retry_semantic,retry_focus,256,159,158,5,4,0.39,-1.17,1.95
+all,authored Video-MME,semantic,direct,256,150,137,43,30,5.08,-1.17,12.11
+all,authored Video-MME,semantic,persist,256,150,152,5,7,-0.78,-3.52,1.95
+all,authored Video-MME,semantic,focus,256,150,151,6,7,-0.39,-3.91,2.73
+all,authored Video-MME,retry_semantic,direct,256,163,137,26,0,10.16,7.42,13.28
+all,authored Video-MME,retry_semantic,retry_focus,256,163,161,4,2,0.78,-1.17,3.12

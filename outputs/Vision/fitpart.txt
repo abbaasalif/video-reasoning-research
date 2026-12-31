@@ -1,0 +1,111 @@
+vision=model.model.visual
+target_names=['model.visual.blocks.%d.attn.proj'%(len(vision.blocks)-1),'model.visual.merger.linear_fc2']
+params={n:p for n,p in model.named_parameters() if n.rsplit('.',1)[0] in target_names}
+print('dense training',[(n,list(p.shape))for n,p in params.items()])
+assert len(params)==4 and all(n.startswith('model.visual.') for n in params)
+original={k:p.detach().clone() for k,p in params.items()}
+@torch.no_grad()
+def swap(weights):
+    for k,p in params.items():p.copy_(weights[k])
+def zipout(name,files):
+    with zipfile.ZipFile(name+'.tmp','w',8)as z:
+        for f in files:z.write(f)
+    Path(name+'.tmp').replace(name)
+def encode(batch):
+    crops=[]
+    for r in batch:
+        b=Path(r['hash']+'.jpg').read_bytes();assert H(b)==r['hash']
+        img=Image.open(io.BytesIO(b)).convert('RGB');assert img.size==(576,256)
+        for y in [0,128]:
+            for x in [0,192,384]:crops.append(img.crop((x,y,x+192,y+128)))
+    b=proc.image_processor(images=crops,return_tensors='pt',do_resize=False)
+    grid=b['image_grid_thw'].to('cuda')
+    assert (grid==torch.tensor([1,8,12],device='cuda')).all()
+    return vision(b['pixel_values'].to('cuda',dtype=dtype),grid_thw=grid,return_dict=True).pooler_output.view(len(batch),6,24,-1)
+F=nn.functional
+def rank_views(z,batch):
+    # Cosine similarity averaged over local visual tokens and a global image descriptor.
+    z=z.float()
+    z=F.normalize(torch.cat([z,z.mean(2,keepdim=True)],dim=2),dim=-1)
+    targets=[];queries=[]
+    for i,r in enumerate(batch):
+        f=r['frames'];x=z[i];task=r['task']
+        if task=='near':q=x[2];t=f[2]
+        if task=='gap':q=(x[1]+x[2])*.5;t=(f[1]+f[2])*.5
+        if task=='direction':q=x[2]+.5*(x[2]-x[1]);t=2*f[2]-f[1]
+        targets.append(min(range(3),key=lambda j:abs(f[3+j]-t)))
+        queries.append(q)
+    query=F.normalize(torch.stack(queries),dim=-1)
+    s=(query[:,None]*z[:,3:]).sum(-1)
+    scores=(s[:,:,:24].mean(2)+s[:,:,24])*.5
+    return scores,torch.tensor(targets,device='cuda')
+@torch.no_grad()
+def check(val,weights):
+    out=[]
+    for i in range(0,len(val),12):
+        batch=val[i:i+12];swap(original);base=encode(batch);swap(weights);new=encode(batch)
+        before,y=rank_views(base,batch);after,_=rank_views(new,batch)
+        # The scorer must be equivariant to a cyclic candidate permutation.
+        rot=new[:,[0,1,2,4,5,3]]
+        rotated,_=rank_views(rot,batch)
+        assert torch.allclose(rotated,after[:,[1,2,0]],atol=1e-5)
+        align=F.cosine_similarity(base.float(),new.float(),dim=-1).mean((1,2))
+        for j,r in enumerate(batch):
+            out.append(dict(**r,target=int(y[j]),original=int(before[j].argmax()),tuned=int(after[j].argmax()),scores0=before[j].tolist(),scores1=after[j].tolist(),alignment=float(align[j])))
+    Path('validation.jsonl').write_text(''.join(json.dumps(x)+'\n'for x in out))
+    print('visual matching',len(out),[sum(r[m]==r['target']for r in out)for m in ['original','tuned']])
+def fit():
+    rows=load('ssl.json')
+    assert all(set(x)=={'frames','source','split','hash','task'} for x in rows)
+    train=[x for x in rows if x['split']=='train'];val=[x for x in rows if x['split']=='validation']
+    assert {r['source']for r in train}.isdisjoint(r['source']for r in val)
+    assert len(train)==943 and len(val)==216
+    # Adam operates on full-precision copies of the two dense maps, which are written back after each step.
+    master={k:nn.Parameter(p.detach().float().clone()) for k,p in params.items()}
+    for p in params.values():p.requires_grad_(True)
+    assert {k for k,p in model.named_parameters() if p.requires_grad}==set(params)
+    opt=torch.optim.AdamW(list(master.values()),weight_decay=0.)
+    bs=12;epochs=2;total=epochs*math.ceil(len(train)/bs)
+    step=0;t=time.time()
+    with open('steps.jsonl','w')as fp:
+        for epoch in range(epochs):
+            rng.shuffle(train)
+            for j in range(0,len(train),bs):
+                group=train[j:j+bs]
+                opt.zero_grad(set_to_none=True);model.zero_grad(set_to_none=True)
+                lr=4e-5*min(1,(step+1)/10)*(.55+.45*math.cos(math.pi*step/total))
+                opt.param_groups[0]['lr']=lr
+                with torch.no_grad():
+                    swap(original);anchor=encode(group);swap(master)
+                z=encode(group)
+                logits,y=rank_views(z,group)
+                contrast=F.cross_entropy(logits/.055,y)
+                drift=1-F.cosine_similarity(z.float(),anchor.float(),dim=-1).mean()
+                loss=contrast+1.0*drift
+                loss.backward()
+                for k,p in params.items():master[k].grad=p.grad.float()
+                norms={k:float(p.grad.norm())for k,p in master.items()}
+                norm=torch.nn.utils.clip_grad_norm_(list(master.values()),1.,error_if_nonfinite=True)
+                opt.step();step+=1
+                line=dict(step=step,epoch=epoch+1,n=len(group),loss=float(loss.detach()),drift=float(drift.detach()),lr=lr,grad=float(norm),grad_by_layer=norms,correct=int((logits.argmax(1)==y).sum()),elapsed=round(time.time()-t,2))
+                print(json.dumps(line),file=fp,flush=True)
+                if step%10==0 or step in [1,total]:print(step,total,line['loss'],line['drift'],line['elapsed'])
+    elapsed=time.time()-t
+    swap(master)
+    learned={k:p.detach().clone()for k,p in params.items()}
+    changes={k:dict(changed=int((p!=original[k]).sum()),numel=p.numel(),relative=float((p.float()-original[k].float()).norm()/original[k].float().norm()))for k,p in learned.items()}
+    print(changes);assert all(x['changed']>0 for x in changes.values())
+    save_file({k:p.cpu().contiguous()for k,p in learned.items()},'visual.safetensors')
+    info=dict(model=name,revision=rev,seed=seed,torch=str(torch.__version__),transformers=tr.__version__,device=device,dtype=str(dtype),params=sum(p.numel()for p in params.values()),changes=changes,steps=step,epochs=epochs,train=len(train),validation=len(val),training_seconds=elapsed,peak_bytes=torch.cuda.max_memory_allocated(),weights=H(Path('visual.safetensors').read_bytes()))
+    dump('hardware.json',info)
+    check(val,learned)
+    zipout('fit.zip',['validation.jsonl','steps.jsonl','hardware.json'])
+    raw=Path('visual.safetensors').read_bytes()
+    for i in range(0,len(raw),7000000):Path('weight%d.bin'%(i//7000000)).write_bytes(raw[i:i+7000000])
+if not Path('visual.safetensors').exists():
+    assert not Path('requests.json').exists()
+    fit();print('FINISHED training');sys.exit()
+assert H(Path('visual.safetensors').read_bytes())==load('hardware.json')['weights']
+learned=load_file('visual.safetensors',device='cuda:0')
+assert set(learned)==set(params)
+def active(flag):swap(learned if flag else original)

@@ -1,0 +1,5 @@
+﻿tag,successful_logged_calls,tokens_in,tokens_out,main_decisions,main_calls,sensitivity_calls
+claude,244,281112,124994,168,216,0
+sonnet,229,302639,190662,168,216,0
+gemini,265,1078339,17950,216,264,0
+neon,300,1221987,383393,216,264,0

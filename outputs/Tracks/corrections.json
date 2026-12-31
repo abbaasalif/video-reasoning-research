@@ -1,0 +1,122 @@
+{
+ "classic-car_3": {
+  "old": [
+   169,
+   118
+  ],
+  "new": [
+   152,
+   80
+  ],
+  "old_hash": "8c050e159381c0983f5caf0dcaf6e906795054b4d99415821e6ed1b60937226d",
+  "new_hash": "dcad848430cf082d323d916d103e268cb40d5962ac17228d33a1b8bdc594d767"
+ },
+ "color-run_2": {
+  "old": [
+   0,
+   118
+  ],
+  "new": [
+   30,
+   86
+  ],
+  "old_hash": "bb31de1455d4a9e65c1db0e577099a8eb997642c8fcd050ef313dd058341a3a9",
+  "new_hash": "ec31c2c1a12532c16badacb3289542ada3212021a1d1e07e27d013b645f4d62d"
+ },
+ "dancing_2": {
+  "old": [
+   192,
+   81
+  ],
+  "new": [
+   185,
+   84
+  ],
+  "old_hash": "ba6c008fab393e31ef00f926a3f4c31be70e42d3bc5373a96f5f041524c595f9",
+  "new_hash": "5e16530ed3dcbdfaa6dbd72a2c3db21f562dff970b9a06d1862fcea09e7a18f9"
+ },
+ "drone_1": {
+  "old": [
+   87,
+   118
+  ],
+  "new": [
+   85,
+   114
+  ],
+  "old_hash": "0888c4f6a437ca48769b6672028d9f3b805a345f21edf95074a20691a625a55f",
+  "new_hash": "8205d1c8383064499e0cfb3cb14a44c01db28d0ceb1265a17e0f3232ef6c3b4d"
+ },
+ "gold-fish_5": {
+  "old": [
+   132,
+   118
+  ],
+  "new": [
+   137,
+   107
+  ],
+  "old_hash": "2276bcccb4ba890a5301abf2192f8eb653925ad448139102a4a98dfe2a20f43d",
+  "new_hash": "40394dfcfca8ccd48096a3e52dfc558cbe4a18223a88718aea58af61f7317be9"
+ },
+ "kid-football_1": {
+  "old": [
+   103,
+   118
+  ],
+  "new": [
+   98,
+   97
+  ],
+  "old_hash": "fae1951a34ba825eea9d5979809dd1fb9ba165be871f6b864f9198b93644c47c",
+  "new_hash": "8dd1910ec1beb5d58ed9f5f8cc704184bcff8526558a30ed9d2b113eabef83d1"
+ },
+ "kid-football_2": {
+  "old": [
+   22,
+   118
+  ],
+  "new": [
+   20,
+   113
+  ],
+  "old_hash": "5e39ae13bb6cb6a46118bec56f52ad9ceebcbb5d9eec327c8e534c45b678396b",
+  "new_hash": "734d7d88e50314ef06f1cf686af3c6d2581bc5895dcd8a1fca3acab55b4bf808"
+ },
+ "koala_1": {
+  "old": [
+   66,
+   118
+  ],
+  "new": [
+   64,
+   100
+  ],
+  "old_hash": "66af2fbeb7f61e668ed0b80546143cc3b4056441c42b98ed577cd3ab6ed9301f",
+  "new_hash": "b24b4946f48793d860e9b71e6350dbd4e8d27f5ccac5276a7fa0c3d2637e0181"
+ },
+ "upside-down_2": {
+  "old": [
+   157,
+   118
+  ],
+  "new": [
+   135,
+   89
+  ],
+  "old_hash": "ce324139aed7f6091d8a68a7c8d3aeed4c2bba14c600a23ab27940555867443d",
+  "new_hash": "bc822a14630fd7d06fc0eed19a777d7e6d4e1ef27cc6396c6c955d8342426bb3"
+ },
+ "walking_1": {
+  "old": [
+   118,
+   118
+  ],
+  "new": [
+   118,
+   92
+  ],
+  "old_hash": "33f41b72b18462e12fd3c04ea8ec1abbf82a726c5b47522e938a06052f518531",
+  "new_hash": "85466c067b37fb56094b2e8280a05003685036860c4a4de791d1d0af13add714"
+ }
+}

@@ -1,0 +1,9 @@
+selector,reader,n,both,same,neither
+uniform,original,14,0,10,2
+uniform,tuned,14,0,9,2
+simulation,original,14,0,11,2
+simulation,tuned,14,1,9,1
+adapter,original,14,1,10,2
+adapter,tuned,14,1,8,1
+timeline,original,14,1,11,10
+timeline,tuned,14,1,11,10

@@ -1,0 +1,1178 @@
+[
+ {
+  "source": "video_8737",
+  "path": "../Inquiry/videos/v30.mp4",
+  "sha": "6c3f197f16e4976540881cf3dd977d10f8c31f5e2736e4e2d0316ba30088520d",
+  "split": "train"
+ },
+ {
+  "source": "video_8857",
+  "path": "../Chronicle/videos/r31.mp4",
+  "sha": "35e41df15aa5e1fee7db5550824742f927facf86952236257710bcf3750257c9",
+  "split": "train"
+ },
+ {
+  "source": "video_7638",
+  "path": "../Chronicle/videos/r12.mp4",
+  "sha": "80bf3012ac32ff08973c7998491308ee2f2213d558bd1ae2c0f6df06497f9fe9",
+  "split": "train"
+ },
+ {
+  "source": "video_7093",
+  "path": "../Branch/videos/v30.mp4",
+  "sha": "b2c5d614a6e66bf62f7f788148b73e24465a75b39ced0f111b3124db7dcb7b9a",
+  "split": "train"
+ },
+ {
+  "source": "video_5693",
+  "path": "../Resolve/videos/v22.mp4",
+  "sha": "41204db30fb85277f70d7037c9c27aa7afb98ac4b4cad25c208d197e0e0aae29",
+  "split": "train"
+ },
+ {
+  "source": "video_3590",
+  "path": "../Resolve/videos/v02.mp4",
+  "sha": "70ce13a5667a53568751d2e8c23b6cf7811e80b5dd691d9859239a58af6b631a",
+  "split": "train"
+ },
+ {
+  "source": "video_11604",
+  "path": "../Pulse/videos/r39.mp4",
+  "sha": "b480f927c71b499c23fed141c8b0c180af95e8a6cd69085c7c6a367a68b3c24d",
+  "split": "train"
+ },
+ {
+  "source": "video_4882",
+  "path": "../Inquiry/videos/v21.mp4",
+  "sha": "71cdffc4f64ab514f1d9760861cc0cbd53f5781dd4612747343f490bf01c44a0",
+  "split": "train"
+ },
+ {
+  "source": "video_11404",
+  "path": "../Resolve/videos/v27.mp4",
+  "sha": "fa19edcc85babe5d34bd1cb6251a28e7fa2ef9d28dce6d122c8b6d50c6686f76",
+  "split": "train"
+ },
+ {
+  "source": "video_9925",
+  "path": "../Chronicle/videos/r33.mp4",
+  "sha": "160231c1636c6eb904d1398071d56c5414e818df2e5c941c748a5c9e9a54e072",
+  "split": "train"
+ },
+ {
+  "source": "video_6644",
+  "path": "../Branch/videos/v31.mp4",
+  "sha": "e2e561e2312428af20e38f35b3ec7007f78b4247849d2654a6a8d9e7cbd0022f",
+  "split": "train"
+ },
+ {
+  "source": "video_4269",
+  "path": "../Branch/videos/v15.mp4",
+  "sha": "6a2107961d11238ec88ae8cdaba4a2837df9de5850fd53956cb87c9fefa86a39",
+  "split": "train"
+ },
+ {
+  "source": "video_11152",
+  "path": "../Resolve/videos/v28.mp4",
+  "sha": "63aac083a2b80fb551eeacc8d9fd5028a7cb3590862601f6a42bdd23b1fef5a5",
+  "split": "train"
+ },
+ {
+  "source": "video_3079",
+  "path": "../Chronicle/videos/r26.mp4",
+  "sha": "d25d983b3a841ced9df009fb24aeb181385441b8f7ed13c1189d0e7b49f52fc0",
+  "split": "train"
+ },
+ {
+  "source": "video_741",
+  "path": "../Inquiry/videos/v24.mp4",
+  "sha": "224e91f0c95c8aabb78897d23aaa98d5cf9acaa35d03ab7f9056eea894a6793b",
+  "split": "train"
+ },
+ {
+  "source": "video_11123",
+  "path": "../Pulse/videos/r45.mp4",
+  "sha": "624a43a3968db1d7b7c1dd60b517b2ff9f2b180ef9c9e106acfa14d2aec09f3d",
+  "split": "train"
+ },
+ {
+  "source": "video_1560",
+  "path": "../Chronicle/videos/r07.mp4",
+  "sha": "2c47e39853128acde8adec0e9e28d6fe7f178098e0ca3ac43067d4e4d3b894fa",
+  "split": "train"
+ },
+ {
+  "source": "video_4819",
+  "path": "../Resolve/videos/v06.mp4",
+  "sha": "53ddea1e6741e1ea1bfff6ee46078064e661088d8a41fada62c02df9d156b77f",
+  "split": "train"
+ },
+ {
+  "source": "video_2618",
+  "path": "../Branch/videos/v22.mp4",
+  "sha": "b0d20f274588577c1f0cd14a6d7473f82dcf0f12dbd918b5a728594ba13129e9",
+  "split": "train"
+ },
+ {
+  "source": "video_1691",
+  "path": "../Branch/videos/v39.mp4",
+  "sha": "2193f3f454d1f130237848bb7708165abab72f80a42b3121748178b1e0b8b212",
+  "split": "train"
+ },
+ {
+  "source": "video_3085",
+  "path": "../Chronicle/videos/r35.mp4",
+  "sha": "cef30c3ec1867ea8618e68b4f71288b25eaa4947d982c0632525039cc4e83df1",
+  "split": "train"
+ },
+ {
+  "source": "video_7376",
+  "path": "../Pulse/videos/r07.mp4",
+  "sha": "21da03d636496d9f87628f853f5bb02960d34e90042e0ce388f40bc64d2d7893",
+  "split": "train"
+ },
+ {
+  "source": "video_4521",
+  "path": "../Branch/videos/v16.mp4",
+  "sha": "677fd3973311ba8081537efec78a881815bd23455cb00b17dbc60b6a6d17aec6",
+  "split": "train"
+ },
+ {
+  "source": "video_10941",
+  "path": "../Inquiry/videos/v15.mp4",
+  "sha": "1eb913044f487fd30f34bf54a80e111b53dbf0941c6be60be657af7c5350a2de",
+  "split": "train"
+ },
+ {
+  "source": "video_7878",
+  "path": "../Pulse/videos/r37.mp4",
+  "sha": "327e34f147357dc65a42d1337d71e016576dc366de1821d4ab2df5a70dd13377",
+  "split": "train"
+ },
+ {
+  "source": "video_9082",
+  "path": "../Branch/videos/v34.mp4",
+  "sha": "c2ab9e6d4dd78cd03ce990279ad81ef5867c22e792e9f658e46b8bda85bf23e2",
+  "split": "train"
+ },
+ {
+  "source": "video_4508",
+  "path": "../Branch/videos/v40.mp4",
+  "sha": "d6c428a918d5a6bc2c2c70d9270f52b7bf166fc4912e9a2367060a88cf44d954",
+  "split": "train"
+ },
+ {
+  "source": "video_4927",
+  "path": "../Branch/videos/v21.mp4",
+  "sha": "1ea93eed809938ccc8a3b10e54b2024943d8236f7205f990bd8e227a6996ea32",
+  "split": "train"
+ },
+ {
+  "source": "video_8768",
+  "path": "../Branch/videos/v26.mp4",
+  "sha": "3717357813f882eac21c4f9035deba23019df850f7cd7a2af7ea343a9e004a7d",
+  "split": "train"
+ },
+ {
+  "source": "video_10177",
+  "path": "../Inquiry/videos/v10.mp4",
+  "sha": "2bc07a3aa49e1594940bb3b8a11f21200a2ad43b18a4f5748caee797de669f90",
+  "split": "train"
+ },
+ {
+  "source": "video_3609",
+  "path": "../Inquiry/videos/v28.mp4",
+  "sha": "0f7e5036965910b7753551ba371f298a8de13eccb9dd11822a7cbe366a1f167f",
+  "split": "train"
+ },
+ {
+  "source": "video_8890",
+  "path": "../Branch/videos/v07.mp4",
+  "sha": "a32bd471405a2ab629874c39a26c56f2a8470f55077067b2f20a16a239006be8",
+  "split": "train"
+ },
+ {
+  "source": "video_6226",
+  "path": "../Branch/videos/v05.mp4",
+  "sha": "be905f386d42bc32c5489b0374f2fe5c6ca9173c071f8f881eb5672dba032773",
+  "split": "train"
+ },
+ {
+  "source": "video_1708",
+  "path": "../Branch/videos/v28.mp4",
+  "sha": "2b4870b86c440c28ed6571636d90908224cb9f7deb6789ed0f4ea84460710b28",
+  "split": "train"
+ },
+ {
+  "source": "video_611",
+  "path": "../Inquiry/videos/v19.mp4",
+  "sha": "3a5772490dd9575ee7d276e46219c6e2f90b280a7effec6d5cd52a528fc77d71",
+  "split": "train"
+ },
+ {
+  "source": "video_3921",
+  "path": "../Inquiry/videos/v09.mp4",
+  "sha": "bf8a3906b4c8f03ac03839a68f6daf7d8ee1205211d55c015ea9a855d9b9fa86",
+  "split": "train"
+ },
+ {
+  "source": "video_8211",
+  "path": "../Inquiry/videos/v13.mp4",
+  "sha": "9e9cbd4b2380024274f233238d3cd645f4f1a644efb50452c75a5c2be7f4c77e",
+  "split": "train"
+ },
+ {
+  "source": "video_10015",
+  "path": "../Branch/videos/v20.mp4",
+  "sha": "c3c55abc8dce0119496f47fbc01462f30c20b256fa01f34f274784a4c3d41f5e",
+  "split": "train"
+ },
+ {
+  "source": "video_4564",
+  "path": "../Inquiry/videos/v03.mp4",
+  "sha": "5357c8e69053ecf2a083176b62e2edf7bdb39ad94ee083c3632b30abd558718a",
+  "split": "train"
+ },
+ {
+  "source": "video_3266",
+  "path": "../Pulse/videos/r14.mp4",
+  "sha": "3a0b073da6161c1195b426f9938daefa3d6eb4ce53eea9a2046ac5a6794de09c",
+  "split": "train"
+ },
+ {
+  "source": "video_3718",
+  "path": "../Branch/videos/v46.mp4",
+  "sha": "18f64194f2cbd4326bd0b779fb272dc8b7b1e419d8eef83d1d24d4545555bfab",
+  "split": "train"
+ },
+ {
+  "source": "video_6098",
+  "path": "../Pulse/videos/r34.mp4",
+  "sha": "b36dac907a45dd9b3e74dca1b829fb8607129aa6b61ecb4be60f6333b6ee0e67",
+  "split": "train"
+ },
+ {
+  "source": "video_10646",
+  "path": "../Resolve/videos/v13.mp4",
+  "sha": "cd27582807de26951644a7566435fd84365841befc3e290d908acd9d0b4ad2db",
+  "split": "train"
+ },
+ {
+  "source": "video_2083",
+  "path": "../Branch/videos/v45.mp4",
+  "sha": "0dc5a9fb141fb33f602cb3995b6bd34ab53c408fd9286766439b2e46f44826c3",
+  "split": "train"
+ },
+ {
+  "source": "video_3093",
+  "path": "../Pulse/videos/r40.mp4",
+  "sha": "6d9194d64efe440ec7a0f1b92dd0e314a39c8ed377d994adb8d17e59b64146f0",
+  "split": "train"
+ },
+ {
+  "source": "video_7082",
+  "path": "../Resolve/videos/v20.mp4",
+  "sha": "dd3e21bc80bc5c513dcfb838995739d8c4f8527f6f15bc41893b0948c644a3d3",
+  "split": "train"
+ },
+ {
+  "source": "video_7355",
+  "path": "../Resolve/videos/v07.mp4",
+  "sha": "7bd428c57d6bb495d49206f3ca7b3f29c091c88b927e8b5cd5010b70b24d40d9",
+  "split": "train"
+ },
+ {
+  "source": "video_4861",
+  "path": "../Branch/videos/v09.mp4",
+  "sha": "235a438a0c905b271c00344b38884f71a5bebeaaed9928e48f2546862cdd40a8",
+  "split": "train"
+ },
+ {
+  "source": "video_1583",
+  "path": "../Branch/videos/v00.mp4",
+  "sha": "7a0bbf2565ee885e713b993d0758edb45990ee29b23ba594af4bfe5bdae6ccd4",
+  "split": "train"
+ },
+ {
+  "source": "video_4768",
+  "path": "../Inquiry/videos/v14.mp4",
+  "sha": "02d2cdfc3693c9056e422360006dc435d75f0bfe32900f5bb082c028a7c9d44d",
+  "split": "train"
+ },
+ {
+  "source": "video_6969",
+  "path": "../Branch/videos/v33.mp4",
+  "sha": "872441f95f186f38e7c9cc40f48d02f738f1368407c86a33a0246c74a7568662",
+  "split": "train"
+ },
+ {
+  "source": "video_6174",
+  "path": "../Pulse/videos/r46.mp4",
+  "sha": "7a7077fd0c1548b4d005046570b4323378a29aeb1809570ecc7a4fc2b4ab8f59",
+  "split": "train"
+ },
+ {
+  "source": "video_3728",
+  "path": "../Resolve/videos/v30.mp4",
+  "sha": "18bfd4fc01c73ef7e996ec90cef9bfbefbd8f5fca9643b4e29e13c3198c05762",
+  "split": "train"
+ },
+ {
+  "source": "video_5056",
+  "path": "../Inquiry/videos/v26.mp4",
+  "sha": "c786825a61493ba0e665bde9c1957956c52af684016b71f7c3a63238bb5596fa",
+  "split": "train"
+ },
+ {
+  "source": "video_1890",
+  "path": "../Branch/videos/v42.mp4",
+  "sha": "0b099b3982356d0b8313cb90c188051fabb4f5e507d80cbaace88ba98f22e855",
+  "split": "train"
+ },
+ {
+  "source": "video_3664",
+  "path": "../Inquiry/videos/v06.mp4",
+  "sha": "5f5b7c3b784415bd582ecdad2622eaa46640f05a13efcb06ab51e5371f2dce93",
+  "split": "train"
+ },
+ {
+  "source": "video_1802",
+  "path": "../Inquiry/videos/v17.mp4",
+  "sha": "b6e4d5d87b49cb18d8a0ffa5f1215c724956f8c9f46d97fe11ffba60abbc46b4",
+  "split": "train"
+ },
+ {
+  "source": "video_8035",
+  "path": "../Pulse/videos/r24.mp4",
+  "sha": "d2d77e894cdc28ff5c9850777360b8b94ca360a460e0f61f60b33414796c4845",
+  "split": "train"
+ },
+ {
+  "source": "video_736",
+  "path": "../Pulse/videos/r10.mp4",
+  "sha": "cd550274cecbafed81af7ff8897421f72958e22aa827221f203798950e69a430",
+  "split": "train"
+ },
+ {
+  "source": "video_10529",
+  "path": "../Branch/videos/v11.mp4",
+  "sha": "4bef108a0eb64613907801eeb1643e492949952f1e6e9191ede7ba28f01693e3",
+  "split": "train"
+ },
+ {
+  "source": "video_4874",
+  "path": "../Pulse/videos/r23.mp4",
+  "sha": "b1a2c216bc152e22fbc80ee82029b517d54e6f810d451d7f94587a47a3fc53ac",
+  "split": "train"
+ },
+ {
+  "source": "video_1705",
+  "path": "../Branch/videos/v10.mp4",
+  "sha": "2538026dd0adf7c6c6f43a5402341c1ec23b047487490dd0524e8211b47ec30b",
+  "split": "train"
+ },
+ {
+  "source": "video_4731",
+  "path": "../Chronicle/videos/r24.mp4",
+  "sha": "8c4bf776dfaded63d5d101e778d1f52565ddc0e6a7216db8dc93b7dad8b68af2",
+  "split": "train"
+ },
+ {
+  "source": "video_10829",
+  "path": "../Chronicle/videos/r09.mp4",
+  "sha": "d2cb0cfd3cbb64a08894a9e590de16e08d5a1c56ac564bf5e9c26f87a6e1b2a3",
+  "split": "train"
+ },
+ {
+  "source": "video_10490",
+  "path": "../Chronicle/videos/r01.mp4",
+  "sha": "01b5aa69c32b609154dac316ac65422c7ed57384d03d12d7970a58b8c92b4d45",
+  "split": "train"
+ },
+ {
+  "source": "video_6367",
+  "path": "../Inquiry/videos/v07.mp4",
+  "sha": "3376ea5431a335729c417ae3a858a37b99a738d1dc7321d62576b9b7999c3783",
+  "split": "train"
+ },
+ {
+  "source": "video_5373",
+  "path": "../Pulse/videos/r28.mp4",
+  "sha": "242071574fd7ab0be635e3989d60b41420049ceb8c403fd55b765d58225580f6",
+  "split": "train"
+ },
+ {
+  "source": "video_567",
+  "path": "../Branch/videos/v12.mp4",
+  "sha": "d141e1cb552a2f06d445635b490eedd2b7cc95171a76c7254ca459bc2fc6c830",
+  "split": "train"
+ },
+ {
+  "source": "video_5724",
+  "path": "../Chronicle/videos/r22.mp4",
+  "sha": "b5a560acaeee4a6dc5a3fb40cef6295825c0442de5ae38b94daf70961a05fea8",
+  "split": "train"
+ },
+ {
+  "source": "video_3320",
+  "path": "../Inquiry/videos/v12.mp4",
+  "sha": "f4bc819bbfa02b4fb3c2e5272c6be69951c00b063bb84fdeb0e4fbe9e4c9e6e3",
+  "split": "train"
+ },
+ {
+  "source": "video_2267",
+  "path": "../Branch/videos/v24.mp4",
+  "sha": "324c371d4fc36ee872462f918513696ca71a105f2e34dd46fe9df1fa5c29fb0b",
+  "split": "train"
+ },
+ {
+  "source": "video_10366",
+  "path": "../Inquiry/videos/v27.mp4",
+  "sha": "c815c66f560e9d49c110abcca27610f5aba11b4dbe33561906e85a09a34607b6",
+  "split": "train"
+ },
+ {
+  "source": "video_10469",
+  "path": "../Chronicle/videos/r06.mp4",
+  "sha": "fe67442a40e971e6041931ea4f6e04484e2de51edd053543b6e2271c8fe3e2b6",
+  "split": "train"
+ },
+ {
+  "source": "video_311",
+  "path": "../Branch/videos/v43.mp4",
+  "sha": "bd9402d28291dc585627e8fe6fc6b394b7ae11f68d72efe114f852e0614c8076",
+  "split": "train"
+ },
+ {
+  "source": "video_581",
+  "path": "../Resolve/videos/v09.mp4",
+  "sha": "8a434f3768a4a1bf0255372beb8a297e4bf540e533744ff4539058c4f87b3724",
+  "split": "train"
+ },
+ {
+  "source": "video_6942",
+  "path": "../Pulse/videos/r43.mp4",
+  "sha": "f00aa1723771f3e46b0dda85a45521e229fa4fd2bf34da6d0b483075c2193473",
+  "split": "train"
+ },
+ {
+  "source": "video_10279",
+  "path": "../Branch/videos/v29.mp4",
+  "sha": "d1fd579db868667e27e1cc54a8404b407cd1f79f7e982d5ac257670cf7903248",
+  "split": "train"
+ },
+ {
+  "source": "video_114",
+  "path": "../Pulse/videos/r44.mp4",
+  "sha": "62aa64f2651e5cbd2645d3c43718af335155739b68acaa4015fbc7e606d9f81a",
+  "split": "train"
+ },
+ {
+  "source": "video_8754",
+  "path": "../Chronicle/videos/r34.mp4",
+  "sha": "b8a849753f555bd60473e88d1a75241d675f1baa4b9a5becaae3fd324a0deabd",
+  "split": "train"
+ },
+ {
+  "source": "video_5085",
+  "path": "../Chronicle/videos/r27.mp4",
+  "sha": "3aafbfe5f5469102fd0e8b6ac4fc1a29cec59dab5ac1d90b1aef88818187397e",
+  "split": "train"
+ },
+ {
+  "source": "video_9247",
+  "path": "../Branch/videos/v17.mp4",
+  "sha": "369affefa51ec0a5008f400fb6b2db84f619c443b9ef3c55b3710606b04f0c9a",
+  "split": "train"
+ },
+ {
+  "source": "video_9859",
+  "path": "../Inquiry/videos/v11.mp4",
+  "sha": "c195f8ed7b832f44f893a3351035ee02d2ceb60e2c0b5bd9bd8f184f7e3c577c",
+  "split": "train"
+ },
+ {
+  "source": "video_8612",
+  "path": "../Pulse/videos/r19.mp4",
+  "sha": "e26864800abc5ae37bdb26d853da6d1143c8c69663fa4391ff15a463d2cbdb79",
+  "split": "train"
+ },
+ {
+  "source": "video_8094",
+  "path": "../Inquiry/videos/v04.mp4",
+  "sha": "3cca95e2de011d54b95cd70b4023ab1accb6d2aeeff7c5439399570b5b14af13",
+  "split": "train"
+ },
+ {
+  "source": "video_5752",
+  "path": "../Resolve/videos/v23.mp4",
+  "sha": "7a94100f3784e8196b246cb596e1e5160fdf8ad84754717cd2c1229910052692",
+  "split": "train"
+ },
+ {
+  "source": "video_999",
+  "path": "../Branch/videos/v25.mp4",
+  "sha": "3e98c445068148cc057bff2d948a1461577c685dbb84c345e8189578faf92632",
+  "split": "train"
+ },
+ {
+  "source": "video_10468",
+  "path": "../Chronicle/videos/r02.mp4",
+  "sha": "9e30d61cc2326491cabb4b11d9c43fbb882f887014746cf6cddabf9dd950cdc4",
+  "split": "train"
+ },
+ {
+  "source": "video_4362",
+  "path": "../Pulse/videos/r20.mp4",
+  "sha": "f542322f2ec6c0a7bde2f4706d65710378f6f29397b1409ce283a2738424fd28",
+  "split": "train"
+ },
+ {
+  "source": "video_7768",
+  "path": "../Pulse/videos/r35.mp4",
+  "sha": "698c5be907e99532b61553e2814ff71182bd1c2623c3b8233881364f562a1815",
+  "split": "train"
+ },
+ {
+  "source": "video_802",
+  "path": "../Resolve/videos/v26.mp4",
+  "sha": "595657d61d4f80e862864940f4f8ec414122339e1794a6de783683452c604be3",
+  "split": "train"
+ },
+ {
+  "source": "video_6725",
+  "path": "../Chronicle/videos/r05.mp4",
+  "sha": "96bc84531e1fdeaf5eef1b0655661e3f1206687c0a3b9621e144661ed9708cc0",
+  "split": "train"
+ },
+ {
+  "source": "video_8936",
+  "path": "../Pulse/videos/r32.mp4",
+  "sha": "47cfdbd3525c2b64d1028c804108f62f183b60814a2fc13a3580e5d529c1f326",
+  "split": "train"
+ },
+ {
+  "source": "video_4507",
+  "path": "../Chronicle/videos/r15.mp4",
+  "sha": "2d5906158a72286a3d1db681c3ab7c3e7b69b3cacf2d4bb6bbfc65cd2697433c",
+  "split": "train"
+ },
+ {
+  "source": "video_3476",
+  "path": "../Pulse/videos/r01.mp4",
+  "sha": "bde0e6c822329b3a872fca37c4e95dbd10695eac370c57dfb760e6300de8745d",
+  "split": "train"
+ },
+ {
+  "source": "video_6781",
+  "path": "../Branch/videos/v47.mp4",
+  "sha": "fccd02b995e3cab0fe99df61f912f46d71fdf5cafab2c550eb7f397d09e27778",
+  "split": "train"
+ },
+ {
+  "source": "video_2109",
+  "path": "../Chronicle/videos/r11.mp4",
+  "sha": "1b537d5e05f8b966baf0c10d35bde5063d9f89f7ee053375e5dc15705a74bf01",
+  "split": "train"
+ },
+ {
+  "source": "video_1111",
+  "path": "../Inquiry/videos/v16.mp4",
+  "sha": "4a704d9591545d8a737d20eaa1f1cff59636bea5773a5667311ea65c5598e8f4",
+  "split": "train"
+ },
+ {
+  "source": "video_6568",
+  "path": "../Resolve/videos/v05.mp4",
+  "sha": "68825a24c4dcf664f1db03a8324f2270dc4c3730e6b0d7904c50a2c51241328e",
+  "split": "train"
+ },
+ {
+  "source": "video_5583",
+  "path": "../Pulse/videos/r41.mp4",
+  "sha": "8dc318d21bdf7f8d391e9ce6383e14f8449073af95dbaccc5a0a36d56457b44b",
+  "split": "train"
+ },
+ {
+  "source": "video_1194",
+  "path": "../Branch/videos/v02.mp4",
+  "sha": "8211a261be3e4f90a41122e233c1204a51d0132411a7eb64952697709ba681d3",
+  "split": "train"
+ },
+ {
+  "source": "video_142",
+  "path": "../Branch/videos/v01.mp4",
+  "sha": "c3404166d574572e416f207c3329c0694b13709ff575611c801061c1099270be",
+  "split": "train"
+ },
+ {
+  "source": "video_803",
+  "path": "../Pulse/videos/r26.mp4",
+  "sha": "1a543bd9c9950e4895699d0bc88da2389bc3c6188568b5b207a2cba5b918adfc",
+  "split": "train"
+ },
+ {
+  "source": "video_8093",
+  "path": "../Pulse/videos/r08.mp4",
+  "sha": "51fa6e2782baae74765c451679993291093f6fce89acf0e739dde3eff24280b8",
+  "split": "train"
+ },
+ {
+  "source": "video_865",
+  "path": "../Inquiry/videos/v29.mp4",
+  "sha": "8e5bc2eb79843ce26cde335409b05f10c0761126d786a34117bc162558a4a443",
+  "split": "train"
+ },
+ {
+  "source": "video_2341",
+  "path": "../Chronicle/videos/r00.mp4",
+  "sha": "36259752c4d1b2324fa7578c4ba6d2d9e8d45c95dff455cd0ebb64c28bdd249e",
+  "split": "train"
+ },
+ {
+  "source": "video_9804",
+  "path": "../Pulse/videos/r13.mp4",
+  "sha": "727db4629632fabb6811294ed5229a4c22135756196aaedaaeb76dc885d22914",
+  "split": "train"
+ },
+ {
+  "source": "video_4405",
+  "path": "../Resolve/videos/v24.mp4",
+  "sha": "acba9d7ee3e726b20beff71ba0b2f3e8c836cf9389208d06d40a87518042200a",
+  "split": "train"
+ },
+ {
+  "source": "video_11140",
+  "path": "../Chronicle/videos/r03.mp4",
+  "sha": "42050c8bc3861bee111a658555cc3d2e222f03612b8cdb91b75ee5f1f41ef6f6",
+  "split": "train"
+ },
+ {
+  "source": "video_9769",
+  "path": "../Pulse/videos/r09.mp4",
+  "sha": "0fb98c844e6d0484d280b757b87d623be1a85076b468ad4531f695c752e65466",
+  "split": "train"
+ },
+ {
+  "source": "video_1159",
+  "path": "../Pulse/videos/r03.mp4",
+  "sha": "edec30d4a8ef5486c389f003855ad6e46163861109c96c67295e644f46d213b9",
+  "split": "train"
+ },
+ {
+  "source": "video_6306",
+  "path": "../Pulse/videos/r30.mp4",
+  "sha": "2f63ba738f78d7100cebf7e2aaaf6c1290e83c5ff33db6aa96766b5a3a4d7ca9",
+  "split": "train"
+ },
+ {
+  "source": "video_10648",
+  "path": "../Inquiry/videos/v01.mp4",
+  "sha": "238bea883ef66ca90574804b4db51232ce0ae113a82c81f1703c3a8dadcc3459",
+  "split": "train"
+ },
+ {
+  "source": "video_11476",
+  "path": "../Resolve/videos/v17.mp4",
+  "sha": "12f0a44ada31ccd3a7a48b04034f3cef35ea157acd3fa5d499e87eaa343d63bf",
+  "split": "train"
+ },
+ {
+  "source": "video_23",
+  "path": "../Branch/videos/v44.mp4",
+  "sha": "aa3d682572426812f5c2d7eeb1e645fcf57698221020c3e37ae0fb353d6f3aa0",
+  "split": "train"
+ },
+ {
+  "source": "video_5703",
+  "path": "../Resolve/videos/v10.mp4",
+  "sha": "46c8d1b8334adb07ed751aab4e09df1fa630a3da9a8fe4e9e310488a8c4bf0b3",
+  "split": "train"
+ },
+ {
+  "source": "video_4025",
+  "path": "../Pulse/videos/r02.mp4",
+  "sha": "1ca6052fa0783f18c745fe862d7fbbe88b9d36f3af597854f88e71b7ab19d1fc",
+  "split": "train"
+ },
+ {
+  "source": "video_6257",
+  "path": "../Resolve/videos/v25.mp4",
+  "sha": "2095b8204aa646f7afbabfe64a775467efb1c4221a9761548489f469278d92a1",
+  "split": "train"
+ },
+ {
+  "source": "video_2142",
+  "path": "../Resolve/videos/v12.mp4",
+  "sha": "b34a6dc0a4242a240ee0a33978c7fcd3ddfbd2d1ced4eb8c6879d487e084f35b",
+  "split": "train"
+ },
+ {
+  "source": "video_2471",
+  "path": "../Pulse/videos/r21.mp4",
+  "sha": "7db6e64aba84345c8bbbb636d44b3f726d6a1f766fd662beaeb8688f7c1348f1",
+  "split": "train"
+ },
+ {
+  "source": "video_190",
+  "path": "../Branch/videos/v37.mp4",
+  "sha": "3df7feae62ea910297e6725ead4374bb1ab2e47cd222c3a4f48ed3401b8eb72c",
+  "split": "train"
+ },
+ {
+  "source": "video_2445",
+  "path": "../Resolve/videos/v08.mp4",
+  "sha": "d24e73b50e603ca18e09179d600f76efc00e3fe676c92c3fcfd73b29003b4f0b",
+  "split": "train"
+ },
+ {
+  "source": "video_2531",
+  "path": "../Pulse/videos/r00.mp4",
+  "sha": "b00c3cbca9ba380890eb10132fd253da79415b8beb94f1e4f68a37c1b556f30d",
+  "split": "train"
+ },
+ {
+  "source": "video_9821",
+  "path": "../Chronicle/videos/r20.mp4",
+  "sha": "4d8166c9190105baec11d169853e5c77f7c38360568e8d448f4a5f779da9076c",
+  "split": "train"
+ },
+ {
+  "source": "video_4537",
+  "path": "../Branch/videos/v03.mp4",
+  "sha": "69b1c633e5e33797cd48f7ee03468f867a3d80f1fa38081d3925ecb457d3a54c",
+  "split": "train"
+ },
+ {
+  "source": "video_2539",
+  "path": "../Branch/videos/v38.mp4",
+  "sha": "5fa0f88edd12487e4ae4bc91464b1ee4f66c1d633f2df2a9beeb022a7d0aded2",
+  "split": "train"
+ },
+ {
+  "source": "video_6652",
+  "path": "../Chronicle/videos/r04.mp4",
+  "sha": "3619c0c4b523fcb9fe2c050057762d87b590a0f4b9e6d0fddf48c21cd400363b",
+  "split": "train"
+ },
+ {
+  "source": "video_8864",
+  "path": "../Pulse/videos/r16.mp4",
+  "sha": "355c63ec5ef3e2d19a4729bf56f02e1acc1980a5fe27bae732aeb38ef0f29bde",
+  "split": "train"
+ },
+ {
+  "source": "video_1528",
+  "path": "../Resolve/videos/v21.mp4",
+  "sha": "fed6d5a5bb4a989c7ad2cf911b3c67a413d93464c4717482b710509ea6f69530",
+  "split": "train"
+ },
+ {
+  "source": "video_11454",
+  "path": "../Inquiry/videos/v22.mp4",
+  "sha": "391c725f8da8f1a5bd4eb4eb8b6ab3484960752b96a9b08008bb7f9373d5a8d9",
+  "split": "train"
+ },
+ {
+  "source": "video_4041",
+  "path": "../Pulse/videos/r33.mp4",
+  "sha": "638379e40c0f3d94b3a85964e881d1936607ce090d93029188c00fc6f9f000f3",
+  "split": "train"
+ },
+ {
+  "source": "video_1219",
+  "path": "../Chronicle/videos/r21.mp4",
+  "sha": "750ecae689800ad9ed1d6ce284a5b8b824ad2e34e973cfb19ddd5b052fe2a8a0",
+  "split": "train"
+ },
+ {
+  "source": "video_11557",
+  "path": "../Branch/videos/v41.mp4",
+  "sha": "847cd54364ad72c341bd8ca7854035efe8916e683cba477dda58f899cfbe0dcd",
+  "split": "train"
+ },
+ {
+  "source": "video_5835",
+  "path": "../Resolve/videos/v00.mp4",
+  "sha": "18b385e8e6cb7e2fce1b5003829b6f1e6e4da1792cc4ba4ed712c37781473bbe",
+  "split": "train"
+ },
+ {
+  "source": "video_9529",
+  "path": "../Branch/videos/v27.mp4",
+  "sha": "c8196c709efbbb3cefff52c2950dc2f7ba565baca9fdeb6ce90cb073f34da994",
+  "split": "train"
+ },
+ {
+  "source": "video_4488",
+  "path": "../Inquiry/videos/v25.mp4",
+  "sha": "196199b6341a573eeda68ffce91cd1d8950aa0c62b3eaee09230db331b577ab2",
+  "split": "train"
+ },
+ {
+  "source": "video_918",
+  "path": "../Chronicle/videos/r16.mp4",
+  "sha": "4e1b9429d7d19e84cd215d24332e5dce4060e274313d039175d3e9529bff1c00",
+  "split": "train"
+ },
+ {
+  "source": "video_10765",
+  "path": "../Pulse/videos/r29.mp4",
+  "sha": "81d68bae9bb8ebdda1749a98a8307564e389a684ec58e8acc9350b8d4e6f2875",
+  "split": "train"
+ },
+ {
+  "source": "video_1966",
+  "path": "../Branch/videos/v13.mp4",
+  "sha": "8c8372cda33bee7413d61e51b556a8f2a098984ef04ce2867cf3572d8e996f28",
+  "split": "train"
+ },
+ {
+  "source": "video_11028",
+  "path": "../Chronicle/videos/r14.mp4",
+  "sha": "26e69d2e87a7616f4bb4fa1caa9eddaa874da21243470cfa35438c4fb13388a7",
+  "split": "train"
+ },
+ {
+  "source": "video_9652",
+  "path": "../Branch/videos/v35.mp4",
+  "sha": "a69c985c7679d0eab543f34498a0f2a2c66387f080d9f8c0df60fa7bf9f412d6",
+  "split": "train"
+ },
+ {
+  "source": "video_2463",
+  "path": "../Chronicle/videos/r17.mp4",
+  "sha": "51f374373b896758bab5e7fa814769ff3e193e5fa453b5bbbd6f7940a2484ddd",
+  "split": "train"
+ },
+ {
+  "source": "video_9441",
+  "path": "../Resolve/videos/v19.mp4",
+  "sha": "71a77e98b508ec15daf0926401390033f168e6e29f6e8e2153201d093f9da934",
+  "split": "train"
+ },
+ {
+  "source": "video_2216",
+  "path": "../Resolve/videos/v31.mp4",
+  "sha": "c5c989f27594314e7780fb59f4ef850a3648feebae74c8d74a7a670f8ea1450f",
+  "split": "train"
+ },
+ {
+  "source": "video_228",
+  "path": "../Chronicle/videos/r13.mp4",
+  "sha": "8617a3513c18805f9d6a6ada71281de91eae1c6ce022b2467d37f878c15b3bef",
+  "split": "train"
+ },
+ {
+  "source": "video_6148",
+  "path": "../Resolve/videos/v16.mp4",
+  "sha": "c859fd261dd7686f068989144b83f59191206b14641b00e7678f1d0add6d5bcb",
+  "split": "train"
+ },
+ {
+  "source": "video_6578",
+  "path": "../Branch/videos/v36.mp4",
+  "sha": "2da1845386875035467799c15f6b5e3bddb3d78471c78256824e3183ce1e45c2",
+  "split": "train"
+ },
+ {
+  "source": "video_8817",
+  "path": "../Inquiry/videos/v23.mp4",
+  "sha": "5437e256482e9702bc356ae17097f72baf1b8ab2c6853ad2c873bd4d89092983",
+  "split": "train"
+ },
+ {
+  "source": "video_5852",
+  "path": "../Branch/videos/v14.mp4",
+  "sha": "c0a10bdc69e664bbe8cb94a1f87bcc469c9c014fbdb22b83d4f88871cda31e0a",
+  "split": "train"
+ },
+ {
+  "source": "video_8429",
+  "path": "../Branch/videos/v04.mp4",
+  "sha": "08598c753c617cd2cf4f2739451046bc8cf75eb167f6efad80a4dda304878b55",
+  "split": "train"
+ },
+ {
+  "source": "video_5176",
+  "path": "../Chronicle/videos/r23.mp4",
+  "sha": "b308c58cf16b5f9d7cc526c57c88e7ffc178e3ac08dcfd1bddb050f48e0b122f",
+  "split": "train"
+ },
+ {
+  "source": "video_4167",
+  "path": "../Pulse/videos/r38.mp4",
+  "sha": "262ec1f69792fbce1182eb10058400b63ee2a9139d986a81cf81b21cdd22b8d8",
+  "split": "train"
+ },
+ {
+  "source": "video_3441",
+  "path": "../Inquiry/videos/v02.mp4",
+  "sha": "86e8fa5ccfd15666bec3e1d7fa2dddcf82a6480a12e9e03d4a4c1b8717d8ab3e",
+  "split": "train"
+ },
+ {
+  "source": "video_4461",
+  "path": "../Pulse/videos/r22.mp4",
+  "sha": "031f4b21d52764e5425244e4b35495ed6a70bc7530c68b96b7be818269e62a97",
+  "split": "train"
+ },
+ {
+  "source": "video_6520",
+  "path": "../Branch/videos/v19.mp4",
+  "sha": "1be34bb5eb6016d8940a3a85c3b2d0874aca774506bb006c7c9986d5455c7134",
+  "split": "train"
+ },
+ {
+  "source": "video_5432",
+  "path": "../Pulse/videos/r04.mp4",
+  "sha": "7686d7d26ed072c7f58f41b80361dc77c1b515d9e6c423e595eb89036644db4d",
+  "split": "train"
+ },
+ {
+  "source": "video_1354",
+  "path": "../Pulse/videos/r11.mp4",
+  "sha": "b879025dadd19b8e3027f5da3cd58139e4c392e855dcdfbd8cf9df283d622342",
+  "split": "train"
+ },
+ {
+  "source": "video_4679",
+  "path": "../Branch/videos/v18.mp4",
+  "sha": "7c954b9aa89db60d04b6d806260c15ecb2061e0f8bcf1b5d41ea477f16f8f312",
+  "split": "train"
+ },
+ {
+  "source": "video_11563",
+  "path": "../Pulse/videos/r36.mp4",
+  "sha": "e755164c46b7cae3e8247a3c7f30e43bfefaae79d3fc4566a4bf0e60ddab7c59",
+  "split": "train"
+ },
+ {
+  "source": "video_6154",
+  "path": "../Chronicle/videos/r29.mp4",
+  "sha": "c2f90765a8267836288774437ca70361f940d0fc151e9eb82989a75bbfbcd31e",
+  "split": "train"
+ },
+ {
+  "source": "video_6010",
+  "path": "../Resolve/videos/v14.mp4",
+  "sha": "9744970d413fcf1919713e5748eb342e3eccb45780099659ade2633bc0ae47b8",
+  "split": "train"
+ },
+ {
+  "source": "video_11339",
+  "path": "../Pulse/videos/r27.mp4",
+  "sha": "f5d2cf759ee2900d1eb2b1193d475e472da9cdc949801ea4554adabdd6d1554a",
+  "split": "validation"
+ },
+ {
+  "source": "video_341",
+  "path": "../Chronicle/videos/r30.mp4",
+  "sha": "2bef00ea47da42f84e8ba9e27b959a2d2cefc8c2fcbdfc1773735e5e124afc3f",
+  "split": "validation"
+ },
+ {
+  "source": "video_6398",
+  "path": "../Chronicle/videos/r28.mp4",
+  "sha": "b67f602c308179741225bb407d02165bff3b0292b160882a271f2c0985aaa624",
+  "split": "validation"
+ },
+ {
+  "source": "video_2388",
+  "path": "../Inquiry/videos/v31.mp4",
+  "sha": "fec89e83b9341b56cec2e51abcde89cd56ae629f3bc5c27eb23e99eaa146ddaf",
+  "split": "validation"
+ },
+ {
+  "source": "video_1531",
+  "path": "../Resolve/videos/v18.mp4",
+  "sha": "470ec38d89bcd2ca86442a0f03f7b1e17e47d06655d848f619a3071f2abaf132",
+  "split": "validation"
+ },
+ {
+  "source": "video_10745",
+  "path": "../Inquiry/videos/v20.mp4",
+  "sha": "cec18ac3931d0aff38f660e55acff3c7afcf720facb7b8a96470d409c38e3615",
+  "split": "validation"
+ },
+ {
+  "source": "video_9276",
+  "path": "../Chronicle/videos/r19.mp4",
+  "sha": "fe330bfcd3bf9dba96941c7b4f95fe8a0f9f0509d188f7e3da709ff79147c48e",
+  "split": "validation"
+ },
+ {
+  "source": "video_6507",
+  "path": "../Pulse/videos/r18.mp4",
+  "sha": "1377969a65b4012cdf19b38785fbd7c1583cf21be359940a3156d75f03b5797a",
+  "split": "validation"
+ },
+ {
+  "source": "video_2547",
+  "path": "../Inquiry/videos/v00.mp4",
+  "sha": "b451682414194b6182cbd32b24c1a6cd4f7c760d637938c9c2edf2d49317845f",
+  "split": "validation"
+ },
+ {
+  "source": "video_4014",
+  "path": "../Inquiry/videos/v18.mp4",
+  "sha": "aca915b54c636c9207384136d1099d57bfb808964784bcd35c2c7c8590d811a3",
+  "split": "validation"
+ },
+ {
+  "source": "video_9806",
+  "path": "../Pulse/videos/r31.mp4",
+  "sha": "27fca3b978f52cd8cab768ce45705004547f003c263e09a7174d2cb7c91a9f06",
+  "split": "validation"
+ },
+ {
+  "source": "video_4719",
+  "path": "../Resolve/videos/v04.mp4",
+  "sha": "4620623563a880bb550e7e948924022258c72ac8dc1b123e665652e8bb1d36ae",
+  "split": "validation"
+ },
+ {
+  "source": "video_6845",
+  "path": "../Branch/videos/v23.mp4",
+  "sha": "7a76132b3bd0b8c1eb355fffcf182ebf44d5df441211caa5eaee5417876d3f87",
+  "split": "validation"
+ },
+ {
+  "source": "video_4119",
+  "path": "../Pulse/videos/r47.mp4",
+  "sha": "58227a81c6134ea3c56d1be60481f8f9c0b72b33bce0ffc8835e52a457bb05b2",
+  "split": "validation"
+ },
+ {
+  "source": "video_4696",
+  "path": "../Inquiry/videos/v08.mp4",
+  "sha": "ab0526268041aaa3642edb9e9d9387188fe9c776661898fc1e7c7c52cec9c97f",
+  "split": "validation"
+ },
+ {
+  "source": "video_10687",
+  "path": "../Chronicle/videos/r10.mp4",
+  "sha": "9c25ee0e0a5255df75ba97f2916c6b7ae84fb55db7862c29f95b38e22c365a04",
+  "split": "validation"
+ },
+ {
+  "source": "video_7994",
+  "path": "../Resolve/videos/v29.mp4",
+  "sha": "3042dd5a88b4ab93e0251c9c366ea70a2c67002a190189c4b6a7e5342cfd513d",
+  "split": "validation"
+ },
+ {
+  "source": "video_6694",
+  "path": "../Pulse/videos/r25.mp4",
+  "sha": "822f932c15a091294effe730ebb1ef02f4d45a5e707bc918b06e91ca7470e49d",
+  "split": "validation"
+ },
+ {
+  "source": "video_2163",
+  "path": "../Pulse/videos/r15.mp4",
+  "sha": "1dca5ed6fa1d62456e159188f1f421ae894b8f0a248b1fbe305a9ce80703d91e",
+  "split": "validation"
+ },
+ {
+  "source": "video_4101",
+  "path": "../Branch/videos/v06.mp4",
+  "sha": "519e4f6fe11fe0ce39191a881b7900e70f670ebfa8ad15e679cf4a0b99eeed9c",
+  "split": "validation"
+ },
+ {
+  "source": "video_7338",
+  "path": "../Pulse/videos/r12.mp4",
+  "sha": "702d2062477af516d3f25b2bd86f086b46164d57740c8f2fd68d7f40453e1ede",
+  "split": "validation"
+ },
+ {
+  "source": "video_8938",
+  "path": "../Chronicle/videos/r08.mp4",
+  "sha": "2de46c2b7fc65013a590c3ed3dda46033e6f74e2a08a9c95a467f1b414792e3b",
+  "split": "validation"
+ },
+ {
+  "source": "video_607",
+  "path": "../Chronicle/videos/r18.mp4",
+  "sha": "148f49b6105b67439238a873405cac9665e1bc2c988d82f3fe70067ccf8fc74f",
+  "split": "validation"
+ },
+ {
+  "source": "video_9555",
+  "path": "../Pulse/videos/r06.mp4",
+  "sha": "45534c1fb23e98e156e9e46bf60a67edeaff0482ea955d5a20369659253b14fe",
+  "split": "validation"
+ },
+ {
+  "source": "video_952",
+  "path": "../Resolve/videos/v03.mp4",
+  "sha": "1130718297603043f9ac08de3f4440d8e9bc802c7ee030c04a3a5557cca18253",
+  "split": "validation"
+ },
+ {
+  "source": "video_7499",
+  "path": "../Pulse/videos/r05.mp4",
+  "sha": "8b230c64a8d8f615e6db22fbfb1c404471bbfeaa8497485255f8bfada7dedbd0",
+  "split": "validation"
+ },
+ {
+  "source": "video_1771",
+  "path": "../Resolve/videos/v01.mp4",
+  "sha": "c5e98ed78b5add1ec44532b89d3d1dd687a8c37bfad7b5a99ad019b53ab4c20a",
+  "split": "validation"
+ },
+ {
+  "source": "video_7680",
+  "path": "../Resolve/videos/v11.mp4",
+  "sha": "b4b13596de44a4b3e91928457d87ee90c30f641f5760d6aea0494f530d53a47f",
+  "split": "validation"
+ },
+ {
+  "source": "video_7228",
+  "path": "../Chronicle/videos/r25.mp4",
+  "sha": "7b5403596aae0bd6b0462ca255515c101431c3b60c8290c86ff88dca1ad7a177",
+  "split": "validation"
+ },
+ {
+  "source": "video_933",
+  "path": "../Pulse/videos/r42.mp4",
+  "sha": "efbe9638be9dfbd6fa5809e9e4c6c70236fa8de8c60e40936a9ac6ea1cbd1134",
+  "split": "validation"
+ },
+ {
+  "source": "video_8471",
+  "path": "../Pulse/videos/r17.mp4",
+  "sha": "f00e8f9a4068a1faa28ed27ec26e4c2a0212638f784968db95fe02037af4152c",
+  "split": "validation"
+ },
+ {
+  "source": "video_3824",
+  "path": "../Inquiry/videos/v05.mp4",
+  "sha": "db9a29baa041f12cecaeb1be6f6fc512f0fead2d26c1ef43626622e36fad6367",
+  "split": "validation"
+ },
+ {
+  "source": "video_6429",
+  "path": "../Resolve/videos/v15.mp4",
+  "sha": "3b04941c214a63ff1443dc21c431c2f33b39d0b83df7857710ba9757ccae9a94",
+  "split": "validation"
+ },
+ {
+  "source": "video_9914",
+  "path": "../Chronicle/videos/r32.mp4",
+  "sha": "815e7b45f311bb07ad0f3d1d5222fe4a815efb210abf72dead60b096a0123f6c",
+  "split": "validation"
+ },
+ {
+  "source": "video_6906",
+  "path": "../Branch/videos/v32.mp4",
+  "sha": "a3e7bf5d475e3bd2c63bf2de939f6688bdde8b6275da0c3b865b7d628f3743ac",
+  "split": "validation"
+ },
+ {
+  "source": "video_2201",
+  "path": "../Branch/videos/v08.mp4",
+  "sha": "8eb866f05d9f5c2e94229162112325c2fbd42353570472012f62ebc548ee068c",
+  "split": "validation"
+ }
+]

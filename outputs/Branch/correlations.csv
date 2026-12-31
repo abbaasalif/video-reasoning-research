@@ -1,0 +1,7 @@
+﻿feature,outcome,r,low,high
+distance,qa_gain,-0.0713,-0.316,0.1787
+distance,uniform,-0.0104,-0.3357,0.3421
+change,qa_gain,0.0773,-0.435,0.5258
+change,uniform,0.1431,-0.1664,0.4618
+proxy_gain,qa_gain,-0.0875,-0.4643,0.3152
+proxy_gain,uniform,0.1013,-0.1605,0.3313

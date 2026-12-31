@@ -1,0 +1,841 @@
+﻿model,id,key,source,video,kind,relation,target,arm,prediction,hit,result,reused
+gpt,N035-10,N035,NExT-QA,3557601110,TN,after,B,pointer,D,0,wrong,0
+gpt,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_direct,A,0,wrong,0
+gpt,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_direct,A,1,correct,0
+gpt,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_direct,C,1,correct,0
+gpt,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_direct,D,1,correct,0
+gpt,N045-7,N045,NExT-QA,4188739935,TN,after,D,pointer,D,1,correct,1
+gpt,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_direct,C,0,wrong,0
+gpt,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_direct,B,0,wrong,0
+gpt,N092-6,N092,NExT-QA,9072405003,TN,after,A,pointer,B,0,wrong,0
+gpt,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+gpt,N064-4,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,1
+gpt,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_direct,A,0,wrong,0
+gpt,N014-8,N014,NExT-QA,2574374895,TN,after,C,pointer,A,0,wrong,1
+gpt,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+gpt,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_focus,E,1,correct,0
+gpt,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_focus,C,1,correct,0
+gpt,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_direct,A,1,correct,0
+gpt,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,pointer,C,1,correct,0
+gpt,N060-5,N060,NExT-QA,4863455612,TN,after,B,pointer,C,0,wrong,0
+gpt,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_focus,E,0,wrong,0
+gpt,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_focus,A,0,wrong,0
+gpt,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_focus,E,0,wrong,0
+gpt,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_focus,A,1,correct,0
+gpt,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_focus,D,1,correct,0
+gpt,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_direct,A,1,correct,0
+gpt,N019-3,N019,NExT-QA,3180339331,TN,after,A,pointer,A,1,correct,1
+gpt,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_focus,C,0,wrong,0
+gpt,N038-0,N038,NExT-QA,3739319683,CW,after,D,pointer,D,1,correct,0
+gpt,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_focus,E,1,correct,0
+gpt,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_direct,B,1,correct,0
+gpt,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_focus,C,0,wrong,0
+gpt,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_direct,E,0,wrong,0
+gpt,N056-8,N056,NExT-QA,4693467772,TN,after,A,pointer,E,0,wrong,1
+gpt,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,pointer,D,1,correct,0
+gpt,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_focus,B,1,correct,0
+gpt,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_focus,A,1,correct,0
+gpt,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_focus,B,0,wrong,0
+gpt,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_focus,C,0,wrong,0
+gpt,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_focus,D,1,correct,0
+gpt,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_focus,A,1,correct,0
+gpt,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_direct,B,1,correct,0
+gpt,N057-8,N057,NExT-QA,4825019426,TN,after,B,pointer,B,1,correct,1
+gpt,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_direct,C,0,wrong,0
+gpt,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_direct,B,1,correct,0
+gpt,N039-6,N039,NExT-QA,3747186945,TN,after,E,pointer,E,1,correct,0
+gpt,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_focus,B,1,correct,0
+gpt,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_direct,E,0,wrong,0
+gpt,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_focus,D,0,wrong,0
+gpt,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_focus,C,1,correct,0
+gpt,N029-6,N029,NExT-QA,3426605205,TN,after,C,pointer,B,0,wrong,0
+gpt,N088-7,N088,NExT-QA,8575896129,CW,after,C,pointer,C,1,correct,0
+gpt,N018-3,N018,NExT-QA,3098102850,TN,after,A,pointer,A,1,correct,0
+gpt,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_focus,E,1,correct,0
+gpt,N093-4,N093,NExT-QA,9289576155,TN,after,A,pointer,C,0,wrong,0
+gpt,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_direct,A,1,correct,0
+gpt,N066-6,N066,NExT-QA,5275599750,TN,after,E,pointer,E,1,correct,0
+gpt,N064-2,N064,NExT-QA,4979601057,TN,after,D,pointer,B,0,wrong,0
+gpt,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_direct,A,1,correct,0
+gpt,N068-3,N068,NExT-QA,5826069843,TN,after,A,pointer,A,1,correct,1
+gpt,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_direct,C,1,correct,0
+gpt,N003-6,N003,NExT-QA,10734790773,TN,after,A,pointer,A,1,correct,0
+gpt,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_direct,B,0,wrong,0
+gpt,N022-4,N022,NExT-QA,3305288577,TN,after,E,pointer,C,0,wrong,0
+gpt,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_direct,D,1,correct,0
+gpt,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_focus,A,1,correct,0
+gpt,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_focus,C,1,correct,0
+gpt,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_focus,D,0,wrong,0
+gpt,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_direct,A,1,correct,0
+gpt,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_direct,D,0,wrong,0
+gpt,N039-8,N039,NExT-QA,3747186945,TN,after,A,pointer,A,1,correct,0
+gpt,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_focus,B,1,correct,0
+gpt,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_direct,D,1,correct,0
+gpt,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_direct,E,1,correct,0
+gpt,N004-2,N004,NExT-QA,10985344225,CW,after,E,pointer,E,1,correct,1
+gpt,N023-5,N023,NExT-QA,3332670362,CH,before,A,pointer,A,1,correct,0
+gpt,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_direct,C,1,correct,0
+gpt,N008-5,N008,NExT-QA,11794871936,TN,after,C,pointer,C,1,correct,1
+gpt,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_focus,B,1,correct,0
+gpt,N070-7,N070,NExT-QA,5880312109,TN,after,C,pointer,C,1,correct,0
+gpt,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+gpt,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_direct,B,1,correct,0
+gpt,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_direct,A,1,correct,0
+gpt,N084-8,N084,NExT-QA,7064920441,TN,after,A,pointer,A,1,correct,1
+gpt,N046-3,N046,NExT-QA,4198999510,TN,after,A,pointer,A,1,correct,0
+gpt,N073-9,N073,NExT-QA,5965267539,TN,after,B,pointer,A,0,wrong,0
+gpt,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_direct,E,0,wrong,0
+gpt,N075-8,N075,NExT-QA,6029706386,TN,after,B,pointer,E,0,wrong,1
+gpt,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_focus,B,1,correct,0
+gpt,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_focus,C,0,wrong,0
+gpt,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_direct,D,0,wrong,0
+gpt,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_direct,A,1,correct,0
+gpt,N081-11,N081,NExT-QA,6936757706,TN,after,A,pointer,A,1,correct,1
+gpt,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_focus,C,0,wrong,0
+gpt,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_focus,A,1,correct,0
+gpt,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_focus,D,0,wrong,0
+gpt,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_focus,C,1,correct,0
+gpt,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_focus,D,1,correct,0
+gpt,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_direct,C,1,correct,0
+gpt,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_direct,D,0,wrong,0
+gpt,N045-8,N045,NExT-QA,4188739935,TN,after,E,pointer,D,0,wrong,1
+gpt,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+gpt,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_direct,E,1,correct,0
+gpt,N077-5,N077,NExT-QA,6118838509,TN,after,E,pointer,E,1,correct,1
+gpt,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_direct,C,0,wrong,0
+gpt,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_focus,E,1,correct,0
+gpt,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_focus,E,1,correct,0
+gpt,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_direct,D,0,wrong,0
+gpt,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_direct,B,0,wrong,0
+gpt,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,pointer,B,0,wrong,1
+gpt,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_focus,C,0,wrong,0
+gpt,N055-11,N055,NExT-QA,4675888059,TN,after,B,pointer,B,1,correct,0
+gpt,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_focus,B,0,wrong,0
+gpt,N071-7,N071,NExT-QA,5890296039,TN,after,B,pointer,B,1,correct,0
+gpt,N045-3,N045,NExT-QA,4188739935,CH,before,B,pointer,D,0,wrong,0
+gpt,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,pointer,B,0,wrong,0
+gpt,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_focus,C,1,correct,0
+gpt,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_direct,C,1,correct,0
+gpt,N052-4,N052,NExT-QA,4625256813,TN,after,C,pointer,C,1,correct,1
+gpt,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_direct,E,1,correct,0
+gpt,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_focus,E,0,wrong,0
+claude,N035-10,N035,NExT-QA,3557601110,TN,after,B,pointer,B,1,correct,0
+claude,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_direct,A,0,wrong,0
+claude,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_focus,B,0,wrong,0
+claude,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_direct,A,1,correct,0
+claude,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_focus,C,0,wrong,0
+claude,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_direct,A,1,correct,0
+claude,N019-3,N019,NExT-QA,3180339331,TN,after,A,pointer,A,1,correct,1
+claude,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+claude,N064-4,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,1
+claude,N029-6,N029,NExT-QA,3426605205,TN,after,C,pointer,B,0,wrong,0
+claude,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_direct,C,1,correct,0
+claude,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_direct,B,0,wrong,0
+claude,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+claude,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_direct,A,1,correct,0
+claude,N060-5,N060,NExT-QA,4863455612,TN,after,B,pointer,B,1,correct,0
+claude,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_focus,C,1,correct,0
+claude,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_direct,B,1,correct,0
+claude,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_direct,D,1,correct,0
+claude,N045-7,N045,NExT-QA,4188739935,TN,after,D,pointer,D,1,correct,1
+claude,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_focus,D,1,correct,0
+claude,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,pointer,C,1,correct,0
+claude,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_focus,B,0,wrong,0
+claude,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_direct,C,1,correct,0
+claude,N014-8,N014,NExT-QA,2574374895,TN,after,C,pointer,C,1,correct,1
+claude,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_focus,C,0,wrong,0
+claude,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_focus,A,1,correct,0
+claude,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_focus,E,0,wrong,0
+claude,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_direct,C,0,wrong,0
+claude,N038-0,N038,NExT-QA,3739319683,CW,after,D,pointer,D,1,correct,0
+claude,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_focus,A,1,correct,0
+claude,N092-6,N092,NExT-QA,9072405003,TN,after,A,pointer,A,1,correct,0
+claude,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_focus,E,0,wrong,0
+claude,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_direct,D,0,wrong,0
+claude,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_focus,A,0,wrong,0
+claude,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_focus,C,0,wrong,0
+claude,N039-6,N039,NExT-QA,3747186945,TN,after,E,pointer,E,1,correct,0
+claude,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_focus,C,1,correct,0
+claude,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_focus,A,1,correct,0
+claude,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_focus,E,1,correct,0
+claude,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_focus,E,0,wrong,0
+claude,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_direct,B,0,wrong,0
+claude,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,pointer,D,1,correct,0
+claude,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_direct,E,0,wrong,0
+claude,N056-8,N056,NExT-QA,4693467772,TN,after,A,pointer,E,0,wrong,1
+claude,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_focus,D,1,correct,0
+claude,N066-6,N066,NExT-QA,5275599750,TN,after,E,pointer,E,1,correct,0
+claude,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_focus,E,1,correct,0
+claude,N064-2,N064,NExT-QA,4979601057,TN,after,D,pointer,C,0,wrong,0
+claude,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_direct,C,1,correct,0
+claude,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_focus,D,0,wrong,0
+claude,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_focus,E,1,correct,0
+claude,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_direct,C,0,wrong,0
+claude,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_direct,E,0,wrong,0
+claude,N068-3,N068,NExT-QA,5826069843,TN,after,A,pointer,E,0,wrong,1
+claude,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_focus,B,0,wrong,0
+claude,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_direct,C,0,wrong,0
+claude,N093-4,N093,NExT-QA,9289576155,TN,after,A,pointer,C,0,wrong,0
+claude,N018-3,N018,NExT-QA,3098102850,TN,after,A,pointer,A,1,correct,0
+claude,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_focus,D,0,wrong,0
+claude,N046-3,N046,NExT-QA,4198999510,TN,after,A,pointer,E,0,wrong,0
+claude,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_direct,A,1,correct,0
+claude,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_direct,D,0,wrong,0
+claude,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_direct,D,1,correct,0
+claude,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_direct,C,1,correct,0
+claude,N008-5,N008,NExT-QA,11794871936,TN,after,C,pointer,C,1,correct,1
+claude,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_direct,B,1,correct,0
+claude,N057-8,N057,NExT-QA,4825019426,TN,after,B,pointer,B,1,correct,1
+claude,N003-6,N003,NExT-QA,10734790773,TN,after,A,pointer,D,0,wrong,0
+claude,N039-8,N039,NExT-QA,3747186945,TN,after,A,pointer,C,0,wrong,0
+claude,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_focus,B,1,correct,0
+claude,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_direct,E,1,correct,0
+claude,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_direct,B,1,correct,0
+claude,N088-7,N088,NExT-QA,8575896129,CW,after,C,pointer,C,1,correct,0
+claude,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_direct,E,1,correct,0
+claude,N004-2,N004,NExT-QA,10985344225,CW,after,E,pointer,E,1,correct,1
+claude,N070-7,N070,NExT-QA,5880312109,TN,after,C,pointer,C,1,correct,0
+claude,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_direct,D,1,correct,0
+claude,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_focus,B,1,correct,0
+claude,N023-5,N023,NExT-QA,3332670362,CH,before,A,pointer,A,1,correct,0
+claude,N022-4,N022,NExT-QA,3305288577,TN,after,E,pointer,B,0,wrong,0
+claude,N045-3,N045,NExT-QA,4188739935,CH,before,B,pointer,D,0,wrong,0
+claude,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_focus,C,0,wrong,0
+claude,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_focus,C,1,correct,0
+claude,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_direct,A,1,correct,0
+claude,N084-8,N084,NExT-QA,7064920441,TN,after,A,pointer,A,1,correct,1
+claude,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_focus,C,1,correct,0
+claude,N073-9,N073,NExT-QA,5965267539,TN,after,B,pointer,A,0,wrong,0
+claude,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_direct,A,0,wrong,0
+claude,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_direct,A,1,correct,0
+claude,N081-11,N081,NExT-QA,6936757706,TN,after,A,pointer,A,1,correct,1
+claude,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+claude,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_direct,C,1,correct,0
+claude,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_focus,B,1,correct,0
+claude,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_focus,D,1,correct,0
+claude,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_direct,C,1,correct,0
+claude,N052-4,N052,NExT-QA,4625256813,TN,after,C,pointer,C,1,correct,1
+claude,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_focus,C,1,correct,0
+claude,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_direct,E,1,correct,0
+claude,N077-5,N077,NExT-QA,6118838509,TN,after,E,pointer,E,1,correct,1
+claude,N055-11,N055,NExT-QA,4675888059,TN,after,B,pointer,B,1,correct,0
+claude,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_focus,A,1,correct,0
+claude,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_direct,A,1,correct,0
+claude,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_focus,C,1,correct,0
+claude,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_direct,B,1,correct,0
+claude,N075-8,N075,NExT-QA,6029706386,TN,after,B,pointer,B,1,correct,1
+claude,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_focus,E,1,correct,0
+claude,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_direct,B,0,wrong,0
+claude,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,pointer,B,0,wrong,1
+claude,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+claude,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_focus,D,0,wrong,0
+claude,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_focus,E,1,correct,0
+claude,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_direct,A,1,correct,0
+claude,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,pointer,A,1,correct,0
+claude,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_direct,E,1,correct,0
+claude,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_focus,E,0,wrong,0
+claude,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_focus,D,0,wrong,0
+claude,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_direct,E,1,correct,0
+claude,N045-8,N045,NExT-QA,4188739935,TN,after,E,pointer,E,1,correct,1
+claude,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_focus,A,1,correct,0
+claude,N071-7,N071,NExT-QA,5890296039,TN,after,B,pointer,C,0,wrong,0
+gemini,N035-10,N035,NExT-QA,3557601110,TN,after,B,pointer,D,0,wrong,0
+gemini,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_direct,A,0,wrong,0
+gemini,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_direct,A,1,correct,0
+gemini,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_direct,B,1,correct,0
+gemini,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_focus,D,0,wrong,0
+gemini,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_direct,B,0,wrong,0
+gemini,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+gemini,N064-4,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,1
+gemini,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_direct,A,1,correct,0
+gemini,N019-3,N019,NExT-QA,3180339331,TN,after,A,pointer,A,1,correct,1
+gemini,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_focus,D,0,wrong,0
+gemini,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_direct,C,1,correct,0
+gemini,N014-8,N014,NExT-QA,2574374895,TN,after,C,pointer,C,1,correct,1
+gemini,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+gemini,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_direct,C,0,wrong,0
+gemini,N045-7,N045,NExT-QA,4188739935,TN,after,D,pointer,C,0,wrong,1
+gemini,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_focus,C,1,correct,0
+gemini,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_direct,C,1,correct,0
+gemini,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_direct,D,0,wrong,0
+gemini,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_focus,C,0,wrong,0
+gemini,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_focus,A,1,correct,0
+gemini,N029-6,N029,NExT-QA,3426605205,TN,after,C,pointer,B,0,wrong,0
+gemini,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_direct,D,0,wrong,0
+gemini,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_focus,D,0,wrong,0
+gemini,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_focus,A,0,wrong,0
+gemini,N092-6,N092,NExT-QA,9072405003,TN,after,A,pointer,D,0,wrong,0
+gemini,N060-5,N060,NExT-QA,4863455612,TN,after,B,pointer,B,1,correct,0
+gemini,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_focus,E,1,correct,0
+gemini,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,pointer,C,1,correct,0
+gemini,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_direct,C,0,wrong,0
+gemini,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_focus,E,0,wrong,0
+gemini,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_focus,E,1,correct,0
+gemini,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_direct,A,1,correct,0
+gemini,N056-8,N056,NExT-QA,4693467772,TN,after,A,pointer,A,1,correct,1
+gemini,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_focus,C,1,correct,0
+gemini,N038-0,N038,NExT-QA,3739319683,CW,after,D,pointer,D,1,correct,0
+gemini,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_focus,B,0,wrong,0
+gemini,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_focus,D,1,correct,0
+gemini,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_focus,A,1,correct,0
+gemini,N064-2,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,0
+gemini,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_focus,B,1,correct,0
+gemini,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_direct,D,0,wrong,0
+gemini,N039-6,N039,NExT-QA,3747186945,TN,after,E,pointer,E,1,correct,0
+gemini,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_direct,B,1,correct,0
+gemini,N057-8,N057,NExT-QA,4825019426,TN,after,B,pointer,B,1,correct,1
+gemini,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,pointer,D,1,correct,0
+gemini,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_focus,E,1,correct,0
+gemini,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_focus,A,1,correct,0
+gemini,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_direct,C,1,correct,0
+gemini,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_focus,D,0,wrong,0
+gemini,N066-6,N066,NExT-QA,5275599750,TN,after,E,pointer,E,1,correct,0
+gemini,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_focus,B,1,correct,0
+gemini,N093-4,N093,NExT-QA,9289576155,TN,after,A,pointer,C,0,wrong,0
+gemini,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_focus,B,0,wrong,0
+gemini,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_direct,E,0,wrong,0
+gemini,N068-3,N068,NExT-QA,5826069843,TN,after,A,pointer,E,0,wrong,1
+gemini,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_focus,A,1,correct,0
+gemini,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_direct,A,1,correct,0
+gemini,N088-7,N088,NExT-QA,8575896129,CW,after,C,pointer,C,1,correct,0
+gemini,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_direct,A,1,correct,0
+gemini,N003-6,N003,NExT-QA,10734790773,TN,after,A,pointer,D,0,wrong,0
+gemini,N046-3,N046,NExT-QA,4198999510,TN,after,A,pointer,A,1,correct,0
+gemini,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_direct,D,1,correct,0
+gemini,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_direct,E,1,correct,0
+gemini,N018-3,N018,NExT-QA,3098102850,TN,after,A,pointer,A,1,correct,0
+gemini,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_direct,D,1,correct,0
+gemini,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_focus,C,1,correct,0
+gemini,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_direct,B,1,correct,0
+gemini,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_focus,B,1,correct,0
+gemini,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_focus,B,1,correct,0
+gemini,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_focus,B,1,correct,0
+gemini,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_direct,C,1,correct,0
+gemini,N008-5,N008,NExT-QA,11794871936,TN,after,C,pointer,C,1,correct,1
+gemini,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_direct,E,1,correct,0
+gemini,N004-2,N004,NExT-QA,10985344225,CW,after,E,pointer,E,1,correct,1
+gemini,N039-8,N039,NExT-QA,3747186945,TN,after,A,pointer,C,0,wrong,0
+gemini,N045-3,N045,NExT-QA,4188739935,CH,before,B,pointer,B,1,correct,0
+gemini,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_focus,C,0,wrong,0
+gemini,N023-5,N023,NExT-QA,3332670362,CH,before,A,pointer,A,1,correct,0
+gemini,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_focus,C,0,wrong,0
+gemini,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+gemini,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_direct,C,0,wrong,0
+gemini,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_focus,C,1,correct,0
+gemini,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_direct,A,1,correct,0
+gemini,N084-8,N084,NExT-QA,7064920441,TN,after,A,pointer,A,1,correct,1
+gemini,N073-9,N073,NExT-QA,5965267539,TN,after,B,pointer,A,0,wrong,0
+gemini,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_focus,A,1,correct,0
+gemini,N055-11,N055,NExT-QA,4675888059,TN,after,B,pointer,B,1,correct,0
+gemini,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_direct,B,1,correct,0
+gemini,N022-4,N022,NExT-QA,3305288577,TN,after,E,pointer,C,0,wrong,0
+gemini,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_focus,A,1,correct,0
+gemini,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_direct,C,0,wrong,0
+gemini,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_direct,C,1,correct,0
+gemini,N070-7,N070,NExT-QA,5880312109,TN,after,C,pointer,C,1,correct,0
+gemini,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_focus,C,1,correct,0
+gemini,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_direct,A,1,correct,0
+gemini,N081-11,N081,NExT-QA,6936757706,TN,after,A,pointer,A,1,correct,1
+gemini,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_focus,D,1,correct,0
+gemini,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_direct,A,1,correct,0
+gemini,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_direct,B,1,correct,0
+gemini,N075-8,N075,NExT-QA,6029706386,TN,after,B,pointer,B,1,correct,1
+gemini,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+gemini,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_focus,C,1,correct,0
+gemini,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_direct,B,0,wrong,0
+gemini,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,pointer,B,0,wrong,1
+gemini,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_focus,D,1,correct,0
+gemini,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_direct,E,1,correct,0
+gemini,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_direct,A,1,correct,0
+gemini,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,pointer,A,1,correct,0
+gemini,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_focus,C,0,wrong,0
+gemini,N071-7,N071,NExT-QA,5890296039,TN,after,B,pointer,C,0,wrong,0
+gemini,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_focus,A,1,correct,0
+gemini,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_focus,B,0,wrong,0
+gemini,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_direct,E,1,correct,0
+gemini,N077-5,N077,NExT-QA,6118838509,TN,after,E,pointer,E,1,correct,1
+gemini,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_direct,C,1,correct,0
+gemini,N052-4,N052,NExT-QA,4625256813,TN,after,C,pointer,C,1,correct,1
+gemini,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_focus,E,1,correct,0
+gemini,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_direct,B,0,wrong,0
+gemini,N045-8,N045,NExT-QA,4188739935,TN,after,E,pointer,B,0,wrong,1
+qwen25,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_direct,B,0,wrong,0
+qwen25,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_direct,B,0,wrong,0
+qwen25,N068-3,N068,NExT-QA,5826069843,TN,after,A,pointer,B,0,wrong,1
+qwen25,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+qwen25,N064-4,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,1
+qwen25,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_direct,E,0,wrong,0
+qwen25,N019-3,N019,NExT-QA,3180339331,TN,after,A,pointer,E,0,wrong,1
+qwen25,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_direct,E,1,correct,0
+qwen25,N077-5,N077,NExT-QA,6118838509,TN,after,E,pointer,E,1,correct,1
+qwen25,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_direct,D,0,wrong,0
+qwen25,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_direct,C,1,correct,0
+qwen25,N008-5,N008,NExT-QA,11794871936,TN,after,C,pointer,C,1,correct,1
+qwen25,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_direct,A,1,correct,0
+qwen25,N056-8,N056,NExT-QA,4693467772,TN,after,A,pointer,A,1,correct,1
+qwen25,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_direct,B,1,correct,0
+qwen25,N075-8,N075,NExT-QA,6029706386,TN,after,B,pointer,B,1,correct,1
+qwen25,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_direct,D,0,wrong,0
+qwen25,N045-8,N045,NExT-QA,4188739935,TN,after,E,pointer,D,0,wrong,1
+qwen25,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_direct,A,1,correct,0
+qwen25,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_direct,A,0,wrong,0
+qwen25,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_direct,E,1,correct,0
+qwen25,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+qwen25,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_direct,C,1,correct,0
+qwen25,N052-4,N052,NExT-QA,4625256813,TN,after,C,pointer,C,1,correct,1
+qwen25,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_direct,D,0,wrong,0
+qwen25,N081-11,N081,NExT-QA,6936757706,TN,after,A,pointer,D,0,wrong,1
+qwen25,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_direct,B,1,correct,0
+qwen25,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_direct,A,1,correct,0
+qwen25,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_direct,D,1,correct,0
+qwen25,N045-7,N045,NExT-QA,4188739935,TN,after,D,pointer,D,1,correct,1
+qwen25,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_direct,C,0,wrong,0
+qwen25,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_direct,A,0,wrong,0
+qwen25,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_direct,A,1,correct,0
+qwen25,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_direct,C,1,correct,0
+qwen25,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_direct,D,0,wrong,0
+qwen25,N014-8,N014,NExT-QA,2574374895,TN,after,C,pointer,D,0,wrong,1
+qwen25,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_direct,B,1,correct,0
+qwen25,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_direct,A,1,correct,0
+qwen25,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_direct,D,1,correct,0
+qwen25,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_direct,B,1,correct,0
+qwen25,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_direct,C,0,wrong,0
+qwen25,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_direct,C,1,correct,0
+qwen25,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_direct,C,1,correct,0
+qwen25,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_direct,A,1,correct,0
+qwen25,N084-8,N084,NExT-QA,7064920441,TN,after,A,pointer,A,1,correct,1
+qwen25,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_direct,C,0,wrong,0
+qwen25,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_direct,B,1,correct,0
+qwen25,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_direct,B,1,correct,0
+qwen25,N057-8,N057,NExT-QA,4825019426,TN,after,B,pointer,B,1,correct,1
+qwen25,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_direct,E,0,wrong,0
+qwen25,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_direct,E,1,correct,0
+qwen25,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_direct,B,0,wrong,0
+qwen25,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,pointer,B,0,wrong,1
+qwen25,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_direct,E,1,correct,0
+qwen25,N004-2,N004,NExT-QA,10985344225,CW,after,E,pointer,E,1,correct,1
+qwen25,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_direct,C,1,correct,0
+qwen25,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,pointer,B,0,wrong,0
+qwen25,N092-6,N092,NExT-QA,9072405003,TN,after,A,pointer,D,0,wrong,0
+qwen25,N055-11,N055,NExT-QA,4675888059,TN,after,B,pointer,A,0,wrong,0
+qwen25,N035-10,N035,NExT-QA,3557601110,TN,after,B,pointer,B,1,correct,0
+qwen25,N064-2,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,0
+qwen25,N023-5,N023,NExT-QA,3332670362,CH,before,A,pointer,A,1,correct,0
+qwen25,N093-4,N093,NExT-QA,9289576155,TN,after,A,pointer,C,0,wrong,0
+qwen25,N066-6,N066,NExT-QA,5275599750,TN,after,E,pointer,E,1,correct,0
+qwen25,N046-3,N046,NExT-QA,4198999510,TN,after,A,pointer,A,1,correct,0
+qwen25,N022-4,N022,NExT-QA,3305288577,TN,after,E,pointer,A,0,wrong,0
+qwen25,N003-6,N003,NExT-QA,10734790773,TN,after,A,pointer,A,1,correct,0
+qwen25,N060-5,N060,NExT-QA,4863455612,TN,after,B,pointer,B,1,correct,0
+qwen25,N088-7,N088,NExT-QA,8575896129,CW,after,C,pointer,C,1,correct,0
+qwen25,N073-9,N073,NExT-QA,5965267539,TN,after,B,pointer,B,1,correct,0
+qwen25,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,pointer,A,1,correct,0
+qwen25,N038-0,N038,NExT-QA,3739319683,CW,after,D,pointer,D,1,correct,0
+qwen25,N018-3,N018,NExT-QA,3098102850,TN,after,A,pointer,C,0,wrong,0
+qwen25,N029-6,N029,NExT-QA,3426605205,TN,after,C,pointer,C,1,correct,0
+qwen25,N070-7,N070,NExT-QA,5880312109,TN,after,C,pointer,C,1,correct,0
+qwen25,N071-7,N071,NExT-QA,5890296039,TN,after,B,pointer,C,0,wrong,0
+qwen25,N039-8,N039,NExT-QA,3747186945,TN,after,A,pointer,E,0,wrong,0
+qwen25,N045-3,N045,NExT-QA,4188739935,CH,before,B,pointer,B,1,correct,0
+qwen25,N039-6,N039,NExT-QA,3747186945,TN,after,E,pointer,E,1,correct,0
+qwen25,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,pointer,C,1,correct,0
+qwen25,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_focus,B,0,wrong,0
+qwen25,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+qwen25,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_focus,D,0,wrong,0
+qwen25,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+qwen25,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_focus,E,1,correct,0
+qwen25,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_focus,B,0,wrong,0
+qwen25,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_focus,B,1,correct,0
+qwen25,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_focus,E,0,wrong,0
+qwen25,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_focus,E,0,wrong,0
+qwen25,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_focus,C,1,correct,0
+qwen25,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_focus,C,1,correct,0
+qwen25,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_focus,C,1,correct,0
+qwen25,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_focus,A,1,correct,0
+qwen25,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_focus,C,0,wrong,0
+qwen25,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_focus,D,0,wrong,0
+qwen25,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_focus,A,1,correct,0
+qwen25,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_focus,B,0,wrong,0
+qwen25,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_focus,E,1,correct,0
+qwen25,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_focus,A,1,correct,0
+qwen25,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_focus,D,1,correct,0
+qwen25,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_focus,C,1,correct,0
+qwen25,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_focus,E,1,correct,0
+qwen25,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_focus,B,0,wrong,0
+qwen25,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_focus,C,0,wrong,0
+qwen25,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_focus,A,1,correct,0
+qwen25,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_focus,E,1,correct,0
+qwen25,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_focus,B,1,correct,0
+qwen25,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_focus,A,1,correct,0
+qwen25,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_focus,D,0,wrong,0
+qwen25,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_focus,B,1,correct,0
+qwen25,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_focus,B,1,correct,0
+qwen25,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_focus,D,0,wrong,0
+qwen25,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_focus,A,1,correct,0
+qwen25,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_focus,C,0,wrong,0
+qwen25,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_focus,B,1,correct,0
+qwen25,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_focus,D,1,correct,0
+qwen25,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_focus,B,1,correct,0
+qwen25,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_focus,B,0,wrong,0
+qwen25,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_focus,E,1,correct,0
+qwen25,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_focus,A,0,wrong,0
+qwen3,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_direct,D,1,correct,0
+qwen3,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_direct,E,0,wrong,0
+qwen3,N068-3,N068,NExT-QA,5826069843,TN,after,A,pointer,E,0,wrong,1
+qwen3,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+qwen3,N064-4,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,1
+qwen3,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_direct,E,0,wrong,0
+qwen3,N019-3,N019,NExT-QA,3180339331,TN,after,A,pointer,E,0,wrong,1
+qwen3,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_direct,B,0,wrong,0
+qwen3,N077-5,N077,NExT-QA,6118838509,TN,after,E,pointer,B,0,wrong,1
+qwen3,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_direct,D,0,wrong,0
+qwen3,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_direct,C,1,correct,0
+qwen3,N008-5,N008,NExT-QA,11794871936,TN,after,C,pointer,C,1,correct,1
+qwen3,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_direct,A,1,correct,0
+qwen3,N056-8,N056,NExT-QA,4693467772,TN,after,A,pointer,A,1,correct,1
+qwen3,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_direct,B,1,correct,0
+qwen3,N075-8,N075,NExT-QA,6029706386,TN,after,B,pointer,B,1,correct,1
+qwen3,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_direct,D,0,wrong,0
+qwen3,N045-8,N045,NExT-QA,4188739935,TN,after,E,pointer,D,0,wrong,1
+qwen3,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_direct,C,0,wrong,0
+qwen3,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_direct,B,1,correct,0
+qwen3,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_direct,E,1,correct,0
+qwen3,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_direct,E,0,wrong,0
+qwen3,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_direct,C,1,correct,0
+qwen3,N052-4,N052,NExT-QA,4625256813,TN,after,C,pointer,C,1,correct,1
+qwen3,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_direct,C,0,wrong,0
+qwen3,N081-11,N081,NExT-QA,6936757706,TN,after,A,pointer,C,0,wrong,1
+qwen3,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_direct,C,0,wrong,0
+qwen3,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_direct,A,1,correct,0
+qwen3,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_direct,D,1,correct,0
+qwen3,N045-7,N045,NExT-QA,4188739935,TN,after,D,pointer,D,1,correct,1
+qwen3,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_direct,B,0,wrong,0
+qwen3,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_direct,B,0,wrong,0
+qwen3,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_direct,D,0,wrong,0
+qwen3,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_direct,C,1,correct,0
+qwen3,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_direct,C,1,correct,0
+qwen3,N014-8,N014,NExT-QA,2574374895,TN,after,C,pointer,C,1,correct,1
+qwen3,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_direct,B,1,correct,0
+qwen3,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_direct,A,1,correct,0
+qwen3,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_direct,D,1,correct,0
+qwen3,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_direct,A,0,wrong,0
+qwen3,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_direct,C,0,wrong,0
+qwen3,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_direct,B,0,wrong,0
+qwen3,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_direct,C,1,correct,0
+qwen3,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_direct,A,1,correct,0
+qwen3,N084-8,N084,NExT-QA,7064920441,TN,after,A,pointer,A,1,correct,1
+qwen3,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_direct,C,0,wrong,0
+qwen3,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_direct,C,0,wrong,0
+qwen3,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_direct,B,1,correct,0
+qwen3,N057-8,N057,NExT-QA,4825019426,TN,after,B,pointer,B,1,correct,1
+qwen3,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_direct,C,0,wrong,0
+qwen3,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_direct,E,1,correct,0
+qwen3,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_direct,B,0,wrong,0
+qwen3,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,pointer,B,0,wrong,1
+qwen3,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_direct,E,1,correct,0
+qwen3,N004-2,N004,NExT-QA,10985344225,CW,after,E,pointer,E,1,correct,1
+qwen3,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_direct,C,1,correct,0
+qwen3,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,pointer,D,1,correct,0
+qwen3,N092-6,N092,NExT-QA,9072405003,TN,after,A,pointer,B,0,wrong,0
+qwen3,N055-11,N055,NExT-QA,4675888059,TN,after,B,pointer,B,1,correct,0
+qwen3,N035-10,N035,NExT-QA,3557601110,TN,after,B,pointer,C,0,wrong,0
+qwen3,N064-2,N064,NExT-QA,4979601057,TN,after,D,pointer,E,0,wrong,0
+qwen3,N023-5,N023,NExT-QA,3332670362,CH,before,A,pointer,C,0,wrong,0
+qwen3,N093-4,N093,NExT-QA,9289576155,TN,after,A,pointer,C,0,wrong,0
+qwen3,N066-6,N066,NExT-QA,5275599750,TN,after,E,pointer,E,1,correct,0
+qwen3,N046-3,N046,NExT-QA,4198999510,TN,after,A,pointer,A,1,correct,0
+qwen3,N022-4,N022,NExT-QA,3305288577,TN,after,E,pointer,B,0,wrong,0
+qwen3,N003-6,N003,NExT-QA,10734790773,TN,after,A,pointer,D,0,wrong,0
+qwen3,N060-5,N060,NExT-QA,4863455612,TN,after,B,pointer,B,1,correct,0
+qwen3,N088-7,N088,NExT-QA,8575896129,CW,after,C,pointer,C,1,correct,0
+qwen3,N073-9,N073,NExT-QA,5965267539,TN,after,B,pointer,A,0,wrong,0
+qwen3,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,pointer,A,1,correct,0
+qwen3,N038-0,N038,NExT-QA,3739319683,CW,after,D,pointer,D,1,correct,0
+qwen3,N018-3,N018,NExT-QA,3098102850,TN,after,A,pointer,C,0,wrong,0
+qwen3,N029-6,N029,NExT-QA,3426605205,TN,after,C,pointer,C,1,correct,0
+qwen3,N070-7,N070,NExT-QA,5880312109,TN,after,C,pointer,C,1,correct,0
+qwen3,N071-7,N071,NExT-QA,5890296039,TN,after,B,pointer,C,0,wrong,0
+qwen3,N039-8,N039,NExT-QA,3747186945,TN,after,A,pointer,C,0,wrong,0
+qwen3,N045-3,N045,NExT-QA,4188739935,CH,before,B,pointer,B,1,correct,0
+qwen3,N039-6,N039,NExT-QA,3747186945,TN,after,E,pointer,E,1,correct,0
+qwen3,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,pointer,C,1,correct,0
+qwen3,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_focus,D,1,correct,0
+qwen3,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_focus,B,0,wrong,0
+qwen3,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_focus,D,0,wrong,0
+qwen3,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_focus,E,0,wrong,0
+qwen3,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_focus,B,0,wrong,0
+qwen3,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_focus,B,0,wrong,0
+qwen3,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_focus,A,0,wrong,0
+qwen3,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_focus,E,0,wrong,0
+qwen3,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_focus,A,1,correct,0
+qwen3,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_focus,C,1,correct,0
+qwen3,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_focus,C,1,correct,0
+qwen3,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_focus,C,1,correct,0
+qwen3,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_focus,A,1,correct,0
+qwen3,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_focus,B,0,wrong,0
+qwen3,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_focus,D,0,wrong,0
+qwen3,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_focus,A,1,correct,0
+qwen3,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_focus,E,0,wrong,0
+qwen3,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_focus,D,0,wrong,0
+qwen3,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_focus,A,1,correct,0
+qwen3,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_focus,D,1,correct,0
+qwen3,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_focus,C,1,correct,0
+qwen3,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_focus,E,1,correct,0
+qwen3,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_focus,B,0,wrong,0
+qwen3,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_focus,C,0,wrong,0
+qwen3,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_focus,A,1,correct,0
+qwen3,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_focus,E,1,correct,0
+qwen3,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_focus,B,1,correct,0
+qwen3,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_focus,C,0,wrong,0
+qwen3,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_focus,D,0,wrong,0
+qwen3,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_focus,B,1,correct,0
+qwen3,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_focus,B,1,correct,0
+qwen3,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_focus,C,1,correct,0
+qwen3,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_focus,A,1,correct,0
+qwen3,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_focus,C,0,wrong,0
+qwen3,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_focus,B,1,correct,0
+qwen3,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_focus,D,1,correct,0
+qwen3,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_focus,B,1,correct,0
+qwen3,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_focus,B,0,wrong,0
+qwen3,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_focus,E,1,correct,0
+qwen3,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_focus,C,1,correct,0
+smol,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_direct,C,0,wrong,0
+smol,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_direct,A,1,correct,0
+smol,N068-3,N068,NExT-QA,5826069843,TN,after,A,pointer,A,1,correct,1
+smol,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+smol,N064-4,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,1
+smol,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_direct,E,0,wrong,0
+smol,N019-3,N019,NExT-QA,3180339331,TN,after,A,pointer,E,0,wrong,1
+smol,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_direct,E,1,correct,0
+smol,N077-5,N077,NExT-QA,6118838509,TN,after,E,pointer,E,1,correct,1
+smol,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_direct,A,1,correct,0
+smol,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_direct,C,1,correct,0
+smol,N008-5,N008,NExT-QA,11794871936,TN,after,C,pointer,C,1,correct,1
+smol,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_direct,B,0,wrong,0
+smol,N056-8,N056,NExT-QA,4693467772,TN,after,A,pointer,B,0,wrong,1
+smol,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_direct,B,1,correct,0
+smol,N075-8,N075,NExT-QA,6029706386,TN,after,B,pointer,B,1,correct,1
+smol,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_direct,D,0,wrong,0
+smol,N045-8,N045,NExT-QA,4188739935,TN,after,E,pointer,D,0,wrong,1
+smol,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_direct,E,0,wrong,0
+smol,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_direct,D,0,wrong,0
+smol,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_direct,E,1,correct,0
+smol,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_direct,C,0,wrong,0
+smol,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_direct,C,1,correct,0
+smol,N052-4,N052,NExT-QA,4625256813,TN,after,C,pointer,C,1,correct,1
+smol,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_direct,C,0,wrong,0
+smol,N081-11,N081,NExT-QA,6936757706,TN,after,A,pointer,C,0,wrong,1
+smol,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_direct,D,0,wrong,0
+smol,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_direct,A,1,correct,0
+smol,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_direct,B,0,wrong,0
+smol,N045-7,N045,NExT-QA,4188739935,TN,after,D,pointer,B,0,wrong,1
+smol,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_direct,A,1,correct,0
+smol,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_direct,C,0,wrong,0
+smol,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_direct,A,1,correct,0
+smol,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_direct,C,1,correct,0
+smol,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_direct,D,0,wrong,0
+smol,N014-8,N014,NExT-QA,2574374895,TN,after,C,pointer,D,0,wrong,1
+smol,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_direct,C,0,wrong,0
+smol,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_direct,A,1,correct,0
+smol,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_direct,D,1,correct,0
+smol,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_direct,A,0,wrong,0
+smol,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_direct,A,1,correct,0
+smol,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_direct,D,0,wrong,0
+smol,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_direct,C,1,correct,0
+smol,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_direct,A,1,correct,0
+smol,N084-8,N084,NExT-QA,7064920441,TN,after,A,pointer,A,1,correct,1
+smol,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_direct,C,0,wrong,0
+smol,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_direct,C,0,wrong,0
+smol,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_direct,B,1,correct,0
+smol,N057-8,N057,NExT-QA,4825019426,TN,after,B,pointer,B,1,correct,1
+smol,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_direct,D,0,wrong,0
+smol,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_direct,E,1,correct,0
+smol,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_direct,B,0,wrong,0
+smol,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,pointer,B,0,wrong,1
+smol,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_direct,D,0,wrong,0
+smol,N004-2,N004,NExT-QA,10985344225,CW,after,E,pointer,D,0,wrong,1
+smol,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_direct,D,0,wrong,0
+smol,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,pointer,C,0,wrong,0
+smol,N092-6,N092,NExT-QA,9072405003,TN,after,A,pointer,E,0,wrong,0
+smol,N055-11,N055,NExT-QA,4675888059,TN,after,B,pointer,E,0,wrong,0
+smol,N035-10,N035,NExT-QA,3557601110,TN,after,B,pointer,D,0,wrong,0
+smol,N064-2,N064,NExT-QA,4979601057,TN,after,D,pointer,C,0,wrong,0
+smol,N023-5,N023,NExT-QA,3332670362,CH,before,A,pointer,C,0,wrong,0
+smol,N093-4,N093,NExT-QA,9289576155,TN,after,A,pointer,D,0,wrong,0
+smol,N066-6,N066,NExT-QA,5275599750,TN,after,E,pointer,E,1,correct,0
+smol,N046-3,N046,NExT-QA,4198999510,TN,after,A,pointer,A,1,correct,0
+smol,N022-4,N022,NExT-QA,3305288577,TN,after,E,pointer,C,0,wrong,0
+smol,N003-6,N003,NExT-QA,10734790773,TN,after,A,pointer,A,1,correct,0
+smol,N060-5,N060,NExT-QA,4863455612,TN,after,B,pointer,C,0,wrong,0
+smol,N088-7,N088,NExT-QA,8575896129,CW,after,C,pointer,C,1,correct,0
+smol,N073-9,N073,NExT-QA,5965267539,TN,after,B,pointer,A,0,wrong,0
+smol,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,pointer,A,1,correct,0
+smol,N038-0,N038,NExT-QA,3739319683,CW,after,D,pointer,D,1,correct,0
+smol,N018-3,N018,NExT-QA,3098102850,TN,after,A,pointer,E,0,wrong,0
+smol,N029-6,N029,NExT-QA,3426605205,TN,after,C,pointer,E,0,wrong,0
+smol,N070-7,N070,NExT-QA,5880312109,TN,after,C,pointer,C,1,correct,0
+smol,N071-7,N071,NExT-QA,5890296039,TN,after,B,pointer,C,0,wrong,0
+smol,N039-8,N039,NExT-QA,3747186945,TN,after,A,pointer,D,0,wrong,0
+smol,N045-3,N045,NExT-QA,4188739935,CH,before,B,pointer,C,0,wrong,0
+smol,N039-6,N039,NExT-QA,3747186945,TN,after,E,pointer,E,1,correct,0
+smol,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,pointer,D,0,wrong,0
+smol,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_focus,B,0,wrong,0
+smol,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+smol,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_focus,E,0,wrong,0
+smol,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_focus,C,0,wrong,0
+smol,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_focus,E,1,correct,0
+smol,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_focus,D,0,wrong,0
+smol,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_focus,A,0,wrong,0
+smol,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_focus,E,0,wrong,0
+smol,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_focus,D,0,wrong,0
+smol,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_focus,C,1,correct,0
+smol,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_focus,C,1,correct,0
+smol,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_focus,C,1,correct,0
+smol,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_focus,D,0,wrong,0
+smol,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_focus,D,0,wrong,0
+smol,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_focus,D,0,wrong,0
+smol,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_focus,A,1,correct,0
+smol,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_focus,E,0,wrong,0
+smol,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_focus,D,0,wrong,0
+smol,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_focus,C,0,wrong,0
+smol,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_focus,C,0,wrong,0
+smol,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_focus,C,1,correct,0
+smol,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_focus,D,0,wrong,0
+smol,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_focus,E,1,correct,0
+smol,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_focus,C,0,wrong,0
+smol,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_focus,A,1,correct,0
+smol,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_focus,E,1,correct,0
+smol,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_focus,B,1,correct,0
+smol,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_focus,D,0,wrong,0
+smol,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_focus,D,0,wrong,0
+smol,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_focus,B,1,correct,0
+smol,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_focus,C,0,wrong,0
+smol,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_focus,D,0,wrong,0
+smol,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_focus,A,1,correct,0
+smol,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_focus,C,0,wrong,0
+smol,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_focus,C,0,wrong,0
+smol,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_focus,D,1,correct,0
+smol,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_focus,D,0,wrong,0
+smol,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_focus,D,0,wrong,0
+smol,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_focus,E,1,correct,0
+smol,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_focus,A,0,wrong,0
+muse,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_direct,D,1,correct,0
+muse,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_direct,E,0,wrong,0
+muse,N068-3,N068,NExT-QA,5826069843,TN,after,A,pointer,E,0,wrong,1
+muse,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+muse,N064-4,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,1
+muse,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_direct,A,1,correct,0
+muse,N019-3,N019,NExT-QA,3180339331,TN,after,A,pointer,A,1,correct,1
+muse,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_direct,E,1,correct,0
+muse,N077-5,N077,NExT-QA,6118838509,TN,after,E,pointer,E,1,correct,1
+muse,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_direct,C,0,wrong,0
+muse,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_direct,C,1,correct,0
+muse,N008-5,N008,NExT-QA,11794871936,TN,after,C,pointer,C,1,correct,1
+muse,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_direct,A,1,correct,0
+muse,N056-8,N056,NExT-QA,4693467772,TN,after,A,pointer,A,1,correct,1
+muse,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_direct,B,1,correct,0
+muse,N075-8,N075,NExT-QA,6029706386,TN,after,B,pointer,B,1,correct,1
+muse,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_direct,E,1,correct,0
+muse,N045-8,N045,NExT-QA,4188739935,TN,after,E,pointer,E,1,correct,1
+muse,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_direct,A,1,correct,0
+muse,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_direct,B,1,correct,0
+muse,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_direct,C,0,wrong,0
+muse,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_direct,D,1,correct,0
+muse,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_direct,C,1,correct,0
+muse,N052-4,N052,NExT-QA,4625256813,TN,after,C,pointer,C,1,correct,1
+muse,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_direct,B,0,wrong,0
+muse,N081-11,N081,NExT-QA,6936757706,TN,after,A,pointer,B,0,wrong,1
+muse,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_direct,D,0,wrong,0
+muse,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_direct,B,0,wrong,0
+muse,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_direct,D,1,correct,0
+muse,N045-7,N045,NExT-QA,4188739935,TN,after,D,pointer,D,1,correct,1
+muse,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_direct,C,0,wrong,0
+muse,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_direct,C,0,wrong,0
+muse,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_direct,A,1,correct,0
+muse,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_direct,C,1,correct,0
+muse,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_direct,C,1,correct,0
+muse,N014-8,N014,NExT-QA,2574374895,TN,after,C,pointer,C,1,correct,1
+muse,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_direct,B,1,correct,0
+muse,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_direct,B,0,wrong,0
+muse,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_direct,D,1,correct,0
+muse,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_direct,B,1,correct,0
+muse,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_direct,E,0,wrong,0
+muse,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_direct,E,0,wrong,0
+muse,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_direct,C,1,correct,0
+muse,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_direct,A,1,correct,0
+muse,N084-8,N084,NExT-QA,7064920441,TN,after,A,pointer,A,1,correct,1
+muse,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_direct,C,0,wrong,0
+muse,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_direct,D,0,wrong,0
+muse,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_direct,B,1,correct,0
+muse,N057-8,N057,NExT-QA,4825019426,TN,after,B,pointer,B,1,correct,1
+muse,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_direct,C,0,wrong,0
+muse,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_direct,E,1,correct,0
+muse,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_direct,B,0,wrong,0
+muse,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,pointer,B,0,wrong,1
+muse,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_direct,E,1,correct,0
+muse,N004-2,N004,NExT-QA,10985344225,CW,after,E,pointer,E,1,correct,1
+muse,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_direct,C,1,correct,0
+muse,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,pointer,D,1,correct,0
+muse,N092-6,N092,NExT-QA,9072405003,TN,after,A,pointer,B,0,wrong,0
+muse,N055-11,N055,NExT-QA,4675888059,TN,after,B,pointer,B,1,correct,0
+muse,N035-10,N035,NExT-QA,3557601110,TN,after,B,pointer,B,1,correct,0
+muse,N064-2,N064,NExT-QA,4979601057,TN,after,D,pointer,D,1,correct,0
+muse,N023-5,N023,NExT-QA,3332670362,CH,before,A,pointer,A,1,correct,0
+muse,N093-4,N093,NExT-QA,9289576155,TN,after,A,pointer,C,0,wrong,0
+muse,N066-6,N066,NExT-QA,5275599750,TN,after,E,pointer,B,0,wrong,0
+muse,N046-3,N046,NExT-QA,4198999510,TN,after,A,pointer,B,0,wrong,0
+muse,N022-4,N022,NExT-QA,3305288577,TN,after,E,pointer,C,0,wrong,0
+muse,N003-6,N003,NExT-QA,10734790773,TN,after,A,pointer,A,1,correct,0
+muse,N060-5,N060,NExT-QA,4863455612,TN,after,B,pointer,B,1,correct,0
+muse,N088-7,N088,NExT-QA,8575896129,CW,after,C,pointer,C,1,correct,0
+muse,N073-9,N073,NExT-QA,5965267539,TN,after,B,pointer,B,1,correct,0
+muse,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,pointer,D,0,wrong,0
+muse,N038-0,N038,NExT-QA,3739319683,CW,after,D,pointer,D,1,correct,0
+muse,N018-3,N018,NExT-QA,3098102850,TN,after,A,pointer,E,0,wrong,0
+muse,N029-6,N029,NExT-QA,3426605205,TN,after,C,pointer,E,0,wrong,0
+muse,N070-7,N070,NExT-QA,5880312109,TN,after,C,pointer,C,1,correct,0
+muse,N071-7,N071,NExT-QA,5890296039,TN,after,B,pointer,C,0,wrong,0
+muse,N039-8,N039,NExT-QA,3747186945,TN,after,A,pointer,C,0,wrong,0
+muse,N045-3,N045,NExT-QA,4188739935,CH,before,B,pointer,B,1,correct,0
+muse,N039-6,N039,NExT-QA,3747186945,TN,after,E,pointer,E,1,correct,0
+muse,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,pointer,C,1,correct,0
+muse,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,forced_focus,B,0,wrong,0
+muse,N064-4,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+muse,N092-6,N092,NExT-QA,9072405003,TN,after,A,forced_focus,E,0,wrong,0
+muse,N064-2,N064,NExT-QA,4979601057,TN,after,D,forced_focus,D,1,correct,0
+muse,N077-5,N077,NExT-QA,6118838509,TN,after,E,forced_focus,B,0,wrong,0
+muse,N029-6,N029,NExT-QA,3426605205,TN,after,C,forced_focus,B,0,wrong,0
+muse,N073-9,N073,NExT-QA,5965267539,TN,after,B,forced_focus,A,0,wrong,0
+muse,N068-3,N068,NExT-QA,5826069843,TN,after,A,forced_focus,E,0,wrong,0
+muse,N018-3,N018,NExT-QA,3098102850,TN,after,A,forced_focus,E,0,wrong,0
+muse,N008-5,N008,NExT-QA,11794871936,TN,after,C,forced_focus,C,1,correct,0
+muse,N088-7,N088,NExT-QA,8575896129,CW,after,C,forced_focus,C,1,correct,0
+muse,N070-7,N070,NExT-QA,5880312109,TN,after,C,forced_focus,C,1,correct,0
+muse,N056-8,N056,NExT-QA,4693467772,TN,after,A,forced_focus,A,1,correct,0
+muse,N093-4,N093,NExT-QA,9289576155,TN,after,A,forced_focus,C,0,wrong,0
+muse,N035-10,N035,NExT-QA,3557601110,TN,after,B,forced_focus,D,0,wrong,0
+muse,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,forced_focus,A,1,correct,0
+muse,N019-3,N019,NExT-QA,3180339331,TN,after,A,forced_focus,A,1,correct,0
+muse,N045-8,N045,NExT-QA,4188739935,TN,after,E,forced_focus,E,1,correct,0
+muse,N084-8,N084,NExT-QA,7064920441,TN,after,A,forced_focus,A,1,correct,0
+muse,N045-7,N045,NExT-QA,4188739935,TN,after,D,forced_focus,D,1,correct,0
+muse,N014-8,N014,NExT-QA,2574374895,TN,after,C,forced_focus,C,1,correct,0
+muse,N004-2,N004,NExT-QA,10985344225,CW,after,E,forced_focus,E,1,correct,0
+muse,N022-4,N022,NExT-QA,3305288577,TN,after,E,forced_focus,C,0,wrong,0
+muse,N039-8,N039,NExT-QA,3747186945,TN,after,A,forced_focus,C,0,wrong,0
+muse,N046-3,N046,NExT-QA,4198999510,TN,after,A,forced_focus,A,1,correct,0
+muse,N039-6,N039,NExT-QA,3747186945,TN,after,E,forced_focus,E,1,correct,0
+muse,N057-8,N057,NExT-QA,4825019426,TN,after,B,forced_focus,B,1,correct,0
+muse,N023-5,N023,NExT-QA,3332670362,CH,before,A,forced_focus,A,1,correct,0
+muse,N081-11,N081,NExT-QA,6936757706,TN,after,A,forced_focus,B,0,wrong,0
+muse,N075-8,N075,NExT-QA,6029706386,TN,after,B,forced_focus,B,1,correct,0
+muse,N045-3,N045,NExT-QA,4188739935,CH,before,B,forced_focus,B,1,correct,0
+muse,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,forced_focus,A,0,wrong,0
+muse,N003-6,N003,NExT-QA,10734790773,TN,after,A,forced_focus,A,1,correct,0
+muse,N060-5,N060,NExT-QA,4863455612,TN,after,B,forced_focus,C,0,wrong,0
+muse,N071-7,N071,NExT-QA,5890296039,TN,after,B,forced_focus,B,1,correct,0
+muse,N038-0,N038,NExT-QA,3739319683,CW,after,D,forced_focus,D,1,correct,0
+muse,N055-11,N055,NExT-QA,4675888059,TN,after,B,forced_focus,B,1,correct,0
+muse,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,forced_focus,B,0,wrong,0
+muse,N066-6,N066,NExT-QA,5275599750,TN,after,E,forced_focus,B,0,wrong,0
+muse,N052-4,N052,NExT-QA,4625256813,TN,after,C,forced_focus,C,1,correct,0

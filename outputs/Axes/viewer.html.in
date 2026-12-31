@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Motion evidence · Qwen · E36</title>
+<style>
+:root{--ink:#192a34;--muted:#4d626e;--paper:#f4f5f2;--line:#cbd6d7;--good:#006350;--bad:#ae3b20;--teal:#006459;--blue:#194a85;--light:#e8f3ef}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1330px;margin:auto;padding:18px clamp(13px,3.6vw,54px) 48px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:4px 0 14px;border-bottom:1px solid var(--line)}
+nav{display:flex;gap:14px;flex-wrap:wrap}a{color:#005d5a;text-underline-offset:3px}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,4vw,43px);line-height:1.12;margin:21px 0 8px;letter-spacing:-.04em}h2{font-size:19px;line-height:1.24}h3{font-size:16px}
+.lead{max-width:900px;color:var(--muted);margin:0 0 19px}small,.small{font-size:13px;color:var(--muted)}.tag{letter-spacing:.1em;font-weight:700;text-transform:uppercase;color:var(--teal);font-size:12px}
+.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:17px;min-width:0}
+label{font-size:13px;color:var(--muted);font-weight:600;display:block;min-width:0}
+select,button{font:inherit;font-size:14px;font-weight:550;color:var(--ink);border:1px solid #a7b7bb;background:white;padding:9px 10px;border-radius:7px;cursor:pointer;max-width:100%;min-height:40px}
+select{width:100%;margin-top:4px;text-overflow:ellipsis}button:hover:not(:disabled),button[aria-pressed=true]{background:var(--light);color:var(--teal);border-color:var(--teal)}.btn{display:inline-flex;gap:6px;align-items:center}button:disabled{opacity:.46;cursor:default}
+:focus-visible{outline:3px solid #2072b7;outline-offset:2px}input{accent-color:var(--teal)}
+.filters{display:grid;grid-template-columns:1.5fr .8fr 1fr 1.2fr;gap:13px;margin-bottom:12px}.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}.question{display:grid;grid-template-columns:1fr 1.27fr;gap:9px}.pairLabel{display:flex;gap:8px;align-items:center;margin-bottom:10px;color:var(--muted);font-size:13px}.circle{border-radius:50%;width:23px;height:23px;display:grid;place-content:center;color:white;background:var(--blue);font-weight:700}.r .circle{background:var(--teal)}
+#aggregate{font-size:15px;background:#ecf3f3;border-radius:8px;padding:12px;margin-top:15px}
+#none{padding:16px 0 3px;color:#9b3019}.toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:21px 0 13px}
+.toolbar select{margin:0;width:auto;min-width:160px}.toolbar .small{margin-left:auto}.frames{display:grid;grid-template-columns:minmax(240px,1fr) minmax(280px,1.18fr);gap:24px;align-items:center}
+.preview{min-width:0}.tile{position:relative;display:block;aspect-ratio:3/2;overflow:hidden;background:#122630;border-radius:7px;width:100%}.tile img{position:absolute;width:500%;height:300%;max-width:none}
+.tile svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scrub{display:flex;align-items:center;gap:8px;margin:11px 0 5px}.scrub input{width:100%;min-width:80px}
+.scrub button{min-height:34px;padding:4px 11px}.meta,.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.meta{font-size:13px}.meta label{display:inline-flex;align-items:center;gap:5px}.film{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:13px 0 8px}.film button{display:block;width:100%;padding:3px;color:var(--muted);font-size:12px;overflow:hidden}
+.film .tile{border-radius:4px;margin-bottom:4px}.reference{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0}.ref{display:flex;flex-direction:column}.ref b{font-size:21px;letter-spacing:-.02em}#formula{color:var(--muted);font-size:14px;line-height:1.5;margin:2px 0 8px}#source{font-size:13px;color:var(--muted)}
+.toggle{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 7px}.toggle label{display:flex;align-items:center;gap:5px;padding:6px 9px;border:1px solid var(--line);border-radius:6px;background:#fbfcfd}
+.switchrow{display:flex;justify-content:space-between;gap:14px;align-items:center;margin:22px 0 10px;flex-wrap:wrap}.switchrow p{font-size:14px;color:var(--muted)}
+.inspect{border-top:4px solid var(--blue)}.inspect.r{border-top-color:var(--teal)}
+.status{font-size:14px;font-weight:700;padding:4px 8px;border-radius:6px}.ok{color:var(--good)}.bad{color:var(--bad)}.status.ok{background:#e0f3e8}.status.bad{background:#fbe9e4}.note{font-size:14px;color:var(--muted);margin:7px 0 10px}
+.warn{background:#fff4da;border-left:3px solid #ae7010;color:#674407;font-size:13px;padding:8px 10px;margin:10px 0}
+.results{margin:12px 0 16px;display:grid;gap:4px}.row{display:grid;grid-template-columns:1.3fr 1fr 1fr .46fr;align-items:center;gap:6px;font-size:13px;text-align:left;padding:8px 7px;min-height:36px}
+.row span:last-child{text-align:right;font-weight:700}.row.head{font-size:12px;color:var(--muted);min-height:auto;padding:0 7px 3px}.row strong{font-weight:650}.row span,.row strong{overflow-wrap:anywhere}.row.active{background:var(--light);border-color:#257d72}
+.metrics{display:flex;gap:15px;flex-wrap:wrap;padding:11px 0 2px;border-top:1px solid var(--line);font-size:13px}.metrics b{display:block;font-size:19px}.inspect pre{font:14px/1.55 ui-monospace,Consolas,monospace;white-space:pre-wrap;word-break:break-word;background:#f3f6f6;border:1px solid #d7e0e1;padding:13px;border-radius:7px;max-width:100%;margin:7px 0}
+details{margin-top:14px}summary{cursor:pointer;font-size:14px;font-weight:650;color:#005f54}
+footer{max-width:1000px;margin:20px 0 0;font-size:14px;color:var(--muted)}footer p{margin:7px 0}.hide,[hidden]{display:none!important}
+@media(max-width:1020px){.filters{grid-template-columns:1fr 1fr}.question{grid-template-columns:1fr}.frames{gap:16px}.meta{font-size:12px}.row{font-size:12px;gap:3px}.panel{padding:13px}}
+@media(max-width:780px){.split,.frames{grid-template-columns:1fr}.question{grid-template-columns:1fr 1fr}.filters{gap:10px}.panel{padding:12px}.toolbar .small{margin-left:0}.toolbar select{max-width:100%}.row{font-size:13px}.panel+.panel{margin-top:0}.frames .preview{max-width:540px;width:100%;margin:auto}.meta{gap:4px}.switchrow{gap:5px}}
+@media(max-width:475px){.filters,.question{grid-template-columns:1fr}.toolbar select{width:100%;flex-grow:1}.row{font-size:12px;grid-template-columns:1.25fr 1fr 1fr .42fr}.row span,.row strong{font-size:12px}select{font-size:14px}.film{gap:4px}.panel{padding:10px}.split{gap:10px}.status{font-size:12px}.meta{align-items:flex-start}.reference{gap:10px}.ref b{font-size:18px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="tag">E36 &nbsp;/&nbsp; Qwen3-VL 2B &nbsp;/&nbsp; Evidence viewer</span><nav><a href="Findings.html">Findings</a><a href="protocol.md">Protocol</a><a href="README.md">Files</a></nav></header>
+<h1>Where does the answer change?</h1>
+<p class="lead">Compare two questions or two ways of showing motion. Each side uses the same recording. A pass requires all four answers to be correct across both playback directions and both orders of the answer choices.</p>
+<section class="panel" aria-label="Comparison">
+<div class="filters">
+<label>Comparison<select id="preset"></select></label>
+<label>Requested axis<select id="axis"><option value="y">Vertical · y</option><option value="x">Horizontal · x</option></select></label>
+<label>Motion in the source<select id="subset"><option value="all">All movements</option><option value="opposed">Signs differ</option><option value="agree">Signs agree</option><option value="dominant">Larger requested change</option><option value="minor">Smaller requested change</option><option value="negative">Negative requested change</option><option value="positive">Positive requested change</option></select></label>
+<label>Which cases to show<select id="filter"><option value="all">All results</option><option value="gain">Only condition 2 passes</option><option value="loss">Only condition 1 passes</option><option value="neither">Both fail</option><option value="both">Both pass</option><option value="swap">Choice order changes a meaning</option><option value="tied">Any tied scores</option></select></label>
+</div>
+<div class="split">
+<div><div class="pairLabel"><span class="circle">1</span> First condition</div><div class="question">
+<label>Question<select id="leftTask"></select></label><label>Evidence<select id="leftArm"></select></label></div></div>
+<div class="r"><div class="pairLabel"><span class="circle">2</span> Second condition</div><div class="question">
+<label>Question<select id="rightTask"></select></label><label>Evidence<select id="rightArm"></select></label></div></div></div>
+<p id="aggregate" aria-live="polite"></p><p id="none" hidden>No recordings match. Change the case filter or choose a different comparison.</p>
+</section>
+<div id="caseArea">
+<div class="toolbar"><button type="button" id="prev">← Previous</button><select id="clip" aria-label="Recording"></select><button type="button" id="next">Next →</button><span class="small" id="position"></span></div>
+<section class="panel frames" aria-label="Inspect the selected frames and measurements">
+<div class="preview"><div id="stage"></div>
+<div class="scrub"><button type="button" id="back" aria-label="Previous frame">−</button><input type="range" min="1" max="15" id="frame" value="8" aria-label="Playback frame"><button type="button" id="advance" aria-label="Next frame">+</button></div>
+<div class="meta"><span id="frameLabel"></span><label><input type="checkbox" id="showMask">Show reference mask and center</label></div>
+</div>
+<div>
+<div class="tag" id="mode"></div><h2 id="sourceName"></h2><p id="source"></p>
+<div class="toggle"><label><input type="checkbox" id="reverse">Reverse playback</label><label><input type="checkbox" id="swap">Swap A and B</label></div>
+<div id="film" class="film"></div>
+<div class="reference" id="reference"></div>
+<div id="formula"></div>
+<p class="small">The magenta dot in the middle view marks the target. The reference numbers come from the original masks. Overlays appear only in this viewer. Text-only trials used none of the images above.</p>
+</div></section>
+<div class="switchrow"><h2>Four decisions per condition</h2><p>Select a row to inspect the same presentation on both sides.</p></div>
+<div class="split" id="inspectArea">
+<article class="panel inspect" aria-label="First condition"><div id="panel1"></div><details open><summary id="promptLabel1">Prompt</summary><pre id="prompt1"></pre></details></article>
+<article class="panel inspect r" aria-label="Second condition"><div id="panel2"></div><details open><summary id="promptLabel2">Prompt</summary><pre id="prompt2"></pre></details></article>
+</div>
+</div>
+<footer>
+<p><strong>Reading the scores.</strong> Qwen chooses the higher raw score for A or B. A wins an exact tie. The gap is the correct score minus the other score. A negative value means the wrong answer scored higher. These scores are not probabilities.</p>
+<p>All 160 recordings are held-out examples from YouTube-VOS 2019. Right and down are positive. Motion means the change in the visible center between the first and last views, including any movement of the camera. An endpoint question compares only those two views. Marker and image resolution match the saved inputs.</p>
+<p>This offline viewer reads only the saved trial data and the local <code>sheets</code> folder. The exact user text is shown without the model’s chat wrapper or image placeholders. Keep the images and results together.</p>
+</footer></main>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent), db=data.items, keys=Object.keys(db);
+const qnames={axis:"Name the axis",lookup:"Select the number",sign:"Read the sign",direction:"Name the direction",endpoint:"Choose first or last",opposite:"Choose the opposite endpoint",rephrase_dir:"Direction, rephrased",rephrase_end:"Endpoint, rephrased",rename:"Choose start or end"};
+const names={image:"Frames only",xy:"Both numbers · x first",yx:"Both numbers · y first",single:"One signed number",bare:"One number · no legend",explicit:"One number · both signs explained",polarity:"Positive or negative",word_gloss:"Direction word with legend",word:"Direction word",positions:"Two endpoint positions"};
+for(const s of ['xy','yx'])for(const [k,title]of [['other','flip other'],['target','flip requested'],['both','flip both']]) names[s+'_'+k]=s[0]+' first · '+title;
+for(const arm of new Set(Object.values(data.plan).flat()))if(arm.startsWith('text_'))names[arm]='Text only · '+names[arm.slice(5)];
+const presets=[
+ ['A','A · Remove the other number','sign.xy','sign.single'],
+ ['B','B · Spell out the sign','direction.single','direction.polarity'],
+ ['C','C · Read the sign directly','direction.single','sign.single'],
+ ['D','D · Infer an endpoint or copy a word','endpoint.word','direction.word'],
+ ['rep','Repeat the E35 comparison','direction.image','direction.xy'],
+ ['axis','Identify the relevant axis','axis.image','axis.xy'],
+ ['lookup','Find the requested value','lookup.xy','lookup.yx'],
+ ['swapfields','Change field order','direction.xy','direction.yx'],
+ ['target','Flip the requested sign','direction.xy','direction.xy_target'],
+ ['other','Flip the unrelated sign','direction.xy','direction.xy_other'],
+ ['signlegend','Remove the legend','sign.single','sign.bare'],
+ ['legend','Explain both signs','direction.single','direction.explicit'],
+ ['raw','Supply the two positions','endpoint.single','endpoint.positions'],
+ ['relation','Same numbers, different question','direction.xy','endpoint.xy'],
+ ['reverse','Ask for the other endpoint','endpoint.word','opposite.word'],
+ ['rename','Change the answer words','endpoint.word','rename.word'],
+ ['rewrite','Change the endpoint question','endpoint.word','rephrase_end.word'],
+ ['context','Remove the images','endpoint.word','endpoint.text_word'],
+ ['custom','Custom comparison','','']
+];
+const trialNames=['Forward','Reverse','Forward · swap','Reverse · swap'];
+const optionText=['Forward · original order','Reverse · original order','Forward · A/B swapped','Reverse · A/B swapped'];
+let visible=[],active=keys[0],views=[];
+const perm=()=>2*Number($('swap').checked)+Number($('reverse').checked);
+const side=which=>$(which+'Task').value+'.'+$(which+'Arm').value;
+const code=which=>$('axis').value+'.'+side(which);
+const signed=n=>(n>=0?'+':'−')+Math.abs(n).toFixed(3);
+const disp=n=>Number(n.toFixed(6)).toString().replace('-','−');
+function options(el,pairs,preferred){
+  el.replaceChildren();
+  for(const [value,label]of pairs)el.add(new Option(label,value));
+  el.value=pairs.some(p=>p[0]===preferred)?preferred:(pairs[0]||[''])[0];
+}
+function arms(which,selection){
+  const t=$(which+'Task').value;
+  options($(which+'Arm'),data.plan[t].map(x=>[x,names[x]]),selection);
+}
+function setProbe(which,key){
+  const [task,arm]=key.split('.');
+  $(which+'Task').value=task;arms(which,arm);
+}
+function updatePreset(){
+  const match=presets.find(p=>p[2]===side('left')&&p[3]===side('right'));
+  $('preset').value=match?match[0]:'custom';
+}
+function expand(s){
+  const [tid,values,a,b,truth,n]=s;
+  let k=0;
+  const prompt=data.templates[tid].replace(/~/g,()=>values[k++]);
+  const opts=[...prompt.matchAll(/^[AB]\. (.+)$/gm)].map(m=>m[1]);
+  const pick=Number(b>a),gap=truth===0?a-b:b-a;
+  return {prompt,opts,a,b,truth,n,pick,gap,tie:a===b,correct:pick===truth};
+}
+function result(seq){
+  return seq.every(s=>Number(s[3]>s[2])===s[4]);
+}
+function changes(seq){
+  return [0,1].some(i=>Number(seq[i][3]>seq[i][2])===Number(seq[i+2][3]>seq[i+2][2]));
+}
+function split(i){
+  const [x,y]=db[i].delta;
+  const [a,b]=$('axis').value==='x'?[x,y]:[y,x];
+  return {all:true,opposed:x*y<0,agree:x*y>0,dominant:Math.abs(a)>Math.abs(b),minor:Math.abs(a)<Math.abs(b),positive:a>0,negative:a<0}[$('subset').value];
+}
+function refresh(preferred=active){
+  updatePreset();
+  const ids=keys.filter(split);
+  const lkey=code('left'),rkey=code('right');
+  let lp=0,rp=0,gains=0,losses=0;
+  visible=ids.filter(i=>{
+    const a=db[i].answers[lkey],b=db[i].answers[rkey],l=result(a),r=result(b);
+    lp+=Number(l);rp+=Number(r);gains+=Number(!l&&r);losses+=Number(l&&!r);
+    return {all:true,both:l&&r,neither:!l&&!r,gain:!l&&r,loss:l&&!r,swap:changes(a)||changes(b),tied:[...a,...b].some(row=>row[2]===row[3])}[$('filter').value];
+  });
+  const count=ids.length;
+  $('aggregate').textContent='Within the '+count+' selected recordings, condition 1 passes '+lp+' and condition 2 passes '+rp+'. Only condition 2 passes on '+gains+'. Only condition 1 passes on '+losses+'. Showing '+visible.length+' after the case filter.';
+  $('none').hidden=visible.length>0;$('caseArea').hidden=!visible.length;
+  if(!visible.length)return;
+  options($('clip'),visible.map(id=>[id,id+' · '+db[id].source]),preferred);
+  choose($('clip').value);
+}
+function choose(id){
+  if(!visible.includes(id))return;
+  active=id;$('clip').value=id;
+  const index=visible.indexOf(id);
+  $('position').textContent=(index+1)+' of '+visible.length+' matching recordings';
+  $('prev').disabled=index===0;$('next').disabled=index===visible.length-1;
+  views=['left','right'].map(which=>db[id].answers[code(which)].map(expand));
+  render();
+}
+function idx(frame){return $('reverse').checked?15-frame:frame-1}
+function tile(frame,show){
+  const i=idx(frame),g=db[active],p=g.centers[i],x=-(i%5)*100,y=-Math.floor(i/5)*100;
+  const mask=show?'<svg viewBox="0 0 192 128" aria-hidden="true"><path d="'+g.contours[i]+'" stroke="#071d22" stroke-width="1.7" fill="none"/><path d="'+g.contours[i]+'" stroke="#2dffcc" stroke-width=".75" fill="#60ffe8" fill-opacity=".15" fill-rule="evenodd"/><circle cx="'+p[0]+'" cy="'+p[1]+'" r="2.4" fill="#fff" stroke="#13242a" stroke-width=".85"/></svg>':'';
+  return '<span class="tile"><img src="sheets/'+active+'.jpg" alt="'+active+', presentation frame '+frame+'" style="left:'+x+'%;top:'+y+'%">'+mask+'</span>';
+}
+function paint(){
+  const frame=Number($('frame').value),g=db[active];
+  $('stage').innerHTML=tile(frame,$('showMask').checked);
+  $('frameLabel').textContent='View '+frame+' / 15 · source frame '+g.frames[idx(frame)];
+  $('back').disabled=frame===1;$('advance').disabled=frame===15;
+  for(const x of [1,8,15])$('focus'+x).setAttribute('aria-pressed',String(frame===x));
+}
+function frameTo(n){$('frame').value=String(Math.min(15,Math.max(1,n)));paint();address()}
+function frames(){
+  const g=db[active],a=g.centers[idx(1)],b=g.centers[idx(15)],col=$('axis').value==='x'?0:1;
+  const tags=['First','Marker','Last'];
+  $('mode').textContent='PRESENTATION '+(perm()+1)+' / 4 · '+optionText[perm()];
+  $('sourceName').textContent=active+' · '+(col?'Vertical':'Horizontal')+' movement';
+  $('source').textContent='YouTube-VOS · '+g.source+' · object '+g.target;
+  $('film').innerHTML=[1,8,15].map((f,k)=>'<button type="button" id="focus'+f+'">'+tile(f,$('showMask').checked)+tags[k]+' · '+f+'</button>').join('');
+  for(const n of [1,8,15])$('focus'+n).onclick=()=>frameTo(n);
+  const y=b[1]-a[1],x=b[0]-a[0];
+  $('reference').innerHTML='<span class="ref"><small>Horizontal · '+(x>0?'right':'left')+'</small><b>Δx '+signed(x)+'</b></span><span class="ref"><small>Vertical · '+(y>0?'down':'up')+'</small><b>Δy '+signed(y)+'</b></span>';
+  $('formula').textContent='Reference '+(col?'y':'x')+' position goes from '+a[col].toFixed(3)+' to '+b[col].toFixed(3)+' pixels. The '+(b[col]>a[col]?'last':'first')+' frame is '+(col?'lower.':'farther right.');
+  paint();
+}
+function message(task,arm){
+  const kind=arm.replace(/^text_/,'');
+  if(kind.endsWith('_other'))return 'The sign of the other component is deliberately wrong. The requested value is correct.';
+  if(kind.endsWith('_target'))return 'The requested sign is deliberately wrong. Scoring still uses the actual movement.';
+  if(kind.endsWith('_both'))return 'Both signs are deliberately wrong. Scoring still uses the actual movement.';
+  if(kind.startsWith('word'))return task==='direction'||task==='rephrase_dir'?'The prompt supplies the direction. This is a copying control.':'The prompt gives the direction. Qwen still has to identify the endpoint.';
+  if(kind==='positions')return 'Two unsigned positions appear in playback order. Qwen has to compare them.';
+  if(task==='axis')return 'Only the relevant axis is requested. Check both axis settings to rule out a fixed answer.';
+  if(task==='lookup')return 'Both numbers appear among the options. Choose the value attached to the requested field.';
+  return '';
+}
+function inspector(n,which){
+  const index=perm(),seq=views[n-1],current=seq[index],count=seq.filter(x=>x.correct).length;
+  const [t,arm]=side(which).split('.'),warning=message(t,arm);
+  const hint=arm.startsWith('text_')?'No images':'15 frames';
+  const head='<div class="topline"><h2>'+n+' · '+qnames[t]+'</h2><span class="status '+(count===4?'ok':'bad')+'">'+count+'/4 · '+(count===4?'Pass':'Fail')+'</span></div>';
+  const info='<p class="note">'+hint+' · '+names[arm]+'</p>';
+  const rows=seq.map((r,k)=>'<button data-slot="'+k+'" aria-pressed="'+(k===index)+'" type="button" class="row '+(k===index?'active':'')+'"><span>'+trialNames[k]+'</span><span>'+r.opts[r.truth]+'</span><strong class="'+(r.correct?'ok':'bad')+'">'+r.opts[r.pick]+(r.tie?' *':'')+'</strong><span class="'+(r.correct?'ok':'bad')+'">'+(r.correct?'✓':'✕')+'</span></button>').join('');
+  const letter='AB'[current.pick];
+  const metric='<div class="metrics"><span>Score A<b>'+disp(current.a)+'</b></span><span>Score B<b>'+disp(current.b)+'</b></span><span>Gap<b>'+disp(current.gap)+'</b></span><span>Chosen<b>'+letter+(current.tie?' *':'')+'</b></span></div>';
+  $('panel'+n).innerHTML=head+info+(warning?'<p class="warn">'+warning+'</p>':'')+'<div class="results"><div class="row head"><span>Playback</span><span>Expected</span><span>Chosen</span><span>OK</span></div>'+rows+'</div>'+metric+(seq.some(r=>r.tie)?'<p class="small">* Exact score tie. A wins.</p>':'');
+  $('promptLabel'+n).textContent=optionText[index]+' · '+current.n+' input tokens';
+  $('prompt'+n).textContent=current.prompt;
+}
+function address(){
+  const h=[active,$('axis').value,side('left'),side('right'),perm(),$('frame').value,$('showMask').checked?1:0,$('subset').value,$('filter').value].join('-');
+  try{history.replaceState(null,'','#'+h)}catch(err){/* A file opened in a restricted viewer may not allow address changes. */}
+}
+function render(){
+  frames();inspector(1,'left');inspector(2,'right');address();
+  for(const el of document.querySelectorAll('button[data-slot]'))el.onclick=()=>selectPerm(Number(el.dataset.slot));
+}
+function selectPerm(i){
+  $('reverse').checked=i%2===1;$('swap').checked=i>=2;render();
+}
+function boot(){
+  const [id,ax,a,b,v,f,mask,subset,filter]=location.hash.slice(1).split('-');
+  const valid=k=>typeof k==='string'&&Object.hasOwn(db[keys[0]].answers,'x.'+k);
+  $('axis').value=ax==='x'?'x':'y';
+  setProbe('left',valid(a)?a:'sign.xy');setProbe('right',valid(b)?b:'sign.single');
+  $('frame').value=/^([1-9]|1[0-5])$/.test(f||'')?f:'8';
+  const p=/^[0-3]$/.test(v||'')?Number(v):0;
+  $('reverse').checked=p%2===1;$('swap').checked=p>=2;$('showMask').checked=mask==='1';
+  for(const [k,val]of [['subset',subset],['filter',filter]])$(k).value=[...$(k).options].some(o=>o.value===val)?val:'all';
+  refresh(keys.includes(id)?id:keys[0]);
+}
+options($('preset'),presets.map(p=>p.slice(0,2)),'A');
+for(const w of ['left','right']){
+  options($(w+'Task'),Object.entries(qnames),'sign');
+  $(w+'Task').onchange=()=>{arms(w,$(w+'Arm').value);refresh()};
+  $(w+'Arm').onchange=()=>refresh();
+}
+$('preset').onchange=()=>{
+  const p=presets.find(r=>r[0]===$('preset').value);
+  if(p[0]==='custom')return;
+  setProbe('left',p[2]);setProbe('right',p[3]);$('filter').value='all';refresh();
+};
+for(const n of ['axis','filter','subset'])$(n).onchange=()=>refresh();
+$('prev').onclick=()=>choose(visible[visible.indexOf(active)-1]);
+$('next').onclick=()=>choose(visible[visible.indexOf(active)+1]);
+$('clip').onchange=()=>choose($('clip').value);
+$('frame').oninput=()=>frameTo(Number($('frame').value));
+$('back').onclick=()=>frameTo(Number($('frame').value)-1);
+$('advance').onclick=()=>frameTo(Number($('frame').value)+1);
+for(const s of ['swap','reverse','showMask'])$(s).onchange=render;
+window.addEventListener('hashchange',boot);
+boot();
+</script>
+</body></html>

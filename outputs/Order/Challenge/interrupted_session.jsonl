@@ -1,0 +1,43 @@
+{"utc": "09:44:58", "counts": {"qwen4": 211}, "gpu": "NVIDIA L4, 89, 21140", "forced": 0, "disk": 125.58}
+{"utc": "09:45:33", "counts": {"qwen4": 215}, "gpu": "NVIDIA L4, 83, 21140", "forced": 0, "disk": 125.58}
+{"utc": "09:46:08", "counts": {"qwen4": 216}, "gpu": "NVIDIA L4, 1, 7793", "forced": 0, "disk": 125.58}
+{"utc": "09:46:43", "counts": {"qwen4": 216, "qwen25": 54}, "gpu": "NVIDIA L4, 100, 8885", "forced": 0, "disk": 125.58}
+{"utc": "09:47:18", "counts": {"qwen4": 216, "qwen25": 166}, "gpu": "NVIDIA L4, 34, 9257", "forced": 0, "disk": 125.58}
+{"utc": "09:47:53", "counts": {"qwen4": 216, "qwen25": 174}, "gpu": "NVIDIA L4, 71, 10115", "forced": 0, "disk": 125.58}
+{"utc": "09:48:28", "counts": {"qwen4": 216, "qwen25": 180}, "gpu": "NVIDIA L4, 74, 10115", "forced": 0, "disk": 125.58}
+{"utc": "09:49:03", "counts": {"qwen4": 216, "qwen25": 192}, "gpu": "NVIDIA L4, 70, 10115", "forced": 0, "disk": 125.58}
+{"utc": "09:49:38", "counts": {"qwen4": 216, "qwen25": 198}, "gpu": "NVIDIA L4, 77, 10115", "forced": 0, "disk": 125.58}
+{"utc": "09:50:13", "counts": {"qwen4": 216, "qwen25": 210}, "gpu": "NVIDIA L4, 70, 10115", "forced": 0, "disk": 125.58}
+{"utc": "09:50:48", "counts": {"qwen4": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 1, 4637", "forced": 0, "disk": 125.59}
+{"utc": "09:51:23", "counts": {"qwen4": 216, "qwen3": 156, "qwen25": 216}, "gpu": "NVIDIA L4, 93, 5851", "forced": 0, "disk": 125.59}
+{"utc": "09:51:58", "counts": {"qwen4": 216, "qwen3": 174, "qwen25": 216}, "gpu": "NVIDIA L4, 56, 6181", "forced": 0, "disk": 125.59}
+{"utc": "09:52:33", "counts": {"qwen4": 216, "qwen3": 186, "qwen25": 216}, "gpu": "NVIDIA L4, 53, 6181", "forced": 0, "disk": 125.59}
+{"utc": "09:53:08", "counts": {"qwen4": 216, "qwen3": 192, "qwen25": 216}, "gpu": "NVIDIA L4, 58, 6181", "forced": 0, "disk": 125.59}
+{"utc": "09:53:43", "counts": {"qwen4": 216, "qwen3": 204, "qwen25": 216}, "gpu": "NVIDIA L4, 56, 6181", "forced": 0, "disk": 125.59}
+{"utc": "09:54:18", "counts": {"qwen4": 216, "qwen3": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 0, 6181", "forced": 0, "disk": 125.59}
+{"utc": "09:54:53", "counts": {"qwen4": 216, "qwen3": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 2, 4865", "forced": 0, "disk": 125.59}
+{"utc": "09:55:28", "counts": {"qwen4": 216, "qwen3": 216, "smol": 100, "qwen25": 216}, "gpu": "NVIDIA L4, 100, 7959", "forced": 0, "disk": 125.59}
+{"utc": "09:56:03", "counts": {"qwen4": 216, "qwen3": 216, "smol": 128, "qwen25": 216}, "gpu": "NVIDIA L4, 75, 7959", "forced": 0, "disk": 125.59}
+{"utc": "09:56:38", "counts": {"qwen4": 216, "qwen3": 216, "smol": 166, "qwen25": 216}, "gpu": "NVIDIA L4, 31, 7959", "forced": 0, "disk": 125.59}
+{"utc": "09:57:13", "counts": {"qwen4": 216, "qwen3": 216, "smol": 180, "qwen25": 216}, "gpu": "NVIDIA L4, 93, 7959", "forced": 0, "disk": 125.59}
+{"utc": "09:57:48", "counts": {"qwen4": 216, "qwen3": 216, "smol": 192, "qwen25": 216}, "gpu": "NVIDIA L4, 95, 7959", "forced": 0, "disk": 125.59}
+{"utc": "09:58:23", "counts": {"qwen4": 216, "qwen3": 216, "smol": 210, "qwen25": 216}, "gpu": "NVIDIA L4, 95, 7959", "forced": 0, "disk": 125.59}
+{"utc": "09:58:58", "counts": {"qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 3, 9241", "forced": 0, "disk": 125.59}
+{"utc": "09:59:33", "counts": {"qwen35": 48, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 100, 10925", "forced": 0, "disk": 125.59}
+{"utc": "10:00:08", "counts": {"qwen35": 132, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 65, 11649", "forced": 0, "disk": 125.59}
+{"utc": "10:00:43", "counts": {"qwen35": 168, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 70, 12429", "forced": 0, "disk": 125.59}
+{"utc": "10:01:19", "counts": {"qwen35": 174, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 72, 13839", "forced": 0, "disk": 125.59}
+{"utc": "10:01:54", "counts": {"qwen35": 180, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 72, 13839", "forced": 0, "disk": 125.59}
+{"utc": "10:02:29", "counts": {"qwen35": 186, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 71, 13839", "forced": 0, "disk": 125.59}
+{"utc": "10:03:04", "counts": {"qwen35": 192, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 72, 13839", "forced": 0, "disk": 125.59}
+{"utc": "10:03:39", "counts": {"qwen35": 198, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 70, 13839", "forced": 0, "disk": 125.59}
+{"utc": "10:04:14", "counts": {"qwen35": 204, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 68, 13839", "forced": 0, "disk": 125.59}
+{"utc": "10:04:49", "counts": {"qwen35": 210, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 100, 13839", "forced": 0, "disk": 125.59}
+{"utc": "10:05:24", "counts": {"qwen35": 216, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 0, 13839", "forced": 0, "disk": 125.59}
+{"utc": "10:05:59", "counts": {"qwen35": 216, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 3, 18671", "forced": 0, "disk": 125.59}
+{"utc": "10:06:34", "counts": {"qwen35": 216, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 3, 18709", "forced": 0, "disk": 125.59}
+{"utc": "10:07:09", "counts": {"qwen35": 216, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 3, 18749", "forced": 0, "disk": 125.59}
+{"utc": "10:07:44", "counts": {"qwen35": 216, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 3, 18791", "forced": 0, "disk": 125.59}
+{"utc": "10:08:19", "counts": {"qwen35": 216, "qwen4": 216, "qwen3": 216, "smol": 216, "qwen25": 216}, "gpu": "NVIDIA L4, 3, 18829", "forced": 0, "disk": 125.59}
+{"utc": "10:08:54", "counts": {"qwen35": 216, "qwen4": 216, "qwen3": 216, "smol": 216, "muse": 4, "qwen25": 216}, "gpu": "NVIDIA L4, 100, 20231", "forced": 0, "disk": 125.59}
+{"utc": "10:09:29", "counts": {"qwen35": 216, "qwen4": 216, "qwen3": 216, "smol": 216, "muse": 28, "qwen25": 216}, "gpu": "NVIDIA L4, 100, 20231", "forced": 0, "disk": 125.59}

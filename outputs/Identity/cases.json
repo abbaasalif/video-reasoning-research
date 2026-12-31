@@ -1,0 +1,2536 @@
+{
+ "shell_game_rotate-0001": {
+  "key": "shell_game_rotate-0001",
+  "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+  "split": "development",
+  "info": {
+   "frames": 486,
+   "width": 512,
+   "height": 512,
+   "fps": 24.0,
+   "sha256": "0d244bd0bb21b1ab7a0752c3b968801d3364fb8b7b296684638fae0701dc0135"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    44,
+    88,
+    132,
+    176,
+    220,
+    265,
+    309,
+    353,
+    397,
+    441,
+    485
+   ],
+   "adaptive": [
+    0,
+    54,
+    81,
+    126,
+    162,
+    242,
+    268,
+    323,
+    360,
+    404,
+    462,
+    485
+   ],
+   "evolve": [
+    0,
+    54,
+    81,
+    126,
+    162,
+    242,
+    268,
+    323,
+    360,
+    404,
+    462,
+    485
+   ]
+  },
+  "uniform": "bcebeeddfa03427843104526f111828fbc3c34164b58950e637b114bf4262ee1",
+  "adaptive": "6761e4f7f1d222c0f4fa4fc3628986da3578dc64348ab800b114b1c37d016ec2",
+  "evolve": "6761e4f7f1d222c0f4fa4fc3628986da3578dc64348ab800b114b1c37d016ec2",
+  "actions": {
+   "A": {
+    "hash": "012c2007ea112c9791a51b97e4cca653d64f267ed93cdc1ba21a39f84c13f794",
+    "frames": [
+     0,
+     5,
+     10,
+     14,
+     17,
+     21,
+     24,
+     27,
+     32,
+     37,
+     43,
+     54
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "d2c0ec34673b908c33ea317f1fc48be314fe53ca94129d881138b282d06206c3",
+    "frames": [
+     0,
+     44,
+     88,
+     132,
+     176,
+     220,
+     264,
+     308,
+     352,
+     396,
+     440,
+     485
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 0.965
+   },
+   "C": {
+    "hash": "d2c0ec34673b908c33ea317f1fc48be314fe53ca94129d881138b282d06206c3",
+    "frames": [
+     0,
+     44,
+     88,
+     132,
+     176,
+     220,
+     264,
+     308,
+     352,
+     396,
+     440,
+     485
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 0.977
+   },
+   "D": {
+    "hash": "0ceac002c203958152498a08b30b282b79d5914dd786c169cbe6e332cad70ddb",
+    "frames": [
+     129,
+     131,
+     133,
+     135,
+     137,
+     139,
+     141,
+     143,
+     145,
+     147,
+     149,
+     151
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F140.",
+    "quality": 0.429
+   },
+   "E": {
+    "hash": "293fef45792c1d7d6e6e5bba82e09c0b21377ff259349fea8287c7352fa032e6",
+    "frames": [
+     300,
+     302,
+     304,
+     306,
+     308,
+     310,
+     312,
+     314,
+     316,
+     318,
+     320,
+     322
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F311.",
+    "quality": 0.397
+   },
+   "F": {
+    "hash": "f437b28a8c748079c3bf63660ff0e905c1e22b5a25d4553b5a2567b344b9ba98",
+    "frames": [
+     350,
+     352,
+     354,
+     356,
+     358,
+     360,
+     362,
+     364,
+     366,
+     368,
+     370,
+     372
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F361.",
+    "quality": 0.666
+   }
+  },
+  "memo": "2e9d498d54c591b3b11ff401801fb790cb94b4f0a32b49b2e46cd2c2f22c2098",
+  "origin": "Start center by upward lift in 19/19 frames. ",
+  "journal": "Start center by upward lift in 19/19 frames. Forward ends right, reverse ends right. After checking accelerations, separation and missing detections between anchors, the revised track ends right. 0 disputed segments replaced. Both directions agree but can share errors.",
+  "conflict": false,
+  "seed_ok": true,
+  "uncertain": "F"
+ },
+ "shell_game-0002": {
+  "key": "shell_game-0002",
+  "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Left\n(C) Center",
+  "split": "development",
+  "info": {
+   "frames": 1277,
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97003,
+   "sha256": "8c9a45a24c8f533b0e7706a7c476e385610aa6fb75c8f8930bead6b72449e2ee"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    116,
+    232,
+    348,
+    464,
+    580,
+    696,
+    812,
+    928,
+    1044,
+    1160,
+    1276
+   ],
+   "adaptive": [
+    0,
+    133,
+    213,
+    425,
+    638,
+    728,
+    851,
+    983,
+    1063,
+    1135,
+    1224,
+    1276
+   ],
+   "evolve": [
+    0,
+    133,
+    213,
+    425,
+    638,
+    728,
+    851,
+    983,
+    1063,
+    1135,
+    1224,
+    1276
+   ]
+  },
+  "uniform": "fd6b2d014c2bb7a16f401311725ff1cd6439976ae6e6190fe022b8b32b4a136b",
+  "adaptive": "c7381bf829b560a5fc2564a923b449f416b3d885710666a87823005a6fdf9a77",
+  "evolve": "c7381bf829b560a5fc2564a923b449f416b3d885710666a87823005a6fdf9a77",
+  "actions": {
+   "A": {
+    "hash": "80b31adf9ebc549e85084c7222de95c3d3cb3de1ff875c24f9693f1fccca93fc",
+    "frames": [
+     0,
+     4,
+     8,
+     12,
+     16,
+     20,
+     28,
+     36,
+     44,
+     52,
+     60,
+     68
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "e47191523eb936afe482538cdff9e6cb3db8387bce893360cf12b100d894b7de",
+    "frames": [
+     68,
+     177,
+     287,
+     397,
+     507,
+     617,
+     726,
+     836,
+     946,
+     1056,
+     1166,
+     1276
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start center by inner cup color in 20/20 frames. ",
+    "quality": 0.908
+   },
+   "C": {
+    "hash": "467d99747a1e8d8a4ea9b62ffb7270c69aaae88b91a09c55859f34a229ab2055",
+    "frames": [
+     68,
+     177,
+     287,
+     397,
+     507,
+     617,
+     726,
+     836,
+     946,
+     1056,
+     1166,
+     1276
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start center by inner cup color in 20/20 frames. ",
+    "quality": 0.88
+   },
+   "D": {
+    "hash": "7ded314cdce0b6c6f18d977ac2881d6ac2cc1ed2dfb5334ca10ba7f3fda140ea",
+    "frames": [
+     303,
+     305,
+     307,
+     309,
+     311,
+     313,
+     315,
+     317,
+     319,
+     321,
+     323,
+     325
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F314.",
+    "quality": 1.0
+   },
+   "E": {
+    "hash": "d54941ec50883723c4bc773e2a1e0afb1e740cc9378693c981c3b217e5a3e0f2",
+    "frames": [
+     485,
+     487,
+     489,
+     491,
+     493,
+     495,
+     497,
+     499,
+     501,
+     503,
+     505,
+     507
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F496.",
+    "quality": 1.0
+   },
+   "F": {
+    "hash": "b6d1933fa15de149cc4c31d050f381381d9ac034cfc423c575d4288a094adecc",
+    "frames": [
+     1014,
+     1016,
+     1018,
+     1020,
+     1022,
+     1024,
+     1026,
+     1028,
+     1030,
+     1032,
+     1034,
+     1036
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F1025.",
+    "quality": 1.0
+   }
+  },
+  "memo": "a1605d752416170a3491fc829cf5e1496bcf0aa998c2ad38a1ef7cfbb26793ed",
+  "origin": "Start center by inner cup color in 20/20 frames. ",
+  "journal": "Start center by inner cup color in 20/20 frames. Forward ends left, reverse ends right. After checking accelerations, separation and missing detections between anchors, the revised track ends left. 3 disputed segments replaced. Conflicting endpoints. Inspect the crossing evidence.",
+  "conflict": true,
+  "seed_ok": true,
+  "uncertain": "D"
+ },
+ "shell_game-0001": {
+  "key": "shell_game-0001",
+  "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Left\n(B) Center\n(C) Right",
+  "split": "test",
+  "info": {
+   "frames": 1422,
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97003,
+   "sha256": "5bf6523debe43233ae0024dfab15923a85539c68e6fd6d6a9093766576db3190"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    129,
+    258,
+    388,
+    517,
+    646,
+    775,
+    904,
+    1033,
+    1163,
+    1292,
+    1421
+   ],
+   "adaptive": [
+    0,
+    149,
+    237,
+    474,
+    598,
+    710,
+    861,
+    947,
+    1050,
+    1184,
+    1242,
+    1421
+   ],
+   "evolve": [
+    0,
+    150,
+    284,
+    568,
+    789,
+    853,
+    922,
+    991,
+    1050,
+    1137,
+    1242,
+    1421
+   ]
+  },
+  "uniform": "bb76ddf0bdbcb2ce06c5c70341b203591e26590d4933943655aa48e867db9980",
+  "adaptive": "0b01d480e6030fb1c3f1e640eb63a11f06ec61233dacbb4d65800177eb0605e3",
+  "evolve": "943fdf9f40ac4340fcce90bac6670ce077441fb307499a983673f0272dcd0e7d",
+  "actions": {
+   "A": {
+    "hash": "ab2b324c1eab58e5c6a3163e968f30e8f8188f20bbd92993b567725ff16b7ac2",
+    "frames": [
+     0,
+     4,
+     8,
+     12,
+     16,
+     20,
+     28,
+     36,
+     44,
+     52,
+     60,
+     68
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "e927828923a270326a89f7dcfe7ef81c5f5076bc82e89744f99b0dd949ddf447",
+    "frames": [
+     68,
+     191,
+     314,
+     437,
+     560,
+     683,
+     806,
+     929,
+     1052,
+     1175,
+     1298,
+     1421
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start right by inner cup color in 20/20 frames. ",
+    "quality": 0.908
+   },
+   "C": {
+    "hash": "c13a0f410ee1b5548d1c0be40b3272563a5a0d59ffc2c310a7aa6b1c67ba9ac3",
+    "frames": [
+     68,
+     191,
+     314,
+     437,
+     560,
+     683,
+     806,
+     929,
+     1052,
+     1175,
+     1298,
+     1421
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start right by inner cup color in 20/20 frames. ",
+    "quality": 0.959
+   },
+   "D": {
+    "hash": "2eb61313c023bee3b3e859055a43d87e52e3f9d69a2977e6f61d2dc369d6c522",
+    "frames": [
+     495,
+     497,
+     499,
+     501,
+     503,
+     505,
+     507,
+     509,
+     511,
+     513,
+     515,
+     517
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F506.",
+    "quality": 1.0
+   },
+   "E": {
+    "hash": "afec2e65fec26d76ae19b50c28844739ce95d0bbf00560766a69d90236dfa746",
+    "frames": [
+     579,
+     581,
+     583,
+     585,
+     587,
+     589,
+     591,
+     593,
+     595,
+     597,
+     599,
+     601
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F590.",
+    "quality": 1.0
+   },
+   "F": {
+    "hash": "3c7180e08b3425269c0aaaea0063793646ce151ee9047a2897f43242d074392e",
+    "frames": [
+     1080,
+     1082,
+     1084,
+     1086,
+     1088,
+     1090,
+     1092,
+     1094,
+     1096,
+     1098,
+     1100,
+     1102
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F1091.",
+    "quality": 0.802
+   }
+  },
+  "memo": "c9c524117ad4527aaefdbb52cf681b2b893c01e2cfbcbdc3139f134a6412134c",
+  "origin": "Start right by inner cup color in 20/20 frames. ",
+  "journal": "Start right by inner cup color in 20/20 frames. Forward ends right, reverse ends center. After checking accelerations, separation and missing detections between anchors, the revised track ends center. 1 disputed segments replaced. Conflicting endpoints. Inspect the crossing evidence.",
+  "conflict": true,
+  "seed_ok": true,
+  "uncertain": "D"
+ },
+ "shell_game-0006": {
+  "key": "shell_game-0006",
+  "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Left\n(C) Center",
+  "split": "test",
+  "info": {
+   "frames": 1518,
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97003,
+   "sha256": "4a5b578e0741d4cc00c8cc6741c0aa239b89d9afb009542fdf1b88e713b81e4e"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    138,
+    276,
+    414,
+    552,
+    690,
+    827,
+    965,
+    1103,
+    1241,
+    1379,
+    1517
+   ],
+   "adaptive": [
+    0,
+    253,
+    337,
+    506,
+    758,
+    851,
+    955,
+    1011,
+    1264,
+    1393,
+    1448,
+    1517
+   ],
+   "evolve": [
+    0,
+    253,
+    337,
+    506,
+    758,
+    851,
+    955,
+    1011,
+    1264,
+    1393,
+    1448,
+    1517
+   ]
+  },
+  "uniform": "1a16eda834cc986c4a0e1565cbc20a1c4f7e8ed111ea3f930d6357e0d7c11e30",
+  "adaptive": "8251d1806eb7e2c7f7717b406852a97e53e4826cad3c910254248388463ebd68",
+  "evolve": "8251d1806eb7e2c7f7717b406852a97e53e4826cad3c910254248388463ebd68",
+  "actions": {
+   "A": {
+    "hash": "b2f780013a1896647a83b13ac64145fce833302a48f276683858a1058f548b4d",
+    "frames": [
+     0,
+     4,
+     8,
+     12,
+     16,
+     20,
+     28,
+     36,
+     44,
+     52,
+     60,
+     68
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "73d01f5ce8e34e921cd781465ca31fb017e1e007c7410d2702ca92c5ab5e5c11",
+    "frames": [
+     68,
+     199,
+     331,
+     463,
+     594,
+     726,
+     858,
+     990,
+     1121,
+     1253,
+     1385,
+     1517
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start right by inner cup color in 20/20 frames. ",
+    "quality": 0.827
+   },
+   "C": {
+    "hash": "07cd7e48d986a00176c856fa801bd6b5e3802dfe2166a9d2fd5f1537ad1d71dc",
+    "frames": [
+     68,
+     199,
+     331,
+     463,
+     594,
+     726,
+     858,
+     990,
+     1121,
+     1253,
+     1385,
+     1517
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start right by inner cup color in 20/20 frames. ",
+    "quality": 0.861
+   },
+   "D": {
+    "hash": "87868859f6e206e484b31eab0e30fe46dae8aa33b97a13947f0828da37c90129",
+    "frames": [
+     304,
+     306,
+     308,
+     310,
+     312,
+     314,
+     316,
+     318,
+     320,
+     322,
+     324,
+     326
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F315.",
+    "quality": 0.781
+   },
+   "E": {
+    "hash": "5708438d809b7df6b97f6268da6796dfee9a6552af1867096338b7846afaf9fe",
+    "frames": [
+     623,
+     625,
+     627,
+     629,
+     631,
+     633,
+     635,
+     637,
+     639,
+     641,
+     643,
+     645
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F634.",
+    "quality": 1.0
+   },
+   "F": {
+    "hash": "5151305eda7beefa01bc560204f09634abc3e6fcb18a6380220e4e929d87361f",
+    "frames": [
+     1182,
+     1184,
+     1186,
+     1188,
+     1190,
+     1192,
+     1194,
+     1196,
+     1198,
+     1200,
+     1202,
+     1204
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F1193.",
+    "quality": 1.0
+   }
+  },
+  "memo": "39a46b0b9f68cff32ebb3184d461305a4ba78b300c57abbaa331c9c47c4c8462",
+  "origin": "Start right by inner cup color in 20/20 frames. ",
+  "journal": "Start right by inner cup color in 20/20 frames. Forward ends left, reverse ends right. After checking accelerations, separation and missing detections between anchors, the revised track ends left. 0 disputed segments replaced. Conflicting endpoints. Inspect the crossing evidence.",
+  "conflict": true,
+  "seed_ok": true,
+  "uncertain": "E"
+ },
+ "shell_game-0007": {
+  "key": "shell_game-0007",
+  "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Center\n(C) Left",
+  "split": "test",
+  "info": {
+   "frames": 1508,
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97003,
+   "sha256": "e3f568a3cc3088b3dc029bd6dab492e3ab8a3b7d226e5fc7e018cc298af4a8dd"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    137,
+    274,
+    411,
+    548,
+    685,
+    822,
+    959,
+    1096,
+    1233,
+    1370,
+    1507
+   ],
+   "adaptive": [
+    0,
+    251,
+    458,
+    502,
+    646,
+    754,
+    820,
+    1005,
+    1148,
+    1256,
+    1364,
+    1507
+   ],
+   "evolve": [
+    0,
+    188,
+    377,
+    458,
+    565,
+    647,
+    754,
+    820,
+    942,
+    1130,
+    1319,
+    1507
+   ]
+  },
+  "uniform": "34bb37be9db907d00f05e4364fb746baae0752e7874e8aad62a58caba3cd4ee3",
+  "adaptive": "78f829a82e0f83402b7d10e7d208e800af853d6f09cd663b242cc621bf2a79f9",
+  "evolve": "870db809a51a87808178473e8e88eb59d3760289658c4ea0654f78c1014367bd",
+  "actions": {
+   "A": {
+    "hash": "597fc41beb0c9b5e5b49b1772989bbe19a03c47d1aa174d92c3ad9098ced77df",
+    "frames": [
+     0,
+     4,
+     8,
+     12,
+     16,
+     20,
+     28,
+     36,
+     44,
+     52,
+     60,
+     68
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "dafdc2ce26d2228f268c2e5c1fde569ad3776be2e1f1ad92e8a8b65e1ec868ef",
+    "frames": [
+     68,
+     198,
+     329,
+     460,
+     591,
+     722,
+     852,
+     983,
+     1114,
+     1245,
+     1376,
+     1507
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start right by inner cup color in 20/20 frames. ",
+    "quality": 0.882
+   },
+   "C": {
+    "hash": "b591851c3c69ef40acbf7963d6de3474d519b7191cdd9c580d61a0dde1a05c14",
+    "frames": [
+     68,
+     198,
+     329,
+     460,
+     591,
+     722,
+     852,
+     983,
+     1114,
+     1245,
+     1376,
+     1507
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start right by inner cup color in 20/20 frames. ",
+    "quality": 0.766
+   },
+   "D": {
+    "hash": "2c9ab380d168058ba87d1ece428d8511057c104f1726503d23bfb34a3885317a",
+    "frames": [
+     477,
+     479,
+     481,
+     483,
+     485,
+     487,
+     489,
+     491,
+     493,
+     495,
+     497,
+     499
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F488.",
+    "quality": 1.0
+   },
+   "E": {
+    "hash": "247efbdc46f8b59af15f9f0c9b808a12f2e2010b5f71fc317a90151dc1d25369",
+    "frames": [
+     847,
+     849,
+     851,
+     853,
+     855,
+     857,
+     859,
+     861,
+     863,
+     865,
+     867,
+     869
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F858.",
+    "quality": 1.0
+   },
+   "F": {
+    "hash": "02f26bcb6d508cc49769c5197bd816a9b7b69cfb6b5324663cdf723b4049a2bc",
+    "frames": [
+     1138,
+     1140,
+     1142,
+     1144,
+     1146,
+     1148,
+     1150,
+     1152,
+     1154,
+     1156,
+     1158,
+     1160
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F1149.",
+    "quality": 1.0
+   }
+  },
+  "memo": "f99a207845975fc90a93b937e3e54199bcaec98096574380c7db5e3daca51e18",
+  "origin": "Start right by inner cup color in 20/20 frames. ",
+  "journal": "Start right by inner cup color in 20/20 frames. Forward ends right, reverse ends center. After checking accelerations, separation and missing detections between anchors, the revised track ends left. 3 disputed segments replaced. Conflicting endpoints. Inspect the crossing evidence.",
+  "conflict": true,
+  "seed_ok": true,
+  "uncertain": "D"
+ },
+ "shell_game-0008": {
+  "key": "shell_game-0008",
+  "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Center\n(C) Left",
+  "split": "test",
+  "info": {
+   "frames": 1612,
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97003,
+   "sha256": "3993daaae75f6b678be58f4ef644100d7b3badcd4c1be705b68a5ee279a97df5"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    146,
+    293,
+    439,
+    586,
+    732,
+    879,
+    1025,
+    1172,
+    1318,
+    1465,
+    1611
+   ],
+   "adaptive": [
+    0,
+    129,
+    268,
+    537,
+    604,
+    705,
+    806,
+    1074,
+    1160,
+    1342,
+    1537,
+    1611
+   ],
+   "evolve": [
+    0,
+    201,
+    403,
+    487,
+    604,
+    705,
+    806,
+    1007,
+    1100,
+    1208,
+    1410,
+    1611
+   ]
+  },
+  "uniform": "392745500a55a6cb858e47bf3436f2a34a31df00509cc83dd075d32b2618ba4b",
+  "adaptive": "2b45c4db1fb56d0a3ff218e691ce4b26e839e03e3caf4da844628a8d95ad08c3",
+  "evolve": "3c6dc65adfaecdea188b9f35319a9f51088b0cb837896580fda1dea28169995a",
+  "actions": {
+   "A": {
+    "hash": "295d4e0a79158c721e9e5add03d9d077c2fc31fb3aebcbdcd5c0f0a69787b876",
+    "frames": [
+     0,
+     4,
+     8,
+     12,
+     16,
+     20,
+     28,
+     36,
+     44,
+     52,
+     60,
+     68
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "098b58832adaee07e053240d731941e58c590b73889d8289cfa3574e3037d8f6",
+    "frames": [
+     68,
+     208,
+     348,
+     488,
+     629,
+     769,
+     909,
+     1049,
+     1190,
+     1330,
+     1470,
+     1611
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start left by inner cup color in 20/20 frames. ",
+    "quality": 0.948
+   },
+   "C": {
+    "hash": "3d2b332a993464a18dc4c0920139a33fa161c8b88832698808ceae4f2fcac44e",
+    "frames": [
+     68,
+     208,
+     348,
+     488,
+     629,
+     769,
+     909,
+     1049,
+     1190,
+     1330,
+     1470,
+     1611
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start left by inner cup color in 20/20 frames. ",
+    "quality": 0.926
+   },
+   "D": {
+    "hash": "8c9d8efc8584eecb1225501e150d2af1965defe98b11af60d854e7cb58974a67",
+    "frames": [
+     93,
+     95,
+     97,
+     99,
+     101,
+     103,
+     105,
+     107,
+     109,
+     111,
+     113,
+     115
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F104.",
+    "quality": 0.655
+   },
+   "E": {
+    "hash": "afd2b01d17531040cd02d055fd5caa518ba166d29ba6254367b8e6a644fc629a",
+    "frames": [
+     721,
+     723,
+     725,
+     727,
+     729,
+     731,
+     733,
+     735,
+     737,
+     739,
+     741,
+     743
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F732.",
+    "quality": 1.0
+   },
+   "F": {
+    "hash": "0b5e6478207bdffb17613461487d4073bcf5cbf5cc6ef9d7de274c8f4d45af65",
+    "frames": [
+     1166,
+     1168,
+     1170,
+     1172,
+     1174,
+     1176,
+     1178,
+     1180,
+     1182,
+     1184,
+     1186,
+     1188
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F1177.",
+    "quality": 1.0
+   }
+  },
+  "memo": "4e81099c9679c1a673feb2d1a543c77830bff3b83339ecc513192326c4be0246",
+  "origin": "Start left by inner cup color in 20/20 frames. ",
+  "journal": "Start left by inner cup color in 20/20 frames. Forward ends left, reverse ends left. After checking accelerations, separation and missing detections between anchors, the revised track ends right. 1 disputed segments replaced. Both directions agree but can share errors.",
+  "conflict": false,
+  "seed_ok": true,
+  "uncertain": "E"
+ },
+ "shell_game-0009": {
+  "key": "shell_game-0009",
+  "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Left\n(C) Center",
+  "split": "test",
+  "info": {
+   "frames": 1580,
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97003,
+   "sha256": "22aa5af5db8dc11b71396b7fc0cb7d0c650c60e6a7fe51c2af4e1e761013cbe5"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    144,
+    287,
+    431,
+    574,
+    718,
+    861,
+    1005,
+    1148,
+    1292,
+    1435,
+    1579
+   ],
+   "adaptive": [
+    0,
+    153,
+    216,
+    263,
+    526,
+    715,
+    790,
+    1053,
+    1235,
+    1316,
+    1489,
+    1579
+   ],
+   "evolve": [
+    0,
+    197,
+    395,
+    592,
+    713,
+    790,
+    987,
+    1184,
+    1290,
+    1382,
+    1489,
+    1579
+   ]
+  },
+  "uniform": "01278c7e28068543b460d1a9ab7087c50a93049b4cf25a919f6f1e5709d61f66",
+  "adaptive": "1d29c9e5f87ea1c9e481e67301c3ef5b4d0ad035949262ebb501f9fd63bfd93f",
+  "evolve": "201961ab46c14a01b999e52c91d34671c09882e96fbf20ccc60084cc5fa3d3d2",
+  "actions": {
+   "A": {
+    "hash": "d1d26fd7e5f0ac692e9d2065540c632319d95a6d3c804baaf5fc1d20cb076d28",
+    "frames": [
+     0,
+     4,
+     8,
+     12,
+     16,
+     20,
+     28,
+     36,
+     44,
+     52,
+     60,
+     68
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "60f03b28a27748d6680ecc4a78eb0a85f3508a91c6fafa9b1a4cc969f0eefb44",
+    "frames": [
+     68,
+     205,
+     342,
+     480,
+     617,
+     754,
+     892,
+     1029,
+     1166,
+     1304,
+     1441,
+     1579
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start center by inner cup color in 20/20 frames. ",
+    "quality": 0.864
+   },
+   "C": {
+    "hash": "2b0d2dda36bc024346fa80a0b25436911f23a5a002d9d5f823c488ca07f9f062",
+    "frames": [
+     68,
+     205,
+     342,
+     480,
+     617,
+     754,
+     892,
+     1029,
+     1166,
+     1304,
+     1441,
+     1579
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start center by inner cup color in 20/20 frames. ",
+    "quality": 0.813
+   },
+   "D": {
+    "hash": "e034a0f65c1c3ede0f1ee222aa4308a8c6d30d20b7e0676f0cf2987718abf873",
+    "frames": [
+     170,
+     172,
+     174,
+     176,
+     178,
+     180,
+     182,
+     184,
+     186,
+     188,
+     190,
+     192
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F181.",
+    "quality": 1.0
+   },
+   "E": {
+    "hash": "943106e20cf2d1591fb605375e93145721a75f880b5b893806a9359cb415330e",
+    "frames": [
+     984,
+     986,
+     988,
+     990,
+     992,
+     994,
+     996,
+     998,
+     1000,
+     1002,
+     1004,
+     1006
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F995.",
+    "quality": 1.0
+   },
+   "F": {
+    "hash": "e1d2300bcfde9b12803eeca387d66c75f45bfd4f2a5cbc4ea39f215409c81511",
+    "frames": [
+     1173,
+     1175,
+     1177,
+     1179,
+     1181,
+     1183,
+     1185,
+     1187,
+     1189,
+     1191,
+     1193,
+     1195
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F1184.",
+    "quality": 0.926
+   }
+  },
+  "memo": "e8c6961758f731ff9fadeb8f69f72f71dcc31494f34bdfbb69b18025f042b68d",
+  "origin": "Start center by inner cup color in 20/20 frames. ",
+  "journal": "Start center by inner cup color in 20/20 frames. Forward ends right, reverse ends right. After checking accelerations, separation and missing detections between anchors, the revised track ends right. 1 disputed segments replaced. Both directions agree but can share errors.",
+  "conflict": false,
+  "seed_ok": true,
+  "uncertain": "D"
+ },
+ "shell_game-0010": {
+  "key": "shell_game-0010",
+  "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Center\n(C) Left",
+  "split": "test",
+  "info": {
+   "frames": 1465,
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97003,
+   "sha256": "6f390075c233c6eb93f4383d4a7613d3daa5fa39bf53074a64785b0dcc2d9569"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    133,
+    266,
+    399,
+    532,
+    665,
+    799,
+    932,
+    1065,
+    1198,
+    1331,
+    1464
+   ],
+   "adaptive": [
+    0,
+    244,
+    386,
+    488,
+    621,
+    684,
+    732,
+    976,
+    1043,
+    1220,
+    1389,
+    1464
+   ],
+   "evolve": [
+    0,
+    244,
+    386,
+    488,
+    621,
+    684,
+    732,
+    976,
+    1043,
+    1220,
+    1389,
+    1464
+   ]
+  },
+  "uniform": "5d9898ee3b88f1cb5d4e84f31a56ba441a99bf75cda108b40b01be046e301035",
+  "adaptive": "5bf27dd9981961210738aa5b8c695c78ca01bc522481c3ec0dce85e965a8ad0e",
+  "evolve": "5bf27dd9981961210738aa5b8c695c78ca01bc522481c3ec0dce85e965a8ad0e",
+  "actions": {
+   "A": {
+    "hash": "537533301caabba86d4adc013cc50b6a97567145c6a43cbd16f0d8e6c9adff1f",
+    "frames": [
+     0,
+     4,
+     8,
+     12,
+     16,
+     20,
+     28,
+     36,
+     44,
+     52,
+     60,
+     68
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "7ad2e685d9295c48cc0a60fe941e89ab37f71d3a8f9d20de4861f30684dfaca3",
+    "frames": [
+     68,
+     194,
+     321,
+     448,
+     575,
+     702,
+     829,
+     956,
+     1083,
+     1210,
+     1337,
+     1464
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start left by inner cup color in 20/20 frames. ",
+    "quality": 0.833
+   },
+   "C": {
+    "hash": "d2542c9f37336a6b26ea80c42e6b1d6c2e674ad102d90cd96c8a2cdb0ea8187a",
+    "frames": [
+     68,
+     194,
+     321,
+     448,
+     575,
+     702,
+     829,
+     956,
+     1083,
+     1210,
+     1337,
+     1464
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start left by inner cup color in 20/20 frames. ",
+    "quality": 0.794
+   },
+   "D": {
+    "hash": "49182df080e4538946ad70d7db98a6b90045d417fd67680b8a2b2b1bc9e0ca98",
+    "frames": [
+     499,
+     501,
+     503,
+     505,
+     507,
+     509,
+     511,
+     513,
+     515,
+     517,
+     519,
+     521
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F510.",
+    "quality": 1.0
+   },
+   "E": {
+    "hash": "baeed48e53f0982f09e73d7b73237acd0be1247e8b225cc6cbadf0529a1f5bff",
+    "frames": [
+     565,
+     567,
+     569,
+     571,
+     573,
+     575,
+     577,
+     579,
+     581,
+     583,
+     585,
+     587
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F576.",
+    "quality": 1.0
+   },
+   "F": {
+    "hash": "bfad93f39cae8151b181dde0a44022d977da43b189283a7858b1b385a00d15e9",
+    "frames": [
+     1066,
+     1068,
+     1070,
+     1072,
+     1074,
+     1076,
+     1078,
+     1080,
+     1082,
+     1084,
+     1086,
+     1088
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F1077.",
+    "quality": 0.972
+   }
+  },
+  "memo": "c0500fbd66eafaee25ee6231534d36e2c9b9beea9540b4962a9febae7bc76a23",
+  "origin": "Start left by inner cup color in 20/20 frames. ",
+  "journal": "Start left by inner cup color in 20/20 frames. Forward ends right, reverse ends center. After checking accelerations, separation and missing detections between anchors, the revised track ends left. 2 disputed segments replaced. Conflicting endpoints. Inspect the crossing evidence.",
+  "conflict": true,
+  "seed_ok": true,
+  "uncertain": "D"
+ },
+ "shell_game_rotate-0045": {
+  "key": "shell_game_rotate-0045",
+  "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Left\n(C) Center",
+  "split": "test",
+  "info": {
+   "frames": 474,
+   "width": 512,
+   "height": 512,
+   "fps": 24.0,
+   "sha256": "964dc352c3ad4b76944c1cc781b852c8eb9eb943e7c0fedc60d584b1ec740d6a"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    43,
+    86,
+    129,
+    172,
+    215,
+    258,
+    301,
+    344,
+    387,
+    430,
+    473
+   ],
+   "adaptive": [
+    0,
+    70,
+    79,
+    116,
+    134,
+    158,
+    179,
+    236,
+    282,
+    315,
+    394,
+    473
+   ],
+   "evolve": [
+    0,
+    59,
+    72,
+    118,
+    139,
+    177,
+    236,
+    264,
+    296,
+    355,
+    414,
+    473
+   ]
+  },
+  "uniform": "e600a564d0057d28a24e05aa37ada991d63c0c1b9860668765d0d5c0475188a1",
+  "adaptive": "bde52f232e519dff52a8353caebe7c60f035d45295f8339101aed0bef963a842",
+  "evolve": "89637b44037e96f8341cbfb55267418c68bcb28a4f01fc408da15dd66a811088",
+  "actions": {
+   "A": {
+    "hash": "777d8b8a88281f402a623e493a1fb8944ee83636c5a215e5e0d3b3697feb9205",
+    "frames": [
+     0,
+     5,
+     10,
+     14,
+     17,
+     21,
+     24,
+     27,
+     32,
+     37,
+     43,
+     54
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "24c2024b353d98ee19071af8468148dde1c5b9e6c60139814bd8874a9e11e93a",
+    "frames": [
+     0,
+     43,
+     86,
+     129,
+     172,
+     215,
+     258,
+     301,
+     344,
+     387,
+     430,
+     473
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 1.0
+   },
+   "C": {
+    "hash": "24c2024b353d98ee19071af8468148dde1c5b9e6c60139814bd8874a9e11e93a",
+    "frames": [
+     0,
+     43,
+     86,
+     129,
+     172,
+     215,
+     258,
+     301,
+     344,
+     387,
+     430,
+     473
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 1.0
+   },
+   "D": {
+    "hash": "12267992f5443853807571ef08f9a5415ffe138727b8d15647ad6229a574798f",
+    "frames": [
+     59,
+     61,
+     63,
+     65,
+     67,
+     69,
+     71,
+     73,
+     75,
+     77,
+     79,
+     81
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F70.",
+    "quality": 0.377
+   },
+   "E": {
+    "hash": "0fe8fab459d265fbb23072cda670e14857dfa84eeb1e629a21a344aab16c18ff",
+    "frames": [
+     275,
+     277,
+     279,
+     281,
+     283,
+     285,
+     287,
+     289,
+     291,
+     293,
+     295,
+     297
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F286.",
+    "quality": 0.378
+   },
+   "F": {
+    "hash": "7666c7d9e95eb4d938df1ebfdfcafee942da6dfe9e13986f0fc256141f90901a",
+    "frames": [
+     414,
+     416,
+     418,
+     420,
+     422,
+     424,
+     426,
+     428,
+     430,
+     432,
+     434,
+     436
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F425.",
+    "quality": 0.409
+   }
+  },
+  "memo": "2117754fd62df8871c2bb0d26712601d0b87eda1c7e6a9e5fc04b57724dd1f9a",
+  "origin": "Start center by upward lift in 19/19 frames. ",
+  "journal": "Start center by upward lift in 19/19 frames. Forward ends right, reverse ends right. After checking accelerations, separation and missing detections between anchors, the revised track ends right. 0 disputed segments replaced. Both directions agree but can share errors.",
+  "conflict": false,
+  "seed_ok": true,
+  "uncertain": "F"
+ },
+ "shell_game_rotate-0046": {
+  "key": "shell_game_rotate-0046",
+  "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+  "split": "test",
+  "info": {
+   "frames": 478,
+   "width": 512,
+   "height": 512,
+   "fps": 24.0,
+   "sha256": "32b6de5002c464e8b050d8b0800eabf92ee64fd8fbd4cbf496f7d47c6578a8a4"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    43,
+    87,
+    130,
+    173,
+    217,
+    260,
+    304,
+    347,
+    390,
+    434,
+    477
+   ],
+   "adaptive": [
+    0,
+    51,
+    80,
+    159,
+    218,
+    238,
+    264,
+    304,
+    318,
+    398,
+    427,
+    477
+   ],
+   "evolve": [
+    0,
+    51,
+    80,
+    159,
+    218,
+    238,
+    264,
+    304,
+    318,
+    398,
+    427,
+    477
+   ]
+  },
+  "uniform": "6b8b163f3505937d54766fd4abc70d3a876b8250980312a1ceb9cc73190a3647",
+  "adaptive": "c743946ddf0c418e0965fcafb9284f86047651c36a88b186a00b64c246777aa6",
+  "evolve": "c743946ddf0c418e0965fcafb9284f86047651c36a88b186a00b64c246777aa6",
+  "actions": {
+   "A": {
+    "hash": "4c5243cb4dfa9dffa1531a68dfafc51aa1df367d43de61bb0320dd3356d2648f",
+    "frames": [
+     0,
+     5,
+     10,
+     14,
+     17,
+     21,
+     24,
+     27,
+     32,
+     37,
+     43,
+     54
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "b9f2288b1613033f8bf9326a452f753c45a8b9ce60fc20b059627a4b45e231ef",
+    "frames": [
+     0,
+     43,
+     86,
+     130,
+     173,
+     216,
+     260,
+     303,
+     346,
+     390,
+     433,
+     477
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 0.964
+   },
+   "C": {
+    "hash": "b9f2288b1613033f8bf9326a452f753c45a8b9ce60fc20b059627a4b45e231ef",
+    "frames": [
+     0,
+     43,
+     86,
+     130,
+     173,
+     216,
+     260,
+     303,
+     346,
+     390,
+     433,
+     477
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 0.962
+   },
+   "D": {
+    "hash": "2b8f38b7ab5858ec3fd94a20fa3aab644d8c88651df2b02404e8838b6e53c0a2",
+    "frames": [
+     135,
+     137,
+     139,
+     141,
+     143,
+     145,
+     147,
+     149,
+     151,
+     153,
+     155,
+     157
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F146.",
+    "quality": 0.433
+   },
+   "E": {
+    "hash": "57770ba6d1a07868e364075c4141d868c71771060388d78bcc7009362e8b1ffb",
+    "frames": [
+     252,
+     254,
+     256,
+     258,
+     260,
+     262,
+     264,
+     266,
+     268,
+     270,
+     272,
+     274
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F263.",
+    "quality": 0.445
+   },
+   "F": {
+    "hash": "ebbe76007315c8f385c4932d78e84fc617de05819895509d2c497ca1abd2c934",
+    "frames": [
+     415,
+     417,
+     419,
+     421,
+     423,
+     425,
+     427,
+     429,
+     431,
+     433,
+     435,
+     437
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F426.",
+    "quality": 0.422
+   }
+  },
+  "memo": "d08087a973083ca4678fa6a1e62d896ea934f71137ade8bae85c43ddfe66c099",
+  "origin": "Start center by upward lift in 19/19 frames. ",
+  "journal": "Start center by upward lift in 19/19 frames. Forward ends right, reverse ends right. After checking accelerations, separation and missing detections between anchors, the revised track ends right. 0 disputed segments replaced. Both directions agree but can share errors.",
+  "conflict": false,
+  "seed_ok": true,
+  "uncertain": "E"
+ },
+ "shell_game_rotate-0047": {
+  "key": "shell_game_rotate-0047",
+  "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+  "split": "test",
+  "info": {
+   "frames": 431,
+   "width": 512,
+   "height": 512,
+   "fps": 24.0,
+   "sha256": "fca992711e655d195f914452a2dd6dda52389bf463a21e3d2ff893933a7119d6"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    39,
+    78,
+    117,
+    156,
+    195,
+    235,
+    274,
+    313,
+    352,
+    391,
+    430
+   ],
+   "adaptive": [
+    0,
+    72,
+    143,
+    215,
+    234,
+    250,
+    287,
+    358,
+    378,
+    396,
+    414,
+    430
+   ],
+   "evolve": [
+    0,
+    54,
+    75,
+    108,
+    161,
+    215,
+    269,
+    291,
+    322,
+    376,
+    414,
+    430
+   ]
+  },
+  "uniform": "04105e45b1a76224f6790c27ada0f91fc0014566302c435d44cab51bbc61e088",
+  "adaptive": "97c06bedb61b13a33eb1f08bfbafb5939c07b1126009446d2f8d64d0208d75a9",
+  "evolve": "5e8964f475f4b8edd5d4dc8f1dc8136ef91b640c040569692bd4040a34b60d43",
+  "actions": {
+   "A": {
+    "hash": "caed911f4e0ec913c39fdff322164bca40105717575d54cd864edcc8534a26ce",
+    "frames": [
+     0,
+     5,
+     10,
+     14,
+     17,
+     21,
+     24,
+     27,
+     32,
+     37,
+     43,
+     54
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "a8a30f92845c373468e20f3d73308ab94fd8b947f425a0d1891ce673773e18f1",
+    "frames": [
+     0,
+     39,
+     78,
+     117,
+     156,
+     195,
+     234,
+     273,
+     312,
+     351,
+     390,
+     430
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 1.0
+   },
+   "C": {
+    "hash": "a8a30f92845c373468e20f3d73308ab94fd8b947f425a0d1891ce673773e18f1",
+    "frames": [
+     0,
+     39,
+     78,
+     117,
+     156,
+     195,
+     234,
+     273,
+     312,
+     351,
+     390,
+     430
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 1.0
+   },
+   "D": {
+    "hash": "c0a1965e3ddca4e4be87996fcd3e4c662820f91dcea95b2c09e7599e5942b13f",
+    "frames": [
+     101,
+     103,
+     105,
+     107,
+     109,
+     111,
+     113,
+     115,
+     117,
+     119,
+     121,
+     123
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F112.",
+    "quality": 0.376
+   },
+   "E": {
+    "hash": "ee2f67ed10080ca6b217254cdd4b28bcd0ffbd55421f9267d955321490416491",
+    "frames": [
+     163,
+     165,
+     167,
+     169,
+     171,
+     173,
+     175,
+     177,
+     179,
+     181,
+     183,
+     185
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F174.",
+    "quality": 0.372
+   },
+   "F": {
+    "hash": "3ede7605d05260387be29578edb3268bfda1ef21fb90a9ef8df92648cf4c0d43",
+    "frames": [
+     309,
+     311,
+     313,
+     315,
+     317,
+     319,
+     321,
+     323,
+     325,
+     327,
+     329,
+     331
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F320.",
+    "quality": 0.38
+   }
+  },
+  "memo": "34c58a58ffe267d37f4164515e90f173096bb7c1fa7694fa840dba95c4358bcd",
+  "origin": "Start center by upward lift in 19/19 frames. ",
+  "journal": "Start center by upward lift in 19/19 frames. Forward ends right, reverse ends right. After checking accelerations, separation and missing detections between anchors, the revised track ends right. 0 disputed segments replaced. Both directions agree but can share errors.",
+  "conflict": false,
+  "seed_ok": true,
+  "uncertain": "F"
+ },
+ "shell_game_rotate-0048": {
+  "key": "shell_game_rotate-0048",
+  "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+  "split": "test",
+  "info": {
+   "frames": 464,
+   "width": 512,
+   "height": 512,
+   "fps": 24.0,
+   "sha256": "e540c9e5f0b13f967b8ddd181ccfa72f96db0b93b9b58b31e1bb6334f4f65b3c"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    42,
+    84,
+    126,
+    168,
+    210,
+    253,
+    295,
+    337,
+    379,
+    421,
+    463
+   ],
+   "adaptive": [
+    0,
+    49,
+    77,
+    154,
+    176,
+    193,
+    232,
+    309,
+    334,
+    386,
+    422,
+    463
+   ],
+   "evolve": [
+    0,
+    58,
+    90,
+    116,
+    174,
+    232,
+    289,
+    318,
+    347,
+    378,
+    405,
+    463
+   ]
+  },
+  "uniform": "f747fd47eb7c64ff033cad1b2b2994e50fbcdde156e9783eca298af5e6da699d",
+  "adaptive": "93d2dbc3371deb47540c7b57a353a78fdf6ce6ce584319767feb9b82acc83339",
+  "evolve": "f22d70db6ddb74e2c17f7af33bf63994a037121bf01c0780b73185776981b8e6",
+  "actions": {
+   "A": {
+    "hash": "87f53ac0bbf0d0cfcc644acb785ad1ee1053f8733c197d8de1f18e2342468825",
+    "frames": [
+     0,
+     5,
+     10,
+     14,
+     17,
+     21,
+     24,
+     27,
+     32,
+     37,
+     43,
+     54
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "f11f67a21324e89f3d82c3fd4b7f9536f2909d2bccef1bbdbb348f1dc9bad170",
+    "frames": [
+     0,
+     42,
+     84,
+     126,
+     168,
+     210,
+     252,
+     294,
+     336,
+     378,
+     420,
+     463
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 1.0
+   },
+   "C": {
+    "hash": "f11f67a21324e89f3d82c3fd4b7f9536f2909d2bccef1bbdbb348f1dc9bad170",
+    "frames": [
+     0,
+     42,
+     84,
+     126,
+     168,
+     210,
+     252,
+     294,
+     336,
+     378,
+     420,
+     463
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 1.0
+   },
+   "D": {
+    "hash": "1a5d3acbea8df711fe2eb8c2d43fc461af7da08b8a68b581349794cb29a90ddd",
+    "frames": [
+     98,
+     100,
+     102,
+     104,
+     106,
+     108,
+     110,
+     112,
+     114,
+     116,
+     118,
+     120
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F109.",
+    "quality": 0.394
+   },
+   "E": {
+    "hash": "1665d10666381749cca0aa17caa6d9360a4505f5f978779a331526e798d65cb1",
+    "frames": [
+     203,
+     205,
+     207,
+     209,
+     211,
+     213,
+     215,
+     217,
+     219,
+     221,
+     223,
+     225
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F214.",
+    "quality": 0.393
+   },
+   "F": {
+    "hash": "f66258e14d19873ee45705f8f6c2c9a94f327a6c7a3b888cdc3c1d9550004be9",
+    "frames": [
+     335,
+     337,
+     339,
+     341,
+     343,
+     345,
+     347,
+     349,
+     351,
+     353,
+     355,
+     357
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F346.",
+    "quality": 0.378
+   }
+  },
+  "memo": "720010ed901af33b3b451c7f0532c1f8189823ea8420744b89c58c614144be9c",
+  "origin": "Start center by upward lift in 19/19 frames. ",
+  "journal": "Start center by upward lift in 19/19 frames. Forward ends left, reverse ends left. After checking accelerations, separation and missing detections between anchors, the revised track ends left. 0 disputed segments replaced. Both directions agree but can share errors.",
+  "conflict": false,
+  "seed_ok": true,
+  "uncertain": "D"
+ },
+ "shell_game_rotate-0049": {
+  "key": "shell_game_rotate-0049",
+  "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+  "split": "test",
+  "info": {
+   "frames": 485,
+   "width": 512,
+   "height": 512,
+   "fps": 24.0,
+   "sha256": "74f8c6ca2385a48d86dc4325f7f9dc7f82e511ca70be04ede95f757512effee0"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    44,
+    88,
+    132,
+    176,
+    220,
+    264,
+    308,
+    352,
+    396,
+    440,
+    484
+   ],
+   "adaptive": [
+    0,
+    50,
+    81,
+    161,
+    186,
+    242,
+    307,
+    323,
+    363,
+    403,
+    465,
+    484
+   ],
+   "evolve": [
+    0,
+    60,
+    121,
+    155,
+    182,
+    213,
+    242,
+    302,
+    324,
+    363,
+    424,
+    484
+   ]
+  },
+  "uniform": "15b1fb3be7ab634f80af3cca8483d66b62354b5f930d08aa9e7b314a3976a1b6",
+  "adaptive": "3d4bdbd81ff0be3250dc7b70f5494872300c51a5317a4d722afd2ed491e3b317",
+  "evolve": "0ec3337c86af6efbc4a88a322394abf047f4b2782b1d9e55a01a27d855d46046",
+  "actions": {
+   "A": {
+    "hash": "bebaae57ff3c7c3a19543046e374054781b48c12aa322d02ae2c952b449750f4",
+    "frames": [
+     0,
+     5,
+     10,
+     14,
+     17,
+     21,
+     24,
+     27,
+     32,
+     37,
+     43,
+     54
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "65370226e1d4b622e5a370e7da7a606375dc5752a232853d825342698ae23fdd",
+    "frames": [
+     0,
+     44,
+     88,
+     132,
+     176,
+     220,
+     264,
+     308,
+     352,
+     396,
+     440,
+     484
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 0.992
+   },
+   "C": {
+    "hash": "65370226e1d4b622e5a370e7da7a606375dc5752a232853d825342698ae23fdd",
+    "frames": [
+     0,
+     44,
+     88,
+     132,
+     176,
+     220,
+     264,
+     308,
+     352,
+     396,
+     440,
+     484
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 0.992
+   },
+   "D": {
+    "hash": "9e5e364ba9800692b5b441d5629415125503189c18c5b618dde88d80a5173c3c",
+    "frames": [
+     6,
+     8,
+     10,
+     12,
+     14,
+     16,
+     18,
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F17.",
+    "quality": 0.43
+   },
+   "E": {
+    "hash": "815681518a422899f623f750e67e7e95dc778c2487eb0f71e3e20d80a1da6d49",
+    "frames": [
+     229,
+     231,
+     233,
+     235,
+     237,
+     239,
+     241,
+     243,
+     245,
+     247,
+     249,
+     251
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F240.",
+    "quality": 0.385
+   },
+   "F": {
+    "hash": "c021aaa3dcf7904276bc28f0c9edc556c0a54bdbd081c0e9fb98f7541744faf5",
+    "frames": [
+     366,
+     368,
+     370,
+     372,
+     374,
+     376,
+     378,
+     380,
+     382,
+     384,
+     386,
+     388
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F377.",
+    "quality": 0.373
+   }
+  },
+  "memo": "f5b461bba412d432b9c4685707330809b70e270602c4acb3c73c7dc67e0158c3",
+  "origin": "Start center by upward lift in 19/19 frames. ",
+  "journal": "Start center by upward lift in 19/19 frames. Forward ends left, reverse ends left. After checking accelerations, separation and missing detections between anchors, the revised track ends left. 0 disputed segments replaced. Both directions agree but can share errors.",
+  "conflict": false,
+  "seed_ok": true,
+  "uncertain": "D"
+ },
+ "shell_game_rotate-0050": {
+  "key": "shell_game_rotate-0050",
+  "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+  "split": "test",
+  "info": {
+   "frames": 438,
+   "width": 512,
+   "height": 512,
+   "fps": 24.0,
+   "sha256": "87df7edb9d18ec7b81fb3815b07685b449da5cba61000dee68fa8d7d1c8f972d"
+  },
+  "indices": {
+   "uniform": [
+    0,
+    40,
+    79,
+    119,
+    159,
+    199,
+    238,
+    278,
+    318,
+    358,
+    397,
+    437
+   ],
+   "adaptive": [
+    0,
+    73,
+    106,
+    146,
+    218,
+    245,
+    267,
+    291,
+    333,
+    364,
+    416,
+    437
+   ],
+   "evolve": [
+    0,
+    50,
+    101,
+    146,
+    224,
+    245,
+    284,
+    291,
+    350,
+    365,
+    419,
+    437
+   ]
+  },
+  "uniform": "1cfeda708769615db5fd783dd264939a1c497c7db04fd96a966a22860a594c6b",
+  "adaptive": "296115f1de5645bc9d1e4ed369aaa97293016088371532e61dedc9ede299b598",
+  "evolve": "70d52ceec4cd90ae0faead7e90d8294918f477d2072bb17c2abd5f6521f77932",
+  "actions": {
+   "A": {
+    "hash": "87f4b99a07095ad7edc88bde8dd23a45c59c78351969b447de0f47e87da01cfb",
+    "frames": [
+     0,
+     5,
+     10,
+     14,
+     17,
+     21,
+     24,
+     27,
+     32,
+     37,
+     43,
+     54
+    ],
+    "summary": "Inspect the initial reveal and covering sequence.",
+    "quality": 1.0
+   },
+   "B": {
+    "hash": "180499a83b8810fee12ea72cffba696f431316d106e7bbb9835c3c11e1e5e41c",
+    "frames": [
+     0,
+     39,
+     79,
+     119,
+     158,
+     198,
+     238,
+     278,
+     317,
+     357,
+     397,
+     437
+    ],
+    "summary": "Forward motion estimate. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 0.973
+   },
+   "C": {
+    "hash": "180499a83b8810fee12ea72cffba696f431316d106e7bbb9835c3c11e1e5e41c",
+    "frames": [
+     0,
+     39,
+     79,
+     119,
+     158,
+     198,
+     238,
+     278,
+     317,
+     357,
+     397,
+     437
+    ],
+    "summary": "Independently reverse-tracked path aligned at the start. Rings are hypotheses and can drift. Start center by upward lift in 19/19 frames. ",
+    "quality": 0.963
+   },
+   "D": {
+    "hash": "c84294d5cb58c04e233079a9c89db8169c9b7bb9c3a28a550b062a0f2b0d3e54",
+    "frames": [
+     99,
+     101,
+     103,
+     105,
+     107,
+     109,
+     111,
+     113,
+     115,
+     117,
+     119,
+     121
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F110.",
+    "quality": 0.457
+   },
+   "E": {
+    "hash": "301018f18dd542fdd02f589714a5492ecec74c91e8b90bc934de9bcb6c3cbc64",
+    "frames": [
+     212,
+     214,
+     216,
+     218,
+     220,
+     222,
+     224,
+     226,
+     228,
+     230,
+     232,
+     234
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F223.",
+    "quality": 0.374
+   },
+   "F": {
+    "hash": "03c749f12d2677112116109411e688023b820eb9525bd71ffbd7798b439128a8",
+    "frames": [
+     406,
+     408,
+     410,
+     412,
+     414,
+     416,
+     418,
+     420,
+     422,
+     424,
+     426,
+     428
+    ],
+    "summary": "Dense inspection at a possible crossing or tracking gap. Centered at F417.",
+    "quality": 0.45
+   }
+  },
+  "memo": "2d471c3d9da0b9de52713bdd5baa1c5b17fea70fc67f955491774c16d4a81159",
+  "origin": "Start center by upward lift in 19/19 frames. ",
+  "journal": "Start center by upward lift in 19/19 frames. Forward ends right, reverse ends right. After checking accelerations, separation and missing detections between anchors, the revised track ends right. 0 disputed segments replaced. Both directions agree but can share errors.",
+  "conflict": false,
+  "seed_ok": true,
+  "uncertain": "D"
+ }
+}

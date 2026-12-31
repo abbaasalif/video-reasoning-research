@@ -1,0 +1,860 @@
+example,effects,source,id,axis,form,image,estimate,guided,exact,wrong,text_estimate,text_exact,explicit_estimate,explicit_exact,both_inside,estimate_ok,reference,guided_ok,grid_ok,hit_nonmiddle,estimate_value,guided_value
+Explore.html#M001-x-endpoint,both_exact_fail,f507a1b9dc,M001,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,15.410746656108898,1,1,14,7.384052753448486,10.500479698181152
+Explore.html#M001-y-direction,both_exact_fail,f507a1b9dc,M001,y,direction,0,0,0,0,0,0,0,0,0,1,1,-12.154428844870793,1,1,14,-7.896008491516113,-10.492777824401855
+Explore.html#M001-y-endpoint,both_exact_fail,f507a1b9dc,M001,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-12.154428844870793,1,1,14,-7.896008491516113,-10.492777824401855
+Explore.html#M002-x-direction,correct_sign_missed_endpoint,92ebab216a,M002,x,direction,0,1,1,1,0,0,1,1,1,0,1,29.702911896704606,1,1,10,13.163063049316406,23.40206527709961
+Explore.html#M002-x-endpoint,both_exact_fail correct_sign_missed_endpoint,92ebab216a,M002,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,29.702911896704606,1,1,10,13.163063049316406,23.40206527709961
+Explore.html#M002-y-direction,both_exact_fail correct_sign_missed_endpoint,92ebab216a,M002,y,direction,0,0,0,0,0,0,0,0,0,0,1,-15.311487946405173,1,1,10,-16.91575813293457,-19.109325408935547
+Explore.html#M002-y-endpoint,both_exact_fail correct_sign_missed_endpoint,92ebab216a,M002,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-15.311487946405173,1,1,10,-16.91575813293457,-19.109325408935547
+Explore.html#M003-x-direction,correct_sign_missed_endpoint,9359174efc,M003,x,direction,0,1,1,1,0,1,1,1,1,0,1,10.930243509687955,1,1,10,5.331843376159668,9.719902038574219
+Explore.html#M003-x-endpoint,both_exact_fail correct_sign_missed_endpoint,9359174efc,M003,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,10.930243509687955,1,1,10,5.331843376159668,9.719902038574219
+Explore.html#M003-y-direction,both_exact_fail correct_sign_missed_endpoint,9359174efc,M003,y,direction,0,0,0,0,0,0,0,0,0,0,1,19.33542163460711,1,1,10,3.884406328201294,12.413854598999023
+Explore.html#M003-y-endpoint,both_exact_fail correct_sign_missed_endpoint,9359174efc,M003,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,19.33542163460711,1,1,10,3.884406328201294,12.413854598999023
+Explore.html#M004-x-direction,correct_sign_missed_endpoint,202b767bbc,M004,x,direction,0,1,1,1,0,0,1,1,1,0,1,-36.91016134184328,1,1,1,-10.618660926818848,-56.07452392578125
+Explore.html#M004-x-endpoint,both_exact_fail correct_sign_missed_endpoint,202b767bbc,M004,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-36.91016134184328,1,1,1,-10.618660926818848,-56.07452392578125
+Explore.html#M004-y-direction,both_exact_fail correct_sign_missed_endpoint,202b767bbc,M004,y,direction,0,0,0,0,0,0,0,0,0,0,1,9.904718161098941,1,1,1,5.340425968170166,10.547093391418457
+Explore.html#M004-y-endpoint,both_exact_fail correct_sign_missed_endpoint,202b767bbc,M004,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,9.904718161098941,1,1,1,5.340425968170166,10.547093391418457
+Explore.html#M005-x-endpoint,both_exact_fail,97eb642e56,M005,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,28.37018480268202,1,1,14,17.233203887939453,17.942934036254883
+Explore.html#M005-y-direction,both_exact_fail clarification_helps,97eb642e56,M005,y,direction,0,0,0,0,0,0,0,1,1,1,1,16.13902780419697,1,1,14,13.619604110717773,10.43881893157959
+Explore.html#M005-y-endpoint,both_exact_fail,97eb642e56,M005,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,16.13902780419697,1,1,14,13.619604110717773,10.43881893157959
+Explore.html#M006-x-direction,correct_sign_missed_endpoint,68f6e7fbf0,M006,x,direction,0,1,1,1,0,1,1,1,1,0,1,33.01976111294187,1,1,5,14.944807052612305,20.714576721191406
+Explore.html#M006-x-endpoint,both_exact_fail correct_sign_missed_endpoint,68f6e7fbf0,M006,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,33.01976111294187,1,1,5,14.944807052612305,20.714576721191406
+Explore.html#M006-y-direction,both_exact_fail correct_sign_missed_endpoint,68f6e7fbf0,M006,y,direction,0,0,0,0,0,0,0,0,0,0,1,28.655089505036628,1,1,5,8.967809677124023,17.98627471923828
+Explore.html#M006-y-endpoint,both_exact_fail correct_sign_missed_endpoint,68f6e7fbf0,M006,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,28.655089505036628,1,1,5,8.967809677124023,17.98627471923828
+Explore.html#M007-x-direction,correct_sign_missed_endpoint,46146dfd39,M007,x,direction,0,1,1,1,0,1,1,1,1,0,1,72.01494138638104,1,1,2,19.830148696899414,58.932518005371094
+Explore.html#M007-x-endpoint,both_exact_fail correct_sign_missed_endpoint,46146dfd39,M007,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,72.01494138638104,1,1,2,19.830148696899414,58.932518005371094
+Explore.html#M007-y-direction,both_exact_fail correct_sign_missed_endpoint,46146dfd39,M007,y,direction,0,0,0,0,0,0,0,0,0,0,1,-16.57966629456446,1,1,2,-6.8387956619262695,-15.882867813110352
+Explore.html#M007-y-endpoint,both_exact_fail correct_sign_missed_endpoint,46146dfd39,M007,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-16.57966629456446,1,1,2,-6.8387956619262695,-15.882867813110352
+Explore.html#M008-x-endpoint,both_exact_fail,3605019d3b,M008,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,15.786849913186785,1,1,14,4.533260345458984,13.131573677062988
+Explore.html#M008-y-direction,guided_repair both_exact_fail wrong_sign_hit_endpoints,3605019d3b,M008,y,direction,0,0,0,0,0,0,0,0,0,1,0,-12.148145358583982,1,1,14,1.8699380159378052,-8.52130126953125
+Explore.html#M008-y-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,3605019d3b,M008,y,endpoint,0,0,0,0,0,0,0,0,0,1,0,-12.148145358583982,1,1,14,1.8699380159378052,-8.52130126953125
+Explore.html#M009-x-direction,fixed correct_sign_missed_endpoint,59d53d1649,M009,x,direction,0,0,1,1,0,0,1,0,1,0,1,115.0634137689697,1,1,7,0.07695579528808594,82.08210754394531
+Explore.html#M009-x-endpoint,both_exact_fail correct_sign_missed_endpoint,59d53d1649,M009,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,115.0634137689697,1,1,7,0.07695579528808594,82.08210754394531
+Explore.html#M009-y-direction,guided_repair both_exact_fail,59d53d1649,M009,y,direction,0,0,0,0,0,0,0,0,0,0,0,12.46813009560088,1,1,7,-10.049310684204102,12.306160926818848
+Explore.html#M009-y-endpoint,guided_repair both_exact_fail,59d53d1649,M009,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,12.46813009560088,1,1,7,-10.049310684204102,12.306160926818848
+Explore.html#M010-x-direction,guided_repair fixed,fc28cb305e,M010,x,direction,0,0,1,1,0,0,1,0,1,0,0,56.83774995235828,1,1,2,-4.255519390106201,25.750473022460938
+Explore.html#M010-x-endpoint,guided_repair both_exact_fail,fc28cb305e,M010,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,56.83774995235828,1,1,2,-4.255519390106201,25.750473022460938
+Explore.html#M010-y-direction,guided_repair both_exact_fail,fc28cb305e,M010,y,direction,0,0,0,0,0,0,0,0,0,0,0,11.489537585076548,1,1,2,-3.940361261367798,10.560859680175781
+Explore.html#M010-y-endpoint,guided_repair both_exact_fail,fc28cb305e,M010,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,11.489537585076548,1,1,2,-3.940361261367798,10.560859680175781
+Explore.html#M011-x-direction,correct_sign_missed_endpoint,f7cf4b4a39,M011,x,direction,0,1,1,1,0,1,1,1,1,0,1,25.145743448096283,1,1,6,6.471222400665283,10.908549308776855
+Explore.html#M011-x-endpoint,both_exact_fail correct_sign_missed_endpoint,f7cf4b4a39,M011,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,25.145743448096283,1,1,6,6.471222400665283,10.908549308776855
+Explore.html#M011-y-direction,both_exact_fail correct_sign_missed_endpoint,f7cf4b4a39,M011,y,direction,0,0,0,0,0,0,0,0,0,0,1,13.441445971350731,1,1,6,1.985290765762329,16.511812210083008
+Explore.html#M011-y-endpoint,both_exact_fail correct_sign_missed_endpoint,f7cf4b4a39,M011,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,13.441445971350731,1,1,6,1.985290765762329,16.511812210083008
+Explore.html#M012-x-direction,guided_repair fixed wrong_sign_hit_endpoints,8eddbab9f7,M012,x,direction,0,0,1,1,0,0,1,0,1,1,0,-9.705869782847515,1,1,14,0.38715803623199463,-4.693486213684082
+Explore.html#M012-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,8eddbab9f7,M012,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,-9.705869782847515,1,1,14,0.38715803623199463,-4.693486213684082
+Explore.html#M012-y-direction,both_exact_fail,8eddbab9f7,M012,y,direction,0,0,0,0,0,0,0,0,0,1,1,19.20475573559324,1,1,14,13.17404556274414,22.074737548828125
+Explore.html#M012-y-endpoint,both_exact_fail,8eddbab9f7,M012,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,19.20475573559324,1,1,14,13.17404556274414,22.074737548828125
+Explore.html#M013-x-endpoint,both_exact_fail,edd22c46a2,M013,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-22.768696561404326,1,1,12,-7.4597249031066895,-18.989116668701172
+Explore.html#M013-y-direction,both_exact_fail,edd22c46a2,M013,y,direction,0,0,0,0,0,0,0,1,0,1,1,15.685021072415601,1,1,12,5.553504467010498,14.303483963012695
+Explore.html#M013-y-endpoint,both_exact_fail,edd22c46a2,M013,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,15.685021072415601,1,1,12,5.553504467010498,14.303483963012695
+Explore.html#M014-x-direction,correct_sign_missed_endpoint,8175486e6a,M014,x,direction,0,1,1,1,0,0,1,1,1,0,1,-16.265758438660292,1,1,0,-10.297019958496094,-18.54559898376465
+Explore.html#M014-x-endpoint,both_exact_fail correct_sign_missed_endpoint,8175486e6a,M014,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-16.265758438660292,1,1,0,-10.297019958496094,-18.54559898376465
+Explore.html#M014-y-direction,guided_repair both_exact_fail,8175486e6a,M014,y,direction,0,0,0,0,0,0,0,0,0,0,0,-20.271597112792435,1,1,0,2.302738904953003,-19.686187744140625
+Explore.html#M014-y-endpoint,guided_repair both_exact_fail,8175486e6a,M014,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-20.271597112792435,1,1,0,2.302738904953003,-19.686187744140625
+Explore.html#M015-x-direction,correct_sign_missed_endpoint,16adde065e,M015,x,direction,0,1,1,1,0,1,1,1,1,0,1,17.28135957204421,1,1,9,13.739519119262695,17.728286743164062
+Explore.html#M015-x-endpoint,both_exact_fail correct_sign_missed_endpoint,16adde065e,M015,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,17.28135957204421,1,1,9,13.739519119262695,17.728286743164062
+Explore.html#M015-y-direction,both_exact_fail correct_sign_missed_endpoint,16adde065e,M015,y,direction,0,0,0,0,0,0,0,0,0,0,1,24.92422065567692,1,1,9,5.752324104309082,25.961956024169922
+Explore.html#M015-y-endpoint,both_exact_fail correct_sign_missed_endpoint,16adde065e,M015,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,24.92422065567692,1,1,9,5.752324104309082,25.961956024169922
+Explore.html#M016-x-endpoint,both_exact_fail,73f8441a88,M016,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,65.89883518078177,1,1,14,17.873641967773438,44.010196685791016
+Explore.html#M016-y-direction,both_exact_fail,73f8441a88,M016,y,direction,0,0,0,0,0,0,0,0,0,1,1,-19.301666518961028,1,1,14,-12.095133781433105,-15.820865631103516
+Explore.html#M016-y-endpoint,both_exact_fail,73f8441a88,M016,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-19.301666518961028,1,1,14,-12.095133781433105,-15.820865631103516
+Explore.html#M017-x-direction,correct_sign_missed_endpoint,551acbffd5,M017,x,direction,0,1,1,1,0,0,1,1,1,0,1,34.733670179800214,1,1,10,10.815936088562012,18.32461929321289
+Explore.html#M017-x-endpoint,both_exact_fail correct_sign_missed_endpoint,551acbffd5,M017,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,34.733670179800214,1,1,10,10.815936088562012,18.32461929321289
+Explore.html#M017-y-direction,guided_repair both_exact_fail,551acbffd5,M017,y,direction,0,0,0,0,0,0,0,0,0,0,0,11.03134507102991,1,1,10,-5.150425434112549,0.9772700071334839
+Explore.html#M017-y-endpoint,guided_repair both_exact_fail,551acbffd5,M017,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,11.03134507102991,1,1,10,-5.150425434112549,0.9772700071334839
+Explore.html#M018-x-direction,correct_sign_missed_endpoint,79e20fc008,M018,x,direction,0,1,1,1,0,1,1,1,1,0,1,-105.19199090137741,1,1,2,-21.70954132080078,-69.80372619628906
+Explore.html#M018-x-endpoint,both_exact_fail correct_sign_missed_endpoint,79e20fc008,M018,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-105.19199090137741,1,1,2,-21.70954132080078,-69.80372619628906
+Explore.html#M018-y-direction,both_exact_fail correct_sign_missed_endpoint,79e20fc008,M018,y,direction,0,0,0,0,0,0,0,0,0,0,1,-34.74694814907687,1,1,2,-22.155794143676758,-23.433252334594727
+Explore.html#M018-y-endpoint,both_exact_fail correct_sign_missed_endpoint,79e20fc008,M018,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-34.74694814907687,1,1,2,-22.155794143676758,-23.433252334594727
+Explore.html#M019-x-direction,guided_repair fixed,be116aab29,M019,x,direction,0,0,1,1,0,0,1,0,1,0,0,74.16356228340695,1,1,10,-8.138070106506348,44.169883728027344
+Explore.html#M019-x-endpoint,guided_repair both_exact_fail,be116aab29,M019,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,74.16356228340695,1,1,10,-8.138070106506348,44.169883728027344
+Explore.html#M019-y-direction,guided_repair both_exact_fail,be116aab29,M019,y,direction,0,0,0,0,0,0,0,0,0,0,0,24.14097308294174,1,1,10,-3.914790630340576,7.6056013107299805
+Explore.html#M019-y-endpoint,guided_repair both_exact_fail,be116aab29,M019,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,24.14097308294174,1,1,10,-3.914790630340576,7.6056013107299805
+Explore.html#M020-x-endpoint,both_exact_fail,84d95c4350,M020,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,19.94337225299455,1,1,14,8.743512153625488,11.974822044372559
+Explore.html#M020-y-direction,both_exact_fail,84d95c4350,M020,y,direction,0,0,0,0,0,0,0,0,0,1,1,13.93128727035105,1,1,14,10.548337936401367,13.323365211486816
+Explore.html#M020-y-endpoint,both_exact_fail,84d95c4350,M020,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,13.93128727035105,1,1,14,10.548337936401367,13.323365211486816
+Explore.html#M021-x-endpoint,both_exact_fail,6908ccf557,M021,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-9.658476506820534,1,1,14,-16.05075454711914,-12.158921241760254
+Explore.html#M021-y-direction,both_exact_fail,6908ccf557,M021,y,direction,0,0,0,0,0,0,0,0,0,1,1,-11.128439276329075,1,1,14,-10.612218856811523,-10.5240478515625
+Explore.html#M021-y-endpoint,both_exact_fail,6908ccf557,M021,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-11.128439276329075,1,1,14,-10.612218856811523,-10.5240478515625
+Explore.html#M022-x-direction,guided_repair fixed,777e58ff3d,M022,x,direction,0,0,1,1,0,0,1,0,1,0,0,-33.83560016314249,1,1,7,0.3183326721191406,-11.092693328857422
+Explore.html#M022-x-endpoint,guided_repair both_exact_fail,777e58ff3d,M022,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-33.83560016314249,1,1,7,0.3183326721191406,-11.092693328857422
+Explore.html#M022-y-direction,both_exact_fail correct_sign_missed_endpoint,777e58ff3d,M022,y,direction,0,0,0,0,0,0,0,0,0,0,1,35.02701311012099,1,1,7,17.849885940551758,30.047685623168945
+Explore.html#M022-y-endpoint,both_exact_fail correct_sign_missed_endpoint,777e58ff3d,M022,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,35.02701311012099,1,1,7,17.849885940551758,30.047685623168945
+Explore.html#M023-x-direction,correct_sign_missed_endpoint,1fc9538993,M023,x,direction,0,1,1,1,0,0,0,1,1,0,1,-19.07995098206527,1,1,11,-2.8735432624816895,-13.572394371032715
+Explore.html#M023-x-endpoint,both_exact_fail correct_sign_missed_endpoint,1fc9538993,M023,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-19.07995098206527,1,1,11,-2.8735432624816895,-13.572394371032715
+Explore.html#M023-y-direction,both_exact_fail correct_sign_missed_endpoint,1fc9538993,M023,y,direction,0,0,0,0,0,0,0,0,0,0,1,15.74744355182186,1,1,11,8.794564247131348,13.242959022521973
+Explore.html#M023-y-endpoint,both_exact_fail correct_sign_missed_endpoint,1fc9538993,M023,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,15.74744355182186,1,1,11,8.794564247131348,13.242959022521973
+Explore.html#M024-x-direction,correct_sign_missed_endpoint,dde8e67fb4,M024,x,direction,0,1,1,1,0,1,1,1,1,0,1,-132.70807461194795,1,1,0,-7.241849899291992,-77.84380340576172
+Explore.html#M024-x-endpoint,both_exact_fail correct_sign_missed_endpoint,dde8e67fb4,M024,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-132.70807461194795,1,1,0,-7.241849899291992,-77.84380340576172
+Explore.html#M024-y-direction,guided_miss both_exact_fail,dde8e67fb4,M024,y,direction,0,0,0,0,0,0,0,0,0,0,0,-13.5397072268417,0,1,0,0.566665768623352,1.8576627969741821
+Explore.html#M024-y-endpoint,guided_miss both_exact_fail,dde8e67fb4,M024,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-13.5397072268417,0,1,0,0.566665768623352,1.8576627969741821
+Explore.html#M025-x-direction,guided_repair fixed wrong_sign_hit_endpoints,621584cffe,M025,x,direction,0,0,1,1,0,0,1,0,1,1,0,-36.13520078591283,1,1,9,5.270087242126465,-15.724522590637207
+Explore.html#M025-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,621584cffe,M025,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,-36.13520078591283,1,1,9,5.270087242126465,-15.724522590637207
+Explore.html#M025-y-direction,guided_repair both_exact_fail clarification_helps wrong_sign_hit_endpoints,621584cffe,M025,y,direction,0,0,0,0,0,0,0,0,1,1,0,-14.45551849220925,1,1,9,4.544893264770508,-11.557504653930664
+Explore.html#M025-y-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,621584cffe,M025,y,endpoint,0,0,0,0,0,0,0,0,0,1,0,-14.45551849220925,1,1,9,4.544893264770508,-11.557504653930664
+Explore.html#M026-x-direction,correct_sign_missed_endpoint,da070ea4b7,M026,x,direction,0,1,1,1,0,0,1,1,1,0,1,61.46407957290006,1,1,13,14.915417671203613,32.299217224121094
+Explore.html#M026-x-endpoint,both_exact_fail correct_sign_missed_endpoint,da070ea4b7,M026,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,61.46407957290006,1,1,13,14.915417671203613,32.299217224121094
+Explore.html#M026-y-direction,both_exact_fail correct_sign_missed_endpoint,da070ea4b7,M026,y,direction,0,0,0,0,0,0,0,0,0,0,1,-20.657583484079428,1,1,13,-0.2650594711303711,-20.071666717529297
+Explore.html#M026-y-endpoint,both_exact_fail correct_sign_missed_endpoint,da070ea4b7,M026,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-20.657583484079428,1,1,13,-0.2650594711303711,-20.071666717529297
+Explore.html#M027-x-endpoint,both_exact_fail,1b73ea9fc2,M027,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-13.113510773559398,1,1,14,-14.745904922485352,-13.969151496887207
+Explore.html#M027-y-direction,both_exact_fail,1b73ea9fc2,M027,y,direction,0,0,0,0,0,0,0,0,0,1,1,-18.252941717338416,1,1,14,-6.252355098724365,-12.4932222366333
+Explore.html#M027-y-endpoint,both_exact_fail,1b73ea9fc2,M027,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-18.252941717338416,1,1,14,-6.252355098724365,-12.4932222366333
+Explore.html#M028-x-direction,guided_repair fixed,2c1a94ebfb,M028,x,direction,0,0,1,1,0,0,0,0,1,0,0,-13.058768352872079,1,0,0,1.0499212741851807,-3.0002098083496094
+Explore.html#M028-x-endpoint,guided_repair both_exact_fail,2c1a94ebfb,M028,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-13.058768352872079,1,0,0,1.0499212741851807,-3.0002098083496094
+Explore.html#M028-y-direction,both_exact_fail correct_sign_missed_endpoint,2c1a94ebfb,M028,y,direction,0,0,0,0,0,0,0,0,0,0,1,11.483559838641177,1,1,0,3.2128512859344482,25.15760040283203
+Explore.html#M028-y-endpoint,both_exact_fail correct_sign_missed_endpoint,2c1a94ebfb,M028,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,11.483559838641177,1,1,0,3.2128512859344482,25.15760040283203
+Explore.html#M029-x-direction,correct_sign_missed_endpoint,54657855cd,M029,x,direction,0,1,1,1,0,0,1,1,1,0,1,-66.28863859809076,1,1,10,-3.5817039012908936,-63.340171813964844
+Explore.html#M029-x-endpoint,both_exact_fail correct_sign_missed_endpoint,54657855cd,M029,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-66.28863859809076,1,1,10,-3.5817039012908936,-63.340171813964844
+Explore.html#M029-y-direction,both_exact_fail correct_sign_missed_endpoint,54657855cd,M029,y,direction,0,0,0,0,0,0,0,0,0,0,1,16.54441197183779,1,1,10,4.666748046875,11.736750602722168
+Explore.html#M029-y-endpoint,both_exact_fail correct_sign_missed_endpoint,54657855cd,M029,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,16.54441197183779,1,1,10,4.666748046875,11.736750602722168
+Explore.html#M030-x-direction,correct_sign_missed_endpoint,6a986084e2,M030,x,direction,0,1,1,1,0,0,1,1,1,0,1,30.18484129401062,1,1,10,2.391378402709961,23.598575592041016
+Explore.html#M030-x-endpoint,both_exact_fail correct_sign_missed_endpoint,6a986084e2,M030,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,30.18484129401062,1,1,10,2.391378402709961,23.598575592041016
+Explore.html#M030-y-direction,both_exact_fail correct_sign_missed_endpoint,6a986084e2,M030,y,direction,0,0,0,0,0,0,0,0,0,0,1,-28.960666775789278,1,1,10,-14.851350784301758,-26.36066246032715
+Explore.html#M030-y-endpoint,both_exact_fail correct_sign_missed_endpoint,6a986084e2,M030,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-28.960666775789278,1,1,10,-14.851350784301758,-26.36066246032715
+Explore.html#M031-x-direction,correct_sign_missed_endpoint,9893d9202d,M031,x,direction,0,1,1,1,0,1,1,1,1,0,1,46.13837727135238,1,1,11,14.394453048706055,33.53529739379883
+Explore.html#M031-x-endpoint,both_exact_fail correct_sign_missed_endpoint,9893d9202d,M031,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,46.13837727135238,1,1,11,14.394453048706055,33.53529739379883
+Explore.html#M031-y-direction,both_exact_fail correct_sign_missed_endpoint,9893d9202d,M031,y,direction,0,0,0,0,0,0,0,0,0,0,1,32.559498731118424,1,1,11,10.275250434875488,28.634521484375
+Explore.html#M031-y-endpoint,both_exact_fail correct_sign_missed_endpoint,9893d9202d,M031,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,32.559498731118424,1,1,11,10.275250434875488,28.634521484375
+Explore.html#M032-x-direction,correct_sign_missed_endpoint,927647fe08,M032,x,direction,0,1,1,1,0,1,0,1,1,0,1,47.11564561359845,1,1,13,2.0488786697387695,27.82344627380371
+Explore.html#M032-x-endpoint,both_exact_fail correct_sign_missed_endpoint,927647fe08,M032,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,47.11564561359845,1,1,13,2.0488786697387695,27.82344627380371
+Explore.html#M032-y-direction,guided_repair both_exact_fail,927647fe08,M032,y,direction,0,0,0,0,0,0,0,0,0,0,0,-31.83665396470535,1,1,13,4.573071479797363,-21.038393020629883
+Explore.html#M032-y-endpoint,guided_repair both_exact_fail,927647fe08,M032,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-31.83665396470535,1,1,13,4.573071479797363,-21.038393020629883
+Explore.html#M033-x-endpoint,both_exact_fail,b7a2c2c83c,M033,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-13.445856534263044,1,1,14,-7.081732749938965,-7.369050979614258
+Explore.html#M033-y-direction,both_exact_fail,b7a2c2c83c,M033,y,direction,0,0,0,0,0,0,0,0,0,1,1,19.719218170142597,1,1,14,4.427347183227539,13.584942817687988
+Explore.html#M033-y-endpoint,both_exact_fail,b7a2c2c83c,M033,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,19.719218170142597,1,1,14,4.427347183227539,13.584942817687988
+Explore.html#M034-x-direction,correct_sign_missed_endpoint,3c090704aa,M034,x,direction,0,1,1,1,0,0,0,1,1,0,1,-21.524126917441293,1,1,4,-16.194774627685547,-21.57149887084961
+Explore.html#M034-x-endpoint,both_exact_fail correct_sign_missed_endpoint,3c090704aa,M034,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-21.524126917441293,1,1,4,-16.194774627685547,-21.57149887084961
+Explore.html#M034-y-direction,both_exact_fail correct_sign_missed_endpoint,3c090704aa,M034,y,direction,0,0,0,0,0,0,0,0,0,0,1,34.812215648611875,1,1,4,17.66437339782715,39.40961456298828
+Explore.html#M034-y-endpoint,both_exact_fail correct_sign_missed_endpoint,3c090704aa,M034,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,34.812215648611875,1,1,4,17.66437339782715,39.40961456298828
+Explore.html#M035-x-direction,correct_sign_missed_endpoint,d79c834768,M035,x,direction,0,1,1,1,0,1,1,1,1,0,1,-47.62506764776431,1,1,1,-10.561994552612305,-24.595508575439453
+Explore.html#M035-x-endpoint,both_exact_fail correct_sign_missed_endpoint,d79c834768,M035,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-47.62506764776431,1,1,1,-10.561994552612305,-24.595508575439453
+Explore.html#M035-y-direction,both_exact_fail correct_sign_missed_endpoint,d79c834768,M035,y,direction,0,0,0,0,0,0,0,0,0,0,1,-18.912031075809224,1,1,1,-2.7732338905334473,-19.150678634643555
+Explore.html#M035-y-endpoint,both_exact_fail correct_sign_missed_endpoint,d79c834768,M035,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-18.912031075809224,1,1,1,-2.7732338905334473,-19.150678634643555
+Explore.html#M036-x-direction,correct_sign_missed_endpoint,3e3a819865,M036,x,direction,0,1,1,1,0,0,1,1,1,0,1,25.934760106728035,1,1,13,10.052563667297363,22.989593505859375
+Explore.html#M036-x-endpoint,both_exact_fail correct_sign_missed_endpoint,3e3a819865,M036,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,25.934760106728035,1,1,13,10.052563667297363,22.989593505859375
+Explore.html#M036-y-direction,both_exact_fail correct_sign_missed_endpoint,3e3a819865,M036,y,direction,0,0,0,0,0,0,0,0,0,0,1,-11.18049690617076,1,1,13,-3.089358329772949,-2.8011255264282227
+Explore.html#M036-y-endpoint,both_exact_fail correct_sign_missed_endpoint,3e3a819865,M036,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-11.18049690617076,1,1,13,-3.089358329772949,-2.8011255264282227
+Explore.html#M037-x-direction,correct_sign_missed_endpoint,ef5dde449d,M037,x,direction,0,1,1,1,0,0,1,1,1,0,1,-28.199877699217577,1,1,3,-1.9106806516647339,-14.962556838989258
+Explore.html#M037-x-endpoint,both_exact_fail correct_sign_missed_endpoint,ef5dde449d,M037,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-28.199877699217577,1,1,3,-1.9106806516647339,-14.962556838989258
+Explore.html#M037-y-direction,guided_repair both_exact_fail,ef5dde449d,M037,y,direction,0,0,0,0,0,0,0,0,0,0,0,-19.09602870449784,1,1,3,4.751954555511475,-14.29519271850586
+Explore.html#M037-y-endpoint,guided_repair both_exact_fail,ef5dde449d,M037,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-19.09602870449784,1,1,3,4.751954555511475,-14.29519271850586
+Explore.html#M038-x-direction,correct_sign_missed_endpoint,dc704dd647,M038,x,direction,0,1,1,1,0,1,0,1,1,0,1,19.383978849187997,1,1,6,9.078106880187988,14.449132919311523
+Explore.html#M038-x-endpoint,both_exact_fail correct_sign_missed_endpoint,dc704dd647,M038,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,19.383978849187997,1,1,6,9.078106880187988,14.449132919311523
+Explore.html#M038-y-direction,both_exact_fail correct_sign_missed_endpoint,dc704dd647,M038,y,direction,0,0,0,0,0,0,0,1,0,0,1,-12.074513090927795,1,1,6,-5.570425987243652,-9.66719913482666
+Explore.html#M038-y-endpoint,both_exact_fail correct_sign_missed_endpoint,dc704dd647,M038,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-12.074513090927795,1,1,6,-5.570425987243652,-9.66719913482666
+Explore.html#M039-x-direction,correct_sign_missed_endpoint,50f290b95d,M039,x,direction,0,1,1,1,0,0,1,1,1,0,1,-77.83328476440415,1,1,6,-1.455162763595581,-54.75672149658203
+Explore.html#M039-x-endpoint,both_exact_fail correct_sign_missed_endpoint,50f290b95d,M039,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-77.83328476440415,1,1,6,-1.455162763595581,-54.75672149658203
+Explore.html#M039-y-direction,both_exact_fail correct_sign_missed_endpoint,50f290b95d,M039,y,direction,0,0,0,0,0,0,0,0,0,0,1,21.804658947450385,1,1,6,14.373937606811523,23.568958282470703
+Explore.html#M039-y-endpoint,both_exact_fail correct_sign_missed_endpoint,50f290b95d,M039,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,21.804658947450385,1,1,6,14.373937606811523,23.568958282470703
+Explore.html#M040-x-endpoint,both_exact_fail,b2432ae86d,M040,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-23.844832463780563,1,1,14,-11.49512767791748,-22.935611724853516
+Explore.html#M040-y-direction,both_exact_fail,b2432ae86d,M040,y,direction,0,0,0,0,0,0,0,0,0,1,1,-29.55131348053569,1,1,14,-15.470794677734375,-22.091800689697266
+Explore.html#M040-y-endpoint,both_exact_fail,b2432ae86d,M040,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-29.55131348053569,1,1,14,-15.470794677734375,-22.091800689697266
+Explore.html#M041-x-direction,correct_sign_missed_endpoint,1b8680f8cd,M041,x,direction,0,1,1,1,0,0,1,1,1,0,1,68.11013618530748,1,1,2,14.483074188232422,31.316835403442383
+Explore.html#M041-x-endpoint,both_exact_fail correct_sign_missed_endpoint,1b8680f8cd,M041,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,68.11013618530748,1,1,2,14.483074188232422,31.316835403442383
+Explore.html#M041-y-direction,guided_miss both_exact_fail,1b8680f8cd,M041,y,direction,0,0,0,0,0,0,0,0,0,0,0,15.857452600626203,0,1,2,-11.129075050354004,-0.890343964099884
+Explore.html#M041-y-endpoint,guided_miss both_exact_fail,1b8680f8cd,M041,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,15.857452600626203,0,1,2,-11.129075050354004,-0.890343964099884
+Explore.html#M042-x-direction,guided_repair fixed,9f30bfe61e,M042,x,direction,0,0,1,1,0,0,1,0,1,0,0,21.96256987295058,1,1,6,-2.8731565475463867,9.130985260009766
+Explore.html#M042-x-endpoint,guided_repair both_exact_fail,9f30bfe61e,M042,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,21.96256987295058,1,1,6,-2.8731565475463867,9.130985260009766
+Explore.html#M042-y-direction,guided_repair both_exact_fail,9f30bfe61e,M042,y,direction,0,0,0,0,0,0,0,0,0,0,0,19.379364944760994,1,1,6,-3.1581146717071533,8.127302169799805
+Explore.html#M042-y-endpoint,guided_repair both_exact_fail,9f30bfe61e,M042,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,19.379364944760994,1,1,6,-3.1581146717071533,8.127302169799805
+Explore.html#M043-x-direction,guided_repair fixed wrong_sign_hit_endpoints,7e1922575c,M043,x,direction,0,0,1,1,0,0,1,0,1,1,0,25.759379043414654,1,1,14,-7.825146675109863,8.309613227844238
+Explore.html#M043-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,7e1922575c,M043,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,25.759379043414654,1,1,14,-7.825146675109863,8.309613227844238
+Explore.html#M043-y-direction,guided_repair both_exact_fail wrong_sign_hit_endpoints,7e1922575c,M043,y,direction,0,0,0,0,0,0,0,0,0,1,0,14.1194542635169,1,1,14,-1.8664517402648926,6.632163047790527
+Explore.html#M043-y-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,7e1922575c,M043,y,endpoint,0,0,0,0,0,0,0,0,0,1,0,14.1194542635169,1,1,14,-1.8664517402648926,6.632163047790527
+Explore.html#M044-x-direction,guided_repair fixed,f6f59d986f,M044,x,direction,0,0,1,1,0,0,1,0,1,0,0,-27.703270449982394,1,1,0,1.546424150466919,-25.194414138793945
+Explore.html#M044-x-endpoint,guided_repair both_exact_fail,f6f59d986f,M044,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-27.703270449982394,1,1,0,1.546424150466919,-25.194414138793945
+Explore.html#M044-y-direction,guided_repair both_exact_fail,f6f59d986f,M044,y,direction,0,0,0,0,0,0,0,0,0,0,0,10.02334256912534,1,1,0,-2.193692207336426,3.1924991607666016
+Explore.html#M044-y-endpoint,guided_repair both_exact_fail,f6f59d986f,M044,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,10.02334256912534,1,1,0,-2.193692207336426,3.1924991607666016
+Explore.html#M045-x-direction,correct_sign_missed_endpoint,c96379c03c,M045,x,direction,0,1,1,1,0,1,1,1,1,0,1,49.22437283659536,1,1,8,6.072202682495117,44.07829284667969
+Explore.html#M045-x-endpoint,both_exact_fail correct_sign_missed_endpoint,c96379c03c,M045,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,49.22437283659536,1,1,8,6.072202682495117,44.07829284667969
+Explore.html#M045-y-direction,both_exact_fail correct_sign_missed_endpoint,c96379c03c,M045,y,direction,0,0,0,0,0,0,0,0,0,0,1,37.75638570960236,1,1,8,17.793813705444336,26.853801727294922
+Explore.html#M045-y-endpoint,both_exact_fail correct_sign_missed_endpoint,c96379c03c,M045,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,37.75638570960236,1,1,8,17.793813705444336,26.853801727294922
+Explore.html#M046-x-direction,correct_sign_missed_endpoint wrong_input_loss,a3c502bec3,M046,x,direction,1,1,1,1,0,1,1,1,1,0,1,-18.395158727899215,1,1,0,-14.788516998291016,-10.29248332977295
+Explore.html#M046-x-endpoint,both_exact_fail correct_sign_missed_endpoint,a3c502bec3,M046,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-18.395158727899215,1,1,0,-14.788516998291016,-10.29248332977295
+Explore.html#M046-y-direction,guided_repair both_exact_fail,a3c502bec3,M046,y,direction,0,0,0,0,0,0,0,0,0,0,0,58.66502666538272,1,1,0,-1.4814279079437256,37.503143310546875
+Explore.html#M046-y-endpoint,guided_repair both_exact_fail,a3c502bec3,M046,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,58.66502666538272,1,1,0,-1.4814279079437256,37.503143310546875
+Explore.html#M047-x-direction,correct_sign_missed_endpoint,9c166c86ff,M047,x,direction,0,1,1,1,0,0,1,1,1,0,1,14.274183727009245,1,1,1,1.5746312141418457,12.700338363647461
+Explore.html#M047-x-endpoint,both_exact_fail correct_sign_missed_endpoint,9c166c86ff,M047,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,14.274183727009245,1,1,1,1.5746312141418457,12.700338363647461
+Explore.html#M047-y-direction,both_exact_fail correct_sign_missed_endpoint,9c166c86ff,M047,y,direction,0,0,0,0,0,0,0,0,0,0,1,-20.3128167744594,1,1,1,-6.5777997970581055,-9.790639877319336
+Explore.html#M047-y-endpoint,both_exact_fail correct_sign_missed_endpoint,9c166c86ff,M047,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-20.3128167744594,1,1,1,-6.5777997970581055,-9.790639877319336
+Explore.html#M048-x-direction,correct_sign_missed_endpoint,d88a403092,M048,x,direction,0,1,1,1,0,1,1,1,1,0,1,-33.842599657702905,1,1,9,-0.47718581557273865,-23.538549423217773
+Explore.html#M048-x-endpoint,both_exact_fail correct_sign_missed_endpoint,d88a403092,M048,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-33.842599657702905,1,1,9,-0.47718581557273865,-23.538549423217773
+Explore.html#M048-y-direction,guided_repair both_exact_fail,d88a403092,M048,y,direction,0,0,0,0,0,0,0,0,0,0,0,16.85024961596607,1,1,9,-4.995926380157471,9.010863304138184
+Explore.html#M048-y-endpoint,guided_repair both_exact_fail,d88a403092,M048,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,16.85024961596607,1,1,9,-4.995926380157471,9.010863304138184
+Explore.html#M049-x-direction,correct_sign_missed_endpoint,c20a5ccc99,M049,x,direction,0,1,1,1,0,1,1,1,1,0,1,-90.01144255896374,1,1,7,-5.88878059387207,-52.29139709472656
+Explore.html#M049-x-endpoint,both_exact_fail correct_sign_missed_endpoint,c20a5ccc99,M049,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-90.01144255896374,1,1,7,-5.88878059387207,-52.29139709472656
+Explore.html#M049-y-direction,guided_repair both_exact_fail,c20a5ccc99,M049,y,direction,0,0,0,0,0,0,0,0,0,0,0,23.48261040545252,1,1,7,-4.883981704711914,13.63679027557373
+Explore.html#M049-y-endpoint,guided_repair both_exact_fail,c20a5ccc99,M049,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,23.48261040545252,1,1,7,-4.883981704711914,13.63679027557373
+Explore.html#M050-x-direction,correct_sign_missed_endpoint,9b22b54ee4,M050,x,direction,0,1,1,1,0,1,1,1,1,0,1,24.738649941430495,1,1,5,20.80797576904297,28.865676879882812
+Explore.html#M050-x-endpoint,both_exact_fail correct_sign_missed_endpoint,9b22b54ee4,M050,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,24.738649941430495,1,1,5,20.80797576904297,28.865676879882812
+Explore.html#M050-y-direction,both_exact_fail correct_sign_missed_endpoint,9b22b54ee4,M050,y,direction,0,0,0,0,0,0,0,0,0,0,1,11.857453993013209,1,1,5,9.954349517822266,12.653960227966309
+Explore.html#M050-y-endpoint,both_exact_fail correct_sign_missed_endpoint,9b22b54ee4,M050,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,11.857453993013209,1,1,5,9.954349517822266,12.653960227966309
+Explore.html#M051-x-direction,correct_sign_missed_endpoint,88ede83da2,M051,x,direction,0,1,1,1,0,1,1,1,1,0,1,18.39410994228814,1,1,9,3.4132158756256104,14.336910247802734
+Explore.html#M051-x-endpoint,both_exact_fail correct_sign_missed_endpoint,88ede83da2,M051,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,18.39410994228814,1,1,9,3.4132158756256104,14.336910247802734
+Explore.html#M051-y-direction,guided_miss both_exact_fail correct_sign_missed_endpoint,88ede83da2,M051,y,direction,0,0,0,0,0,0,0,1,0,0,1,10.415858229290201,0,1,9,0.8255000710487366,-2.7366299629211426
+Explore.html#M051-y-endpoint,guided_miss both_exact_fail correct_sign_missed_endpoint,88ede83da2,M051,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,10.415858229290201,0,1,9,0.8255000710487366,-2.7366299629211426
+Explore.html#M052-x-direction,correct_sign_missed_endpoint,683de643d9,M052,x,direction,0,1,1,1,0,0,0,1,1,0,1,-55.925245396751635,1,1,12,-10.598532676696777,-44.17497634887695
+Explore.html#M052-x-endpoint,both_exact_fail correct_sign_missed_endpoint,683de643d9,M052,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-55.925245396751635,1,1,12,-10.598532676696777,-44.17497634887695
+Explore.html#M052-y-direction,both_exact_fail correct_sign_missed_endpoint,683de643d9,M052,y,direction,0,0,0,0,0,0,0,0,0,0,1,12.351083187894162,1,1,12,1.7071306705474854,5.3744988441467285
+Explore.html#M052-y-endpoint,both_exact_fail correct_sign_missed_endpoint,683de643d9,M052,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,12.351083187894162,1,1,12,1.7071306705474854,5.3744988441467285
+Explore.html#M053-x-endpoint,both_exact_fail,c1268d998c,M053,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-21.115062394277857,1,1,13,-20.371646881103516,-22.2779598236084
+Explore.html#M053-y-direction,both_exact_fail,c1268d998c,M053,y,direction,0,0,0,0,0,0,0,0,0,1,1,-28.9229273833041,1,1,13,-18.884267807006836,-24.481040954589844
+Explore.html#M053-y-endpoint,both_exact_fail,c1268d998c,M053,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-28.9229273833041,1,1,13,-18.884267807006836,-24.481040954589844
+Explore.html#M054-x-direction,correct_sign_missed_endpoint,8f16366707,M054,x,direction,0,1,1,1,0,1,1,1,1,0,1,34.898685679859256,1,1,7,13.074237823486328,25.55195426940918
+Explore.html#M054-x-endpoint,both_exact_fail correct_sign_missed_endpoint,8f16366707,M054,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,34.898685679859256,1,1,7,13.074237823486328,25.55195426940918
+Explore.html#M054-y-direction,guided_repair both_exact_fail,8f16366707,M054,y,direction,0,0,0,0,0,0,0,0,0,0,0,11.751441968648543,1,1,7,-1.016169548034668,9.762916564941406
+Explore.html#M054-y-endpoint,guided_repair both_exact_fail,8f16366707,M054,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,11.751441968648543,1,1,7,-1.016169548034668,9.762916564941406
+Explore.html#M055-x-direction,correct_sign_missed_endpoint,57427393e9,M055,x,direction,0,1,1,1,0,0,1,1,1,0,1,62.592541664615766,1,1,9,17.44939422607422,48.364990234375
+Explore.html#M055-x-endpoint,both_exact_fail correct_sign_missed_endpoint,57427393e9,M055,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,62.592541664615766,1,1,9,17.44939422607422,48.364990234375
+Explore.html#M055-y-direction,guided_repair both_exact_fail,57427393e9,M055,y,direction,0,0,0,0,0,0,0,0,0,0,0,15.355381615717143,1,1,9,-13.764379501342773,10.46143627166748
+Explore.html#M055-y-endpoint,guided_repair both_exact_fail,57427393e9,M055,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,15.355381615717143,1,1,9,-13.764379501342773,10.46143627166748
+Explore.html#M056-x-direction,correct_sign_missed_endpoint,69c67f109f,M056,x,direction,0,1,1,1,0,1,1,1,1,0,1,-25.701583164389007,1,1,3,-9.995984077453613,-22.69362449645996
+Explore.html#M056-x-endpoint,both_exact_fail correct_sign_missed_endpoint,69c67f109f,M056,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-25.701583164389007,1,1,3,-9.995984077453613,-22.69362449645996
+Explore.html#M056-y-direction,both_exact_fail correct_sign_missed_endpoint,69c67f109f,M056,y,direction,0,0,0,0,0,0,0,0,0,0,1,-14.31214455340087,1,1,3,-3.0605990886688232,-23.663799285888672
+Explore.html#M056-y-endpoint,both_exact_fail correct_sign_missed_endpoint,69c67f109f,M056,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-14.31214455340087,1,1,3,-3.0605990886688232,-23.663799285888672
+Explore.html#M057-x-endpoint,both_exact_fail,b0df7c5c5c,M057,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-45.04522841824222,1,1,13,-18.7562198638916,-34.78278350830078
+Explore.html#M057-y-direction,both_exact_fail,b0df7c5c5c,M057,y,direction,0,0,0,0,0,0,0,0,0,1,1,-18.242676304187825,1,1,13,-11.779561996459961,-19.3331298828125
+Explore.html#M057-y-endpoint,both_exact_fail,b0df7c5c5c,M057,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-18.242676304187825,1,1,13,-11.779561996459961,-19.3331298828125
+Explore.html#M058-x-direction,correct_sign_missed_endpoint,4083cfbe15,M058,x,direction,0,1,1,1,0,0,1,1,1,0,1,31.811287927245758,1,1,12,1.155997395515442,8.149706840515137
+Explore.html#M058-x-endpoint,both_exact_fail correct_sign_missed_endpoint,4083cfbe15,M058,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,31.811287927245758,1,1,12,1.155997395515442,8.149706840515137
+Explore.html#M058-y-direction,guided_repair both_exact_fail,4083cfbe15,M058,y,direction,0,0,0,0,0,0,0,0,0,0,0,44.82689013192159,1,1,12,-6.792489051818848,24.51057243347168
+Explore.html#M058-y-endpoint,guided_repair both_exact_fail,4083cfbe15,M058,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,44.82689013192159,1,1,12,-6.792489051818848,24.51057243347168
+Explore.html#M059-x-direction,correct_sign_missed_endpoint,17d18604c3,M059,x,direction,0,1,1,1,0,1,1,1,1,0,1,-87.93584891530743,1,1,1,-25.731380462646484,-65.72347259521484
+Explore.html#M059-x-endpoint,both_exact_fail correct_sign_missed_endpoint,17d18604c3,M059,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-87.93584891530743,1,1,1,-25.731380462646484,-65.72347259521484
+Explore.html#M059-y-direction,both_exact_fail correct_sign_missed_endpoint,17d18604c3,M059,y,direction,0,0,0,0,0,0,0,0,0,0,1,23.933816733503186,1,1,1,3.0779058933258057,23.301109313964844
+Explore.html#M059-y-endpoint,both_exact_fail correct_sign_missed_endpoint,17d18604c3,M059,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,23.933816733503186,1,1,1,3.0779058933258057,23.301109313964844
+Explore.html#M060-x-direction,guided_repair fixed,d3e6e05e16,M060,x,direction,0,0,1,1,0,0,0,0,1,0,0,-13.208137962611147,1,1,13,0.6805216670036316,-9.853363037109375
+Explore.html#M060-x-endpoint,guided_repair both_exact_fail,d3e6e05e16,M060,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-13.208137962611147,1,1,13,0.6805216670036316,-9.853363037109375
+Explore.html#M060-y-direction,guided_repair both_exact_fail,d3e6e05e16,M060,y,direction,0,0,0,0,0,0,0,0,0,0,0,14.816091244429579,1,1,13,-5.436891555786133,10.222213745117188
+Explore.html#M060-y-endpoint,guided_repair both_exact_fail,d3e6e05e16,M060,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,14.816091244429579,1,1,13,-5.436891555786133,10.222213745117188
+Explore.html#M061-x-direction,correct_sign_missed_endpoint,e2bef4da9a,M061,x,direction,0,1,1,1,0,0,1,1,1,0,1,31.692512118241595,1,1,2,16.133037567138672,32.55693817138672
+Explore.html#M061-x-endpoint,both_exact_fail correct_sign_missed_endpoint,e2bef4da9a,M061,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,31.692512118241595,1,1,2,16.133037567138672,32.55693817138672
+Explore.html#M061-y-direction,both_exact_fail correct_sign_missed_endpoint,e2bef4da9a,M061,y,direction,0,0,0,0,0,0,0,0,0,0,1,-12.569599367124376,1,0,2,-0.24895885586738586,-0.866963803768158
+Explore.html#M061-y-endpoint,both_exact_fail correct_sign_missed_endpoint,e2bef4da9a,M061,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-12.569599367124376,1,0,2,-0.24895885586738586,-0.866963803768158
+Explore.html#M062-x-direction,correct_sign_missed_endpoint,79a5778027,M062,x,direction,0,1,1,1,0,0,1,1,1,0,1,-11.888355450166266,1,1,8,-1.7587575912475586,-8.600400924682617
+Explore.html#M062-x-endpoint,both_exact_fail correct_sign_missed_endpoint,79a5778027,M062,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-11.888355450166266,1,1,8,-1.7587575912475586,-8.600400924682617
+Explore.html#M062-y-direction,guided_repair both_exact_fail,79a5778027,M062,y,direction,0,0,0,0,0,0,0,0,0,0,0,-24.24318815564648,1,1,8,0.4732624292373657,-22.645748138427734
+Explore.html#M062-y-endpoint,guided_repair both_exact_fail,79a5778027,M062,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-24.24318815564648,1,1,8,0.4732624292373657,-22.645748138427734
+Explore.html#M063-x-endpoint,both_exact_fail,a14ef483ff,M063,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,12.316831049923067,1,1,14,7.856698036193848,13.008611679077148
+Explore.html#M063-y-direction,both_exact_fail,a14ef483ff,M063,y,direction,0,0,0,0,0,0,0,0,0,1,1,-9.799812080609755,1,1,14,-11.566838264465332,-12.964834213256836
+Explore.html#M063-y-endpoint,both_exact_fail,a14ef483ff,M063,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-9.799812080609755,1,1,14,-11.566838264465332,-12.964834213256836
+Explore.html#M064-x-direction,correct_sign_missed_endpoint,2dcc417f82,M064,x,direction,0,1,1,1,0,1,1,1,1,0,1,12.821523704397109,1,1,1,11.527551651000977,5.276956081390381
+Explore.html#M064-x-endpoint,both_exact_fail correct_sign_missed_endpoint,2dcc417f82,M064,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,12.821523704397109,1,1,1,11.527551651000977,5.276956081390381
+Explore.html#M064-y-direction,both_exact_fail correct_sign_missed_endpoint,2dcc417f82,M064,y,direction,0,0,0,0,0,0,0,0,0,0,1,15.20818852208523,1,1,1,11.362893104553223,4.210097789764404
+Explore.html#M064-y-endpoint,both_exact_fail correct_sign_missed_endpoint,2dcc417f82,M064,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,15.20818852208523,1,1,1,11.362893104553223,4.210097789764404
+Explore.html#M065-x-direction,correct_sign_missed_endpoint,d87160957b,M065,x,direction,0,1,1,1,0,0,1,1,1,0,1,37.26525786596616,1,1,11,3.83915376663208,17.138832092285156
+Explore.html#M065-x-endpoint,both_exact_fail correct_sign_missed_endpoint,d87160957b,M065,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,37.26525786596616,1,1,11,3.83915376663208,17.138832092285156
+Explore.html#M065-y-direction,guided_repair both_exact_fail,d87160957b,M065,y,direction,0,0,0,0,0,0,0,0,0,0,0,20.711618206794213,1,1,11,-3.2389962673187256,20.98694610595703
+Explore.html#M065-y-endpoint,guided_repair both_exact_fail,d87160957b,M065,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,20.711618206794213,1,1,11,-3.2389962673187256,20.98694610595703
+Explore.html#M066-x-direction,correct_sign_missed_endpoint,ea3b94a591,M066,x,direction,0,1,0,1,0,1,0,1,1,0,1,-10.758917042145654,0,0,7,-6.290186405181885,0.2601689100265503
+Explore.html#M066-x-endpoint,both_exact_fail correct_sign_missed_endpoint,ea3b94a591,M066,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-10.758917042145654,0,0,7,-6.290186405181885,0.2601689100265503
+Explore.html#M066-y-direction,both_exact_fail correct_sign_missed_endpoint,ea3b94a591,M066,y,direction,0,0,0,0,0,0,0,0,0,0,1,13.21926372576452,1,1,7,5.752377510070801,11.315007209777832
+Explore.html#M066-y-endpoint,both_exact_fail correct_sign_missed_endpoint,ea3b94a591,M066,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,13.21926372576452,1,1,7,5.752377510070801,11.315007209777832
+Explore.html#M067-x-endpoint,both_exact_fail,94cf3a8025,M067,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-76.13550875779443,1,1,12,-36.968421936035156,-62.48796844482422
+Explore.html#M067-y-direction,both_exact_fail,94cf3a8025,M067,y,direction,0,0,0,0,0,0,0,0,0,1,1,-31.336003010667653,1,1,12,-24.13507843017578,-24.923370361328125
+Explore.html#M067-y-endpoint,both_exact_fail,94cf3a8025,M067,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-31.336003010667653,1,1,12,-24.13507843017578,-24.923370361328125
+Explore.html#M068-x-direction,correct_sign_missed_endpoint,6afd692f1a,M068,x,direction,0,1,1,1,0,1,1,1,1,0,1,84.54916245200855,1,1,0,6.334477424621582,66.91321563720703
+Explore.html#M068-x-endpoint,both_exact_fail correct_sign_missed_endpoint,6afd692f1a,M068,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,84.54916245200855,1,1,0,6.334477424621582,66.91321563720703
+Explore.html#M068-y-direction,both_exact_fail correct_sign_missed_endpoint,6afd692f1a,M068,y,direction,0,0,0,0,0,0,0,0,0,0,1,33.90945268890112,1,1,0,10.468830108642578,34.500755310058594
+Explore.html#M068-y-endpoint,both_exact_fail correct_sign_missed_endpoint,6afd692f1a,M068,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,33.90945268890112,1,1,0,10.468830108642578,34.500755310058594
+Explore.html#M069-x-direction,correct_sign_missed_endpoint,0b6f9105fc,M069,x,direction,0,1,1,1,0,1,1,1,1,0,1,9.973433408500625,1,1,12,1.4569233655929565,6.300581932067871
+Explore.html#M069-x-endpoint,both_exact_fail correct_sign_missed_endpoint,0b6f9105fc,M069,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,9.973433408500625,1,1,12,1.4569233655929565,6.300581932067871
+Explore.html#M069-y-direction,guided_repair both_exact_fail,0b6f9105fc,M069,y,direction,0,0,0,0,0,0,0,0,0,0,0,-13.900103830607165,1,1,12,4.043191432952881,-6.570835590362549
+Explore.html#M069-y-endpoint,guided_repair both_exact_fail,0b6f9105fc,M069,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-13.900103830607165,1,1,12,4.043191432952881,-6.570835590362549
+Explore.html#M070-x-direction,correct_sign_missed_endpoint,7c4ec17eff,M070,x,direction,0,1,1,1,0,1,1,1,1,0,1,-51.98852317762234,1,1,4,-25.07903289794922,-39.17448043823242
+Explore.html#M070-x-endpoint,both_exact_fail correct_sign_missed_endpoint,7c4ec17eff,M070,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-51.98852317762234,1,1,4,-25.07903289794922,-39.17448043823242
+Explore.html#M070-y-direction,both_exact_fail correct_sign_missed_endpoint,7c4ec17eff,M070,y,direction,0,0,0,0,0,0,0,0,0,0,1,-23.669514940103056,1,1,4,-9.800289154052734,-17.590063095092773
+Explore.html#M070-y-endpoint,both_exact_fail correct_sign_missed_endpoint,7c4ec17eff,M070,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-23.669514940103056,1,1,4,-9.800289154052734,-17.590063095092773
+Explore.html#M071-x-endpoint,both_exact_fail,402680df52,M071,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-30.75708829817642,1,1,14,-16.783090591430664,-26.231380462646484
+Explore.html#M071-y-direction,both_exact_fail,402680df52,M071,y,direction,0,0,0,0,0,0,0,0,0,1,1,-24.506227498820955,1,1,14,-4.507262229919434,-13.788106918334961
+Explore.html#M071-y-endpoint,both_exact_fail,402680df52,M071,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-24.506227498820955,1,1,14,-4.507262229919434,-13.788106918334961
+Explore.html#M072-x-direction,correct_sign_missed_endpoint,07353b2a89,M072,x,direction,0,1,1,1,0,0,1,1,1,0,1,61.33979381655502,1,1,1,17.131568908691406,33.43062973022461
+Explore.html#M072-x-endpoint,both_exact_fail correct_sign_missed_endpoint,07353b2a89,M072,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,61.33979381655502,1,1,1,17.131568908691406,33.43062973022461
+Explore.html#M072-y-direction,both_exact_fail correct_sign_missed_endpoint,07353b2a89,M072,y,direction,0,0,0,0,0,0,0,0,0,0,1,-20.589153201384462,1,1,1,-6.28756046295166,-17.558094024658203
+Explore.html#M072-y-endpoint,both_exact_fail correct_sign_missed_endpoint,07353b2a89,M072,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-20.589153201384462,1,1,1,-6.28756046295166,-17.558094024658203
+Explore.html#M073-x-direction,correct_sign_missed_endpoint,c70682c7cc,M073,x,direction,0,1,1,1,0,1,1,1,1,0,1,30.982654450999092,1,1,10,26.921451568603516,41.22464370727539
+Explore.html#M073-x-endpoint,both_exact_fail correct_sign_missed_endpoint,c70682c7cc,M073,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,30.982654450999092,1,1,10,26.921451568603516,41.22464370727539
+Explore.html#M073-y-direction,both_exact_fail correct_sign_missed_endpoint,c70682c7cc,M073,y,direction,0,0,0,0,0,0,0,0,0,0,1,-23.793558623014455,1,1,10,-6.207489967346191,-13.263653755187988
+Explore.html#M073-y-endpoint,both_exact_fail correct_sign_missed_endpoint,c70682c7cc,M073,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-23.793558623014455,1,1,10,-6.207489967346191,-13.263653755187988
+Explore.html#M074-x-endpoint,both_exact_fail,5aeb95cc7d,M074,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,10.349418100977061,1,1,14,16.005626678466797,9.033851623535156
+Explore.html#M074-y-direction,both_exact_fail,5aeb95cc7d,M074,y,direction,0,0,0,0,0,0,0,0,0,1,1,10.24248108903097,1,1,14,9.737072944641113,11.255571365356445
+Explore.html#M074-y-endpoint,both_exact_fail,5aeb95cc7d,M074,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,10.24248108903097,1,1,14,9.737072944641113,11.255571365356445
+Explore.html#M075-x-endpoint,both_exact_fail,5d663000ff,M075,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,9.898663041951679,1,1,14,6.091494560241699,5.615532875061035
+Explore.html#M075-y-direction,both_exact_fail,5d663000ff,M075,y,direction,0,0,0,0,0,0,0,0,0,1,1,16.27467720626612,1,1,14,10.87083911895752,15.331876754760742
+Explore.html#M075-y-endpoint,both_exact_fail,5d663000ff,M075,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,16.27467720626612,1,1,14,10.87083911895752,15.331876754760742
+Explore.html#M076-x-direction,correct_sign_missed_endpoint,37e45c6247,M076,x,direction,0,1,1,1,0,0,1,1,1,0,1,-38.45124226099348,1,1,9,-4.479710102081299,-27.412918090820312
+Explore.html#M076-x-endpoint,both_exact_fail correct_sign_missed_endpoint,37e45c6247,M076,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-38.45124226099348,1,1,9,-4.479710102081299,-27.412918090820312
+Explore.html#M076-y-direction,guided_repair both_exact_fail,37e45c6247,M076,y,direction,0,0,0,0,0,0,0,0,0,0,0,-33.725821200225674,1,1,9,9.34643840789795,-23.324195861816406
+Explore.html#M076-y-endpoint,guided_repair both_exact_fail,37e45c6247,M076,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-33.725821200225674,1,1,9,9.34643840789795,-23.324195861816406
+Explore.html#M077-x-direction,guided_repair fixed,97e59f09fa,M077,x,direction,0,0,1,1,0,0,1,0,1,0,0,-20.541623988796914,1,1,13,7.100722312927246,-3.1330628395080566
+Explore.html#M077-x-endpoint,guided_repair both_exact_fail,97e59f09fa,M077,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-20.541623988796914,1,1,13,7.100722312927246,-3.1330628395080566
+Explore.html#M077-y-direction,both_exact_fail correct_sign_missed_endpoint,97e59f09fa,M077,y,direction,0,0,0,0,0,0,0,0,0,0,1,27.330003156627605,1,1,13,15.320963859558105,22.093629837036133
+Explore.html#M077-y-endpoint,both_exact_fail correct_sign_missed_endpoint,97e59f09fa,M077,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,27.330003156627605,1,1,13,15.320963859558105,22.093629837036133
+Explore.html#M078-x-endpoint,both_exact_fail,2293c99f3f,M078,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-21.544165088411503,1,1,14,-12.220943450927734,-9.180281639099121
+Explore.html#M078-y-direction,both_exact_fail,2293c99f3f,M078,y,direction,0,0,0,0,0,0,0,0,0,1,1,9.61937219103082,1,1,14,20.15872573852539,4.80724573135376
+Explore.html#M078-y-endpoint,both_exact_fail,2293c99f3f,M078,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,9.61937219103082,1,1,14,20.15872573852539,4.80724573135376
+Explore.html#M079-x-endpoint,both_exact_fail,a36bdc4cab,M079,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,20.423064021004336,1,1,14,0.8191826343536377,5.487097263336182
+Explore.html#M079-y-direction,both_exact_fail,a36bdc4cab,M079,y,direction,0,0,0,0,0,0,0,0,0,1,1,-20.744401500239874,1,1,14,-5.954341888427734,-14.327957153320312
+Explore.html#M079-y-endpoint,both_exact_fail,a36bdc4cab,M079,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-20.744401500239874,1,1,14,-5.954341888427734,-14.327957153320312
+Explore.html#M080-x-direction,guided_repair fixed,b5ebb1d000,M080,x,direction,0,0,1,1,0,0,1,0,1,0,0,22.743610087267143,1,1,11,-1.9145888090133667,9.26797866821289
+Explore.html#M080-x-endpoint,guided_repair both_exact_fail,b5ebb1d000,M080,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,22.743610087267143,1,1,11,-1.9145888090133667,9.26797866821289
+Explore.html#M080-y-direction,both_exact_fail correct_sign_missed_endpoint,b5ebb1d000,M080,y,direction,0,0,0,0,0,0,0,0,0,0,1,16.097633377969224,1,1,11,3.1535093784332275,11.658919334411621
+Explore.html#M080-y-endpoint,both_exact_fail correct_sign_missed_endpoint,b5ebb1d000,M080,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,16.097633377969224,1,1,11,3.1535093784332275,11.658919334411621
+Explore.html#M081-x-direction,correct_sign_missed_endpoint,9893a3cf77,M081,x,direction,0,1,1,1,0,1,1,1,1,0,1,49.651777122127854,1,1,12,10.313616752624512,31.970008850097656
+Explore.html#M081-x-endpoint,both_exact_fail correct_sign_missed_endpoint,9893a3cf77,M081,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,49.651777122127854,1,1,12,10.313616752624512,31.970008850097656
+Explore.html#M081-y-direction,both_exact_fail correct_sign_missed_endpoint,9893a3cf77,M081,y,direction,0,0,0,0,0,0,0,0,0,0,1,12.159657372192378,1,1,12,6.864690780639648,13.357319831848145
+Explore.html#M081-y-endpoint,both_exact_fail correct_sign_missed_endpoint,9893a3cf77,M081,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,12.159657372192378,1,1,12,6.864690780639648,13.357319831848145
+Explore.html#M082-x-direction,correct_sign_missed_endpoint,4fded94004,M082,x,direction,0,1,1,1,0,1,1,1,1,0,1,105.30809571329219,1,1,5,26.521358489990234,82.83322143554688
+Explore.html#M082-x-endpoint,both_exact_fail correct_sign_missed_endpoint,4fded94004,M082,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,105.30809571329219,1,1,5,26.521358489990234,82.83322143554688
+Explore.html#M082-y-direction,both_exact_fail correct_sign_missed_endpoint,4fded94004,M082,y,direction,0,0,0,0,0,0,0,0,0,0,1,-21.357283640091964,1,1,5,-4.881198406219482,-15.400821685791016
+Explore.html#M082-y-endpoint,both_exact_fail correct_sign_missed_endpoint,4fded94004,M082,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-21.357283640091964,1,1,5,-4.881198406219482,-15.400821685791016
+Explore.html#M083-x-direction,correct_sign_missed_endpoint,5f808d0d2d,M083,x,direction,0,1,1,1,0,0,1,1,1,0,1,22.62595902489676,1,1,2,15.477704048156738,19.999134063720703
+Explore.html#M083-x-endpoint,both_exact_fail correct_sign_missed_endpoint,5f808d0d2d,M083,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,22.62595902489676,1,1,2,15.477704048156738,19.999134063720703
+Explore.html#M083-y-direction,both_exact_fail correct_sign_missed_endpoint,5f808d0d2d,M083,y,direction,0,0,0,0,0,0,0,0,0,0,1,-19.195501953949822,1,1,2,-6.301765441894531,-13.584872245788574
+Explore.html#M083-y-endpoint,both_exact_fail correct_sign_missed_endpoint,5f808d0d2d,M083,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-19.195501953949822,1,1,2,-6.301765441894531,-13.584872245788574
+Explore.html#M084-x-direction,correct_sign_missed_endpoint,c3e4274614,M084,x,direction,0,1,1,1,0,0,1,1,1,0,1,-147.358514248962,1,1,3,-16.4095516204834,-103.5524673461914
+Explore.html#M084-x-endpoint,both_exact_fail correct_sign_missed_endpoint,c3e4274614,M084,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-147.358514248962,1,1,3,-16.4095516204834,-103.5524673461914
+Explore.html#M084-y-direction,both_exact_fail correct_sign_missed_endpoint,c3e4274614,M084,y,direction,0,0,0,0,0,0,0,0,0,0,1,48.695272507847136,1,1,3,5.674446105957031,50.14381790161133
+Explore.html#M084-y-endpoint,both_exact_fail correct_sign_missed_endpoint,c3e4274614,M084,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,48.695272507847136,1,1,3,5.674446105957031,50.14381790161133
+Explore.html#M085-x-direction,correct_sign_missed_endpoint,c8f6cba9fd,M085,x,direction,0,1,1,1,0,1,1,1,1,0,1,-40.1076182066671,1,1,1,-4.951134204864502,-21.41978645324707
+Explore.html#M085-x-endpoint,both_exact_fail correct_sign_missed_endpoint,c8f6cba9fd,M085,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-40.1076182066671,1,1,1,-4.951134204864502,-21.41978645324707
+Explore.html#M085-y-direction,both_exact_fail correct_sign_missed_endpoint,c8f6cba9fd,M085,y,direction,0,0,0,0,0,0,0,0,0,0,1,-41.80140210081565,1,1,1,-1.4672085046768188,-44.73184585571289
+Explore.html#M085-y-endpoint,both_exact_fail correct_sign_missed_endpoint,c8f6cba9fd,M085,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-41.80140210081565,1,1,1,-1.4672085046768188,-44.73184585571289
+Explore.html#M086-x-direction,guided_repair fixed,2c54cfbb78,M086,x,direction,0,0,1,1,0,0,1,0,1,0,0,25.87422822567811,1,1,3,-10.829179763793945,12.396245956420898
+Explore.html#M086-x-endpoint,guided_repair both_exact_fail,2c54cfbb78,M086,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,25.87422822567811,1,1,3,-10.829179763793945,12.396245956420898
+Explore.html#M086-y-direction,guided_repair both_exact_fail clarification_helps,2c54cfbb78,M086,y,direction,0,0,0,0,0,0,0,0,1,0,0,26.219106446115177,1,1,3,-1.0344440937042236,25.85558319091797
+Explore.html#M086-y-endpoint,guided_repair both_exact_fail,2c54cfbb78,M086,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,26.219106446115177,1,1,3,-1.0344440937042236,25.85558319091797
+Explore.html#M087-x-direction,correct_sign_missed_endpoint,1a8bdc5842,M087,x,direction,0,1,1,1,0,0,1,1,1,0,1,-20.85452936177404,1,1,3,-10.438751220703125,-18.051841735839844
+Explore.html#M087-x-endpoint,both_exact_fail correct_sign_missed_endpoint,1a8bdc5842,M087,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-20.85452936177404,1,1,3,-10.438751220703125,-18.051841735839844
+Explore.html#M087-y-direction,both_exact_fail correct_sign_missed_endpoint,1a8bdc5842,M087,y,direction,0,0,0,0,0,0,0,0,0,0,1,14.509395304801771,1,1,3,7.155102729797363,14.806392669677734
+Explore.html#M087-y-endpoint,both_exact_fail correct_sign_missed_endpoint,1a8bdc5842,M087,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,14.509395304801771,1,1,3,7.155102729797363,14.806392669677734
+Explore.html#M088-x-direction,guided_repair fixed wrong_sign_hit_endpoints,a0b208fe2e,M088,x,direction,0,0,1,1,0,0,0,0,1,1,0,-14.024433236615025,1,1,13,0.6746366024017334,-4.940771579742432
+Explore.html#M088-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,a0b208fe2e,M088,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,-14.024433236615025,1,1,13,0.6746366024017334,-4.940771579742432
+Explore.html#M088-y-direction,both_exact_fail,a0b208fe2e,M088,y,direction,0,0,0,0,0,0,0,0,0,1,1,19.12355414212206,1,1,13,6.21435022354126,18.093799591064453
+Explore.html#M088-y-endpoint,both_exact_fail,a0b208fe2e,M088,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,19.12355414212206,1,1,13,6.21435022354126,18.093799591064453
+Explore.html#M089-x-direction,correct_sign_missed_endpoint,9f97bc74c8,M089,x,direction,0,1,1,1,0,1,1,1,1,0,1,-32.99600473565961,1,1,9,-12.71237850189209,-25.14173126220703
+Explore.html#M089-x-endpoint,both_exact_fail correct_sign_missed_endpoint,9f97bc74c8,M089,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-32.99600473565961,1,1,9,-12.71237850189209,-25.14173126220703
+Explore.html#M089-y-direction,both_exact_fail correct_sign_missed_endpoint,9f97bc74c8,M089,y,direction,0,0,0,0,0,0,0,0,0,0,1,-14.991868945269353,1,1,9,-3.82901668548584,-8.023720741271973
+Explore.html#M089-y-endpoint,both_exact_fail correct_sign_missed_endpoint,9f97bc74c8,M089,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-14.991868945269353,1,1,9,-3.82901668548584,-8.023720741271973
+Explore.html#M090-x-endpoint,both_exact_fail,53cad8e44a,M090,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,11.96655153364506,1,1,14,7.053686141967773,7.496374130249023
+Explore.html#M090-y-direction,both_exact_fail,53cad8e44a,M090,y,direction,0,0,0,0,0,0,0,0,0,1,1,-16.896061633063482,1,1,14,-0.9680928587913513,-11.38231372833252
+Explore.html#M090-y-endpoint,both_exact_fail,53cad8e44a,M090,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-16.896061633063482,1,1,14,-0.9680928587913513,-11.38231372833252
+Explore.html#M091-x-direction,guided_repair fixed,cae7b0a02b,M091,x,direction,0,0,1,1,0,0,1,0,1,0,0,42.8845532581936,1,1,4,-5.92112398147583,18.32518196105957
+Explore.html#M091-x-endpoint,guided_repair both_exact_fail,cae7b0a02b,M091,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,42.8845532581936,1,1,4,-5.92112398147583,18.32518196105957
+Explore.html#M091-y-direction,both_exact_fail correct_sign_missed_endpoint,cae7b0a02b,M091,y,direction,0,0,0,0,0,0,0,0,0,0,1,37.96850819197483,1,1,4,2.9117486476898193,27.733009338378906
+Explore.html#M091-y-endpoint,both_exact_fail correct_sign_missed_endpoint,cae7b0a02b,M091,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,37.96850819197483,1,1,4,2.9117486476898193,27.733009338378906
+Explore.html#M092-x-direction,correct_sign_missed_endpoint,f895ae8cc1,M092,x,direction,0,1,1,1,0,1,1,1,1,0,1,-82.82367757293764,1,1,8,-13.738265991210938,-48.49049377441406
+Explore.html#M092-x-endpoint,both_exact_fail correct_sign_missed_endpoint,f895ae8cc1,M092,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-82.82367757293764,1,1,8,-13.738265991210938,-48.49049377441406
+Explore.html#M092-y-direction,guided_repair both_exact_fail,f895ae8cc1,M092,y,direction,0,0,0,0,0,0,0,0,0,0,0,21.07143220762586,1,1,8,-6.240324974060059,10.798583984375
+Explore.html#M092-y-endpoint,guided_repair both_exact_fail,f895ae8cc1,M092,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,21.07143220762586,1,1,8,-6.240324974060059,10.798583984375
+Explore.html#M093-x-endpoint,both_exact_fail,c3457af795,M093,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-37.58102922834816,1,1,14,-2.8700754642486572,-24.6972713470459
+Explore.html#M093-y-direction,both_exact_fail,c3457af795,M093,y,direction,0,0,0,0,0,0,0,0,0,1,1,-13.392960222599285,1,1,14,-5.637368202209473,-9.317339897155762
+Explore.html#M093-y-endpoint,both_exact_fail,c3457af795,M093,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-13.392960222599285,1,1,14,-5.637368202209473,-9.317339897155762
+Explore.html#M094-x-direction,guided_miss fixed wrong_sign_hit_endpoints,d04258ca14,M094,x,direction,0,0,0,1,0,0,0,0,1,1,0,11.095621781183027,0,1,12,-1.3229649066925049,-3.4469029903411865
+Explore.html#M094-x-endpoint,guided_miss both_exact_fail wrong_sign_hit_endpoints,d04258ca14,M094,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,11.095621781183027,0,1,12,-1.3229649066925049,-3.4469029903411865
+Explore.html#M094-y-direction,guided_repair both_exact_fail wrong_sign_hit_endpoints,d04258ca14,M094,y,direction,0,0,0,0,0,0,0,0,0,1,0,-10.62880287042401,1,1,12,4.287875652313232,-4.815936088562012
+Explore.html#M094-y-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,d04258ca14,M094,y,endpoint,0,0,0,0,0,0,0,0,0,1,0,-10.62880287042401,1,1,12,4.287875652313232,-4.815936088562012
+Explore.html#M095-x-direction,correct_sign_missed_endpoint,fed208bfca,M095,x,direction,0,1,1,1,0,1,1,1,1,0,1,24.518229360401875,1,1,1,20.182851791381836,19.936655044555664
+Explore.html#M095-x-endpoint,both_exact_fail correct_sign_missed_endpoint,fed208bfca,M095,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,24.518229360401875,1,1,1,20.182851791381836,19.936655044555664
+Explore.html#M095-y-direction,guided_miss both_exact_fail,fed208bfca,M095,y,direction,0,0,0,0,0,0,0,0,0,0,0,-16.17341282769889,0,1,1,8.734474182128906,1.5604592561721802
+Explore.html#M095-y-endpoint,guided_miss both_exact_fail,fed208bfca,M095,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-16.17341282769889,0,1,1,8.734474182128906,1.5604592561721802
+Explore.html#M096-x-endpoint,both_exact_fail,08e48c1a48,M096,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-59.66529748117314,1,1,14,-30.07387351989746,-38.806888580322266
+Explore.html#M096-y-direction,both_exact_fail,08e48c1a48,M096,y,direction,0,0,0,0,0,0,0,0,0,1,1,-15.314988315052247,1,1,14,-7.245078086853027,-12.878803253173828
+Explore.html#M096-y-endpoint,both_exact_fail,08e48c1a48,M096,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-15.314988315052247,1,1,14,-7.245078086853027,-12.878803253173828
+Explore.html#M097-x-direction,correct_sign_missed_endpoint,728e81c319,M097,x,direction,0,1,1,1,0,1,0,1,1,0,1,23.551540791883056,1,1,2,20.808122634887695,26.909954071044922
+Explore.html#M097-x-endpoint,both_exact_fail correct_sign_missed_endpoint,728e81c319,M097,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,23.551540791883056,1,1,2,20.808122634887695,26.909954071044922
+Explore.html#M097-y-direction,both_exact_fail correct_sign_missed_endpoint,728e81c319,M097,y,direction,0,0,0,0,0,0,0,0,0,0,1,-10.650537436080612,1,1,2,-16.716760635375977,-9.476194381713867
+Explore.html#M097-y-endpoint,both_exact_fail correct_sign_missed_endpoint,728e81c319,M097,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-10.650537436080612,1,1,2,-16.716760635375977,-9.476194381713867
+Explore.html#M098-x-direction,guided_repair fixed,827cf4f886,M098,x,direction,0,0,1,1,0,0,1,0,1,0,0,18.96001262888545,1,1,11,-3.363593578338623,3.647861957550049
+Explore.html#M098-x-endpoint,guided_repair both_exact_fail,827cf4f886,M098,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,18.96001262888545,1,1,11,-3.363593578338623,3.647861957550049
+Explore.html#M098-y-direction,both_exact_fail correct_sign_missed_endpoint,827cf4f886,M098,y,direction,0,0,0,0,0,0,0,0,0,0,1,-14.611054478914404,1,1,11,-8.930130958557129,-19.52141571044922
+Explore.html#M098-y-endpoint,both_exact_fail correct_sign_missed_endpoint,827cf4f886,M098,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-14.611054478914404,1,1,11,-8.930130958557129,-19.52141571044922
+Explore.html#M099-x-direction,correct_sign_missed_endpoint,a74b9ca19c,M099,x,direction,0,1,1,1,0,1,1,1,1,0,1,87.34761091804079,1,1,4,8.917013168334961,52.56891632080078
+Explore.html#M099-x-endpoint,both_exact_fail correct_sign_missed_endpoint,a74b9ca19c,M099,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,87.34761091804079,1,1,4,8.917013168334961,52.56891632080078
+Explore.html#M099-y-direction,guided_repair both_exact_fail,a74b9ca19c,M099,y,direction,0,0,0,0,0,0,0,0,0,0,0,17.29137957262708,1,1,4,-3.190131902694702,4.019139289855957
+Explore.html#M099-y-endpoint,guided_repair both_exact_fail,a74b9ca19c,M099,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,17.29137957262708,1,1,4,-3.190131902694702,4.019139289855957
+Explore.html#M100-x-direction,guided_repair fixed,a977126596,M100,x,direction,0,0,1,1,0,0,1,0,1,0,0,-27.939473374177155,1,1,9,18.41538429260254,-11.879060745239258
+Explore.html#M100-x-endpoint,guided_repair both_exact_fail,a977126596,M100,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-27.939473374177155,1,1,9,18.41538429260254,-11.879060745239258
+Explore.html#M100-y-direction,guided_repair both_exact_fail,a977126596,M100,y,direction,0,0,0,0,0,0,0,0,0,0,0,-21.464994997910587,1,1,9,7.397834777832031,-10.559247016906738
+Explore.html#M100-y-endpoint,guided_repair both_exact_fail,a977126596,M100,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-21.464994997910587,1,1,9,7.397834777832031,-10.559247016906738
+Explore.html#M101-x-direction,correct_sign_missed_endpoint,6cc791250b,M101,x,direction,0,1,1,1,0,1,1,1,1,0,1,-34.06678489755858,1,1,9,-32.62946701049805,-31.358810424804688
+Explore.html#M101-x-endpoint,both_exact_fail correct_sign_missed_endpoint,6cc791250b,M101,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-34.06678489755858,1,1,9,-32.62946701049805,-31.358810424804688
+Explore.html#M101-y-direction,both_exact_fail correct_sign_missed_endpoint,6cc791250b,M101,y,direction,0,0,0,0,0,0,0,0,0,0,1,17.48119906679625,1,1,9,7.783154487609863,15.991179466247559
+Explore.html#M101-y-endpoint,both_exact_fail correct_sign_missed_endpoint,6cc791250b,M101,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,17.48119906679625,1,1,9,7.783154487609863,15.991179466247559
+Explore.html#M102-x-direction,correct_sign_missed_endpoint,55341f42da,M102,x,direction,0,1,1,1,0,1,1,1,1,0,1,-14.768623033438388,1,1,0,-17.609752655029297,-8.19768238067627
+Explore.html#M102-x-endpoint,both_exact_fail correct_sign_missed_endpoint,55341f42da,M102,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-14.768623033438388,1,1,0,-17.609752655029297,-8.19768238067627
+Explore.html#M102-y-direction,both_exact_fail correct_sign_missed_endpoint,55341f42da,M102,y,direction,0,0,0,0,0,0,0,0,0,0,1,-17.925233244331437,1,1,0,-8.71161937713623,-12.55733585357666
+Explore.html#M102-y-endpoint,both_exact_fail correct_sign_missed_endpoint,55341f42da,M102,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-17.925233244331437,1,1,0,-8.71161937713623,-12.55733585357666
+Explore.html#M103-x-direction,correct_sign_missed_endpoint,8d87897d66,M103,x,direction,0,1,1,1,0,1,1,1,1,0,1,34.20390115771109,1,1,3,8.618608474731445,20.68838882446289
+Explore.html#M103-x-endpoint,both_exact_fail correct_sign_missed_endpoint,8d87897d66,M103,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,34.20390115771109,1,1,3,8.618608474731445,20.68838882446289
+Explore.html#M103-y-direction,both_exact_fail correct_sign_missed_endpoint,8d87897d66,M103,y,direction,0,0,0,0,0,0,0,0,0,0,1,-25.646943136280186,1,1,3,-11.478891372680664,-24.878143310546875
+Explore.html#M103-y-endpoint,both_exact_fail correct_sign_missed_endpoint,8d87897d66,M103,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-25.646943136280186,1,1,3,-11.478891372680664,-24.878143310546875
+Explore.html#M104-x-direction,correct_sign_missed_endpoint,77eea6845e,M104,x,direction,0,1,1,1,0,0,1,1,1,0,1,-26.264427666473793,1,1,7,-10.87596321105957,-13.448685646057129
+Explore.html#M104-x-endpoint,both_exact_fail correct_sign_missed_endpoint,77eea6845e,M104,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-26.264427666473793,1,1,7,-10.87596321105957,-13.448685646057129
+Explore.html#M104-y-direction,both_exact_fail correct_sign_missed_endpoint,77eea6845e,M104,y,direction,0,0,0,0,0,0,0,0,0,0,1,9.83531478462109,1,1,7,7.922347068786621,10.14615535736084
+Explore.html#M104-y-endpoint,both_exact_fail correct_sign_missed_endpoint,77eea6845e,M104,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,9.83531478462109,1,1,7,7.922347068786621,10.14615535736084
+Explore.html#M105-x-direction,correct_sign_missed_endpoint,07177017e9,M105,x,direction,0,1,1,1,0,1,1,1,1,0,1,33.655698038601116,1,1,2,11.662153244018555,40.15939712524414
+Explore.html#M105-x-endpoint,both_exact_fail correct_sign_missed_endpoint,07177017e9,M105,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,33.655698038601116,1,1,2,11.662153244018555,40.15939712524414
+Explore.html#M105-y-direction,both_exact_fail correct_sign_missed_endpoint,07177017e9,M105,y,direction,0,0,0,0,0,0,0,0,0,0,1,23.26857519723169,1,1,2,9.893133163452148,32.891326904296875
+Explore.html#M105-y-endpoint,both_exact_fail correct_sign_missed_endpoint,07177017e9,M105,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,23.26857519723169,1,1,2,9.893133163452148,32.891326904296875
+Explore.html#M106-x-endpoint,both_exact_fail,d3ae1c3f4c,M106,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,30.391441762922852,1,1,13,8.07040786743164,21.956787109375
+Explore.html#M106-y-direction,both_exact_fail,d3ae1c3f4c,M106,y,direction,0,0,0,0,0,0,0,0,0,1,1,11.562957162955264,1,1,13,12.312602996826172,10.410216331481934
+Explore.html#M106-y-endpoint,both_exact_fail,d3ae1c3f4c,M106,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,11.562957162955264,1,1,13,12.312602996826172,10.410216331481934
+Explore.html#M107-x-direction,correct_sign_missed_endpoint,cdcfe008ad,M107,x,direction,0,1,1,1,0,1,1,1,1,0,1,-14.475023262190689,1,1,4,-20.308795928955078,-12.253233909606934
+Explore.html#M107-x-endpoint,both_exact_fail correct_sign_missed_endpoint,cdcfe008ad,M107,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-14.475023262190689,1,1,4,-20.308795928955078,-12.253233909606934
+Explore.html#M107-y-direction,both_exact_fail correct_sign_missed_endpoint,cdcfe008ad,M107,y,direction,0,0,0,0,0,0,0,0,0,0,1,-29.14593896909055,1,1,4,-13.187067985534668,-22.63361358642578
+Explore.html#M107-y-endpoint,both_exact_fail correct_sign_missed_endpoint,cdcfe008ad,M107,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-29.14593896909055,1,1,4,-13.187067985534668,-22.63361358642578
+Explore.html#M108-x-direction,correct_sign_missed_endpoint,5675d78833,M108,x,direction,0,1,1,1,0,0,0,1,1,0,1,-47.29302067645328,1,1,8,-3.6092019081115723,-33.20901870727539
+Explore.html#M108-x-endpoint,both_exact_fail correct_sign_missed_endpoint,5675d78833,M108,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-47.29302067645328,1,1,8,-3.6092019081115723,-33.20901870727539
+Explore.html#M108-y-direction,both_exact_fail correct_sign_missed_endpoint,5675d78833,M108,y,direction,0,0,0,0,0,0,0,0,0,0,1,27.10682293888054,1,1,8,4.176580905914307,26.464859008789062
+Explore.html#M108-y-endpoint,both_exact_fail correct_sign_missed_endpoint,5675d78833,M108,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,27.10682293888054,1,1,8,4.176580905914307,26.464859008789062
+Explore.html#M109-x-direction,guided_repair fixed wrong_sign_hit_endpoints,c2a35c1cda,M109,x,direction,0,0,1,1,0,0,0,0,1,1,0,-13.607487090017443,1,1,14,7.328692436218262,-8.668020248413086
+Explore.html#M109-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,c2a35c1cda,M109,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,-13.607487090017443,1,1,14,7.328692436218262,-8.668020248413086
+Explore.html#M109-y-direction,both_exact_fail,c2a35c1cda,M109,y,direction,0,0,0,0,0,0,0,1,0,1,1,10.385907893030804,1,1,14,5.423897743225098,6.81493616104126
+Explore.html#M109-y-endpoint,both_exact_fail,c2a35c1cda,M109,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,10.385907893030804,1,1,14,5.423897743225098,6.81493616104126
+Explore.html#M110-x-direction,guided_repair fixed,bf461df850,M110,x,direction,0,0,1,1,0,0,1,0,1,0,0,25.71392638703375,1,1,7,-15.32709789276123,15.508720397949219
+Explore.html#M110-x-endpoint,guided_repair both_exact_fail,bf461df850,M110,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,25.71392638703375,1,1,7,-15.32709789276123,15.508720397949219
+Explore.html#M110-y-direction,both_exact_fail correct_sign_missed_endpoint,bf461df850,M110,y,direction,0,0,0,0,0,0,0,0,0,0,1,36.85754592434582,1,1,7,19.006385803222656,32.07520294189453
+Explore.html#M110-y-endpoint,both_exact_fail correct_sign_missed_endpoint,bf461df850,M110,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,36.85754592434582,1,1,7,19.006385803222656,32.07520294189453
+Explore.html#M111-x-direction,correct_sign_missed_endpoint,1f2609ee13,M111,x,direction,0,1,1,1,0,0,0,1,1,0,1,55.78813572226544,1,1,12,5.0467729568481445,32.809242248535156
+Explore.html#M111-x-endpoint,both_exact_fail correct_sign_missed_endpoint,1f2609ee13,M111,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,55.78813572226544,1,1,12,5.0467729568481445,32.809242248535156
+Explore.html#M111-y-direction,both_exact_fail correct_sign_missed_endpoint,1f2609ee13,M111,y,direction,0,0,0,0,0,0,0,0,0,0,1,-33.41325284360783,1,1,12,-14.416175842285156,-27.69394302368164
+Explore.html#M111-y-endpoint,both_exact_fail correct_sign_missed_endpoint,1f2609ee13,M111,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-33.41325284360783,1,1,12,-14.416175842285156,-27.69394302368164
+Explore.html#M112-x-direction,correct_sign_missed_endpoint,93e6f1fdf9,M112,x,direction,0,1,1,1,0,1,1,1,1,0,1,-21.05271917042252,1,1,4,-9.282356262207031,-22.334701538085938
+Explore.html#M112-x-endpoint,both_exact_fail correct_sign_missed_endpoint,93e6f1fdf9,M112,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-21.05271917042252,1,1,4,-9.282356262207031,-22.334701538085938
+Explore.html#M112-y-direction,both_exact_fail correct_sign_missed_endpoint,93e6f1fdf9,M112,y,direction,0,0,0,0,0,0,0,0,0,0,1,-9.716540694871341,1,1,4,-5.004430770874023,-12.106027603149414
+Explore.html#M112-y-endpoint,both_exact_fail correct_sign_missed_endpoint,93e6f1fdf9,M112,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-9.716540694871341,1,1,4,-5.004430770874023,-12.106027603149414
+Explore.html#M113-x-direction,correct_sign_missed_endpoint,5158d6e985,M113,x,direction,0,1,1,1,0,1,1,1,1,0,1,100.3713969423676,1,1,8,15.378487586975098,67.30130004882812
+Explore.html#M113-x-endpoint,both_exact_fail correct_sign_missed_endpoint,5158d6e985,M113,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,100.3713969423676,1,1,8,15.378487586975098,67.30130004882812
+Explore.html#M113-y-direction,guided_repair both_exact_fail,5158d6e985,M113,y,direction,0,0,0,0,0,0,0,0,0,0,0,-26.575067451067966,1,1,8,1.395331859588623,-24.05054473876953
+Explore.html#M113-y-endpoint,guided_repair both_exact_fail,5158d6e985,M113,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-26.575067451067966,1,1,8,1.395331859588623,-24.05054473876953
+Explore.html#M114-x-direction,guided_repair fixed wrong_sign_hit_endpoints,5c4c574894,M114,x,direction,0,0,1,1,0,0,0,0,1,1,0,-11.579055479488318,1,1,14,1.6904046535491943,-5.732292175292969
+Explore.html#M114-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,5c4c574894,M114,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,-11.579055479488318,1,1,14,1.6904046535491943,-5.732292175292969
+Explore.html#M114-y-direction,both_exact_fail,5c4c574894,M114,y,direction,0,0,0,0,0,0,0,0,0,1,1,12.770058094731297,1,1,14,7.3190412521362305,11.72125244140625
+Explore.html#M114-y-endpoint,both_exact_fail,5c4c574894,M114,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,12.770058094731297,1,1,14,7.3190412521362305,11.72125244140625
+Explore.html#M115-x-direction,guided_repair fixed,4894b3b9ea,M115,x,direction,0,0,1,1,0,0,1,0,1,0,0,18.308224230296076,1,1,7,-2.0551905632019043,11.641348838806152
+Explore.html#M115-x-endpoint,guided_repair both_exact_fail,4894b3b9ea,M115,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,18.308224230296076,1,1,7,-2.0551905632019043,11.641348838806152
+Explore.html#M115-y-direction,guided_repair both_exact_fail,4894b3b9ea,M115,y,direction,0,0,0,0,0,0,0,0,0,0,0,-45.208018117053996,1,1,7,0.7833590507507324,-42.34300231933594
+Explore.html#M115-y-endpoint,guided_repair both_exact_fail,4894b3b9ea,M115,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-45.208018117053996,1,1,7,0.7833590507507324,-42.34300231933594
+Explore.html#M116-x-endpoint,both_exact_fail,9a84ccf6a7,M116,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,36.330267447644275,1,1,12,1.0711129903793335,19.780242919921875
+Explore.html#M116-y-direction,both_exact_fail,9a84ccf6a7,M116,y,direction,0,0,0,0,0,0,0,0,0,1,1,15.992571841972278,1,1,12,1.1458662748336792,13.724479675292969
+Explore.html#M116-y-endpoint,both_exact_fail,9a84ccf6a7,M116,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,15.992571841972278,1,1,12,1.1458662748336792,13.724479675292969
+Explore.html#M117-x-direction,guided_repair fixed,566cef4959,M117,x,direction,0,0,1,1,0,0,0,0,1,0,0,13.501822339180649,1,1,3,-12.362235069274902,7.91676139831543
+Explore.html#M117-x-endpoint,guided_repair both_exact_fail,566cef4959,M117,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,13.501822339180649,1,1,3,-12.362235069274902,7.91676139831543
+Explore.html#M117-y-direction,guided_repair both_exact_fail,566cef4959,M117,y,direction,0,0,0,0,0,0,0,0,0,0,0,-11.145708103196348,1,1,3,1.0346770286560059,-17.03531265258789
+Explore.html#M117-y-endpoint,guided_repair both_exact_fail,566cef4959,M117,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-11.145708103196348,1,1,3,1.0346770286560059,-17.03531265258789
+Explore.html#M118-x-endpoint,both_exact_fail,7559b4b0ec,M118,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,9.687479114086528,1,1,14,6.118518829345703,5.710967063903809
+Explore.html#M118-y-direction,both_exact_fail,7559b4b0ec,M118,y,direction,0,0,0,0,0,0,0,0,0,1,1,-10.71430041076664,1,1,14,-2.865884304046631,-6.0770463943481445
+Explore.html#M118-y-endpoint,both_exact_fail,7559b4b0ec,M118,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-10.71430041076664,1,1,14,-2.865884304046631,-6.0770463943481445
+Explore.html#M119-x-endpoint,both_exact_fail,574b682c19,M119,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-13.845177144402513,1,1,12,-9.475059509277344,-8.737940788269043
+Explore.html#M119-y-direction,both_exact_fail,574b682c19,M119,y,direction,0,0,0,0,0,0,0,0,0,1,1,-12.310973810424429,1,1,12,-7.592218399047852,-16.470638275146484
+Explore.html#M119-y-endpoint,both_exact_fail,574b682c19,M119,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-12.310973810424429,1,1,12,-7.592218399047852,-16.470638275146484
+Explore.html#M120-x-direction,correct_sign_missed_endpoint,392bc0f8a1,M120,x,direction,0,1,1,1,0,0,1,1,1,0,1,-19.019555699274886,1,1,7,-3.8099138736724854,-6.414130687713623
+Explore.html#M120-x-endpoint,both_exact_fail correct_sign_missed_endpoint,392bc0f8a1,M120,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-19.019555699274886,1,1,7,-3.8099138736724854,-6.414130687713623
+Explore.html#M120-y-direction,guided_repair both_exact_fail,392bc0f8a1,M120,y,direction,0,0,0,0,0,0,0,0,0,0,0,-13.540329479268415,1,1,7,3.4634580612182617,-15.667901039123535
+Explore.html#M120-y-endpoint,guided_repair both_exact_fail,392bc0f8a1,M120,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-13.540329479268415,1,1,7,3.4634580612182617,-15.667901039123535
+Explore.html#M121-x-direction,correct_sign_missed_endpoint,a21ffe4d81,M121,x,direction,0,1,1,1,0,1,1,1,1,0,1,20.953196148211575,1,1,12,2.725294589996338,16.034618377685547
+Explore.html#M121-x-endpoint,both_exact_fail correct_sign_missed_endpoint,a21ffe4d81,M121,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,20.953196148211575,1,1,12,2.725294589996338,16.034618377685547
+Explore.html#M121-y-direction,guided_repair both_exact_fail,a21ffe4d81,M121,y,direction,0,0,0,0,0,0,0,0,0,0,0,-33.28529331905246,1,1,12,8.55709457397461,-30.78772735595703
+Explore.html#M121-y-endpoint,guided_repair both_exact_fail,a21ffe4d81,M121,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-33.28529331905246,1,1,12,8.55709457397461,-30.78772735595703
+Explore.html#M122-x-endpoint,both_exact_fail,4e82b1df57,M122,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,15.192043303773971,1,1,12,7.527076244354248,9.394116401672363
+Explore.html#M122-y-direction,both_exact_fail,4e82b1df57,M122,y,direction,0,0,0,0,0,0,0,0,0,1,1,10.579939148221314,1,1,12,3.1286263465881348,14.193856239318848
+Explore.html#M122-y-endpoint,both_exact_fail,4e82b1df57,M122,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,10.579939148221314,1,1,12,3.1286263465881348,14.193856239318848
+Explore.html#M123-x-direction,correct_sign_missed_endpoint,04d62d9d98,M123,x,direction,0,1,1,1,0,1,1,1,1,0,1,-93.18340720362062,1,1,2,-23.85440444946289,-61.78917694091797
+Explore.html#M123-x-endpoint,both_exact_fail correct_sign_missed_endpoint,04d62d9d98,M123,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-93.18340720362062,1,1,2,-23.85440444946289,-61.78917694091797
+Explore.html#M123-y-direction,both_exact_fail correct_sign_missed_endpoint,04d62d9d98,M123,y,direction,0,0,0,0,0,0,0,0,0,0,1,-24.17136911507002,1,1,2,-13.297673225402832,-10.370665550231934
+Explore.html#M123-y-endpoint,both_exact_fail correct_sign_missed_endpoint,04d62d9d98,M123,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-24.17136911507002,1,1,2,-13.297673225402832,-10.370665550231934
+Explore.html#M124-x-direction,correct_sign_missed_endpoint,ab90f0d24b,M124,x,direction,0,1,1,1,0,0,1,1,1,0,1,-38.212251621696495,1,1,11,-16.580425262451172,-21.01828956604004
+Explore.html#M124-x-endpoint,both_exact_fail correct_sign_missed_endpoint,ab90f0d24b,M124,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-38.212251621696495,1,1,11,-16.580425262451172,-21.01828956604004
+Explore.html#M124-y-direction,both_exact_fail correct_sign_missed_endpoint,ab90f0d24b,M124,y,direction,0,0,0,0,0,0,0,0,0,0,1,27.68658232245835,1,1,11,6.005218505859375,26.624197006225586
+Explore.html#M124-y-endpoint,both_exact_fail correct_sign_missed_endpoint,ab90f0d24b,M124,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,27.68658232245835,1,1,11,6.005218505859375,26.624197006225586
+Explore.html#M125-x-direction,correct_sign_missed_endpoint,d69967143e,M125,x,direction,0,1,1,1,0,0,1,1,1,0,1,31.70130417015808,1,1,2,16.38018798828125,23.965354919433594
+Explore.html#M125-x-endpoint,both_exact_fail correct_sign_missed_endpoint,d69967143e,M125,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,31.70130417015808,1,1,2,16.38018798828125,23.965354919433594
+Explore.html#M125-y-direction,both_exact_fail correct_sign_missed_endpoint,d69967143e,M125,y,direction,0,0,0,0,0,0,0,0,0,0,1,-22.54104410874818,1,1,2,-3.70864200592041,-12.724892616271973
+Explore.html#M125-y-endpoint,both_exact_fail correct_sign_missed_endpoint,d69967143e,M125,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-22.54104410874818,1,1,2,-3.70864200592041,-12.724892616271973
+Explore.html#M126-x-endpoint,both_exact_fail,0d97fba242,M126,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,46.406727918525206,1,1,14,18.951465606689453,31.288652420043945
+Explore.html#M126-y-direction,both_exact_fail,0d97fba242,M126,y,direction,0,0,0,0,0,0,0,0,0,1,1,-18.67179274815146,1,1,14,-15.89930248260498,-19.324655532836914
+Explore.html#M126-y-endpoint,both_exact_fail,0d97fba242,M126,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-18.67179274815146,1,1,14,-15.89930248260498,-19.324655532836914
+Explore.html#M127-x-endpoint,both_exact_fail,c64035b2e2,M127,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-11.441864054220275,1,1,14,-12.817774772644043,-7.055861473083496
+Explore.html#M127-y-direction,both_exact_fail,c64035b2e2,M127,y,direction,0,0,0,0,0,0,0,0,0,1,1,24.55535950641911,1,1,14,12.10945987701416,16.1627197265625
+Explore.html#M127-y-endpoint,both_exact_fail,c64035b2e2,M127,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,24.55535950641911,1,1,14,12.10945987701416,16.1627197265625
+Explore.html#M128-x-direction,guided_repair fixed,d7135cf104,M128,x,direction,0,0,1,1,0,0,1,0,1,0,0,-40.75123911852819,1,1,10,11.333805084228516,-18.704303741455078
+Explore.html#M128-x-endpoint,guided_repair both_exact_fail,d7135cf104,M128,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-40.75123911852819,1,1,10,11.333805084228516,-18.704303741455078
+Explore.html#M128-y-direction,both_exact_fail correct_sign_missed_endpoint,d7135cf104,M128,y,direction,0,0,0,0,0,0,0,0,0,0,1,-15.92769980756421,1,1,10,-9.789230346679688,-13.460235595703125
+Explore.html#M128-y-endpoint,both_exact_fail correct_sign_missed_endpoint,d7135cf104,M128,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-15.92769980756421,1,1,10,-9.789230346679688,-13.460235595703125
+Explore.html#M129-x-endpoint,both_exact_fail,463c0f4fdd,M129,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-18.765586472752773,1,1,14,-8.404662132263184,-7.573675155639648
+Explore.html#M129-y-direction,both_exact_fail,463c0f4fdd,M129,y,direction,0,0,0,0,0,0,0,0,0,1,1,-15.514157987388018,1,1,14,-3.6364707946777344,-5.3562517166137695
+Explore.html#M129-y-endpoint,both_exact_fail,463c0f4fdd,M129,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-15.514157987388018,1,1,14,-3.6364707946777344,-5.3562517166137695
+Explore.html#M130-x-direction,correct_sign_missed_endpoint,d756f5a694,M130,x,direction,0,1,1,1,0,1,1,1,1,0,1,31.84694367154681,1,1,6,8.868786811828613,24.230302810668945
+Explore.html#M130-x-endpoint,both_exact_fail correct_sign_missed_endpoint,d756f5a694,M130,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,31.84694367154681,1,1,6,8.868786811828613,24.230302810668945
+Explore.html#M130-y-direction,both_exact_fail correct_sign_missed_endpoint,d756f5a694,M130,y,direction,0,0,0,0,0,0,0,0,0,0,1,36.74419640715007,1,1,6,17.28255271911621,31.052125930786133
+Explore.html#M130-y-endpoint,both_exact_fail correct_sign_missed_endpoint,d756f5a694,M130,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,36.74419640715007,1,1,6,17.28255271911621,31.052125930786133
+Explore.html#M131-x-endpoint,both_exact_fail,1cd10e62be,M131,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-11.853765606922515,1,1,14,-8.249780654907227,-10.000423431396484
+Explore.html#M131-y-direction,both_exact_fail,1cd10e62be,M131,y,direction,0,0,0,0,0,0,0,0,0,1,1,10.219846463087762,1,1,14,2.307295083999634,11.672819137573242
+Explore.html#M131-y-endpoint,both_exact_fail,1cd10e62be,M131,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,10.219846463087762,1,1,14,2.307295083999634,11.672819137573242
+Explore.html#M132-x-direction,correct_sign_missed_endpoint,606c86c455,M132,x,direction,0,1,1,1,0,1,1,1,1,0,1,49.03064009064521,1,1,4,22.97283172607422,32.694461822509766
+Explore.html#M132-x-endpoint,both_exact_fail correct_sign_missed_endpoint,606c86c455,M132,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,49.03064009064521,1,1,4,22.97283172607422,32.694461822509766
+Explore.html#M132-y-direction,guided_miss both_exact_fail wrong_input_loss,606c86c455,M132,y,direction,1,0,0,0,0,0,0,0,0,0,0,17.327841467653926,0,1,4,-7.517648220062256,-3.2643399238586426
+Explore.html#M132-y-endpoint,guided_miss both_exact_fail,606c86c455,M132,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,17.327841467653926,0,1,4,-7.517648220062256,-3.2643399238586426
+Explore.html#M133-x-direction,guided_miss,aa6d999971,M133,x,direction,0,1,0,1,0,1,1,1,1,1,1,-9.810061024959893,0,1,14,-0.8913272023200989,1.2038668394088745
+Explore.html#M133-x-endpoint,guided_miss both_exact_fail,aa6d999971,M133,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-9.810061024959893,0,1,14,-0.8913272023200989,1.2038668394088745
+Explore.html#M133-y-direction,guided_repair both_exact_fail wrong_sign_hit_endpoints,aa6d999971,M133,y,direction,0,0,0,0,0,0,0,0,0,1,0,29.258570703324175,1,1,14,-1.8761372566223145,24.351991653442383
+Explore.html#M133-y-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,aa6d999971,M133,y,endpoint,0,0,0,0,0,0,0,0,0,1,0,29.258570703324175,1,1,14,-1.8761372566223145,24.351991653442383
+Explore.html#M134-x-direction,guided_repair fixed wrong_sign_hit_endpoints,95bd88da55,M134,x,direction,0,0,1,1,0,0,0,0,1,1,0,13.029785474061669,1,1,14,-3.9738738536834717,8.523200035095215
+Explore.html#M134-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,95bd88da55,M134,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,13.029785474061669,1,1,14,-3.9738738536834717,8.523200035095215
+Explore.html#M134-y-direction,both_exact_fail,95bd88da55,M134,y,direction,0,0,0,0,0,0,0,0,0,1,1,-9.949697753549756,1,1,14,-4.086447715759277,-9.629749298095703
+Explore.html#M134-y-endpoint,both_exact_fail,95bd88da55,M134,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-9.949697753549756,1,1,14,-4.086447715759277,-9.629749298095703
+Explore.html#M135-x-direction,correct_sign_missed_endpoint,11485838c2,M135,x,direction,0,1,1,1,0,0,1,1,1,0,1,42.343427759224,1,1,8,3.913146495819092,31.365413665771484
+Explore.html#M135-x-endpoint,both_exact_fail correct_sign_missed_endpoint,11485838c2,M135,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,42.343427759224,1,1,8,3.913146495819092,31.365413665771484
+Explore.html#M135-y-direction,both_exact_fail correct_sign_missed_endpoint,11485838c2,M135,y,direction,0,0,0,0,0,0,0,0,0,0,1,-37.68461019502954,1,1,8,-2.5048091411590576,-28.139610290527344
+Explore.html#M135-y-endpoint,both_exact_fail correct_sign_missed_endpoint,11485838c2,M135,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-37.68461019502954,1,1,8,-2.5048091411590576,-28.139610290527344
+Explore.html#M136-x-direction,correct_sign_missed_endpoint,b08dcc490e,M136,x,direction,0,1,1,1,0,1,1,1,1,0,1,-36.37485786694603,1,1,8,-4.071183204650879,-30.959102630615234
+Explore.html#M136-x-endpoint,both_exact_fail correct_sign_missed_endpoint,b08dcc490e,M136,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-36.37485786694603,1,1,8,-4.071183204650879,-30.959102630615234
+Explore.html#M136-y-direction,both_exact_fail correct_sign_missed_endpoint,b08dcc490e,M136,y,direction,0,0,0,0,0,0,0,0,0,0,1,-10.28846021209445,1,1,8,-3.7384090423583984,-5.7425737380981445
+Explore.html#M136-y-endpoint,both_exact_fail correct_sign_missed_endpoint,b08dcc490e,M136,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-10.28846021209445,1,1,8,-3.7384090423583984,-5.7425737380981445
+Explore.html#M137-x-endpoint,both_exact_fail,3ea4c49bbe,M137,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,11.936795947991271,1,1,14,4.697750091552734,9.80501937866211
+Explore.html#M137-y-direction,both_exact_fail,3ea4c49bbe,M137,y,direction,0,0,0,0,0,0,0,0,0,1,1,-10.839487938671269,1,1,14,-9.269046783447266,-8.729793548583984
+Explore.html#M137-y-endpoint,both_exact_fail,3ea4c49bbe,M137,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-10.839487938671269,1,1,14,-9.269046783447266,-8.729793548583984
+Explore.html#M138-x-direction,correct_sign_missed_endpoint,8c09867481,M138,x,direction,0,1,1,1,0,1,1,1,1,0,1,-22.60699253078907,1,1,10,-8.596989631652832,-25.97774887084961
+Explore.html#M138-x-endpoint,both_exact_fail correct_sign_missed_endpoint,8c09867481,M138,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-22.60699253078907,1,1,10,-8.596989631652832,-25.97774887084961
+Explore.html#M138-y-direction,both_exact_fail correct_sign_missed_endpoint,8c09867481,M138,y,direction,0,0,0,0,0,0,0,0,0,0,1,-25.20928916624345,1,1,10,-2.0284831523895264,-16.552518844604492
+Explore.html#M138-y-endpoint,both_exact_fail correct_sign_missed_endpoint,8c09867481,M138,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-25.20928916624345,1,1,10,-2.0284831523895264,-16.552518844604492
+Explore.html#M139-x-direction,correct_sign_missed_endpoint,16d1d65c27,M139,x,direction,0,1,1,1,0,0,1,1,1,0,1,-82.59034091834408,1,1,1,-10.371103286743164,-63.33502197265625
+Explore.html#M139-x-endpoint,both_exact_fail correct_sign_missed_endpoint,16d1d65c27,M139,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-82.59034091834408,1,1,1,-10.371103286743164,-63.33502197265625
+Explore.html#M139-y-direction,guided_repair both_exact_fail,16d1d65c27,M139,y,direction,0,0,0,0,0,0,0,0,0,0,0,-28.0491099563267,1,1,1,0.3877416253089905,-17.92433738708496
+Explore.html#M139-y-endpoint,guided_repair both_exact_fail,16d1d65c27,M139,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-28.0491099563267,1,1,1,0.3877416253089905,-17.92433738708496
+Explore.html#M140-x-direction,correct_sign_missed_endpoint,21f4019116,M140,x,direction,0,1,1,1,0,1,1,1,1,0,1,107.99000882974057,1,1,1,2.75,82.64552307128906
+Explore.html#M140-x-endpoint,both_exact_fail correct_sign_missed_endpoint,21f4019116,M140,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,107.99000882974057,1,1,1,2.75,82.64552307128906
+Explore.html#M140-y-direction,both_exact_fail correct_sign_missed_endpoint,21f4019116,M140,y,direction,0,0,0,0,0,0,0,0,0,0,1,15.400440585200428,1,1,1,12.400928497314453,19.279640197753906
+Explore.html#M140-y-endpoint,both_exact_fail correct_sign_missed_endpoint,21f4019116,M140,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,15.400440585200428,1,1,1,12.400928497314453,19.279640197753906
+Explore.html#M141-x-direction,correct_sign_missed_endpoint,a3b8588550,M141,x,direction,0,1,1,1,0,1,1,1,1,0,1,86.43181833335119,1,1,1,4.514358997344971,72.75981140136719
+Explore.html#M141-x-endpoint,both_exact_fail correct_sign_missed_endpoint,a3b8588550,M141,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,86.43181833335119,1,1,1,4.514358997344971,72.75981140136719
+Explore.html#M141-y-direction,both_exact_fail correct_sign_missed_endpoint,a3b8588550,M141,y,direction,0,0,0,0,0,0,0,0,0,0,1,16.33833063490418,1,1,1,6.401785373687744,11.09754753112793
+Explore.html#M141-y-endpoint,both_exact_fail correct_sign_missed_endpoint,a3b8588550,M141,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,16.33833063490418,1,1,1,6.401785373687744,11.09754753112793
+Explore.html#M142-x-direction,correct_sign_missed_endpoint,bbe0256a75,M142,x,direction,0,1,1,1,0,1,1,1,1,0,1,-38.69479194932052,1,1,9,-21.130861282348633,-37.14434814453125
+Explore.html#M142-x-endpoint,both_exact_fail correct_sign_missed_endpoint,bbe0256a75,M142,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-38.69479194932052,1,1,9,-21.130861282348633,-37.14434814453125
+Explore.html#M142-y-direction,guided_repair both_exact_fail,bbe0256a75,M142,y,direction,0,0,0,0,0,0,0,0,0,0,0,-64.68426631018121,1,1,9,2.762985944747925,-44.55126190185547
+Explore.html#M142-y-endpoint,guided_repair both_exact_fail,bbe0256a75,M142,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-64.68426631018121,1,1,9,2.762985944747925,-44.55126190185547
+Explore.html#M143-x-direction,correct_sign_missed_endpoint,e499228f26,M143,x,direction,0,1,1,1,0,1,0,1,1,0,1,-35.173677020501955,1,1,12,-8.80038070678711,-33.86077117919922
+Explore.html#M143-x-endpoint,both_exact_fail correct_sign_missed_endpoint,e499228f26,M143,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-35.173677020501955,1,1,12,-8.80038070678711,-33.86077117919922
+Explore.html#M143-y-direction,both_exact_fail correct_sign_missed_endpoint,e499228f26,M143,y,direction,0,0,0,0,0,0,0,0,0,0,1,30.037787428038477,1,1,12,2.4861230850219727,20.820951461791992
+Explore.html#M143-y-endpoint,both_exact_fail correct_sign_missed_endpoint,e499228f26,M143,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,30.037787428038477,1,1,12,2.4861230850219727,20.820951461791992
+Explore.html#M144-x-direction,correct_sign_missed_endpoint,90cc785ddd,M144,x,direction,0,1,1,1,0,1,1,1,1,0,1,-52.268631485226365,1,1,0,-7.226651191711426,-34.490753173828125
+Explore.html#M144-x-endpoint,both_exact_fail correct_sign_missed_endpoint,90cc785ddd,M144,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-52.268631485226365,1,1,0,-7.226651191711426,-34.490753173828125
+Explore.html#M144-y-direction,both_exact_fail correct_sign_missed_endpoint,90cc785ddd,M144,y,direction,0,0,0,0,0,0,0,1,0,0,1,-42.30040320221792,1,1,0,-2.4907031059265137,-27.169559478759766
+Explore.html#M144-y-endpoint,both_exact_fail correct_sign_missed_endpoint,90cc785ddd,M144,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-42.30040320221792,1,1,0,-2.4907031059265137,-27.169559478759766
+Explore.html#M145-x-direction,correct_sign_missed_endpoint,ffc43fc345,M145,x,direction,0,1,1,1,0,0,1,1,1,0,1,158.47665292126598,1,1,2,6.661102771759033,98.99437713623047
+Explore.html#M145-x-endpoint,both_exact_fail correct_sign_missed_endpoint,ffc43fc345,M145,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,158.47665292126598,1,1,2,6.661102771759033,98.99437713623047
+Explore.html#M145-y-direction,guided_repair both_exact_fail,ffc43fc345,M145,y,direction,0,0,0,0,0,0,0,0,0,0,0,54.61160435979692,1,1,2,-3.6179091930389404,48.31355285644531
+Explore.html#M145-y-endpoint,guided_repair both_exact_fail,ffc43fc345,M145,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,54.61160435979692,1,1,2,-3.6179091930389404,48.31355285644531
+Explore.html#M146-x-endpoint,both_exact_fail,2a8c5b1342,M146,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-23.423994681236792,1,1,13,-20.393550872802734,-25.171266555786133
+Explore.html#M146-y-direction,both_exact_fail,2a8c5b1342,M146,y,direction,0,0,0,0,0,0,0,0,0,1,1,-14.914353734806859,1,1,13,-12.97551441192627,-17.033201217651367
+Explore.html#M146-y-endpoint,both_exact_fail,2a8c5b1342,M146,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-14.914353734806859,1,1,13,-12.97551441192627,-17.033201217651367
+Explore.html#M147-x-endpoint,both_exact_fail,762e1b3487,M147,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-18.00720144658004,1,1,14,-18.549659729003906,-20.92452049255371
+Explore.html#M147-y-direction,both_exact_fail,762e1b3487,M147,y,direction,0,0,0,0,0,0,0,0,0,1,1,-16.405002871774677,1,1,14,-5.69097900390625,-16.68667984008789
+Explore.html#M147-y-endpoint,both_exact_fail,762e1b3487,M147,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-16.405002871774677,1,1,14,-5.69097900390625,-16.68667984008789
+Explore.html#M148-x-direction,correct_sign_missed_endpoint,0e621feb6c,M148,x,direction,0,1,1,1,0,0,1,1,1,0,1,128.10405622286797,1,1,8,2.74971079826355,85.32511138916016
+Explore.html#M148-x-endpoint,both_exact_fail correct_sign_missed_endpoint,0e621feb6c,M148,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,128.10405622286797,1,1,8,2.74971079826355,85.32511138916016
+Explore.html#M148-y-direction,guided_miss both_exact_fail,0e621feb6c,M148,y,direction,0,0,0,0,0,0,0,0,0,0,0,11.399848044001288,0,1,8,-4.617258548736572,-1.384190559387207
+Explore.html#M148-y-endpoint,guided_miss both_exact_fail,0e621feb6c,M148,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,11.399848044001288,0,1,8,-4.617258548736572,-1.384190559387207
+Explore.html#M149-x-endpoint,both_exact_fail,9e29b1982c,M149,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,53.177110369745506,1,1,14,17.840898513793945,31.654184341430664
+Explore.html#M149-y-direction,both_exact_fail,9e29b1982c,M149,y,direction,0,0,0,0,0,0,0,0,0,1,1,-19.571434607419903,1,1,14,-6.14557409286499,-7.025427341461182
+Explore.html#M149-y-endpoint,both_exact_fail,9e29b1982c,M149,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-19.571434607419903,1,1,14,-6.14557409286499,-7.025427341461182
+Explore.html#M150-x-direction,correct_sign_missed_endpoint,46e18e42f1,M150,x,direction,0,1,1,1,0,1,1,1,1,0,1,154.34164842796704,1,1,0,2.836526870727539,88.16773223876953
+Explore.html#M150-x-endpoint,both_exact_fail correct_sign_missed_endpoint,46e18e42f1,M150,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,154.34164842796704,1,1,0,2.836526870727539,88.16773223876953
+Explore.html#M150-y-direction,both_exact_fail correct_sign_missed_endpoint,46e18e42f1,M150,y,direction,0,0,0,0,0,0,0,0,0,0,1,30.057494399470166,1,1,0,6.470571041107178,43.914180755615234
+Explore.html#M150-y-endpoint,both_exact_fail correct_sign_missed_endpoint,46e18e42f1,M150,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,30.057494399470166,1,1,0,6.470571041107178,43.914180755615234
+Explore.html#M151-x-endpoint,both_exact_fail,3299ae3116,M151,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,18.04539048520334,1,1,8,6.03223991394043,5.873422622680664
+Explore.html#M151-y-direction,both_exact_fail,3299ae3116,M151,y,direction,0,0,0,0,0,0,0,0,0,1,1,-9.664314659404894,1,1,8,-5.063536167144775,-6.584961891174316
+Explore.html#M151-y-endpoint,both_exact_fail,3299ae3116,M151,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-9.664314659404894,1,1,8,-5.063536167144775,-6.584961891174316
+Explore.html#M152-x-direction,guided_repair fixed,77d8aa8691,M152,x,direction,0,0,1,1,0,0,1,0,1,0,0,82.29294922080784,1,1,1,-9.058706283569336,71.76778411865234
+Explore.html#M152-x-endpoint,guided_repair both_exact_fail,77d8aa8691,M152,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,82.29294922080784,1,1,1,-9.058706283569336,71.76778411865234
+Explore.html#M152-y-direction,both_exact_fail correct_sign_missed_endpoint,77d8aa8691,M152,y,direction,0,0,0,0,0,0,0,0,0,0,1,-26.078875788774745,1,1,1,-2.5311124324798584,-19.130817413330078
+Explore.html#M152-y-endpoint,both_exact_fail correct_sign_missed_endpoint,77d8aa8691,M152,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-26.078875788774745,1,1,1,-2.5311124324798584,-19.130817413330078
+Explore.html#M153-x-direction,correct_sign_missed_endpoint,ba5e1f4faa,M153,x,direction,0,1,1,1,0,0,1,1,1,0,1,19.734624168783725,1,1,12,15.74091911315918,20.83523941040039
+Explore.html#M153-x-endpoint,both_exact_fail correct_sign_missed_endpoint,ba5e1f4faa,M153,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,19.734624168783725,1,1,12,15.74091911315918,20.83523941040039
+Explore.html#M153-y-direction,guided_repair both_exact_fail,ba5e1f4faa,M153,y,direction,0,0,0,0,0,0,0,0,0,0,0,17.778641335215248,1,1,12,-4.7635579109191895,12.681544303894043
+Explore.html#M153-y-endpoint,guided_repair both_exact_fail,ba5e1f4faa,M153,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,17.778641335215248,1,1,12,-4.7635579109191895,12.681544303894043
+Explore.html#M154-x-endpoint,both_exact_fail,f788a98327,M154,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,13.52987369295856,1,1,14,3.5801234245300293,11.443441390991211
+Explore.html#M154-y-direction,both_exact_fail,f788a98327,M154,y,direction,0,0,0,0,0,0,0,0,0,1,1,26.005878430133258,1,1,14,10.623947143554688,20.466636657714844
+Explore.html#M154-y-endpoint,both_exact_fail,f788a98327,M154,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,26.005878430133258,1,1,14,10.623947143554688,20.466636657714844
+Explore.html#M155-x-direction,correct_sign_missed_endpoint,afb71e22c5,M155,x,direction,0,1,1,1,0,0,0,1,1,0,1,16.05287341895567,1,1,4,4.464866638183594,32.42768478393555
+Explore.html#M155-x-endpoint,both_exact_fail correct_sign_missed_endpoint,afb71e22c5,M155,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,16.05287341895567,1,1,4,4.464866638183594,32.42768478393555
+Explore.html#M155-y-direction,both_exact_fail correct_sign_missed_endpoint,afb71e22c5,M155,y,direction,0,0,0,0,0,0,0,0,0,0,1,-29.539072416939845,1,1,4,-3.137151002883911,-18.458337783813477
+Explore.html#M155-y-endpoint,both_exact_fail correct_sign_missed_endpoint,afb71e22c5,M155,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-29.539072416939845,1,1,4,-3.137151002883911,-18.458337783813477
+Explore.html#M156-x-direction,guided_repair fixed wrong_sign_hit_endpoints,3609bc3f88,M156,x,direction,0,0,1,1,0,0,1,0,1,1,0,-16.20493093678604,1,1,14,1.7070221900939941,-12.760656356811523
+Explore.html#M156-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints,3609bc3f88,M156,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,-16.20493093678604,1,1,14,1.7070221900939941,-12.760656356811523
+Explore.html#M156-y-direction,both_exact_fail,3609bc3f88,M156,y,direction,0,0,0,0,0,0,0,0,0,1,1,-13.393669349383273,1,1,14,-10.77730655670166,-13.45756721496582
+Explore.html#M156-y-endpoint,both_exact_fail,3609bc3f88,M156,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-13.393669349383273,1,1,14,-10.77730655670166,-13.45756721496582
+Explore.html#M157-x-direction,correct_sign_missed_endpoint,b8aaa59b75,M157,x,direction,0,1,1,1,0,1,1,1,1,0,1,65.33127425920246,1,1,5,29.866378784179688,52.14490509033203
+Explore.html#M157-x-endpoint,both_exact_fail correct_sign_missed_endpoint,b8aaa59b75,M157,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,65.33127425920246,1,1,5,29.866378784179688,52.14490509033203
+Explore.html#M157-y-direction,guided_repair both_exact_fail,b8aaa59b75,M157,y,direction,0,0,0,0,0,0,0,0,0,0,0,19.323069063049576,1,1,5,-13.10111141204834,8.785493850708008
+Explore.html#M157-y-endpoint,guided_repair both_exact_fail,b8aaa59b75,M157,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,19.323069063049576,1,1,5,-13.10111141204834,8.785493850708008
+Explore.html#M158-x-direction,correct_sign_missed_endpoint,94db712ac8,M158,x,direction,0,1,1,1,0,0,1,1,1,0,1,33.41258828843654,1,1,9,5.882725238800049,25.346790313720703
+Explore.html#M158-x-endpoint,both_exact_fail correct_sign_missed_endpoint,94db712ac8,M158,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,33.41258828843654,1,1,9,5.882725238800049,25.346790313720703
+Explore.html#M158-y-direction,both_exact_fail correct_sign_missed_endpoint,94db712ac8,M158,y,direction,0,0,0,0,0,0,0,0,0,0,1,-11.97768319373364,1,1,9,-1.0255792140960693,-13.072492599487305
+Explore.html#M158-y-endpoint,both_exact_fail correct_sign_missed_endpoint,94db712ac8,M158,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-11.97768319373364,1,1,9,-1.0255792140960693,-13.072492599487305
+Explore.html#M159-x-direction,correct_sign_missed_endpoint,1981e763cc,M159,x,direction,0,1,1,1,0,1,1,1,1,0,1,18.00859493033809,1,1,12,14.639330863952637,16.121013641357422
+Explore.html#M159-x-endpoint,both_exact_fail correct_sign_missed_endpoint,1981e763cc,M159,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,18.00859493033809,1,1,12,14.639330863952637,16.121013641357422
+Explore.html#M159-y-direction,guided_repair both_exact_fail,1981e763cc,M159,y,direction,0,0,0,0,0,0,0,0,0,0,0,-15.09033810120713,1,1,12,1.1367930173873901,-9.690674781799316
+Explore.html#M159-y-endpoint,guided_repair both_exact_fail,1981e763cc,M159,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-15.09033810120713,1,1,12,1.1367930173873901,-9.690674781799316
+Explore.html#M160-x-direction,guided_repair fixed,7f1723f0d5,M160,x,direction,0,0,1,1,0,0,0,0,1,0,0,22.780431936309682,1,1,2,-0.765655517578125,23.5872745513916
+Explore.html#M160-x-endpoint,guided_repair both_exact_fail,7f1723f0d5,M160,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,22.780431936309682,1,1,2,-0.765655517578125,23.5872745513916
+Explore.html#M160-y-direction,both_exact_fail correct_sign_missed_endpoint,7f1723f0d5,M160,y,direction,0,0,0,0,0,0,0,0,0,0,1,-23.99223489024932,1,1,2,-1.3826831579208374,-15.380476951599121
+Explore.html#M160-y-endpoint,both_exact_fail correct_sign_missed_endpoint,7f1723f0d5,M160,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-23.99223489024932,1,1,2,-1.3826831579208374,-15.380476951599121
+Explore.html#S001a-x-direction,opposite,24440e0ac7,S001a,x,direction,0,1,1,1,0,1,1,1,1,1,1,-23.745445274874598,1,1,14,-24.669322967529297,-37.61431884765625
+Explore.html#S001a-x-endpoint,both_exact_fail opposite,24440e0ac7,S001a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-23.745445274874598,1,1,14,-24.669322967529297,-37.61431884765625
+Explore.html#S001b-x-direction,correct_sign_missed_endpoint opposite,24440e0ac7,S001b,x,direction,0,1,1,1,0,1,0,1,1,0,1,15.7312214228471,1,1,0,7.698313236236572,10.958415031433105
+Explore.html#S001b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,24440e0ac7,S001b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,15.7312214228471,1,1,0,7.698313236236572,10.958415031433105
+Explore.html#S002a-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,76a75f4eee,S002a,y,direction,0,0,0,0,0,0,0,0,0,0,1,14.86244325641259,1,1,11,6.306406497955322,14.032938957214355
+Explore.html#S002a-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,76a75f4eee,S002a,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,14.86244325641259,1,1,11,6.306406497955322,14.032938957214355
+Explore.html#S002b-y-direction,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,76a75f4eee,S002b,y,direction,0,0,0,0,0,0,0,0,0,1,0,-17.3871841820946,1,1,12,2.009270191192627,-10.668132781982422
+Explore.html#S002b-y-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,76a75f4eee,S002b,y,endpoint,0,0,0,0,0,0,0,0,0,1,0,-17.3871841820946,1,1,12,2.009270191192627,-10.668132781982422
+Explore.html#S003a-x-direction,guided_repair fixed wrong_sign_hit_endpoints opposite,d65a7bae86,S003a,x,direction,0,0,1,1,0,0,0,0,1,1,0,23.02352142669322,1,1,14,-0.8762341737747192,12.722174644470215
+Explore.html#S003a-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,d65a7bae86,S003a,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,23.02352142669322,1,1,14,-0.8762341737747192,12.722174644470215
+Explore.html#S003b-x-direction,guided_repair fixed opposite,d65a7bae86,S003b,x,direction,0,0,1,1,0,0,1,0,1,0,0,-30.546659156299967,1,1,6,8.568079948425293,-13.037620544433594
+Explore.html#S003b-x-endpoint,guided_repair both_exact_fail opposite,d65a7bae86,S003b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-30.546659156299967,1,1,6,8.568079948425293,-13.037620544433594
+Explore.html#S004a-x-direction,guided_miss fixed opposite,a0e6da5ba2,S004a,x,direction,0,0,0,1,0,0,0,0,1,0,0,10.46869529862822,0,1,12,-7.55140495300293,-3.724080801010132
+Explore.html#S004a-x-endpoint,guided_miss both_exact_fail opposite,a0e6da5ba2,S004a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,10.46869529862822,0,1,12,-7.55140495300293,-3.724080801010132
+Explore.html#S004b-x-direction,correct_sign_missed_endpoint opposite,a0e6da5ba2,S004b,x,direction,0,1,1,1,0,1,1,1,1,0,1,-10.593718637098547,1,1,10,-2.912752151489258,-6.532024383544922
+Explore.html#S004b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,a0e6da5ba2,S004b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-10.593718637098547,1,1,10,-2.912752151489258,-6.532024383544922
+Explore.html#S005a-y-direction,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,01c76f0a82,S005a,y,direction,0,0,0,0,0,0,0,0,0,1,0,10.654202871758613,1,1,14,-6.243769645690918,1.1198434829711914
+Explore.html#S005a-y-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,01c76f0a82,S005a,y,endpoint,0,0,0,0,0,0,0,0,0,1,0,10.654202871758613,1,1,14,-6.243769645690918,1.1198434829711914
+Explore.html#S005b-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,01c76f0a82,S005b,y,direction,0,0,0,0,0,0,0,0,0,0,1,-18.418903630158063,1,1,9,-5.824038028717041,-31.31080436706543
+Explore.html#S005b-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,01c76f0a82,S005b,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-18.418903630158063,1,1,9,-5.824038028717041,-31.31080436706543
+Explore.html#S006a-x-direction,opposite,71d2665f35,S006a,x,direction,0,1,1,1,0,0,1,1,1,1,1,-37.95074709083251,1,1,14,-14.036935806274414,-32.090980529785156
+Explore.html#S006a-x-endpoint,both_exact_fail opposite,71d2665f35,S006a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-37.95074709083251,1,1,14,-14.036935806274414,-32.090980529785156
+Explore.html#S006b-x-direction,opposite,71d2665f35,S006b,x,direction,0,1,1,1,0,1,1,1,1,1,1,11.966052819777957,1,1,14,0.9144290685653687,8.150732040405273
+Explore.html#S006b-x-endpoint,both_exact_fail opposite,71d2665f35,S006b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,11.966052819777957,1,1,14,0.9144290685653687,8.150732040405273
+Explore.html#S007a-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,f22d21f1f1,S007a,y,direction,0,0,0,0,0,0,0,0,0,0,1,-14.00293798320449,1,1,2,-7.528548240661621,-17.585195541381836
+Explore.html#S007a-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,f22d21f1f1,S007a,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-14.00293798320449,1,1,2,-7.528548240661621,-17.585195541381836
+Explore.html#S007b-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,f22d21f1f1,S007b,y,direction,0,0,0,0,0,0,0,0,0,0,1,18.957136840316252,1,1,3,0.04734158515930176,21.195213317871094
+Explore.html#S007b-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,f22d21f1f1,S007b,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,18.957136840316252,1,1,3,0.04734158515930176,21.195213317871094
+Explore.html#S008a-x-direction,opposite,720e7a5f1e,S008a,x,direction,0,1,1,1,0,1,0,1,1,1,1,-14.811871122557015,1,1,14,-14.944265365600586,-11.452564239501953
+Explore.html#S008a-x-endpoint,both_exact_fail opposite,720e7a5f1e,S008a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-14.811871122557015,1,1,14,-14.944265365600586,-11.452564239501953
+Explore.html#S008b-x-direction,opposite,720e7a5f1e,S008b,x,direction,0,1,1,1,0,0,1,1,1,1,1,39.63851931889221,1,1,13,19.06497573852539,27.0645751953125
+Explore.html#S008b-x-endpoint,both_exact_fail opposite,720e7a5f1e,S008b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,39.63851931889221,1,1,13,19.06497573852539,27.0645751953125
+Explore.html#S009a-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,e3d5b2cd21,S009a,y,direction,0,0,0,0,0,0,0,0,0,0,1,23.97459153233143,1,1,0,15.02827262878418,24.27773094177246
+Explore.html#S009a-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,e3d5b2cd21,S009a,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,23.97459153233143,1,1,0,15.02827262878418,24.27773094177246
+Explore.html#S009b-y-direction,guided_repair both_exact_fail opposite,e3d5b2cd21,S009b,y,direction,0,0,0,0,0,0,0,0,0,0,0,-47.90318653361965,1,1,3,6.369876861572266,-39.58428955078125
+Explore.html#S009b-y-endpoint,guided_repair both_exact_fail opposite,e3d5b2cd21,S009b,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-47.90318653361965,1,1,3,6.369876861572266,-39.58428955078125
+Explore.html#S010a-x-direction,correct_sign_missed_endpoint opposite,c16f09cb63,S010a,x,direction,0,1,1,1,0,1,1,1,1,0,1,10.711377860702768,1,1,11,13.695337295532227,16.706073760986328
+Explore.html#S010a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,c16f09cb63,S010a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,10.711377860702768,1,1,11,13.695337295532227,16.706073760986328
+Explore.html#S010b-x-direction,guided_repair fixed opposite,c16f09cb63,S010b,x,direction,0,0,1,1,0,0,0,0,1,0,0,-53.34278408817387,1,1,4,3.4146182537078857,-33.998416900634766
+Explore.html#S010b-x-endpoint,guided_repair both_exact_fail opposite,c16f09cb63,S010b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-53.34278408817387,1,1,4,3.4146182537078857,-33.998416900634766
+Explore.html#S011a-x-direction,correct_sign_missed_endpoint opposite,ae1bcbd423,S011a,x,direction,0,1,1,1,0,1,1,1,1,0,1,-58.74718796786193,1,1,11,-14.346898078918457,-33.47934341430664
+Explore.html#S011a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,ae1bcbd423,S011a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-58.74718796786193,1,1,11,-14.346898078918457,-33.47934341430664
+Explore.html#S011b-x-direction,correct_sign_missed_endpoint opposite,ae1bcbd423,S011b,x,direction,0,1,1,1,0,0,1,1,1,0,1,101.14149436016235,1,1,2,5.3071818351745605,66.1854019165039
+Explore.html#S011b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,ae1bcbd423,S011b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,101.14149436016235,1,1,2,5.3071818351745605,66.1854019165039
+Explore.html#S012a-x-direction,correct_sign_missed_endpoint opposite,2bab50f9a7,S012a,x,direction,0,1,1,1,0,0,0,1,1,0,1,-19.317119080338216,1,1,4,-12.427614212036133,-10.973371505737305
+Explore.html#S012a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,2bab50f9a7,S012a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-19.317119080338216,1,1,4,-12.427614212036133,-10.973371505737305
+Explore.html#S012b-x-direction,correct_sign_missed_endpoint opposite,2bab50f9a7,S012b,x,direction,0,1,1,1,0,1,1,1,1,0,1,24.280746888530615,1,1,1,6.629617214202881,18.193952560424805
+Explore.html#S012b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,2bab50f9a7,S012b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,24.280746888530615,1,1,1,6.629617214202881,18.193952560424805
+Explore.html#S013a-x-direction,guided_repair fixed opposite,e33c18412a,S013a,x,direction,0,0,1,1,0,0,1,0,1,0,0,91.55757190470253,1,1,5,-10.489612579345703,65.20115661621094
+Explore.html#S013a-x-endpoint,guided_repair both_exact_fail opposite,e33c18412a,S013a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,91.55757190470253,1,1,5,-10.489612579345703,65.20115661621094
+Explore.html#S013b-x-direction,guided_repair fixed opposite,e33c18412a,S013b,x,direction,0,0,1,1,0,0,1,0,1,0,0,-71.41878261759965,1,1,5,12.447566032409668,-47.9701042175293
+Explore.html#S013b-x-endpoint,guided_repair both_exact_fail opposite,e33c18412a,S013b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-71.41878261759965,1,1,5,12.447566032409668,-47.9701042175293
+Explore.html#S014a-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,a36e8c79d8,S014a,y,direction,0,0,0,0,0,0,0,0,0,0,1,25.07618642614716,1,1,4,8.76745891571045,20.845849990844727
+Explore.html#S014a-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,a36e8c79d8,S014a,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,25.07618642614716,1,1,4,8.76745891571045,20.845849990844727
+Explore.html#S014b-y-direction,guided_repair both_exact_fail opposite,a36e8c79d8,S014b,y,direction,0,0,0,0,0,0,0,0,0,0,0,-12.049930469150262,1,1,0,10.791840553283691,-25.661518096923828
+Explore.html#S014b-y-endpoint,guided_repair both_exact_fail opposite,a36e8c79d8,S014b,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-12.049930469150262,1,1,0,10.791840553283691,-25.661518096923828
+Explore.html#S015a-x-direction,correct_sign_missed_endpoint opposite,72cac683e4,S015a,x,direction,0,1,1,1,0,1,1,1,1,0,1,36.449724105551695,1,1,9,21.08041000366211,30.39849090576172
+Explore.html#S015a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,72cac683e4,S015a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,36.449724105551695,1,1,9,21.08041000366211,30.39849090576172
+Explore.html#S015b-x-direction,guided_repair fixed opposite,72cac683e4,S015b,x,direction,0,0,1,1,0,0,1,0,1,0,0,-38.61532867175379,1,1,9,9.891498565673828,-19.016803741455078
+Explore.html#S015b-x-endpoint,guided_repair both_exact_fail opposite,72cac683e4,S015b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-38.61532867175379,1,1,9,9.891498565673828,-19.016803741455078
+Explore.html#S016a-x-direction,guided_repair fixed opposite,72552a07c9,S016a,x,direction,0,0,1,1,0,0,0,0,1,0,0,20.244817412321765,1,1,12,-6.323113918304443,5.807428359985352
+Explore.html#S016a-x-endpoint,guided_repair both_exact_fail opposite,72552a07c9,S016a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,20.244817412321765,1,1,12,-6.323113918304443,5.807428359985352
+Explore.html#S016b-x-direction,correct_sign_missed_endpoint opposite,72552a07c9,S016b,x,direction,0,1,1,1,0,1,0,1,1,0,1,-11.909720224139079,1,1,6,-12.075990676879883,-13.588432312011719
+Explore.html#S016b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,72552a07c9,S016b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-11.909720224139079,1,1,6,-12.075990676879883,-13.588432312011719
+Explore.html#S017a-x-direction,correct_sign_missed_endpoint opposite,e1561d6d4b,S017a,x,direction,0,1,1,1,0,1,1,1,1,0,1,-19.629702488036784,1,1,9,-5.5653204917907715,-16.668701171875
+Explore.html#S017a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,e1561d6d4b,S017a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-19.629702488036784,1,1,9,-5.5653204917907715,-16.668701171875
+Explore.html#S017b-x-direction,correct_sign_missed_endpoint opposite,e1561d6d4b,S017b,x,direction,0,1,1,1,0,1,1,1,1,0,1,22.01528233819398,1,1,4,19.088472366333008,27.645652770996094
+Explore.html#S017b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,e1561d6d4b,S017b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,22.01528233819398,1,1,4,19.088472366333008,27.645652770996094
+Explore.html#S018a-x-direction,opposite,0a8c467cc3,S018a,x,direction,0,1,1,1,0,1,0,1,1,1,1,-37.809196226754494,1,1,12,-9.183563232421875,-27.472305297851562
+Explore.html#S018a-x-endpoint,both_exact_fail opposite,0a8c467cc3,S018a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-37.809196226754494,1,1,12,-9.183563232421875,-27.472305297851562
+Explore.html#S018b-x-direction,guided_repair fixed opposite,0a8c467cc3,S018b,x,direction,0,0,1,1,0,0,1,0,1,0,0,30.474907714332105,1,1,3,-5.8559393882751465,31.181594848632812
+Explore.html#S018b-x-endpoint,guided_repair both_exact_fail opposite,0a8c467cc3,S018b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,30.474907714332105,1,1,3,-5.8559393882751465,31.181594848632812
+Explore.html#S019a-x-direction,fixed correct_sign_missed_endpoint opposite,a50eb5a0ea,S019a,x,direction,0,0,1,1,0,0,0,0,1,0,1,32.55283529672974,1,1,8,0.2661566734313965,12.217552185058594
+Explore.html#S019a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,a50eb5a0ea,S019a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,32.55283529672974,1,1,8,0.2661566734313965,12.217552185058594
+Explore.html#S019b-x-direction,correct_sign_missed_endpoint opposite,a50eb5a0ea,S019b,x,direction,0,1,1,1,0,1,1,1,1,0,1,-30.459325112739528,1,1,4,-0.9763675928115845,-15.143267631530762
+Explore.html#S019b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,a50eb5a0ea,S019b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-30.459325112739528,1,1,4,-0.9763675928115845,-15.143267631530762
+Explore.html#S020a-x-direction,guided_repair fixed wrong_sign_hit_endpoints opposite,75b09ce005,S020a,x,direction,0,0,1,1,0,0,1,0,1,1,0,11.133443051258013,1,1,11,-2.5171163082122803,5.6777520179748535
+Explore.html#S020a-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,75b09ce005,S020a,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,11.133443051258013,1,1,11,-2.5171163082122803,5.6777520179748535
+Explore.html#S020b-x-direction,correct_sign_missed_endpoint opposite,75b09ce005,S020b,x,direction,0,1,1,1,0,1,1,1,1,0,1,-17.540885688660495,1,1,13,-7.666982173919678,-18.60413932800293
+Explore.html#S020b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,75b09ce005,S020b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-17.540885688660495,1,1,13,-7.666982173919678,-18.60413932800293
+Explore.html#S021a-x-direction,guided_miss fixed opposite,aa85278334,S021a,x,direction,0,0,0,1,0,0,1,0,1,0,0,-12.331449679034353,0,1,3,18.621156692504883,0.4201951026916504
+Explore.html#S021a-x-endpoint,guided_miss both_exact_fail opposite,aa85278334,S021a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-12.331449679034353,0,1,3,18.621156692504883,0.4201951026916504
+Explore.html#S021b-x-direction,opposite,aa85278334,S021b,x,direction,0,1,1,1,0,1,1,1,1,1,1,37.766621650557425,1,1,14,11.94898509979248,27.18085479736328
+Explore.html#S021b-x-endpoint,both_exact_fail opposite,aa85278334,S021b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,37.766621650557425,1,1,14,11.94898509979248,27.18085479736328
+Explore.html#S022a-x-direction,opposite,189ac8208a,S022a,x,direction,0,1,1,1,0,0,1,1,1,1,1,29.46512718943258,1,1,14,15.596355438232422,25.293472290039062
+Explore.html#S022a-x-endpoint,both_exact_fail opposite,189ac8208a,S022a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,29.46512718943258,1,1,14,15.596355438232422,25.293472290039062
+Explore.html#S022b-x-direction,correct_sign_missed_endpoint opposite,189ac8208a,S022b,x,direction,0,1,1,1,0,0,1,1,1,0,1,-46.151826033931656,1,1,4,-3.1672720909118652,-32.986881256103516
+Explore.html#S022b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,189ac8208a,S022b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-46.151826033931656,1,1,4,-3.1672720909118652,-32.986881256103516
+Explore.html#S023a-y-direction,guided_miss both_exact_fail opposite,479f5d7ef6,S023a,y,direction,0,0,0,0,0,0,0,0,0,0,0,9.903337396679433,0,1,5,-5.422776222229004,-3.1992719173431396
+Explore.html#S023a-y-endpoint,guided_miss both_exact_fail opposite,479f5d7ef6,S023a,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,9.903337396679433,0,1,5,-5.422776222229004,-3.1992719173431396
+Explore.html#S023b-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,479f5d7ef6,S023b,y,direction,0,0,0,0,0,0,0,0,0,0,1,-15.696441610129135,1,1,8,-15.984034538269043,-7.1337971687316895
+Explore.html#S023b-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,479f5d7ef6,S023b,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-15.696441610129135,1,1,8,-15.984034538269043,-7.1337971687316895
+Explore.html#S024a-x-direction,opposite,b9f43ef41e,S024a,x,direction,0,1,1,1,0,1,1,1,1,1,1,22.013668431200184,1,1,14,8.041448593139648,12.386869430541992
+Explore.html#S024a-x-endpoint,both_exact_fail opposite,b9f43ef41e,S024a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,22.013668431200184,1,1,14,8.041448593139648,12.386869430541992
+Explore.html#S024b-x-direction,opposite,b9f43ef41e,S024b,x,direction,0,1,1,1,0,0,1,1,1,1,1,-11.954704911134996,1,1,14,-1.265454649925232,-18.096952438354492
+Explore.html#S024b-x-endpoint,both_exact_fail opposite,b9f43ef41e,S024b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-11.954704911134996,1,1,14,-1.265454649925232,-18.096952438354492
+Explore.html#S025a-y-direction,guided_miss both_exact_fail opposite,8e1848197c,S025a,y,direction,0,0,0,0,0,0,0,0,0,1,1,9.705441193348712,0,1,14,4.597257137298584,-0.2166217565536499
+Explore.html#S025a-y-endpoint,guided_miss both_exact_fail opposite,8e1848197c,S025a,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,9.705441193348712,0,1,14,4.597257137298584,-0.2166217565536499
+Explore.html#S025b-y-direction,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,8e1848197c,S025b,y,direction,0,0,0,0,0,0,0,0,0,1,0,-12.712147241995645,1,1,14,11.979694366455078,-9.279891967773438
+Explore.html#S025b-y-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,8e1848197c,S025b,y,endpoint,0,0,0,0,0,0,0,0,0,1,0,-12.712147241995645,1,1,14,11.979694366455078,-9.279891967773438
+Explore.html#S026a-x-direction,opposite,85b1eda0d9,S026a,x,direction,0,1,1,1,0,1,0,1,1,1,1,-10.630546154182525,1,1,14,-2.726872205734253,-3.734703540802002
+Explore.html#S026a-x-endpoint,both_exact_fail opposite,85b1eda0d9,S026a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-10.630546154182525,1,1,14,-2.726872205734253,-3.734703540802002
+Explore.html#S026b-x-direction,correct_sign_missed_endpoint opposite,85b1eda0d9,S026b,x,direction,0,1,1,1,0,1,1,1,1,0,1,23.381193075333,1,1,9,6.962876319885254,12.292047500610352
+Explore.html#S026b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,85b1eda0d9,S026b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,23.381193075333,1,1,9,6.962876319885254,12.292047500610352
+Explore.html#S027a-x-direction,correct_sign_missed_endpoint opposite,d86101499c,S027a,x,direction,0,1,1,1,0,1,1,1,1,0,1,-15.83263262673492,1,1,4,-3.4387147426605225,-8.066654205322266
+Explore.html#S027a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,d86101499c,S027a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-15.83263262673492,1,1,4,-3.4387147426605225,-8.066654205322266
+Explore.html#S027b-x-direction,guided_repair fixed opposite,d86101499c,S027b,x,direction,0,0,1,1,0,0,1,0,1,0,0,9.659961609116806,1,1,10,-8.975296020507812,6.89117431640625
+Explore.html#S027b-x-endpoint,guided_repair both_exact_fail opposite,d86101499c,S027b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,9.659961609116806,1,1,10,-8.975296020507812,6.89117431640625
+Explore.html#S028a-y-direction,guided_repair both_exact_fail opposite,6e36e4929a,S028a,y,direction,0,0,0,0,0,0,0,0,0,0,0,-11.101925303839565,1,1,5,6.20550537109375,-8.922811508178711
+Explore.html#S028a-y-endpoint,guided_repair both_exact_fail opposite,6e36e4929a,S028a,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-11.101925303839565,1,1,5,6.20550537109375,-8.922811508178711
+Explore.html#S028b-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,6e36e4929a,S028b,y,direction,0,0,0,0,0,0,0,0,0,0,1,31.37163637225477,1,1,8,8.068310737609863,30.02094841003418
+Explore.html#S028b-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,6e36e4929a,S028b,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,31.37163637225477,1,1,8,8.068310737609863,30.02094841003418
+Explore.html#S029a-x-direction,opposite,f05b189097,S029a,x,direction,0,1,1,1,0,1,1,1,1,1,1,-13.941730818612896,1,1,14,-7.69509744644165,-10.790362358093262
+Explore.html#S029a-x-endpoint,both_exact_fail opposite,f05b189097,S029a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-13.941730818612896,1,1,14,-7.69509744644165,-10.790362358093262
+Explore.html#S029b-x-direction,guided_repair fixed opposite,f05b189097,S029b,x,direction,0,0,1,1,0,0,1,0,1,0,0,11.12986308051584,1,1,8,-3.8850057125091553,10.283021926879883
+Explore.html#S029b-x-endpoint,guided_repair both_exact_fail opposite,f05b189097,S029b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,11.12986308051584,1,1,8,-3.8850057125091553,10.283021926879883
+Explore.html#S030a-x-direction,correct_sign_missed_endpoint opposite,081d8250cb,S030a,x,direction,0,1,1,1,0,0,1,1,1,0,1,23.924911221500608,1,1,9,3.139615774154663,12.439488410949707
+Explore.html#S030a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,081d8250cb,S030a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,23.924911221500608,1,1,9,3.139615774154663,12.439488410949707
+Explore.html#S030b-x-direction,opposite,081d8250cb,S030b,x,direction,0,1,1,1,0,1,1,1,1,1,1,-20.57551297393252,1,1,14,-7.660367012023926,-13.662797927856445
+Explore.html#S030b-x-endpoint,both_exact_fail opposite,081d8250cb,S030b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-20.57551297393252,1,1,14,-7.660367012023926,-13.662797927856445
+Explore.html#S031a-x-direction,opposite,b27b28d581,S031a,x,direction,0,1,1,1,0,1,1,1,1,1,1,86.62878575622521,1,1,14,66.01824951171875,75.92985534667969
+Explore.html#S031a-x-endpoint,both_exact_fail opposite,b27b28d581,S031a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,86.62878575622521,1,1,14,66.01824951171875,75.92985534667969
+Explore.html#S031b-x-direction,correct_sign_missed_endpoint opposite,b27b28d581,S031b,x,direction,0,1,1,1,0,0,1,1,1,0,1,-71.79410329976623,1,1,12,-3.657498598098755,-59.01411056518555
+Explore.html#S031b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,b27b28d581,S031b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-71.79410329976623,1,1,12,-3.657498598098755,-59.01411056518555
+Explore.html#S032a-x-direction,opposite,c4272227b0,S032a,x,direction,0,1,1,1,0,0,1,1,1,1,1,30.87806696175616,1,1,14,13.101641654968262,21.127304077148438
+Explore.html#S032a-x-endpoint,both_exact_fail opposite,c4272227b0,S032a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,30.87806696175616,1,1,14,13.101641654968262,21.127304077148438
+Explore.html#S032b-x-direction,opposite,c4272227b0,S032b,x,direction,0,1,1,1,0,0,1,1,1,1,1,-24.629527010855504,1,1,14,-17.88225555419922,-17.13330078125
+Explore.html#S032b-x-endpoint,both_exact_fail opposite,c4272227b0,S032b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-24.629527010855504,1,1,14,-17.88225555419922,-17.13330078125
+Explore.html#S033a-x-direction,correct_sign_missed_endpoint opposite,5fba90767d,S033a,x,direction,0,1,1,1,0,1,0,1,1,0,1,-21.167842631985692,1,1,13,-8.497337341308594,-18.88707733154297
+Explore.html#S033a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,5fba90767d,S033a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-21.167842631985692,1,1,13,-8.497337341308594,-18.88707733154297
+Explore.html#S033b-x-direction,correct_sign_missed_endpoint opposite,5fba90767d,S033b,x,direction,0,1,1,1,0,1,1,1,1,0,1,78.30270056278697,1,1,6,19.6964054107666,57.46185302734375
+Explore.html#S033b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,5fba90767d,S033b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,78.30270056278697,1,1,6,19.6964054107666,57.46185302734375
+Explore.html#S034a-x-direction,opposite,7c73340ab7,S034a,x,direction,0,1,1,1,0,0,1,1,1,1,1,-37.05922286523467,1,1,14,-18.7918643951416,-29.459787368774414
+Explore.html#S034a-x-endpoint,both_exact_fail opposite,7c73340ab7,S034a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-37.05922286523467,1,1,14,-18.7918643951416,-29.459787368774414
+Explore.html#S034b-x-direction,guided_miss fixed opposite,7c73340ab7,S034b,x,direction,0,0,0,1,0,0,0,0,1,0,0,12.552536010512085,0,1,12,-8.971619606018066,-2.677731513977051
+Explore.html#S034b-x-endpoint,guided_miss both_exact_fail opposite,7c73340ab7,S034b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,12.552536010512085,0,1,12,-8.971619606018066,-2.677731513977051
+Explore.html#S035a-x-direction,fixed correct_sign_missed_endpoint opposite,da6003fc72,S035a,x,direction,0,0,1,1,0,1,1,1,1,0,1,-38.1271079180369,1,1,3,-0.19919008016586304,-20.48158836364746
+Explore.html#S035a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,da6003fc72,S035a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-38.1271079180369,1,1,3,-0.19919008016586304,-20.48158836364746
+Explore.html#S035b-x-direction,opposite,da6003fc72,S035b,x,direction,0,1,1,1,0,1,0,1,1,1,1,11.932205484172115,1,1,14,9.545065879821777,5.545511245727539
+Explore.html#S035b-x-endpoint,both_exact_fail opposite,da6003fc72,S035b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,11.932205484172115,1,1,14,9.545065879821777,5.545511245727539
+Explore.html#S036a-x-direction,correct_sign_missed_endpoint opposite,b2ce7699e3,S036a,x,direction,0,1,1,1,0,1,1,1,1,0,1,33.83229255556114,1,1,0,5.951934814453125,30.577842712402344
+Explore.html#S036a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,b2ce7699e3,S036a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,33.83229255556114,1,1,0,5.951934814453125,30.577842712402344
+Explore.html#S036b-x-direction,correct_sign_missed_endpoint opposite,b2ce7699e3,S036b,x,direction,0,1,1,1,0,0,1,1,1,0,1,-25.958400665051315,1,1,0,-12.735540390014648,-16.031736373901367
+Explore.html#S036b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,b2ce7699e3,S036b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-25.958400665051315,1,1,0,-12.735540390014648,-16.031736373901367
+Explore.html#S037a-x-direction,correct_sign_missed_endpoint opposite,99fecd4efb,S037a,x,direction,0,1,1,1,0,0,1,1,1,0,1,22.914940764647525,1,1,13,15.117170333862305,12.308192253112793
+Explore.html#S037a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,99fecd4efb,S037a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,22.914940764647525,1,1,13,15.117170333862305,12.308192253112793
+Explore.html#S037b-x-direction,guided_repair fixed opposite,99fecd4efb,S037b,x,direction,0,0,1,1,0,0,1,0,1,0,0,-9.985705933226711,1,1,10,1.7565569877624512,-5.145334243774414
+Explore.html#S037b-x-endpoint,guided_repair both_exact_fail opposite,99fecd4efb,S037b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-9.985705933226711,1,1,10,1.7565569877624512,-5.145334243774414
+Explore.html#S038a-x-direction,guided_repair fixed wrong_sign_hit_endpoints opposite,377db65f60,S038a,x,direction,0,0,1,1,0,0,1,0,1,1,0,-27.695032545113605,1,1,14,9.2335844039917,-19.317249298095703
+Explore.html#S038a-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,377db65f60,S038a,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,-27.695032545113605,1,1,14,9.2335844039917,-19.317249298095703
+Explore.html#S038b-x-direction,opposite,377db65f60,S038b,x,direction,0,1,1,1,0,0,1,1,1,1,1,46.14018258670056,1,1,14,6.395946979522705,28.46920394897461
+Explore.html#S038b-x-endpoint,both_exact_fail opposite,377db65f60,S038b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,46.14018258670056,1,1,14,6.395946979522705,28.46920394897461
+Explore.html#S039a-y-direction,guided_repair both_exact_fail opposite,0f2ab8b1ff,S039a,y,direction,0,0,0,0,0,0,0,0,0,0,0,-10.113146263207796,1,1,4,5.777815341949463,-7.230769157409668
+Explore.html#S039a-y-endpoint,guided_repair both_exact_fail opposite,0f2ab8b1ff,S039a,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-10.113146263207796,1,1,4,5.777815341949463,-7.230769157409668
+Explore.html#S039b-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,0f2ab8b1ff,S039b,y,direction,0,0,0,0,0,0,0,0,0,0,1,23.992838282992956,1,1,4,2.1188206672668457,19.307342529296875
+Explore.html#S039b-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,0f2ab8b1ff,S039b,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,23.992838282992956,1,1,4,2.1188206672668457,19.307342529296875
+Explore.html#S040a-x-direction,correct_sign_missed_endpoint opposite,04474174a4,S040a,x,direction,0,1,1,1,0,1,1,1,1,0,1,-29.16876433219754,1,1,10,-9.288724899291992,-20.75393295288086
+Explore.html#S040a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,04474174a4,S040a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-29.16876433219754,1,1,10,-9.288724899291992,-20.75393295288086
+Explore.html#S040b-x-direction,guided_repair fixed opposite,04474174a4,S040b,x,direction,0,0,1,1,0,0,1,0,1,0,0,11.672656416369179,1,1,6,-9.015066146850586,2.564626693725586
+Explore.html#S040b-x-endpoint,guided_repair both_exact_fail opposite,04474174a4,S040b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,11.672656416369179,1,1,6,-9.015066146850586,2.564626693725586
+Explore.html#S041a-x-direction,correct_sign_missed_endpoint opposite,b40b25055c,S041a,x,direction,0,1,1,1,0,1,1,1,1,0,1,-39.270016437708506,1,1,9,-7.053939342498779,-18.944547653198242
+Explore.html#S041a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,b40b25055c,S041a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-39.270016437708506,1,1,9,-7.053939342498779,-18.944547653198242
+Explore.html#S041b-x-direction,correct_sign_missed_endpoint opposite,b40b25055c,S041b,x,direction,0,1,1,1,0,1,0,1,1,0,1,21.93412329004746,1,1,6,10.347956657409668,14.035940170288086
+Explore.html#S041b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,b40b25055c,S041b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,21.93412329004746,1,1,6,10.347956657409668,14.035940170288086
+Explore.html#S042a-x-direction,guided_repair fixed opposite,7a446a51e9,S042a,x,direction,0,0,1,1,0,0,1,0,1,0,0,90.17837220240565,1,1,5,-11.547470092773438,73.86434173583984
+Explore.html#S042a-x-endpoint,guided_repair both_exact_fail opposite,7a446a51e9,S042a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,90.17837220240565,1,1,5,-11.547470092773438,73.86434173583984
+Explore.html#S042b-x-direction,opposite,7a446a51e9,S042b,x,direction,0,1,1,1,0,1,1,1,1,1,1,-12.28975004050443,1,1,11,-2.1883440017700195,-7.999096870422363
+Explore.html#S042b-x-endpoint,both_exact_fail opposite,7a446a51e9,S042b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-12.28975004050443,1,1,11,-2.1883440017700195,-7.999096870422363
+Explore.html#S043a-x-direction,correct_sign_missed_endpoint opposite,81a58d2c6b,S043a,x,direction,0,1,1,1,0,1,1,1,1,0,1,29.14407984266869,1,1,10,1.308139443397522,19.165740966796875
+Explore.html#S043a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,81a58d2c6b,S043a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,29.14407984266869,1,1,10,1.308139443397522,19.165740966796875
+Explore.html#S043b-x-direction,guided_repair fixed opposite,81a58d2c6b,S043b,x,direction,0,0,1,1,0,0,1,0,1,0,0,-23.60339072461018,1,1,7,2.9826924800872803,-30.98177146911621
+Explore.html#S043b-x-endpoint,guided_repair both_exact_fail opposite,81a58d2c6b,S043b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-23.60339072461018,1,1,7,2.9826924800872803,-30.98177146911621
+Explore.html#S044a-x-direction,guided_repair fixed wrong_sign_hit_endpoints opposite,c9188f4980,S044a,x,direction,0,0,1,1,0,0,0,0,1,1,0,-13.91144321998972,1,1,14,1.811310887336731,-5.719839572906494
+Explore.html#S044a-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,c9188f4980,S044a,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,-13.91144321998972,1,1,14,1.811310887336731,-5.719839572906494
+Explore.html#S044b-x-direction,guided_repair fixed opposite,c9188f4980,S044b,x,direction,0,0,1,1,0,0,0,0,1,0,0,13.73916977089457,1,1,0,-1.1717623472213745,9.797903060913086
+Explore.html#S044b-x-endpoint,guided_repair both_exact_fail opposite,c9188f4980,S044b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,13.73916977089457,1,1,0,-1.1717623472213745,9.797903060913086
+Explore.html#S045a-x-direction,correct_sign_missed_endpoint opposite,365f459863,S045a,x,direction,0,1,1,1,0,0,1,1,1,0,1,32.57705798055203,1,1,9,19.3641300201416,26.113265991210938
+Explore.html#S045a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,365f459863,S045a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,32.57705798055203,1,1,9,19.3641300201416,26.113265991210938
+Explore.html#S045b-x-direction,correct_sign_missed_endpoint opposite,365f459863,S045b,x,direction,0,1,1,1,0,1,1,1,1,0,1,-76.75033412373764,1,1,7,-40.41520690917969,-57.83743667602539
+Explore.html#S045b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,365f459863,S045b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-76.75033412373764,1,1,7,-40.41520690917969,-57.83743667602539
+Explore.html#S046a-x-direction,opposite,ee9a7840ae,S046a,x,direction,0,1,1,1,0,1,1,1,1,1,1,-9.770845374079002,1,1,14,-20.22136878967285,-10.201628684997559
+Explore.html#S046a-x-endpoint,both_exact_fail opposite,ee9a7840ae,S046a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-9.770845374079002,1,1,14,-20.22136878967285,-10.201628684997559
+Explore.html#S046b-x-direction,guided_repair fixed opposite,ee9a7840ae,S046b,x,direction,0,0,1,1,0,0,1,0,1,0,0,61.829846293441165,1,1,10,-9.278096199035645,51.42873764038086
+Explore.html#S046b-x-endpoint,guided_repair both_exact_fail opposite,ee9a7840ae,S046b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,61.829846293441165,1,1,10,-9.278096199035645,51.42873764038086
+Explore.html#S047a-x-direction,correct_sign_missed_endpoint opposite,f54c67b9bb,S047a,x,direction,0,1,1,1,0,1,1,1,1,0,1,30.21592730126244,1,1,8,12.817373275756836,40.19461441040039
+Explore.html#S047a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,f54c67b9bb,S047a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,30.21592730126244,1,1,8,12.817373275756836,40.19461441040039
+Explore.html#S047b-x-direction,guided_repair fixed opposite,f54c67b9bb,S047b,x,direction,0,0,1,1,0,0,1,0,1,0,0,-48.477048923554165,1,1,2,1.4088447093963623,-36.70307159423828
+Explore.html#S047b-x-endpoint,guided_repair both_exact_fail opposite,f54c67b9bb,S047b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-48.477048923554165,1,1,2,1.4088447093963623,-36.70307159423828
+Explore.html#S048a-x-direction,correct_sign_missed_endpoint opposite,d38bc77e2c,S048a,x,direction,0,1,1,1,0,1,1,1,1,0,1,40.3844710180783,1,1,8,15.617637634277344,30.424345016479492
+Explore.html#S048a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,d38bc77e2c,S048a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,40.3844710180783,1,1,8,15.617637634277344,30.424345016479492
+Explore.html#S048b-x-direction,guided_repair fixed opposite,d38bc77e2c,S048b,x,direction,0,0,1,1,0,0,1,0,1,0,0,-21.592152818731734,1,1,2,16.456411361694336,-11.168139457702637
+Explore.html#S048b-x-endpoint,guided_repair both_exact_fail opposite,d38bc77e2c,S048b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-21.592152818731734,1,1,2,16.456411361694336,-11.168139457702637
+Explore.html#S049a-x-direction,correct_sign_missed_endpoint opposite,045f00aed2,S049a,x,direction,0,1,1,1,0,1,1,1,1,0,1,-83.32159999263384,1,1,10,-36.84278869628906,-58.388526916503906
+Explore.html#S049a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,045f00aed2,S049a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-83.32159999263384,1,1,10,-36.84278869628906,-58.388526916503906
+Explore.html#S049b-x-direction,correct_sign_missed_endpoint opposite,045f00aed2,S049b,x,direction,0,1,1,1,0,0,1,1,1,0,1,20.902848403898545,1,1,10,1.7915434837341309,11.969219207763672
+Explore.html#S049b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,045f00aed2,S049b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,20.902848403898545,1,1,10,1.7915434837341309,11.969219207763672
+Explore.html#S050a-x-direction,correct_sign_missed_endpoint opposite,081ae4fa44,S050a,x,direction,0,1,1,1,0,0,1,1,1,0,1,-50.77660439735115,1,1,5,-1.9076554775238037,-34.329586029052734
+Explore.html#S050a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,081ae4fa44,S050a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-50.77660439735115,1,1,5,-1.9076554775238037,-34.329586029052734
+Explore.html#S050b-x-direction,guided_repair fixed opposite,081ae4fa44,S050b,x,direction,0,0,1,1,0,0,1,0,1,0,0,25.88202180858452,1,1,4,-10.390497207641602,9.891475677490234
+Explore.html#S050b-x-endpoint,guided_repair both_exact_fail opposite,081ae4fa44,S050b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,25.88202180858452,1,1,4,-10.390497207641602,9.891475677490234
+Explore.html#S051a-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,41dab05200,S051a,y,direction,0,0,0,0,0,0,0,0,0,0,1,25.176592096188244,1,1,7,4.788618564605713,19.323123931884766
+Explore.html#S051a-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,41dab05200,S051a,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,25.176592096188244,1,1,7,4.788618564605713,19.323123931884766
+Explore.html#S051b-y-direction,guided_repair both_exact_fail opposite,41dab05200,S051b,y,direction,0,0,0,0,0,0,0,0,0,0,0,-14.215798363623307,1,1,5,0.6058837175369263,-14.522383689880371
+Explore.html#S051b-y-endpoint,guided_repair both_exact_fail opposite,41dab05200,S051b,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,-14.215798363623307,1,1,5,0.6058837175369263,-14.522383689880371
+Explore.html#S052a-x-direction,correct_sign_missed_endpoint opposite,f9e4cc5a0a,S052a,x,direction,0,1,1,1,0,1,1,1,1,0,1,76.11898155167853,1,1,5,4.429165840148926,50.774513244628906
+Explore.html#S052a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,f9e4cc5a0a,S052a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,76.11898155167853,1,1,5,4.429165840148926,50.774513244628906
+Explore.html#S052b-x-direction,guided_repair fixed wrong_sign_hit_endpoints opposite,f9e4cc5a0a,S052b,x,direction,0,0,1,1,0,0,0,0,1,1,0,-12.081164853708955,1,1,7,9.437179565429688,-11.944100379943848
+Explore.html#S052b-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,f9e4cc5a0a,S052b,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,-12.081164853708955,1,1,7,9.437179565429688,-11.944100379943848
+Explore.html#S053a-x-direction,guided_repair fixed opposite,c3be369fdb,S053a,x,direction,0,0,1,1,0,0,1,0,1,0,0,15.032255987897855,1,1,8,-9.979333877563477,18.336448669433594
+Explore.html#S053a-x-endpoint,guided_repair both_exact_fail opposite,c3be369fdb,S053a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,15.032255987897855,1,1,8,-9.979333877563477,18.336448669433594
+Explore.html#S053b-x-direction,correct_sign_missed_endpoint opposite,c3be369fdb,S053b,x,direction,0,1,1,1,0,0,1,1,1,0,1,-142.02579026823915,1,1,1,-12.83311939239502,-93.15577697753906
+Explore.html#S053b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,c3be369fdb,S053b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-142.02579026823915,1,1,1,-12.83311939239502,-93.15577697753906
+Explore.html#S054a-x-direction,correct_sign_missed_endpoint opposite,a34f440f33,S054a,x,direction,0,1,1,1,0,0,1,1,1,0,1,-63.10432833536237,1,1,11,-11.117070198059082,-42.377777099609375
+Explore.html#S054a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,a34f440f33,S054a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-63.10432833536237,1,1,11,-11.117070198059082,-42.377777099609375
+Explore.html#S054b-x-direction,correct_sign_missed_endpoint opposite,a34f440f33,S054b,x,direction,0,1,1,1,0,1,1,1,1,0,1,40.22949298827844,1,1,9,8.192254066467285,26.457820892333984
+Explore.html#S054b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,a34f440f33,S054b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,40.22949298827844,1,1,9,8.192254066467285,26.457820892333984
+Explore.html#S055a-y-direction,guided_repair both_exact_fail opposite,3f18728586,S055a,y,direction,0,0,0,0,0,0,0,0,0,0,0,20.444509914178553,1,1,6,-9.84018325805664,5.818117618560791
+Explore.html#S055a-y-endpoint,guided_repair both_exact_fail opposite,3f18728586,S055a,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,20.444509914178553,1,1,6,-9.84018325805664,5.818117618560791
+Explore.html#S055b-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,3f18728586,S055b,y,direction,0,0,0,0,0,0,0,1,0,0,1,-19.336761767168646,1,1,6,-0.29580333828926086,-24.85062026977539
+Explore.html#S055b-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,3f18728586,S055b,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-19.336761767168646,1,1,6,-0.29580333828926086,-24.85062026977539
+Explore.html#S056a-x-direction,guided_repair fixed opposite,b6b8d502d4,S056a,x,direction,0,0,1,1,0,0,1,0,1,0,0,73.14564492988606,1,1,11,-3.556231737136841,49.813018798828125
+Explore.html#S056a-x-endpoint,guided_repair both_exact_fail opposite,b6b8d502d4,S056a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,73.14564492988606,1,1,11,-3.556231737136841,49.813018798828125
+Explore.html#S056b-x-direction,guided_repair fixed opposite,b6b8d502d4,S056b,x,direction,0,0,1,1,0,0,1,0,1,0,0,-33.25828074055349,1,1,7,17.047266006469727,-15.397431373596191
+Explore.html#S056b-x-endpoint,guided_repair both_exact_fail opposite,b6b8d502d4,S056b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-33.25828074055349,1,1,7,17.047266006469727,-15.397431373596191
+Explore.html#S057a-x-direction,guided_repair fixed opposite,f0dfa18ba7,S057a,x,direction,0,0,1,1,0,0,1,0,1,0,0,-72.41761435558323,1,1,4,3.184718132019043,-41.10676574707031
+Explore.html#S057a-x-endpoint,guided_repair both_exact_fail opposite,f0dfa18ba7,S057a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-72.41761435558323,1,1,4,3.184718132019043,-41.10676574707031
+Explore.html#S057b-x-direction,guided_repair fixed opposite,f0dfa18ba7,S057b,x,direction,0,0,1,1,0,0,1,0,1,0,0,39.43952552418261,1,1,12,-8.774068832397461,26.829504013061523
+Explore.html#S057b-x-endpoint,guided_repair both_exact_fail opposite,f0dfa18ba7,S057b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,39.43952552418261,1,1,12,-8.774068832397461,26.829504013061523
+Explore.html#S058a-x-direction,guided_repair fixed opposite,9fcc256871,S058a,x,direction,0,0,1,1,0,0,1,0,1,0,0,-75.92758316740353,1,1,6,2.4414994716644287,-49.8646125793457
+Explore.html#S058a-x-endpoint,guided_repair both_exact_fail opposite,9fcc256871,S058a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-75.92758316740353,1,1,6,2.4414994716644287,-49.8646125793457
+Explore.html#S058b-x-direction,opposite,9fcc256871,S058b,x,direction,0,1,1,1,0,1,1,1,1,1,1,21.97661783801908,1,1,14,10.799789428710938,16.910356521606445
+Explore.html#S058b-x-endpoint,both_exact_fail opposite,9fcc256871,S058b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,21.97661783801908,1,1,14,10.799789428710938,16.910356521606445
+Explore.html#S059a-x-direction,guided_repair fixed opposite,6061ddbb65,S059a,x,direction,0,0,1,1,0,0,1,0,1,0,0,60.626368777254974,1,1,7,-6.3739705085754395,30.315675735473633
+Explore.html#S059a-x-endpoint,guided_repair both_exact_fail opposite,6061ddbb65,S059a,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,60.626368777254974,1,1,7,-6.3739705085754395,30.315675735473633
+Explore.html#S059b-x-direction,correct_sign_missed_endpoint opposite,6061ddbb65,S059b,x,direction,0,1,1,1,0,0,0,1,1,0,1,-18.658264209527104,1,1,5,-5.960808753967285,-7.717427730560303
+Explore.html#S059b-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,6061ddbb65,S059b,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,-18.658264209527104,1,1,5,-5.960808753967285,-7.717427730560303
+Explore.html#S060a-x-direction,opposite,91f107082e,S060a,x,direction,0,1,1,1,0,1,0,1,1,1,1,-55.55434927077336,1,1,13,-13.196283340454102,-44.973876953125
+Explore.html#S060a-x-endpoint,both_exact_fail opposite,91f107082e,S060a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-55.55434927077336,1,1,13,-13.196283340454102,-44.973876953125
+Explore.html#S060b-x-direction,guided_repair fixed wrong_sign_hit_endpoints opposite,91f107082e,S060b,x,direction,0,0,1,1,0,0,0,0,1,1,0,10.632540563082344,1,1,13,-13.410520553588867,9.325451850891113
+Explore.html#S060b-x-endpoint,guided_repair both_exact_fail wrong_sign_hit_endpoints opposite,91f107082e,S060b,x,endpoint,0,0,0,0,0,0,0,0,0,1,0,10.632540563082344,1,1,13,-13.410520553588867,9.325451850891113
+Explore.html#S061a-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,5bc77844da,S061a,y,direction,0,0,0,0,0,0,0,1,0,0,1,14.354046430574634,1,1,12,1.0571869611740112,17.913684844970703
+Explore.html#S061a-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,5bc77844da,S061a,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,14.354046430574634,1,1,12,1.0571869611740112,17.913684844970703
+Explore.html#S061b-y-direction,both_exact_fail opposite,5bc77844da,S061b,y,direction,0,0,0,0,0,0,0,0,0,1,1,-15.167680291008288,1,1,13,-10.630311965942383,-10.249300003051758
+Explore.html#S061b-y-endpoint,both_exact_fail opposite,5bc77844da,S061b,y,endpoint,0,0,0,0,0,0,0,0,0,1,1,-15.167680291008288,1,1,13,-10.630311965942383,-10.249300003051758
+Explore.html#S062a-y-direction,guided_repair both_exact_fail opposite,a6027a53cf,S062a,y,direction,0,0,0,0,0,0,0,0,0,0,0,18.00845802343332,1,1,13,-3.2391886711120605,5.358258247375488
+Explore.html#S062a-y-endpoint,guided_repair both_exact_fail opposite,a6027a53cf,S062a,y,endpoint,0,0,0,0,0,0,0,0,0,0,0,18.00845802343332,1,1,13,-3.2391886711120605,5.358258247375488
+Explore.html#S062b-y-direction,both_exact_fail correct_sign_missed_endpoint opposite,a6027a53cf,S062b,y,direction,0,0,0,0,0,0,0,1,0,0,1,-11.793785837204155,1,1,9,-6.525406837463379,-8.504922866821289
+Explore.html#S062b-y-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,a6027a53cf,S062b,y,endpoint,0,0,0,0,0,0,0,0,0,0,1,-11.793785837204155,1,1,9,-6.525406837463379,-8.504922866821289
+Explore.html#S063a-x-direction,correct_sign_missed_endpoint opposite,90c7a87887,S063a,x,direction,0,1,1,1,0,1,1,1,1,0,1,44.44055069592453,1,1,10,18.325145721435547,29.15768051147461
+Explore.html#S063a-x-endpoint,both_exact_fail correct_sign_missed_endpoint opposite,90c7a87887,S063a,x,endpoint,0,0,0,0,0,0,0,0,0,0,1,44.44055069592453,1,1,10,18.325145721435547,29.15768051147461
+Explore.html#S063b-x-direction,guided_repair fixed opposite,90c7a87887,S063b,x,direction,0,0,1,1,0,0,1,0,1,0,0,-39.06985841432539,1,1,6,20.186792373657227,-27.768068313598633
+Explore.html#S063b-x-endpoint,guided_repair both_exact_fail opposite,90c7a87887,S063b,x,endpoint,0,0,0,0,0,0,0,0,0,0,0,-39.06985841432539,1,1,6,20.186792373657227,-27.768068313598633
+Explore.html#S064a-x-direction,opposite,3ef2fa99cb,S064a,x,direction,0,1,1,1,0,1,1,1,1,1,1,-27.335982191442163,1,1,14,-11.911266326904297,-15.468483924865723
+Explore.html#S064a-x-endpoint,both_exact_fail opposite,3ef2fa99cb,S064a,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,-27.335982191442163,1,1,14,-11.911266326904297,-15.468483924865723
+Explore.html#S064b-x-direction,opposite,3ef2fa99cb,S064b,x,direction,0,1,1,1,0,0,1,1,1,1,1,11.265234369929118,1,1,14,2.158041477203369,2.6334879398345947
+Explore.html#S064b-x-endpoint,both_exact_fail opposite,3ef2fa99cb,S064b,x,endpoint,0,0,0,0,0,0,0,0,0,1,1,11.265234369929118,1,1,14,2.158041477203369,2.6334879398345947

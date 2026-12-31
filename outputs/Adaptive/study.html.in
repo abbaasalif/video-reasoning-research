@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adaptive retrieval · Before and after</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f7f2;color:#162c3d;font:16px/1.57 'Segoe UI',Arial,sans-serif}
+main,header>div{max-width:1230px;margin:auto;padding:24px clamp(18px,5vw,66px)}header{background:#102b3b;color:white}header>div{padding-top:48px;padding-bottom:36px}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.12}h1{font-size:clamp(40px,5vw,66px);margin:16px 0;max-width:900px;letter-spacing:-.02em}h2{font-size:34px;margin:12px 0}
+h3{font-size:21px;margin-bottom:8px}p{max-width:85ch}header p{font-size:20px;color:#dce9ed}nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px}
+.k,nav a{font:600 12px/1.5 'Segoe UI',sans-serif;letter-spacing:1.7px;text-transform:uppercase;color:#136354}header .k,nav a{color:#8be2cf}a{color:#036659;text-underline-offset:4px}
+section{padding:28px 0 36px;border-bottom:1px solid #cdd9d7}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.grid div{background:white;border-top:3px solid #2c8c7d;padding:18px;border-radius:4px}.grid strong{display:block;font:40px Georgia,serif;padding:8px 0}
+small,.note,footer{font-size:14px;color:#4e606c}details{padding:12px 0}summary{cursor:pointer;color:#076659;font-weight:600}
+.scroll{overflow:auto;margin:15px 0}table{font-variant-numeric:tabular-nums;font-size:14px;border-collapse:collapse;background:white;width:100%;white-space:nowrap}
+th,td{border-bottom:1px solid #dce5e1;padding:9px 11px;text-align:right}th:first-child,td:first-child{text-align:left}thead{background:#e6efec;color:#214b4b}.tot{font-weight:700;background:#eef3f1}
+aside{padding:15px 19px;background:#fff1d6;border-left:4px solid #e59d46;margin-top:16px}select,button{padding:9px;background:white;border:1px solid #a0b5b6;border-radius:4px;color:inherit;font:15px 'Segoe UI';max-width:100%;margin:3px 0}button{cursor:pointer}button:hover{background:#d2eee8}
+#item{width:100%}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two img{width:100%;display:block}.good{color:#006b55;font-weight:bold}.bad{color:#a63626}#info{padding:15px;background:white;margin:10px 0}#q{margin:0 0 8px}#opts{white-space:pre-line}
+#rail{position:relative;height:72px;margin:14px 4px 5px;background:#e3eae7}#rail i{position:absolute;width:2px;background:#147568;top:33px;height:30px}
+#rail .initial{background:#b65d25;height:18px;top:8px;width:4px}#rail .selected{background:#142d53;width:4px;top:8px;height:58px}
+#verdict,#source{margin:9px 0}.bar{display:flex;align-items:center;gap:15px;margin:8px 0}.bar span{width:180px;font-size:14px}.track{height:16px;background:#e0e9e6;flex:1}.fill{background:#198274;height:100%}.bar b{width:74px;font-variant-numeric:tabular-nums;text-align:right}
+footer{padding:22px 0}li{margin:7px 0}#boards{margin-top:8px}#details{background:#eef0eb;padding:16px}.right{float:right}
+@media(max-width:710px){.grid,.two{grid-template-columns:1fr}.bar span{width:115px}.bar b{width:55px}main{padding-top:4px}nav{gap:10px}th,td{padding:7px}body{font-size:15px}.right{float:none}}
+</style>
+<header><div><div class="k">Temporal reasoning &nbsp; / &nbsp; NExT-QA + Video-MME &nbsp; / &nbsp; December 2026</div>
+<h1>Where should a video model look?</h1><p>@@lead@@</p>
+<nav><a href="#results">Results</a><a href="#verify">Visual verification</a><a href="#route">Second look</a><a href="#explore">Inspect videos</a><a href="#method">Method</a></nav></div></header>
+<main>
+<section id="results"><div class="grid">@@cards@@</div>
+<p class="note">The same 40 original questions on 36 clips went to each of seven models. Every model saw numbered images. Direct viewing uses 16 frames. Uniform and adaptive use 32 frames each with identical instructions. Adaptive also uses a separate search model to select the window.</p>
+<h2>How much does each step add?</h2>
+@@chart@@
+<p>@@main@@</p>
+@@models@@
+<p class="note">Each model row counts correct choices out of 40. The pooled row uses 280. The final column compares adaptive to uniform in percentage points. “First pass” zooms into a proposed location. “Adaptive” verifies and refines it. “With note” adds a short observation from the verifier.</p>
+<h3>Before, after and dataset differences</h3>
+@@subsets@@
+<p>Only four items ask about earlier events. The four Video-MME questions are a different, partially overlapping group. Compared with the 16-view baseline, the retry policy improved after from 111 to 132 correct. Before fell from 11 to 8. Treat these as case studies. Neither dataset here represents a full benchmark.</p>
+<details open><summary>Paired changes and uncertainty</summary>@@changes@@
+<p class="note">Each change compares the same question and model under two conditions. The 95% intervals use a paired bootstrap of 36 whole clips. All models for a clip travel together in each draw. Intervals describe this sample only.</p></details>
+<details><summary>Earlier event memory and fresh baseline</summary>@@prior@@<p>@@drift@@</p></details>
+</section>
+<section id="verify"><div class="k">02 / Retrieval quality</div>
+<h2>Does the second pass find the event?</h2>
+<p>GPT-5.4 mini scans 64 views, then reviews 16 denser views in a separate call. It gets only the reference phrase. The answer model sees a 32-view window with more space on the requested side when possible. A partial match doubles the sampling interval. The start of the video has a fixed boundary rule.</p>
+@@verification@@
+<p>@@audit@@</p>
+<aside>@@cases@@</aside>
+<h3>What if the model has to choose?</h3>
+@@forced@@
+<p class="note">These runs remove the abstention option and ask for a best guess. They test sensitivity to that choice. A higher forced score can reflect guessing.</p></section>
+<section id="route"><div class="k">03 / Exploratory policy</div><h2>Keep the full clip, then zoom if needed</h2>
+<p>@@fallback@@</p>@@policy@@
+<p>@@tradeoff@@</p>
+<details><summary>Scores for all seven models</summary>@@routeModels@@</details></section>
+<section id="explore"><div class="k">04 / Evidence explorer</div><h2>Inspect the selected moment</h2>
+<p>Explore the actual input sheets, model decisions and event checks. The orange mark is the proposed time and the blue mark is the refined time. Green ticks show the sampled views for the selected condition.</p>
+<label>Show <select id="filter"><option value="all">All questions</option><option value="before">Before</option><option value="after">After</option><option value="M">Video-MME</option><option value="N">NExT-QA</option><option value="gain">Adaptive gains</option><option value="loss">Adaptive losses</option><option value="rescue">Fallback recoveries</option></select></label>
+<button id="prev">← Previous</button> <button id="next">Next →</button>
+<select id="item" aria-label="Question"></select>
+<div id="info"><div class="two"><div><h3 id="q"></h3><div id="opts"></div><b id="answer"></b></div><div id="details"></div></div></div>
+<label>Images <select id="view"><option value="adaptive">Adaptive · 32</option><option value="uniform">Uniform · 32</option><option value="proposal">First pass · 32</option><option value="direct">Direct · 16</option></select></label>
+<span class="right note" id="source"></span>
+<div id="rail"></div>
+<div id="boards" class="two"><img id="left" alt="First 16 views"><img id="right" alt="Next 16 views"></div>
+<div class="note" id="times"></div><div id="verdict"></div><div id="resultsTable" class="scroll"></div>
+<p class="note">Green indicates the correct choice. Gray indicates abstention and a question mark indicates an invalid answer. “Retry” starts with uniform and consults adaptive only on abstention. FC is forced choice.</p></section>
+<section id="method"><div class="k">05 / Reproducibility</div><h2>Study design and limitations</h2>@@method@@</section>
+<footer>Private study · Contains sampled video images from the shared dataset. The explorer runs offline.</footer>
+</main>
+<script>
+const d=@@data@@;
+const el=id=>document.getElementById(id),list=el('item'),filter=el('filter');
+function update(){
+ list.replaceChildren();
+ for(const [id,x] of Object.entries(d.tasks)){
+  let f=filter.value,m=Object.values(x.pred),hits=a=>m.filter(y=>y[a]===x.target).length;
+  let delta=hits('adaptive')-hits('uniform');
+  if(['before','after'].includes(f)&&x.direction!==f||['M','N'].includes(f)&&id[0]!==f||f==='gain'&&delta<=0||f==='loss'&&delta>=0||f==='rescue'&&hits('wide_first')===hits('uniform'))continue;
+  list.add(new Option(id+'  ·  '+x.question,id))
+ }
+ draw()
+}
+function draw(){
+ let x=d.tasks[list.value];if(!x)return;
+ const s=x.s,v=el('view').value,ts=x.clocks[v];
+ el('q').textContent=x.question;el('opts').textContent=x.options;el('answer').textContent='Correct answer  ·  '+x.target;
+ el('details').replaceChildren();
+ for(const [label,val] of [['Reference',s.phrase],['Verifier · '+s.status,s.observation],['Review · '+x.review,x.comment],['Note sent only in guided runs',s.hint||'None']]){
+   const b=document.createElement('b'),p=document.createElement('div');b.textContent=label;p.textContent=val;p.style.marginBottom='8px';el('details').append(b,p)
+ }
+ el('source').textContent='Proposed '+s.proposal_sec.toFixed(2)+' s   /   Refined '+s.refined_sec.toFixed(2)+' s   /   Clip '+x.length.toFixed(1)+' s';
+ const rail=el('rail');rail.replaceChildren();
+ function tick(time,kind=''){let mark=document.createElement('i');mark.className=kind;mark.style.left=100*time/x.length+'%';mark.title=time.toFixed(2)+' seconds';rail.append(mark)}
+ ts.forEach(t=>tick(t));tick(s.proposal_sec,'initial');tick(s.refined_sec,'selected');
+ const images=x.images[v];el('left').src=d.img[images[0]];el('right').hidden=images.length===1;
+ if(images.length===2)el('right').src=d.img[images[1]];
+ el('times').textContent='Encoded seconds in reading order   ·   '+ts.map(t=>t.toFixed(2)).join('  /  ');
+ el('verdict').textContent='Adaptive reference near tile '+s.reference_view+' of 32. '+x.side+' sampled views on the requested side.';
+ const tab=document.createElement('table'),head=tab.createTHead().insertRow(),body=tab.createTBody();
+ const cols={direct:'Direct',uniform:'Uniform',proposal:'First pass',adaptive:'Adaptive',guide:'With note',wide_first:'Retry',forced_uniform:'FC uniform',forced_adaptive:'FC adaptive',forced_guide:'FC note'};
+ for(const h of ['Model',...Object.values(cols)]){const th=document.createElement('th');th.textContent=h;head.append(th)}
+ for(const [model,p] of Object.entries(x.pred)){
+  const row=body.insertRow();row.insertCell().textContent=d.models[model];
+  for(const a of Object.keys(cols)){const c=row.insertCell();c.textContent=p[a];c.className=p[a]===x.target?'good':p[a]===(list.value[0]==='N'?'F':'E')?'note':'bad'}
+ }
+ const last=body.insertRow();last.className='tot';last.insertCell().textContent='Correct';
+ for(const a of Object.keys(cols))last.insertCell().textContent=Object.values(x.pred).filter(p=>p[a]===x.target).length;
+ el('resultsTable').replaceChildren(tab)
+}
+list.onchange=draw;filter.onchange=update;el('view').onchange=draw;
+for(const [k,step] of [['prev',-1],['next',1]])el(k).onclick=()=>{list.selectedIndex=(list.selectedIndex+list.length+step)%list.length;draw()};
+update();
+</script></html>

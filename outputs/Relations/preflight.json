@@ -1,0 +1,111 @@
+{
+ "sources": 144,
+ "prior": 388,
+ "cells": {
+  "longer_earlier": 36,
+  "shorter_later": 36,
+  "shorter_earlier": 36,
+  "longer_later": 36
+ },
+ "intervals": 668,
+ "midpoints": 668,
+ "endpoint_timestamp_checks": 1336,
+ "max_annotation_error_frames": 0.08884059343529316,
+ "max_decode_error_frames": 1.507200000006037e-05,
+ "frame_count_differences": {
+  "R009": [
+   1042,
+   1044
+  ],
+  "R072": [
+   455,
+   457
+  ],
+  "R077": [
+   914,
+   913
+  ],
+  "R099": [
+   522,
+   521
+  ],
+  "R140": [
+   1057,
+   1056
+  ]
+ },
+ "code_permutation_groups": 72,
+ "size_per_group": 6,
+ "sampled_views": 2160,
+ "screen_flags": [],
+ "smallest_previous_distance": 0.32593,
+ "smallest_panel_distance": 0.21728,
+ "prompt_sha256": "50136d8e6e0f4ca8c342ef84474f2741e49c17482bea780fa99c4f6c9434a96c",
+ "expected": 94464,
+ "per_recording": 656,
+ "answers_by_input": {
+  "visual": 89280,
+  "text": 5184
+ },
+ "max_prompt_chars": 864,
+ "forward_balance": "Each legal non-tie token position is correct 48 times per field, polarity and format.",
+ "answer_tokens": [
+  "1",
+  "2",
+  "3",
+  "A",
+  "B",
+  "C",
+  "D",
+  "F",
+  "G",
+  "H",
+  "J",
+  "K",
+  "L",
+  "M",
+  "N",
+  "P",
+  "Q",
+  "R",
+  "S",
+  "T",
+  "V",
+  "X",
+  "Z",
+  "count",
+  "length",
+  "max",
+  "min",
+  "start"
+ ],
+ "passed": true,
+ "hashes": {
+  "panel.py": "2863aca2751a66f98579d04bec2aed4f7e79950edbce212826e225e9b9a6128b",
+  "fetch.py": "d1637e5af235d5e1f2f0f389faeb35fd7d1f5ce8b379a00c2475c6307bc21ab0",
+  "assign.py": "54c13f6d440ecee576e453a9ef7a009ebdc4b00d5baa3a41e46b7a9d7fc864c9",
+  "material.py": "7978e4a9daf6ad0f91226c7cdb5b860f1afa265a4d66ca1683e340cf9b4f8880",
+  "references.py": "e262432db6251f2d719b1533667a47fd34b3f999f49fed15498708cc8c4f53b3",
+  "questions.py": "8ade68ef1592270b303471ff0819ffa2550bc009741cb390cd6e098e364a95ce",
+  "reader.py": "0b1851de23bb7fcd107341ee62b6eaca7251714c63b6c83148a471f079bde68a",
+  "preflight.py": "48d3324437e749589be2ed7aaf1825bb97f905c7ea61de67507f07f9b31a24f7",
+  "protocol.md": "9f20df82b7ed89bdad56b56e7e729d55a51e328e4687b77db6f2222cc671f17a",
+  "sources.csv": "c8f3e5d42f51e5e16634df0855cd22c7a201ab91b3d4f4a88463c4dd369b28f6",
+  "selected.json": "e7d18ae39958ed76d2a96e8118b110ea106f5bd6c7e2ad3c3336267ea655fcd1",
+  "prior.csv": "abbf181dbecc8ebaabe4af0553a0c324ccdcf30c60069173c62de44af0c5d080",
+  "eligible.csv": "ae63399d59c5b07a95ead6fb67fab4b3054ff24c5b04791a3d03ea7bdafa7212",
+  "downloads.csv": "ac72ced628445f31dda7d396b0835dd44477473bbd845edbb9f8dcf38b37c2b2",
+  "census.json": "4ee91f73ea43079da9b1b8e34f665d38fb0c0b0f16a66438525e7fec2fc3bad3",
+  "codes.csv": "d65f1007f1ddf897552a889125f0052fa6160ec4a5eaeb7caa581ddc015cf4c0",
+  "allocation.json": "75ae5ccacafd8d3862fd8d29dc5136dba2fa4d4e7398616debfc53026a031f2f",
+  "inputs.json": "9827c82e813b92f5eb36b87f641d638f903ec0764218e8a177f95bff92fff851",
+  "samples.json": "95b159bc670f55affd3b393ffe76aa4a872f1d07464734d076e4c18e444ce370",
+  "overlap.csv": "836a9c06bc7c88a44299a577bfe8fd3fb50f917e4a20cbd0c5b974b09ac00825",
+  "fingerprints.json": "fcbd0f27156255da10cb97a57f0034ab9aca027fe08e6c13804c7311c2e15be4",
+  "streams.json": "4b1eeb350caf80fa68a9320dcdb77c91aa25796af9616bd0421d9811180e69e0",
+  "diagnostics.md": "fb78cd98e2646fe778f9edcc90c74e5c613c5d493e0e79ac324d83265f136b97",
+  "execute.py": "a020801b50b74347c6400f1fd5d425a41322d0a38d7688a941cb88b5e2e10dcc",
+  "sanity.py": "b0bc0a2dedad504b9559d5fde8f5dda68394dc2bed02e0f15fec399f0081e443"
+ },
+ "locked_at_utc": "2026-12-29T18:55:36.379495+00:00"
+}

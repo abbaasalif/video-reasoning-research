@@ -1,0 +1,946 @@
+﻿model,split,arm,n,correct,accuracy,attempted,fixes,from_nonanswers,losses,delta_pp,low,high
+claude,all,direct,104,73,70.19,86,0,0,0,0.0,,
+claude,all,focus,104,64,61.54,87,8,5,17,-8.65,-17.76,0.95
+claude,all,strict,104,51,49.04,76,8,6,30,-21.15,-33.96,-8.16
+claude,all,selective,104,75,72.12,87,2,1,0,1.92,0.0,4.9
+claude,all,retry,104,78,75.0,94,5,5,0,4.81,0.98,9.09
+claude,all,hybrid,104,80,76.92,95,7,6,0,6.73,2.73,11.88
+claude,all,backup,104,81,77.88,97,8,7,0,7.69,2.83,13.64
+claude,original,direct,40,16,40.0,24,0,0,0,0.0,,
+claude,original,focus,40,18,45.0,31,5,4,3,5.0,-8.11,18.42
+claude,original,strict,40,11,27.5,27,6,5,11,-12.5,-32.58,7.5
+claude,original,selective,40,16,40.0,24,0,0,0,0.0,0.0,0.0
+claude,original,retry,40,20,50.0,31,4,4,0,10.0,2.5,19.51
+claude,original,hybrid,40,20,50.0,31,4,4,0,10.0,2.5,19.51
+claude,original,backup,40,21,52.5,33,5,5,0,12.5,2.56,24.39
+claude,authored,direct,64,57,89.06,62,0,0,0,0.0,,
+claude,authored,focus,64,46,71.88,56,3,1,14,-17.19,-28.12,-6.25
+claude,authored,strict,64,40,62.5,49,2,1,19,-26.56,-42.19,-10.94
+claude,authored,selective,64,59,92.19,63,2,1,0,3.12,0.0,7.81
+claude,authored,retry,64,58,90.62,63,1,1,0,1.56,0.0,4.69
+claude,authored,hybrid,64,60,93.75,64,3,2,0,4.69,0.0,10.94
+claude,authored,backup,64,60,93.75,64,3,2,0,4.69,0.0,10.94
+claude,before,direct,36,29,80.56,33,0,0,0,0.0,,
+claude,before,focus,36,23,63.89,31,2,1,8,-16.67,-33.33,0.0
+claude,before,strict,36,24,66.67,29,4,3,9,-13.89,-33.33,5.56
+claude,before,selective,36,31,86.11,34,2,1,0,5.56,0.0,13.89
+claude,before,retry,36,30,83.33,34,1,1,0,2.78,0.0,8.33
+claude,before,hybrid,36,32,88.89,35,3,2,0,8.33,0.0,16.67
+claude,before,backup,36,33,91.67,36,4,3,0,11.11,2.78,22.22
+claude,after,direct,68,44,64.71,53,0,0,0,0.0,,
+claude,after,focus,68,41,60.29,56,6,4,9,-4.41,-15.71,6.06
+claude,after,strict,68,27,39.71,47,4,3,21,-25.0,-37.88,-11.76
+claude,after,selective,68,44,64.71,53,0,0,0,0.0,0.0,0.0
+claude,after,retry,68,48,70.59,60,4,4,0,5.88,1.45,11.76
+claude,after,hybrid,68,48,70.59,60,4,4,0,5.88,1.45,11.76
+claude,after,backup,68,48,70.59,61,4,4,0,5.88,1.45,11.76
+claude,Video-MME,direct,36,31,86.11,34,0,0,0,0.0,,
+claude,Video-MME,focus,36,25,69.44,33,2,1,8,-16.67,-31.43,0.0
+claude,Video-MME,strict,36,22,61.11,28,1,1,10,-25.0,-47.22,-5.41
+claude,Video-MME,selective,36,32,88.89,35,1,1,0,2.78,0.0,8.82
+claude,Video-MME,retry,36,32,88.89,35,1,1,0,2.78,0.0,8.57
+claude,Video-MME,hybrid,36,33,91.67,36,2,2,0,5.56,0.0,13.51
+claude,Video-MME,backup,36,33,91.67,36,2,2,0,5.56,0.0,13.51
+claude,NExT-QA,direct,68,42,61.76,52,0,0,0,0.0,,
+claude,NExT-QA,focus,68,39,57.35,54,6,4,9,-4.41,-15.39,6.25
+claude,NExT-QA,strict,68,29,42.65,48,7,5,20,-19.12,-35.21,-4.17
+claude,NExT-QA,selective,68,43,63.24,52,1,0,0,1.47,0.0,4.69
+claude,NExT-QA,retry,68,46,67.65,59,4,4,0,5.88,1.39,12.12
+claude,NExT-QA,hybrid,68,47,69.12,59,5,4,0,7.35,1.52,14.29
+claude,NExT-QA,backup,68,48,70.59,61,6,5,0,8.82,1.56,17.39
+claude,original Video-MME,direct,4,3,75.0,4,0,0,0,0.0,,
+claude,original Video-MME,focus,4,3,75.0,4,0,0,0,0.0,,
+claude,original Video-MME,strict,4,2,50.0,4,0,0,1,-25.0,,
+claude,original Video-MME,selective,4,3,75.0,4,0,0,0,0.0,,
+claude,original Video-MME,retry,4,3,75.0,4,0,0,0,0.0,,
+claude,original Video-MME,hybrid,4,3,75.0,4,0,0,0,0.0,,
+claude,original Video-MME,backup,4,3,75.0,4,0,0,0,0.0,,
+claude,original NExT-QA,direct,36,13,36.11,20,0,0,0,0.0,,
+claude,original NExT-QA,focus,36,15,41.67,27,5,4,3,5.56,,
+claude,original NExT-QA,strict,36,9,25.0,23,6,5,10,-11.11,,
+claude,original NExT-QA,selective,36,13,36.11,20,0,0,0,0.0,,
+claude,original NExT-QA,retry,36,17,47.22,27,4,4,0,11.11,,
+claude,original NExT-QA,hybrid,36,17,47.22,27,4,4,0,11.11,,
+claude,original NExT-QA,backup,36,18,50.0,29,5,5,0,13.89,,
+claude,original before,direct,4,1,25.0,2,0,0,0,0.0,,
+claude,original before,focus,4,2,50.0,3,1,1,0,25.0,,
+claude,original before,strict,4,3,75.0,4,2,2,0,50.0,,
+claude,original before,selective,4,1,25.0,2,0,0,0,0.0,,
+claude,original before,retry,4,2,50.0,3,1,1,0,25.0,,
+claude,original before,hybrid,4,2,50.0,3,1,1,0,25.0,,
+claude,original before,backup,4,3,75.0,4,2,2,0,50.0,,
+claude,original after,direct,36,15,41.67,22,0,0,0,0.0,,
+claude,original after,focus,36,16,44.44,28,4,3,3,2.78,,
+claude,original after,strict,36,8,22.22,23,4,3,11,-19.44,,
+claude,original after,selective,36,15,41.67,22,0,0,0,0.0,,
+claude,original after,retry,36,18,50.0,28,3,3,0,8.33,,
+claude,original after,hybrid,36,18,50.0,28,3,3,0,8.33,,
+claude,original after,backup,36,18,50.0,29,3,3,0,8.33,,
+claude,authored Video-MME,direct,32,28,87.5,30,0,0,0,0.0,,
+claude,authored Video-MME,focus,32,22,68.75,29,2,1,8,-18.75,,
+claude,authored Video-MME,strict,32,20,62.5,24,1,1,9,-25.0,,
+claude,authored Video-MME,selective,32,29,90.62,31,1,1,0,3.12,,
+claude,authored Video-MME,retry,32,29,90.62,31,1,1,0,3.12,,
+claude,authored Video-MME,hybrid,32,30,93.75,32,2,2,0,6.25,,
+claude,authored Video-MME,backup,32,30,93.75,32,2,2,0,6.25,,
+claude,authored NExT-QA,direct,32,29,90.62,32,0,0,0,0.0,,
+claude,authored NExT-QA,focus,32,24,75.0,27,1,0,6,-15.62,,
+claude,authored NExT-QA,strict,32,20,62.5,25,1,0,10,-28.12,,
+claude,authored NExT-QA,selective,32,30,93.75,32,1,0,0,3.12,,
+claude,authored NExT-QA,retry,32,29,90.62,32,0,0,0,0.0,,
+claude,authored NExT-QA,hybrid,32,30,93.75,32,1,0,0,3.12,,
+claude,authored NExT-QA,backup,32,30,93.75,32,1,0,0,3.12,,
+claude,authored before,direct,32,28,87.5,31,0,0,0,0.0,,
+claude,authored before,focus,32,21,65.62,28,1,0,8,-21.88,,
+claude,authored before,strict,32,21,65.62,25,2,1,9,-21.88,,
+claude,authored before,selective,32,30,93.75,32,2,1,0,6.25,,
+claude,authored before,retry,32,28,87.5,31,0,0,0,0.0,,
+claude,authored before,hybrid,32,30,93.75,32,2,1,0,6.25,,
+claude,authored before,backup,32,30,93.75,32,2,1,0,6.25,,
+claude,authored after,direct,32,29,90.62,31,0,0,0,0.0,,
+claude,authored after,focus,32,25,78.12,28,2,1,6,-12.5,,
+claude,authored after,strict,32,19,59.38,24,0,0,10,-31.25,,
+claude,authored after,selective,32,29,90.62,31,0,0,0,0.0,,
+claude,authored after,retry,32,30,93.75,32,1,1,0,3.12,,
+claude,authored after,hybrid,32,30,93.75,32,1,1,0,3.12,,
+claude,authored after,backup,32,30,93.75,32,1,1,0,3.12,,
+sonnet,all,direct,104,84,80.77,94,0,0,0,0.0,,
+sonnet,all,focus,104,86,82.69,95,7,3,5,1.92,-5.0,9.09
+sonnet,all,strict,104,64,61.54,83,4,1,24,-19.23,-29.59,-9.47
+sonnet,all,selective,104,82,78.85,94,0,0,2,-1.92,-5.88,0.0
+sonnet,all,retry,104,87,83.65,98,3,3,0,2.88,0.0,6.36
+sonnet,all,hybrid,104,85,81.73,98,3,3,2,0.96,-4.04,5.72
+sonnet,all,backup,104,86,82.69,99,4,4,2,1.92,-3.85,7.77
+sonnet,original,direct,40,27,67.5,34,0,0,0,0.0,,
+sonnet,original,focus,40,27,67.5,34,4,2,4,0.0,-13.89,13.16
+sonnet,original,strict,40,15,37.5,29,4,1,16,-30.0,-50.0,-10.26
+sonnet,original,selective,40,27,67.5,34,0,0,0,0.0,0.0,0.0
+sonnet,original,retry,40,29,72.5,36,2,2,0,5.0,0.0,12.5
+sonnet,original,hybrid,40,29,72.5,36,2,2,0,5.0,0.0,12.5
+sonnet,original,backup,40,30,75.0,37,3,3,0,7.5,0.0,19.05
+sonnet,authored,direct,64,57,89.06,60,0,0,0,0.0,,
+sonnet,authored,focus,64,59,92.19,61,3,1,1,3.12,-3.12,10.94
+sonnet,authored,strict,64,49,76.56,54,0,0,8,-12.5,-25.0,-3.12
+sonnet,authored,selective,64,55,85.94,60,0,0,2,-3.12,-9.38,0.0
+sonnet,authored,retry,64,58,90.62,62,1,1,0,1.56,0.0,4.69
+sonnet,authored,hybrid,64,56,87.5,62,1,1,2,-1.56,-9.38,4.69
+sonnet,authored,backup,64,56,87.5,62,1,1,2,-1.56,-9.38,4.69
+sonnet,before,direct,36,32,88.89,34,0,0,0,0.0,,
+sonnet,before,focus,36,33,91.67,35,2,1,1,2.78,-5.56,11.11
+sonnet,before,strict,36,29,80.56,31,1,0,4,-8.33,-22.22,2.78
+sonnet,before,selective,36,31,86.11,34,0,0,1,-2.78,-8.33,0.0
+sonnet,before,retry,36,33,91.67,36,1,1,0,2.78,0.0,8.33
+sonnet,before,hybrid,36,32,88.89,36,1,1,1,0.0,-8.33,8.33
+sonnet,before,backup,36,32,88.89,36,1,1,1,0.0,-8.33,8.33
+sonnet,after,direct,68,52,76.47,60,0,0,0,0.0,,
+sonnet,after,focus,68,53,77.94,60,5,2,4,1.47,-7.35,10.29
+sonnet,after,strict,68,35,51.47,52,3,1,20,-25.0,-38.03,-11.94
+sonnet,after,selective,68,51,75.0,60,0,0,1,-1.47,-4.55,0.0
+sonnet,after,retry,68,54,79.41,62,2,2,0,2.94,0.0,7.35
+sonnet,after,hybrid,68,53,77.94,62,2,2,1,1.47,-3.03,6.85
+sonnet,after,backup,68,54,79.41,63,3,3,1,2.94,-3.03,10.29
+sonnet,Video-MME,direct,36,31,86.11,34,0,0,0,0.0,,
+sonnet,Video-MME,focus,36,34,94.44,35,3,1,0,8.33,0.0,21.62
+sonnet,Video-MME,strict,36,28,77.78,32,0,0,3,-8.33,-21.88,0.0
+sonnet,Video-MME,selective,36,31,86.11,34,0,0,0,0.0,0.0,0.0
+sonnet,Video-MME,retry,36,32,88.89,35,1,1,0,2.78,0.0,8.82
+sonnet,Video-MME,hybrid,36,32,88.89,35,1,1,0,2.78,0.0,8.82
+sonnet,Video-MME,backup,36,32,88.89,35,1,1,0,2.78,0.0,8.82
+sonnet,NExT-QA,direct,68,53,77.94,60,0,0,0,0.0,,
+sonnet,NExT-QA,focus,68,52,76.47,60,4,2,5,-1.47,-10.77,7.14
+sonnet,NExT-QA,strict,68,36,52.94,51,4,1,21,-25.0,-39.13,-11.59
+sonnet,NExT-QA,selective,68,51,75.0,60,0,0,2,-2.94,-9.09,0.0
+sonnet,NExT-QA,retry,68,55,80.88,63,2,2,0,2.94,0.0,7.58
+sonnet,NExT-QA,hybrid,68,53,77.94,63,2,2,2,0.0,-7.35,6.35
+sonnet,NExT-QA,backup,68,54,79.41,64,3,3,2,1.47,-6.94,10.29
+sonnet,original Video-MME,direct,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original Video-MME,focus,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original Video-MME,strict,4,2,50.0,4,0,0,1,-25.0,,
+sonnet,original Video-MME,selective,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original Video-MME,retry,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original Video-MME,hybrid,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original Video-MME,backup,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original NExT-QA,direct,36,24,66.67,30,0,0,0,0.0,,
+sonnet,original NExT-QA,focus,36,24,66.67,30,4,2,4,0.0,,
+sonnet,original NExT-QA,strict,36,13,36.11,25,4,1,15,-30.56,,
+sonnet,original NExT-QA,selective,36,24,66.67,30,0,0,0,0.0,,
+sonnet,original NExT-QA,retry,36,26,72.22,32,2,2,0,5.56,,
+sonnet,original NExT-QA,hybrid,36,26,72.22,32,2,2,0,5.56,,
+sonnet,original NExT-QA,backup,36,27,75.0,33,3,3,0,8.33,,
+sonnet,original before,direct,4,2,50.0,4,0,0,0,0.0,,
+sonnet,original before,focus,4,3,75.0,4,1,0,0,25.0,,
+sonnet,original before,strict,4,3,75.0,4,1,0,0,25.0,,
+sonnet,original before,selective,4,2,50.0,4,0,0,0,0.0,,
+sonnet,original before,retry,4,2,50.0,4,0,0,0,0.0,,
+sonnet,original before,hybrid,4,2,50.0,4,0,0,0,0.0,,
+sonnet,original before,backup,4,2,50.0,4,0,0,0,0.0,,
+sonnet,original after,direct,36,25,69.44,30,0,0,0,0.0,,
+sonnet,original after,focus,36,24,66.67,30,3,2,4,-2.78,,
+sonnet,original after,strict,36,12,33.33,25,3,1,16,-36.11,,
+sonnet,original after,selective,36,25,69.44,30,0,0,0,0.0,,
+sonnet,original after,retry,36,27,75.0,32,2,2,0,5.56,,
+sonnet,original after,hybrid,36,27,75.0,32,2,2,0,5.56,,
+sonnet,original after,backup,36,28,77.78,33,3,3,0,8.33,,
+sonnet,authored Video-MME,direct,32,28,87.5,30,0,0,0,0.0,,
+sonnet,authored Video-MME,focus,32,31,96.88,31,3,1,0,9.38,,
+sonnet,authored Video-MME,strict,32,26,81.25,28,0,0,2,-6.25,,
+sonnet,authored Video-MME,selective,32,28,87.5,30,0,0,0,0.0,,
+sonnet,authored Video-MME,retry,32,29,90.62,31,1,1,0,3.12,,
+sonnet,authored Video-MME,hybrid,32,29,90.62,31,1,1,0,3.12,,
+sonnet,authored Video-MME,backup,32,29,90.62,31,1,1,0,3.12,,
+sonnet,authored NExT-QA,direct,32,29,90.62,30,0,0,0,0.0,,
+sonnet,authored NExT-QA,focus,32,28,87.5,30,0,0,1,-3.12,,
+sonnet,authored NExT-QA,strict,32,23,71.88,26,0,0,6,-18.75,,
+sonnet,authored NExT-QA,selective,32,27,84.38,30,0,0,2,-6.25,,
+sonnet,authored NExT-QA,retry,32,29,90.62,31,0,0,0,0.0,,
+sonnet,authored NExT-QA,hybrid,32,27,84.38,31,0,0,2,-6.25,,
+sonnet,authored NExT-QA,backup,32,27,84.38,31,0,0,2,-6.25,,
+sonnet,authored before,direct,32,30,93.75,30,0,0,0,0.0,,
+sonnet,authored before,focus,32,30,93.75,31,1,1,1,0.0,,
+sonnet,authored before,strict,32,26,81.25,27,0,0,4,-12.5,,
+sonnet,authored before,selective,32,29,90.62,30,0,0,1,-3.12,,
+sonnet,authored before,retry,32,31,96.88,32,1,1,0,3.12,,
+sonnet,authored before,hybrid,32,30,93.75,32,1,1,1,0.0,,
+sonnet,authored before,backup,32,30,93.75,32,1,1,1,0.0,,
+sonnet,authored after,direct,32,27,84.38,30,0,0,0,0.0,,
+sonnet,authored after,focus,32,29,90.62,30,2,0,0,6.25,,
+sonnet,authored after,strict,32,23,71.88,27,0,0,4,-12.5,,
+sonnet,authored after,selective,32,26,81.25,30,0,0,1,-3.12,,
+sonnet,authored after,retry,32,27,84.38,30,0,0,0,0.0,,
+sonnet,authored after,hybrid,32,26,81.25,30,0,0,1,-3.12,,
+sonnet,authored after,backup,32,26,81.25,30,0,0,1,-3.12,,
+qwen25,all,direct,104,64,61.54,104,0,0,0,0.0,,
+qwen25,all,focus,104,69,66.35,99,12,0,7,4.81,-2.94,12.5
+qwen25,all,strict,104,6,5.77,18,3,0,61,-55.77,-64.36,-47.0
+qwen25,all,selective,104,64,61.54,104,0,0,0,0.0,0.0,0.0
+qwen25,all,retry,104,64,61.54,104,0,0,0,0.0,0.0,0.0
+qwen25,all,hybrid,104,64,61.54,104,0,0,0,0.0,0.0,0.0
+qwen25,all,backup,104,64,61.54,104,0,0,0,0.0,0.0,0.0
+qwen25,original,direct,40,25,62.5,40,0,0,0,0.0,,
+qwen25,original,focus,40,23,57.5,39,1,0,3,-5.0,-15.38,4.76
+qwen25,original,strict,40,3,7.5,9,2,0,24,-55.0,-72.09,-36.59
+qwen25,original,selective,40,25,62.5,40,0,0,0,0.0,0.0,0.0
+qwen25,original,retry,40,25,62.5,40,0,0,0,0.0,0.0,0.0
+qwen25,original,hybrid,40,25,62.5,40,0,0,0,0.0,0.0,0.0
+qwen25,original,backup,40,25,62.5,40,0,0,0,0.0,0.0,0.0
+qwen25,authored,direct,64,39,60.94,64,0,0,0,0.0,,
+qwen25,authored,focus,64,46,71.88,60,11,0,4,10.94,0.0,21.88
+qwen25,authored,strict,64,3,4.69,9,1,0,37,-56.25,-64.06,-48.44
+qwen25,authored,selective,64,39,60.94,64,0,0,0,0.0,0.0,0.0
+qwen25,authored,retry,64,39,60.94,64,0,0,0,0.0,0.0,0.0
+qwen25,authored,hybrid,64,39,60.94,64,0,0,0,0.0,0.0,0.0
+qwen25,authored,backup,64,39,60.94,64,0,0,0,0.0,0.0,0.0
+qwen25,before,direct,36,25,69.44,36,0,0,0,0.0,,
+qwen25,before,focus,36,24,66.67,35,1,0,2,-2.78,-11.11,5.56
+qwen25,before,strict,36,0,0.0,0,0,0,25,-69.44,-83.33,-52.78
+qwen25,before,selective,36,25,69.44,36,0,0,0,0.0,0.0,0.0
+qwen25,before,retry,36,25,69.44,36,0,0,0,0.0,0.0,0.0
+qwen25,before,hybrid,36,25,69.44,36,0,0,0,0.0,0.0,0.0
+qwen25,before,backup,36,25,69.44,36,0,0,0,0.0,0.0,0.0
+qwen25,after,direct,68,39,57.35,68,0,0,0,0.0,,
+qwen25,after,focus,68,45,66.18,64,11,0,5,8.82,-2.86,20.59
+qwen25,after,strict,68,6,8.82,18,3,0,36,-48.53,-61.76,-34.33
+qwen25,after,selective,68,39,57.35,68,0,0,0,0.0,0.0,0.0
+qwen25,after,retry,68,39,57.35,68,0,0,0,0.0,0.0,0.0
+qwen25,after,hybrid,68,39,57.35,68,0,0,0,0.0,0.0,0.0
+qwen25,after,backup,68,39,57.35,68,0,0,0,0.0,0.0,0.0
+qwen25,Video-MME,direct,36,20,55.56,36,0,0,0,0.0,,
+qwen25,Video-MME,focus,36,27,75.0,34,8,0,1,19.44,5.71,32.43
+qwen25,Video-MME,strict,36,2,5.56,4,0,0,18,-50.0,-62.16,-37.14
+qwen25,Video-MME,selective,36,20,55.56,36,0,0,0,0.0,0.0,0.0
+qwen25,Video-MME,retry,36,20,55.56,36,0,0,0,0.0,0.0,0.0
+qwen25,Video-MME,hybrid,36,20,55.56,36,0,0,0,0.0,0.0,0.0
+qwen25,Video-MME,backup,36,20,55.56,36,0,0,0,0.0,0.0,0.0
+qwen25,NExT-QA,direct,68,44,64.71,68,0,0,0,0.0,,
+qwen25,NExT-QA,focus,68,42,61.76,65,4,0,6,-2.94,-11.43,4.69
+qwen25,NExT-QA,strict,68,4,5.88,14,3,0,43,-58.82,-70.0,-47.06
+qwen25,NExT-QA,selective,68,44,64.71,68,0,0,0,0.0,0.0,0.0
+qwen25,NExT-QA,retry,68,44,64.71,68,0,0,0,0.0,0.0,0.0
+qwen25,NExT-QA,hybrid,68,44,64.71,68,0,0,0,0.0,0.0,0.0
+qwen25,NExT-QA,backup,68,44,64.71,68,0,0,0,0.0,0.0,0.0
+qwen25,original Video-MME,direct,4,0,0.0,4,0,0,0,0.0,,
+qwen25,original Video-MME,focus,4,0,0.0,3,0,0,0,0.0,,
+qwen25,original Video-MME,strict,4,0,0.0,0,0,0,0,0.0,,
+qwen25,original Video-MME,selective,4,0,0.0,4,0,0,0,0.0,,
+qwen25,original Video-MME,retry,4,0,0.0,4,0,0,0,0.0,,
+qwen25,original Video-MME,hybrid,4,0,0.0,4,0,0,0,0.0,,
+qwen25,original Video-MME,backup,4,0,0.0,4,0,0,0,0.0,,
+qwen25,original NExT-QA,direct,36,25,69.44,36,0,0,0,0.0,,
+qwen25,original NExT-QA,focus,36,23,63.89,36,1,0,3,-5.56,,
+qwen25,original NExT-QA,strict,36,3,8.33,9,2,0,24,-61.11,,
+qwen25,original NExT-QA,selective,36,25,69.44,36,0,0,0,0.0,,
+qwen25,original NExT-QA,retry,36,25,69.44,36,0,0,0,0.0,,
+qwen25,original NExT-QA,hybrid,36,25,69.44,36,0,0,0,0.0,,
+qwen25,original NExT-QA,backup,36,25,69.44,36,0,0,0,0.0,,
+qwen25,original before,direct,4,2,50.0,4,0,0,0,0.0,,
+qwen25,original before,focus,4,2,50.0,4,0,0,0,0.0,,
+qwen25,original before,strict,4,0,0.0,0,0,0,2,-50.0,,
+qwen25,original before,selective,4,2,50.0,4,0,0,0,0.0,,
+qwen25,original before,retry,4,2,50.0,4,0,0,0,0.0,,
+qwen25,original before,hybrid,4,2,50.0,4,0,0,0,0.0,,
+qwen25,original before,backup,4,2,50.0,4,0,0,0,0.0,,
+qwen25,original after,direct,36,23,63.89,36,0,0,0,0.0,,
+qwen25,original after,focus,36,21,58.33,35,1,0,3,-5.56,,
+qwen25,original after,strict,36,3,8.33,9,2,0,22,-55.56,,
+qwen25,original after,selective,36,23,63.89,36,0,0,0,0.0,,
+qwen25,original after,retry,36,23,63.89,36,0,0,0,0.0,,
+qwen25,original after,hybrid,36,23,63.89,36,0,0,0,0.0,,
+qwen25,original after,backup,36,23,63.89,36,0,0,0,0.0,,
+qwen25,authored Video-MME,direct,32,20,62.5,32,0,0,0,0.0,,
+qwen25,authored Video-MME,focus,32,27,84.38,31,8,0,1,21.88,,
+qwen25,authored Video-MME,strict,32,2,6.25,4,0,0,18,-56.25,,
+qwen25,authored Video-MME,selective,32,20,62.5,32,0,0,0,0.0,,
+qwen25,authored Video-MME,retry,32,20,62.5,32,0,0,0,0.0,,
+qwen25,authored Video-MME,hybrid,32,20,62.5,32,0,0,0,0.0,,
+qwen25,authored Video-MME,backup,32,20,62.5,32,0,0,0,0.0,,
+qwen25,authored NExT-QA,direct,32,19,59.38,32,0,0,0,0.0,,
+qwen25,authored NExT-QA,focus,32,19,59.38,29,3,0,3,0.0,,
+qwen25,authored NExT-QA,strict,32,1,3.12,5,1,0,19,-56.25,,
+qwen25,authored NExT-QA,selective,32,19,59.38,32,0,0,0,0.0,,
+qwen25,authored NExT-QA,retry,32,19,59.38,32,0,0,0,0.0,,
+qwen25,authored NExT-QA,hybrid,32,19,59.38,32,0,0,0,0.0,,
+qwen25,authored NExT-QA,backup,32,19,59.38,32,0,0,0,0.0,,
+qwen25,authored before,direct,32,23,71.88,32,0,0,0,0.0,,
+qwen25,authored before,focus,32,22,68.75,31,1,0,2,-3.12,,
+qwen25,authored before,strict,32,0,0.0,0,0,0,23,-71.88,,
+qwen25,authored before,selective,32,23,71.88,32,0,0,0,0.0,,
+qwen25,authored before,retry,32,23,71.88,32,0,0,0,0.0,,
+qwen25,authored before,hybrid,32,23,71.88,32,0,0,0,0.0,,
+qwen25,authored before,backup,32,23,71.88,32,0,0,0,0.0,,
+qwen25,authored after,direct,32,16,50.0,32,0,0,0,0.0,,
+qwen25,authored after,focus,32,24,75.0,29,10,0,2,25.0,,
+qwen25,authored after,strict,32,3,9.38,9,1,0,14,-40.62,,
+qwen25,authored after,selective,32,16,50.0,32,0,0,0,0.0,,
+qwen25,authored after,retry,32,16,50.0,32,0,0,0,0.0,,
+qwen25,authored after,hybrid,32,16,50.0,32,0,0,0,0.0,,
+qwen25,authored after,backup,32,16,50.0,32,0,0,0,0.0,,
+qwen3,all,direct,104,38,36.54,68,0,0,0,0.0,,
+qwen3,all,focus,104,19,18.27,32,2,0,21,-18.27,-26.21,-10.0
+qwen3,all,strict,104,9,8.65,29,8,2,37,-27.88,-38.83,-17.14
+qwen3,all,selective,104,40,38.46,77,2,2,0,1.92,0.0,4.85
+qwen3,all,retry,104,38,36.54,68,0,0,0,0.0,0.0,0.0
+qwen3,all,hybrid,104,38,36.54,68,0,0,0,0.0,0.0,0.0
+qwen3,all,backup,104,40,38.46,77,2,2,0,1.92,0.0,4.85
+qwen3,original,direct,40,19,47.5,37,0,0,0,0.0,,
+qwen3,original,focus,40,16,40.0,29,2,0,5,-7.5,-20.51,5.26
+qwen3,original,strict,40,5,12.5,13,4,0,18,-35.0,-55.26,-15.38
+qwen3,original,selective,40,19,47.5,37,0,0,0,0.0,0.0,0.0
+qwen3,original,retry,40,19,47.5,37,0,0,0,0.0,0.0,0.0
+qwen3,original,hybrid,40,19,47.5,37,0,0,0,0.0,0.0,0.0
+qwen3,original,backup,40,19,47.5,37,0,0,0,0.0,0.0,0.0
+qwen3,authored,direct,64,19,29.69,31,0,0,0,0.0,,
+qwen3,authored,focus,64,3,4.69,3,0,0,16,-25.0,-34.38,-15.62
+qwen3,authored,strict,64,4,6.25,16,4,2,19,-23.44,-35.94,-10.94
+qwen3,authored,selective,64,21,32.81,40,2,2,0,3.12,0.0,7.81
+qwen3,authored,retry,64,19,29.69,31,0,0,0,0.0,0.0,0.0
+qwen3,authored,hybrid,64,19,29.69,31,0,0,0,0.0,0.0,0.0
+qwen3,authored,backup,64,21,32.81,40,2,2,0,3.12,0.0,7.81
+qwen3,before,direct,36,7,19.44,15,0,0,0,0.0,,
+qwen3,before,focus,36,2,5.56,3,1,0,6,-13.89,-27.78,0.0
+qwen3,before,strict,36,0,0.0,0,0,0,7,-19.44,-33.33,-8.33
+qwen3,before,selective,36,7,19.44,15,0,0,0,0.0,0.0,0.0
+qwen3,before,retry,36,7,19.44,15,0,0,0,0.0,0.0,0.0
+qwen3,before,hybrid,36,7,19.44,15,0,0,0,0.0,0.0,0.0
+qwen3,before,backup,36,7,19.44,15,0,0,0,0.0,0.0,0.0
+qwen3,after,direct,68,31,45.59,53,0,0,0,0.0,,
+qwen3,after,focus,68,17,25.0,29,1,0,15,-20.59,-30.88,-10.14
+qwen3,after,strict,68,9,13.24,29,8,2,30,-32.35,-47.76,-15.94
+qwen3,after,selective,68,33,48.53,62,2,2,0,2.94,0.0,7.46
+qwen3,after,retry,68,31,45.59,53,0,0,0,0.0,0.0,0.0
+qwen3,after,hybrid,68,31,45.59,53,0,0,0,0.0,0.0,0.0
+qwen3,after,backup,68,33,48.53,62,2,2,0,2.94,0.0,7.46
+qwen3,Video-MME,direct,36,15,41.67,23,0,0,0,0.0,,
+qwen3,Video-MME,focus,36,4,11.11,6,1,0,12,-30.56,-45.71,-14.71
+qwen3,Video-MME,strict,36,4,11.11,11,3,1,14,-30.56,-48.57,-13.5
+qwen3,Video-MME,selective,36,16,44.44,27,1,1,0,2.78,0.0,8.57
+qwen3,Video-MME,retry,36,15,41.67,23,0,0,0,0.0,0.0,0.0
+qwen3,Video-MME,hybrid,36,15,41.67,23,0,0,0,0.0,0.0,0.0
+qwen3,Video-MME,backup,36,16,44.44,27,1,1,0,2.78,0.0,8.57
+qwen3,NExT-QA,direct,68,23,33.82,45,0,0,0,0.0,,
+qwen3,NExT-QA,focus,68,15,22.06,26,1,0,9,-11.76,-20.0,-3.23
+qwen3,NExT-QA,strict,68,5,7.35,18,5,1,23,-26.47,-40.3,-13.04
+qwen3,NExT-QA,selective,68,24,35.29,50,1,1,0,1.47,0.0,4.69
+qwen3,NExT-QA,retry,68,23,33.82,45,0,0,0,0.0,0.0,0.0
+qwen3,NExT-QA,hybrid,68,23,33.82,45,0,0,0,0.0,0.0,0.0
+qwen3,NExT-QA,backup,68,24,35.29,50,1,1,0,1.47,0.0,4.69
+qwen3,original Video-MME,direct,4,2,50.0,4,0,0,0,0.0,,
+qwen3,original Video-MME,focus,4,2,50.0,4,1,0,1,0.0,,
+qwen3,original Video-MME,strict,4,1,25.0,2,0,0,1,-25.0,,
+qwen3,original Video-MME,selective,4,2,50.0,4,0,0,0,0.0,,
+qwen3,original Video-MME,retry,4,2,50.0,4,0,0,0,0.0,,
+qwen3,original Video-MME,hybrid,4,2,50.0,4,0,0,0,0.0,,
+qwen3,original Video-MME,backup,4,2,50.0,4,0,0,0,0.0,,
+qwen3,original NExT-QA,direct,36,17,47.22,33,0,0,0,0.0,,
+qwen3,original NExT-QA,focus,36,14,38.89,25,1,0,4,-8.33,,
+qwen3,original NExT-QA,strict,36,4,11.11,11,4,0,17,-36.11,,
+qwen3,original NExT-QA,selective,36,17,47.22,33,0,0,0,0.0,,
+qwen3,original NExT-QA,retry,36,17,47.22,33,0,0,0,0.0,,
+qwen3,original NExT-QA,hybrid,36,17,47.22,33,0,0,0,0.0,,
+qwen3,original NExT-QA,backup,36,17,47.22,33,0,0,0,0.0,,
+qwen3,original before,direct,4,0,0.0,2,0,0,0,0.0,,
+qwen3,original before,focus,4,1,25.0,2,1,0,0,25.0,,
+qwen3,original before,strict,4,0,0.0,0,0,0,0,0.0,,
+qwen3,original before,selective,4,0,0.0,2,0,0,0,0.0,,
+qwen3,original before,retry,4,0,0.0,2,0,0,0,0.0,,
+qwen3,original before,hybrid,4,0,0.0,2,0,0,0,0.0,,
+qwen3,original before,backup,4,0,0.0,2,0,0,0,0.0,,
+qwen3,original after,direct,36,19,52.78,35,0,0,0,0.0,,
+qwen3,original after,focus,36,15,41.67,27,1,0,5,-11.11,,
+qwen3,original after,strict,36,5,13.89,13,4,0,18,-38.89,,
+qwen3,original after,selective,36,19,52.78,35,0,0,0,0.0,,
+qwen3,original after,retry,36,19,52.78,35,0,0,0,0.0,,
+qwen3,original after,hybrid,36,19,52.78,35,0,0,0,0.0,,
+qwen3,original after,backup,36,19,52.78,35,0,0,0,0.0,,
+qwen3,authored Video-MME,direct,32,13,40.62,19,0,0,0,0.0,,
+qwen3,authored Video-MME,focus,32,2,6.25,2,0,0,11,-34.38,,
+qwen3,authored Video-MME,strict,32,3,9.38,9,3,1,13,-31.25,,
+qwen3,authored Video-MME,selective,32,14,43.75,23,1,1,0,3.12,,
+qwen3,authored Video-MME,retry,32,13,40.62,19,0,0,0,0.0,,
+qwen3,authored Video-MME,hybrid,32,13,40.62,19,0,0,0,0.0,,
+qwen3,authored Video-MME,backup,32,14,43.75,23,1,1,0,3.12,,
+qwen3,authored NExT-QA,direct,32,6,18.75,12,0,0,0,0.0,,
+qwen3,authored NExT-QA,focus,32,1,3.12,1,0,0,5,-15.62,,
+qwen3,authored NExT-QA,strict,32,1,3.12,7,1,1,6,-15.62,,
+qwen3,authored NExT-QA,selective,32,7,21.88,17,1,1,0,3.12,,
+qwen3,authored NExT-QA,retry,32,6,18.75,12,0,0,0,0.0,,
+qwen3,authored NExT-QA,hybrid,32,6,18.75,12,0,0,0,0.0,,
+qwen3,authored NExT-QA,backup,32,7,21.88,17,1,1,0,3.12,,
+qwen3,authored before,direct,32,7,21.88,13,0,0,0,0.0,,
+qwen3,authored before,focus,32,1,3.12,1,0,0,6,-18.75,,
+qwen3,authored before,strict,32,0,0.0,0,0,0,7,-21.88,,
+qwen3,authored before,selective,32,7,21.88,13,0,0,0,0.0,,
+qwen3,authored before,retry,32,7,21.88,13,0,0,0,0.0,,
+qwen3,authored before,hybrid,32,7,21.88,13,0,0,0,0.0,,
+qwen3,authored before,backup,32,7,21.88,13,0,0,0,0.0,,
+qwen3,authored after,direct,32,12,37.5,18,0,0,0,0.0,,
+qwen3,authored after,focus,32,2,6.25,2,0,0,10,-31.25,,
+qwen3,authored after,strict,32,4,12.5,16,4,2,12,-25.0,,
+qwen3,authored after,selective,32,14,43.75,27,2,2,0,6.25,,
+qwen3,authored after,retry,32,12,37.5,18,0,0,0,0.0,,
+qwen3,authored after,hybrid,32,12,37.5,18,0,0,0,0.0,,
+qwen3,authored after,backup,32,14,43.75,27,2,2,0,6.25,,
+qwen35,all,direct,104,27,25.96,47,0,0,0,0.0,,
+qwen35,all,focus,104,46,44.23,67,25,21,6,18.27,7.69,28.57
+qwen35,all,strict,104,0,0.0,2,0,0,27,-25.96,-35.3,-17.59
+qwen35,all,selective,104,27,25.96,48,0,0,0,0.0,0.0,0.0
+qwen35,all,retry,104,48,46.15,73,21,21,0,20.19,12.37,28.57
+qwen35,all,hybrid,104,48,46.15,74,21,21,0,20.19,12.37,28.57
+qwen35,all,backup,104,48,46.15,74,21,21,0,20.19,12.37,28.57
+qwen35,original,direct,40,17,42.5,35,0,0,0,0.0,,
+qwen35,original,focus,40,19,47.5,32,7,3,5,5.0,-12.82,22.5
+qwen35,original,strict,40,0,0.0,1,0,0,17,-42.5,-59.52,-26.32
+qwen35,original,selective,40,17,42.5,35,0,0,0,0.0,0.0,0.0
+qwen35,original,retry,40,20,50.0,38,3,3,0,7.5,0.0,16.67
+qwen35,original,hybrid,40,20,50.0,38,3,3,0,7.5,0.0,16.67
+qwen35,original,backup,40,20,50.0,38,3,3,0,7.5,0.0,16.67
+qwen35,authored,direct,64,10,15.62,12,0,0,0,0.0,,
+qwen35,authored,focus,64,27,42.19,35,18,18,1,26.56,14.06,39.06
+qwen35,authored,strict,64,0,0.0,1,0,0,10,-15.62,-26.56,-6.25
+qwen35,authored,selective,64,10,15.62,13,0,0,0,0.0,0.0,0.0
+qwen35,authored,retry,64,28,43.75,35,18,18,0,28.12,17.19,40.62
+qwen35,authored,hybrid,64,28,43.75,36,18,18,0,28.12,17.19,40.62
+qwen35,authored,backup,64,28,43.75,36,18,18,0,28.12,17.19,40.62
+qwen35,before,direct,36,6,16.67,10,0,0,0,0.0,,
+qwen35,before,focus,36,15,41.67,22,10,9,1,25.0,8.33,41.67
+qwen35,before,strict,36,0,0.0,0,0,0,6,-16.67,-30.56,-5.56
+qwen35,before,selective,36,6,16.67,10,0,0,0,0.0,0.0,0.0
+qwen35,before,retry,36,15,41.67,22,9,9,0,25.0,11.11,38.89
+qwen35,before,hybrid,36,15,41.67,22,9,9,0,25.0,11.11,38.89
+qwen35,before,backup,36,15,41.67,22,9,9,0,25.0,11.11,38.89
+qwen35,after,direct,68,21,30.88,37,0,0,0,0.0,,
+qwen35,after,focus,68,31,45.59,45,15,12,5,14.71,2.9,27.27
+qwen35,after,strict,68,0,0.0,2,0,0,21,-30.88,-42.65,-19.7
+qwen35,after,selective,68,21,30.88,38,0,0,0,0.0,0.0,0.0
+qwen35,after,retry,68,33,48.53,51,12,12,0,17.65,8.96,27.54
+qwen35,after,hybrid,68,33,48.53,52,12,12,0,17.65,8.96,27.54
+qwen35,after,backup,68,33,48.53,52,12,12,0,17.65,8.96,27.54
+qwen35,Video-MME,direct,36,6,16.67,9,0,0,0,0.0,,
+qwen35,Video-MME,focus,36,18,50.0,23,13,13,1,33.33,15.79,48.72
+qwen35,Video-MME,strict,36,0,0.0,1,0,0,6,-16.67,-32.35,-5.13
+qwen35,Video-MME,selective,36,6,16.67,10,0,0,0,0.0,0.0,0.0
+qwen35,Video-MME,retry,36,19,52.78,23,13,13,0,36.11,21.62,50.0
+qwen35,Video-MME,hybrid,36,19,52.78,24,13,13,0,36.11,21.62,50.0
+qwen35,Video-MME,backup,36,19,52.78,24,13,13,0,36.11,21.62,50.0
+qwen35,NExT-QA,direct,68,21,30.88,38,0,0,0,0.0,,
+qwen35,NExT-QA,focus,68,28,41.18,44,12,8,5,10.29,-1.64,23.19
+qwen35,NExT-QA,strict,68,0,0.0,1,0,0,21,-30.88,-43.28,-19.4
+qwen35,NExT-QA,selective,68,21,30.88,38,0,0,0,0.0,0.0,0.0
+qwen35,NExT-QA,retry,68,29,42.65,50,8,8,0,11.76,4.29,20.9
+qwen35,NExT-QA,hybrid,68,29,42.65,50,8,8,0,11.76,4.29,20.9
+qwen35,NExT-QA,backup,68,29,42.65,50,8,8,0,11.76,4.29,20.9
+qwen35,original Video-MME,direct,4,2,50.0,4,0,0,0,0.0,,
+qwen35,original Video-MME,focus,4,2,50.0,4,0,0,0,0.0,,
+qwen35,original Video-MME,strict,4,0,0.0,0,0,0,2,-50.0,,
+qwen35,original Video-MME,selective,4,2,50.0,4,0,0,0,0.0,,
+qwen35,original Video-MME,retry,4,2,50.0,4,0,0,0,0.0,,
+qwen35,original Video-MME,hybrid,4,2,50.0,4,0,0,0,0.0,,
+qwen35,original Video-MME,backup,4,2,50.0,4,0,0,0,0.0,,
+qwen35,original NExT-QA,direct,36,15,41.67,31,0,0,0,0.0,,
+qwen35,original NExT-QA,focus,36,17,47.22,28,7,3,5,5.56,,
+qwen35,original NExT-QA,strict,36,0,0.0,1,0,0,15,-41.67,,
+qwen35,original NExT-QA,selective,36,15,41.67,31,0,0,0,0.0,,
+qwen35,original NExT-QA,retry,36,18,50.0,34,3,3,0,8.33,,
+qwen35,original NExT-QA,hybrid,36,18,50.0,34,3,3,0,8.33,,
+qwen35,original NExT-QA,backup,36,18,50.0,34,3,3,0,8.33,,
+qwen35,original before,direct,4,0,0.0,3,0,0,0,0.0,,
+qwen35,original before,focus,4,1,25.0,3,1,0,0,25.0,,
+qwen35,original before,strict,4,0,0.0,0,0,0,0,0.0,,
+qwen35,original before,selective,4,0,0.0,3,0,0,0,0.0,,
+qwen35,original before,retry,4,0,0.0,3,0,0,0,0.0,,
+qwen35,original before,hybrid,4,0,0.0,3,0,0,0,0.0,,
+qwen35,original before,backup,4,0,0.0,3,0,0,0,0.0,,
+qwen35,original after,direct,36,17,47.22,32,0,0,0,0.0,,
+qwen35,original after,focus,36,18,50.0,29,6,3,5,2.78,,
+qwen35,original after,strict,36,0,0.0,1,0,0,17,-47.22,,
+qwen35,original after,selective,36,17,47.22,32,0,0,0,0.0,,
+qwen35,original after,retry,36,20,55.56,35,3,3,0,8.33,,
+qwen35,original after,hybrid,36,20,55.56,35,3,3,0,8.33,,
+qwen35,original after,backup,36,20,55.56,35,3,3,0,8.33,,
+qwen35,authored Video-MME,direct,32,4,12.5,5,0,0,0,0.0,,
+qwen35,authored Video-MME,focus,32,16,50.0,19,13,13,1,37.5,,
+qwen35,authored Video-MME,strict,32,0,0.0,1,0,0,4,-12.5,,
+qwen35,authored Video-MME,selective,32,4,12.5,6,0,0,0,0.0,,
+qwen35,authored Video-MME,retry,32,17,53.12,19,13,13,0,40.62,,
+qwen35,authored Video-MME,hybrid,32,17,53.12,20,13,13,0,40.62,,
+qwen35,authored Video-MME,backup,32,17,53.12,20,13,13,0,40.62,,
+qwen35,authored NExT-QA,direct,32,6,18.75,7,0,0,0,0.0,,
+qwen35,authored NExT-QA,focus,32,11,34.38,16,5,5,0,15.62,,
+qwen35,authored NExT-QA,strict,32,0,0.0,0,0,0,6,-18.75,,
+qwen35,authored NExT-QA,selective,32,6,18.75,7,0,0,0,0.0,,
+qwen35,authored NExT-QA,retry,32,11,34.38,16,5,5,0,15.62,,
+qwen35,authored NExT-QA,hybrid,32,11,34.38,16,5,5,0,15.62,,
+qwen35,authored NExT-QA,backup,32,11,34.38,16,5,5,0,15.62,,
+qwen35,authored before,direct,32,6,18.75,7,0,0,0,0.0,,
+qwen35,authored before,focus,32,14,43.75,19,9,9,1,25.0,,
+qwen35,authored before,strict,32,0,0.0,0,0,0,6,-18.75,,
+qwen35,authored before,selective,32,6,18.75,7,0,0,0,0.0,,
+qwen35,authored before,retry,32,15,46.88,19,9,9,0,28.12,,
+qwen35,authored before,hybrid,32,15,46.88,19,9,9,0,28.12,,
+qwen35,authored before,backup,32,15,46.88,19,9,9,0,28.12,,
+qwen35,authored after,direct,32,4,12.5,5,0,0,0,0.0,,
+qwen35,authored after,focus,32,13,40.62,16,9,9,0,28.12,,
+qwen35,authored after,strict,32,0,0.0,1,0,0,4,-12.5,,
+qwen35,authored after,selective,32,4,12.5,6,0,0,0,0.0,,
+qwen35,authored after,retry,32,13,40.62,16,9,9,0,28.12,,
+qwen35,authored after,hybrid,32,13,40.62,17,9,9,0,28.12,,
+qwen35,authored after,backup,32,13,40.62,17,9,9,0,28.12,,
+qwen4,all,direct,104,57,54.81,72,0,0,0,0.0,,
+qwen4,all,focus,104,50,48.08,64,12,10,19,-6.73,-17.71,3.81
+qwen4,all,strict,104,30,28.85,37,15,14,42,-25.96,-41.67,-10.18
+qwen4,all,selective,104,69,66.35,88,14,13,2,11.54,3.7,19.8
+qwen4,all,retry,104,67,64.42,84,10,10,0,9.62,4.55,15.53
+qwen4,all,hybrid,104,75,72.12,95,20,19,2,17.31,8.74,26.42
+qwen4,all,backup,104,76,73.08,96,21,20,2,18.27,9.47,27.36
+qwen4,original,direct,40,24,60.0,34,0,0,0,0.0,,
+qwen4,original,focus,40,22,55.0,34,4,4,6,-5.0,-21.05,10.53
+qwen4,original,strict,40,5,12.5,7,1,1,20,-47.5,-63.64,-30.56
+qwen4,original,selective,40,24,60.0,34,0,0,0,0.0,0.0,0.0
+qwen4,original,retry,40,28,70.0,39,4,4,0,10.0,2.38,20.51
+qwen4,original,hybrid,40,28,70.0,39,4,4,0,10.0,2.38,20.51
+qwen4,original,backup,40,28,70.0,39,4,4,0,10.0,2.38,20.51
+qwen4,authored,direct,64,33,51.56,38,0,0,0,0.0,,
+qwen4,authored,focus,64,28,43.75,30,8,6,13,-7.81,-21.88,6.25
+qwen4,authored,strict,64,25,39.06,30,14,13,22,-12.5,-34.38,9.38
+qwen4,authored,selective,64,45,70.31,54,14,13,2,18.75,6.25,31.29
+qwen4,authored,retry,64,39,60.94,45,6,6,0,9.38,3.12,15.62
+qwen4,authored,hybrid,64,47,73.44,56,16,15,2,21.88,9.38,34.38
+qwen4,authored,backup,64,48,75.0,57,17,16,2,23.44,10.94,35.94
+qwen4,before,direct,36,17,47.22,21,0,0,0,0.0,,
+qwen4,before,focus,36,19,52.78,21,7,5,5,5.56,-13.89,25.0
+qwen4,before,strict,36,11,30.56,14,6,6,12,-16.67,-38.89,5.56
+qwen4,before,selective,36,23,63.89,29,6,6,0,16.67,5.56,30.56
+qwen4,before,retry,36,22,61.11,28,5,5,0,13.89,2.78,25.0
+qwen4,before,hybrid,36,26,72.22,33,9,9,0,25.0,11.11,38.89
+qwen4,before,backup,36,26,72.22,33,9,9,0,25.0,11.11,38.89
+qwen4,after,direct,68,40,58.82,51,0,0,0,0.0,,
+qwen4,after,focus,68,31,45.59,43,5,5,14,-13.24,-25.76,-1.45
+qwen4,after,strict,68,19,27.94,23,9,8,30,-30.88,-46.48,-14.71
+qwen4,after,selective,68,46,67.65,59,8,7,2,8.82,0.0,18.06
+qwen4,after,retry,68,45,66.18,56,5,5,0,7.35,1.49,14.29
+qwen4,after,hybrid,68,49,72.06,62,11,10,2,13.24,2.99,23.53
+qwen4,after,backup,68,50,73.53,63,12,11,2,14.71,4.48,25.37
+qwen4,Video-MME,direct,36,20,55.56,21,0,0,0,0.0,,
+qwen4,Video-MME,focus,36,14,38.89,17,3,3,9,-16.67,-36.11,2.7
+qwen4,Video-MME,strict,36,19,52.78,23,9,9,10,-2.78,-32.43,25.73
+qwen4,Video-MME,selective,36,27,75.0,31,9,9,2,19.44,0.0,38.46
+qwen4,Video-MME,retry,36,23,63.89,26,3,3,0,8.33,0.0,17.95
+qwen4,Video-MME,hybrid,36,28,77.78,33,10,10,2,22.22,2.94,41.18
+qwen4,Video-MME,backup,36,29,80.56,34,11,11,2,25.0,5.71,43.59
+qwen4,NExT-QA,direct,68,37,54.41,51,0,0,0,0.0,,
+qwen4,NExT-QA,focus,68,36,52.94,47,9,7,10,-1.47,-14.06,11.11
+qwen4,NExT-QA,strict,68,11,16.18,14,6,5,32,-38.24,-54.55,-21.13
+qwen4,NExT-QA,selective,68,42,61.76,57,5,4,0,7.35,1.43,14.93
+qwen4,NExT-QA,retry,68,44,64.71,58,7,7,0,10.29,4.05,17.91
+qwen4,NExT-QA,hybrid,68,47,69.12,62,10,9,0,14.71,6.25,24.24
+qwen4,NExT-QA,backup,68,47,69.12,62,10,9,0,14.71,6.25,24.24
+qwen4,original Video-MME,direct,4,3,75.0,3,0,0,0,0.0,,
+qwen4,original Video-MME,focus,4,1,25.0,3,0,0,2,-50.0,,
+qwen4,original Video-MME,strict,4,2,50.0,3,0,0,1,-25.0,,
+qwen4,original Video-MME,selective,4,3,75.0,3,0,0,0,0.0,,
+qwen4,original Video-MME,retry,4,3,75.0,4,0,0,0,0.0,,
+qwen4,original Video-MME,hybrid,4,3,75.0,4,0,0,0,0.0,,
+qwen4,original Video-MME,backup,4,3,75.0,4,0,0,0,0.0,,
+qwen4,original NExT-QA,direct,36,21,58.33,31,0,0,0,0.0,,
+qwen4,original NExT-QA,focus,36,21,58.33,31,4,4,4,0.0,,
+qwen4,original NExT-QA,strict,36,3,8.33,4,1,1,19,-50.0,,
+qwen4,original NExT-QA,selective,36,21,58.33,31,0,0,0,0.0,,
+qwen4,original NExT-QA,retry,36,25,69.44,35,4,4,0,11.11,,
+qwen4,original NExT-QA,hybrid,36,25,69.44,35,4,4,0,11.11,,
+qwen4,original NExT-QA,backup,36,25,69.44,35,4,4,0,11.11,,
+qwen4,original before,direct,4,2,50.0,2,0,0,0,0.0,,
+qwen4,original before,focus,4,3,75.0,4,1,1,0,25.0,,
+qwen4,original before,strict,4,1,25.0,2,0,0,1,-25.0,,
+qwen4,original before,selective,4,2,50.0,2,0,0,0,0.0,,
+qwen4,original before,retry,4,3,75.0,4,1,1,0,25.0,,
+qwen4,original before,hybrid,4,3,75.0,4,1,1,0,25.0,,
+qwen4,original before,backup,4,3,75.0,4,1,1,0,25.0,,
+qwen4,original after,direct,36,22,61.11,32,0,0,0,0.0,,
+qwen4,original after,focus,36,19,52.78,30,3,3,6,-8.33,,
+qwen4,original after,strict,36,4,11.11,5,1,1,19,-50.0,,
+qwen4,original after,selective,36,22,61.11,32,0,0,0,0.0,,
+qwen4,original after,retry,36,25,69.44,35,3,3,0,8.33,,
+qwen4,original after,hybrid,36,25,69.44,35,3,3,0,8.33,,
+qwen4,original after,backup,36,25,69.44,35,3,3,0,8.33,,
+qwen4,authored Video-MME,direct,32,17,53.12,18,0,0,0,0.0,,
+qwen4,authored Video-MME,focus,32,13,40.62,14,3,3,7,-12.5,,
+qwen4,authored Video-MME,strict,32,17,53.12,20,9,9,9,0.0,,
+qwen4,authored Video-MME,selective,32,24,75.0,28,9,9,2,21.88,,
+qwen4,authored Video-MME,retry,32,20,62.5,22,3,3,0,9.38,,
+qwen4,authored Video-MME,hybrid,32,25,78.12,29,10,10,2,25.0,,
+qwen4,authored Video-MME,backup,32,26,81.25,30,11,11,2,28.12,,
+qwen4,authored NExT-QA,direct,32,16,50.0,20,0,0,0,0.0,,
+qwen4,authored NExT-QA,focus,32,15,46.88,16,5,3,6,-3.12,,
+qwen4,authored NExT-QA,strict,32,8,25.0,10,5,4,13,-25.0,,
+qwen4,authored NExT-QA,selective,32,21,65.62,26,5,4,0,15.62,,
+qwen4,authored NExT-QA,retry,32,19,59.38,23,3,3,0,9.38,,
+qwen4,authored NExT-QA,hybrid,32,22,68.75,27,6,5,0,18.75,,
+qwen4,authored NExT-QA,backup,32,22,68.75,27,6,5,0,18.75,,
+qwen4,authored before,direct,32,15,46.88,19,0,0,0,0.0,,
+qwen4,authored before,focus,32,16,50.0,17,6,4,5,3.12,,
+qwen4,authored before,strict,32,10,31.25,12,6,6,11,-15.62,,
+qwen4,authored before,selective,32,21,65.62,27,6,6,0,18.75,,
+qwen4,authored before,retry,32,19,59.38,24,4,4,0,12.5,,
+qwen4,authored before,hybrid,32,23,71.88,29,8,8,0,25.0,,
+qwen4,authored before,backup,32,23,71.88,29,8,8,0,25.0,,
+qwen4,authored after,direct,32,18,56.25,19,0,0,0,0.0,,
+qwen4,authored after,focus,32,12,37.5,13,2,2,8,-18.75,,
+qwen4,authored after,strict,32,15,46.88,18,8,7,11,-9.38,,
+qwen4,authored after,selective,32,24,75.0,27,8,7,2,18.75,,
+qwen4,authored after,retry,32,20,62.5,21,2,2,0,6.25,,
+qwen4,authored after,hybrid,32,24,75.0,27,8,7,2,18.75,,
+qwen4,authored after,backup,32,25,78.12,28,9,8,2,21.88,,
+smol,all,direct,104,34,32.69,81,0,0,0,0.0,,
+smol,all,focus,104,41,39.42,79,13,5,6,6.73,-1.87,15.45
+smol,all,strict,104,0,0.0,0,0,0,34,-32.69,-40.19,-25.47
+smol,all,selective,104,34,32.69,81,0,0,0,0.0,0.0,0.0
+smol,all,retry,104,39,37.5,89,5,5,0,4.81,0.93,10.28
+smol,all,hybrid,104,39,37.5,89,5,5,0,4.81,0.93,10.28
+smol,all,backup,104,39,37.5,89,5,5,0,4.81,0.93,10.28
+smol,original,direct,40,9,22.5,27,0,0,0,0.0,,
+smol,original,focus,40,12,30.0,28,3,0,0,7.5,0.0,16.67
+smol,original,strict,40,0,0.0,0,0,0,9,-22.5,-35.9,-10.53
+smol,original,selective,40,9,22.5,27,0,0,0,0.0,0.0,0.0
+smol,original,retry,40,9,22.5,29,0,0,0,0.0,0.0,0.0
+smol,original,hybrid,40,9,22.5,29,0,0,0,0.0,0.0,0.0
+smol,original,backup,40,9,22.5,29,0,0,0,0.0,0.0,0.0
+smol,authored,direct,64,25,39.06,54,0,0,0,0.0,,
+smol,authored,focus,64,29,45.31,51,10,5,6,6.25,-6.25,20.31
+smol,authored,strict,64,0,0.0,0,0,0,25,-39.06,-46.88,-31.25
+smol,authored,selective,64,25,39.06,54,0,0,0,0.0,0.0,0.0
+smol,authored,retry,64,30,46.88,60,5,5,0,7.81,1.56,17.19
+smol,authored,hybrid,64,30,46.88,60,5,5,0,7.81,1.56,17.19
+smol,authored,backup,64,30,46.88,60,5,5,0,7.81,1.56,17.19
+smol,before,direct,36,13,36.11,32,0,0,0,0.0,,
+smol,before,focus,36,12,33.33,31,3,2,4,-2.78,-16.67,11.11
+smol,before,strict,36,0,0.0,0,0,0,13,-36.11,-52.78,-19.44
+smol,before,selective,36,13,36.11,32,0,0,0,0.0,0.0,0.0
+smol,before,retry,36,15,41.67,34,2,2,0,5.56,0.0,13.89
+smol,before,hybrid,36,15,41.67,34,2,2,0,5.56,0.0,13.89
+smol,before,backup,36,15,41.67,34,2,2,0,5.56,0.0,13.89
+smol,after,direct,68,21,30.88,49,0,0,0,0.0,,
+smol,after,focus,68,29,42.65,48,10,3,2,11.76,2.82,22.06
+smol,after,strict,68,0,0.0,0,0,0,21,-30.88,-41.79,-20.0
+smol,after,selective,68,21,30.88,49,0,0,0,0.0,0.0,0.0
+smol,after,retry,68,24,35.29,55,3,3,0,4.41,0.0,10.0
+smol,after,hybrid,68,24,35.29,55,3,3,0,4.41,0.0,10.0
+smol,after,backup,68,24,35.29,55,3,3,0,4.41,0.0,10.0
+smol,Video-MME,direct,36,13,36.11,35,0,0,0,0.0,,
+smol,Video-MME,focus,36,14,38.89,27,5,0,4,2.78,-13.51,20.0
+smol,Video-MME,strict,36,0,0.0,0,0,0,13,-36.11,-47.5,-23.53
+smol,Video-MME,selective,36,13,36.11,35,0,0,0,0.0,0.0,0.0
+smol,Video-MME,retry,36,13,36.11,35,0,0,0,0.0,0.0,0.0
+smol,Video-MME,hybrid,36,13,36.11,35,0,0,0,0.0,0.0,0.0
+smol,Video-MME,backup,36,13,36.11,35,0,0,0,0.0,0.0,0.0
+smol,NExT-QA,direct,68,21,30.88,46,0,0,0,0.0,,
+smol,NExT-QA,focus,68,27,39.71,52,8,5,2,8.82,0.0,19.12
+smol,NExT-QA,strict,68,0,0.0,0,0,0,21,-30.88,-39.71,-21.74
+smol,NExT-QA,selective,68,21,30.88,46,0,0,0,0.0,0.0,0.0
+smol,NExT-QA,retry,68,26,38.24,54,5,5,0,7.35,1.45,15.28
+smol,NExT-QA,hybrid,68,26,38.24,54,5,5,0,7.35,1.45,15.28
+smol,NExT-QA,backup,68,26,38.24,54,5,5,0,7.35,1.45,15.28
+smol,original Video-MME,direct,4,0,0.0,4,0,0,0,0.0,,
+smol,original Video-MME,focus,4,1,25.0,3,1,0,0,25.0,,
+smol,original Video-MME,strict,4,0,0.0,0,0,0,0,0.0,,
+smol,original Video-MME,selective,4,0,0.0,4,0,0,0,0.0,,
+smol,original Video-MME,retry,4,0,0.0,4,0,0,0,0.0,,
+smol,original Video-MME,hybrid,4,0,0.0,4,0,0,0,0.0,,
+smol,original Video-MME,backup,4,0,0.0,4,0,0,0,0.0,,
+smol,original NExT-QA,direct,36,9,25.0,23,0,0,0,0.0,,
+smol,original NExT-QA,focus,36,11,30.56,25,2,0,0,5.56,,
+smol,original NExT-QA,strict,36,0,0.0,0,0,0,9,-25.0,,
+smol,original NExT-QA,selective,36,9,25.0,23,0,0,0,0.0,,
+smol,original NExT-QA,retry,36,9,25.0,25,0,0,0,0.0,,
+smol,original NExT-QA,hybrid,36,9,25.0,25,0,0,0,0.0,,
+smol,original NExT-QA,backup,36,9,25.0,25,0,0,0,0.0,,
+smol,original before,direct,4,0,0.0,3,0,0,0,0.0,,
+smol,original before,focus,4,1,25.0,2,1,0,0,25.0,,
+smol,original before,strict,4,0,0.0,0,0,0,0,0.0,,
+smol,original before,selective,4,0,0.0,3,0,0,0,0.0,,
+smol,original before,retry,4,0,0.0,3,0,0,0,0.0,,
+smol,original before,hybrid,4,0,0.0,3,0,0,0,0.0,,
+smol,original before,backup,4,0,0.0,3,0,0,0,0.0,,
+smol,original after,direct,36,9,25.0,24,0,0,0,0.0,,
+smol,original after,focus,36,11,30.56,26,2,0,0,5.56,,
+smol,original after,strict,36,0,0.0,0,0,0,9,-25.0,,
+smol,original after,selective,36,9,25.0,24,0,0,0,0.0,,
+smol,original after,retry,36,9,25.0,26,0,0,0,0.0,,
+smol,original after,hybrid,36,9,25.0,26,0,0,0,0.0,,
+smol,original after,backup,36,9,25.0,26,0,0,0,0.0,,
+smol,authored Video-MME,direct,32,13,40.62,31,0,0,0,0.0,,
+smol,authored Video-MME,focus,32,13,40.62,24,4,0,4,0.0,,
+smol,authored Video-MME,strict,32,0,0.0,0,0,0,13,-40.62,,
+smol,authored Video-MME,selective,32,13,40.62,31,0,0,0,0.0,,
+smol,authored Video-MME,retry,32,13,40.62,31,0,0,0,0.0,,
+smol,authored Video-MME,hybrid,32,13,40.62,31,0,0,0,0.0,,
+smol,authored Video-MME,backup,32,13,40.62,31,0,0,0,0.0,,
+smol,authored NExT-QA,direct,32,12,37.5,23,0,0,0,0.0,,
+smol,authored NExT-QA,focus,32,16,50.0,27,6,5,2,12.5,,
+smol,authored NExT-QA,strict,32,0,0.0,0,0,0,12,-37.5,,
+smol,authored NExT-QA,selective,32,12,37.5,23,0,0,0,0.0,,
+smol,authored NExT-QA,retry,32,17,53.12,29,5,5,0,15.62,,
+smol,authored NExT-QA,hybrid,32,17,53.12,29,5,5,0,15.62,,
+smol,authored NExT-QA,backup,32,17,53.12,29,5,5,0,15.62,,
+smol,authored before,direct,32,13,40.62,29,0,0,0,0.0,,
+smol,authored before,focus,32,11,34.38,29,2,2,4,-6.25,,
+smol,authored before,strict,32,0,0.0,0,0,0,13,-40.62,,
+smol,authored before,selective,32,13,40.62,29,0,0,0,0.0,,
+smol,authored before,retry,32,15,46.88,31,2,2,0,6.25,,
+smol,authored before,hybrid,32,15,46.88,31,2,2,0,6.25,,
+smol,authored before,backup,32,15,46.88,31,2,2,0,6.25,,
+smol,authored after,direct,32,12,37.5,25,0,0,0,0.0,,
+smol,authored after,focus,32,18,56.25,22,8,3,2,18.75,,
+smol,authored after,strict,32,0,0.0,0,0,0,12,-37.5,,
+smol,authored after,selective,32,12,37.5,25,0,0,0,0.0,,
+smol,authored after,retry,32,15,46.88,29,3,3,0,9.38,,
+smol,authored after,hybrid,32,15,46.88,29,3,3,0,9.38,,
+smol,authored after,backup,32,15,46.88,29,3,3,0,9.38,,
+muse,all,direct,104,65,62.5,98,0,0,0,0.0,,
+muse,all,focus,104,70,67.31,94,13,2,8,4.81,-4.55,14.14
+muse,all,strict,104,2,1.92,2,1,0,64,-60.58,-70.37,-50.49
+muse,all,selective,104,66,63.46,98,1,0,0,0.96,0.0,3.0
+muse,all,retry,104,67,64.42,100,2,2,0,1.92,0.0,5.0
+muse,all,hybrid,104,68,65.38,100,3,2,0,2.88,0.0,6.73
+muse,all,backup,104,68,65.38,100,3,2,0,2.88,0.0,6.73
+muse,original,direct,40,22,55.0,36,0,0,0,0.0,,
+muse,original,focus,40,26,65.0,36,6,1,2,10.0,-2.63,23.81
+muse,original,strict,40,0,0.0,0,0,0,22,-55.0,-71.79,-39.02
+muse,original,selective,40,22,55.0,36,0,0,0,0.0,0.0,0.0
+muse,original,retry,40,23,57.5,37,1,1,0,2.5,0.0,8.11
+muse,original,hybrid,40,23,57.5,37,1,1,0,2.5,0.0,8.11
+muse,original,backup,40,23,57.5,37,1,1,0,2.5,0.0,8.11
+muse,authored,direct,64,43,67.19,62,0,0,0,0.0,,
+muse,authored,focus,64,44,68.75,58,7,1,6,1.56,-10.94,12.5
+muse,authored,strict,64,2,3.12,2,1,0,42,-64.06,-75.0,-51.56
+muse,authored,selective,64,44,68.75,62,1,0,0,1.56,0.0,4.69
+muse,authored,retry,64,44,68.75,63,1,1,0,1.56,0.0,4.69
+muse,authored,hybrid,64,45,70.31,63,2,1,0,3.12,0.0,7.81
+muse,authored,backup,64,45,70.31,63,2,1,0,3.12,0.0,7.81
+muse,before,direct,36,28,77.78,34,0,0,0,0.0,,
+muse,before,focus,36,27,75.0,31,2,0,3,-2.78,-13.89,8.33
+muse,before,strict,36,1,2.78,1,0,0,27,-75.0,-88.89,-61.11
+muse,before,selective,36,28,77.78,34,0,0,0,0.0,0.0,0.0
+muse,before,retry,36,28,77.78,34,0,0,0,0.0,0.0,0.0
+muse,before,hybrid,36,28,77.78,34,0,0,0,0.0,0.0,0.0
+muse,before,backup,36,28,77.78,34,0,0,0,0.0,0.0,0.0
+muse,after,direct,68,37,54.41,64,0,0,0,0.0,,
+muse,after,focus,68,43,63.24,63,11,2,5,8.82,-2.86,20.0
+muse,after,strict,68,1,1.47,1,1,0,37,-52.94,-65.22,-39.71
+muse,after,selective,68,38,55.88,64,1,0,0,1.47,0.0,4.55
+muse,after,retry,68,39,57.35,66,2,2,0,2.94,0.0,7.46
+muse,after,hybrid,68,40,58.82,66,3,2,0,4.41,0.0,10.14
+muse,after,backup,68,40,58.82,66,3,2,0,4.41,0.0,10.14
+muse,Video-MME,direct,36,19,52.78,34,0,0,0,0.0,,
+muse,Video-MME,focus,36,23,63.89,32,6,1,2,11.11,-2.86,26.32
+muse,Video-MME,strict,36,2,5.56,2,1,0,18,-47.22,-62.16,-30.3
+muse,Video-MME,selective,36,20,55.56,34,1,0,0,2.78,0.0,8.57
+muse,Video-MME,retry,36,20,55.56,35,1,1,0,2.78,0.0,8.57
+muse,Video-MME,hybrid,36,21,58.33,35,2,1,0,5.56,0.0,13.89
+muse,Video-MME,backup,36,21,58.33,35,2,1,0,5.56,0.0,13.89
+muse,NExT-QA,direct,68,46,67.65,64,0,0,0,0.0,,
+muse,NExT-QA,focus,68,47,69.12,62,7,1,6,1.47,-10.0,12.68
+muse,NExT-QA,strict,68,0,0.0,0,0,0,46,-67.65,-78.87,-55.38
+muse,NExT-QA,selective,68,46,67.65,64,0,0,0,0.0,0.0,0.0
+muse,NExT-QA,retry,68,47,69.12,65,1,1,0,1.47,0.0,4.76
+muse,NExT-QA,hybrid,68,47,69.12,65,1,1,0,1.47,0.0,4.76
+muse,NExT-QA,backup,68,47,69.12,65,1,1,0,1.47,0.0,4.76
+muse,original Video-MME,direct,4,1,25.0,4,0,0,0,0.0,,
+muse,original Video-MME,focus,4,2,50.0,4,1,0,0,25.0,,
+muse,original Video-MME,strict,4,0,0.0,0,0,0,1,-25.0,,
+muse,original Video-MME,selective,4,1,25.0,4,0,0,0,0.0,,
+muse,original Video-MME,retry,4,1,25.0,4,0,0,0,0.0,,
+muse,original Video-MME,hybrid,4,1,25.0,4,0,0,0,0.0,,
+muse,original Video-MME,backup,4,1,25.0,4,0,0,0,0.0,,
+muse,original NExT-QA,direct,36,21,58.33,32,0,0,0,0.0,,
+muse,original NExT-QA,focus,36,24,66.67,32,5,1,2,8.33,,
+muse,original NExT-QA,strict,36,0,0.0,0,0,0,21,-58.33,,
+muse,original NExT-QA,selective,36,21,58.33,32,0,0,0,0.0,,
+muse,original NExT-QA,retry,36,22,61.11,33,1,1,0,2.78,,
+muse,original NExT-QA,hybrid,36,22,61.11,33,1,1,0,2.78,,
+muse,original NExT-QA,backup,36,22,61.11,33,1,1,0,2.78,,
+muse,original before,direct,4,1,25.0,3,0,0,0,0.0,,
+muse,original before,focus,4,1,25.0,3,0,0,0,0.0,,
+muse,original before,strict,4,0,0.0,0,0,0,1,-25.0,,
+muse,original before,selective,4,1,25.0,3,0,0,0,0.0,,
+muse,original before,retry,4,1,25.0,3,0,0,0,0.0,,
+muse,original before,hybrid,4,1,25.0,3,0,0,0,0.0,,
+muse,original before,backup,4,1,25.0,3,0,0,0,0.0,,
+muse,original after,direct,36,21,58.33,33,0,0,0,0.0,,
+muse,original after,focus,36,25,69.44,33,6,1,2,11.11,,
+muse,original after,strict,36,0,0.0,0,0,0,21,-58.33,,
+muse,original after,selective,36,21,58.33,33,0,0,0,0.0,,
+muse,original after,retry,36,22,61.11,34,1,1,0,2.78,,
+muse,original after,hybrid,36,22,61.11,34,1,1,0,2.78,,
+muse,original after,backup,36,22,61.11,34,1,1,0,2.78,,
+muse,authored Video-MME,direct,32,18,56.25,30,0,0,0,0.0,,
+muse,authored Video-MME,focus,32,21,65.62,28,5,1,2,9.38,,
+muse,authored Video-MME,strict,32,2,6.25,2,1,0,17,-50.0,,
+muse,authored Video-MME,selective,32,19,59.38,30,1,0,0,3.12,,
+muse,authored Video-MME,retry,32,19,59.38,31,1,1,0,3.12,,
+muse,authored Video-MME,hybrid,32,20,62.5,31,2,1,0,6.25,,
+muse,authored Video-MME,backup,32,20,62.5,31,2,1,0,6.25,,
+muse,authored NExT-QA,direct,32,25,78.12,32,0,0,0,0.0,,
+muse,authored NExT-QA,focus,32,23,71.88,30,2,0,4,-6.25,,
+muse,authored NExT-QA,strict,32,0,0.0,0,0,0,25,-78.12,,
+muse,authored NExT-QA,selective,32,25,78.12,32,0,0,0,0.0,,
+muse,authored NExT-QA,retry,32,25,78.12,32,0,0,0,0.0,,
+muse,authored NExT-QA,hybrid,32,25,78.12,32,0,0,0,0.0,,
+muse,authored NExT-QA,backup,32,25,78.12,32,0,0,0,0.0,,
+muse,authored before,direct,32,27,84.38,31,0,0,0,0.0,,
+muse,authored before,focus,32,26,81.25,28,2,0,3,-3.12,,
+muse,authored before,strict,32,1,3.12,1,0,0,26,-81.25,,
+muse,authored before,selective,32,27,84.38,31,0,0,0,0.0,,
+muse,authored before,retry,32,27,84.38,31,0,0,0,0.0,,
+muse,authored before,hybrid,32,27,84.38,31,0,0,0,0.0,,
+muse,authored before,backup,32,27,84.38,31,0,0,0,0.0,,
+muse,authored after,direct,32,16,50.0,31,0,0,0,0.0,,
+muse,authored after,focus,32,18,56.25,30,5,1,3,6.25,,
+muse,authored after,strict,32,1,3.12,1,1,0,16,-46.88,,
+muse,authored after,selective,32,17,53.12,31,1,0,0,3.12,,
+muse,authored after,retry,32,17,53.12,32,1,1,0,3.12,,
+muse,authored after,hybrid,32,18,56.25,32,2,1,0,6.25,,
+muse,authored after,backup,32,18,56.25,32,2,1,0,6.25,,
+all,all,direct,832,442,53.12,650,0,0,0,0.0,,
+all,all,focus,832,445,53.49,617,92,46,89,0.36,-3.15,3.97
+all,all,strict,832,162,19.47,247,39,23,319,-33.65,-38.9,-28.7
+all,all,selective,832,457,54.93,677,19,16,4,1.8,0.51,3.07
+all,all,retry,832,488,58.65,710,46,46,0,5.53,3.85,7.25
+all,all,hybrid,832,497,59.74,723,59,56,4,6.61,4.66,8.65
+all,all,backup,832,502,60.34,736,64,61,4,7.21,5.12,9.35
+all,original,direct,320,159,49.69,267,0,0,0,0.0,,
+all,original,focus,320,163,50.94,263,32,14,28,1.25,-4.39,6.55
+all,original,strict,320,39,12.19,86,17,7,137,-37.5,-48.91,-27.24
+all,original,selective,320,159,49.69,267,0,0,0,0.0,0.0,0.0
+all,original,retry,320,173,54.06,287,14,14,0,4.38,1.97,7.27
+all,original,hybrid,320,173,54.06,287,14,14,0,4.38,1.97,7.27
+all,original,backup,320,175,54.69,290,16,16,0,5.0,2.36,7.89
+all,authored,direct,512,283,55.27,383,0,0,0,0.0,,
+all,authored,focus,512,282,55.08,354,60,32,61,-0.2,-4.49,4.69
+all,authored,strict,512,123,24.02,161,22,16,182,-31.25,-36.13,-26.37
+all,authored,selective,512,298,58.2,410,19,16,4,2.93,0.78,4.88
+all,authored,retry,512,315,61.52,423,32,32,0,6.25,4.1,8.4
+all,authored,hybrid,512,324,63.28,436,45,42,4,8.01,5.27,10.74
+all,authored,backup,512,327,63.87,446,48,45,4,8.59,5.66,11.52
+all,before,direct,288,157,54.51,215,0,0,0,0.0,,
+all,before,focus,288,155,53.82,209,28,18,30,-0.69,-6.94,5.9
+all,before,strict,288,65,22.57,75,11,9,103,-31.94,-37.5,-26.04
+all,before,selective,288,164,56.94,224,8,7,1,2.43,0.35,4.51
+all,before,retry,288,175,60.76,239,18,18,0,6.25,3.82,9.03
+all,before,hybrid,288,180,62.5,245,24,23,1,7.99,4.86,11.11
+all,before,backup,288,181,62.85,246,25,24,1,8.33,5.21,11.46
+all,after,direct,544,285,52.39,435,0,0,0,0.0,,
+all,after,focus,544,290,53.31,408,64,28,59,0.92,-2.84,4.6
+all,after,strict,544,97,17.83,172,28,14,216,-34.56,-41.79,-27.17
+all,after,selective,544,293,53.86,453,11,9,3,1.47,0.18,2.94
+all,after,retry,544,313,57.54,471,28,28,0,5.15,3.22,7.2
+all,after,hybrid,544,317,58.27,478,35,33,3,5.88,3.86,7.97
+all,after,backup,544,321,59.01,490,39,37,3,6.62,4.41,8.93
+all,Video-MME,direct,288,155,53.82,226,0,0,0,0.0,,
+all,Video-MME,focus,288,159,55.21,207,41,19,37,1.39,-5.07,8.45
+all,Video-MME,strict,288,77,26.74,101,14,11,92,-27.08,-35.07,-19.29
+all,Video-MME,selective,288,165,57.29,242,12,11,2,3.47,0.71,6.09
+all,Video-MME,retry,288,174,60.42,248,19,19,0,6.6,4.05,9.12
+all,Video-MME,hybrid,288,181,62.85,257,28,27,2,9.03,5.65,12.17
+all,Video-MME,backup,288,183,63.54,262,30,29,2,9.72,5.86,13.49
+all,NExT-QA,direct,544,287,52.76,424,0,0,0,0.0,,
+all,NExT-QA,focus,544,286,52.57,410,51,27,52,-0.18,-4.29,3.92
+all,NExT-QA,strict,544,85,15.62,146,25,12,227,-37.13,-43.75,-30.82
+all,NExT-QA,selective,544,292,53.68,435,7,5,2,0.92,-0.37,2.14
+all,NExT-QA,retry,544,314,57.72,462,27,27,0,4.96,2.9,7.23
+all,NExT-QA,hybrid,544,316,58.09,466,31,29,2,5.33,3.08,7.89
+all,NExT-QA,backup,544,319,58.64,474,34,32,2,5.88,3.6,8.46
+all,original Video-MME,direct,32,14,43.75,31,0,0,0,0.0,,
+all,original Video-MME,focus,32,14,43.75,29,3,0,3,0.0,,
+all,original Video-MME,strict,32,7,21.88,13,0,0,7,-21.88,,
+all,original Video-MME,selective,32,14,43.75,31,0,0,0,0.0,,
+all,original Video-MME,retry,32,14,43.75,32,0,0,0,0.0,,
+all,original Video-MME,hybrid,32,14,43.75,32,0,0,0,0.0,,
+all,original Video-MME,backup,32,14,43.75,32,0,0,0,0.0,,
+all,original NExT-QA,direct,288,145,50.35,236,0,0,0,0.0,,
+all,original NExT-QA,focus,288,149,51.74,234,29,14,25,1.39,,
+all,original NExT-QA,strict,288,32,11.11,73,17,7,130,-39.24,,
+all,original NExT-QA,selective,288,145,50.35,236,0,0,0,0.0,,
+all,original NExT-QA,retry,288,159,55.21,255,14,14,0,4.86,,
+all,original NExT-QA,hybrid,288,159,55.21,255,14,14,0,4.86,,
+all,original NExT-QA,backup,288,161,55.9,258,16,16,0,5.56,,
+all,original before,direct,32,8,25.0,23,0,0,0,0.0,,
+all,original before,focus,32,14,43.75,25,6,2,0,18.75,,
+all,original before,strict,32,7,21.88,10,3,2,4,-3.12,,
+all,original before,selective,32,8,25.0,23,0,0,0,0.0,,
+all,original before,retry,32,10,31.25,26,2,2,0,6.25,,
+all,original before,hybrid,32,10,31.25,26,2,2,0,6.25,,
+all,original before,backup,32,11,34.38,27,3,3,0,9.38,,
+all,original after,direct,288,151,52.43,244,0,0,0,0.0,,
+all,original after,focus,288,149,51.74,238,26,12,28,-0.69,,
+all,original after,strict,288,32,11.11,76,14,5,133,-41.32,,
+all,original after,selective,288,151,52.43,244,0,0,0,0.0,,
+all,original after,retry,288,163,56.6,261,12,12,0,4.17,,
+all,original after,hybrid,288,163,56.6,261,12,12,0,4.17,,
+all,original after,backup,288,164,56.94,263,13,13,0,4.51,,
+all,authored Video-MME,direct,256,141,55.08,195,0,0,0,0.0,,
+all,authored Video-MME,focus,256,145,56.64,178,38,19,34,1.56,,
+all,authored Video-MME,strict,256,70,27.34,88,14,11,85,-27.73,,
+all,authored Video-MME,selective,256,151,58.98,211,12,11,2,3.91,,
+all,authored Video-MME,retry,256,160,62.5,216,19,19,0,7.42,,
+all,authored Video-MME,hybrid,256,167,65.23,225,28,27,2,10.16,,
+all,authored Video-MME,backup,256,169,66.02,230,30,29,2,10.94,,
+all,authored NExT-QA,direct,256,142,55.47,188,0,0,0,0.0,,
+all,authored NExT-QA,focus,256,137,53.52,176,22,13,27,-1.95,,
+all,authored NExT-QA,strict,256,53,20.7,73,8,5,97,-34.77,,
+all,authored NExT-QA,selective,256,147,57.42,199,7,5,2,1.95,,
+all,authored NExT-QA,retry,256,155,60.55,207,13,13,0,5.08,,
+all,authored NExT-QA,hybrid,256,157,61.33,211,17,15,2,5.86,,
+all,authored NExT-QA,backup,256,158,61.72,216,18,16,2,6.25,,
+all,authored before,direct,256,149,58.2,192,0,0,0,0.0,,
+all,authored before,focus,256,141,55.08,184,22,16,30,-3.12,,
+all,authored before,strict,256,58,22.66,65,8,7,99,-35.55,,
+all,authored before,selective,256,156,60.94,201,8,7,1,2.73,,
+all,authored before,retry,256,165,64.45,213,16,16,0,6.25,,
+all,authored before,hybrid,256,170,66.41,219,22,21,1,8.2,,
+all,authored before,backup,256,170,66.41,219,22,21,1,8.2,,
+all,authored after,direct,256,134,52.34,191,0,0,0,0.0,,
+all,authored after,focus,256,141,55.08,170,38,16,31,2.73,,
+all,authored after,strict,256,65,25.39,96,14,9,83,-26.95,,
+all,authored after,selective,256,142,55.47,209,11,9,3,3.12,,
+all,authored after,retry,256,150,58.59,210,16,16,0,6.25,,
+all,authored after,hybrid,256,154,60.16,217,23,21,3,7.81,,
+all,authored after,backup,256,157,61.33,227,26,24,3,8.98,,

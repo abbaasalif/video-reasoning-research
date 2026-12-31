@@ -1,0 +1,3 @@
+{"utc": "2026-12-27T18:35:29.546954+00:00", "tag": "h04  direct", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:13.329039+00:00", "tag": "h06  student", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:13.966865+00:00", "tag": "h04  student", "status": 0, "reason": "ReadTimeout", "attempt": 1}

@@ -1,0 +1,164 @@
+{
+ "groups": [
+  [
+   "r16.mp4",
+   "r22.mp4"
+  ],
+  [
+   "r01.mp4",
+   "r20.mp4"
+  ],
+  [
+   "r05.mp4",
+   "r17.mp4"
+  ],
+  [
+   "r18.mp4",
+   "r19.mp4"
+  ],
+  [
+   "r06.mp4",
+   "r21.mp4"
+  ],
+  [
+   "r03.mp4",
+   "r10.mp4"
+  ],
+  [
+   "r11.mp4",
+   "r12.mp4"
+  ],
+  [
+   "r13.mp4",
+   "r23.mp4"
+  ],
+  [
+   "r04.mp4",
+   "r09.mp4"
+  ],
+  [
+   "r07.mp4",
+   "r08.mp4"
+  ],
+  [
+   "r14.mp4",
+   "r24.mp4"
+  ],
+  [
+   "r02.mp4",
+   "r15.mp4"
+  ]
+ ],
+ "seed": 45126,
+ "torch": "2.6.0+cpu",
+ "inputs": {
+  "r01.mp4": "c1f70b6fa9faa76bba30faca674c22701707c887b502c3103885f6b3bdd6de7a",
+  "r02.mp4": "d808ea13111371d6029725e5aa017f72fd04ee4770bd1be6d0f0e2de7cfcc027",
+  "r03.mp4": "84491f5547040ac1e6820c0760364cde8acb4d3fb7c215397ff22161132359ea",
+  "r04.mp4": "13dd0434af96f0276cdcfb20bada0679ffbf761859cee6851906d35577d1909f",
+  "r05.mp4": "31741e89c1e1d80b2222ea380185f7b0c04d7f6306100a2358545eb190377a64",
+  "r06.mp4": "ec10defa7533199552f004cbe579ad4f9cea5655693df9b9226b11c4109a7508",
+  "r07.mp4": "9f6a7b76760e3684151e96cf537ca4461857ba5bdbf273453154b900c704f2ea",
+  "r08.mp4": "db0075fdf5b3284b48bb29447e6053c0d4d8743666163540b9c602ae9d0730db",
+  "r09.mp4": "ffbc58e110847a0015f4201c8732e18a0987ca986c76a9540bd5dd758becbc88",
+  "r10.mp4": "a628e37094220f9395dc016b2fae9b79b147eb48a315e55a6e7e92960af84ec7",
+  "r11.mp4": "4de8198cf290c6534dc87fea9a825cdbedf0c00f81b4fc486b5f909a6b8b7c09",
+  "r12.mp4": "0c7536628493e7df3670a482cd0caf7b25f2f14bbdf4397b8b4162717e46721b",
+  "r13.mp4": "11c2eabcde9ef1a88f22edd56ae0c64f95c9088e4ce6bd12b89d87b778771820",
+  "r14.mp4": "6f7966a55659101f5699b15311207d19300d963856a94b13016e0b310cab8462",
+  "r15.mp4": "71ead5aa468fa991466ba09399047588d4e7789eec486b036a0c7f6cac99df6b",
+  "r16.mp4": "2386d187f0bb2e5e588a30534f54f98a0a106f42ab7c26ca81fd28a816724ed8",
+  "r17.mp4": "d5190dc0c1166815888f4d95f83ebbb2e56d90db3cb682183c8a34e603f5caed",
+  "r18.mp4": "0c4c6187618670d5a4538353add94bbe89c57a13107df7d4fdf08e71c3209fc4",
+  "r19.mp4": "48729ae867b0172dc2ffa3738deef571791f153bd969556bd9e20563249e2e7b",
+  "r20.mp4": "511322f9ff8dac1d3a78ae8da7cca047428be3a3042e1c19d358460ae49d9155",
+  "r21.mp4": "3fc443590e08dfec561017ef3a4d1c0746993f92b7caa7085bb0b6de30d8e67d",
+  "r22.mp4": "810bad790e48033f5fc416883964ee614d58d41590f47edf610dae1940299410",
+  "r23.mp4": "152dc6e5c0c3f2fa3ce88e61cdd12a37d3cde3881aa6482c2c9160b2a9dffdb6",
+  "r24.mp4": "73befa59908c401c3bab0b571baab2a085fe56421448c36d84aac430850fc6c5"
+ },
+ "train": [
+  "r05.mp4",
+  "r17.mp4",
+  "r18.mp4",
+  "r19.mp4",
+  "r06.mp4",
+  "r21.mp4",
+  "r03.mp4",
+  "r10.mp4",
+  "r11.mp4",
+  "r12.mp4",
+  "r13.mp4",
+  "r23.mp4",
+  "r04.mp4",
+  "r09.mp4",
+  "r07.mp4",
+  "r08.mp4",
+  "r14.mp4",
+  "r24.mp4",
+  "r02.mp4",
+  "r15.mp4"
+ ],
+ "validation": [
+  "r16.mp4",
+  "r22.mp4",
+  "r01.mp4",
+  "r20.mp4"
+ ],
+ "epochs": 8,
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 1.21726,
+   "validation_motion_iou": 0.6926,
+   "seconds": 19.86
+  },
+  {
+   "epoch": 2,
+   "loss": 0.92311,
+   "validation_motion_iou": 0.80096,
+   "seconds": 25.96
+  },
+  {
+   "epoch": 3,
+   "loss": 0.65544,
+   "validation_motion_iou": 0.875,
+   "seconds": 34.12
+  },
+  {
+   "epoch": 4,
+   "loss": 0.42459,
+   "validation_motion_iou": 0.87282,
+   "seconds": 39.91
+  },
+  {
+   "epoch": 5,
+   "loss": 0.24136,
+   "validation_motion_iou": 0.89083,
+   "seconds": 45.66
+  },
+  {
+   "epoch": 6,
+   "loss": 0.14716,
+   "validation_motion_iou": 0.90627,
+   "seconds": 51.26
+  },
+  {
+   "epoch": 7,
+   "loss": 0.10791,
+   "validation_motion_iou": 0.89994,
+   "seconds": 56.82
+  },
+  {
+   "epoch": 8,
+   "loss": 0.09072,
+   "validation_motion_iou": 0.90953,
+   "seconds": 62.33
+  }
+ ],
+ "train_patches": 2280,
+ "validation_patches": 456,
+ "parameters": 23553,
+ "initial_iou": 0.03313,
+ "weights": "a45492a6f0cc19ea11f1019945c7cd185ff7a09d09d3b00e9aa712134bf45b89"
+}

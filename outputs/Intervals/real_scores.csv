@@ -1,0 +1,145 @@
+﻿tag,subset,n,direct,focus,extent,persist,retry_focus,retry_extent,retry_persist
+claude,all,104,75,65,63,63,80,79,78
+claude,original,40,16,18,17,18,20,19,18
+claude,authored,64,59,47,46,45,60,60,60
+claude,both,32,27,16,17,16,28,28,28
+claude,NExT-QA,68,43,39,37,37,47,46,45
+claude,Video-MME,36,32,26,26,26,33,33,33
+claude,before,36,31,24,23,24,32,32,32
+claude,after,68,44,41,40,39,48,47,46
+claude,original before,4,1,2,2,2,2,2,2
+claude,original after,36,15,16,15,16,18,17,16
+claude,original NExT-QA,36,13,15,14,15,17,16,15
+claude,original Video-MME,4,3,3,3,3,3,3,3
+claude,authored NExT-QA,32,30,24,23,22,30,30,30
+claude,authored Video-MME,32,29,23,23,23,30,30,30
+claude,marked,65,42,38,36,36,46,45,44
+claude,unmarked,39,33,27,27,27,34,34,34
+sonnet,all,104,84,87,83,87,87,87,90
+sonnet,original,40,27,28,27,29,29,29,31
+sonnet,authored,64,57,59,56,58,58,58,59
+sonnet,both,32,27,27,25,27,27,27,28
+sonnet,NExT-QA,68,53,54,50,54,55,55,58
+sonnet,Video-MME,36,31,33,33,33,32,32,32
+sonnet,before,36,33,34,32,33,34,34,34
+sonnet,after,68,51,53,51,54,53,53,56
+sonnet,original before,4,3,3,3,3,3,3,3
+sonnet,original after,36,24,25,24,26,26,26,28
+sonnet,original NExT-QA,36,24,25,24,26,26,26,28
+sonnet,original Video-MME,4,3,3,3,3,3,3,3
+sonnet,authored NExT-QA,32,29,29,26,28,29,29,30
+sonnet,authored Video-MME,32,28,30,30,30,29,29,29
+sonnet,marked,65,52,52,49,53,53,54,56
+sonnet,unmarked,39,32,35,34,34,34,33,34
+qwen25,all,104,64,70,67,70,64,64,64
+qwen25,original,40,25,23,24,26,25,25,25
+qwen25,authored,64,39,47,43,44,39,39,39
+qwen25,both,32,8,16,13,14,8,8,8
+qwen25,NExT-QA,68,44,43,38,40,44,44,44
+qwen25,Video-MME,36,20,27,29,30,20,20,20
+qwen25,before,36,25,24,24,24,25,25,25
+qwen25,after,68,39,46,43,46,39,39,39
+qwen25,original before,4,2,2,3,3,2,2,2
+qwen25,original after,36,23,21,21,23,23,23,23
+qwen25,original NExT-QA,36,25,23,22,23,25,25,25
+qwen25,original Video-MME,4,0,0,2,3,0,0,0
+qwen25,authored NExT-QA,32,19,20,16,17,19,19,19
+qwen25,authored Video-MME,32,20,27,27,27,20,20,20
+qwen25,marked,65,39,43,38,41,39,39,39
+qwen25,unmarked,39,25,27,29,29,25,25,25
+qwen3,all,104,38,19,20,20,38,39,39
+qwen3,original,40,19,16,16,16,19,19,19
+qwen3,authored,64,19,3,4,4,19,20,20
+qwen3,both,32,2,0,0,0,2,2,2
+qwen3,NExT-QA,68,23,15,15,15,23,23,23
+qwen3,Video-MME,36,15,4,5,5,15,16,16
+qwen3,before,36,7,2,2,2,7,7,7
+qwen3,after,68,31,17,18,18,31,32,32
+qwen3,original before,4,0,1,1,1,0,0,0
+qwen3,original after,36,19,15,15,15,19,19,19
+qwen3,original NExT-QA,36,17,14,14,14,17,17,17
+qwen3,original Video-MME,4,2,2,2,2,2,2,2
+qwen3,authored NExT-QA,32,6,1,1,1,6,6,6
+qwen3,authored Video-MME,32,13,2,3,3,13,14,14
+qwen3,marked,65,25,13,13,13,25,25,25
+qwen3,unmarked,39,13,6,7,7,13,14,14
+qwen35,all,104,25,46,45,42,47,46,43
+qwen35,original,40,17,19,19,18,20,20,19
+qwen35,authored,64,8,27,26,24,27,26,24
+qwen35,both,32,1,5,5,4,5,5,4
+qwen35,NExT-QA,68,21,28,29,25,29,30,26
+qwen35,Video-MME,36,4,18,16,17,18,16,17
+qwen35,before,36,5,15,16,14,14,15,14
+qwen35,after,68,20,31,29,28,33,31,29
+qwen35,original before,4,0,1,1,0,0,0,0
+qwen35,original after,36,17,18,18,18,20,20,19
+qwen35,original NExT-QA,36,15,17,17,16,18,18,17
+qwen35,original Video-MME,4,2,2,2,2,2,2,2
+qwen35,authored NExT-QA,32,6,11,12,9,11,12,9
+qwen35,authored Video-MME,32,2,16,14,15,16,14,15
+qwen35,marked,65,16,29,28,25,28,28,25
+qwen35,unmarked,39,9,17,17,17,19,18,18
+qwen4,all,104,52,53,58,56,65,67,66
+qwen4,original,40,23,19,22,22,24,26,26
+qwen4,authored,64,29,34,36,34,41,41,40
+qwen4,both,32,8,10,9,8,14,12,12
+qwen4,NExT-QA,68,37,35,38,37,43,44,44
+qwen4,Video-MME,36,15,18,20,19,22,23,22
+qwen4,before,36,17,21,21,21,23,22,22
+qwen4,after,68,35,32,37,35,42,45,44
+qwen4,original before,4,3,3,3,3,3,3,3
+qwen4,original after,36,20,16,19,19,21,23,23
+qwen4,original NExT-QA,36,20,18,20,20,21,23,23
+qwen4,original Video-MME,4,3,1,2,2,3,3,3
+qwen4,authored NExT-QA,32,17,17,18,17,22,21,21
+qwen4,authored Video-MME,32,12,17,18,17,19,20,19
+qwen4,marked,65,37,31,35,33,42,43,42
+qwen4,unmarked,39,15,22,23,23,23,24,24
+smol,all,104,34,41,38,38,39,37,36
+smol,original,40,9,12,12,14,9,9,10
+smol,authored,64,25,29,26,24,30,28,26
+smol,both,32,1,7,6,4,4,2,1
+smol,NExT-QA,68,21,27,25,25,26,24,23
+smol,Video-MME,36,13,14,13,13,13,13,13
+smol,before,36,13,12,10,11,15,13,14
+smol,after,68,21,29,28,27,24,24,22
+smol,original before,4,0,1,1,2,0,0,1
+smol,original after,36,9,11,11,12,9,9,9
+smol,original NExT-QA,36,9,11,11,13,9,9,10
+smol,original Video-MME,4,0,1,1,1,0,0,0
+smol,authored NExT-QA,32,12,16,14,12,17,15,13
+smol,authored Video-MME,32,13,13,12,12,13,13,13
+smol,marked,65,19,24,23,23,22,21,20
+smol,unmarked,39,15,17,15,15,17,16,16
+muse,all,104,69,69,72,72,70,70,70
+muse,original,40,25,23,24,23,25,25,25
+muse,authored,64,44,46,48,49,45,45,45
+muse,both,32,14,14,17,17,14,14,14
+muse,NExT-QA,68,48,44,45,45,48,48,48
+muse,Video-MME,36,21,25,27,27,22,22,22
+muse,before,36,28,27,28,28,28,28,28
+muse,after,68,41,42,44,44,42,42,42
+muse,original before,4,1,1,1,1,1,1,1
+muse,original after,36,24,22,23,22,24,24,24
+muse,original NExT-QA,36,24,21,22,21,24,24,24
+muse,original Video-MME,4,1,2,2,2,1,1,1
+muse,authored NExT-QA,32,24,23,23,24,24,24,24
+muse,authored Video-MME,32,20,23,25,25,21,21,21
+muse,marked,65,44,40,41,41,44,44,44
+muse,unmarked,39,25,29,31,31,26,26,26
+all,all,832,441,450,446,448,490,489,486
+all,original,320,161,158,161,166,171,172,173
+all,authored,512,280,292,285,282,319,317,313
+all,both,256,88,95,92,90,102,98,97
+all,NExT-QA,544,290,285,277,278,315,314,311
+all,Video-MME,288,151,165,169,170,175,175,175
+all,before,288,159,159,156,157,178,176,176
+all,after,544,282,291,290,291,312,313,310
+all,original before,32,10,14,15,15,11,11,12
+all,original after,288,151,144,146,151,160,161,161
+all,original NExT-QA,288,147,144,144,148,157,158,159
+all,original Video-MME,32,14,14,17,18,14,14,14
+all,authored NExT-QA,256,143,141,133,130,158,156,152
+all,authored Video-MME,256,137,151,152,152,161,161,161
+all,marked,520,274,270,263,265,299,299,295
+all,unmarked,312,167,180,183,183,191,190,191

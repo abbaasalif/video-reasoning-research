@@ -1,0 +1,19 @@
+scope,questions,correct_image,image_correct_wrong_input_error,image_correct_exact_input_error,image_correct_exact_ok_wrong_input_error,aligned_with_wrong_sign,exact_wrong_different,estimate_disagrees_with_sign,exact_text_error,estimate_sign_wrong,wrong_sign_still_correct
+main,2560,1277,321,5,317,1599,641,963,1023,584,237
+main x,1280,637,317,0,317,960,640,323,351,224,57
+main x direction,640,317,317,0,317,640,640,3,31,112,1
+main x endpoint,640,320,0,0,0,320,0,320,320,112,56
+main y,1280,640,4,5,0,639,1,640,672,360,180
+main y direction,640,319,4,4,0,320,0,320,320,180,90
+main y endpoint,640,321,0,1,0,319,1,320,352,180,90
+main direction,1280,636,321,4,317,960,640,323,351,292,91
+main endpoint,1280,641,0,1,0,639,1,640,672,292,146
+opposite,1024,508,201,1,200,716,408,310,330,368,114
+opposite x,816,404,200,0,200,612,408,206,225,280,70
+opposite x direction,408,200,200,0,200,408,408,2,21,140,0
+opposite x endpoint,408,204,0,0,0,204,0,204,204,140,70
+opposite y,208,104,1,1,0,104,0,104,105,88,44
+opposite y direction,104,52,1,1,0,52,0,52,52,44,22
+opposite y endpoint,104,52,0,0,0,52,0,52,53,44,22
+opposite direction,512,252,201,1,200,460,408,54,73,184,22
+opposite endpoint,512,256,0,0,0,256,0,256,257,184,92

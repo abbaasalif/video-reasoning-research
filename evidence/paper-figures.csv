@@ -1,0 +1,13 @@
+file,original,sha256
+paper/figures/mosaic-0.png,outputs/Replication/data/M01/0.png,0a254c7c3cc5a8d0b866fb99a252d2fcaa33658e7b88c1aeab046198878e9563
+paper/figures/mosaic-1.png,outputs/Replication/data/M01/1.png,de250083c6ee6363907d065ce091089bbf9fc069efee425b0714056d2fc3c578
+paper/figures/mosaic-2.png,outputs/Replication/data/M01/2.png,37aa6aa90f0b546a754496eb12b78914ada839b5adbeffe23a13d76da4bde107
+paper/figures/mosaic-3.png,outputs/Replication/data/M01/3.png,0ff98eeec6bc5ee9839edaefc2c2ac4d7c44cfdc66b7ac2dfe9e0532285b23d6
+paper/figures/mosaic-opencv.png,outputs/Replication/data/M01/opencv.png,94319ba0d2258873e7632662f8b281416229d604253da7778ec88affc25e370e
+paper/figures/T-00.png,outputs/Hard/data/T01-0/00.png,4a2556d7bff9fa9fc21d26ef245b97364712f12f5eac5b909d97c04bf684475b
+paper/figures/T-03.png,outputs/Hard/data/T01-0/03.png,311071654b5f9cf80eebf281145dfa5e89df2c5a64efcceb256e8966916b4598
+paper/figures/T-07.png,outputs/Hard/data/T01-0/07.png,8125ca1f229ce5d5730bda7b8cee181bbf61cbc015c8b6eb3270434e36c288b3
+paper/figures/C-00.png,outputs/Hard/control/data/C01-0/00.png,4a2556d7bff9fa9fc21d26ef245b97364712f12f5eac5b909d97c04bf684475b
+paper/figures/C-03.png,outputs/Hard/control/data/C01-0/03.png,6e58aafa26f19170d106fdf2658da4396925f20b9c3eab9d1f63bb17cea36d46
+paper/figures/C-07.png,outputs/Hard/control/data/C01-0/07.png,8125ca1f229ce5d5730bda7b8cee181bbf61cbc015c8b6eb3270434e36c288b3
+paper/figures/race.png,outputs/Physics/preview42.png,e340be708a0daff1cbed545638532b5cc1d18e5bee535246c761a53f14ae2c07

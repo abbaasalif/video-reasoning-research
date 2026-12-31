@@ -1,0 +1,21 @@
+﻿model,experiment,trials,requests,input_tokens,cached,output_tokens,estimated_USD
+claude,main,432,623,615059,0,59529,2.738112
+claude,programs,4,4,536,0,1568,0.025128
+claude,timing,64,64,5440,0,291,0.020685
+gemini,main,480,720,4159818,528992,2972,1.112548
+gemini,programs,4,4,497,0,971,0.002577
+gemini,timing,64,64,4576,0,64,0.001533
+gpt,main,432,592,419880,64768,7497,0.304928
+gpt,programs,4,4,516,0,1633,0.007736
+gpt,timing,64,64,5120,0,344,0.005388
+muse,main,336,398,325666,0,1924,
+qwen25,main,336,381,260785,0,1505,
+qwen3,main,336,415,210639,0,1595,
+smol,main,336,364,245556,0,3753,
+claude,matched motion,16,16,20816,0,75,0.063573
+gemini,matched motion,32,32,223008,0,32,0.066982
+gpt,matched motion,16,16,15776,0,152,0.012516
+muse,matched motion,32,32,36272,0,64,
+qwen25,matched motion,32,32,25664,0,64,
+qwen3,matched motion,32,32,21184,0,64,
+smol,matched motion,32,32,36304,0,89,

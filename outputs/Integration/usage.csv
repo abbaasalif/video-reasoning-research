@@ -1,0 +1,11 @@
+﻿model,phase,calls,inputs,cached,outputs,estimated_usd
+claude,main,250,529834,0,3875,1.647627
+claude,second pass,150,647512,0,3566,1.996026
+gemini,main,850,6974714,0,21251,2.145542
+gemini,schema,100,871344,0,100,0.261653
+gpt,main,250,476057,0,1310,0.362938
+gpt,second pass,150,581303,78464,798,0.386605
+muse,main,150,303009,0,300,
+qwen25,main,150,379260,0,300,
+qwen3,main,150,290346,0,300,
+smol,main,150,114429,0,345,

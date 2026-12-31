@@ -1,0 +1,6 @@
+# Preserve the archived bytes on Windows, macOS, and Linux.
+* -text
+*.png binary
+*.zip binary
+*.gz binary
+*.pdf binary

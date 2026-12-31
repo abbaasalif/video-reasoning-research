@@ -1,0 +1,44 @@
+{
+ "passed": true,
+ "recordings": 224,
+ "targets": 288,
+ "case_count": 896,
+ "questions": 3584,
+ "predictions": 32256,
+ "max_tracker_reversal_gap_px": 0,
+ "min_duplicate_distance": 0.3358024691358025,
+ "all_four_main": {
+  "both": 131,
+  "fixed": 29,
+  "lost": 0,
+  "neither": 480
+ },
+ "prompt_sign_matches": {
+  "main estimate": 1976,
+  "main guided": 2488,
+  "main exact": 2560,
+  "main wrong": 0,
+  "main explicit_estimate": 1976,
+  "main explicit_exact": 2560,
+  "main text_estimate": 1976,
+  "main text_exact": 2560,
+  "opposite estimate": 656,
+  "opposite guided": 984,
+  "opposite exact": 1024,
+  "opposite wrong": 0,
+  "opposite explicit_estimate": 656,
+  "opposite explicit_exact": 1024,
+  "opposite text_estimate": 656,
+  "opposite text_exact": 1024
+ },
+ "raw_sha256": {
+  "predictions.jsonl": "528d8ad03415d6f5603d69fa44cae2dcb5ae4dfcd46ce08fe0e7437b06888fc7",
+  "features.jsonl": "390797bb083c077ab9a9f66d1a877862feb14c0cdec5f3b994899de9ded79fcc",
+  "trials.csv": "b286ae5f019d2e410ba0eeec8703adaa35f38f583af25d9d29c584a4a9a823c5",
+  "cases.csv": "0e110350040e2067ff776e7b70e97857b1fec14b37633ef8e41d390fc704b1cd",
+  "motion.csv": "d44146d4621dad7a8e17a66cc8ad848f063ec06234b52967b9f384dcff53008a",
+  "tracking.csv": "3a67f0ed224f106779e87e550fd471c265cea3ad6aa4de9f081dea124358492d",
+  "results.csv": "06d9cf5879cc63459d894f991fc457df4c8b6ee434f689a4b6f2826048814b85",
+  "runtime.json": "8f11661b25d0c2f212868d0c7b64165838c06ae4fe7750e966fc96ed54098c66"
+ }
+}

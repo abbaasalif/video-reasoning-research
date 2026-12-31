@@ -1,0 +1,121 @@
+group,omitted,n,uniform,raw,previous,motion,dino,burst,delta_pp
+all,action counting,504,256,258,252,257,258,248,-0.79
+all,action recognition,504,247,255,239,253,253,239,0.0
+all,change detection,504,242,250,235,248,246,235,0.0
+all,collision,504,261,272,256,266,266,254,-0.4
+all,event recall,504,269,270,259,273,271,259,0.0
+all,object permanence,504,256,263,251,260,263,248,-0.6
+all,sequencing,504,238,247,234,245,240,231,-0.6
+all,spatial relations,504,240,257,234,249,247,232,-0.4
+hosted,action counting,252,147,147,140,153,145,142,0.79
+hosted,action recognition,252,140,144,131,149,140,135,1.59
+hosted,change detection,252,141,145,132,149,141,137,1.98
+hosted,collision,252,149,155,144,158,150,149,1.98
+hosted,event recall,252,155,155,144,163,154,151,2.78
+hosted,object permanence,252,144,148,137,151,147,141,1.59
+hosted,sequencing,252,138,142,133,149,137,136,1.19
+hosted,spatial relations,252,141,154,131,153,141,136,1.98
+open,action counting,252,109,111,112,104,113,106,-2.38
+open,action recognition,252,107,111,108,104,113,104,-1.59
+open,change detection,252,101,105,103,99,105,98,-1.98
+open,collision,252,112,117,112,108,116,105,-2.78
+open,event recall,252,114,115,115,110,117,108,-2.78
+open,object permanence,252,112,115,114,109,116,107,-2.78
+open,sequencing,252,100,105,101,96,103,95,-2.38
+open,spatial relations,252,99,103,103,96,106,96,-2.78
+gpt,action counting,42,14,13,12,20,14,12,0.0
+gpt,action recognition,42,14,16,12,24,16,13,2.38
+gpt,change detection,42,11,14,10,19,13,10,0.0
+gpt,collision,42,12,16,12,20,14,13,2.38
+gpt,event recall,42,15,18,12,24,17,13,2.38
+gpt,object permanence,42,14,17,14,22,17,14,0.0
+gpt,sequencing,42,12,14,12,22,12,10,-4.76
+gpt,spatial relations,42,13,18,14,24,16,13,-2.38
+astra,action counting,42,33,30,29,29,27,28,-2.38
+astra,action recognition,42,30,28,26,28,26,27,2.38
+astra,change detection,42,32,30,27,29,27,28,2.38
+astra,collision,42,33,32,29,30,28,30,2.38
+astra,event recall,42,33,29,27,30,29,30,7.14
+astra,object permanence,42,30,30,27,29,28,27,0.0
+astra,sequencing,42,31,29,26,28,26,27,2.38
+astra,spatial relations,42,30,30,26,28,26,27,2.38
+claude,action counting,42,18,20,19,21,21,19,0.0
+claude,action recognition,42,18,20,18,20,19,19,2.38
+claude,change detection,42,18,19,18,20,18,19,2.38
+claude,collision,42,20,21,20,21,20,21,2.38
+claude,event recall,42,19,22,19,20,21,21,4.76
+claude,object permanence,42,18,20,18,19,18,18,0.0
+claude,sequencing,42,17,18,17,19,17,18,2.38
+claude,spatial relations,42,19,21,18,21,20,19,2.38
+sonnet,action counting,42,24,28,29,27,30,28,-2.38
+sonnet,action recognition,42,24,27,26,25,29,26,0.0
+sonnet,change detection,42,24,28,28,27,30,28,0.0
+sonnet,collision,42,26,28,28,29,32,29,2.38
+sonnet,event recall,42,27,30,32,30,30,31,-2.38
+sonnet,object permanence,42,25,28,28,28,30,28,0.0
+sonnet,sequencing,42,23,27,27,26,29,28,2.38
+sonnet,spatial relations,42,23,28,26,25,28,26,0.0
+gemini,action counting,42,27,25,22,24,21,26,9.52
+gemini,action recognition,42,25,23,21,22,20,22,2.38
+gemini,change detection,42,25,22,19,23,22,22,7.14
+gemini,collision,42,26,26,23,25,23,24,2.38
+gemini,event recall,42,29,24,23,27,24,26,7.14
+gemini,object permanence,42,26,23,20,22,23,24,9.52
+gemini,sequencing,42,25,22,21,22,21,22,2.38
+gemini,spatial relations,42,27,24,19,24,21,23,9.52
+neon,action counting,42,31,31,29,32,32,29,0.0
+neon,action recognition,42,29,30,28,30,30,28,0.0
+neon,change detection,42,31,32,30,31,31,30,0.0
+neon,collision,42,32,32,32,33,33,32,0.0
+neon,event recall,42,32,32,31,32,33,30,-2.38
+neon,object permanence,42,31,30,30,31,31,30,0.0
+neon,sequencing,42,30,32,30,32,32,31,2.38
+neon,spatial relations,42,29,33,28,31,30,28,0.0
+qwen25,action counting,42,12,14,12,11,13,10,-4.76
+qwen25,action recognition,42,11,12,10,11,13,9,-2.38
+qwen25,change detection,42,11,13,11,11,12,8,-7.14
+qwen25,collision,42,12,14,12,12,13,10,-4.76
+qwen25,event recall,42,12,14,12,12,14,9,-7.14
+qwen25,object permanence,42,13,14,13,13,15,10,-7.14
+qwen25,sequencing,42,10,12,10,10,12,7,-7.14
+qwen25,spatial relations,42,10,12,11,11,13,7,-9.52
+qwen3,action counting,42,21,18,20,18,18,15,-11.9
+qwen3,action recognition,42,19,17,18,17,17,14,-9.52
+qwen3,change detection,42,19,17,18,16,16,14,-9.52
+qwen3,collision,42,20,18,20,18,18,14,-14.29
+qwen3,event recall,42,23,19,21,19,19,16,-11.9
+qwen3,object permanence,42,22,19,21,20,19,16,-11.9
+qwen3,sequencing,42,19,17,18,16,16,15,-7.14
+qwen3,spatial relations,42,18,15,18,16,17,15,-7.14
+qwen35,action counting,42,22,23,23,23,24,24,2.38
+qwen35,action recognition,42,22,24,22,22,24,23,2.38
+qwen35,change detection,42,21,23,21,21,23,23,4.76
+qwen35,collision,42,24,26,23,23,25,23,0.0
+qwen35,event recall,42,25,27,25,25,27,26,2.38
+qwen35,object permanence,42,21,23,21,21,23,22,2.38
+qwen35,sequencing,42,20,21,19,20,21,20,2.38
+qwen35,spatial relations,42,20,22,21,20,22,21,0.0
+qwen4,action counting,42,20,23,22,18,22,22,0.0
+qwen4,action recognition,42,21,25,24,20,23,23,-2.38
+qwen4,change detection,42,18,22,21,19,21,21,0.0
+qwen4,collision,42,20,24,22,19,22,21,-2.38
+qwen4,event recall,42,22,24,25,21,23,24,-2.38
+qwen4,object permanence,42,22,25,24,21,23,23,-2.38
+qwen4,sequencing,42,19,23,22,18,20,20,-4.76
+qwen4,spatial relations,42,19,23,22,18,21,21,-2.38
+smol,action counting,42,17,16,16,16,17,16,0.0
+smol,action recognition,42,17,16,15,16,17,16,2.38
+smol,change detection,42,17,16,15,16,17,16,2.38
+smol,collision,42,18,17,16,17,18,17,2.38
+smol,event recall,42,16,15,14,16,16,15,2.38
+smol,object permanence,42,16,16,15,15,16,16,2.38
+smol,sequencing,42,17,16,15,16,17,16,2.38
+smol,spatial relations,42,15,14,13,14,15,14,2.38
+muse,action counting,42,17,17,19,18,19,19,0.0
+muse,action recognition,42,17,17,19,18,19,19,0.0
+muse,change detection,42,15,14,17,16,16,16,-2.38
+muse,collision,42,18,18,19,19,20,20,2.38
+muse,event recall,42,16,16,18,17,18,18,0.0
+muse,object permanence,42,18,18,20,19,20,20,0.0
+muse,sequencing,42,15,16,17,16,17,17,0.0
+muse,spatial relations,42,17,17,18,17,18,18,0.0

@@ -1,0 +1,79 @@
+{"when": "2026-12-24T07:01:24Z", "status": null, "counts": {}, "gpu": "NVIDIA L4, 0, 194", "used_gb": 16.99}
+{"when": "2026-12-24T07:01:54Z", "status": null, "counts": {}, "gpu": "NVIDIA L4, 0, 194", "used_gb": 26.92}
+{"when": "2026-12-24T07:02:24Z", "status": null, "counts": {}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 35.82}
+{"when": "2026-12-24T07:02:54Z", "status": null, "counts": {"native": 1, "qwen4": 6}, "gpu": "NVIDIA L4, 18, 21208", "used_gb": 35.82}
+{"when": "2026-12-24T07:03:24Z", "status": null, "counts": {"native": 1, "qwen4": 44}, "gpu": "NVIDIA L4, 99, 21210", "used_gb": 35.82}
+{"when": "2026-12-24T07:03:54Z", "status": null, "counts": {"native": 1, "qwen4": 80}, "gpu": "NVIDIA L4, 87, 21210", "used_gb": 35.82}
+{"when": "2026-12-24T07:04:24Z", "status": null, "counts": {"native": 1, "qwen4": 118}, "gpu": "NVIDIA L4, 89, 21226", "used_gb": 35.82}
+{"when": "2026-12-24T07:04:54Z", "status": null, "counts": {"native": 1, "qwen4": 154}, "gpu": "NVIDIA L4, 0, 21210", "used_gb": 35.82}
+{"when": "2026-12-24T07:05:24Z", "status": null, "counts": {"native": 1, "qwen4": 190}, "gpu": "NVIDIA L4, 89, 21226", "used_gb": 35.82}
+{"when": "2026-12-24T07:05:54Z", "status": null, "counts": {"native": 1, "qwen4": 223}, "gpu": "NVIDIA L4, 86, 21226", "used_gb": 35.82}
+{"when": "2026-12-24T07:06:24Z", "status": null, "counts": {"native": 1, "qwen4": 259}, "gpu": "NVIDIA L4, 91, 21226", "used_gb": 35.82}
+{"when": "2026-12-24T07:06:54Z", "status": null, "counts": {"native": 1, "qwen4": 296}, "gpu": "NVIDIA L4, 89, 21226", "used_gb": 35.82}
+{"when": "2026-12-24T07:07:24Z", "status": null, "counts": {"native": 1, "qwen4": 331}, "gpu": "NVIDIA L4, 96, 21210", "used_gb": 35.82}
+{"when": "2026-12-24T07:07:54Z", "status": null, "counts": {"native": 7, "qwen4": 352}, "gpu": "NVIDIA L4, 16, 21210", "used_gb": 35.82}
+{"when": "2026-12-24T07:08:24Z", "status": null, "counts": {"native": 20, "qwen4": 352}, "gpu": "NVIDIA L4, 83, 21210", "used_gb": 35.83}
+{"when": "2026-12-24T07:08:54Z", "status": null, "counts": {"native": 33, "qwen4": 352}, "gpu": "NVIDIA L4, 83, 21226", "used_gb": 35.83}
+{"when": "2026-12-24T07:09:24Z", "status": null, "counts": {"native": 47, "qwen4": 352}, "gpu": "NVIDIA L4, 0, 21210", "used_gb": 35.84}
+{"when": "2026-12-24T07:09:54Z", "status": null, "counts": {"native": 60, "qwen4": 352}, "gpu": "NVIDIA L4, 82, 21240", "used_gb": 35.84}
+{"when": "2026-12-24T07:11:23Z", "status": null, "counts": {"native": 99, "qwen4": 352}, "gpu": "NVIDIA L4, 78, 21240", "used_gb": 35.85}
+{"when": "2026-12-24T07:11:53Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 37.58}
+{"when": "2026-12-24T07:12:23Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 48.78}
+{"when": "2026-12-24T07:12:53Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 59.22}
+{"when": "2026-12-24T07:13:23Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 69.54}
+{"when": "2026-12-24T07:13:53Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 79.45}
+{"when": "2026-12-24T07:14:23Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 91.12}
+{"when": "2026-12-24T07:14:53Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 95.66}
+{"when": "2026-12-24T07:15:23Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 5, 18675", "used_gb": 95.67}
+{"when": "2026-12-24T07:15:53Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 3, 18717", "used_gb": 95.67}
+{"when": "2026-12-24T07:16:23Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 5, 18757", "used_gb": 95.67}
+{"when": "2026-12-24T07:16:53Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 3, 18797", "used_gb": 95.67}
+{"when": "2026-12-24T07:17:23Z", "status": null, "counts": {"native": 104, "qwen4": 352}, "gpu": "NVIDIA L4, 3, 18839", "used_gb": 95.67}
+{"when": "2026-12-24T07:17:53Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 6}, "gpu": "NVIDIA L4, 100, 20601", "used_gb": 95.67}
+{"when": "2026-12-24T07:18:23Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 30}, "gpu": "NVIDIA L4, 100, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:18:53Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 60}, "gpu": "NVIDIA L4, 99, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:19:23Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 84}, "gpu": "NVIDIA L4, 99, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:19:53Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 108}, "gpu": "NVIDIA L4, 99, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:20:33Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 138}, "gpu": "NVIDIA L4, 100, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:21:03Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 162}, "gpu": "NVIDIA L4, 100, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:21:33Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 186}, "gpu": "NVIDIA L4, 99, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:22:03Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 204}, "gpu": "NVIDIA L4, 100, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:22:33Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 228}, "gpu": "NVIDIA L4, 100, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:23:03Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 252}, "gpu": "NVIDIA L4, 100, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:23:34Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 276}, "gpu": "NVIDIA L4, 99, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:24:04Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 294}, "gpu": "NVIDIA L4, 100, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:24:34Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 318}, "gpu": "NVIDIA L4, 100, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:25:04Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 342}, "gpu": "NVIDIA L4, 100, 20767", "used_gb": 95.67}
+{"when": "2026-12-24T07:25:34Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 95.7}
+{"when": "2026-12-24T07:26:04Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 95.83}
+{"when": "2026-12-24T07:26:34Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 98.35}
+{"when": "2026-12-24T07:27:04Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 101.83}
+{"when": "2026-12-24T07:27:34Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 101.83}
+{"when": "2026-12-24T07:28:04Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 101.83}
+{"when": "2026-12-24T07:28:34Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 101.83}
+{"when": "2026-12-24T07:29:04Z", "status": null, "counts": {"native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 1, 9349", "used_gb": 105.02}
+{"when": "2026-12-24T07:29:47Z", "status": null, "counts": {"qwen35": 66, "native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 67, 11895", "used_gb": 105.02}
+{"when": "2026-12-24T07:30:17Z", "status": null, "counts": {"qwen35": 108, "native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 100, 11895", "used_gb": 105.02}
+{"when": "2026-12-24T07:30:47Z", "status": null, "counts": {"qwen35": 156, "native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 100, 11895", "used_gb": 105.02}
+{"when": "2026-12-24T07:31:17Z", "status": null, "counts": {"qwen35": 204, "native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 100, 12803", "used_gb": 105.02}
+{"when": "2026-12-24T07:31:47Z", "status": null, "counts": {"qwen35": 246, "native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 88, 12803", "used_gb": 105.02}
+{"when": "2026-12-24T07:32:17Z", "status": null, "counts": {"qwen35": 294, "native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 100, 12803", "used_gb": 105.02}
+{"when": "2026-12-24T07:32:47Z", "status": null, "counts": {"qwen35": 336, "native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 100, 12803", "used_gb": 105.02}
+{"when": "2026-12-24T07:33:17Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "muse": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 107.9}
+{"when": "2026-12-24T07:33:47Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 48, "muse": 352}, "gpu": "NVIDIA L4, 100, 6285", "used_gb": 109.29}
+{"when": "2026-12-24T07:34:17Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 150, "muse": 352}, "gpu": "NVIDIA L4, 99, 6285", "used_gb": 109.29}
+{"when": "2026-12-24T07:34:47Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 246, "muse": 352}, "gpu": "NVIDIA L4, 100, 6285", "used_gb": 109.29}
+{"when": "2026-12-24T07:35:17Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 342, "muse": 352}, "gpu": "NVIDIA L4, 100, 6369", "used_gb": 109.29}
+{"when": "2026-12-24T07:35:47Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 116.81}
+{"when": "2026-12-24T07:36:17Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 24}, "gpu": "NVIDIA L4, 100, 9995", "used_gb": 116.81}
+{"when": "2026-12-24T07:36:47Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 66}, "gpu": "NVIDIA L4, 81, 9995", "used_gb": 116.81}
+{"when": "2026-12-24T07:37:17Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 108}, "gpu": "NVIDIA L4, 69, 9995", "used_gb": 116.81}
+{"when": "2026-12-24T07:37:47Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 144}, "gpu": "NVIDIA L4, 100, 9995", "used_gb": 116.81}
+{"when": "2026-12-24T07:38:17Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 186}, "gpu": "NVIDIA L4, 96, 9995", "used_gb": 116.81}
+{"when": "2026-12-24T07:38:57Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 234}, "gpu": "NVIDIA L4, 100, 9995", "used_gb": 116.81}
+{"when": "2026-12-24T07:39:27Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 276}, "gpu": "NVIDIA L4, 80, 9995", "used_gb": 116.81}
+{"when": "2026-12-24T07:39:57Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 312}, "gpu": "NVIDIA L4, 100, 9995", "used_gb": 116.81}
+{"when": "2026-12-24T07:40:27Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 352}, "gpu": "NVIDIA L4, 100, 386", "used_gb": 116.81}
+{"when": "2026-12-24T07:40:57Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 352}, "gpu": "NVIDIA L4, 0, 386", "used_gb": 125.8}
+{"when": "2026-12-24T07:41:27Z", "status": null, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 352, "smol": 216}, "gpu": "NVIDIA L4, 97, 5585", "used_gb": 125.8}
+{"when": "2026-12-24T07:41:47Z", "status": 0, "counts": {"qwen35": 352, "native": 104, "qwen4": 352, "qwen3": 352, "muse": 352, "qwen25": 352, "smol": 352}, "gpu": "NVIDIA L4, 0, 194", "used_gb": 125.8}

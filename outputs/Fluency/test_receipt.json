@@ -1,0 +1,82 @@
+{
+ "utc": "2026-12-31T00:36:15.781569+00:00",
+ "readers": {
+  "qwen": {
+   "videos": 160,
+   "requests": 215040,
+   "prompt_sha256": "eb4c1b1bbbe988ea4f6d2a8183acc85ad55f9cbf465d01437705fa40edaee7ba",
+   "stops": {
+    "eos": 192431,
+    "cap": 22609
+   },
+   "generated_tokens": {
+    "matched": 624593,
+    "text": 369147,
+    "other": 199508,
+    "bare": 15360,
+    "names": 99472,
+    "wrong": 15360
+   },
+   "input_tokens": {
+    "matched": 59915968,
+    "text": 9645696,
+    "other": 27616896,
+    "bare": 3851792,
+    "names": 856592,
+    "wrong": 3851792
+   },
+   "batch_sizes": [
+    24,
+    32,
+    40,
+    48
+   ],
+   "visual_tokens": [
+    360
+   ],
+   "spot_checks": 168,
+   "same_top": 167,
+   "lowest_cosine": 0.9992662668228149,
+   "max_top_regret": 0.25,
+   "verified": true
+  },
+  "smol": {
+   "videos": 160,
+   "requests": 189440,
+   "prompt_sha256": "3799061d61c42144a415ca18d45b5aef90f049b7378ab9f448042cce490ef96f",
+   "stops": {
+    "eos": 181065,
+    "cap": 8375
+   },
+   "generated_tokens": {
+    "matched": 331628,
+    "text": 319618,
+    "other": 214115,
+    "bare": 15360,
+    "names": 54918,
+    "wrong": 15360
+   },
+   "input_tokens": {
+    "matched": 109818256,
+    "text": 9927072,
+    "other": 67987872,
+    "bare": 10566208,
+    "names": 889408,
+    "wrong": 10566208
+   },
+   "batch_sizes": [
+    24,
+    40,
+    48
+   ],
+   "visual_tokens": [
+    1215
+   ],
+   "spot_checks": 144,
+   "same_top": 143,
+   "lowest_cosine": 0.9989124536514282,
+   "max_top_regret": 0.125,
+   "verified": true
+  }
+ }
+}

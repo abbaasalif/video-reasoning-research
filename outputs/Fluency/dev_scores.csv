@@ -1,0 +1,13 @@
+reader,style,method,n,exact,parsed,invalid,misread
+qwen,phrase,independent,128,106,128,0,22
+qwen,phrase,conditional,128,0,0,128,0
+qwen,phrase,joint,128,0,0,128,0
+qwen,sentence,independent,128,125,128,0,3
+qwen,sentence,conditional,128,128,128,0,0
+qwen,sentence,joint,128,66,128,0,62
+smol,phrase,independent,128,77,96,32,19
+smol,phrase,conditional,128,0,0,128,0
+smol,phrase,joint,128,0,0,128,0
+smol,sentence,independent,128,51,128,0,77
+smol,sentence,conditional,128,128,128,0,0
+smol,sentence,joint,128,119,121,7,2

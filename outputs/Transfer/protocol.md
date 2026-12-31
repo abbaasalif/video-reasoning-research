@@ -1,0 +1,10 @@
+# Transfer test, version 1
+
+The unit of transfer is a family of activities. Self-supervision fits a distance function from pairs of video frames. It learns to estimate local appearance and edge loss at higher resolution from cheap thumbnail statistics. A single shared memory stores a chronological summary with two endpoints and ten internal observations. No detector, color vocabulary, known landmark, event rule, scenario ID, prompt, answer, simulator pose or family-specific coefficient is an input. This tests a memory component, with QA handled by existing frozen models.
+
+- Train once on 24 rendered videos with three kinds of dynamics, eight each. Freeze code and weights before indexing the evaluation panel. No development feedback from the evaluation answers.
+- Measure transfer to 16 additional simulations from two excluded types of dynamics and to 24 VSTAT videos from six other families. The VSTAT panel is reused from General. Its aggregate results were known, so these are learner-held-out cases and exploratory comparisons.
+- Compare twelve evenly spaced frames, twelve selected by the same optimizer using plain thumbnail difference, and twelve using the trained estimate. Freeze all frame indices before attaching any question. Compare the same panel layout, prompt and model settings. Source footage stays silent. Include historical uniform 36 for context.
+- Primary downstream comparison is learned minus raw optimizer. Compare learned versus uniform separately. Score exact legal answers. Count invalid as errors and report them. Bootstrap videos within family, carrying all checkpoints together, 20000 draws with seed 701. Report regressions as well as gains. No model or scenario selection after scoring.
+- Independently report error when approximating every frame with the nearer stored timestamp, and time recall when retrieving from an unindexed frame. No threshold tuning on these results. Camera settings, geometry and motion vary within one renderer. Success on simulation alone cannot establish real video reasoning.
+

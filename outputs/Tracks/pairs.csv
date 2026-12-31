@@ -1,0 +1,403 @@
+id,video,task,axis,A,B,truth,original,original_ok,original_repeat,original_hits,tracks,tracks_ok,tracks_repeat,tracks_hits,with_vector,with_vector_ok,with_vector_repeat,with_vector_hits,text,text_ok,text_repeat,text_hits
+bear_1,bear,direction,y,down,up,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+bear_1,bear,swapped,y,up,down,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+bear_1,bear,endpoint,y,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+bike-packing_1,bike-packing,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AA,0,1,1
+bike-packing_1,bike-packing,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+bike-packing_1,bike-packing,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+bike-packing_2,bike-packing,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,BA,0,0,0
+bike-packing_2,bike-packing,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,AB,0,0,0,AB,0,0,0
+bike-packing_2,bike-packing,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+bmx-trees_1,bmx-trees,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+bmx-trees_1,bmx-trees,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+bmx-trees_1,bmx-trees,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+bmx-trees_2,bmx-trees,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+bmx-trees_2,bmx-trees,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+bmx-trees_2,bmx-trees,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+boat_1,boat,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+boat_1,boat,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+boat_1,boat,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+boxing-fisheye_1,boxing-fisheye,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+boxing-fisheye_1,boxing-fisheye,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+boxing-fisheye_1,boxing-fisheye,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+boxing-fisheye_2,boxing-fisheye,direction,x,left,right,AB,AB,1,0,2,AB,1,0,2,BA,0,0,0,BA,0,0,0
+boxing-fisheye_2,boxing-fisheye,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AA,0,1,1
+boxing-fisheye_2,boxing-fisheye,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+boxing-fisheye_3,boxing-fisheye,direction,x,left,right,BA,AB,0,0,0,BB,0,1,1,AB,0,0,0,AB,0,0,0
+boxing-fisheye_3,boxing-fisheye,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,BA,0,0,0
+boxing-fisheye_3,boxing-fisheye,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+bus_1,bus,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+bus_1,bus,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+bus_1,bus,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+camel_1,camel,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+camel_1,camel,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+camel_1,camel,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+car-roundabout_1,car-roundabout,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+car-roundabout_1,car-roundabout,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,AA,0,1,1
+car-roundabout_1,car-roundabout,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+car-shadow_1,car-shadow,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+car-shadow_1,car-shadow,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+car-shadow_1,car-shadow,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+car-turn_1,car-turn,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+car-turn_1,car-turn,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,AA,0,1,1
+car-turn_1,car-turn,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+cat-girl_1,cat-girl,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,AA,0,1,1
+cat-girl_1,cat-girl,swapped,x,left,right,AB,BA,0,0,0,BA,0,0,0,AB,1,0,2,AB,1,0,2
+cat-girl_1,cat-girl,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+classic-car_2,classic-car,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+classic-car_2,classic-car,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,AA,0,1,1
+classic-car_2,classic-car,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+classic-car_3,classic-car,direction,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+classic-car_3,classic-car,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+classic-car_3,classic-car,endpoint,y,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+color-run_2,color-run,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+color-run_2,color-run,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AA,0,1,1
+color-run_2,color-run,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+color-run_3,color-run,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AA,0,1,1
+color-run_3,color-run,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+color-run_3,color-run,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+cows_1,cows,direction,x,left,right,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+cows_1,cows,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+cows_1,cows,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+crossing_1,crossing,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+crossing_1,crossing,swapped,x,left,right,AB,AB,1,0,2,AB,1,0,2,AB,1,0,2,AB,1,0,2
+crossing_1,crossing,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+crossing_2,crossing,direction,x,left,right,AB,BB,0,1,1,AB,1,0,2,BA,0,0,0,BA,0,0,0
+crossing_2,crossing,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AB,0,0,0
+crossing_2,crossing,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+crossing_3,crossing,direction,x,left,right,BA,AB,0,0,0,BB,0,1,1,AB,0,0,0,AB,0,0,0
+crossing_3,crossing,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,BA,0,0,0
+crossing_3,crossing,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dance-jump_1,dance-jump,direction,y,up,down,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dance-jump_1,dance-jump,swapped,y,down,up,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dance-jump_1,dance-jump,endpoint,y,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AB,0,0,0
+dance-twirl_1,dance-twirl,direction,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dance-twirl_1,dance-twirl,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dance-twirl_1,dance-twirl,endpoint,y,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dancing_1,dancing,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+dancing_1,dancing,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AB,0,0,0
+dancing_1,dancing,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dancing_2,dancing,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,BA,1,0,2
+dancing_2,dancing,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+dancing_2,dancing,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dancing_3,dancing,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,AA,0,1,1
+dancing_3,dancing,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,AB,0,0,0,AB,0,0,0
+dancing_3,dancing,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+disc-jockey_2,disc-jockey,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AA,0,1,1
+disc-jockey_2,disc-jockey,swapped,x,left,right,AB,BB,0,1,1,BA,0,0,0,BA,0,0,0,BA,0,0,0
+disc-jockey_2,disc-jockey,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dog_1,dog,direction,x,left,right,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+dog_1,dog,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+dog_1,dog,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dog-agility_1,dog-agility,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+dog-agility_1,dog-agility,swapped,x,left,right,AB,AB,1,0,2,AB,1,0,2,AB,1,0,2,AB,1,0,2
+dog-agility_1,dog-agility,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dog-gooses_1,dog-gooses,direction,x,left,right,BA,BA,1,0,2,BA,1,0,2,BA,1,0,2,BA,1,0,2
+dog-gooses_1,dog-gooses,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+dog-gooses_1,dog-gooses,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dog-gooses_2,dog-gooses,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,AA,0,1,1
+dog-gooses_2,dog-gooses,swapped,x,left,right,AB,BA,0,0,0,BA,0,0,0,AB,1,0,2,AB,1,0,2
+dog-gooses_2,dog-gooses,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dog-gooses_3,dog-gooses,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,AA,0,1,1
+dog-gooses_3,dog-gooses,swapped,x,left,right,AB,BA,0,0,0,BA,0,0,0,AB,1,0,2,AB,1,0,2
+dog-gooses_3,dog-gooses,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dog-gooses_4,dog-gooses,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AB,0,0,0
+dog-gooses_4,dog-gooses,swapped,x,left,right,AB,BA,0,0,0,BA,0,0,0,BA,0,0,0,BA,0,0,0
+dog-gooses_4,dog-gooses,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dog-gooses_5,dog-gooses,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AB,0,0,0
+dog-gooses_5,dog-gooses,swapped,x,left,right,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,BA,0,0,0
+dog-gooses_5,dog-gooses,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dogs-jump_1,dogs-jump,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+dogs-jump_1,dogs-jump,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+dogs-jump_1,dogs-jump,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dogs-jump_2,dogs-jump,direction,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dogs-jump_2,dogs-jump,swapped,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dogs-jump_2,dogs-jump,endpoint,y,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dogs-scale_1,dogs-scale,direction,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dogs-scale_1,dogs-scale,swapped,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dogs-scale_1,dogs-scale,endpoint,y,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dogs-scale_2,dogs-scale,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+dogs-scale_2,dogs-scale,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+dogs-scale_2,dogs-scale,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dogs-scale_3,dogs-scale,direction,y,down,up,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dogs-scale_3,dogs-scale,swapped,y,up,down,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dogs-scale_3,dogs-scale,endpoint,y,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dogs-scale_4,dogs-scale,direction,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+dogs-scale_4,dogs-scale,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+dogs-scale_4,dogs-scale,endpoint,y,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+drift-chicane_1,drift-chicane,direction,x,left,right,BA,BA,1,0,2,BA,1,0,2,BA,1,0,2,BA,1,0,2
+drift-chicane_1,drift-chicane,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+drift-chicane_1,drift-chicane,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+drift-straight_1,drift-straight,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+drift-straight_1,drift-straight,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+drift-straight_1,drift-straight,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+drift-turn_1,drift-turn,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+drift-turn_1,drift-turn,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+drift-turn_1,drift-turn,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+drone_1,drone,direction,x,left,right,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+drone_1,drone,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AA,0,1,1
+drone_1,drone,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+goat_1,goat,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+goat_1,goat,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+goat_1,goat,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+gold-fish_1,gold-fish,direction,y,down,up,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+gold-fish_1,gold-fish,swapped,y,up,down,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+gold-fish_1,gold-fish,endpoint,y,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+gold-fish_2,gold-fish,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+gold-fish_2,gold-fish,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+gold-fish_2,gold-fish,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+gold-fish_3,gold-fish,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+gold-fish_3,gold-fish,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+gold-fish_3,gold-fish,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+gold-fish_4,gold-fish,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+gold-fish_4,gold-fish,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+gold-fish_4,gold-fish,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+gold-fish_5,gold-fish,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+gold-fish_5,gold-fish,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,AA,0,1,1
+gold-fish_5,gold-fish,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+hockey_1,hockey,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+hockey_1,hockey,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+hockey_1,hockey,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+hockey_2,hockey,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,AA,0,1,1
+hockey_2,hockey,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+hockey_2,hockey,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+horsejump-high_1,horsejump-high,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+horsejump-high_1,horsejump-high,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+horsejump-high_1,horsejump-high,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+horsejump-high_2,horsejump-high,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+horsejump-high_2,horsejump-high,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+horsejump-high_2,horsejump-high,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+horsejump-low_1,horsejump-low,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AA,0,1,1
+horsejump-low_1,horsejump-low,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+horsejump-low_1,horsejump-low,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+horsejump-low_2,horsejump-low,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+horsejump-low_2,horsejump-low,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+horsejump-low_2,horsejump-low,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+india_3,india,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,AA,0,1,1
+india_3,india,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+india_3,india,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+judo_2,judo,direction,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+judo_2,judo,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+judo_2,judo,endpoint,y,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+kid-football_1,kid-football,direction,x,left,right,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+kid-football_1,kid-football,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+kid-football_1,kid-football,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+kid-football_2,kid-football,direction,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+kid-football_2,kid-football,swapped,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+kid-football_2,kid-football,endpoint,y,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+kite-surf_1,kite-surf,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+kite-surf_1,kite-surf,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+kite-surf_1,kite-surf,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+kite-surf_3,kite-surf,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+kite-surf_3,kite-surf,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+kite-surf_3,kite-surf,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+kite-walk_3,kite-walk,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+kite-walk_3,kite-walk,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+kite-walk_3,kite-walk,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+koala_1,koala,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+koala_1,koala,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AB,0,0,0
+koala_1,koala,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+lab-coat_3,lab-coat,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+lab-coat_3,lab-coat,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+lab-coat_3,lab-coat,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+lab-coat_4,lab-coat,direction,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+lab-coat_4,lab-coat,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+lab-coat_4,lab-coat,endpoint,y,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+lab-coat_5,lab-coat,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AA,0,1,1
+lab-coat_5,lab-coat,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+lab-coat_5,lab-coat,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+lindy-hop_2,lindy-hop,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AA,0,1,1
+lindy-hop_2,lindy-hop,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+lindy-hop_2,lindy-hop,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+lindy-hop_3,lindy-hop,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+lindy-hop_3,lindy-hop,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+lindy-hop_3,lindy-hop,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+lindy-hop_5,lindy-hop,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,AB,0,0,0,AB,0,0,0
+lindy-hop_5,lindy-hop,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,BA,0,0,0
+lindy-hop_5,lindy-hop,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+lindy-hop_7,lindy-hop,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+lindy-hop_7,lindy-hop,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+lindy-hop_7,lindy-hop,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+lindy-hop_8,lindy-hop,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,BA,0,0,0
+lindy-hop_8,lindy-hop,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,AB,0,0,0,AB,0,0,0
+lindy-hop_8,lindy-hop,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+loading_1,loading,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+loading_1,loading,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+loading_1,loading,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+loading_2,loading,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+loading_2,loading,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+loading_2,loading,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+loading_3,loading,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AA,0,1,1
+loading_3,loading,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+loading_3,loading,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+longboard_1,longboard,direction,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+longboard_1,longboard,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+longboard_1,longboard,endpoint,y,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+longboard_4,longboard,direction,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+longboard_4,longboard,swapped,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+longboard_4,longboard,endpoint,y,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+mallard-fly_1,mallard-fly,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AA,0,1,1
+mallard-fly_1,mallard-fly,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+mallard-fly_1,mallard-fly,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+mbike-trick_1,mbike-trick,direction,y,up,down,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+mbike-trick_1,mbike-trick,swapped,y,down,up,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+mbike-trick_1,mbike-trick,endpoint,y,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+mbike-trick_2,mbike-trick,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+mbike-trick_2,mbike-trick,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+mbike-trick_2,mbike-trick,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+motocross-bumps_1,motocross-bumps,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+motocross-bumps_1,motocross-bumps,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AA,0,1,1
+motocross-bumps_1,motocross-bumps,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+motocross-bumps_2,motocross-bumps,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+motocross-bumps_2,motocross-bumps,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+motocross-bumps_2,motocross-bumps,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+motocross-jump_1,motocross-jump,direction,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+motocross-jump_1,motocross-jump,swapped,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+motocross-jump_1,motocross-jump,endpoint,y,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,BA,0,0,0
+motocross-jump_2,motocross-jump,direction,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+motocross-jump_2,motocross-jump,swapped,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+motocross-jump_2,motocross-jump,endpoint,y,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+motorbike_1,motorbike,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+motorbike_1,motorbike,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+motorbike_1,motorbike,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+motorbike_2,motorbike,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+motorbike_2,motorbike,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+motorbike_2,motorbike,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+motorbike_3,motorbike,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+motorbike_3,motorbike,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AA,0,1,1
+motorbike_3,motorbike,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+night-race_1,night-race,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+night-race_1,night-race,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+night-race_1,night-race,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+night-race_2,night-race,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+night-race_2,night-race,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+night-race_2,night-race,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+paragliding_2,paragliding,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+paragliding_2,paragliding,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+paragliding_2,paragliding,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+paragliding-launch_1,paragliding-launch,direction,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+paragliding-launch_1,paragliding-launch,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+paragliding-launch_1,paragliding-launch,endpoint,y,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+parkour_1,parkour,direction,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+parkour_1,parkour,swapped,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+parkour_1,parkour,endpoint,y,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+pigs_1,pigs,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+pigs_1,pigs,swapped,x,left,right,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+pigs_1,pigs,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+planes-water_2,planes-water,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+planes-water_2,planes-water,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AB,0,0,0
+planes-water_2,planes-water,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+rollerblade_1,rollerblade,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+rollerblade_1,rollerblade,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+rollerblade_1,rollerblade,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+schoolgirls_1,schoolgirls,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+schoolgirls_1,schoolgirls,swapped,x,left,right,BA,BB,0,1,1,AB,0,0,0,BA,1,0,2,BA,1,0,2
+schoolgirls_1,schoolgirls,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+schoolgirls_4,schoolgirls,direction,x,left,right,AB,AB,1,0,2,AB,1,0,2,BA,0,0,0,BA,0,0,0
+schoolgirls_4,schoolgirls,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AA,0,1,1
+schoolgirls_4,schoolgirls,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+schoolgirls_5,schoolgirls,direction,x,left,right,AB,AB,1,0,2,AB,1,0,2,BA,0,0,0,BA,0,0,0
+schoolgirls_5,schoolgirls,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AB,0,0,0
+schoolgirls_5,schoolgirls,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+schoolgirls_6,schoolgirls,direction,x,left,right,AB,AB,1,0,2,AB,1,0,2,AB,1,0,2,AB,1,0,2
+schoolgirls_6,schoolgirls,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+schoolgirls_6,schoolgirls,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+schoolgirls_7,schoolgirls,direction,x,left,right,AB,AB,1,0,2,AB,1,0,2,BA,0,0,0,BA,0,0,0
+schoolgirls_7,schoolgirls,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AA,0,1,1
+schoolgirls_7,schoolgirls,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+scooter-black_1,scooter-black,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+scooter-black_1,scooter-black,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+scooter-black_1,scooter-black,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+scooter-black_2,scooter-black,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+scooter-black_2,scooter-black,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+scooter-black_2,scooter-black,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+scooter-gray_1,scooter-gray,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+scooter-gray_1,scooter-gray,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+scooter-gray_1,scooter-gray,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+scooter-gray_2,scooter-gray,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+scooter-gray_2,scooter-gray,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+scooter-gray_2,scooter-gray,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+sheep_2,sheep,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,AA,0,1,1
+sheep_2,sheep,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,AB,0,0,0,AB,0,0,0
+sheep_2,sheep,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+sheep_5,sheep,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,AB,0,0,0,AB,0,0,0
+sheep_5,sheep,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,AA,0,1,1
+sheep_5,sheep,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+shooting_1,shooting,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,BA,0,0,0
+shooting_1,shooting,swapped,x,left,right,BA,BA,1,0,2,BA,1,0,2,AB,0,0,0,AB,0,0,0
+shooting_1,shooting,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+shooting_2,shooting,direction,x,left,right,AB,BA,0,0,0,BA,0,0,0,AB,1,0,2,AB,1,0,2
+shooting_2,shooting,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+shooting_2,shooting,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+shooting_3,shooting,direction,y,up,down,BA,BB,0,1,1,AB,0,0,0,BB,0,1,1,BB,0,1,1
+shooting_3,shooting,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+shooting_3,shooting,endpoint,y,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+skate-park_1,skate-park,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AB,0,0,0
+skate-park_1,skate-park,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+skate-park_1,skate-park,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+snowboard_1,snowboard,direction,y,up,down,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+snowboard_1,snowboard,swapped,y,down,up,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+snowboard_1,snowboard,endpoint,y,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+soapbox_1,soapbox,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+soapbox_1,soapbox,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+soapbox_1,soapbox,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+soapbox_2,soapbox,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+soapbox_2,soapbox,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+soapbox_2,soapbox,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+soapbox_3,soapbox,direction,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+soapbox_3,soapbox,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+soapbox_3,soapbox,endpoint,y,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+soccerball_1,soccerball,direction,x,left,right,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+soccerball_1,soccerball,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+soccerball_1,soccerball,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+stroller_1,stroller,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+stroller_1,stroller,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+stroller_1,stroller,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+stroller_2,stroller,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+stroller_2,stroller,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+stroller_2,stroller,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+stunt_2,stunt,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+stunt_2,stunt,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+stunt_2,stunt,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+swing_1,swing,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+swing_1,swing,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+swing_1,swing,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+swing_2,swing,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+swing_2,swing,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AA,0,1,1
+swing_2,swing,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+tractor-sand_1,tractor-sand,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+tractor-sand_1,tractor-sand,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+tractor-sand_1,tractor-sand,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+tractor-sand_3,tractor-sand,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+tractor-sand_3,tractor-sand,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+tractor-sand_3,tractor-sand,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+train_1,train,direction,y,up,down,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+train_1,train,swapped,y,down,up,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+train_1,train,endpoint,y,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+train_2,train,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,AB,0,0,0,AB,0,0,0
+train_2,train,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,AA,0,1,1
+train_2,train,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+train_3,train,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,AB,0,0,0,AB,0,0,0
+train_3,train,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,BA,0,0,0,BA,0,0,0
+train_3,train,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+train_4,train,direction,y,down,up,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+train_4,train,swapped,y,up,down,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+train_4,train,endpoint,y,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+tuk-tuk_1,tuk-tuk,direction,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+tuk-tuk_1,tuk-tuk,swapped,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+tuk-tuk_1,tuk-tuk,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+tuk-tuk_3,tuk-tuk,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AB,1,0,2,AB,1,0,2
+tuk-tuk_3,tuk-tuk,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BA,1,0,2,BA,1,0,2
+tuk-tuk_3,tuk-tuk,endpoint,x,first frame,last frame,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+upside-down_1,upside-down,direction,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+upside-down_1,upside-down,swapped,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+upside-down_1,upside-down,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+upside-down_2,upside-down,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,BA,0,0,0,BA,0,0,0
+upside-down_2,upside-down,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,AB,0,0,0,AB,0,0,0
+upside-down_2,upside-down,endpoint,x,last frame,first frame,BA,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+varanus-cage_1,varanus-cage,direction,x,left,right,AB,BB,0,1,1,BB,0,1,1,AB,1,0,2,AB,1,0,2
+varanus-cage_1,varanus-cage,swapped,x,right,left,BA,AA,0,1,1,AA,0,1,1,BA,1,0,2,BA,1,0,2
+varanus-cage_1,varanus-cage,endpoint,x,first frame,last frame,AB,BB,0,1,1,BB,0,1,1,BB,0,1,1,BB,0,1,1
+walking_1,walking,direction,x,right,left,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1
+walking_1,walking,swapped,x,left,right,BA,BB,0,1,1,BB,0,1,1,BB,0,1,1,BA,1,0,2
+walking_1,walking,endpoint,x,last frame,first frame,AB,AA,0,1,1,AA,0,1,1,AA,0,1,1,AA,0,1,1

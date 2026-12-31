@@ -1,0 +1,5362 @@
+[
+ {
+  "id": "bear_1",
+  "anchor": [
+   74,
+   78
+  ],
+  "h": "6437c9e51ee2491e31cf2ae0ce88ad10ed2429a560903f94d9cbc7149b647148",
+  "q": [
+   {
+    "j": "r0000",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0001",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0002",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0003",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0004",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0005",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "bike-packing_1",
+  "anchor": [
+   102,
+   73
+  ],
+  "h": "37dcc7bf34b1c3c35d95266f054a8dd26d0bf3e9c9cad3a55141321d3dd79d9b",
+  "q": [
+   {
+    "j": "r0006",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0007",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0008",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0009",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0010",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0011",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "bike-packing_2",
+  "anchor": [
+   113,
+   46
+  ],
+  "h": "0d25f2ae0f5c0aab12b6e1fe9f6cc38dd1ab0302e19ef721ab84088f50527732",
+  "q": [
+   {
+    "j": "r0012",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0013",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0014",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0015",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0016",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0017",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "bmx-trees_1",
+  "anchor": [
+   66,
+   74
+  ],
+  "h": "9cc5341965bfee2f7b03f416f11d295b3ab01b6fdaa57c2294b2632b2c19d360",
+  "q": [
+   {
+    "j": "r0018",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0019",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0020",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0021",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0022",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0023",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "bmx-trees_2",
+  "anchor": [
+   67,
+   60
+  ],
+  "h": "7a567951c444cd60a61f6252351d1cfdd8c26687c8764e36c92151658dd0a28c",
+  "q": [
+   {
+    "j": "r0024",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0025",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0026",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0027",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0028",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0029",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "boat_1",
+  "anchor": [
+   58,
+   68
+  ],
+  "h": "28a21d2634b6f5671868e656967f0df522620347064cca9c3355e9af30414a7a",
+  "q": [
+   {
+    "j": "r0030",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0031",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0032",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0033",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0034",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0035",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "boxing-fisheye_1",
+  "anchor": [
+   95,
+   79
+  ],
+  "h": "7ced012d67933f4c27d80d9454dd4160249585294ad651b7b294fd070eb6fd52",
+  "q": [
+   {
+    "j": "r0036",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0037",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0038",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0039",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0040",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0041",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "boxing-fisheye_2",
+  "anchor": [
+   62,
+   94
+  ],
+  "h": "bc799f6b185f5a4c1fe48e6edf21ef66bee461f31dbe8f9dce0afe6a17f23bf3",
+  "q": [
+   {
+    "j": "r0042",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0043",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0044",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0045",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0046",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0047",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "boxing-fisheye_3",
+  "anchor": [
+   80,
+   68
+  ],
+  "h": "6cb706f64a404e2b54e8123cf2e83d4a5575090088af2f16dfff87279ef1aa1b",
+  "q": [
+   {
+    "j": "r0048",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0049",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0050",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0051",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0052",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0053",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "bus_1",
+  "anchor": [
+   58,
+   51
+  ],
+  "h": "6adcd313ab6e088746027a8e71662f09b96667383d6317262c09afde9789a6e7",
+  "q": [
+   {
+    "j": "r0054",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0055",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0056",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0057",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0058",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0059",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "camel_1",
+  "anchor": [
+   96,
+   59
+  ],
+  "h": "bbe2b3288dc9e7d268cc82fdce0a8a44da82960f182b11a161ec8f3c93d50d6c",
+  "q": [
+   {
+    "j": "r0060",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0061",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0062",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0063",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0064",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0065",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "car-roundabout_1",
+  "anchor": [
+   74,
+   69
+  ],
+  "h": "05cb145693bfd0001d76eb1d7122bd30f768b7b6c16602ac2a6ca9cada148489",
+  "q": [
+   {
+    "j": "r0066",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0067",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0068",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0069",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0070",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0071",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "car-shadow_1",
+  "anchor": [
+   97,
+   54
+  ],
+  "h": "0272cc1f2aa812b4e8e2e9deb12b38077bc28dbf99d33245dff9acc1a2f8ec1b",
+  "q": [
+   {
+    "j": "r0072",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0073",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0074",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0075",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0076",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0077",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "car-turn_1",
+  "anchor": [
+   132,
+   72
+  ],
+  "h": "16c342bab3778772971f8d077711c13f91ef6bc81fa63f159a0a39424a26d91e",
+  "q": [
+   {
+    "j": "r0078",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0079",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0080",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0081",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0082",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0083",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "cat-girl_1",
+  "anchor": [
+   86,
+   37
+  ],
+  "h": "ca17ad418da4eb7cbff2a0775563208e7beccfcac9341e308e825141addc2671",
+  "q": [
+   {
+    "j": "r0084",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0085",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0086",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0087",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0088",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0089",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "classic-car_2",
+  "anchor": [
+   83,
+   45
+  ],
+  "h": "229d103cdd87601d03257fcaa1e60c70daab91c37a75c8582051256c78b1f4fe",
+  "q": [
+   {
+    "j": "r0090",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0091",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0092",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0093",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0094",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0095",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "classic-car_3",
+  "anchor": [
+   152,
+   80
+  ],
+  "h": "dcad848430cf082d323d916d103e268cb40d5962ac17228d33a1b8bdc594d767",
+  "q": [
+   {
+    "j": "r0096",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0097",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0098",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0099",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0100",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0101",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "color-run_2",
+  "anchor": [
+   30,
+   86
+  ],
+  "h": "ec31c2c1a12532c16badacb3289542ada3212021a1d1e07e27d013b645f4d62d",
+  "q": [
+   {
+    "j": "r0102",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0103",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0104",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0105",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0106",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0107",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "color-run_3",
+  "anchor": [
+   83,
+   37
+  ],
+  "h": "9adbd52c794978be0af663bc5ccd4f7a6e07eb54912a9361c206b249f1200e87",
+  "q": [
+   {
+    "j": "r0108",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0109",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0110",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0111",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0112",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0113",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "cows_1",
+  "anchor": [
+   89,
+   55
+  ],
+  "h": "df57924d5477391f710b73cf71d0af135eafb1207833ae65ad188bd148e6b514",
+  "q": [
+   {
+    "j": "r0114",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0115",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0116",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0117",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0118",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0119",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "crossing_1",
+  "anchor": [
+   64,
+   77
+  ],
+  "h": "5b7427cfd975a417f19c25444b2ff76afbcfa8a0540e7a4ae43a96b42003594e",
+  "q": [
+   {
+    "j": "r0120",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0121",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0122",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0123",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0124",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0125",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "crossing_2",
+  "anchor": [
+   48,
+   76
+  ],
+  "h": "0b93d031415bfbe704e5d262645a2c8dae91e110161486763c4c079426ed2bb1",
+  "q": [
+   {
+    "j": "r0126",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0127",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0128",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0129",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0130",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0131",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "crossing_3",
+  "anchor": [
+   38,
+   72
+  ],
+  "h": "deac326f6bf15e765848a5b5bed201fdd2dbdee8a05071de7190872bc6883fc8",
+  "q": [
+   {
+    "j": "r0132",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0133",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0134",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0135",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0136",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0137",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "dance-jump_1",
+  "anchor": [
+   114,
+   59
+  ],
+  "h": "a690bb796ead9322a0cb448368d81a6229508640feedcb5f44ab78c8bdbaa23e",
+  "q": [
+   {
+    "j": "r0138",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0139",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0140",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0141",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0142",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0143",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "dance-twirl_1",
+  "anchor": [
+   92,
+   79
+  ],
+  "h": "1a8b8551edb44ca258daa28ccc9a224e5be046e185e461a003313ddffb73e6af",
+  "q": [
+   {
+    "j": "r0144",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0145",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0146",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0147",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0148",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0149",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dancing_1",
+  "anchor": [
+   114,
+   80
+  ],
+  "h": "f10ff4ac0d8eaccb8f435bcc2ebdd4939e309a394a61394bfc0058a0cbe1ca91",
+  "q": [
+   {
+    "j": "r0150",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0151",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0152",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0153",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0154",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0155",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dancing_2",
+  "anchor": [
+   185,
+   84
+  ],
+  "h": "5e16530ed3dcbdfaa6dbd72a2c3db21f562dff970b9a06d1862fcea09e7a18f9",
+  "q": [
+   {
+    "j": "r0156",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0157",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0158",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0159",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0160",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0161",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dancing_3",
+  "anchor": [
+   97,
+   68
+  ],
+  "h": "4ae05ea88ec1d248a4b3874b186b6c011c514e68326962d4b53a0e4bed7c6c24",
+  "q": [
+   {
+    "j": "r0162",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0163",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0164",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0165",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0166",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0167",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "disc-jockey_2",
+  "anchor": [
+   81,
+   102
+  ],
+  "h": "7c79ee8d945c4dc6939c3f9485bebd84e3811a9b8813f993fed89757a6885306",
+  "q": [
+   {
+    "j": "r0168",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0169",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0170",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0171",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0172",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0173",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "dog_1",
+  "anchor": [
+   78,
+   44
+  ],
+  "h": "9142fc09c2971dc86726dbd48bd25a6193fbe0702134fde16ee08c2ebe00e3fb",
+  "q": [
+   {
+    "j": "r0174",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0175",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0176",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0177",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0178",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0179",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dog-agility_1",
+  "anchor": [
+   103,
+   79
+  ],
+  "h": "98250285e59d4194d8a4d3574782951a2022f7c1aa8d1c98ddf11a842ad11ffd",
+  "q": [
+   {
+    "j": "r0180",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0181",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0182",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0183",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0184",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0185",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "dog-gooses_1",
+  "anchor": [
+   121,
+   82
+  ],
+  "h": "62c393df1389146bcff208f40667533a8f5a2ea7c44ebec660caecb8aa3a8ec7",
+  "q": [
+   {
+    "j": "r0186",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0187",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0188",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0189",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0190",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0191",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dog-gooses_2",
+  "anchor": [
+   182,
+   79
+  ],
+  "h": "28469547b3c80f4d389fa34ff2db3abdd429293d68985869e33954d828158711",
+  "q": [
+   {
+    "j": "r0192",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0193",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0194",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0195",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0196",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0197",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dog-gooses_3",
+  "anchor": [
+   163,
+   77
+  ],
+  "h": "16c77455940366d9acd04cae5e4f880930032dea9f53872f16c2c0abbfd59413",
+  "q": [
+   {
+    "j": "r0198",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0199",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0200",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0201",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0202",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0203",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "dog-gooses_4",
+  "anchor": [
+   115,
+   75
+  ],
+  "h": "b67d7006de9bd96a27d43347b4b327f4c41044f14e3814f4cdeacfdfd1d14343",
+  "q": [
+   {
+    "j": "r0204",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0205",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0206",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0207",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0208",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0209",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "dog-gooses_5",
+  "anchor": [
+   108,
+   75
+  ],
+  "h": "1619d441aeadb86de803c696cee73082a42e5df38f96084e3f0caa94dbf1d436",
+  "q": [
+   {
+    "j": "r0210",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0211",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0212",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0213",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0214",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0215",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dogs-jump_1",
+  "anchor": [
+   116,
+   75
+  ],
+  "h": "37c65588647d7eebc9b11d4ea2e9c62e372bde2ec05bbb92036f9bddc4b8ae0b",
+  "q": [
+   {
+    "j": "r0216",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0217",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0218",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0219",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0220",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0221",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "dogs-jump_2",
+  "anchor": [
+   28,
+   77
+  ],
+  "h": "87377c7710e4f92e5ba5ec4c15dbad32cb1f73f048634a73f94da0b95d5e0bb0",
+  "q": [
+   {
+    "j": "r0222",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0223",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0224",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0225",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0226",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0227",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dogs-scale_1",
+  "anchor": [
+   67,
+   68
+  ],
+  "h": "2712cb802b07c3d9e3ccd42fb5d7626d51c36e9dd00958f53d00f3fb90d403b4",
+  "q": [
+   {
+    "j": "r0228",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0229",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0230",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0231",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0232",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0233",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "dogs-scale_2",
+  "anchor": [
+   141,
+   38
+  ],
+  "h": "ebc24fa775022ae92922d78ffeeba84bf480f5fa4916b1bb3bee655eb78852d2",
+  "q": [
+   {
+    "j": "r0234",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0235",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0236",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0237",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0238",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0239",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dogs-scale_3",
+  "anchor": [
+   16,
+   36
+  ],
+  "h": "208c534f4ada4082efc76bbeee3d42342db13a9c1a97a2399da6d62b8b5d5576",
+  "q": [
+   {
+    "j": "r0240",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0241",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0242",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0243",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0244",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0245",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "dogs-scale_4",
+  "anchor": [
+   116,
+   82
+  ],
+  "h": "ddf3543b6e8acae03c3d7f53117f4a64d00263ee02bbbc27f59e076a107ac480",
+  "q": [
+   {
+    "j": "r0246",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0247",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0248",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0249",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0250",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0251",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "drift-chicane_1",
+  "anchor": [
+   105,
+   64
+  ],
+  "h": "c625bbea55d7be5aff4d75a6e312a01239713a36c34cfb25f1e095f39741ed55",
+  "q": [
+   {
+    "j": "r0252",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0253",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0254",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0255",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0256",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0257",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "drift-straight_1",
+  "anchor": [
+   167,
+   48
+  ],
+  "h": "d849bb250acafb688834ff6c96296ced8f1f26424587f689c0ee25fde72a4a5d",
+  "q": [
+   {
+    "j": "r0258",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0259",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0260",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0261",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0262",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0263",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "drift-turn_1",
+  "anchor": [
+   91,
+   33
+  ],
+  "h": "2bbc82a40c01cfe908326987e06694144a29079231034e85420ae6758dccf3b2",
+  "q": [
+   {
+    "j": "r0264",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0265",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0266",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0267",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0268",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0269",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "drone_1",
+  "anchor": [
+   85,
+   114
+  ],
+  "h": "8205d1c8383064499e0cfb3cb14a44c01db28d0ceb1265a17e0f3232ef6c3b4d",
+  "q": [
+   {
+    "j": "r0270",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0271",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0272",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0273",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0274",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0275",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "goat_1",
+  "anchor": [
+   136,
+   52
+  ],
+  "h": "cffbe752ffa81f9e7ac93e0a642a6c3a7a6a6e2b376a2d697ff05763749fd358",
+  "q": [
+   {
+    "j": "r0276",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0277",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0278",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0279",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0280",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0281",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "gold-fish_1",
+  "anchor": [
+   127,
+   37
+  ],
+  "h": "f9de6816f4deb6b8cc842d58d0cfac267b11bb5d56bc29915d9e7139633bc6d0",
+  "q": [
+   {
+    "j": "r0282",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0283",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0284",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0285",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0286",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0287",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "gold-fish_2",
+  "anchor": [
+   104,
+   71
+  ],
+  "h": "256b88258c2e26bfc3ecce40b22d2de47ec88678878cd3ffac38f6878519ec1e",
+  "q": [
+   {
+    "j": "r0288",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0289",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0290",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0291",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0292",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0293",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "gold-fish_3",
+  "anchor": [
+   110,
+   88
+  ],
+  "h": "caceb769972a158b6c620682bad7f32f8d4a44a3344883caea6f446a94b14e1c",
+  "q": [
+   {
+    "j": "r0294",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0295",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0296",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0297",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0298",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0299",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "gold-fish_4",
+  "anchor": [
+   72,
+   42
+  ],
+  "h": "15a5529e92103c548e6668c70d87320d86b2a4ef13dbd8b1dc2f5346647896e5",
+  "q": [
+   {
+    "j": "r0300",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0301",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0302",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0303",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0304",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0305",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "gold-fish_5",
+  "anchor": [
+   137,
+   107
+  ],
+  "h": "40394dfcfca8ccd48096a3e52dfc558cbe4a18223a88718aea58af61f7317be9",
+  "q": [
+   {
+    "j": "r0306",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0307",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0308",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0309",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0310",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0311",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "hockey_1",
+  "anchor": [
+   101,
+   68
+  ],
+  "h": "04ea47ded4c9eb1de235d2a2e3d00d41546c69f45ef828194bf63850f48dfa78",
+  "q": [
+   {
+    "j": "r0312",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0313",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0314",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0315",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0316",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0317",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "hockey_2",
+  "anchor": [
+   65,
+   93
+  ],
+  "h": "9c50878bdfd029ee7ea1d8266649676500a88971dbbea8e64c5c356e6c4e4859",
+  "q": [
+   {
+    "j": "r0318",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0319",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0320",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0321",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0322",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0323",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "horsejump-high_1",
+  "anchor": [
+   64,
+   49
+  ],
+  "h": "ff2b8b3d61296687fb2e8714261e038d3b3d2c01411de8a6b40643bc6715a339",
+  "q": [
+   {
+    "j": "r0324",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0325",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0326",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0327",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0328",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0329",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "horsejump-high_2",
+  "anchor": [
+   86,
+   37
+  ],
+  "h": "63a30cb314d1b2e08c0dad2f1502247cdc283e9b511ee6f8aac18ca0f331e6d7",
+  "q": [
+   {
+    "j": "r0330",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0331",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0332",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0333",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0334",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0335",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "horsejump-low_1",
+  "anchor": [
+   84,
+   52
+  ],
+  "h": "f0d71f70d887822b1e106dc69b587c455ee9a7acc38ced015d1d5462802079a0",
+  "q": [
+   {
+    "j": "r0336",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0337",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0338",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0339",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0340",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0341",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "horsejump-low_2",
+  "anchor": [
+   71,
+   42
+  ],
+  "h": "8ae57b085cf6ff0afe0fd5cc2b977d9b3caa87246f1638e1d0ffb93fe4d8b154",
+  "q": [
+   {
+    "j": "r0342",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0343",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0344",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0345",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0346",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0347",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "india_3",
+  "anchor": [
+   105,
+   81
+  ],
+  "h": "4036d5a76c3e45879584169c6513c1481d375ff3504d9baa150ddfa48663af01",
+  "q": [
+   {
+    "j": "r0348",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0349",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0350",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0351",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0352",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0353",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "judo_2",
+  "anchor": [
+   73,
+   59
+  ],
+  "h": "5dcffef06da4fc8a722d1a480a14c597b1273979fcb6bff06be9224ff4490fea",
+  "q": [
+   {
+    "j": "r0354",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0355",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0356",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0357",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0358",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0359",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "kid-football_1",
+  "anchor": [
+   98,
+   97
+  ],
+  "h": "8dd1910ec1beb5d58ed9f5f8cc704184bcff8526558a30ed9d2b113eabef83d1",
+  "q": [
+   {
+    "j": "r0360",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0361",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0362",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0363",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0364",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0365",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "kid-football_2",
+  "anchor": [
+   20,
+   113
+  ],
+  "h": "734d7d88e50314ef06f1cf686af3c6d2581bc5895dcd8a1fca3acab55b4bf808",
+  "q": [
+   {
+    "j": "r0366",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0367",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0368",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0369",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0370",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0371",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "kite-surf_1",
+  "anchor": [
+   58,
+   51
+  ],
+  "h": "d0e2f1406a36aa9ae92f6e088e66d1381caea71237551fc8d967dcd10fdcccc1",
+  "q": [
+   {
+    "j": "r0372",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0373",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0374",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0375",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0376",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0377",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "kite-surf_3",
+  "anchor": [
+   59,
+   44
+  ],
+  "h": "688742d55d988978994f79c958d4390fc5aeb20f32c84644aebc947a294779b9",
+  "q": [
+   {
+    "j": "r0378",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0379",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0380",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0381",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0382",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0383",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "kite-walk_3",
+  "anchor": [
+   113,
+   66
+  ],
+  "h": "eabb1d76d2f8526bc3359f879096513b2c8942515260913abe762296227a7f0e",
+  "q": [
+   {
+    "j": "r0384",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0385",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0386",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0387",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0388",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0389",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "koala_1",
+  "anchor": [
+   64,
+   100
+  ],
+  "h": "b24b4946f48793d860e9b71e6350dbd4e8d27f5ccac5276a7fa0c3d2637e0181",
+  "q": [
+   {
+    "j": "r0390",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0391",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0392",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0393",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0394",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0395",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "lab-coat_3",
+  "anchor": [
+   115,
+   81
+  ],
+  "h": "eca75df36219457ae2fc793a316491fb1087659e4dbeb68bc1aa9372d97c820e",
+  "q": [
+   {
+    "j": "r0396",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0397",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0398",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0399",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0400",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0401",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "lab-coat_4",
+  "anchor": [
+   91,
+   88
+  ],
+  "h": "60cae085c89a21a61772665d7d13ea0bd3bd37b142b5ee948411a321f1d70770",
+  "q": [
+   {
+    "j": "r0402",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0403",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0404",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0405",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0406",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0407",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "lab-coat_5",
+  "anchor": [
+   69,
+   81
+  ],
+  "h": "c7f1352f4c2db21489738c7199d05c621a9ca0dcb20a91c20df21e3e6d99b3fc",
+  "q": [
+   {
+    "j": "r0408",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0409",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0410",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0411",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0412",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0413",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "lindy-hop_2",
+  "anchor": [
+   56,
+   46
+  ],
+  "h": "651afcddf5e587b1dcacc80e1b05e0e0bca539e5b7fd7dffc0d1d6ee3649597d",
+  "q": [
+   {
+    "j": "r0414",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0415",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0416",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0417",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0418",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0419",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "lindy-hop_3",
+  "anchor": [
+   75,
+   49
+  ],
+  "h": "32a701455c142a4980ad79cc03493f34083459b38bb986028a10a7e10664d0ea",
+  "q": [
+   {
+    "j": "r0420",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0421",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0422",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0423",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0424",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0425",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "lindy-hop_5",
+  "anchor": [
+   161,
+   39
+  ],
+  "h": "e19e92c86fceb5a91985762035729f9c1c06b2a16eebb5ebdc7172551fb2e8b4",
+  "q": [
+   {
+    "j": "r0426",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0427",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0428",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0429",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0430",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0431",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "lindy-hop_7",
+  "anchor": [
+   48,
+   62
+  ],
+  "h": "aea6610cd01ee0fa55cad7b09b21552f6d99107626ebfd79ef04822e750dac79",
+  "q": [
+   {
+    "j": "r0432",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0433",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0434",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0435",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0436",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0437",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "lindy-hop_8",
+  "anchor": [
+   70,
+   54
+  ],
+  "h": "9b0606c1e1a6ad4726b0b5cd29adc4852435734e09e8e7da0a4dc61b585166a0",
+  "q": [
+   {
+    "j": "r0438",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0439",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0440",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0441",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0442",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0443",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "loading_1",
+  "anchor": [
+   162,
+   74
+  ],
+  "h": "2cfb25578fdfba702b9eef54c93c069dfab25521821171980250261cd7645fd0",
+  "q": [
+   {
+    "j": "r0444",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0445",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0446",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0447",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0448",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0449",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "loading_2",
+  "anchor": [
+   106,
+   53
+  ],
+  "h": "520029092f7f1d945ba85e4b03b6f5dcb00451e8d786c89a1bcc9729b2e022e4",
+  "q": [
+   {
+    "j": "r0450",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0451",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0452",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0453",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0454",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0455",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "loading_3",
+  "anchor": [
+   85,
+   29
+  ],
+  "h": "7f377232c03b7ecc126b1e4da848de0eeec08bc0848b8ee8ea53c334307686a5",
+  "q": [
+   {
+    "j": "r0456",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0457",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0458",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0459",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0460",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0461",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "longboard_1",
+  "anchor": [
+   102,
+   35
+  ],
+  "h": "b834b83bb305bbeb5e4a2c047caebff4433f7fa227b835f761b935b1fdfe20f3",
+  "q": [
+   {
+    "j": "r0462",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0463",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0464",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0465",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0466",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0467",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "longboard_4",
+  "anchor": [
+   96,
+   58
+  ],
+  "h": "c40fbb3b0ada58895773d08e421ee38037a555355074d39d635c358db1cd76d6",
+  "q": [
+   {
+    "j": "r0468",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0469",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0470",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0471",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0472",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0473",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "mallard-fly_1",
+  "anchor": [
+   127,
+   99
+  ],
+  "h": "ee23c248e5a62986d6398c4e4df0cebc637f33d605c8c04e85fd0a2c4862a33f",
+  "q": [
+   {
+    "j": "r0474",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0475",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0476",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0477",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0478",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0479",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "mbike-trick_1",
+  "anchor": [
+   109,
+   49
+  ],
+  "h": "a3699643584a103eae6d6437eb525be924ff64b7fc3c0424a2065f3ab89e6697",
+  "q": [
+   {
+    "j": "r0480",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0481",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0482",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0483",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0484",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0485",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "mbike-trick_2",
+  "anchor": [
+   109,
+   67
+  ],
+  "h": "d641350a6cfc88136320c4f1e39cde2ea5839bdcc0e7df8e2e38165c87c274ff",
+  "q": [
+   {
+    "j": "r0486",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0487",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0488",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0489",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0490",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0491",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "motocross-bumps_1",
+  "anchor": [
+   45,
+   56
+  ],
+  "h": "b39ab519966d6f4504f8861ec323fbfe9f5119b4b99b66313c340f0eee1d315d",
+  "q": [
+   {
+    "j": "r0492",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0493",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0494",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0495",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0496",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0497",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "motocross-bumps_2",
+  "anchor": [
+   51,
+   89
+  ],
+  "h": "4d74c1dff7d2e117eca26f30a51bda5b769e78f27659a83e5eb64fa775059ae1",
+  "q": [
+   {
+    "j": "r0498",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0499",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0500",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0501",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0502",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0503",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "motocross-jump_1",
+  "anchor": [
+   105,
+   10
+  ],
+  "h": "9f64fd556b39917f8c52373d3bd3f00467dd55fba06fe0664387a5c6e9df12b6",
+  "q": [
+   {
+    "j": "r0504",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0505",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0506",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0507",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0508",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0509",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "motocross-jump_2",
+  "anchor": [
+   66,
+   10
+  ],
+  "h": "349afee2b167303eb2a39d6c3769339a56f738618179ff447c31a8ae25a27910",
+  "q": [
+   {
+    "j": "r0510",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0511",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0512",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0513",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0514",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0515",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "motorbike_1",
+  "anchor": [
+   59,
+   55
+  ],
+  "h": "88a419897cc9c0480c2a006eaea32c0212569ca026015d3ea2eabf3ac43e4a47",
+  "q": [
+   {
+    "j": "r0516",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0517",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0518",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0519",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0520",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0521",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "motorbike_2",
+  "anchor": [
+   67,
+   56
+  ],
+  "h": "6b08e5099d17114abfc481a4e3cfec4db8a97edd2d289d13262ed7dc20876bc8",
+  "q": [
+   {
+    "j": "r0522",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0523",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0524",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0525",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0526",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0527",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "motorbike_3",
+  "anchor": [
+   76,
+   53
+  ],
+  "h": "443806b57deb70418c6339ed40b9e78d083aeb4104b33ef621f7a4f2d66202ac",
+  "q": [
+   {
+    "j": "r0528",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0529",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0530",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0531",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0532",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0533",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "night-race_1",
+  "anchor": [
+   114,
+   58
+  ],
+  "h": "d24d2827ed5eb9d8bc5d6447123e223013828165d62aad7c9150d8bd518e828f",
+  "q": [
+   {
+    "j": "r0534",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0535",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0536",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0537",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0538",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0539",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "night-race_2",
+  "anchor": [
+   65,
+   64
+  ],
+  "h": "bec7aad76c03ea7b4d8798b37691b4718bcb43c950040e67845cadcb5b4cd0b1",
+  "q": [
+   {
+    "j": "r0540",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0541",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0542",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0543",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0544",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0545",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "paragliding_2",
+  "anchor": [
+   123,
+   36
+  ],
+  "h": "0754119b9ec997af1eafa984b03bf1373ffeca9d99bf2c0e8c87c947e7a0d749",
+  "q": [
+   {
+    "j": "r0546",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0547",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0548",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0549",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0550",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0551",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "paragliding-launch_1",
+  "anchor": [
+   95,
+   86
+  ],
+  "h": "52ff1d0ad51d27f75819d7ccf98286ff2e9185d7d1897ff0e08cb84aa2ca561c",
+  "q": [
+   {
+    "j": "r0552",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0553",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0554",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0555",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0556",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0557",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "parkour_1",
+  "anchor": [
+   111,
+   80
+  ],
+  "h": "a77bda4742886ab641e1e31d5ad0899dc0172e7653b850d2ee60e008b8126262",
+  "q": [
+   {
+    "j": "r0558",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0559",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0560",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0561",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0562",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0563",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "pigs_1",
+  "anchor": [
+   48,
+   74
+  ],
+  "h": "00ccb77af0f8e3072d6923c44297d092abe3af0300bcd4f17edd2a6d62de9c67",
+  "q": [
+   {
+    "j": "r0564",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0565",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0566",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0567",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0568",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0569",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "planes-water_2",
+  "anchor": [
+   157,
+   79
+  ],
+  "h": "f51be86e78b303ebfe0f1fc5e646f61469d96b435fb94364c01645e5bff75848",
+  "q": [
+   {
+    "j": "r0570",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0571",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0572",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0573",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0574",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0575",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "rollerblade_1",
+  "anchor": [
+   96,
+   20
+  ],
+  "h": "3d8f1bed8d4537e4eed6958ba35a962f08968e723f8ef08c61a0ce3e1ca99385",
+  "q": [
+   {
+    "j": "r0576",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0577",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0578",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0579",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0580",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0581",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "schoolgirls_1",
+  "anchor": [
+   101,
+   68
+  ],
+  "h": "4fa9cf3ef2c316ebcd4fb96f2f2257189051cda40adb3eb2f2f98f41c794afb0",
+  "q": [
+   {
+    "j": "r0582",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0583",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0584",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0585",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0586",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0587",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "schoolgirls_4",
+  "anchor": [
+   114,
+   67
+  ],
+  "h": "d4e63f0450bd6649d59fc4302bcdc3cc193ed1a228f5c779f3b6e52697d5959d",
+  "q": [
+   {
+    "j": "r0588",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0589",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0590",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0591",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0592",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0593",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "schoolgirls_5",
+  "anchor": [
+   109,
+   58
+  ],
+  "h": "ca83ea19ebdf1fce8d4db16aa7a3beb564d5ffdcce82a494467e5421d87acd8c",
+  "q": [
+   {
+    "j": "r0594",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0595",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0596",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0597",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0598",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0599",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "schoolgirls_6",
+  "anchor": [
+   143,
+   75
+  ],
+  "h": "cf2ab2ee48c0bb79a97ba7a6156bad9915f6225de6ce694a0dad540495b11153",
+  "q": [
+   {
+    "j": "r0600",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0601",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0602",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0603",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0604",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0605",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "schoolgirls_7",
+  "anchor": [
+   135,
+   67
+  ],
+  "h": "c81249266eeea20ee5139ccc4e0fb327c94422659bc0b092d6abe0e5e271f004",
+  "q": [
+   {
+    "j": "r0606",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0607",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0608",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0609",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0610",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0611",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "scooter-black_1",
+  "anchor": [
+   123,
+   51
+  ],
+  "h": "a3e0b1b76aec229a8c4d82d5b6072eebeede0a24b6c6d8fa2417fedde8ec0302",
+  "q": [
+   {
+    "j": "r0612",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0613",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0614",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0615",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0616",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0617",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "scooter-black_2",
+  "anchor": [
+   109,
+   71
+  ],
+  "h": "58d42f67a49c2973bc227383434e8a70d92f7178ad3be6d7412c4d90dfc3173d",
+  "q": [
+   {
+    "j": "r0618",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0619",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0620",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0621",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0622",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0623",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "scooter-gray_1",
+  "anchor": [
+   147,
+   62
+  ],
+  "h": "342ab39723f8d9eef4486aff28bdfbdc289b5399ec68dd803dc7d23ddd64985b",
+  "q": [
+   {
+    "j": "r0624",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0625",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0626",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0627",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0628",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0629",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "scooter-gray_2",
+  "anchor": [
+   122,
+   58
+  ],
+  "h": "b61f9d848ddf91fd7d50a9543d423eb744ef33f5b15e8d558d9579e55bc6f98e",
+  "q": [
+   {
+    "j": "r0630",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0631",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0632",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0633",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0634",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0635",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "sheep_2",
+  "anchor": [
+   112,
+   60
+  ],
+  "h": "48ca932f57db1e673ae62400f66b4da9a1813e746084a91a3dc3824f0228b490",
+  "q": [
+   {
+    "j": "r0636",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0637",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0638",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0639",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0640",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0641",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "sheep_5",
+  "anchor": [
+   84,
+   72
+  ],
+  "h": "ef799f6bcf0bd0719f5776fbb108bd388f24f7c2f75eb0c3dda4c2b905a08615",
+  "q": [
+   {
+    "j": "r0642",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0643",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0644",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0645",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0646",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0647",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "shooting_1",
+  "anchor": [
+   127,
+   98
+  ],
+  "h": "90fb9151d30cccdde200a9816836a4938a9106917e746c0b551d101ff8a58f00",
+  "q": [
+   {
+    "j": "r0648",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0649",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0650",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0651",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0652",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0653",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "shooting_2",
+  "anchor": [
+   70,
+   99
+  ],
+  "h": "3bd4f01dd7c7620b4c590f8dfa503e0d0ef6fd5505cfc22b484244e6b7516c68",
+  "q": [
+   {
+    "j": "r0654",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0655",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0656",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0657",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0658",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0659",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "shooting_3",
+  "anchor": [
+   90,
+   77
+  ],
+  "h": "0dd0fef426399f5f8124108eec3f314ec5482736f0cd4b1cf16c4583d3754add",
+  "q": [
+   {
+    "j": "r0660",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0661",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0662",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0663",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0664",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0665",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "skate-park_1",
+  "anchor": [
+   166,
+   48
+  ],
+  "h": "34f50fbb9fcb28c4f7464f3925a528b5f59ef9a6f2dd9367f52205d3a816cdde",
+  "q": [
+   {
+    "j": "r0666",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0667",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0668",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0669",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0670",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0671",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "snowboard_1",
+  "anchor": [
+   126,
+   98
+  ],
+  "h": "61c890c79daa67245d636f47abf9f93e7c135f88a19329211af46cb2aafb4b67",
+  "q": [
+   {
+    "j": "r0672",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0673",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0674",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0675",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0676",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0677",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "soapbox_1",
+  "anchor": [
+   82,
+   75
+  ],
+  "h": "88a9d6718e80e0373c4a98d8d8ba0b5eb3d2caf5f4892ce52eec13a8c61a11a6",
+  "q": [
+   {
+    "j": "r0678",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0679",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0680",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0681",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0682",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0683",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "soapbox_2",
+  "anchor": [
+   63,
+   44
+  ],
+  "h": "ec91662b4f8eca23f2e525dc31057aa8b5128d1eab61075c06124a71606bc16b",
+  "q": [
+   {
+    "j": "r0684",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0685",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0686",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0687",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0688",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0689",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "soapbox_3",
+  "anchor": [
+   36,
+   28
+  ],
+  "h": "0d3fd2d6545407b68f191196fe8f1f17794e7be1a6a5c91908b2030ffe1a687c",
+  "q": [
+   {
+    "j": "r0690",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0691",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0692",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0693",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0694",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0695",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "soccerball_1",
+  "anchor": [
+   48,
+   86
+  ],
+  "h": "59cbf55b13a1e23a8814b96200348a6d5a251884c4c392fc623a6dd6e644220b",
+  "q": [
+   {
+    "j": "r0696",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0697",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0698",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0699",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0700",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0701",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "stroller_1",
+  "anchor": [
+   68,
+   46
+  ],
+  "h": "9a3fc2746ea70d6a9576bb13cc705f22661eb942efe034869df091608272c450",
+  "q": [
+   {
+    "j": "r0702",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0703",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0704",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0705",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0706",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0707",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "stroller_2",
+  "anchor": [
+   103,
+   84
+  ],
+  "h": "b7d030fc6592e194ba67b6cdb61737e16b1d2e6790b1e2f62c6711239ea2cceb",
+  "q": [
+   {
+    "j": "r0708",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0709",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0710",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0711",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0712",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0713",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "stunt_2",
+  "anchor": [
+   96,
+   56
+  ],
+  "h": "579acee9b0a88d827cbff7558815a564a0b68ee7945b45b9107afdc86061accc",
+  "q": [
+   {
+    "j": "r0714",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0715",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0716",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0717",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0718",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0719",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "swing_1",
+  "anchor": [
+   117,
+   44
+  ],
+  "h": "c7f982fbdb27968a38b66f51bd1bd0fcefd9faf3855d7ea62fac245e4cedb806",
+  "q": [
+   {
+    "j": "r0720",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0721",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0722",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0723",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0724",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0725",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "swing_2",
+  "anchor": [
+   96,
+   71
+  ],
+  "h": "9f9a28129d9bd216bcfcbf4c475ce26122c0774d10d3e3d66703d479dc5b0e66",
+  "q": [
+   {
+    "j": "r0726",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0727",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0728",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0729",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0730",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0731",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "tractor-sand_1",
+  "anchor": [
+   44,
+   76
+  ],
+  "h": "8dd1e1d827572430643b5742df6ddf433746074a3e57a29aef032a3f25e75b9c",
+  "q": [
+   {
+    "j": "r0732",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0733",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0734",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0735",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0736",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0737",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "tractor-sand_3",
+  "anchor": [
+   67,
+   68
+  ],
+  "h": "13dccad3ee23323c593f6895ea42240a1f91a7dcf451c6800a8545752fd22ee7",
+  "q": [
+   {
+    "j": "r0738",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0739",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0740",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0741",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0742",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0743",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "train_1",
+  "anchor": [
+   44,
+   71
+  ],
+  "h": "349e41dd3b89d68009090bf34e1a3d8401985b5eb0600d249787ffa07cd79b22",
+  "q": [
+   {
+    "j": "r0744",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0745",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0746",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0747",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0748",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0749",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "train_2",
+  "anchor": [
+   91,
+   78
+  ],
+  "h": "353e933252e61e6c577bb9715f6586e1823fcade93bdc94f46b786b717fac710",
+  "q": [
+   {
+    "j": "r0750",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0751",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0752",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0753",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0754",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0755",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "train_3",
+  "anchor": [
+   128,
+   74
+  ],
+  "h": "f5646bfd4e5919b4b2dbbcb32512f698d84e9a5733700b47a2a109371c4a7ece",
+  "q": [
+   {
+    "j": "r0756",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0757",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0758",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0759",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0760",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0761",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "train_4",
+  "anchor": [
+   160,
+   59
+  ],
+  "h": "f4d9b0d8ea7b0b37b806d7cf07ca2600affe6f37934146d44e72c3aad8d41ca7",
+  "q": [
+   {
+    "j": "r0762",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0763",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. down\nB. up"
+   },
+   {
+    "j": "r0764",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0765",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down"
+   },
+   {
+    "j": "r0766",
+    "rev": false,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0767",
+    "rev": true,
+    "text": "In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "tuk-tuk_1",
+  "anchor": [
+   57,
+   78
+  ],
+  "h": "aa994da78748257f7664ff96bc03088ad5bac61447eaa4c2abd578c73355228f",
+  "q": [
+   {
+    "j": "r0768",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0769",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0770",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0771",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0772",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0773",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "tuk-tuk_3",
+  "anchor": [
+   125,
+   84
+  ],
+  "h": "aef50674d8203f6e2d734bc61dd1e3e90a9c4d2a69f8433ca5d3a0d40990ce0c",
+  "q": [
+   {
+    "j": "r0774",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0775",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0776",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0777",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0778",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0779",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "upside-down_1",
+  "anchor": [
+   42,
+   83
+  ],
+  "h": "783cf2a0921fe367dba022f761bdf5748fdbd3fa866d7f66c690b5e9c541bb23",
+  "q": [
+   {
+    "j": "r0780",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0781",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0782",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0783",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0784",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0785",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "upside-down_2",
+  "anchor": [
+   135,
+   89
+  ],
+  "h": "bc822a14630fd7d06fc0eed19a777d7e6d4e1ef27cc6396c6c955d8342426bb3",
+  "q": [
+   {
+    "j": "r0786",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0787",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0788",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0789",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0790",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0791",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ },
+ {
+  "id": "varanus-cage_1",
+  "anchor": [
+   115,
+   55
+  ],
+  "h": "a93ad0503a130fadfe399edd954480c0fb9b99e55650e354feccef4cff1fd7ac",
+  "q": [
+   {
+    "j": "r0792",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0793",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0794",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0795",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0796",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   },
+   {
+    "j": "r0797",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. first frame\nB. last frame"
+   }
+  ]
+ },
+ {
+  "id": "walking_1",
+  "anchor": [
+   118,
+   92
+  ],
+  "h": "85466c067b37fb56094b2e8280a05003685036860c4a4de791d1d0af13add714",
+  "q": [
+   {
+    "j": "r0798",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0799",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. right\nB. left"
+   },
+   {
+    "j": "r0800",
+    "rev": false,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0801",
+    "rev": true,
+    "text": "From the first frame to the last, which way does its visible center move on the horizontal image axis?\nA. left\nB. right"
+   },
+   {
+    "j": "r0802",
+    "rev": false,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   },
+   {
+    "j": "r0803",
+    "rev": true,
+    "text": "In which frame is its visible center rightmost in the image? Compare the first and last frames only.\nA. last frame\nB. first frame"
+   }
+  ]
+ }
+]

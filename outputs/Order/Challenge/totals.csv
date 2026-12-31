@@ -1,0 +1,10 @@
+﻿arm,name,models,n,hit,before,after,invalid,abstain,swap,strict,code_limit,answer_limit,calls,both_orders,unchanged,printed,right_if_printed,errors
+X,Clean sheets,8,192,30,51,45,72,24,6,28,0,4,192,12,9,0,0,0
+Y,Masked sheets,8,192,25,40,39,90,11,6,22,0,5,192,9,10,0,0,0
+C,Separate masked images,8,192,31,57,56,32,22,7,24,0,3,192,10,20,0,0,0
+D,Python,8,192,31,42,40,77,43,6,23,97,30,384,10,3,47,22,141
+E,Guided Python,8,192,23,39,31,86,40,4,20,94,10,384,9,6,34,14,157
+F,Restored sheets,8,192,15,29,27,95,12,5,10,0,12,192,2,15,0,0,0
+G,Restored + tracks,8,192,34,44,44,97,9,5,16,0,18,192,9,10,0,0,0
+A,Clean video,6,144,3,22,24,44,24,4,0,0,8,144,0,19,0,0,0
+B,Masked video,6,144,7,23,21,50,22,5,4,0,1,144,0,19,0,0,0

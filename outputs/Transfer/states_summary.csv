@@ -1,0 +1,7 @@
+family,method,nearest_mm,linear_mm,nearest_degrees,p95_linear_mm
+cascade,uniform,3.506,2.458,1.852,15.964
+cascade,raw,2.0,0.984,1.039,6.812
+cascade,learned,1.711,0.892,0.886,5.699
+rotor,uniform,12.743,6.103,15.0,52.73
+rotor,raw,11.94,4.985,15.087,42.768
+rotor,learned,13.266,6.204,15.542,49.436

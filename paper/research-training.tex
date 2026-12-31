@@ -1,0 +1,181 @@
+\newpart{learning}{What learned and what stayed fixed}
+\leaf{recipes}{TRAINING \quad / \quad HOW TO READ A RECIPE}{What did we mean by learning?}
+\intro{Suppose we hide a picture. An algorithm guesses what was there. We compare its guess with the picture we hid and adjust a few numbers in the algorithm. This is the basic idea behind many of our training runs.}
+
+\sub{Which numbers can change?}
+A \textbf{parameter} is an adjustable number inside a model. The entire collection of learned numbers is often called the model's weights. A \textbf{frozen} model still computes answers. Its numbers stay fixed. An \textbf{adapter} is a smaller addition that can be trained while most or all of the original model stays fixed.
+
+\sub{Where did the teaching signal come from?}
+We hid pictures, changed their order, reconstructed motion or calculated how informative a view would be. Some training targets were approximate labels from image processing. A mistaken point track can therefore teach a mistake. Some components already benefited from training on labeled data. We distinguish these histories below.
+
+\sub{How to read the settings on the following pages}
+{\tbl\begin{tabularx}{\linewidth}{@{}P{90pt}Y@{}}\toprule
+\headcell{Term}&\headcell{Meaning in these experiments}\\\midrule
+Loss & A number describing how far a prediction is from its training target. Lower is better on that objective.\\
+Batch & The examples used together for one adjustment.\\
+Step and pass & One update to the numbers, and one traversal of the training examples, respectively. We specify which was counted.\\
+Learning rate & A setting that controls update size. Some runs gradually increased and then reduced it.\\
+Seed & A recorded number used to reproduce random choices. Hardware and software can still introduce variation.\\
+Validation & A check on material kept out of that fit. Some components may already have seen those sources in an earlier study.\\\bottomrule
+\end{tabularx}\par}
+
+\take{Three checks matter.}{Can the learner perform its exercise? Does what it learned survive a change of source? Does it improve the reader's answers on the same evidence? A yes to the first does not imply a yes to the others.}
+\pageend{For a single view of the settings, see the \jump{settings}{training ledger}. Each linked file contains the original implementation or run record.}
+
+\leaf{physicsfit}{TRAINING \quad / \quad E20--22}{From a simulated race to a visual detector}
+\intro{We wanted accurate event times without hand-labeling thousands of pictures. We also needed to know how much of any success came from the simulator giving us those times.}
+
+\sub{Build a world that can be replayed}
+The original moving-pod prototype in E20 was a scripted animation. We stopped before reader testing. In E21, MuJoCo calculated forces and contacts for rolling marbles. Mitsuba turned the resulting positions into images. The two jobs are distinct. The simulator knows the marble center even when a rendered view is ambiguous.
+
+Each board contained four marbles of radius 24 millimeters and pins of radius 12 millimeters. In board coordinates the timing gates were at $-0.305$ and $0.424$ meters. Motion advanced in steps of $1/1600$ second. Forty steps separated successive rendered pictures. We estimated each gate time between the steps on either side of the first crossing and retested the answer at twice the step rate.
+
+\sub{Learn to find foreground pixels}
+In E22 we used up to 31 views to estimate each race's background. At each location we took the middle color value over time. A pixel that changed enough from the background provided an approximate example of foreground. We grouped visually similar boards before splitting 20 earlier races for training and four for checking.
+
+We cut out 2,280 training patches and 456 validation patches of 64 by 64 pixels. Color changes and occasional swaps of color channels discouraged a fixed color rule. The detector received a larger penalty for missing a foreground pixel. A second penalty rewarded overlap between the two masks. The validation overlap rose from 0.033 to 0.910.
+
+\sub{Where supervision ended}
+Hand-written logic still found gates, named colors, connected sightings and calculated crossings. On 24 new races, the six readers got 130 of 144 answers with the original background method and 132 with the learned detector. Much of the system already worked without the learned part.
+
+\pageend{\src{Physics/world.py}{Physics and time calculation}\quad \src{SelfSupervised/learn.py}{Targets and fitting}\quad \src{SelfSupervised/frozen/training.json}{Split and training history}. These are offline clips, so a background estimate could include future pictures.}
+
+\leaf{gapfit}{TRAINING \quad / \quad E23--24}{Teach the selector what could be lost}
+\intro{We removed the marble detector and the crossing rule. The selector was allowed to inspect a video but did not know the question. It had to use the same policy on every activity.}
+
+\sub{E23. Predict the cost of substituting an image}
+We generated eight clips each of swings, falling blocks and gliding collisions. For each of 24 clips we sampled 512 image pairs. A high-resolution comparison supplied a cost for substituting one frame for another. The learner saw sixteen cheaper measurements from reduced pictures. It predicted a compressed version of the cost, using the logarithm of one plus that cost. We minimized the average squared error on 12,288 pairs.
+
+The network transformed 16 inputs into 32 numbers, then 16, then a single score. A selection program kept both endpoints and chose ten other views. It could also use raw pixel differences, letting us test what the training added. On the reused VSTAT test, replacing raw differences with learned scores lost fourteen correct answers overall.
+
+\sub{E24. Practice five jobs on small regions}
+We added scattering, movement behind a curtain and rebounds, for 48 clips with 3,840 frames. OpenCV followed 52,224 short point paths. Following a point back toward its start tested consistency. Only usable examples entered each exercise.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrr@{}}\toprule
+\headcell{Job}&\headcell{Usable targets}&\headcell{Relative weight}\\\midrule
+Estimate where a patch persists &47,328&1.00\\
+Match its identity among nearby alternatives &47,328&0.13\\
+Fill missing information in time &46,192&1.00\\
+Estimate subsequent motion &47,937&1.00\\
+Predict when a remembered view helps &722,199&0.50\\\bottomrule
+\end{tabularx}\par}
+\captiontext{The losses have different units and different masks. A single path contributes multiple memory targets. The last column gives the multiplier on each average error, not a share of the data.}
+
+A first entry in the history measured the untrained network. Eighteen passes updated it. The improvement over pixel changes came entirely from computer-generated test clips in this sample.
+\pageend{\src{Transfer/train.py}{E23 learner}\quad \src{Continuity/learner.py}{E24 exercises}\quad \src{Continuity/training.json}{Valid target counts}\quad \jump{transfer}{Transfer result}.}
+
+\leaf{trackfit}{TRAINING \quad / \quad E25--26}{Keep the same identity across a gap}
+\intro{A tracker must first find candidate objects. It must then decide which earlier object, if any, each candidate continues. An accurate matcher cannot choose an object that the detector did not find.}
+
+\sub{E25. Learn to match at different delays}
+From 48 earlier simulated clips, we used short point paths to build 201,055 training examples. Each example included a correct continuation according to the tracker and alternatives. We varied the elapsed time from 0.02 to 3.84 seconds. A fixed view, a pan, a zoom with rotation and handheld-like jitter contributed roughly fifty thousand examples each.
+
+A network with 1,649 adjustable values tried to score the intended match above unrelated ones. During selection, a persistent track stored a recent position, a velocity and older appearance information. The reader received only selected pictures. It never saw a proposed identity or a warning that a track had expired.
+
+\sub{E26. Compare motion and two kinds of appearance}
+We used a frozen SSDLite MobileNetV3 detector trained with labeled COCO images. It supplied boxes and confidence values. Its category names were discarded. For visual appearance, a frozen DINOv3 small image model described 150 regions on a 15 by 10 grid. Each description had 384 numbers. We summarized the regions near each proposed box and kept a separate color grid.
+
+The new matching exercise had 90,190 examples. The full score used six nonnegative weights for displacement, error after a velocity forecast, and differences in color and neural appearance against the last observation and an older summary. A four-weight control disabled the two neural appearance terms. We used the same training examples and order. Longer history reached 5.76 seconds.
+
+\caveat{Which part learned?}{The six weights learned from approximate correspondences. The detector brought supervised knowledge from earlier labeled images. We did not train DINOv3 or the answering model in E26.}
+\pageend{\src{Chronicle/fit_tracks.py}{Delay training}\quad \src{Pulse/Methods.md}{Box features}\quad \src{Pulse/train.py}{Matching weights}\quad \src{Pulse/training.json}{Saved weights and loss}\quad \jump{tracks}{Tracking and burst results}.}
+
+\leaf{requestfit}{TRAINING \quad / \quad E27--28}{Teach a search to close a gap}
+\intro{The answering model chooses a time or a region. A small selector ranks the available pictures inside that request. The selector receives no language. The answering model receives no weight updates.}
+
+\sub{Build the exercises}
+In both fits we reserved eight of 48 earlier simulations to check the new selector. The inherited tracker had already seen all 48. For the other forty, each clip contributed a full view and four random regions. Fifty windows per view gave $40\times5\times50=10{,}000$ exercises. Windows ranged from 18 to 80 frames. We varied time spacing, kept both endpoints and some additional pictures, and sampled eight possible additions. Other pictures were set aside to score the additions.
+
+\sub{E27. Cover missing views}
+DINOv3 supplied numbers describing a frame and its four quarters. We compared two descriptions by the angle between their vectors. For each withheld picture, we found its closest match in the retained set. A good addition would lower the average mismatch. The training score was the fractional reduction in that error.
+
+On 2,000 held-out exercises a learned choice reduced error by 19.60\% on average. Picking the most distant time gave 18.34\%. Picking the best candidate with the withheld answers available would give 21.75\%. These are improvements in visual coverage.
+
+\sub{E28. Resolve uncertainty about timing}
+Seven versions of each window had the same endpoints. We sped up or delayed progress in the middle. We used matches with the known pictures to estimate how plausible each version was. At each hidden time the question was whether the state looked closer to the early or late alternative. We scored a new view by how much uncertainty about these two possibilities it was expected to remove.
+
+On 2,000 exercises the learned choice removed 0.0546 bits on average. A novelty rule removed 0.0500. One bit is the uncertainty of two equally likely outcomes. The difference here is small and measured in a different unit from E27.
+
+\pageend{\src{Inquiry/learn.py}{Coverage training}\quad \src{Resolve-complete/Resolve/fit_gain.py}{Timing training}\quad \src{Resolve-complete/Resolve/gain_training.json}{Held-out measurements}. These offline searches can use the full visual index. They do not predict a live feed.}
+
+\leaf{worldfit}{TRAINING \quad / \quad E29--30}{What happens when the test world changes?}
+\intro{A simulated marble moving on a clean surface gives a tracker a much easier job than a hand hiding a small object in a moving camera view. We tried two ways to make the learning problem closer to the real one.}
+
+\sub{E29. Make two physically different histories}
+MuJoCo controlled six bodies on a table, advancing 2.5 milliseconds per step. We varied paths, moving bodies and order while holding the initial state, appearance, camera and distractor controls fixed within each pair. The training set had 48 pairs. Eight test pairs used familiar interventions. Eight more reserved a curved movement.
+
+We compared an ideal observer with one view against the same observer with one extra view. Each history was described by image features. We assumed independent noise with a standard deviation of 0.18 per coordinate. When the distance between descriptions is $D$, the modeled probability of choosing correctly is $\Phi(D/0.36)$, where $\Phi$ gives the fraction below that value on a standard normal curve. The learner saw one history. The training calculation used both.
+
+The selected pictures gained 5.35 points in this model, versus 2.48 for fixed selection. At forty time samples, adjacent descriptions on real recordings changed about eleven times as much. That includes effects of lighting, camera and appearance. It is not a measurement of physical speed.
+
+\sub{E30. Include older camera recordings}
+We trained on 48 paired scenes, forty earlier simulations and eighty earlier Perception Test recordings. We kept forty groups for checking and 64 real videos for a fresh test. Each draw took 32 observations from one of seven spatial streams, sometimes in reverse. A short run of observations was hidden and noise was added elsewhere.
+
+Seven layers combined neighboring times at successively wider and then narrower gaps. The loss added the error on hidden positions to half the average error predicting four steps into the past and future. A control scrambled time before training. Both versions sat outside the reader.
+
+\pageend{\src{Branch/Methods.md}{Assumptions and alternative worlds}\quad \src{Branch/training.json}{Four fitted controls}\quad \src{Tempo/fit.py}{Mixed-data training}\quad \src{Tempo/training.json}{Groups}. The E29 training history includes versions with edited timing and shuffled targets.}
+
+\leaf{trainqwen}{TRAINING \quad / \quad E31--32}{Which part of Qwen changed?}
+\intro{A visual model turns pixels into numbers. A projection converts those numbers into a form the language model can use. The language layers combine them with the question and score possible replies. We changed these components separately.}
+
+\sub{How we got 943 practice items}
+One of 160 older Perception Test recordings had no eligible exercise. Each of 159 others supplied up to six. We rejected near-identical pictures. We kept 216 check exercises from another 36 recordings. Each exercise showed three context pictures and three candidates. Timing indicated which candidate belonged in a gap, occurred near the reference or best continued the sequence.
+
+\sub{E31. Small changes to language attention}
+Attention lets one part of the input borrow information from other parts. In every language attention layer we added two narrow matrices to each query and value transformation. The two matrices work through eight intermediate numbers. This is the rank-eight form of low-rank adaptation, or LoRA. The scale was 16 divided by eight. Original weights stayed fixed.
+
+The reader scored letters A, B and C. Training penalized low probability on the letter assigned by timing. No published answer key entered training. On the 216 held-out exercises the original chose B 212 times. The update reduced that to 57, yet the number correct fell from 76 to 72. Removing a response habit can leave the underlying task unsolved.
+
+\sub{E32. Train the last visual transformation and projection}
+We updated the output of the final visual attention block and the last linear transformation in the visual merger. The language model stayed frozen. We compared local and whole-image descriptions. The target was the candidate closest to a desired time. Training rewarded similarity and penalized movement away from the original visual representation. No letter, question or label word was used for that fit.
+
+The two sets of weights learned together. Testing just one changed part afterward is useful for inspection. It does not tell us what training that part alone would have achieved.
+
+\pageend{\src{Reader/reader.py}{Language adjustments}\quad \src{Reader/hardware.json}{Runtime}\quad \src{Vision/reader.py}{Visual fit}\quad \src{Vision/hardware.json}{Weights and settings}. The new 64-recording test sets differed between these two studies.}
+
+\leaf{jointfit}{TRAINING \quad / \quad E33--34}{What did the multi-frame modules learn?}
+\intro{E33 taught a new component to repair a sequence. E34 explicitly taught direction. In both cases the original reader stayed available, so we could compare the outputs using the same images.}
+
+\sub{E33. Process sixteen frames together}
+Each frame contributed a four-by-six grid of visual descriptions. The new module processed 384 descriptions jointly. A three-dimensional filter mixed nearby locations and times. Two attention layers allowed distant positions to exchange information. The result was added back to the original representation.
+
+From forty stored views on each of 160 earlier recordings we sampled sixteen. We hid regions, hid stretches of time and swapped positions. Error in hidden or swapped positions counted five times as heavily as ordinary reconstruction error. Two extra losses, each with weight 0.12, asked the module to match a hidden patch to the right time and detect a swap. The remaining 36 recordings checked the fit. Some playback reversals preserved the task, so repairing order did not require knowing the natural direction.
+
+\sub{E34. Follow a region away from the middle}
+We made 960 training windows and 216 checks from 160 and 36 recordings. Each window held fifteen frames. OpenCV followed corners from the middle in both directions. Nearby tracks supplied approximate locations for 24 regions. Only 10,507 of 23,040 training regions had support at both ends.
+
+The new module remembered earlier observations while processing a path. It combined a forward pass with a backward pass by subtraction. Reversing time therefore reverses the predicted sign. A wrong estimate reverses just as reliably as a right one.
+
+\sub{How we scored its training predictions}
+Location error had weight 1. The losses for selecting nearby regions and predicting whether the track was supported had weights 0.22 and 0.18. Direction sign and displacement each received 0.45. Change in appearance received 0.30. A small penalty of 0.02 limited the magnitude of the change. Missing endpoints could not supervise signed displacement.
+
+\pageend{\src{Joint/joint.py}{Sequence objective}\quad \src{Tracks/tracks.py}{Path objective}\quad \studyref{E34} for alignment with words. These weights scale different losses. They are not percentages of success.}
+
+\leaf{settings}{TRAINING \quad / \quad RUN SETTINGS}{The settings behind the recipes}
+\intro{Each row identifies a saved fit. Select the study number to open the relevant code. The step sizes are the base or peak settings, before any schedule.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}\toprule
+\headcell{Fit}&\headcell{Seed}&\headcell{Values}&\headcell{Batch}&\headcell{Passes}&\headcell{Rate}\\\midrule
+\src{SelfSupervised/learn.py}{E22} Foreground &45126&23,553&48&8&0.003\\
+\src{Transfer/train.py}{E23} Detail &140531&1,089&192&24&0.003\\
+\src{Continuity/learner.py}{E24} Five jobs &481082&45,154&48&18&0.0025\\
+\src{Chronicle/fit_tracks.py}{E25} Match &942734&1,649&512&10&0.002\\
+\src{Pulse/train.py}{E26} Distances &8047&6 or 4&768&12&0.04\\
+\src{Inquiry/learn.py}{E27} Coverage &882014&449&192&20&0.003\\
+\src{Resolve-complete/Resolve/fit_gain.py}{E28} Timing &705140&1,185&192&20&0.003\\
+\src{Branch/learn.py}{E29} Alternatives &317551&1,665&96&22&0.003\\\midrule
+\headcell{Fit}&\headcell{Seed}&\headcell{Values}&\headcell{Batch}&\headcell{Steps}&\headcell{Rate}\\\midrule
+\src{Tempo/fit.py}{E30} Adapter &40711&112,480&48&1,400&0.002\\
+\src{Reader/reader.py}{E31} Language &21574&1,605,632&8&118&0.00008\\
+\src{Vision/reader.py}{E32} Vision &21574&9,440,256&12&158&0.00004\\
+\src{Joint/joint.py}{E33} Joint &541217&1,087,361&8&600&0.0006\\
+\src{Tracks/tracks.py}{E34} Motion &61543&944,739&12&800&0.00045\\\bottomrule
+\end{tabularx}\par}
+\captiontext{Values are trainable numbers per listed fit. E26 has a six-weight fit and a four-active-weight control. E29 fitted four versions on 3,072 sets each. E30 included scrambled and chronological versions. Batches at the end of a pass can be smaller.}
+
+\sub{What else would a rerun need?}
+All listed fits used the AdamW update rule except E26, which used Adam. Both adjust step sizes using past changes. The last four fits began with ten, ten, thirty and thirty warm-up steps respectively, then used a cosine-based schedule. They used an NVIDIA L4 with PyTorch 2.14.1 and Transformers 5.24.1. The saved Qwen3-VL 2B revision for these four fits was
+\par{\small\ttfamily 89644892e4d85e24eaac8bacfd4f463576704203\par}
+
+\caveat{The job times cover different work.}{A timer around a training loop omits video decoding, feature extraction, preparation, inference and review. We do not compare end-to-end cost using those timers.}
+\pageend{\src{Reader/hardware.json}{E31 run}\quad \src{Vision/hardware.json}{E32 run}\quad \src{Joint/hardware.json}{E33 run}\quad \src{Tracks/hardware.json}{E34 run}. The portable edition preserves settings and scores. Original model files stay in local storage where available.}

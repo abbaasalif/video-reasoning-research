@@ -1,0 +1,5 @@
+contrast,tie_winner,base,alternative,n,before,after,fixed,lost,neither,both,delta_pp,low_pp,high_pp,p,holm_p,clear
+A,B,sign.xy,sign.single,160,153,160,7,0,0,153,4.375,1.25,7.5,0.015625,0.03125,0
+B,B,direction.single,direction.polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,1.0,0
+C,B,direction.single,sign.single,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,5.473822126268817e-48,1
+D,B,endpoint.word,direction.word,160,0,82,82,0,78,0,51.25,43.75,58.75,4.1359030627651384e-25,1.2407709188295415e-24,1

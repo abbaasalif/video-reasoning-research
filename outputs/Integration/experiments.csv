@@ -1,0 +1,13 @@
+test,scope,source,inputs,target,comparison
+raw,all,256-strip primary,8 masked images,QA option,Direct visual baseline
+local,all,256-strip primary,8 nearest-strip reconstructions,QA option,Preprocessing gain over raw
+reverse,all,256-strip primary,8 local views reversed,Original QA key,Order sensitivity only
+maxima,hosted,256-strip primary,8 local pixel maxima,QA option,Naive merge with equal windows
+blind,hosted,256-strip primary,Question and six options only,QA option,Question and option priors
+mask settings,Gemini,All seven matched variants,8 raw or 8 local images,QA option,Repeat raw versus local across strip counts and rates
+enum_raw and enum_local,Gemini,256-strip primary,Same images and questions with output constrained to A-F,QA option,Format intervention
+locate,GPT and Claude,256-strip primary,8 restored images plus question without choices,Anchor number 1 to 8,Exploratory event localization without annotated times
+uniform,GPT and Claude,256-strip primary,8 original plus 8 more uniform restored views,QA option,16-image comparison
+focus,GPT and Claude,256-strip primary,8 original plus 8 near a predicted moment,QA option,Question-directed resampling
+order raw and local,GPT and deterministic matcher,256-strip queries and 8x references,2 reference images then 8 views in either order,Earlier image A or B,Controlled reversal with known label flip
+positions,GPT,Matcher on restored views,Measured A and B positions only,Earlier reference A or B,Comparison given visual measurements

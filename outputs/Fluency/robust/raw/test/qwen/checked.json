@@ -1,0 +1,32 @@
+[
+ {
+  "recordings": 40,
+  "rows": 12800,
+  "generated": 65673,
+  "complete": false,
+  "sha256": "c6439604aef2e3738dd3518b34e6fee87d427f9286914832c5474808bad99806",
+  "spot_checks": 8,
+  "matching_top": 8,
+  "checked_utc": "2026-12-31T00:41:46.574750+00:00"
+ },
+ {
+  "recordings": 88,
+  "rows": 28160,
+  "generated": 144124,
+  "complete": false,
+  "sha256": "c4f2eafd7b4d75413b23b65548a27d4be5739fbb05573cf40e26425d995dc050",
+  "spot_checks": 12,
+  "matching_top": 12,
+  "checked_utc": "2026-12-31T00:47:15.977707+00:00"
+ },
+ {
+  "recordings": 160,
+  "rows": 51200,
+  "generated": 262642,
+  "complete": true,
+  "sha256": "ddb5b4b8554f84fa259b4e8ade90991dc28bbf124cb1f79521cadf1bde550252",
+  "spot_checks": 24,
+  "matching_top": 23,
+  "checked_utc": "2026-12-31T00:56:27.138334+00:00"
+ }
+]

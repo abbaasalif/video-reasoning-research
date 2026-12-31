@@ -1,0 +1,6 @@
+{"utc": "2026-12-24T08:29:12.174051+00:00", "tag": "V19 Y 0", "status": 429, "reason": "insufficient_quota", "attempt": 1}
+{"utc": "2026-12-24T08:29:22.676213+00:00", "tag": "V19 Y 0", "status": 429, "reason": "insufficient_quota", "attempt": 2}
+{"utc": "2026-12-24T08:29:33.145877+00:00", "tag": "V19 Y 0", "status": 429, "reason": "insufficient_quota", "attempt": 3}
+{"utc": "2026-12-24T08:29:43.670409+00:00", "tag": "V19 Y 0", "status": 429, "reason": "insufficient_quota", "attempt": 4}
+{"utc": "2026-12-24T08:29:59.931731+00:00", "tag": "V19 Y 0", "status": 429, "reason": "insufficient_quota", "attempt": 5}
+{"utc": "2026-12-24T11:19:02.048340+00:00", "tag": "V12 C 0", "status": 429, "reason": "insufficient_quota", "attempt": 1}

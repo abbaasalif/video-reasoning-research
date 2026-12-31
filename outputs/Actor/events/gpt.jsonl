@@ -1,0 +1,9 @@
+{"utc": "2026-12-24T03:44:02.389225+00:00", "tag": "PM004 M004 seed", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-24T03:46:06.810120+00:00", "tag": "PN001 N001 find", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-24T03:46:07.462823+00:00", "tag": "PM032 M032 find", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-24T03:46:20.905377+00:00", "tag": "PN001 N001 find", "status": 0, "reason": "ReadTimeout", "attempt": 2}
+{"utc": "2026-12-24T03:46:21.534375+00:00", "tag": "PM032 M032 find", "status": 0, "reason": "ReadTimeout", "attempt": 2}
+{"utc": "2026-12-24T03:55:15.630454+00:00", "tag": "PN049-after N049 global32", "status": 0, "reason": "ConnectionError", "attempt": 1}
+{"utc": "2026-12-24T03:55:17.464263+00:00", "tag": "N038-0 N038 phrase", "status": 0, "reason": "ConnectionError", "attempt": 1}
+{"utc": "2026-12-24T03:55:17.982411+00:00", "tag": "PM021-after M021 actor", "status": 0, "reason": "ConnectionError", "attempt": 1}
+{"utc": "2026-12-24T03:55:18.798004+00:00", "tag": "N081-11 N081 tracked", "status": 0, "reason": "ConnectionError", "attempt": 1}

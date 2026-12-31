@@ -1,0 +1,127 @@
+task,model,arm,n,correct,log_agreement
+Rolling die,gpt-5.4-mini-2026-03-17,blind,6,1,
+Rolling die,gpt-5.4-mini-2026-03-17,direct,6,0,
+Rolling die,gpt-5.4-mini-2026-03-17,matched,6,1,1
+Rolling die,gpt-5.4-mini-2026-03-17,dense,6,1,1
+Rolling die,gpt-5.4-mini-2026-03-17,rules,6,0,
+Rolling die,gpt-6.3-astra,blind,6,3,
+Rolling die,gpt-6.3-astra,direct,6,6,
+Rolling die,gpt-6.3-astra,matched,6,6,6
+Rolling die,gpt-6.3-astra,dense,6,6,6
+Rolling die,gpt-6.3-astra,rules,6,6,
+Rolling die,claude-sonnet-4-6,blind,6,1,
+Rolling die,claude-sonnet-4-6,direct,6,0,
+Rolling die,claude-sonnet-4-6,matched,6,5,5
+Rolling die,claude-sonnet-4-6,dense,6,5,5
+Rolling die,claude-sonnet-4-6,rules,6,0,
+Rolling die,claude-sonnet-5-6,blind,6,1,
+Rolling die,claude-sonnet-5-6,direct,6,6,
+Rolling die,claude-sonnet-5-6,matched,6,6,6
+Rolling die,claude-sonnet-5-6,dense,6,6,6
+Rolling die,claude-sonnet-5-6,rules,6,6,
+Rolling die,gemini-3.5-flash-lite,blind,6,1,
+Rolling die,gemini-3.5-flash-lite,direct,6,1,
+Rolling die,gemini-3.5-flash-lite,matched,6,5,5
+Rolling die,gemini-3.5-flash-lite,dense,6,6,6
+Rolling die,gemini-3.5-flash-lite,rules,6,1,
+Rolling die,gemini-4-neon,blind,6,1,
+Rolling die,gemini-4-neon,direct,6,6,
+Rolling die,gemini-4-neon,matched,6,6,6
+Rolling die,gemini-4-neon,dense,6,6,6
+Rolling die,gemini-4-neon,rules,6,6,
+Rotating cups,gpt-5.4-mini-2026-03-17,blind,6,1,
+Rotating cups,gpt-5.4-mini-2026-03-17,direct,6,1,
+Rotating cups,gpt-5.4-mini-2026-03-17,matched,6,1,4
+Rotating cups,gpt-5.4-mini-2026-03-17,dense,6,1,0
+Rotating cups,gpt-6.3-astra,blind,6,0,
+Rotating cups,gpt-6.3-astra,direct,6,1,
+Rotating cups,gpt-6.3-astra,matched,6,1,6
+Rotating cups,gpt-6.3-astra,dense,6,1,5
+Rotating cups,claude-sonnet-4-6,blind,6,2,
+Rotating cups,claude-sonnet-4-6,direct,6,4,
+Rotating cups,claude-sonnet-4-6,matched,6,1,4
+Rotating cups,claude-sonnet-4-6,dense,6,4,4
+Rotating cups,claude-sonnet-5-6,blind,6,0,
+Rotating cups,claude-sonnet-5-6,direct,6,1,
+Rotating cups,claude-sonnet-5-6,matched,6,1,6
+Rotating cups,claude-sonnet-5-6,dense,6,2,6
+Rotating cups,gemini-3.5-flash-lite,blind,6,1,
+Rotating cups,gemini-3.5-flash-lite,direct,6,3,
+Rotating cups,gemini-3.5-flash-lite,matched,6,2,5
+Rotating cups,gemini-3.5-flash-lite,dense,6,3,4
+Rotating cups,gemini-4-neon,blind,6,0,
+Rotating cups,gemini-4-neon,direct,6,5,
+Rotating cups,gemini-4-neon,matched,6,1,6
+Rotating cups,gemini-4-neon,dense,6,2,6
+Tilted box,gpt-5.4-mini-2026-03-17,blind,6,2,
+Tilted box,gpt-5.4-mini-2026-03-17,direct,6,1,
+Tilted box,gpt-5.4-mini-2026-03-17,matched,6,1,1
+Tilted box,gpt-5.4-mini-2026-03-17,dense,6,1,1
+Tilted box,gpt-6.3-astra,blind,6,2,
+Tilted box,gpt-6.3-astra,direct,6,4,
+Tilted box,gpt-6.3-astra,matched,6,6,6
+Tilted box,gpt-6.3-astra,dense,6,6,6
+Tilted box,claude-sonnet-4-6,blind,6,2,
+Tilted box,claude-sonnet-4-6,direct,6,2,
+Tilted box,claude-sonnet-4-6,matched,6,6,6
+Tilted box,claude-sonnet-4-6,dense,6,6,6
+Tilted box,claude-sonnet-5-6,blind,6,2,
+Tilted box,claude-sonnet-5-6,direct,6,6,
+Tilted box,claude-sonnet-5-6,matched,6,6,6
+Tilted box,claude-sonnet-5-6,dense,6,6,6
+Tilted box,gemini-3.5-flash-lite,blind,6,5,
+Tilted box,gemini-3.5-flash-lite,direct,6,2,
+Tilted box,gemini-3.5-flash-lite,matched,6,5,5
+Tilted box,gemini-3.5-flash-lite,dense,6,6,6
+Tilted box,gemini-4-neon,blind,6,1,
+Tilted box,gemini-4-neon,direct,6,5,
+Tilted box,gemini-4-neon,matched,6,6,6
+Tilted box,gemini-4-neon,dense,6,6,6
+Real cups,gpt-5.4-mini-2026-03-17,blind,6,3,
+Real cups,gpt-5.4-mini-2026-03-17,direct,6,4,
+Real cups,gpt-5.4-mini-2026-03-17,matched,6,2,2
+Real cups,gpt-5.4-mini-2026-03-17,dense,6,2,2
+Real cups,gpt-6.3-astra,blind,6,2,
+Real cups,gpt-6.3-astra,direct,6,4,
+Real cups,gpt-6.3-astra,matched,6,3,6
+Real cups,gpt-6.3-astra,dense,6,0,6
+Real cups,claude-sonnet-4-6,blind,6,2,
+Real cups,claude-sonnet-4-6,direct,6,1,
+Real cups,claude-sonnet-4-6,matched,6,3,6
+Real cups,claude-sonnet-4-6,dense,6,1,3
+Real cups,claude-sonnet-5-6,blind,6,3,
+Real cups,claude-sonnet-5-6,direct,6,1,
+Real cups,claude-sonnet-5-6,matched,6,3,6
+Real cups,claude-sonnet-5-6,dense,6,0,6
+Real cups,gemini-3.5-flash-lite,blind,6,2,
+Real cups,gemini-3.5-flash-lite,direct,6,4,
+Real cups,gemini-3.5-flash-lite,matched,6,3,4
+Real cups,gemini-3.5-flash-lite,dense,6,3,2
+Real cups,gemini-4-neon,blind,6,2,
+Real cups,gemini-4-neon,direct,6,3,
+Real cups,gemini-4-neon,matched,6,3,6
+Real cups,gemini-4-neon,dense,6,0,6
+All,gpt-5.4-mini-2026-03-17,blind,24,7,
+All,gpt-5.4-mini-2026-03-17,direct,24,6,
+All,gpt-5.4-mini-2026-03-17,matched,24,5,8
+All,gpt-5.4-mini-2026-03-17,dense,24,5,4
+All,gpt-6.3-astra,blind,24,7,
+All,gpt-6.3-astra,direct,24,15,
+All,gpt-6.3-astra,matched,24,16,24
+All,gpt-6.3-astra,dense,24,13,23
+All,claude-sonnet-4-6,blind,24,7,
+All,claude-sonnet-4-6,direct,24,7,
+All,claude-sonnet-4-6,matched,24,15,21
+All,claude-sonnet-4-6,dense,24,16,18
+All,claude-sonnet-5-6,blind,24,6,
+All,claude-sonnet-5-6,direct,24,14,
+All,claude-sonnet-5-6,matched,24,16,24
+All,claude-sonnet-5-6,dense,24,14,24
+All,gemini-3.5-flash-lite,blind,24,9,
+All,gemini-3.5-flash-lite,direct,24,10,
+All,gemini-3.5-flash-lite,matched,24,15,19
+All,gemini-3.5-flash-lite,dense,24,18,18
+All,gemini-4-neon,blind,24,4,
+All,gemini-4-neon,direct,24,19,
+All,gemini-4-neon,matched,24,16,24
+All,gemini-4-neon,dense,24,14,24

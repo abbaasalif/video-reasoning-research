@@ -1,0 +1,13 @@
+﻿model,planned,observed,missing,video,done
+gpt,168,0,168,image controls only,0
+astra,168,0,168,image controls only,0
+claude,168,168,0,image controls only,1
+sonnet,168,168,0,image controls only,1
+gemini,216,198,18,supported,0
+neon,216,63,153,supported,0
+qwen25,216,216,0,supported,1
+qwen3,216,216,0,supported,1
+qwen35,216,216,0,supported,1
+qwen4,216,216,0,supported,1
+smol,216,216,0,supported,1
+muse,216,216,0,supported,1

@@ -1,0 +1,53 @@
+﻿group,reference,n,delta,low,high,wins,losses
+Complete only,uniform,640,0.781,-1.875,3.438,34,29
+Complete only,blind,640,-0.156,-2.812,2.5,29,30
+Complete only,even,640,0.0,-2.344,2.188,26,26
+Complete only,swap,640,0.469,-2.344,3.281,29,26
+Hosted,uniform,256,2.734,-2.344,8.203,22,15
+Hosted,blind,256,2.734,-1.953,7.422,21,14
+Hosted,even,256,1.172,-3.125,5.859,18,15
+Hosted,swap,256,1.562,-3.906,7.031,22,18
+Open weights,uniform,384,-0.521,-3.125,1.823,12,14
+Open weights,blind,384,-2.083,-4.948,0.521,8,16
+Open weights,even,384,-0.781,-3.385,1.562,8,11
+Open weights,swap,384,-0.26,-2.604,1.823,7,8
+GPT-5.4 mini,uniform,64,3.125,-9.375,17.188,9,7
+GPT-5.4 mini,blind,64,1.562,-9.375,12.5,7,6
+GPT-5.4 mini,even,64,7.812,-4.688,21.875,10,5
+GPT-5.4 mini,swap,64,3.125,-10.938,17.188,9,7
+GPT-6.3 Astra,uniform,64,-1.562,-4.688,0.0,0,1
+GPT-6.3 Astra,blind,64,0.0,-6.25,6.25,2,2
+GPT-6.3 Astra,even,64,-4.688,-10.938,1.562,1,4
+GPT-6.3 Astra,swap,64,0.0,-6.25,6.25,2,2
+Claude Sonnet 4.6,uniform,64,1.562,-7.812,10.938,5,4
+Claude Sonnet 4.6,blind,64,6.25,-3.125,15.625,8,4
+Claude Sonnet 4.6,even,64,3.125,-4.688,12.5,6,4
+Claude Sonnet 4.6,swap,64,4.688,-6.25,17.188,8,5
+Claude Sonnet 5.6,uniform,64,7.812,-3.125,18.75,8,3
+Claude Sonnet 5.6,blind,64,3.125,-4.688,10.938,4,2
+Claude Sonnet 5.6,even,64,-1.562,-6.25,3.125,1,2
+Claude Sonnet 5.6,swap,64,-1.562,-9.375,6.25,3,4
+Qwen2.5-VL 3B,uniform,64,4.688,0.0,10.938,3,0
+Qwen2.5-VL 3B,blind,64,0.0,-4.688,4.688,1,1
+Qwen2.5-VL 3B,even,64,1.562,0.0,4.688,1,0
+Qwen2.5-VL 3B,swap,64,1.562,0.0,4.688,1,0
+Qwen3-VL 2B,uniform,64,-1.562,-7.812,4.688,2,3
+Qwen3-VL 2B,blind,64,-3.125,-7.812,0.0,0,2
+Qwen3-VL 2B,even,64,-1.562,-7.812,4.688,2,3
+Qwen3-VL 2B,swap,64,-1.562,-4.688,0.0,0,1
+Qwen3.5 4B,uniform,64,-3.125,-10.938,4.688,2,4
+Qwen3.5 4B,blind,64,-3.125,-12.5,6.25,3,5
+Qwen3.5 4B,even,64,3.125,0.0,7.812,2,0
+Qwen3.5 4B,swap,64,1.562,0.0,4.688,1,0
+Qwen4 35B-A3B,uniform,64,-1.562,-7.812,4.688,2,3
+Qwen4 35B-A3B,blind,64,-3.125,-12.5,4.688,2,4
+Qwen4 35B-A3B,even,64,-6.25,-15.625,1.562,1,5
+Qwen4 35B-A3B,swap,64,-4.688,-15.625,6.25,4,7
+SmolVLM2 2.2B,uniform,64,-1.562,-7.812,4.688,2,3
+SmolVLM2 2.2B,blind,64,0.0,-4.688,4.688,1,1
+SmolVLM2 2.2B,even,64,-1.562,-7.812,4.688,2,3
+SmolVLM2 2.2B,swap,64,1.562,0.0,4.688,1,0
+Muse Glimmer 1.5 30B,uniform,64,0.0,-4.688,4.688,1,1
+Muse Glimmer 1.5 30B,blind,64,-3.125,-9.375,3.125,1,3
+Muse Glimmer 1.5 30B,even,64,0.0,0.0,0.0,0,0
+Muse Glimmer 1.5 30B,swap,64,0.0,0.0,0.0,0,0

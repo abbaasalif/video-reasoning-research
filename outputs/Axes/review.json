@@ -1,0 +1,22 @@
+{
+  "reviewed": 208,
+  "candidates_sha256": "e8c82fe8feafa8c6f6e8b7a65740a9fbc14c8c1632a4147e25878aa01373a16d",
+  "E35_screened": 252,
+  "procedure": "Reviewed start, middle and end of all candidate clips before any model outputs. Compared earlier contact sheets and SIFT/affine matches. IDs below refer to candidates.csv positions. P means an E35 review.csv position. Conservative exclusions include uncertain scenes. The visual review is a single screen, not an independent set of physical ground-truth labels.",
+  "exclude": {
+    "3": "possible same televised bike race as P007 or P029, filmed from screen",
+    "11": "same tub, animal and yellow toy as P175",
+    "13": "same white rabbit feeding as P069",
+    "19": "uncertain scene provenance in dark close-up of squid, exclude conservatively",
+    "70": "same skateboarder and playing field as P161",
+    "95": "same rabbit, person and room as P071",
+    "124": "same lizards in white container as P092",
+    "134": "possible repeat of fox being petted in P020 or P164",
+    "139": "possible repeat of orange fish and tank in P040",
+    "153": "same lizards bathing as P065",
+    "184": "same hedgehog and wheel as candidate 102"
+  },
+  "reviewed_matches": {
+    "103": "P227 shares a small broadcast logo only. Different animals and backgrounds. Kept eligible."
+  }
+}

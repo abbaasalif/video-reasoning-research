@@ -1,0 +1,131 @@
+\newpart{inspect}{Reading and reproducing the evidence}
+\input{reader-changes}
+\leaf{byreader}{ADDITIONAL CHECK \quad / \quad SAME PICTURE BUDGET}{Did the average hide a useful reader?}
+\intro{Each cell gives two correct-answer counts for one reader. Start with the spread-out pictures on the left. Then read the score with the study's main learned selector on the right.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+\headcell{Reader} & \headcell{E27} & \headcell{E28} & \headcell{E29} & \headcell{E30}\\
+\headcell{Choices each} & \headcell{64} & \headcell{64} & \headcell{96} & \headcell{128}\\\midrule
+\readerrows
+\bottomrule\end{tabularx}\par}
+\captiontext{E27 tested coverage, E28 timing, E29 physical alternatives and E30 mixed training. A dash marks an incomplete reader in E27. Every final request used sixteen distinct time indices.}
+\sub{One promising row, one warning}
+Sonnet 5.6 improved on the first three panels and lost two answers on the fourth. Qwen4 lost one, six, one and three. No reader with four complete panels improved on all four.
+\sub{How to check a row}
+The four columns come from four different sets of recordings. For E29 read the two rows for the same model and question in the trial file, one marked uniform and one marked simulation. Compare the saved answer with the key. Repeat for all 96 questions. A change in correctness on a question contributes either a fix or a loss.
+
+A model can have a good result on one activity and a poor result on a new one. The method also changed between columns. Picking the best-looking cell after seeing these numbers would make the gain look more reliable than it is. Treat these as descriptions of completed trials. No new reader calls or training were used to make this table.
+
+\pageend{\repo{evidence/reader-changes.csv}{Per-reader fixes and losses}\quad \repo{tools/reader_tables.py}{Reconstruction code}\quad \jump{sixteen}{Matched totals}. E30 uses a different primary comparator in its original study record.}
+
+\leaf{direct}{ADDITIONAL CHECK \quad / \quad E39}{Did the pictures matter once we gave a log?}
+\intro{The reader could also answer a simpler request by giving the ID in one call. We held the action names fixed and changed the evidence. The response tells us which ID won. It does not reveal the operation used.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrr@{}}\toprule
+\headcell{Correct start pairs out of 960} & \headcell{Qwen} & \headcell{SmolVLM2}\\\midrule
+Unrelated pictures &111&83\\
+Matching pictures &133&73\\
+Accurate log and unrelated pictures &318&170\\
+Accurate log and matching pictures &307&170\\\bottomrule
+\end{tabularx}\par}
+\captiontext{Every condition above includes 15 images and the two named action types. The unrelated pictures came from a fixed reassignment of other recordings. This was a control using the same 160 test recordings as the main comparison.}
+
+\sub{What this comparison can tell us}
+Keeping the correct images and adding the log raised Qwen from 133 to 307 and SmolVLM2 from 73 to 170. Replacing the images once the log was present changed those totals relatively little. This cannot establish that the readers ignored the pictures. Equal totals can hide different choices.
+
+\sub{Check stability instead}
+In a later analysis of rules, we held the question and numbers fixed and replaced the pictures. Among 1,716 readable individual comparisons per method, Qwen changed its rule 66 times under separate requests and 576 times under the prefix. Its returned ID changed 64 and 300 times respectively. This was an additional check on existing replies.
+
+\sub{Check whether the answer should change}
+In 480 comparisons the correct start ID switched on reversal. With matching pictures and no numeric log, Qwen solved both directions on 13 and SmolVLM2 on eight. With the mirrored log those counts rose to 93 and 25. In the other 480 the ID should remain unchanged.
+
+\caveat{Even without the table, these views were selected using annotations.}{The named actions and timing-informed sample give more guidance than a raw upload of an unfamiliar video.}
+\pageend{\src{Fluency/reversal.csv}{Reversal counts}\quad \src{Fluency/Appendix.md}{Substitution analysis}\quad \src{Fluency/scores.csv}{Scores by evidence condition}.}
+
+\leaf{reply}{ADDITIONAL CHECK \quad / \quad E39}{What exactly counted as a usable reply?}
+\intro{A person may understand an answer that a program rejects. We kept the automatic rule fixed before the test and counted those failures. This lets another reader inspect the cost of our interface.}
+
+\sub{What was fixed before testing}
+Each reader copied eight supplied rules on sixteen development recordings. Five requests per rule and two styles (phrase and sentence) gave $16\times8\times5\times2=1{,}280$ generations per reader. Four more styles gave 2,560 more per reader. Across both readers the total was 7,680. None of these recordings entered the test.
+
+We chose the style with the best score on its weakest method, breaking ties by correct and then readable replies. Neither reader cleared 90\% on every method in the primary formats. In the \src{Fluency/robust/dev_scores.csv}{supplemental format} with the question last, Qwen did. It copied 127, 128 and 128 rules correctly out of 128 for separate, prefix and joint replies.
+
+\sub{How a natural answer was scored}
+The model chose its highest-scoring next text unit from its full vocabulary. It could stop naturally or reach the limit of twenty units. There was no retry for a bad reply. The interpreter normalized common differences in case, punctuation and spacing. It required one complete permitted meaning. Empty, contradictory or cut-off replies failed. So could a correct start followed by an unexpected explanation. The interpreter saw no target or question.
+
+For the prefix test we saved both possible endings in advance. Only the ending following the model's own comparison counted. Choosing the better branch after consulting the key would turn a reader error into an apparent success.
+
+\sub{What improvement would have qualified?}
+The plan tested correct rules and correct IDs in each of two readers. A gain needed at least five points, an interval excluding zero and a probability below 0.05 after correcting across four tests. We resampled whole recordings 20,000 times, preserving the sizes of eight groups. Four had 36 recordings each and four had 4. We also tested paired differences by recording.
+
+Copying, strict passes, alternate wording, playback and other quantities also had to hold up. Neither reader passed. The extra formats help diagnose why. They do not replace the original decision.
+
+\pageend{\src{Fluency/protocol.md}{Decision rule and complete test schedule}\quad \src{Fluency/responses.py}{Reply interpreter}\quad \src{Fluency/robust/protocol.md}{Second format}. The older restricted test permitted only a fixed choice set.}
+
+\input{research-replies}
+\leaf{firststeps}{REPRODUCTION \quad / \quad A FIRST SESSION}{Check one case in five minutes}
+\intro{You can follow this exercise using just the paper. The optional commands use Python 3.10 or newer. No GPU, video download, model key or paid service is required.}
+
+\sub{1. Work it out on paper}
+For F007, action M begins at 19 and happens twice. V begins at 388 and happens once. For F001, J begins at 252 and happens four times. T begins at 136 and happens twice. For each recording, write down the ID with the later start. Then pick the ID with the smaller count. When do the two rules agree?
+
+\sub{2. Open the files}
+With access to the \href{https://github.com/abbaasalif/video-reasoning-research}{private repository}, download its ZIP from the Code menu and extract it, or use a Git clone. Open the folder containing \code{README.md}. In \code{outputs/Fluency/events.csv}, find F007 in the first column. Compare the two rows with the picture on page \pageref{firstcase}. CSV means one row of fields separated by commas. A spreadsheet can display the fields in columns.
+
+\sub{3. Ask the saved data}
+Open a terminal in that same folder. On Windows use \code{py -3} in place of \code{python} if needed. Each line below is one command.
+
+{\ttfamily\small
+python -B tools/try\_case.py F007\\
+python -B tools/try\_case.py F001\\
+python -B tools/try\_case.py O001 -{}-reverse\par}
+\textbf{Check your answers.} F007 gives V both ways. F001 gives J by start and T by count. M has 134 active frames and V has 123. The third command reverses O001 and gives starts of 398 for N and 528 for J. These are calculations on the saved data. The \jump{actual}{worked replies} use Qwen's prefix method, forward playback and the short question.
+
+\sub{4. Find a related test}
+Run \code{python -B research/audit.py find tracking}. Choose an entry in \code{RESEARCH_LOG.md} and open its study page in the PDF. The log identifies nearby tests. The one-page records explain the reasoning behind the changes.
+
+\pageend{\repo{tools/try_case.py}{Exercise code}\quad \src{Fluency/events.csv}{F001 and F007}\quad \src{Operators/events.csv}{O001}\quad \repo{records/README.md}{Study guide}. The small -B option prevents Python from saving bytecode files.}
+
+\leaf{recount}{REPRODUCTION \quad / \quad A FULL RECOUNT}{Go from a headline to a saved decision}
+\intro{There are three layers. The report explains an observation. The comparison table gives the denominator. The raw decision files tell you what individual examples contributed.}
+
+\sub{Trace a number without a script}
+Open \code{evidence/comparisons.csv}. Filter the study column to E27. The row for uniform gives 382 successes out of 640. Its source column points to \code{outputs/Inquiry/trials.csv}. In that file select uniform in the arm column and count the rows where prediction equals gold. Now select active. You should find 387. To find the 34 fixes, join on model, source and question ID and count the rows that changed from wrong to right.
+
+\sub{Repeat the automated checks}
+Run these commands from the same folder. Leave time for the larger files to decompress. The checker uses temporary space on your computer and removes the temporary data when it exits.
+
+{\ttfamily\small
+python -B tools/check.py\\
+python -B research/audit.py check\\
+python -B tools/question\_bank.py -{}-check\\
+python -B tools/reader\_tables.py -{}-check\\
+python -B tools/build\_paper.py -{}-check\par}
+
+The first checks the portable files against the inventory. The second recalculates selected results across 38 measured studies, verifies the 39-entry register and checks the saved comparison table. It reads original prediction streams where the audit needs them. Other checks begin from saved scores or summaries. The last three compare the question register, reader tables and manuscript tables with their sources.
+
+\sub{What a successful check means}
+The saved evidence and the reported values agree for these checks. This cannot establish that a video was annotated perfectly, that a service saw every requested picture or that running the experiment today would return identical words.
+
+\caveat{If something fails, preserve the discrepancy.}{Keep the original folder. Record the study, input and message. Check for a partial download, a different version or a text editor that changed line endings before considering any update to a result.}
+\pageend{\repo{research/VALIDATION.md}{Recount definitions}\quad \repo{research/edition.py}{Portable file handling}\quad \repo{evidence/LOCAL.md}{Limits of the portable files}.}
+
+\leaf{archive}{REPRODUCTION \quad / \quad KEEPING THE HISTORY}{Which files should a new study use?}
+\intro{An experiment can leave several copies behind. We kept them to explain the history. The following decisions keep incomplete runs and corrections from turning into extra evidence.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}P{72pt}Y@{}}\toprule
+\headcell{Record}&\headcell{How to use it}\\\midrule
+E01--02 & The top-level summary repeats E01. E02 is a deliberate interface comparison on the same 32 examples.\\
+E07--11 & Match on clip, question and key. Replaying a decision rule on previous predictions does not add a new sample.\\
+E12 & Later GPT and Gemini calls and the longer Flash-Lite reply limit complete this study. Keep interrupted attempts for diagnosis.\\
+E19--22 & E19 retained the correction to image loading. E20 was superseded by E21. The E22 score file under Transfer still belongs to E22.\\
+E27--28 & E27's two Gemini runs remain incomplete. E28 went through 576, 640 and 768 answers per condition. Use only the last version for the full E28 table.\\
+E33--34 & Keep the screened TempCompass subset inside the all-source count. The ten marker repairs in E34 supersede the affected predictions.\\
+E36 & The first 96 recordings are part of the completed 160 after an interrupted session.\\
+E37--39 & The 120-recording follow-up in E37 sits inside the original 144. The E38 recombination was exploratory. Both E39 English formats reuse the same 160 test recordings.\\\bottomrule
+\end{tabularx}\par}
+
+\sub{What the private repository preserves}
+The portable edition holds code, cleaned notebooks, question and result files, evidence indexes, study notes and the paper. The separate local archive retains the original media, working assets and available checkpoints. A digest is a fingerprint of the bytes in a file. Matching two stored digests does not inspect the withheld bytes. The local archive underwent its own full read-back check.
+
+\pageend{\repo{evidence/studies.csv}{Original file inventory}\quad \repo{evidence/export.csv}{Portable file map}\quad \repo{evidence/withheld.csv}{Files kept locally}. Do not redistribute third-party recordings or assume the hosted services can reproduce past replies.}

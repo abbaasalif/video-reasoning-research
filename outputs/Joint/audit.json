@@ -1,0 +1,56 @@
+{
+ "comparisons": 39984,
+ "checked_files": 761,
+ "closest": [
+  {
+   "source": "video_9821",
+   "video": "1069717165",
+   "difference": 0.33086
+  },
+  {
+   "source": "video_4768",
+   "video": "1098785169",
+   "difference": 0.33086
+  },
+  {
+   "source": "video_6781",
+   "video": "1024867412",
+   "difference": 0.33086
+  },
+  {
+   "source": "video_11454",
+   "video": "1081194848",
+   "difference": 0.34074
+  },
+  {
+   "source": "video_6694",
+   "video": "1069338034",
+   "difference": 0.35062
+  },
+  {
+   "source": "video_6652",
+   "video": "1088279109",
+   "difference": 0.35062
+  },
+  {
+   "source": "video_5724",
+   "video": "3401191309",
+   "difference": 0.35062
+  },
+  {
+   "source": "video_4119",
+   "video": "1089201973",
+   "difference": 0.35556
+  },
+  {
+   "source": "video_5583",
+   "video": "1077388994",
+   "difference": 0.35556
+  },
+  {
+   "source": "video_2618",
+   "video": "27537016",
+   "difference": 0.36049
+  }
+ ]
+}

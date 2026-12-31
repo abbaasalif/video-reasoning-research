@@ -1,0 +1,9 @@
+metric,result,n,unanimous,unanimous_correct,unanimous_wrong,different,all_distinct,two_equal
+all,direct,3456,643,377,266,2813,635,2178
+all,given,3456,779,691,88,2677,445,2232
+count,direct,1152,201,112,89,951,275,676
+count,given,1152,299,285,14,853,133,720
+length,direct,1152,200,113,87,952,208,744
+length,given,1152,231,204,27,921,175,746
+start,direct,1152,242,152,90,910,152,758
+start,given,1152,249,202,47,903,137,766

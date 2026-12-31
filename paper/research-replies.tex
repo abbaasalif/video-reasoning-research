@@ -1,0 +1,25 @@
+\leaf{actual}{READ THE SAVED ANSWERS \quad / \quad E39}{What did we ask, word for word?}
+\intro{If a system understands an instruction, small changes in the wording should leave its calculation unchanged. We asked the same question three ways, in both directions.}
+\smallbody
+{\tbl\begin{tabularx}{\linewidth}{@{}P{54pt}Y@{}}\toprule
+\headcell{Version}&\headcell{Two separate questions about the same action types}\\\midrule
+Short & Which event type starts earlier?\newline Which event type starts later?\\\midrule
+Alternate & Whose first occurrence begins before the other type first appears?\newline Whose first occurrence begins after the other type first appears?\\\midrule
+New & Looking only at the first time each action begins, which one gets under way first?\newline Looking only at the first time each action begins, which one gets under way second?\\\bottomrule
+\end{tabularx}\par}
+\captiontext{The opening story paraphrases the short question. We supplied the two IDs before the question. Each of the examples below uses Qwen3-VL 2B, the matching pictures and table, forward playback and the sentence format.}
+\sub{An accepted answer can still use the wrong rule}
+In F007 the short later question followed \emph{Compare ID M with ID V.} The first request asked whether the answer had the smaller or larger value. Here are the actual words for the prefix method.
+{\tbl\begin{tabularx}{\linewidth}{@{}P{134pt}Y@{}}\toprule
+\headcell{Who wrote the words?} & \headcell{Text}\\\midrule
+Qwen, first reply & Use the smaller value.\\
+Program, start of next reply & Use the smaller\\
+Qwen, continuation & count.\\\bottomrule
+\end{tabularx}\par}
+The combined rule is readable. It picks V for having one occurrence. V also started later. In F001 the first reply was \emph{Use the larger value.} Qwen completed \emph{Use the larger} with \emph{duration.} That chooses T, although J began later. Separately asking for the quantity on both examples gave \emph{Use the finish time.} The two methods can make different mistakes.
+
+\sub{A response the scoring program rejected}
+In F002, V started at 665 and S at 298. For the alternate later question, Qwen began \emph{The first occurrence of ID S is at frame 298, while the first occurrence of ID} and reached the output limit. That was the entire saved reply. The visible fact is correct, but the required comparison is missing. We recorded a failure before the second step.
+
+\take{Try scoring the examples.}{F007 passes readability and the final ID. F001 passes readability alone. F002 passes neither. None of these three later replies gives the right rule. An earlier and later pair needs both halves to pass the same test.}
+\pageend{\src{Fluency/raw/test/qwen/block00.zip}{Saved replies in block 00}\quad F007 entries 9 and 11, F001 entries 9 and 12, F002 entry 73. Entries start at zero. \src{Fluency/questions.py}{Question builder}\quad \jump{firstcase}{Opening example}\quad \jump{reply}{Scoring}.}

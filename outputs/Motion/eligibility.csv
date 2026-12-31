@@ -1,0 +1,3472 @@
+source,frames,status,primary,pairs,target_count
+003234408d,36,no qualifying axis combination,,,0
+0043f083b5,20,small displacement,,,0
+0044fa5fba,18,small displacement,,,0
+005a527edd,29,small displacement,,,0
+0065b171f9,36,small displacement,,,0
+00917dcfc4,20,eligible,1,,2
+00a23ccf53,36,eligible,1,,1
+00ad5016a4,19,small displacement,,,0
+01082ae388,30,small displacement,,,0
+011ac0a06f,36,eligible,1,,1
+013099c098,19,no qualifying axis combination,,,0
+0155498c85,36,eligible,1 2,,2
+01694ad9c8,19,small displacement,,,0
+017ac35701,36,eligible,1,,1
+01b80e8e1a,13,short,,,0
+01baa5a4e1,30,endpoint or middle visibility,,,0
+01c3111683,36,no qualifying axis combination,,,0
+01c4cb5ffe,36,small displacement,,,0
+01c76f0a82,20,eligible,,1-2-1 1-3-1,3
+01c783268c,36,no qualifying axis combination,,,0
+01e64dd36a,19,eligible,1,,2
+01ed275c6e,20,eligible,1,,2
+01ff60d1fa,36,small displacement,,,0
+020cd28cd2,28,endpoint or middle visibility,,,0
+02264db755,36,no qualifying axis combination,,,0
+0248626d9a,19,no qualifying axis combination,,,0
+02668dbffa,30,small displacement,,,0
+0274193026,29,no qualifying axis combination,,,0
+02d28375aa,36,eligible,1,,1
+02f3a5c4df,10,short,,,0
+031ccc99b1,19,endpoint or middle visibility,,,0
+0321b18c10,19,no qualifying axis combination,,,0
+0348a45bca,36,eligible,4,,1
+0355e92655,19,eligible,1,,2
+0358b938c1,19,endpoint or middle visibility,,,0
+0368107cf1,20,small displacement,,,0
+0379ddf557,36,no qualifying axis combination,,,0
+038b2cc71d,19,interior visibility,,,0
+038c15a5dd,36,eligible,1,,1
+03a06cc98a,20,no qualifying axis combination,,,0
+03a63e187f,36,eligible,1,,1
+03c95b4dae,19,no qualifying axis combination,,,0
+03e2b57b0e,30,small displacement,,,0
+04194e1248,36,small displacement,,,0
+04259896e2,36,no qualifying axis combination,,,0
+0444918a5f,20,no qualifying axis combination,,,0
+04460a7a52,36,eligible,1,,1
+04474174a4,36,eligible,,1-2-0,2
+0450095513,29,small displacement,,,0
+045f00aed2,36,eligible,,1-3-0,2
+04667fabaa,36,no qualifying axis combination,,,0
+04735c5030,19,eligible,2,,2
+04990d1915,19,eligible,1 3 2,,3
+04d62d9d98,20,eligible,2 1,,2
+04f21da964,36,small displacement,,,0
+04fbad476e,36,small displacement,,,0
+04fe256562,20,small displacement,,,0
+0503bf89c9,30,small displacement,,,0
+0536c9eed0,19,eligible,1,,1
+054acb238f,36,small displacement,,,0
+05579ca250,30,no qualifying axis combination,,,0
+056c200404,20,no qualifying axis combination,,,0
+05774f3a2c,36,no qualifying axis combination,,,0
+058a7592c8,20,no qualifying axis combination,,,0
+05a0a513df,20,no qualifying axis combination,,,0
+05a569d8aa,19,eligible,1,,1
+05aa652648,30,no qualifying axis combination,,,0
+05d7715782,20,endpoint or middle visibility,,,0
+05e0b0f28f,30,small displacement,,,0
+05fdbbdd7a,14,short,,,0
+05ffcfed85,36,endpoint or middle visibility,,,0
+0630391881,30,eligible,1,,1
+06840b2bbe,19,no qualifying axis combination,,,0
+068f7dce6f,36,small displacement,,,0
+0693719753,30,eligible,2,1-2-0,2
+06ce2b51fb,19,small displacement,,,0
+06e224798e,36,eligible,1,,1
+06ee361788,19,endpoint or middle visibility,,,0
+06fbb3fa2c,18,small displacement,,,0
+0700264286,19,no qualifying axis combination,,,0
+070c918ca7,36,small displacement,,,0
+07129e14a4,36,small displacement,,,0
+07177017e9,18,eligible,2,,1
+07238ffc58,36,eligible,1,,1
+07353b2a89,30,eligible,3,,2
+0738493cbf,18,no qualifying axis combination,,,0
+075926c651,18,small displacement,,,0
+075c701292,36,no qualifying axis combination,,,0
+0762ea9a30,20,small displacement,,,0
+07652ee4af,30,endpoint or middle visibility,,,0
+076f206928,20,eligible,2 1,,2
+077d32af19,20,eligible,,1-4-0 2-4-0,3
+079049275c,29,no qualifying axis combination,,,0
+07913cdda7,19,no qualifying axis combination,,,0
+07a11a35e8,36,eligible,2,,1
+07ac33b6df,30,small displacement,,,0
+07b6e8fda8,10,short,,,0
+07c62c3d11,36,no qualifying axis combination,,,0
+07cc1c7d74,36,no qualifying axis combination,,,0
+080196ef01,36,small displacement,,,0
+081207976e,20,endpoint or middle visibility,,,0
+081ae4fa44,30,eligible,2,1-2-0,2
+081d8250cb,20,eligible,,1-3-0,2
+082900c5d4,20,no qualifying axis combination,,,0
+0860df21e2,36,endpoint or middle visibility,,,0
+0866d4c5e3,19,eligible,1 3 2,,3
+0891ac2eb6,17,no qualifying axis combination,,,0
+08931bc458,36,small displacement,,,0
+08aa2705d5,36,small displacement,,,0
+08c8450db7,20,eligible,1,,1
+08d50b926c,36,no qualifying axis combination,,,0
+08e1e4de15,36,eligible,1,,2
+08e48c1a48,19,eligible,1,,1
+08f561c65e,36,small displacement,,,0
+08feb87790,20,no qualifying axis combination,,,0
+09049f6fe3,30,small displacement,,,0
+092e4ff450,36,no qualifying axis combination,,,0
+09338adea8,36,eligible,2 1,,2
+093c335ccc,29,no qualifying axis combination,,,0
+0970d28339,36,eligible,,1-2-0,2
+0974a213dc,20,small displacement,,,0
+097b471ed8,20,eligible,2,,1
+0990941758,36,no qualifying axis combination,,,0
+09a348f4fa,30,no qualifying axis combination,,,0
+09a6841288,20,no qualifying axis combination,,,0
+09c5bad17b,20,no qualifying axis combination,,,0
+09c9ce80c7,36,small displacement,,,0
+09ff54fef4,30,no qualifying axis combination,,,0
+0a23765d15,19,eligible,2,,1
+0a275e7f12,20,no qualifying axis combination,,,0
+0a2f2bd294,20,no qualifying axis combination,,,0
+0a7a2514aa,20,eligible,2,,2
+0a7b27fde9,35,no qualifying axis combination,,,0
+0a8c467cc3,36,eligible,2 1,1-2-0,2
+0ac8c560ae,20,no qualifying axis combination,,,0
+0b1627e896,20,no qualifying axis combination,,,0
+0b285c47f6,29,no qualifying axis combination,,,0
+0b34ec1d55,36,eligible,1,,1
+0b5b5e8e5a,20,no qualifying axis combination,,,0
+0b68535614,36,no qualifying axis combination,,,0
+0b6f9105fc,36,eligible,1,,1
+0b7dbfa3cb,19,small displacement,,,0
+0b9cea51ca,36,no qualifying axis combination,,,0
+0b9d012be8,36,eligible,1,,1
+0bcfc4177d,20,no qualifying axis combination,,,0
+0bd37b23c1,20,no qualifying axis combination,,,0
+0bd864064c,32,small displacement,,,0
+0c11c6bf7b,36,no qualifying axis combination,,,0
+0c26bc77ac,36,eligible,1,,1
+0c3a04798c,20,small displacement,,,0
+0c44a9d545,36,small displacement,,,0
+0c817cc390,36,no qualifying axis combination,,,0
+0ca839ee9a,36,small displacement,,,0
+0cd7ac0ac0,30,eligible,1,,1
+0ce06e0121,36,eligible,1,,1
+0cfe974a89,36,no qualifying axis combination,,,0
+0d2fcc0dcd,20,no qualifying axis combination,,,0
+0d3aad05d2,29,small displacement,,,0
+0d40b015f4,36,no qualifying axis combination,,,0
+0d97fba242,19,eligible,1,,1
+0d9cc80d7e,11,short,,,0
+0dab85b6d3,29,eligible,1,,1
+0db5c427a5,20,small displacement,,,0
+0dbaf284f1,20,no qualifying axis combination,,,0
+0de4923598,20,small displacement,,,0
+0df28a9101,30,eligible,2 3 1,,3
+0e04f636c4,30,small displacement,,,0
+0e05f0e232,36,endpoint or middle visibility,,,0
+0e0930474b,19,no qualifying axis combination,,,0
+0e27472bea,36,no qualifying axis combination,,,0
+0e30020549,29,small displacement,,,0
+0e621feb6c,36,eligible,1,,1
+0e803c7d73,19,no qualifying axis combination,,,0
+0e9ebe4e3c,19,no qualifying axis combination,,,0
+0e9f2785ec,20,small displacement,,,0
+0ea68d418b,20,small displacement,,,0
+0eb403a222,20,no qualifying axis combination,,,0
+0ee92053d6,20,no qualifying axis combination,,,0
+0eefca067f,30,small displacement,,,0
+0f17fa6fcb,36,no qualifying axis combination,,,0
+0f1ac8e9a3,36,no qualifying axis combination,,,0
+0f202e9852,19,no qualifying axis combination,,,0
+0f2ab8b1ff,36,eligible,2 1,2-3-1 1-2-1,3
+0f51a78756,30,no qualifying axis combination,,,0
+0f5fbe16b0,36,no qualifying axis combination,,,0
+0f6072077b,19,no qualifying axis combination,,,0
+0f6b69b2f4,36,no qualifying axis combination,,,0
+0f6c2163de,29,no qualifying axis combination,,,0
+0f74ec5599,36,no qualifying axis combination,,,0
+0f9683715b,20,small displacement,,,0
+0fa7b59356,36,no qualifying axis combination,,,0
+0fb173695b,20,no qualifying axis combination,,,0
+0fc958cde2,30,no qualifying axis combination,,,0
+0fe7b1a621,36,no qualifying axis combination,,,0
+0ffcdb491c,20,no qualifying axis combination,,,0
+101caff7d4,20,eligible,2,,2
+1022fe8417,20,eligible,1,,2
+1032e80b37,20,no qualifying axis combination,,,0
+103f501680,36,small displacement,,,0
+104e64565f,20,eligible,1,,1
+104f1ab997,19,eligible,2 1,1-2-1,3
+106242403f,20,no qualifying axis combination,,,0
+10b31f5431,36,small displacement,,,0
+10eced835e,19,no qualifying axis combination,,,0
+110d26fa3a,30,small displacement,,,0
+1122c1d16a,36,eligible,3 2,1-3-1 2-3-0 3-6-1 1-2-1 2-6-1,4
+1145b49a5f,36,no qualifying axis combination,,,0
+11485838c2,20,eligible,2 1 3,,3
+114e7676ec,36,endpoint or middle visibility,,,0
+1157472b95,36,eligible,1,1-2-0,2
+115ee1072c,19,small displacement,,,0
+1171141012,30,small displacement,,,0
+117757b4b8,36,small displacement,,,0
+1178932d2f,36,endpoint or middle visibility,,,0
+117cc76bda,36,endpoint or middle visibility,,,0
+1180cbf814,36,eligible,1 2,,2
+1187bbd0e3,20,no qualifying axis combination,,,0
+1197e44b26,36,small displacement,,,0
+119cf20728,36,no qualifying axis combination,,,0
+119dd54871,32,small displacement,,,0
+11a0c3b724,19,small displacement,,,0
+11a6ba8c94,36,no qualifying axis combination,,,0
+11c722a456,36,no qualifying axis combination,,,0
+11cbcb0b4d,20,eligible,1,,1
+11ccf5e99d,20,no qualifying axis combination,,,0
+11ce6f452e,19,eligible,,1-3-0,2
+11e53de6f2,10,short,,,0
+11feabe596,30,no qualifying axis combination,,,0
+120cb9514d,36,no qualifying axis combination,,,0
+12156b25b3,36,small displacement,,,0
+122896672d,36,endpoint or middle visibility,,,0
+1232b2f1d4,8,short,,,0
+1233ac8596,20,small displacement,,,0
+1239c87234,36,small displacement,,,0
+1250423f7c,20,no qualifying axis combination,,,0
+1257a1bc67,35,small displacement,,,0
+125d1b19dd,36,small displacement,,,0
+126d203967,36,no qualifying axis combination,,,0
+1295e19071,20,no qualifying axis combination,,,0
+12ad198c54,29,eligible,1,,1
+12bddb2bcb,30,endpoint or middle visibility,,,0
+12ec9b93ee,36,no qualifying axis combination,,,0
+12eebedc35,17,small displacement,,,0
+132852e094,24,eligible,1,,1
+1329409f2a,36,eligible,1,,1
+13325cfa14,20,no qualifying axis combination,,,0
+1336440745,36,interior visibility,,,0
+134d06dbf9,20,eligible,1,,1
+135625b53d,29,small displacement,,,0
+13870016f9,19,eligible,3,,1
+13960b3c84,20,eligible,1,,3
+13adaad9d9,36,small displacement,,,0
+13ae097e20,36,eligible,1,,1
+13e3070469,20,no qualifying axis combination,,,0
+13f6a8c20d,29,no qualifying axis combination,,,0
+1416925cf2,19,no qualifying axis combination,,,0
+142d2621f5,19,no qualifying axis combination,,,0
+145d5d7c03,36,no qualifying axis combination,,,0
+145fdc3ac5,36,small displacement,,,0
+1471274fa7,16,small displacement,,,0
+14a6b5a139,36,small displacement,,,0
+14c21cea0d,36,eligible,1,,2
+14dae0dc93,20,no qualifying axis combination,,,0
+14f9bd22b5,36,endpoint or middle visibility,,,0
+14fd28ae99,36,no qualifying axis combination,,,0
+15097d5d4e,29,no qualifying axis combination,,,0
+150ea711f2,36,no qualifying axis combination,,,0
+1514e3563f,36,no qualifying axis combination,,,0
+152aaa3a9e,36,no qualifying axis combination,,,0
+152b7d3bd7,30,small displacement,,,0
+15617297cc,36,endpoint or middle visibility,,,0
+15abbe0c52,30,no qualifying axis combination,,,0
+15d1fb3de5,36,no qualifying axis combination,,,0
+15f67b0fab,36,no qualifying axis combination,,,0
+161eb59aad,20,interior visibility,,,1
+16288ea47f,36,no qualifying axis combination,,,0
+164410ce62,19,no qualifying axis combination,,,0
+165c3c8cd4,20,eligible,2,,2
+165c42b41b,19,eligible,2,,2
+165ec9e22b,29,endpoint or middle visibility,,,0
+1669502269,19,no qualifying axis combination,,,0
+16763cccbb,30,no qualifying axis combination,,,0
+16adde065e,20,eligible,1,1-2-0 1-3-1,3
+16af445362,20,no qualifying axis combination,,,0
+16afd538ad,30,small displacement,,,0
+16c3fa4d5d,20,small displacement,,,0
+16d1d65c27,36,eligible,1,,1
+16e8599e94,36,eligible,1,,1
+16fe9fb444,19,eligible,2,,2
+1705796b02,20,small displacement,,,0
+1724db7671,29,small displacement,,,0
+17418e81ea,34,eligible,1,,1
+175169edbb,29,small displacement,,,0
+17622326fd,36,eligible,1,,1
+17656bae77,19,no qualifying axis combination,,,0
+17b0d94172,12,short,,,0
+17c220e4f6,36,no qualifying axis combination,,,0
+17c7bcd146,20,no qualifying axis combination,,,0
+17cb4afe89,36,small displacement,,,0
+17cd79a434,36,no qualifying axis combination,,,0
+17d18604c3,20,eligible,2 3,,2
+17d8ca1a37,30,eligible,1,,1
+17e33f4330,36,small displacement,,,0
+17f7a6d805,30,small displacement,,,0
+180abc8378,36,eligible,1,,2
+183ba3d652,20,eligible,1 3 2,,3
+185bf64702,20,no qualifying axis combination,,,0
+18913cc690,19,no qualifying axis combination,,,0
+1892651815,36,eligible,1,,1
+189ac8208a,19,eligible,2,1-2-0,2
+189b44e92c,20,no qualifying axis combination,,,0
+18ac264b76,29,no qualifying axis combination,,,0
+18b245ab49,19,eligible,,1-3-0 1-2-0 1-4-0,4
+18b5cebc34,30,small displacement,,,0
+18bad52083,34,no qualifying axis combination,,,0
+18bb5144d5,36,eligible,1,,1
+18c6f205c5,20,endpoint or middle visibility,,,0
+1903f9ea15,20,endpoint or middle visibility,,,0
+1917b209f2,19,no qualifying axis combination,,,0
+191e74c01d,30,no qualifying axis combination,,,0
+19367bb94e,36,endpoint or middle visibility,,,0
+193ffaa217,19,small displacement,,,0
+19696b67d3,20,small displacement,,,0
+197f3ab6f3,36,no qualifying axis combination,,,0
+1981e763cc,36,eligible,1,,1
+198afe39ae,29,no qualifying axis combination,,,0
+19a6e62b9b,30,eligible,1,,1
+19b60d5335,36,small displacement,,,0
+19c00c11f9,30,no qualifying axis combination,,,0
+19e061eb88,19,no qualifying axis combination,,,0
+19e8bc6178,18,no qualifying axis combination,,,0
+19ee80dac6,36,endpoint or middle visibility,,,0
+1a25a9170a,36,no qualifying axis combination,,,0
+1a359a6c1a,30,eligible,1,,1
+1a3e87c566,30,small displacement,,,0
+1a5fe06b00,19,no qualifying axis combination,,,0
+1a6c0fbd1e,29,eligible,1,,1
+1a6f3b5a4b,20,eligible,,1-2-0,2
+1a8afbad92,19,endpoint or middle visibility,,,0
+1a8bdc5842,30,eligible,2,,2
+1a95752aca,30,no qualifying axis combination,,,0
+1a9c131cb7,36,no qualifying axis combination,,,0
+1aa3da3ee3,30,endpoint or middle visibility,,,0
+1ab27ec7ea,12,short,,,0
+1abf16d21d,30,no qualifying axis combination,,,0
+1acd0f993b,36,small displacement,,,0
+1ad202e499,36,no qualifying axis combination,,,0
+1af8d2395d,36,eligible,1,,2
+1afd39a1fa,19,eligible,1,,1
+1b2d31306f,36,small displacement,,,0
+1b3fa67f0e,19,no qualifying axis combination,,,0
+1b43fa74b4,30,small displacement,,,0
+1b73ea9fc2,19,eligible,1,,1
+1b7e8bb255,20,small displacement,,,0
+1b8680f8cd,29,eligible,2,,1
+1b883843c0,19,no qualifying axis combination,,,0
+1b8898785b,36,small displacement,,,0
+1b88ba1aa4,36,small displacement,,,0
+1b96a498e5,30,no qualifying axis combination,,,0
+1bbc4c274f,20,endpoint or middle visibility,,,0
+1bd87fe9ab,14,short,,,0
+1c4090c75b,36,no qualifying axis combination,,,0
+1c41934f84,20,small displacement,,,0
+1c72b04b56,36,no qualifying axis combination,,,0
+1c87955a3a,30,small displacement,,,0
+1c9f9eb792,36,endpoint or middle visibility,,,0
+1ca240fede,20,small displacement,,,0
+1ca5673803,36,small displacement,,,0
+1cada35274,36,eligible,1,,1
+1cb44b920d,36,small displacement,,,0
+1cd10e62be,30,eligible,1,,1
+1d3087d5e5,36,no qualifying axis combination,,,0
+1d3685150a,19,no qualifying axis combination,,,0
+1d6ff083aa,20,eligible,1,,2
+1d746352a6,14,short,,,0
+1da256d146,19,small displacement,,,0
+1da4e956b1,36,no qualifying axis combination,,,0
+1daf812218,30,small displacement,,,0
+1dba687bce,36,small displacement,,,0
+1dce57d05d,18,no qualifying axis combination,,,0
+1de4a9e537,20,no qualifying axis combination,,,0
+1dec5446c8,36,no qualifying axis combination,,,0
+1dfbe6f586,30,no qualifying axis combination,,,0
+1e1a18c45a,36,eligible,2,,2
+1e1e42529d,16,no qualifying axis combination,,,0
+1e4be70796,20,no qualifying axis combination,,,0
+1eb60959c8,21,eligible,1,,1
+1ec8b2566b,36,small displacement,,,0
+1ecdc2941c,36,eligible,1,,1
+1ee0ac70ff,18,small displacement,,,0
+1ef8e17def,19,small displacement,,,0
+1f1a2a9fc0,18,no qualifying axis combination,,,0
+1f1beb8daa,30,eligible,1,,1
+1f2609ee13,36,eligible,1,,1
+1f3876f8d0,29,small displacement,,,0
+1f4ec0563d,29,eligible,1,,1
+1f64955634,20,no qualifying axis combination,,,0
+1f7d31b5b2,20,small displacement,,,0
+1f8014b7fd,20,eligible,1 2,,2
+1f9c7d10f1,36,endpoint or middle visibility,,,0
+1fa350df76,20,no qualifying axis combination,,,0
+1fc9538993,36,eligible,1,,1
+1fe2f0ec59,30,no qualifying axis combination,,,0
+2000c02f9d,36,no qualifying axis combination,,,0
+20142b2f05,36,no qualifying axis combination,,,0
+201a8d75e5,30,no qualifying axis combination,,,0
+2023b3ee4f,36,small displacement,,,0
+202b767bbc,19,eligible,2,,2
+203594a418,36,no qualifying axis combination,,,0
+2038987336,30,eligible,1,,1
+2039c3aecb,20,interior visibility,,,2
+204a90d81f,30,small displacement,,,0
+207bc6cf01,29,small displacement,,,0
+208833d1d1,36,no qualifying axis combination,,,0
+20c6d8b362,10,short,,,0
+20e3e52e0a,20,no qualifying axis combination,,,0
+2117fa0c14,36,no qualifying axis combination,,,0
+211bc5d102,30,eligible,2 1,1-2-0,2
+2120d9c3c3,14,short,,,0
+2125235a49,36,small displacement,,,0
+21386f5978,19,small displacement,,,0
+2142af8795,30,eligible,1,,1
+215dfc0f73,20,no qualifying axis combination,,,0
+217bae91e5,36,eligible,1,,1
+217c0d44e4,30,no qualifying axis combination,,,0
+219057c87b,30,no qualifying axis combination,,,0
+21d0edbf81,20,eligible,1,,1
+21df87ad76,20,no qualifying axis combination,,,0
+21f1d089f5,20,no qualifying axis combination,,,0
+21f4019116,36,eligible,4 3,,3
+222597030f,19,small displacement,,,0
+222904eb5b,19,eligible,3 1,,3
+223a0e0657,36,endpoint or middle visibility,,,0
+223bd973ab,19,interior visibility,,,0
+22472f7395,9,short,,,0
+224e7c833e,20,no qualifying axis combination,,,0
+225aba51d9,18,small displacement,,,0
+2261d421ea,36,no qualifying axis combination,,,0
+2263a8782b,36,no qualifying axis combination,,,0
+2268cb1ffd,30,small displacement,,,0
+2268e93b0a,13,short,,,0
+2293c99f3f,36,eligible,3,,2
+22a1141970,19,eligible,1,,1
+22b13084b2,36,eligible,1,,1
+22d9f5ab0c,36,no qualifying axis combination,,,0
+22f02efe3a,29,small displacement,,,0
+232c09b75b,30,small displacement,,,0
+2350d71b4b,36,eligible,1,,1
+2376440551,36,endpoint or middle visibility,,,0
+2383d8aafd,29,small displacement,,,0
+238b84e67f,20,eligible,1,,1
+238d4b86f6,19,endpoint or middle visibility,,,0
+238d947c6b,10,short,,,0
+23993ce90d,36,small displacement,,,0
+23b0c8a9ab,30,no qualifying axis combination,,,0
+23b3beafcc,32,no qualifying axis combination,,,0
+23d80299fe,19,small displacement,,,0
+23f404a9fc,20,no qualifying axis combination,,,0
+240118e58a,36,eligible,1,,1
+2431dec2fd,36,no qualifying axis combination,,,0
+24440e0ac7,20,eligible,3,1-3-0 2-3-0,3
+2457274dbc,36,endpoint or middle visibility,,,0
+2465bf515d,19,no qualifying axis combination,,,0
+246b142c4d,36,no qualifying axis combination,,,0
+247d729e36,20,no qualifying axis combination,,,0
+2481ceafeb,30,small displacement,,,0
+24866b4e6a,30,eligible,3 1,,2
+2489d78320,36,eligible,1,,1
+24ab0b83e8,36,no qualifying axis combination,,,0
+24b0868d92,36,eligible,1,,1
+24b5207cd9,20,eligible,1 2,,3
+24ddf05c03,19,no qualifying axis combination,,,0
+250116161c,15,eligible,1 2,,2
+256ad2e3fc,36,small displacement,,,0
+256bd83d5e,36,eligible,1,,1
+256dcc8ab8,36,eligible,2,,2
+2589956baa,30,small displacement,,,0
+258b3b33c6,19,small displacement,,,0
+25ad437e29,20,no qualifying axis combination,,,0
+25ae395636,36,no qualifying axis combination,,,0
+25c750c6db,30,no qualifying axis combination,,,0
+25d2c3fe5d,36,no qualifying axis combination,,,0
+25dc80db7c,20,no qualifying axis combination,,,0
+25f97e926f,36,small displacement,,,0
+26011bc28b,29,small displacement,,,0
+260846ffbe,36,no qualifying axis combination,,,0
+260dd9ad33,14,short,,,0
+267964ee57,19,no qualifying axis combination,,,0
+2680861931,20,no qualifying axis combination,,,0
+268ac7d3fc,36,no qualifying axis combination,,,0
+26b895d91e,15,eligible,1,,1
+26bc786d4f,19,small displacement,,,0
+26ddd2ef12,36,eligible,2,,1
+26de3d18ca,30,no qualifying axis combination,,,0
+26f7784762,36,eligible,2 1,,2
+2703e52a6a,36,small displacement,,,0
+270ed80c12,36,endpoint or middle visibility,,,0
+2719b742ab,36,small displacement,,,0
+272f4163d0,36,eligible,2 1,,2
+27303333e1,20,no qualifying axis combination,,,0
+27659fa7d6,36,eligible,1,,1
+279214115d,36,small displacement,,,0
+27a5f92a9c,20,no qualifying axis combination,,,0
+27cf2af1f3,30,no qualifying axis combination,,,0
+27f0d5f8a2,18,no qualifying axis combination,,,0
+28075f33c1,36,no qualifying axis combination,,,0
+281629cb41,20,eligible,1 2,1-2-0,2
+282b0d51f5,20,eligible,3 1,1-2-0 1-3-0,3
+282fcab00b,20,no qualifying axis combination,,,0
+28449fa0dc,36,no qualifying axis combination,,,0
+28475208ca,20,no qualifying axis combination,,,0
+285580b7c4,36,eligible,1,,1
+285b69e223,30,no qualifying axis combination,,,0
+288c117201,30,eligible,1,,1
+28a8eb9623,36,interior visibility,,,0
+28bf9c3cf3,36,small displacement,,,0
+28c6b8f86a,36,no qualifying axis combination,,,0
+28c972dacd,29,endpoint or middle visibility,,,0
+28d9fa6016,20,no qualifying axis combination,,,0
+28e392de91,29,eligible,2,,1
+28f4a45190,30,endpoint or middle visibility,,,0
+298c844fc9,19,eligible,,1-4-0 1-3-0 2-3-0 2-4-0,4
+29a0356a2b,36,small displacement,,,0
+29d779f9e3,16,no qualifying axis combination,,,0
+29dde5f12b,18,small displacement,,,0
+29de7b6579,30,no qualifying axis combination,,,0
+29e630bdd0,29,no qualifying axis combination,,,0
+29f2332d30,29,eligible,2 1,,2
+2a18873352,19,no qualifying axis combination,,,0
+2a3824ff31,19,no qualifying axis combination,,,0
+2a559dd27f,20,no qualifying axis combination,,,0
+2a5c09acbd,16,eligible,1 3,,3
+2a63eb1524,20,endpoint or middle visibility,,,0
+2a6a30a4ea,30,small displacement,,,0
+2a6d9099d1,36,no qualifying axis combination,,,0
+2a821394e3,17,small displacement,,,0
+2a8c5b1342,20,eligible,2,,1
+2abc8d66d2,20,no qualifying axis combination,,,0
+2ac9ef904a,10,short,,,0
+2b08f37364,30,small displacement,,,0
+2b351bfd7d,36,small displacement,,,0
+2b659a49d7,14,short,,,0
+2b69ee5c26,20,eligible,2,,1
+2b6c30bbbd,36,eligible,1 3,,2
+2b88561cf2,28,small displacement,,,0
+2b8b14954e,36,small displacement,,,0
+2ba621c750,30,eligible,1,,1
+2bab50f9a7,36,eligible,2 1,1-2-0,2
+2bb00c2434,19,small displacement,,,0
+2bbde474ef,19,eligible,,2-3-0,2
+2bdd82fb86,30,small displacement,,,0
+2be06fb855,20,endpoint or middle visibility,,,0
+2bf545c2f5,36,small displacement,,,0
+2bffe4cf9a,20,no qualifying axis combination,,,0
+2c04b887b7,29,eligible,1,,2
+2c05209105,36,small displacement,,,0
+2c0ad8cf39,36,small displacement,,,0
+2c11fedca8,12,short,,,0
+2c1a94ebfb,19,eligible,3 2 1,,3
+2c1e8c8e2f,36,no qualifying axis combination,,,0
+2c29fabcf1,20,no qualifying axis combination,,,0
+2c2c076c01,36,small displacement,,,0
+2c3ea7ee7d,19,no qualifying axis combination,,,0
+2c41fa0648,18,eligible,,1-4-0,2
+2c44bb6d1c,20,no qualifying axis combination,,,0
+2c54cfbb78,36,eligible,1,1-2-0,2
+2c5537eddf,34,endpoint or middle visibility,,,0
+2c6e63b7de,26,no qualifying axis combination,,,0
+2cb10c6a7e,36,no qualifying axis combination,,,0
+2cbcd5ccd1,36,small displacement,,,0
+2cc5d9c5f6,36,eligible,1,,1
+2cd01cf915,36,no qualifying axis combination,,,0
+2cdbf5f0a7,19,no qualifying axis combination,,,0
+2ce660f123,20,small displacement,,,0
+2cf114677e,30,no qualifying axis combination,,,0
+2d01eef98e,36,eligible,2,,3
+2d03593bdc,20,small displacement,,,0
+2d183ac8c4,36,eligible,,1-2-0,2
+2d33ad3935,20,eligible,1,,1
+2d3991d83e,30,no qualifying axis combination,,,0
+2d4333577b,36,small displacement,,,0
+2d4d015c64,20,small displacement,,,0
+2d8f5e5025,29,endpoint or middle visibility,,,0
+2d900bdb8e,36,no qualifying axis combination,,,0
+2d9a1a1d49,10,short,,,0
+2db0576a5c,36,no qualifying axis combination,,,0
+2dc0838721,36,eligible,1,,1
+2dcc417f82,30,eligible,1,,1
+2df005b843,36,endpoint or middle visibility,,,0
+2df356de14,36,no qualifying axis combination,,,0
+2e00393d96,13,short,,,0
+2e03b8127a,36,no qualifying axis combination,,,0
+2e0f886168,20,interior visibility,,,0
+2e2bf37e6d,36,no qualifying axis combination,,,0
+2e42410932,18,no qualifying axis combination,,,0
+2ea78f46e4,36,endpoint or middle visibility,,,0
+2ebb017a26,36,small displacement,,,0
+2ee2edba2a,20,small displacement,,,0
+2efb07554a,35,eligible,1,,2
+2f17e4fc1e,20,small displacement,,,0
+2f2c65c2f3,27,no qualifying axis combination,,,0
+2f2d9b33be,30,small displacement,,,0
+2f309c206b,36,small displacement,,,0
+2f53822e88,29,endpoint or middle visibility,,,0
+2f53998171,20,no qualifying axis combination,,,0
+2f5b0c89b1,36,no qualifying axis combination,,,0
+2f680909e6,36,eligible,2 3,1-3-0 1-2-0,3
+2f710f66bd,36,no qualifying axis combination,,,0
+2f724132b9,19,small displacement,,,0
+2f7e3517ae,19,no qualifying axis combination,,,0
+2f96f5fc6f,22,endpoint or middle visibility,,,0
+2f97d9fecb,20,no qualifying axis combination,,,0
+2fbfa431ec,20,eligible,1,,1
+2fc9520b53,36,no qualifying axis combination,,,0
+2fcd9f4c62,36,small displacement,,,0
+2feb30f208,18,small displacement,,,0
+2ff7f5744f,30,eligible,1,,1
+30085a2cc6,20,no qualifying axis combination,,,0
+30176e3615,12,short,,,0
+301f72ee11,19,eligible,1,,1
+3026bb2f61,36,eligible,1,,1
+30318465dc,29,no qualifying axis combination,,,0
+3054ca937d,36,eligible,1,,1
+306121e726,19,small displacement,,,0
+3064ad91e8,36,no qualifying axis combination,,,0
+307444a47f,36,small displacement,,,0
+307bbb7409,19,eligible,1,,1
+30a20194ab,29,no qualifying axis combination,,,0
+30c35c64a4,29,eligible,1,,1
+30dbdb2cd6,19,no qualifying axis combination,,,0
+30fc77d72f,30,no qualifying axis combination,,,0
+310021b58b,20,no qualifying axis combination,,,0
+3113140ee8,29,no qualifying axis combination,,,0
+3150b2ee57,36,no qualifying axis combination,,,0
+31539918c4,36,eligible,1,,1
+318dfe2ce2,28,small displacement,,,0
+3193da4835,19,eligible,1,,1
+319f725ad9,36,small displacement,,,0
+31bbd0d793,19,no qualifying axis combination,,,0
+322505c47f,36,no qualifying axis combination,,,0
+322b237865,19,no qualifying axis combination,,,0
+322da43910,20,small displacement,,,0
+3245e049fb,14,short,,,0
+324c4c38f6,36,no qualifying axis combination,,,0
+324e35111a,30,eligible,1,1-2-1,2
+3252398f09,30,eligible,1,,1
+327dc4cabf,36,small displacement,,,0
+328d918c7d,36,eligible,1,,1
+3290c0de97,20,eligible,2,,2
+3299ae3116,36,eligible,1,,1
+32a7cd687b,30,no qualifying axis combination,,,0
+33098cedb4,19,no qualifying axis combination,,,0
+3332334ac4,36,eligible,2 1,1-2-1,2
+334cb835ac,35,small displacement,,,0
+3355e056eb,36,small displacement,,,0
+33639a2847,36,small displacement,,,0
+3373891cdc,36,eligible,1,,1
+337975816b,36,no qualifying axis combination,,,0
+33e29d7e91,20,eligible,,1-2-0,2
+34046fe4f2,35,small displacement,,,0
+3424f58959,36,eligible,1,,1
+34370a710f,19,small displacement,,,0
+343bc6a65a,36,no qualifying axis combination,,,0
+3450382ef7,29,small displacement,,,0
+3454303a08,36,no qualifying axis combination,,,0
+346aacf439,36,no qualifying axis combination,,,0
+346e92ff37,36,no qualifying axis combination,,,0
+34a5ece7dd,29,no qualifying axis combination,,,0
+34b109755a,36,small displacement,,,0
+34d1b37101,20,no qualifying axis combination,,,0
+34dd2c70a7,36,no qualifying axis combination,,,0
+34efa703df,36,no qualifying axis combination,,,0
+34fbee00a6,30,endpoint or middle visibility,,,0
+3504df2fda,20,eligible,1,,1
+35195a56a1,30,no qualifying axis combination,,,0
+351c822748,36,no qualifying axis combination,,,0
+351cfd6bc5,36,eligible,5,,3
+3543d8334c,36,no qualifying axis combination,,,0
+35573455c7,20,eligible,2,,2
+35637a827f,20,small displacement,,,0
+357a710863,19,no qualifying axis combination,,,0
+358bf16f9e,20,eligible,2,,2
+35ab34cc34,36,small displacement,,,0
+35c6235b8d,19,eligible,1,,2
+35d01a438a,36,small displacement,,,0
+3605019d3b,20,eligible,1,,1
+3609bc3f88,19,eligible,1,,1
+360e25da17,20,small displacement,,,0
+36299c687c,20,small displacement,,,0
+362c5bc56e,36,no qualifying axis combination,,,0
+3649228783,30,small displacement,,,0
+365b0501ea,19,eligible,2 1,1-2-0 1-2-1,2
+365f459863,36,eligible,,1-2-0,2
+369893f3ad,36,eligible,1,,2
+369c9977e1,36,small displacement,,,0
+369dde050a,20,eligible,1,,1
+36c7dac02f,36,no qualifying axis combination,,,0
+36d5b1493b,36,small displacement,,,0
+36f5cc68fd,19,eligible,2,,2
+3735480d18,36,small displacement,,,0
+374b479880,20,small displacement,,,0
+375a49d38f,36,eligible,2,,2
+375a5c0e09,36,eligible,1,,1
+376bda9651,29,no qualifying axis combination,,,0
+377db65f60,29,eligible,,1-2-0,2
+37c19d1087,10,short,,,0
+37d4ae24fc,20,no qualifying axis combination,,,0
+37ddce7f8b,36,endpoint or middle visibility,,,0
+37e10d33af,36,small displacement,,,0
+37e45c6247,20,eligible,1,,2
+37fa0001e8,36,eligible,1,,1
+3802d458c0,30,no qualifying axis combination,,,0
+382caa3cb4,19,small displacement,,,0
+383bb93111,19,eligible,1,,1
+388843df90,36,no qualifying axis combination,,,0
+38924f4a7f,19,no qualifying axis combination,,,0
+38b00f93d7,19,eligible,1 2,,2
+38c197c10e,20,eligible,1 3,,3
+38c9c3d801,36,no qualifying axis combination,,,0
+38eb2bf67f,19,endpoint or middle visibility,,,0
+38fe9b3ed1,36,no qualifying axis combination,,,0
+390352cced,36,eligible,1,,1
+390c51b987,20,endpoint or middle visibility,,,0
+390ca6f1d6,29,eligible,1,,1
+392bc0f8a1,18,eligible,3,1-3-0,2
+392ecb43bd,19,small displacement,,,0
+3935291688,30,no qualifying axis combination,,,0
+3935e63b41,36,small displacement,,,0
+394454fa9c,35,no qualifying axis combination,,,0
+394638fc8b,20,eligible,,2-3-0 1-2-0,3
+39545e20b7,36,no qualifying axis combination,,,0
+397abeae8f,36,no qualifying axis combination,,,0
+3988074b88,19,small displacement,,,0
+398f5d5f19,24,no qualifying axis combination,,,0
+39bc49a28c,36,eligible,1,,1
+39befd99fb,27,small displacement,,,0
+39c3c7bf55,36,small displacement,,,0
+39d584b09f,19,small displacement,,,0
+39f6f6ffb1,36,no qualifying axis combination,,,0
+3a079fb484,35,eligible,1,,1
+3a0d3a81b7,30,no qualifying axis combination,,,0
+3a1d55d22b,17,no qualifying axis combination,,,0
+3a20a7583e,20,eligible,2,,1
+3a2c1f66e5,30,no qualifying axis combination,,,0
+3a33f4d225,36,small displacement,,,0
+3a3bf84b13,29,no qualifying axis combination,,,0
+3a4565e5ec,29,small displacement,,,0
+3a4e32ed5e,36,eligible,3,,3
+3a7ad86ce0,36,small displacement,,,0
+3a7bdde9b8,36,small displacement,,,0
+3a98867cbe,19,eligible,3,,1
+3aa3f1c9e8,30,no qualifying axis combination,,,0
+3aa7fce8b6,19,interior visibility,,,1
+3aa876887d,20,eligible,4,,3
+3ab807ded6,20,interior visibility,,,2
+3ab9b1a85a,20,small displacement,,,0
+3adac8d7da,36,no qualifying axis combination,,,0
+3ae1a4016f,20,no qualifying axis combination,,,0
+3ae2deaec2,36,no qualifying axis combination,,,0
+3ae81609d6,29,endpoint or middle visibility,,,0
+3af847e62f,19,eligible,2,2-3-0 1-3-0,3
+3b23792b84,29,no qualifying axis combination,,,0
+3b3b0af2ee,30,no qualifying axis combination,,,0
+3b512dad74,29,no qualifying axis combination,,,0
+3b6c7988f6,19,eligible,2,1-2-0,2
+3b6e983b5b,36,endpoint or middle visibility,,,0
+3b74a0fc20,36,eligible,2,,2
+3b7a50b80d,36,small displacement,,,0
+3b96d3492f,36,eligible,2,,1
+3b9ad0c5a9,30,small displacement,,,0
+3b9ba0894a,36,small displacement,,,0
+3bb4e10ed7,29,eligible,2 1,,2
+3bd9a9b515,30,eligible,1,,1
+3beef45388,20,no qualifying axis combination,,,0
+3c019c0a24,20,no qualifying axis combination,,,0
+3c090704aa,20,eligible,2 1,,2
+3c2784fc0d,29,eligible,1,,1
+3c47ab95f8,30,endpoint or middle visibility,,,0
+3c4db32d74,19,eligible,2,,2
+3c5ff93faf,36,no qualifying axis combination,,,0
+3c700f073e,36,endpoint or middle visibility,,,0
+3c713cbf2f,19,no qualifying axis combination,,,0
+3c8320669c,36,eligible,3,,2
+3c90d225ee,36,small displacement,,,0
+3cadbcc404,20,small displacement,,,0
+3cb9be84a5,29,small displacement,,,0
+3cc37fd487,19,small displacement,,,0
+3cc6f90cb2,19,small displacement,,,0
+3cd5e035ef,36,small displacement,,,0
+3cdf03531b,36,small displacement,,,0
+3cdf828f59,36,eligible,1,,1
+3d254b0bca,36,eligible,2,1-2-1,2
+3d5aeac5ba,36,eligible,2,,1
+3d690473e1,36,small displacement,,,0
+3d69fed2fb,20,small displacement,,,0
+3d8997aeb6,20,no qualifying axis combination,,,0
+3db0d6b07e,20,no qualifying axis combination,,,0
+3db1ddb8cf,36,no qualifying axis combination,,,0
+3db907ac77,36,eligible,1,,1
+3dcbc0635b,30,no qualifying axis combination,,,0
+3dd48ed55f,29,no qualifying axis combination,,,0
+3de4ac4ec4,19,no qualifying axis combination,,,0
+3decd63d88,36,no qualifying axis combination,,,0
+3e04a6be11,36,endpoint or middle visibility,,,0
+3e108fb65a,20,no qualifying axis combination,,,0
+3e1448b01c,30,no qualifying axis combination,,,0
+3e16c19634,36,no qualifying axis combination,,,0
+3e2845307e,13,short,,,0
+3e38336da5,20,no qualifying axis combination,,,0
+3e3a819865,36,eligible,1,,1
+3e3e4be915,20,endpoint or middle visibility,,,0
+3e680622d7,19,eligible,2,,2
+3e7d2aeb07,20,no qualifying axis combination,,,0
+3e7d8f363d,36,eligible,,1-2-0,2
+3e91f10205,6,short,,,0
+3ea4c49bbe,29,eligible,1,,1
+3eb39d11ab,36,eligible,3,,2
+3ec273c8d5,20,small displacement,,,0
+3ed3f91271,16,eligible,1,,1
+3ee062a2fd,36,no qualifying axis combination,,,0
+3eede9782c,36,small displacement,,,0
+3ef2fa99cb,35,eligible,,1-2-0,2
+3efc6e9892,19,no qualifying axis combination,,,0
+3f0b0dfddd,20,no qualifying axis combination,,,0
+3f0c860359,19,no qualifying axis combination,,,0
+3f18728586,36,eligible,2 3,2-3-1 1-3-0 1-2-0,3
+3f3b15f083,20,small displacement,,,0
+3f45a470ad,10,short,,,0
+3f4f3bc803,30,eligible,2 3,,2
+3fd96c5267,19,no qualifying axis combination,,,0
+3fea675fab,19,no qualifying axis combination,,,0
+3fee8cbc9f,20,no qualifying axis combination,,,0
+3fff16d112,36,eligible,2,,1
+401888b36c,29,endpoint or middle visibility,,,0
+4019231330,30,no qualifying axis combination,,,0
+402316532d,35,no qualifying axis combination,,,0
+402680df52,36,eligible,1,,1
+404d02e0c0,30,small displacement,,,0
+40709263a8,17,eligible,3,,1
+4083cfbe15,30,eligible,3,,1
+40a96c5cb1,20,small displacement,,,0
+40b8e50f82,19,eligible,,1-3-0,2
+40f4026bf5,29,interior visibility,,,0
+4100b57a3a,30,eligible,1,,1
+41059fdd0b,36,small displacement,,,0
+41124e36de,29,small displacement,,,0
+4122aba5f9,32,endpoint or middle visibility,,,0
+413bab0f0d,20,small displacement,,,0
+4164faee0b,36,eligible,1,,1
+418035eec9,36,no qualifying axis combination,,,0
+4182d51532,20,eligible,2,,1
+418bb97e10,29,small displacement,,,0
+41a34c20e7,20,no qualifying axis combination,,,0
+41dab05200,36,eligible,2 1,1-2-1,2
+41ff6d5e2a,16,endpoint or middle visibility,,,0
+420caf0859,12,short,,,0
+42264230ba,20,eligible,1,,1
+425a0c96e0,19,no qualifying axis combination,,,0
+42da96b87c,36,eligible,1,,1
+42eb5a5b0f,36,eligible,1,,1
+42f17cd14d,19,eligible,1,,1
+42f5c61c49,36,eligible,2,,1
+42ffdcdee9,36,no qualifying axis combination,,,0
+432f9884f9,19,no qualifying axis combination,,,0
+43326d9940,30,endpoint or middle visibility,,,0
+4350f3ab60,29,eligible,3 2,2-3-0 1-2-0,3
+4399ffade3,20,eligible,3,1-3-0,3
+43a6c21f37,30,small displacement,,,0
+43b5555faa,36,eligible,1,,1
+43d63b752a,36,small displacement,,,0
+4416bdd6ac,19,no qualifying axis combination,,,0
+4444753edd,16,eligible,,1-2-0,2
+444aa274e7,30,small displacement,,,0
+444d4e0596,30,no qualifying axis combination,,,0
+446b8b5f7a,20,no qualifying axis combination,,,0
+4478f694bb,19,no qualifying axis combination,,,0
+44b1da0d87,19,small displacement,,,0
+44b4dad8c9,20,eligible,,1-2-0,2
+44b5ece1b9,36,eligible,1,,1
+44d239b24e,30,interior visibility,,,1
+44eaf8f51e,36,small displacement,,,0
+44f4f57099,20,no qualifying axis combination,,,0
+44f7422af2,36,small displacement,,,0
+450787ac97,36,small displacement,,,0
+4523656564,20,eligible,,1-2-0,2
+4536c882e5,36,endpoint or middle visibility,,,0
+453b65daa4,36,small displacement,,,0
+454f227427,19,no qualifying axis combination,,,0
+45636d806a,36,no qualifying axis combination,,,0
+456fb9362e,19,eligible,2,,3
+457e717a14,30,small displacement,,,0
+45a89f35e1,36,no qualifying axis combination,,,0
+45bf0e947d,27,no qualifying axis combination,,,0
+45c36a9eab,30,small displacement,,,0
+45d9fc1357,35,no qualifying axis combination,,,0
+45f8128b97,36,endpoint or middle visibility,,,0
+4607f6c03c,19,small displacement,,,0
+46146dfd39,19,eligible,1,1-3-0,3
+4620e66b1e,30,eligible,3,,1
+4625f3f2d3,20,no qualifying axis combination,,,0
+462b22f263,20,no qualifying axis combination,,,0
+4634736113,36,small displacement,,,0
+463c0f4fdd,36,eligible,1 2,,2
+46565a75f8,20,small displacement,,,0
+46630b55ae,12,short,,,0
+466839cb37,19,no qualifying axis combination,,,0
+466ba4ae0c,36,endpoint or middle visibility,,,0
+4680236c9d,36,no qualifying axis combination,,,0
+46bf4e8709,19,small displacement,,,0
+46e18e42f1,17,eligible,4,,1
+46f5093c59,36,no qualifying axis combination,,,0
+47269e0499,19,eligible,1,,1
+472da1c484,29,no qualifying axis combination,,,0
+47354fab09,36,small displacement,,,0
+4743bb84a7,19,no qualifying axis combination,,,0
+474a796272,36,no qualifying axis combination,,,0
+4783d2ab87,20,eligible,1 3 2,,3
+479cad5da3,36,no qualifying axis combination,,,0
+479f5d7ef6,20,eligible,1 2,1-2-1,2
+47a05fbd1d,20,no qualifying axis combination,,,0
+4804ee2767,20,eligible,2,,2
+4810c3fbca,36,endpoint or middle visibility,,,0
+482fb439c2,30,small displacement,,,0
+48375af288,20,endpoint or middle visibility,,,0
+484ab44de4,20,eligible,1,,1
+485f3944cd,20,no qualifying axis combination,,,0
+4867b84887,30,no qualifying axis combination,,,0
+486a8ac57e,36,no qualifying axis combination,,,0
+486e69c5bd,36,eligible,1,,1
+48812cf33e,30,small displacement,,,0
+4894b3b9ea,36,eligible,1,,1
+48bd66517d,36,no qualifying axis combination,,,0
+48d83b48a4,19,no qualifying axis combination,,,0
+49058178b8,10,short,,,0
+4918d10ff0,19,eligible,2 1,,3
+4932911f80,30,eligible,1,,2
+49405b7900,36,eligible,1,,1
+49972c2d14,30,eligible,1,,1
+499bf07002,20,no qualifying axis combination,,,0
+49b16e9377,36,small displacement,,,0
+49c104258e,29,small displacement,,,0
+49c879f82d,20,eligible,2 1,,2
+49e7326789,36,endpoint or middle visibility,,,0
+49ec3e406a,19,small displacement,,,0
+49fbf0c98a,20,no qualifying axis combination,,,0
+4a0255c865,36,eligible,1 2,1-2-0,2
+4a088fe99a,20,small displacement,,,0
+4a341402d0,36,no qualifying axis combination,,,0
+4a3471bdf5,20,no qualifying axis combination,,,0
+4a4b50571c,29,no qualifying axis combination,,,0
+4a50f3d2e9,20,no qualifying axis combination,,,0
+4a6e3faaa1,36,no qualifying axis combination,,,0
+4a7191f08a,30,small displacement,,,0
+4a86fcfc30,36,no qualifying axis combination,,,0
+4a885fa3ef,29,no qualifying axis combination,,,0
+4a8af115de,5,short,,,0
+4aa2e0f865,36,small displacement,,,0
+4aa9d6527f,36,no qualifying axis combination,,,0
+4abb74bb52,20,no qualifying axis combination,,,0
+4ae13de1cd,19,eligible,2,,2
+4af8cb323f,20,eligible,1,,2
+4b02c272b3,36,no qualifying axis combination,,,0
+4b19c529fb,20,no qualifying axis combination,,,0
+4b2974eff4,36,eligible,1,,1
+4b3154c159,19,eligible,1,,1
+4b54d2587f,36,endpoint or middle visibility,,,0
+4b556740ff,28,small displacement,,,0
+4b67aa9ef6,36,small displacement,,,0
+4b97cc7b8d,20,no qualifying axis combination,,,0
+4baa1ed4aa,19,eligible,1,,1
+4bc8c676bb,20,no qualifying axis combination,,,0
+4beaea4dbe,36,no qualifying axis combination,,,0
+4bf5763d24,20,small displacement,,,0
+4bffa92b67,28,no qualifying axis combination,,,0
+4c25dfa8ec,20,eligible,1 2,,3
+4c397b6fd4,36,no qualifying axis combination,,,0
+4c51e75d66,30,no qualifying axis combination,,,0
+4c7710908f,36,no qualifying axis combination,,,0
+4c9b5017be,36,eligible,1,,1
+4ca2ffc361,19,no qualifying axis combination,,,0
+4cad2e93bc,30,no qualifying axis combination,,,0
+4cd427b535,25,eligible,2,,1
+4cd9a4b1ef,36,eligible,1,,1
+4cdfe3c2b2,35,no qualifying axis combination,,,0
+4cef87b649,20,no qualifying axis combination,,,0
+4cf208e9b3,32,interior visibility,,,0
+4cf5bc3e60,19,eligible,,1-4-0,3
+4cfdd73249,19,no qualifying axis combination,,,0
+4cff5c9e42,36,no qualifying axis combination,,,0
+4d26d41091,20,no qualifying axis combination,,,0
+4d5c23c554,36,small displacement,,,0
+4d67c59727,30,no qualifying axis combination,,,0
+4d983cad9f,36,no qualifying axis combination,,,0
+4da0d00b55,29,small displacement,,,0
+4daa179861,19,interior visibility,,,0
+4dadd57153,19,small displacement,,,0
+4db117e6c5,19,no qualifying axis combination,,,0
+4de4ce4dea,36,small displacement,,,0
+4dfaee19e5,36,no qualifying axis combination,,,0
+4dfdd7fab0,35,eligible,2,,1
+4e3f346aa5,19,small displacement,,,0
+4e49c2a9c7,12,short,,,0
+4e4e06a749,36,small displacement,,,0
+4e70279712,20,no qualifying axis combination,,,0
+4e72856cc7,19,no qualifying axis combination,,,0
+4e752f8075,36,eligible,3,,2
+4e7a28907f,14,short,,,0
+4e824b9247,36,eligible,3,,3
+4e82b1df57,36,eligible,1,,1
+4e87a639bc,36,small displacement,,,0
+4ea77bfd15,30,no qualifying axis combination,,,0
+4eb6fc23a2,36,no qualifying axis combination,,,0
+4ec9da329e,20,small displacement,,,0
+4efb9a0720,36,eligible,1,,1
+4f062fbc63,20,small displacement,,,0
+4f35be0e0b,20,eligible,1,,1
+4f37e86797,19,small displacement,,,0
+4f414dd6e7,36,small displacement,,,0
+4f424abded,36,no qualifying axis combination,,,0
+4f470cc3ae,29,small displacement,,,0
+4f601d255a,30,small displacement,,,0
+4f7386a1ab,29,no qualifying axis combination,,,0
+4f824d3dcd,19,no qualifying axis combination,,,0
+4f827b0751,29,eligible,1,,1
+4f8db33a13,36,eligible,2,,2
+4fa160f8a3,35,eligible,1,,1
+4fa9c30a45,35,endpoint or middle visibility,,,0
+4facd8f0e8,20,eligible,1,,1
+4fca07ad01,19,no qualifying axis combination,,,0
+4fded94004,36,eligible,1,,1
+4fdfef4dea,19,eligible,2 1,,2
+4feb3ac01f,19,eligible,1 2,,2
+4fffec8479,20,eligible,1,,1
+500c835a86,36,eligible,1,,1
+50168342bf,36,small displacement,,,0
+50243cffdc,36,eligible,1 2,1-2-0 1-2-1,2
+5031d5a036,36,no qualifying axis combination,,,0
+504dd9c0fd,20,small displacement,,,0
+50568fbcfb,36,small displacement,,,0
+5069c7c5b3,36,no qualifying axis combination,,,0
+508189ac91,36,small displacement,,,0
+50b6b3d4b7,19,no qualifying axis combination,,,0
+50c6f4fe3e,18,interior visibility,,,2
+50cce40173,36,small displacement,,,0
+50efbe152f,36,small displacement,,,0
+50f290b95d,19,eligible,1 2,,2
+5104aa1fea,20,eligible,1,,3
+5110dc72c0,36,interior visibility,,,1
+511e8ecd7f,30,small displacement,,,0
+513aada14e,19,no qualifying axis combination,,,0
+5158d6e985,36,eligible,1,,1
+5161e1fa57,36,small displacement,,,0
+51794ddd58,20,no qualifying axis combination,,,0
+517d276725,19,no qualifying axis combination,,,0
+51a597ee04,11,short,,,0
+51b37b6d97,20,no qualifying axis combination,,,0
+51b5dc30a0,20,small displacement,,,0
+51e85b347b,36,no qualifying axis combination,,,0
+51eea1fdac,29,eligible,1,,2
+51eef778af,19,endpoint or middle visibility,,,0
+51f384721c,16,endpoint or middle visibility,,,0
+521cfadcb4,36,no qualifying axis combination,,,0
+52355da42f,20,small displacement,,,0
+5247d4b160,36,eligible,2,,1
+524b470fd0,36,small displacement,,,0
+524cee1534,20,eligible,1,,3
+5252195e8a,19,no qualifying axis combination,,,0
+5255c9ca97,29,no qualifying axis combination,,,0
+525928f46f,20,eligible,,1-2-0,2
+526df007a7,36,eligible,1,,2
+529b12de78,19,no qualifying axis combination,,,0
+52c7a3d653,30,no qualifying axis combination,,,0
+52c8ec0373,19,small displacement,,,0
+52d225ed52,20,no qualifying axis combination,,,0
+52ee406d9e,36,small displacement,,,0
+52ff1ccd4a,20,eligible,2 1,,2
+53143511e8,36,no qualifying axis combination,,,0
+5316d11eb7,20,eligible,2,,2
+53253f2362,36,endpoint or middle visibility,,,0
+534a560609,19,no qualifying axis combination,,,0
+5352c4a70e,36,no qualifying axis combination,,,0
+536096501f,19,eligible,2,1-2-0,3
+536b17bcea,36,eligible,2 1,,2
+5380eaabff,29,endpoint or middle visibility,,,0
+5390a43a54,36,no qualifying axis combination,,,0
+53af427bb2,19,endpoint or middle visibility,,,0
+53bf5964ce,36,eligible,2,,1
+53c30110b5,20,small displacement,,,0
+53cad8e44a,30,eligible,1,,1
+53d9c45013,19,no qualifying axis combination,,,0
+53e274f1b5,30,no qualifying axis combination,,,0
+53e32d21ea,20,no qualifying axis combination,,,0
+540850e1c7,20,no qualifying axis combination,,,0
+540cb31cfe,36,small displacement,,,0
+541c4da30f,19,eligible,2,,3
+541d7935d7,35,small displacement,,,0
+545468262b,36,no qualifying axis combination,,,0
+5458647306,29,eligible,2 3 1,1-3-0 1-2-0,3
+54657855cd,20,eligible,2,,2
+547b3fb23b,36,small displacement,,,0
+5497dc3712,30,small displacement,,,0
+549c56f1d4,20,small displacement,,,0
+54a4260bb1,30,no qualifying axis combination,,,0
+54b98b8d5e,36,no qualifying axis combination,,,0
+54e1054b0f,19,small displacement,,,0
+54e8867b83,36,no qualifying axis combination,,,0
+54ebe34f6e,36,no qualifying axis combination,,,0
+5519b4ad13,18,no qualifying axis combination,,,0
+551acbffd5,30,eligible,1,,1
+55341f42da,36,eligible,1,,1
+5566ab97e1,19,eligible,1,,1
+556c79bbf2,29,small displacement,,,0
+5589637cc4,36,eligible,1,,1
+558aa072f0,36,no qualifying axis combination,,,0
+559824b6f6,19,small displacement,,,0
+55c1764e90,36,eligible,,1-2-0,2
+55eda6c77e,36,eligible,1,,1
+562d173565,30,small displacement,,,0
+5665c024cb,20,small displacement,,,0
+566cef4959,19,eligible,1 2 3,2-3-0 1-2-0,3
+5675d78833,29,eligible,1,,1
+5678a91bd8,36,eligible,1,,1
+567a2b4bd0,36,small displacement,,,0
+569c282890,18,eligible,1,,1
+56cc449917,30,small displacement,,,0
+56e71f3e07,30,small displacement,,,0
+56f09b9d92,36,no qualifying axis combination,,,0
+56fc0e8cf9,29,no qualifying axis combination,,,0
+571ca79c71,19,endpoint or middle visibility,,,0
+57243657cf,29,small displacement,,,0
+57246af7d1,19,no qualifying axis combination,,,0
+57427393e9,20,eligible,2 1,,2
+574b682c19,36,eligible,1,,1
+578f211b86,36,interior visibility,,,0
+5790ac295d,19,endpoint or middle visibility,,,0
+579393912d,36,small displacement,,,0
+57a344ab1a,36,small displacement,,,0
+57bd3bcda4,34,eligible,1,,1
+57bfb7fa4c,29,no qualifying axis combination,,,0
+57c010175e,36,small displacement,,,0
+57c457cc75,36,small displacement,,,0
+57c7fc2183,30,no qualifying axis combination,,,0
+57d5289a01,13,short,,,0
+58045fde85,20,eligible,1,,1
+58163c37cd,30,small displacement,,,0
+582d463e5c,36,no qualifying axis combination,,,0
+5851739c15,36,no qualifying axis combination,,,0
+585dd0f208,14,short,,,0
+587250f3c3,36,small displacement,,,0
+589e4cc1de,36,eligible,1,,1
+589f65f5d5,36,endpoint or middle visibility,,,0
+58a07c17d5,36,no qualifying axis combination,,,0
+58adc6d8b6,16,small displacement,,,0
+58b9bcf656,20,eligible,2 3,,2
+58c374917e,20,no qualifying axis combination,,,0
+58fc75fd42,18,no qualifying axis combination,,,0
+5914c30f05,20,no qualifying axis combination,,,0
+59323787d5,30,small displacement,,,0
+5937b08d69,20,eligible,3,,1
+594065ddd7,20,no qualifying axis combination,,,0
+595a0ceea6,19,no qualifying axis combination,,,0
+59623ec40b,19,no qualifying axis combination,,,0
+597ff7ef78,30,small displacement,,,0
+598935ef05,10,short,,,0
+598c2ad3b2,36,eligible,,1-2-0,2
+59a6459751,36,no qualifying axis combination,,,0
+59b175e138,20,no qualifying axis combination,,,0
+59bf0a149f,36,no qualifying axis combination,,,0
+59d53d1649,36,eligible,2,1-2-0,2
+59e3e6fae7,36,no qualifying axis combination,,,0
+59fe33e560,36,small displacement,,,0
+5a13a73fe5,20,eligible,3,,1
+5a25c22770,30,small displacement,,,0
+5a4a785006,20,no qualifying axis combination,,,0
+5a50640995,36,endpoint or middle visibility,,,0
+5a75f7a1cf,20,no qualifying axis combination,,,0
+5a841e59ad,36,no qualifying axis combination,,,0
+5a91c5ab6d,30,small displacement,,,0
+5ab49d9de0,20,small displacement,,,0
+5aba1057fe,36,eligible,2,,2
+5abe46ba6d,19,no qualifying axis combination,,,0
+5ac7c88d0c,36,small displacement,,,0
+5aeb95cc7d,19,eligible,2,,1
+5af15e4fc3,19,small displacement,,,0
+5afe381ae4,20,no qualifying axis combination,,,0
+5b07b4229d,11,short,,,0
+5b1001cc4f,36,small displacement,,,0
+5b1df237d2,36,eligible,1,,1
+5b263013bf,19,eligible,3,,3
+5b27d19f0b,36,no qualifying axis combination,,,0
+5b48ae16c5,20,eligible,1,,1
+5b5babc719,36,no qualifying axis combination,,,0
+5baaebdf00,36,eligible,1 2,1-2-0,2
+5bab55cdbe,36,small displacement,,,0
+5bafef6e79,20,no qualifying axis combination,,,0
+5bc77844da,36,eligible,,1-3-1,2
+5bd1f84545,36,no qualifying axis combination,,,0
+5bddc3ba25,36,small displacement,,,0
+5bdf7c20d2,35,small displacement,,,0
+5bf23bc9d3,36,no qualifying axis combination,,,0
+5c01f6171a,28,no qualifying axis combination,,,0
+5c021681b7,20,small displacement,,,0
+5c185cff1d,36,small displacement,,,0
+5c42aba280,36,no qualifying axis combination,,,0
+5c44bf8ab6,34,small displacement,,,0
+5c4c574894,29,eligible,1,,1
+5c52fa4662,16,small displacement,,,0
+5c6ea7dac3,20,eligible,2,,1
+5c74315dc2,36,eligible,1,,1
+5c7668855e,19,small displacement,,,0
+5c83e96778,36,small displacement,,,0
+5ca36173e4,20,no qualifying axis combination,,,0
+5cac477371,20,no qualifying axis combination,,,0
+5cb0cb1b2f,20,eligible,1,,1
+5cb0cfb98f,29,no qualifying axis combination,,,0
+5cb49a19cf,35,eligible,1,,1
+5cbf7dc388,36,no qualifying axis combination,,,0
+5d0e07d126,20,no qualifying axis combination,,,0
+5d1e24b6e3,17,small displacement,,,0
+5d663000ff,30,eligible,1,,1
+5da6b2dc5d,36,small displacement,,,0
+5de9b90f24,13,short,,,0
+5e08de0ed7,36,interior visibility,,,0
+5e1011df9a,18,eligible,1,,1
+5e1ce354fd,30,no qualifying axis combination,,,0
+5e35512dd7,36,no qualifying axis combination,,,0
+5e418b25f9,20,endpoint or middle visibility,,,0
+5e4849935a,29,small displacement,,,0
+5e4ee19663,20,no qualifying axis combination,,,0
+5e886ef78f,20,small displacement,,,0
+5e8d00b974,36,eligible,1,,1
+5e8d59dc31,36,endpoint or middle visibility,,,0
+5ed838bd5c,20,eligible,3 2 1,,3
+5edda6ee5a,36,small displacement,,,0
+5ede4d2f7a,29,eligible,1,,1
+5ede9767da,29,no qualifying axis combination,,,0
+5ee23ca60e,18,small displacement,,,0
+5eec4d9fe5,20,no qualifying axis combination,,,0
+5eecf07824,36,small displacement,,,0
+5eef7ed4f4,19,eligible,1 2,,2
+5ef5860ac6,29,small displacement,,,0
+5ef6573a99,20,endpoint or middle visibility,,,0
+5f1193e72b,19,small displacement,,,0
+5f29ced797,20,no qualifying axis combination,,,0
+5f32cf521e,29,no qualifying axis combination,,,0
+5f51876986,20,no qualifying axis combination,,,0
+5f6ebe94a9,18,small displacement,,,0
+5f6f14977c,19,no qualifying axis combination,,,0
+5f808d0d2d,19,eligible,1,,1
+5fb8aded6a,36,no qualifying axis combination,,,0
+5fba90767d,20,eligible,2,1-2-0,2
+5fd1c7a3df,19,no qualifying axis combination,,,0
+5fd3da9f68,19,no qualifying axis combination,,,0
+5fee2570ae,36,no qualifying axis combination,,,0
+5ff66140d6,36,eligible,1,,1
+5ff8b85b53,36,eligible,2 1,1-2-1,2
+600803c0f6,36,eligible,1,,1
+600be7f53e,20,endpoint or middle visibility,,,0
+6024888af8,33,small displacement,,,0
+603189a03c,20,small displacement,,,0
+6057307f6e,36,small displacement,,,0
+6061ddbb65,20,eligible,2 1,1-2-0,2
+606c86c455,36,eligible,1,,1
+60c61cc2e5,35,small displacement,,,0
+60e51ff1ae,30,no qualifying axis combination,,,0
+610e38b751,30,small displacement,,,0
+61344be2f6,36,no qualifying axis combination,,,0
+6135e27185,20,eligible,1,,1
+614afe7975,30,no qualifying axis combination,,,0
+614e571886,36,small displacement,,,0
+614e7078db,20,eligible,3,,3
+619812a1a7,20,no qualifying axis combination,,,0
+61b481a78b,20,no qualifying axis combination,,,0
+61c7172650,35,small displacement,,,0
+61cf7e40d2,20,eligible,,2-3-0 1-2-0,3
+61d08ef5a1,10,short,,,0
+61da008958,20,no qualifying axis combination,,,0
+61ed178ecb,13,short,,,0
+61f5d1282c,19,eligible,3,2-3-1 1-3-0,3
+61fd977e49,29,small displacement,,,0
+621584cffe,36,eligible,3,2-3-0 1-3-0,3
+625817a927,36,eligible,1,,1
+625892cf0b,20,no qualifying axis combination,,,0
+625b89d28a,19,small displacement,,,0
+629995af95,30,no qualifying axis combination,,,0
+62a0840bb5,36,small displacement,,,0
+62ad6e121c,18,no qualifying axis combination,,,0
+62d6ece152,19,no qualifying axis combination,,,0
+62ede7b2da,19,endpoint or middle visibility,,,0
+62f025e1bc,36,eligible,1,,1
+6316faaebc,20,no qualifying axis combination,,,0
+63281534dc,30,eligible,2,,3
+634058dda0,29,small displacement,,,0
+6353f09384,36,small displacement,,,0
+6363c87314,36,eligible,1,,1
+636e4872e0,36,eligible,1,,1
+637681cd6b,36,no qualifying axis combination,,,0
+6376d49f31,36,no qualifying axis combination,,,0
+6377809ec2,36,no qualifying axis combination,,,0
+63936d7de5,20,no qualifying axis combination,,,0
+639bddef11,30,eligible,1,,2
+63d37e9fd3,36,no qualifying axis combination,,,0
+63d90c2bae,20,eligible,1,,1
+63e544a5d6,36,no qualifying axis combination,,,0
+63ebbcf874,20,no qualifying axis combination,,,0
+63fff40b31,36,eligible,1,,1
+6406c72e4d,13,short,,,0
+64148128be,20,small displacement,,,0
+6419386729,30,no qualifying axis combination,,,0
+643092bc41,19,no qualifying axis combination,,,0
+644081b88d,29,endpoint or middle visibility,,,0
+64453cf61d,36,eligible,5,2-3-0 2-5-0 1-2-0,4
+644bad9729,20,eligible,2,,2
+6454f548fd,36,interior visibility,,,0
+645913b63a,36,eligible,1,,1
+64750b825f,36,small displacement,,,0
+64a43876b7,20,eligible,1,,1
+64dd6c83e3,19,no qualifying axis combination,,,0
+64e05bf46e,20,no qualifying axis combination,,,0
+64f55f1478,30,eligible,1,,1
+650b0165e4,36,small displacement,,,0
+651066ed39,36,small displacement,,,0
+652b67d960,36,no qualifying axis combination,,,0
+653821d680,36,eligible,1,,1
+6538d00d73,36,no qualifying axis combination,,,0
+65866dce22,30,no qualifying axis combination,,,0
+6589565c8c,30,small displacement,,,0
+659832db64,36,small displacement,,,0
+65ab7e1d98,36,no qualifying axis combination,,,0
+65b7dda462,36,small displacement,,,0
+65bd5eb4f5,36,eligible,1,,1
+65dcf115ab,19,endpoint or middle visibility,,,0
+65e9825801,36,small displacement,,,0
+65f9afe51c,19,eligible,2,,1
+65ff12bcb5,36,small displacement,,,0
+666b660284,36,no qualifying axis combination,,,0
+6671643f31,36,no qualifying axis combination,,,0
+668364b372,20,no qualifying axis combination,,,0
+66852243cb,20,small displacement,,,0
+6693a52081,36,endpoint or middle visibility,,,0
+669b572898,36,eligible,2,,1
+66e98e78f5,19,no qualifying axis combination,,,0
+670f12e88f,36,eligible,1,,1
+674c12c92d,19,no qualifying axis combination,,,0
+675c27208a,36,no qualifying axis combination,,,0
+675ed3e1ca,29,small displacement,,,0
+67741db50a,20,eligible,2,,3
+678a2357eb,14,short,,,0
+67b0f4d562,36,small displacement,,,0
+67cfbff9b1,36,small displacement,,,0
+67e717d6bd,19,small displacement,,,0
+67ea169a3b,19,small displacement,,,0
+67ea809e0e,36,no qualifying axis combination,,,0
+681249baa3,36,small displacement,,,0
+683de643d9,36,eligible,1,,1
+6846ac20df,20,eligible,2,,1
+6848e012ef,20,small displacement,,,0
+684bcd8812,20,no qualifying axis combination,,,0
+684dc1c40c,20,eligible,1 2,,2
+685a1fa9cf,19,small displacement,,,0
+686dafaac9,29,eligible,2 3,,2
+68807d8601,20,small displacement,,,0
+6893778c77,20,no qualifying axis combination,,,0
+6899d2dabe,19,eligible,1,,1
+68a2fad4ab,36,endpoint or middle visibility,,,0
+68cb45fda3,36,eligible,1,,2
+68cc4a1970,20,no qualifying axis combination,,,0
+68dcb40675,36,small displacement,,,0
+68ea4a8c3d,36,eligible,1,,1
+68f6e7fbf0,20,eligible,1 2 3,,3
+68fa8300b4,36,interior visibility,,,0
+69023db81f,20,eligible,,1-2-1,2
+6908ccf557,19,eligible,1,,1
+691a111e7c,36,eligible,1,,1
+6927723ba5,36,eligible,1,,1
+692ca0e1a2,20,no qualifying axis combination,,,0
+692eb57b63,36,eligible,1,,1
+69340faa52,20,small displacement,,,0
+693cbf0c9d,36,small displacement,,,0
+6942f684ad,20,small displacement,,,0
+6944fc833b,36,no qualifying axis combination,,,0
+69491c0ebf,19,no qualifying axis combination,,,0
+695b61a2b0,20,eligible,,1-2-0,2
+6979b4d83f,36,no qualifying axis combination,,,0
+697d4fdb02,29,no qualifying axis combination,,,0
+69910460a4,36,no qualifying axis combination,,,0
+6997636670,36,small displacement,,,0
+69a436750b,20,no qualifying axis combination,,,0
+69aebf7669,36,no qualifying axis combination,,,0
+69b8c17047,36,eligible,1,,1
+69c67f109f,36,eligible,1,,1
+69e0e7b868,36,no qualifying axis combination,,,0
+69ea9c09d1,36,eligible,1,,1
+69f0af42a6,20,no qualifying axis combination,,,0
+6a078cdcc7,29,small displacement,,,0
+6a37a91708,15,small displacement,,,0
+6a42176f2e,36,eligible,1,,1
+6a48e4aea8,20,no qualifying axis combination,,,0
+6a5977be3a,36,small displacement,,,0
+6a5de0535f,36,no qualifying axis combination,,,0
+6a80d2e2e5,20,eligible,,1-2-0,2
+6a96c8815d,36,no qualifying axis combination,,,0
+6a986084e2,20,eligible,1,,1
+6aa8e50445,19,interior visibility,,,1
+6ab9dce449,30,no qualifying axis combination,,,0
+6abf0ba6b2,36,no qualifying axis combination,,,0
+6acc6049d9,20,no qualifying axis combination,,,0
+6adb31756c,36,no qualifying axis combination,,,0
+6ade215eb0,20,interior visibility,,,0
+6afb7d50e4,29,no qualifying axis combination,,,0
+6afd692f1a,36,eligible,1 2,1-2-0 1-2-1,2
+6b0b1044fe,19,no qualifying axis combination,,,0
+6b17c67633,36,small displacement,,,0
+6b1b6ef28b,19,small displacement,,,0
+6b1e04d00d,36,small displacement,,,0
+6b2261888d,20,eligible,1,1-2-0,2
+6b25d6528a,29,endpoint or middle visibility,,,0
+6b3a24395c,30,small displacement,,,0
+6b685eb75b,20,no qualifying axis combination,,,0
+6b79be238c,19,no qualifying axis combination,,,0
+6b928b7ba6,20,eligible,2,1-2-0,2
+6b9c43c25a,36,small displacement,,,0
+6ba99cc41f,19,small displacement,,,0
+6bdab62bcd,18,small displacement,,,0
+6bf2e853b1,36,no qualifying axis combination,,,0
+6bf584200f,35,eligible,1 2,,2
+6bf95df2b9,30,small displacement,,,0
+6c0949c51c,36,eligible,1,,1
+6c11a5f11f,20,no qualifying axis combination,,,0
+6c23d89189,13,short,,,0
+6c4387daf5,20,no qualifying axis combination,,,0
+6c4ce479a4,18,no qualifying axis combination,,,0
+6c5123e4bc,20,no qualifying axis combination,,,0
+6c54265f16,19,endpoint or middle visibility,,,0
+6c56848429,20,small displacement,,,0
+6c623fac5f,8,short,,,0
+6c81b014e9,20,eligible,2 3 1,,3
+6c99ea7c31,19,eligible,1,,1
+6c9d29d509,19,no qualifying axis combination,,,0
+6c9e3b7d1a,19,eligible,1,,1
+6ca006e283,20,no qualifying axis combination,,,0
+6caeb928d6,36,eligible,1,,1
+6cb2ee722a,36,small displacement,,,0
+6cbfd32c5e,36,small displacement,,,0
+6cc791250b,30,eligible,2,1-2-0,2
+6cccc985e0,20,endpoint or middle visibility,,,0
+6d12e30c48,36,no qualifying axis combination,,,0
+6d4bf200ad,36,no qualifying axis combination,,,0
+6d6d2b8843,19,no qualifying axis combination,,,0
+6d6eea5682,36,no qualifying axis combination,,,0
+6d7a3d0c21,20,no qualifying axis combination,,,0
+6d7efa9b9e,36,small displacement,,,0
+6da21f5c91,36,small displacement,,,0
+6da6adabc0,30,small displacement,,,0
+6dd2827fbb,20,endpoint or middle visibility,,,0
+6dd36705b9,21,no qualifying axis combination,,,0
+6df3637557,36,no qualifying axis combination,,,0
+6dfe55e9e5,30,no qualifying axis combination,,,0
+6e1a21ba55,20,small displacement,,,0
+6e2f834767,36,eligible,1,,1
+6e36e4929a,20,eligible,1 2,1-2-1 1-2-0,2
+6e4f460caf,20,small displacement,,,0
+6e618d26b6,12,short,,,0
+6ead4670f7,36,no qualifying axis combination,,,0
+6eaff19b9f,36,no qualifying axis combination,,,0
+6eb2e1cd9e,36,eligible,1,,1
+6eb30b3b5a,20,endpoint or middle visibility,,,0
+6eca26c202,19,small displacement,,,0
+6ecad29e52,20,small displacement,,,0
+6ef0b44654,20,small displacement,,,0
+6efcfe9275,35,eligible,2,,2
+6f4789045c,36,endpoint or middle visibility,,,0
+6f49f522ef,20,no qualifying axis combination,,,0
+6f67d7c4c4,36,no qualifying axis combination,,,0
+6f96e91d81,29,no qualifying axis combination,,,0
+6fc6fce380,36,small displacement,,,0
+6fc9b44c00,20,eligible,,1-2-0,2
+6fce7f3226,30,endpoint or middle visibility,,,0
+6fdf1ca888,30,small displacement,,,0
+702fd8b729,36,no qualifying axis combination,,,0
+70405185d2,36,small displacement,,,0
+7053e4f41e,36,no qualifying axis combination,,,0
+707bf4ce41,18,eligible,1,,2
+7082544248,17,eligible,1,,1
+708535b72a,20,eligible,,1-2-0,2
+7094ac0f60,36,small displacement,,,0
+70a6b875fa,36,no qualifying axis combination,,,0
+70c3e97e41,36,small displacement,,,0
+7106b020ab,19,no qualifying axis combination,,,0
+711dce6fe2,20,eligible,3 1,,2
+7136a4453f,36,no qualifying axis combination,,,0
+7143fb084f,36,no qualifying axis combination,,,0
+714d902095,30,small displacement,,,0
+7151c53b32,30,eligible,1,,1
+715357be94,36,no qualifying axis combination,,,0
+7163b8085f,30,no qualifying axis combination,,,0
+716df1aa59,30,no qualifying axis combination,,,0
+71caded286,30,no qualifying axis combination,,,0
+71d2665f35,19,eligible,,1-2-0,2
+71d67b9e19,20,endpoint or middle visibility,,,0
+71e06dda39,36,eligible,1,,3
+720b398b9c,19,eligible,3,1-3-0,2
+720e3fa04c,30,endpoint or middle visibility,,,0
+720e7a5f1e,19,eligible,2,1-2-0,2
+721bb6f2cb,19,eligible,1 2,,2
+722803f4f2,19,small displacement,,,0
+72552a07c9,19,eligible,3,1-2-0 1-3-0,3
+726243a205,20,small displacement,,,0
+72690ef572,10,short,,,0
+728cda9b65,18,endpoint or middle visibility,,,0
+728e81c319,19,eligible,2,,2
+72a810a799,36,eligible,1,,1
+72acb8cdf6,36,eligible,1,,1
+72b01281f9,36,no qualifying axis combination,,,0
+72cac683e4,19,eligible,1,1-2-0,2
+72cadebbce,36,small displacement,,,0
+72cae058a5,36,no qualifying axis combination,,,0
+72d8dba870,36,no qualifying axis combination,,,0
+72e8d1c1ff,20,eligible,1,,1
+72edc08285,36,small displacement,,,0
+72f04f1a38,17,eligible,1,,1
+731b825695,29,no qualifying axis combination,,,0
+7320b49b13,36,eligible,1,,1
+732626383b,18,no qualifying axis combination,,,0
+732df1eb05,30,small displacement,,,0
+73329902ab,30,eligible,2,1-2-0,2
+733798921e,30,small displacement,,,0
+733824d431,30,small displacement,,,0
+734ea0d7fb,19,no qualifying axis combination,,,0
+735a7cf7b9,28,small displacement,,,0
+7367a42892,19,small displacement,,,0
+7368d5c053,36,eligible,1,,1
+738e5a0a14,36,small displacement,,,0
+73c6ae7711,20,no qualifying axis combination,,,0
+73e1852735,30,eligible,,2-5-0 1-5-0 1-3-0 2-3-0,4
+73e4e5cc74,28,eligible,2,,2
+73eac9156b,35,eligible,1,,1
+73f8441a88,19,eligible,3 1,,3
+7419e2ab3f,19,no qualifying axis combination,,,0
+74267f68b9,19,no qualifying axis combination,,,0
+7435690c8c,10,short,,,0
+747c44785c,17,no qualifying axis combination,,,0
+747f1b1f2f,29,no qualifying axis combination,,,0
+748b2d5c01,20,small displacement,,,0
+74d4cee0a4,19,no qualifying axis combination,,,0
+74ec2b3073,19,small displacement,,,0
+74ef677020,20,small displacement,,,0
+750be4c4d8,20,eligible,1,,1
+75172d4ac8,20,small displacement,,,0
+75285a7eb1,36,eligible,1,,1
+75504539c3,19,no qualifying axis combination,,,0
+7550949b1d,19,small displacement,,,0
+7551cbd537,30,small displacement,,,0
+75595b453d,19,no qualifying axis combination,,,0
+7559b4b0ec,19,eligible,1,,1
+755bd1fbeb,20,no qualifying axis combination,,,0
+756f76f74d,36,eligible,1,,2
+7570ca7f3c,36,small displacement,,,0
+757a69746e,36,small displacement,,,0
+757cac96c6,36,small displacement,,,0
+7584129dc3,29,endpoint or middle visibility,,,0
+75a058dbcd,19,no qualifying axis combination,,,0
+75b09ce005,20,eligible,1 3,1-3-0 1-3-1,2
+75cae39a8f,36,eligible,1,,1
+75cee6caf0,36,interior visibility,,,0
+75cf58fb2c,19,eligible,1 3,1-2-0 1-3-0,3
+75d5c2f32a,36,small displacement,,,0
+75eaf5669d,20,no qualifying axis combination,,,0
+75f7937438,36,no qualifying axis combination,,,0
+75f99bd3b3,20,eligible,1,,1
+75fa586876,19,eligible,2 1,1-2-0,2
+7613df1f84,30,no qualifying axis combination,,,0
+762e1b3487,20,eligible,2,1-2-0,2
+76379a3e69,36,eligible,1,,1
+764271f0f3,19,no qualifying axis combination,,,0
+764503c499,18,no qualifying axis combination,,,0
+7660005554,10,short,,,0
+7666351b84,20,no qualifying axis combination,,,0
+76693db153,11,short,,,0
+767856368b,19,no qualifying axis combination,,,0
+768671f652,36,eligible,1,,1
+768802b80d,33,no qualifying axis combination,,,0
+76962c7ed2,15,eligible,2,,1
+76a75f4eee,30,eligible,1,1-5-1,3
+76b90809f7,36,endpoint or middle visibility,,,0
+770a441457,20,eligible,2,,3
+772a0fa402,36,small displacement,,,0
+772f2ffc3e,19,small displacement,,,0
+774f6c2175,36,no qualifying axis combination,,,0
+77610860e0,12,short,,,0
+777e58ff3d,20,eligible,2,,1
+77920f1708,30,small displacement,,,0
+7799df28e7,35,no qualifying axis combination,,,0
+779e847a9a,17,no qualifying axis combination,,,0
+77ba4edc72,20,eligible,3 2,1-2-0 2-3-0,3
+77c834dc43,9,short,,,0
+77d8aa8691,36,eligible,1,1-4-0 2-5-0 2-4-0 1-5-0,4
+77e7f38f4d,29,small displacement,,,0
+77eea6845e,20,eligible,2 1,,2
+7806308f33,19,no qualifying axis combination,,,0
+78254660ea,19,no qualifying axis combination,,,0
+7828af8bff,36,no qualifying axis combination,,,0
+784398620a,15,small displacement,,,0
+784d201b12,20,no qualifying axis combination,,,0
+78613981ed,36,small displacement,,,0
+78896c6baf,19,no qualifying axis combination,,,0
+78aff3ebc0,30,no qualifying axis combination,,,0
+78c7c03716,19,no qualifying axis combination,,,0
+78d3676361,19,eligible,1 2,,2
+78e29dd4c3,30,small displacement,,,0
+78f1a1a54f,19,no qualifying axis combination,,,0
+79208585cd,36,no qualifying axis combination,,,0
+792218456c,32,endpoint or middle visibility,,,0
+7923bad550,30,no qualifying axis combination,,,0
+794e6fc49f,20,no qualifying axis combination,,,0
+796e6762ce,36,small displacement,,,0
+797cd21f71,30,eligible,1,,1
+79921b21c2,30,eligible,1,1-2-1,2
+79a5778027,36,eligible,2,,1
+79bc006280,36,small displacement,,,0
+79bf95e624,19,no qualifying axis combination,,,0
+79d9e00c55,19,no qualifying axis combination,,,0
+79e20fc008,20,eligible,2,,1
+79e9db913e,36,eligible,1 2,1-2-1,2
+79f014085e,19,no qualifying axis combination,,,0
+79fcbb433a,30,no qualifying axis combination,,,0
+7a13a5dfaa,36,no qualifying axis combination,,,0
+7a14bc9a36,20,eligible,1,,1
+7a3c535f70,20,eligible,2,,2
+7a446a51e9,19,eligible,2 3,1-3-0 2-3-0,3
+7a56e759c5,19,no qualifying axis combination,,,0
+7a5f46198d,18,no qualifying axis combination,,,0
+7a626ec98d,19,no qualifying axis combination,,,0
+7a802264c4,36,no qualifying axis combination,,,0
+7a8b5456ca,36,no qualifying axis combination,,,0
+7abdff3086,30,eligible,3 2 1,1-3-0 2-3-0,3
+7aecf9f7ac,30,eligible,1,,1
+7b0fd09c28,20,eligible,1,,1
+7b18b3db87,36,eligible,1,,1
+7b39fe7371,29,endpoint or middle visibility,,,0
+7b49e03d4c,36,eligible,2,,2
+7b5388c9f1,36,small displacement,,,0
+7b5cf7837f,36,small displacement,,,0
+7b733d31d8,36,no qualifying axis combination,,,0
+7b74fd7b98,36,no qualifying axis combination,,,0
+7b918ccb8a,30,small displacement,,,0
+7ba3ce3485,20,no qualifying axis combination,,,0
+7bb0abc031,36,small displacement,,,0
+7bb5bb25cd,36,no qualifying axis combination,,,0
+7bb7dac673,19,no qualifying axis combination,,,0
+7bc7761b8c,34,small displacement,,,0
+7bf3820566,20,no qualifying axis combination,,,0
+7c03a18ec1,20,no qualifying axis combination,,,0
+7c078f211b,29,eligible,1,,1
+7c37d7991a,15,no qualifying axis combination,,,0
+7c4ec17eff,28,eligible,1 2,,2
+7c649c2aaf,36,eligible,1,,1
+7c73340ab7,19,eligible,1,1-2-0,2
+7c78a2266d,36,small displacement,,,0
+7c88ce3c5b,36,small displacement,,,0
+7ca6843a72,36,small displacement,,,0
+7cc9258dee,20,eligible,1,,1
+7cec7296ae,10,short,,,0
+7d0ffa68a4,20,eligible,1,,1
+7d11b4450f,17,small displacement,,,0
+7d1333fcbe,20,eligible,1,,1
+7d18074fef,19,small displacement,,,0
+7d18c8c716,20,no qualifying axis combination,,,0
+7d508fb027,36,no qualifying axis combination,,,0
+7d55f791f0,36,eligible,1,,1
+7d74e3c2f6,30,small displacement,,,0
+7d783f67a9,20,no qualifying axis combination,,,0
+7d83a5d854,30,no qualifying axis combination,,,0
+7dd409947e,36,small displacement,,,0
+7de45f75e5,30,eligible,1,,1
+7e0cd25696,30,eligible,1,,1
+7e1922575c,20,eligible,2 1,1-2-0 1-2-1 1-3-1,3
+7e1e3bbcc1,36,no qualifying axis combination,,,0
+7e24023274,36,no qualifying axis combination,,,0
+7e2f212fd3,20,no qualifying axis combination,,,0
+7e6d1cc1f4,36,small displacement,,,0
+7e7cdcb284,29,small displacement,,,0
+7e9b6bef69,14,short,,,0
+7ea5b49283,19,no qualifying axis combination,,,0
+7eb2605d96,19,endpoint or middle visibility,,,0
+7eb26b8485,36,no qualifying axis combination,,,0
+7ecd1f0c69,20,no qualifying axis combination,,,0
+7f02b3cfe2,36,endpoint or middle visibility,,,0
+7f1723f0d5,20,eligible,2,,2
+7f21063c3a,17,eligible,1,,1
+7f3658460e,19,eligible,2,,2
+7f54132e48,29,no qualifying axis combination,,,0
+7f559f9d4a,29,eligible,1 2,,2
+7f5faedf8b,18,no qualifying axis combination,,,0
+7f838baf2b,36,eligible,1,,1
+7fa5f527e3,20,small displacement,,,0
+7ff84d66dd,30,no qualifying axis combination,,,0
+802b45c8c4,36,eligible,2,1-2-1,2
+804382b1ad,36,endpoint or middle visibility,,,0
+804c558adb,20,small displacement,,,0
+804f6338a4,36,small displacement,,,0
+8056117b89,30,no qualifying axis combination,,,0
+806b6223ab,20,small displacement,,,0
+8088bda461,10,short,,,0
+80b790703b,36,eligible,1,,1
+80c4a94706,20,no qualifying axis combination,,,0
+80ce2e351b,36,no qualifying axis combination,,,0
+80db581acd,20,eligible,1,,3
+80e12193df,29,eligible,2,,1
+80e41b608f,36,small displacement,,,0
+80f16b016d,19,no qualifying axis combination,,,0
+81541b3725,19,no qualifying axis combination,,,0
+8175486e6a,20,eligible,2,,2
+8179095000,36,no qualifying axis combination,,,0
+8193671178,36,small displacement,,,0
+81a58d2c6b,30,eligible,,1-2-0,2
+81aa1286fb,20,small displacement,,,0
+81dffd30fb,20,no qualifying axis combination,,,0
+8200245704,9,short,,,0
+823e7a86e8,10,short,,,0
+824973babb,28,no qualifying axis combination,,,0
+824ca5538f,36,small displacement,,,0
+827171a845,36,no qualifying axis combination,,,0
+8273a03530,32,eligible,1 2,,2
+827cf4f886,19,eligible,1,1-2-0,2
+82b865c7dd,36,eligible,1,,1
+82c1517708,18,no qualifying axis combination,,,0
+82d15514d6,30,no qualifying axis combination,,,0
+82e117b900,36,no qualifying axis combination,,,0
+82fec06574,30,no qualifying axis combination,,,0
+832b5ef379,20,small displacement,,,0
+83424c9fbf,36,eligible,1,,1
+8345358fb8,15,eligible,1,,2
+834b50b31b,36,eligible,1,1-2-0,2
+835e3b67d7,20,no qualifying axis combination,,,0
+836ea92b15,18,small displacement,,,0
+837c618777,28,eligible,1,,1
+838eb3bd89,36,no qualifying axis combination,,,0
+839381063f,19,no qualifying axis combination,,,0
+839bc71489,36,no qualifying axis combination,,,0
+83a8151377,36,endpoint or middle visibility,,,0
+83ae88d217,36,no qualifying axis combination,,,0
+83ca8bcad0,36,small displacement,,,0
+83ce590d7f,36,small displacement,,,0
+83d3130ba0,8,short,,,0
+83d40bcba5,18,endpoint or middle visibility,,,0
+83daba503a,29,endpoint or middle visibility,,,0
+83de906ec0,36,small displacement,,,0
+84044f37f3,36,eligible,2,,1
+84696b5a5e,20,small displacement,,,0
+84752191a3,19,no qualifying axis combination,,,0
+847eeeb2e0,36,eligible,1 2,,2
+848e7835a0,20,eligible,1,,2
+84a4b29286,36,small displacement,,,0
+84a4bf147d,14,short,,,0
+84be115c09,29,no qualifying axis combination,,,0
+84d95c4350,36,eligible,1,,1
+84e0922cf7,30,eligible,1,,2
+84f0cfc665,20,eligible,2,,1
+8515f6db22,36,no qualifying axis combination,,,0
+851f2f32c1,19,no qualifying axis combination,,,0
+852a4d6067,30,endpoint or middle visibility,,,0
+854c48b02a,20,eligible,1,,1
+857a387c86,36,no qualifying axis combination,,,0
+859633d56a,20,eligible,2,,2
+85a4f4a639,29,no qualifying axis combination,,,0
+85ab85510c,36,no qualifying axis combination,,,0
+85b1eda0d9,19,eligible,,1-2-0,2
+85dc1041c6,20,eligible,1,,2
+85e081f3c7,30,small displacement,,,0
+85f75187ad,20,small displacement,,,0
+8604bb2b75,20,no qualifying axis combination,,,0
+860745b042,30,eligible,2,,2
+863b4049d7,36,no qualifying axis combination,,,0
+8643de22d0,36,small displacement,,,0
+8647d06439,10,short,,,0
+864ffce4fe,36,small displacement,,,0
+8662d9441a,36,no qualifying axis combination,,,0
+8666521b13,16,small displacement,,,0
+868d6a0685,19,small displacement,,,0
+869fa45998,19,no qualifying axis combination,,,0
+86a40b655d,30,endpoint or middle visibility,,,0
+86a8ae4223,19,no qualifying axis combination,,,0
+86b2180703,36,no qualifying axis combination,,,0
+86c85d27df,36,no qualifying axis combination,,,0
+86d3755680,29,eligible,1,,1
+86e61829a1,36,small displacement,,,0
+871015806c,19,no qualifying axis combination,,,0
+871e409c5c,36,small displacement,,,0
+8744b861ce,20,eligible,1,,1
+8749369ba0,36,no qualifying axis combination,,,0
+878a299541,29,small displacement,,,0
+8792c193a0,20,no qualifying axis combination,,,0
+8799ab0118,20,eligible,1 2,1-2-0,2
+87d1f7d741,36,small displacement,,,0
+882b9e4500,36,small displacement,,,0
+885673ea17,36,endpoint or middle visibility,,,0
+8859dedf41,20,no qualifying axis combination,,,0
+8873ab2806,19,no qualifying axis combination,,,0
+887a93b198,36,no qualifying axis combination,,,0
+8883e991a9,18,no qualifying axis combination,,,0
+8891aa6dfa,19,no qualifying axis combination,,,0
+8899d8cbcd,19,eligible,2 3,,2
+88b8274d67,36,small displacement,,,0
+88d3b80af6,19,no qualifying axis combination,,,0
+88ede83da2,36,eligible,1,,2
+88f345941b,36,eligible,1,,1
+890976d6da,19,no qualifying axis combination,,,0
+8909bde9ab,19,no qualifying axis combination,,,0
+8929c7d5d9,36,small displacement,,,0
+89363acf76,30,interior visibility,,,1
+89379487e0,20,small displacement,,,0
+8939db6354,36,no qualifying axis combination,,,0
+893f658345,29,eligible,1 2,,2
+8953138465,36,endpoint or middle visibility,,,0
+895c96d671,36,small displacement,,,0
+895cbf96f9,36,endpoint or middle visibility,,,0
+895e8b29a7,19,no qualifying axis combination,,,0
+898fa256c8,22,eligible,1,,1
+89986c60be,25,endpoint or middle visibility,,,0
+89b874547b,36,eligible,2 1,,2
+89bdb021d5,29,no qualifying axis combination,,,0
+89c802ff9c,20,endpoint or middle visibility,,,0
+89d6336c2b,36,endpoint or middle visibility,,,0
+89ebb27334,19,no qualifying axis combination,,,0
+8a27e2407c,20,small displacement,,,0
+8a31f7bca5,20,eligible,1 3,1-3-0,2
+8a4a2fc105,20,no qualifying axis combination,,,0
+8a5d6c619c,20,endpoint or middle visibility,,,0
+8a75ad7924,36,eligible,4 3 2,,3
+8aa817e4ed,18,eligible,1,,1
+8aad0591eb,36,no qualifying axis combination,,,0
+8aca214360,36,endpoint or middle visibility,,,0
+8ae168c71b,20,small displacement,,,0
+8b0cfbab97,5,short,,,0
+8b3645d826,20,eligible,2,,2
+8b3805dbd4,36,eligible,,1-2-0,2
+8b473f0f5d,36,no qualifying axis combination,,,0
+8b4f6d1186,36,small displacement,,,0
+8b4fb018b7,14,short,,,0
+8b518ee936,19,no qualifying axis combination,,,0
+8b523bdfd6,30,no qualifying axis combination,,,0
+8b52fb5fba,19,small displacement,,,0
+8b91036e5c,29,no qualifying axis combination,,,0
+8b99a77ac5,36,small displacement,,,0
+8ba04b1e7b,20,eligible,1,,1
+8ba782192f,36,small displacement,,,0
+8bbeaad78b,20,small displacement,,,0
+8bd1b45776,35,eligible,2,,2
+8bd7a2dda6,30,no qualifying axis combination,,,0
+8bdb091ccf,36,eligible,2,,1
+8be56f165d,20,eligible,,1-4-0 1-3-0,3
+8be950d00f,20,no qualifying axis combination,,,0
+8bf84e7d45,36,no qualifying axis combination,,,0
+8bffc4374b,14,short,,,0
+8bfff50747,36,small displacement,,,0
+8c09867481,29,eligible,1,,1
+8c0a3251c3,36,small displacement,,,0
+8c3015cccb,36,no qualifying axis combination,,,0
+8c469815cf,20,eligible,1,,1
+8c9ccfedc7,19,small displacement,,,0
+8ca1af9f3c,30,small displacement,,,0
+8ca3f6e6c1,20,no qualifying axis combination,,,0
+8ca6a4f60f,20,no qualifying axis combination,,,0
+8cac6900fe,20,no qualifying axis combination,,,0
+8cba221a1e,36,no qualifying axis combination,,,0
+8cbbe62ccd,36,small displacement,,,0
+8d064b29e2,19,small displacement,,,0
+8d167e7c08,19,no qualifying axis combination,,,0
+8d4ab94e1c,20,no qualifying axis combination,,,0
+8d81f6f899,36,no qualifying axis combination,,,0
+8d87897d66,19,eligible,1,,1
+8dcccd2bd2,36,no qualifying axis combination,,,0
+8dcfb878a8,30,no qualifying axis combination,,,0
+8dd3ab71b9,19,eligible,1,,1
+8dda6bf10f,20,no qualifying axis combination,,,0
+8ddd51ca94,36,no qualifying axis combination,,,0
+8dea22c533,36,small displacement,,,0
+8def5bd3bf,20,no qualifying axis combination,,,0
+8e1848197c,19,eligible,,2-3-1,2
+8e3a83cf2d,19,eligible,1,,1
+8e478e73f3,19,no qualifying axis combination,,,0
+8e98ae3c84,19,small displacement,,,0
+8ea6687ab0,36,no qualifying axis combination,,,0
+8eb0d315c1,19,no qualifying axis combination,,,0
+8ec10891f9,30,eligible,2,,2
+8ec3065ec2,36,endpoint or middle visibility,,,0
+8ecf51a971,30,endpoint or middle visibility,,,0
+8eddbab9f7,19,eligible,1,1-2-0,2
+8ee198467a,34,eligible,1,,1
+8ee2368f40,36,small displacement,,,0
+8ef595ce82,30,small displacement,,,0
+8f0a653ad7,30,no qualifying axis combination,,,0
+8f1204a732,30,small displacement,,,0
+8f1600f7f6,19,no qualifying axis combination,,,0
+8f16366707,20,eligible,1,,1
+8f1ce0a411,19,no qualifying axis combination,,,0
+8f2e05e814,19,no qualifying axis combination,,,0
+8f320d0e09,20,small displacement,,,0
+8f3b4a84ad,19,no qualifying axis combination,,,0
+8f3fdad3da,20,no qualifying axis combination,,,0
+8f5d3622d8,20,eligible,2,2-3-1,2
+8f62a2c633,36,small displacement,,,0
+8f81c9405a,19,no qualifying axis combination,,,0
+8f8c974d53,24,no qualifying axis combination,,,0
+8f918598b6,20,no qualifying axis combination,,,0
+8ff61619f6,20,no qualifying axis combination,,,0
+9002761b41,20,no qualifying axis combination,,,0
+90107941f3,19,small displacement,,,0
+90118a42ee,20,no qualifying axis combination,,,0
+902bc16b37,19,small displacement,,,0
+903e87e0d6,29,no qualifying axis combination,,,0
+9041a0f489,19,small displacement,,,0
+9047bf3222,11,short,,,0
+9057bfa502,30,no qualifying axis combination,,,0
+90617b0954,19,small displacement,,,0
+9076f4b6db,36,eligible,1,,1
+9077e69b08,29,small displacement,,,0
+909655b4a6,20,eligible,1,,2
+909c2eca88,36,eligible,1,,1
+909dbd1b76,19,small displacement,,,0
+90bc4a319a,35,eligible,1,,1
+90c7a87887,20,eligible,4,3-4-0 2-4-1,3
+90cc785ddd,20,eligible,1,,1
+90d300f09b,36,no qualifying axis combination,,,0
+9101ea9b1b,20,eligible,1,,1
+9108130458,30,eligible,1,,1
+911ac9979b,30,no qualifying axis combination,,,0
+9151cad9b5,20,small displacement,,,0
+9153762797,35,eligible,1 2,1-2-1,2
+91634ee0c9,19,eligible,1,,1
+916942666f,16,eligible,1,,1
+9198cfb4ea,35,eligible,1,,1
+919ac864d6,36,small displacement,,,0
+91b67d58d4,36,no qualifying axis combination,,,0
+91bb8df281,28,interior visibility,,,1
+91be106477,19,eligible,1,,1
+91c33b4290,36,small displacement,,,0
+91ca7dd9f3,29,small displacement,,,0
+91d095f869,36,no qualifying axis combination,,,0
+91f107082e,36,eligible,,1-2-0,2
+920329dd5e,36,no qualifying axis combination,,,0
+920c959958,30,eligible,1,,1
+92128fbf4b,29,no qualifying axis combination,,,0
+9223dacb40,29,small displacement,,,0
+923137bb7f,13,short,,,0
+9268e1f88a,35,small displacement,,,0
+927647fe08,30,eligible,2,1-2-0,2
+9276f5ba47,30,eligible,1,,1
+92a28cd233,15,endpoint or middle visibility,,,0
+92b5c1fc6d,29,no qualifying axis combination,,,0
+92c46be756,36,no qualifying axis combination,,,0
+92dabbe3a0,20,eligible,1,,2
+92e3159361,36,no qualifying axis combination,,,0
+92ebab216a,36,eligible,2 1,,2
+934bdc2893,36,no qualifying axis combination,,,0
+9359174efc,36,eligible,1,,1
+935d97dd2f,19,small displacement,,,0
+935feaba1b,20,no qualifying axis combination,,,0
+93901858ee,30,no qualifying axis combination,,,0
+939378f6d6,19,no qualifying axis combination,,,0
+939bdf742e,20,no qualifying axis combination,,,0
+93a22bee7e,20,no qualifying axis combination,,,0
+93da9aeddf,19,small displacement,,,0
+93e2feacce,36,small displacement,,,0
+93e6f1fdf9,20,eligible,2,,1
+93e811e393,36,small displacement,,,0
+93e85d8fd3,36,small displacement,,,0
+93f623d716,36,eligible,1,,1
+93ff35e801,10,short,,,0
+94031f12f2,20,small displacement,,,0
+94091a4873,36,small displacement,,,0
+94125907e3,18,eligible,1,,1
+9418653742,19,no qualifying axis combination,,,0
+941c870569,19,small displacement,,,0
+94209c86f0,36,small displacement,,,0
+9437c715eb,16,no qualifying axis combination,,,0
+9445c3eca2,19,small displacement,,,0
+9467c8617c,19,no qualifying axis combination,,,0
+946d71fb5d,20,no qualifying axis combination,,,0
+948f3ae6fb,36,small displacement,,,0
+9498baa359,20,small displacement,,,0
+94a33abeab,19,no qualifying axis combination,,,0
+94bf1af5e3,29,small displacement,,,0
+94cf3a8025,20,eligible,1 3,1-3-0,2
+94db712ac8,36,eligible,1,,2
+94e4b66cff,19,no qualifying axis combination,,,0
+94e76cbaf6,36,no qualifying axis combination,,,0
+950be91db1,26,no qualifying axis combination,,,0
+952058e2d0,19,small displacement,,,0
+952633c37f,20,small displacement,,,0
+952ec313fe,17,no qualifying axis combination,,,0
+9533fc037c,20,eligible,1,,1
+9574b81269,19,small displacement,,,0
+9579b73761,36,no qualifying axis combination,,,0
+957f7bc48b,36,small displacement,,,0
+958073d2b0,30,no qualifying axis combination,,,0
+9582e0eb33,15,eligible,1,,1
+9584092d0b,19,no qualifying axis combination,,,0
+95b58b8004,30,small displacement,,,0
+95bd88da55,36,eligible,1,,1
+95f74a9959,36,eligible,2,1-2-0,2
+962781c601,36,eligible,1,,1
+962f045bf5,19,no qualifying axis combination,,,0
+964ad23b44,19,eligible,1,,1
+967b90590e,29,eligible,1,,1
+967bffe201,18,endpoint or middle visibility,,,0
+96825c4714,17,no qualifying axis combination,,,0
+968492136a,20,small displacement,,,0
+9684ef9d64,18,endpoint or middle visibility,,,0
+968c41829e,19,no qualifying axis combination,,,0
+96a856ef9a,36,small displacement,,,0
+96dfc49961,36,interior visibility,,,0
+96e1a5b4f8,36,endpoint or middle visibility,,,0
+96e6ff0917,30,no qualifying axis combination,,,0
+96fb88e9d7,20,no qualifying axis combination,,,0
+96fbe5fc23,30,endpoint or middle visibility,,,0
+96fc924050,20,small displacement,,,0
+9715cc83dc,36,no qualifying axis combination,,,0
+9720eff40f,36,small displacement,,,0
+972c187c0d,36,eligible,1,,1
+97476eb38d,36,no qualifying axis combination,,,0
+97659ed431,36,endpoint or middle visibility,,,0
+9773492949,20,no qualifying axis combination,,,0
+97756b264f,20,small displacement,,,0
+977bff0d10,20,no qualifying axis combination,,,0
+97ab569ff3,20,small displacement,,,0
+97ba838008,36,endpoint or middle visibility,,,0
+97d9d008c7,30,eligible,1,,1
+97e59f09fa,20,eligible,1 2,,2
+97eb642e56,20,eligible,1,,2
+98043e2d14,20,eligible,1,,2
+981ff580cf,36,eligible,2 1,1-2-0,2
+983e66cbfc,20,eligible,1,,1
+984f0f1c36,36,no qualifying axis combination,,,0
+98595f2bb4,19,endpoint or middle visibility,,,0
+985c3be474,19,endpoint or middle visibility,,,0
+9869a12362,36,no qualifying axis combination,,,0
+986b5a5e18,36,eligible,1,,1
+9877af5063,36,no qualifying axis combination,,,0
+98911292da,36,no qualifying axis combination,,,0
+9893a3cf77,20,eligible,1,,1
+9893d9202d,19,eligible,1,,1
+98a8b06e7f,19,endpoint or middle visibility,,,0
+98ac6f93d9,30,no qualifying axis combination,,,0
+98b6974d12,20,small displacement,,,0
+98ba3c9417,36,no qualifying axis combination,,,0
+98c7c00a19,20,small displacement,,,0
+98d044f206,20,no qualifying axis combination,,,0
+98e909f9d1,30,small displacement,,,0
+98fe7f0410,30,small displacement,,,0
+990f2742c7,20,small displacement,,,0
+992bd0779a,36,no qualifying axis combination,,,0
+994b9b47ba,30,small displacement,,,0
+9955b76bf5,19,eligible,2,,1
+9966f3adac,10,short,,,0
+997117a654,36,small displacement,,,0
+999d53d841,30,endpoint or middle visibility,,,0
+99c04108d3,35,eligible,1,,1
+99c4277aee,20,no qualifying axis combination,,,0
+99c6b1acf2,20,no qualifying axis combination,,,0
+99dc8bb20b,36,no qualifying axis combination,,,0
+99fcba71e5,30,endpoint or middle visibility,,,0
+99fecd4efb,19,eligible,,1-2-0,2
+9a02c70ba2,20,eligible,1,,2
+9a08e7a6f8,36,no qualifying axis combination,,,0
+9a2f2c0f86,17,interior visibility,,,0
+9a3254a76e,19,endpoint or middle visibility,,,0
+9a3570a020,36,no qualifying axis combination,,,0
+9a39112493,36,eligible,1,,1
+9a4e9fd399,36,small displacement,,,0
+9a50af4bfb,36,no qualifying axis combination,,,0
+9a68631d24,30,no qualifying axis combination,,,0
+9a72318dbf,19,no qualifying axis combination,,,0
+9a767493b7,36,no qualifying axis combination,,,0
+9a7fc1548b,20,no qualifying axis combination,,,0
+9a84ccf6a7,30,eligible,1 2,,2
+9a9c0e15b7,20,small displacement,,,0
+9adf06d89b,30,no qualifying axis combination,,,0
+9b22b54ee4,19,eligible,1,,1
+9b473fc8fe,20,no qualifying axis combination,,,0
+9b4f081782,36,no qualifying axis combination,,,0
+9b997664ba,36,no qualifying axis combination,,,0
+9bc454e109,36,no qualifying axis combination,,,0
+9bccfd04de,20,small displacement,,,0
+9bce4583a2,20,eligible,1,,2
+9bebf1b87f,32,small displacement,,,0
+9bfc50d261,36,eligible,1,,1
+9c166c86ff,20,eligible,1,,1
+9c293ef4d7,29,small displacement,,,0
+9c29c047b0,19,endpoint or middle visibility,,,0
+9c3bc2e2a7,20,no qualifying axis combination,,,0
+9c3ce23bd1,19,interior visibility,,,0
+9c404cac0c,36,small displacement,,,0
+9c5180d23a,29,no qualifying axis combination,,,0
+9c7feca6e4,29,small displacement,,,0
+9caa49d3ff,36,small displacement,,,0
+9cb2f1b646,36,no qualifying axis combination,,,0
+9ce6f765c3,19,small displacement,,,0
+9cfee34031,36,small displacement,,,0
+9d01f08ec6,36,small displacement,,,0
+9d04c280b8,19,eligible,2 1,,2
+9d12ceaddc,36,small displacement,,,0
+9d15f8cb3c,36,small displacement,,,0
+9d2101e9bf,36,no qualifying axis combination,,,0
+9d407c3aeb,20,no qualifying axis combination,,,0
+9ddefc6165,36,small displacement,,,0
+9df0b1e298,20,small displacement,,,0
+9e16f115d8,29,no qualifying axis combination,,,0
+9e249b4982,20,endpoint or middle visibility,,,0
+9e29b1982c,19,eligible,1,,1
+9e493e4773,36,small displacement,,,0
+9e4c752cd0,19,no qualifying axis combination,,,0
+9e4de40671,20,endpoint or middle visibility,,,0
+9e6319faeb,20,no qualifying axis combination,,,0
+9e6ddbb52d,19,no qualifying axis combination,,,0
+9eadcea74f,33,eligible,1,,1
+9ecec5f8ea,10,short,,,0
+9efb47b595,20,small displacement,,,0
+9f30bfe61e,15,eligible,3,,1
+9f3734c3a4,36,small displacement,,,0
+9f5b858101,36,eligible,1,,1
+9f66640cda,31,endpoint or middle visibility,,,0
+9f913803e9,36,small displacement,,,0
+9f97bc74c8,36,eligible,1,,1
+9fbad86e20,36,no qualifying axis combination,,,0
+9fc2bad316,36,eligible,1,,1
+9fc5c3af78,30,small displacement,,,0
+9fcb310255,19,small displacement,,,0
+9fcc256871,19,eligible,2 1,1-2-0 1-3-0 1-2-1,3
+9fd2fd4d47,36,no qualifying axis combination,,,0
+a0071ae316,20,small displacement,,,0
+a023141022,12,short,,,0
+a046399a74,20,endpoint or middle visibility,,,0
+a066e739c1,30,eligible,1,,1
+a06722ba82,20,eligible,,1-2-0,2
+a07a15dd64,36,no qualifying axis combination,,,0
+a07b47f694,36,eligible,1,,1
+a09c39472e,29,small displacement,,,0
+a0b208fe2e,19,eligible,2,,1
+a0b61c959e,20,eligible,1,,1
+a0bc6c611d,36,no qualifying axis combination,,,0
+a0e6da5ba2,19,eligible,1 2,1-2-0,2
+a1193d6490,20,no qualifying axis combination,,,0
+a14ef483ff,19,eligible,3,2-3-1,2
+a14f709908,36,small displacement,,,0
+a15ccc5658,20,eligible,3,,2
+a16062456f,29,endpoint or middle visibility,,,0
+a174e8d989,19,small displacement,,,0
+a177c2733c,30,small displacement,,,0
+a17c62e764,19,small displacement,,,0
+a18ad065fc,30,small displacement,,,0
+a1aaf63216,20,endpoint or middle visibility,,,0
+a1bb65fb91,30,no qualifying axis combination,,,0
+a1bd8e5349,19,no qualifying axis combination,,,0
+a1dfdd0cac,36,interior visibility,,,0
+a2052e4f6c,20,small displacement,,,0
+a20fd34693,20,no qualifying axis combination,,,0
+a21ffe4d81,30,eligible,1,,1
+a22349e647,36,small displacement,,,0
+a235d01ec1,36,eligible,1,,1
+a24f63e8a2,36,eligible,1,,1
+a2554c9f6d,10,short,,,0
+a263ce8a87,36,endpoint or middle visibility,,,0
+a29bfc29ec,19,no qualifying axis combination,,,0
+a2a80072d4,30,no qualifying axis combination,,,0
+a2a800ab63,36,eligible,1,,1
+a2bcd10a33,36,small displacement,,,0
+a2bdaff3b0,19,eligible,1,,1
+a2c146ab0d,19,eligible,1,,1
+a2c996e429,20,small displacement,,,0
+a2dc51ebe8,36,small displacement,,,0
+a2e6608bfa,35,no qualifying axis combination,,,0
+a2f2a55f01,20,no qualifying axis combination,,,0
+a301869dea,36,no qualifying axis combination,,,0
+a31fccd2cc,36,eligible,2 1,,2
+a34f440f33,36,eligible,2 1,1-2-0,2
+a35e0206da,36,eligible,1,,1
+a36bdc4cab,36,eligible,1 2,,4
+a36e8c79d8,15,eligible,2,1-2-1,3
+a378053b20,29,no qualifying axis combination,,,0
+a37db3a2b3,19,no qualifying axis combination,,,0
+a38950ebc2,36,small displacement,,,0
+a39a0eb433,19,no qualifying axis combination,,,0
+a39c9bca52,36,eligible,,1-2-0,2
+a3a945dc8c,19,no qualifying axis combination,,,0
+a3b40a0c1e,30,no qualifying axis combination,,,0
+a3b8588550,19,eligible,1,,2
+a3c502bec3,36,eligible,2,,2
+a3f2878017,36,no qualifying axis combination,,,0
+a3f4d58010,36,eligible,2,,1
+a3f51855c3,30,small displacement,,,0
+a402dc0dfe,5,short,,,0
+a4065a7eda,36,small displacement,,,0
+a412bb2fef,36,eligible,1,,1
+a416b56b53,20,eligible,2,,2
+a41ec95906,19,eligible,3,,1
+a43299e362,35,small displacement,,,0
+a4757bd7af,20,no qualifying axis combination,,,0
+a48c53c454,36,no qualifying axis combination,,,0
+a49dcf9ad5,30,eligible,2,,2
+a4a506521f,36,small displacement,,,0
+a4ba7753d9,36,no qualifying axis combination,,,0
+a4bac06849,19,eligible,2,1-2-0,2
+a4f05d681c,19,no qualifying axis combination,,,0
+a50c10060f,29,eligible,1,,1
+a50eb5a0ea,30,eligible,1,1-2-0,2
+a5122c6ec6,30,eligible,2 3 1,1-2-0 1-2-1 2-3-0 2-3-1,3
+a522b1aa79,20,small displacement,,,0
+a590915345,36,small displacement,,,0
+a5b5b59139,20,no qualifying axis combination,,,0
+a5b77abe43,36,no qualifying axis combination,,,0
+a5c2b2c3e1,20,eligible,2,,2
+a5cd17bb11,36,endpoint or middle visibility,,,0
+a5da03aef1,36,eligible,1,,1
+a5dd11de0d,30,no qualifying axis combination,,,0
+a5ea2b93b6,30,endpoint or middle visibility,,,0
+a5eaeac80b,36,small displacement,,,0
+a5ec5b0265,29,eligible,,2-4-0 1-4-0,3
+a5f350a87e,36,eligible,,1-2-0,2
+a5f472caf4,20,eligible,1,,1
+a6027a53cf,35,eligible,2,1-2-1,2
+a61715bb1b,36,no qualifying axis combination,,,0
+a61cf4389d,30,eligible,1,,1
+a61d9bbd9b,36,small displacement,,,0
+a6470dbbf5,30,small displacement,,,0
+a64a40f3eb,16,no qualifying axis combination,,,0
+a653d5c23b,36,no qualifying axis combination,,,0
+a65bd23cb5,30,no qualifying axis combination,,,0
+a66e0b7ad4,36,eligible,2 1,,2
+a66fc5053c,19,no qualifying axis combination,,,0
+a68259572b,36,no qualifying axis combination,,,0
+a6a810a92c,30,no qualifying axis combination,,,0
+a6bc36937f,19,no qualifying axis combination,,,0
+a6c3a374e9,36,small displacement,,,0
+a6d8a4228d,36,endpoint or middle visibility,,,0
+a6f4e0817f,36,no qualifying axis combination,,,0
+a71e0481f5,20,no qualifying axis combination,,,0
+a7203deb2d,29,small displacement,,,0
+a7392d4438,30,small displacement,,,0
+a73d3c3902,36,endpoint or middle visibility,,,0
+a7491f1578,30,eligible,2,,3
+a74b9ca19c,36,eligible,2,,2
+a77b7a91df,30,no qualifying axis combination,,,0
+a78195a5f5,30,eligible,1,1-2-0,2
+a78758d4ce,36,no qualifying axis combination,,,0
+a7e6d6c29a,20,no qualifying axis combination,,,0
+a800d85e88,11,short,,,0
+a832fa8790,36,eligible,1,,1
+a83d06410d,30,eligible,1,,2
+a8999af004,36,small displacement,,,0
+a8f78125b9,36,small displacement,,,0
+a907b18df1,30,no qualifying axis combination,,,0
+a919392446,30,endpoint or middle visibility,,,0
+a965504e88,20,no qualifying axis combination,,,0
+a96b84b8d2,20,no qualifying axis combination,,,0
+a973f239cd,19,small displacement,,,0
+a977126596,36,eligible,2,1-2-1 2-3-1,3
+a9804f2a08,19,no qualifying axis combination,,,0
+a984e56893,20,no qualifying axis combination,,,0
+a99738f24c,19,eligible,,1-2-0,2
+a99bdd0079,29,small displacement,,,0
+a9c9c1517e,12,short,,,0
+a9cbf9c41b,30,small displacement,,,0
+a9e42e3c0c,30,no qualifying axis combination,,,0
+aa07b7c1c0,36,eligible,1,,1
+aa175e5ec7,20,no qualifying axis combination,,,0
+aa1a338630,20,eligible,1,,1
+aa27d7b868,20,eligible,3,,1
+aa45f1caaf,19,no qualifying axis combination,,,0
+aa49e46432,20,eligible,1,,1
+aa51934e1b,36,eligible,2 1,1-2-0,2
+aa6287bb6c,20,eligible,,1-2-0,2
+aa6d999971,36,eligible,1,,1
+aa85278334,20,eligible,3 1 2,2-3-0 1-3-0,3
+aab33f0e2a,36,no qualifying axis combination,,,0
+aaba004362,36,eligible,1,,1
+aade4cf385,36,eligible,3,,3
+aae78feda4,18,small displacement,,,0
+aaed233bf3,36,no qualifying axis combination,,,0
+aaff16c2db,20,no qualifying axis combination,,,0
+ab199e8dfb,20,no qualifying axis combination,,,0
+ab23b78715,20,small displacement,,,0
+ab2e1b5577,36,eligible,,1-3-0 2-3-0,3
+ab33a18ded,20,eligible,1 3,,2
+ab45078265,36,no qualifying axis combination,,,0
+ab56201494,36,endpoint or middle visibility,,,0
+ab90f0d24b,36,eligible,1,,1
+abab2e6c20,36,no qualifying axis combination,,,0
+abb50c8697,19,no qualifying axis combination,,,0
+abbe2d15a0,36,small displacement,,,0
+abbe73cd21,30,no qualifying axis combination,,,0
+abe61a11bb,36,no qualifying axis combination,,,0
+abeae8ce21,30,small displacement,,,0
+ac2b431d5f,30,no qualifying axis combination,,,0
+ac2cb1b9eb,30,no qualifying axis combination,,,0
+ac31fcd6d0,19,endpoint or middle visibility,,,0
+ac3d3a126d,36,no qualifying axis combination,,,0
+ac46bd8087,36,no qualifying axis combination,,,0
+ac783ef388,36,no qualifying axis combination,,,0
+acb73e4297,30,small displacement,,,0
+acbf581760,35,eligible,2,,1
+accafc3531,20,no qualifying axis combination,,,0
+acf2c4b745,20,small displacement,,,0
+acf44293a2,20,no qualifying axis combination,,,0
+acf736a27b,18,small displacement,,,0
+acff336758,36,eligible,1,,1
+ad1fe56886,19,small displacement,,,0
+ad28f9b9d9,19,eligible,1,,3
+ad2de9f80e,36,small displacement,,,0
+ad397527b2,20,small displacement,,,0
+ad3d1cfbcb,18,eligible,2,,2
+ad3fada9d9,36,small displacement,,,0
+ad4108ee8e,36,small displacement,,,0
+ad54468654,14,short,,,0
+ad573f7d31,20,no qualifying axis combination,,,0
+ad6255bc29,36,no qualifying axis combination,,,0
+ad65ebaa07,29,small displacement,,,0
+ad97cc064a,20,small displacement,,,0
+adabbd1cc4,36,eligible,1,,1
+adb0b5a270,36,eligible,1,,1
+adc648f890,30,eligible,2,,2
+add21ee467,36,eligible,1,,1
+adfd15ceef,36,small displacement,,,0
+adfdd52eac,20,endpoint or middle visibility,,,0
+ae01cdab63,36,no qualifying axis combination,,,0
+ae0b50ff4f,20,eligible,1,,1
+ae13ee3d70,35,small displacement,,,0
+ae1bcbd423,36,eligible,5 2,2-5-0 2-5-1,2
+ae20d09dea,36,small displacement,,,0
+ae2cecf5f6,12,short,,,0
+ae3bc4a0ef,36,no qualifying axis combination,,,0
+ae499c7514,19,small displacement,,,0
+ae628f2cd4,30,no qualifying axis combination,,,0
+ae8545d581,18,no qualifying axis combination,,,0
+ae93214fe6,30,no qualifying axis combination,,,0
+ae9cd16dbf,10,short,,,0
+aeba9ac967,36,small displacement,,,0
+aebb242b5c,30,small displacement,,,0
+aed4e0b4c4,18,no qualifying axis combination,,,0
+aedd71f125,36,small displacement,,,0
+aef3e2cb0e,36,small displacement,,,0
+af0b54cee3,20,small displacement,,,0
+af3de54c7a,36,small displacement,,,0
+af5fd24a36,30,small displacement,,,0
+af8826d084,19,no qualifying axis combination,,,0
+af8ad72057,36,eligible,1,,1
+afb71e22c5,19,eligible,1 3 2,,3
+afcb331e1f,20,no qualifying axis combination,,,0
+afe1a35c1e,30,small displacement,,,0
+b01080b5d3,36,eligible,1,,1
+b05ad0d345,20,no qualifying axis combination,,,0
+b0623a6232,19,eligible,1,,1
+b064dbd4b7,20,small displacement,,,0
+b06ed37831,20,no qualifying axis combination,,,0
+b06f5888e6,19,eligible,2,,2
+b08dcc490e,19,eligible,2,,3
+b0a68228dc,19,small displacement,,,0
+b0aece727f,29,no qualifying axis combination,,,0
+b0b0731606,20,no qualifying axis combination,,,0
+b0c7f11f9f,36,small displacement,,,0
+b0cca8b830,36,endpoint or middle visibility,,,0
+b0dd580a89,36,small displacement,,,0
+b0de66ca08,36,small displacement,,,0
+b0df7c5c5c,20,eligible,2,1-2-0,2
+b0f5295608,20,eligible,3,,2
+b11099eb09,36,eligible,1,,1
+b132a53086,19,small displacement,,,0
+b1399fac64,36,no qualifying axis combination,,,0
+b13abc0c69,20,small displacement,,,0
+b1457e3b5e,36,small displacement,,,0
+b15bf4453b,19,no qualifying axis combination,,,0
+b179c4a82d,20,no qualifying axis combination,,,0
+b17ee70e8c,36,eligible,1,,1
+b190b1aa65,20,eligible,1,,1
+b19b3e22c0,35,eligible,1,,1
+b19c561fab,36,no qualifying axis combination,,,0
+b1d1cd2e6e,19,small displacement,,,0
+b1d7c03927,19,eligible,2,,1
+b1d7fe2753,36,no qualifying axis combination,,,0
+b1f540a4bd,20,no qualifying axis combination,,,0
+b1fc9c64e1,20,eligible,2 1,1-2-0,2
+b1fcbb3ced,36,small displacement,,,0
+b220939e93,20,no qualifying axis combination,,,0
+b22099b419,36,eligible,1 2,,2
+b241e95235,20,eligible,1,,2
+b2432ae86d,36,eligible,1,,1
+b2456267df,36,interior visibility,,,1
+b247940d01,30,eligible,1,,1
+b24af1c35c,36,small displacement,,,0
+b24f600420,20,small displacement,,,0
+b24fe36b2a,30,eligible,1,,1
+b258fb0b7d,36,small displacement,,,0
+b26b219919,19,eligible,1,,1
+b26d9904de,20,no qualifying axis combination,,,0
+b274456ce1,36,eligible,1,,1
+b27b28d581,15,eligible,,1-2-0,2
+b2a26bc912,35,small displacement,,,0
+b2a9c51e1b,36,no qualifying axis combination,,,0
+b2b0baf470,35,interior visibility,,,0
+b2b2756fe7,20,eligible,1,,1
+b2ce7699e3,36,eligible,1,1-2-0,2
+b2edc76bd2,30,endpoint or middle visibility,,,0
+b2f6b52100,36,small displacement,,,0
+b30bf47bcd,36,no qualifying axis combination,,,0
+b34105a4e9,19,no qualifying axis combination,,,0
+b372a82edf,30,no qualifying axis combination,,,0
+b3779a1962,19,small displacement,,,0
+b379ab4ff5,10,short,,,0
+b37a1d69e3,30,small displacement,,,0
+b37c01396e,36,small displacement,,,0
+b382b09e25,30,small displacement,,,0
+b3996e4ba5,36,no qualifying axis combination,,,0
+b3d9ca2aee,36,small displacement,,,0
+b3dde1e1e9,36,no qualifying axis combination,,,0
+b3eb7f05eb,18,no qualifying axis combination,,,0
+b40b25055c,19,eligible,2,1-2-0,2
+b41e0f1f19,19,eligible,3,,1
+b44e32a42b,19,interior visibility,,,1
+b4805ae9cd,10,short,,,0
+b4807569a5,20,endpoint or middle visibility,,,0
+b48efceb3e,29,no qualifying axis combination,,,0
+b493c25c7f,36,no qualifying axis combination,,,0
+b4b565aba1,30,eligible,1,,1
+b4b715a15b,36,no qualifying axis combination,,,0
+b4d0c90bf4,19,no qualifying axis combination,,,0
+b4d84bc371,36,eligible,5,,3
+b4e5ad97aa,36,endpoint or middle visibility,,,0
+b4eaea9e6b,30,eligible,1,,1
+b50f4b90d5,36,eligible,1,,1
+b53f675641,30,small displacement,,,0
+b54278cd43,36,small displacement,,,0
+b554843889,30,small displacement,,,0
+b573c0677a,36,no qualifying axis combination,,,0
+b58d853734,36,small displacement,,,0
+b5943b18ab,36,no qualifying axis combination,,,0
+b5a09a83f3,14,short,,,0
+b5aae1fe25,19,endpoint or middle visibility,,,0
+b5b9da5364,20,eligible,1,,1
+b5eb64d419,19,small displacement,,,0
+b5ebb1d000,20,eligible,2 1,1-2-0,4
+b5f1c0c96a,20,small displacement,,,0
+b5f7fece90,36,no qualifying axis combination,,,0
+b6070de1bb,36,eligible,,1-2-1,2
+b60a76fe73,18,eligible,1,,1
+b61f998772,20,no qualifying axis combination,,,0
+b62c943664,20,no qualifying axis combination,,,0
+b63094ba0c,36,small displacement,,,0
+b64fca8100,20,no qualifying axis combination,,,0
+b673e7dcfb,20,small displacement,,,0
+b678b7db00,36,small displacement,,,0
+b68fc1b217,36,small displacement,,,0
+b69926d9fa,20,eligible,2,,1
+b6a1df3764,36,small displacement,,,0
+b6a4859528,20,small displacement,,,0
+b6b4738b78,20,no qualifying axis combination,,,0
+b6b4f847b7,30,small displacement,,,0
+b6b8d502d4,30,eligible,,1-2-0,2
+b6bb00e366,36,endpoint or middle visibility,,,0
+b6d65a9eef,36,small displacement,,,0
+b6d79a0845,36,no qualifying axis combination,,,0
+b6e9ec577f,19,eligible,1 3,1-2-0 2-3-0,3
+b6ec609f7b,33,small displacement,,,0
+b6f92a308d,36,small displacement,,,0
+b70a2c0ab1,10,short,,,0
+b70a5a0d50,36,eligible,1,,1
+b70c052f2f,30,no qualifying axis combination,,,0
+b70d231781,19,no qualifying axis combination,,,0
+b72ac6e10b,36,small displacement,,,0
+b7302d8226,19,eligible,1,,1
+b73867d769,30,small displacement,,,0
+b751e767f2,36,no qualifying axis combination,,,0
+b76df6e059,20,eligible,2,,1
+b77e5eddef,19,no qualifying axis combination,,,0
+b7a2c2c83c,20,eligible,1,,1
+b7bcbe6466,36,no qualifying axis combination,,,0
+b7c2a469c4,36,small displacement,,,0
+b7d69da8f0,28,no qualifying axis combination,,,0
+b7f31b7c36,13,short,,,0
+b7f675fb98,10,short,,,0
+b7fb871660,11,short,,,0
+b82e5ad1c9,19,small displacement,,,0
+b841cfb932,20,small displacement,,,0
+b84b8ae665,36,small displacement,,,0
+b85b78ac2b,36,small displacement,,,0
+b86c17caa6,36,eligible,1,,1
+b86e50d82d,20,endpoint or middle visibility,,,0
+b871db031a,14,short,,,0
+b87d56925a,20,no qualifying axis combination,,,0
+b8aaa59b75,19,eligible,4,,2
+b8c03d1091,36,small displacement,,,0
+b8c3210036,10,short,,,0
+b8e16df00b,29,no qualifying axis combination,,,0
+b8f34cf72e,19,eligible,2,,1
+b8fb75864e,30,eligible,1,,1
+b9004db86c,31,eligible,1,,1
+b9166cbae9,19,no qualifying axis combination,,,0
+b920b256a6,36,eligible,2,,2
+b938d79dff,4,short,,,0
+b93963f214,36,no qualifying axis combination,,,0
+b941aef1a0,15,endpoint or middle visibility,,,0
+b94d34d14e,20,no qualifying axis combination,,,0
+b964c57da4,20,no qualifying axis combination,,,0
+b96a95bc7a,36,eligible,3,,1
+b96c57d2c7,29,eligible,,1-2-0,2
+b9b6bdde0c,36,no qualifying axis combination,,,0
+b9bcb3e0f2,20,no qualifying axis combination,,,0
+b9d3b92169,36,eligible,2,,1
+b9dd4b306c,36,eligible,2,,2
+b9f43ef41e,19,eligible,,1-2-0,2
+ba1f03c811,20,eligible,3,,3
+ba3a775d7b,36,no qualifying axis combination,,,0
+ba3c7f2a31,30,no qualifying axis combination,,,0
+ba3fcd417d,36,eligible,1,,1
+ba5e1f4faa,30,eligible,2 1,,2
+ba795f3089,20,small displacement,,,0
+ba8a291e6a,30,eligible,1,,1
+ba98512f97,19,eligible,1,,1
+bac9db04f5,36,interior visibility,,,0
+baedae3442,36,eligible,2,,1
+baff40d29d,36,eligible,,1-2-1,2
+bb04e28695,20,eligible,2,,1
+bb1b0ee89f,20,eligible,1 2 3,,3
+bb1c770fe7,30,no qualifying axis combination,,,0
+bb1fc34f99,30,no qualifying axis combination,,,0
+bb2d220506,36,eligible,1,,1
+bb334e5cdb,19,eligible,1,,1
+bb337f9830,17,eligible,1,,1
+bb721eb9aa,20,no qualifying axis combination,,,0
+bb87ff58bd,20,no qualifying axis combination,,,0
+bb89a6b18a,18,eligible,3,1-2-0 1-3-0,3
+bbaa9a036a,29,small displacement,,,0
+bbb4302dda,36,endpoint or middle visibility,,,0
+bbd31510cf,20,no qualifying axis combination,,,0
+bbe0256a75,36,eligible,2,,1
+bc141b9ad5,19,eligible,1,,2
+bc17ab8a99,30,eligible,2 1,1-2-0,2
+bc318160de,36,no qualifying axis combination,,,0
+bc3b9ee033,19,no qualifying axis combination,,,0
+bc4240b43c,20,interior visibility,,,1
+bc4ce49105,19,small displacement,,,0
+bc4f71372d,20,small displacement,,,0
+bc6b8d6371,36,no qualifying axis combination,,,0
+bcaad44ad7,30,eligible,1,,1
+bcc241b081,19,no qualifying axis combination,,,0
+bcc5d8095e,20,no qualifying axis combination,,,0
+bcd1d39afb,20,eligible,2,,1
+bd0d849da4,36,no qualifying axis combination,,,0
+bd0e9ed437,30,small displacement,,,0
+bd2c94730f,36,eligible,2,,1
+bd321d2be6,13,short,,,0
+bd3ec46511,19,no qualifying axis combination,,,0
+bd5b2e2848,9,short,,,0
+bd7e02b139,20,no qualifying axis combination,,,0
+bd96f9943a,36,no qualifying axis combination,,,0
+bda224cb25,19,eligible,1,,1
+bda4a82837,20,eligible,2,,1
+bdb74e333f,36,no qualifying axis combination,,,0
+bdccd69dde,20,small displacement,,,0
+bddcc15521,36,eligible,1,,1
+be116aab29,28,eligible,1,,1
+be15e18f1e,30,small displacement,,,0
+be1a284edb,36,small displacement,,,0
+be2a367a7b,36,eligible,2,1-2-1,2
+be376082d0,30,no qualifying axis combination,,,0
+be3e3cffbd,11,short,,,0
+be5d1d89a0,36,no qualifying axis combination,,,0
+be8b72fe37,36,no qualifying axis combination,,,0
+be9b29e08e,19,no qualifying axis combination,,,0
+bea1f6e62c,20,no qualifying axis combination,,,0
+bea83281b5,19,no qualifying axis combination,,,0
+beb921a4c9,20,no qualifying axis combination,,,0
+bec5e9edcd,36,eligible,1,,1
+beeb8a3f92,30,eligible,1 2 3,,3
+bf2232b58d,20,small displacement,,,0
+bf28751739,30,eligible,1,,1
+bf443804e8,36,eligible,3 2 1,,3
+bf461df850,30,eligible,1,,1
+bf5374f122,36,no qualifying axis combination,,,0
+bf551a6f60,36,no qualifying axis combination,,,0
+bf8d0f5ada,20,small displacement,,,0
+bf961167a6,19,no qualifying axis combination,,,0
+bfab1ad8f9,30,no qualifying axis combination,,,0
+bfcb05d88d,20,eligible,2,,1
+bfd8f6e6c9,19,eligible,2,,3
+bfd91d0742,30,small displacement,,,0
+bfe262322f,18,small displacement,,,0
+c013f42ed7,36,no qualifying axis combination,,,0
+c01878083f,36,small displacement,,,0
+c01faff1ed,36,small displacement,,,0
+c046fd0edb,26,eligible,1,,1
+c053e35f97,19,no qualifying axis combination,,,0
+c079a6482d,20,no qualifying axis combination,,,0
+c0847b521a,20,no qualifying axis combination,,,0
+c0a1e06710,25,eligible,1,,2
+c0e8d4635c,20,eligible,1,,1
+c0e973ad85,20,eligible,2,,1
+c0f49c6579,19,no qualifying axis combination,,,0
+c0f5b222d7,20,endpoint or middle visibility,,,0
+c10d07c90d,36,no qualifying axis combination,,,0
+c1268d998c,20,eligible,1,,1
+c130c3fc0c,36,endpoint or middle visibility,,,0
+c14826ad5e,36,endpoint or middle visibility,,,0
+c15b922281,36,small displacement,,,0
+c16f09cb63,36,eligible,1,1-2-0,2
+c18e19d922,36,eligible,1,,1
+c1c830a735,20,no qualifying axis combination,,,0
+c1e8aeea45,36,no qualifying axis combination,,,0
+c20a5ccc99,36,eligible,1,,1
+c20fd5e597,36,no qualifying axis combination,,,0
+c219d6f8dc,30,eligible,1,,1
+c2406ae462,19,small displacement,,,0
+c26f7b5824,36,small displacement,,,0
+c279e641ee,20,eligible,2,,2
+c27adaeac5,36,endpoint or middle visibility,,,0
+c2a35c1cda,20,eligible,1,,2
+c2a9903b8b,36,no qualifying axis combination,,,0
+c2b62567c1,20,no qualifying axis combination,,,0
+c2b974ec8c,19,eligible,1 2,,2
+c2baaff7bf,19,no qualifying axis combination,,,0
+c2be6900f2,36,no qualifying axis combination,,,0
+c304dd44d5,36,eligible,1,,1
+c307f33da2,20,no qualifying axis combination,,,0
+c30a7b62c9,19,no qualifying axis combination,,,0
+c3128733ee,32,eligible,1,,1
+c31fa6c598,36,eligible,2,,1
+c325c8201e,20,eligible,,1-2-0,2
+c32d4aa5d1,36,endpoint or middle visibility,,,0
+c33f28249a,29,eligible,1,,1
+c34365e2d7,36,no qualifying axis combination,,,0
+c3457af795,20,eligible,1,,1
+c34d120a88,36,endpoint or middle visibility,,,0
+c3509e728d,20,no qualifying axis combination,,,0
+c35e4fa6c4,36,small displacement,,,0
+c36240d96f,30,no qualifying axis combination,,,0
+c3641dfc5a,19,no qualifying axis combination,,,0
+c37b17a4a9,36,eligible,1,,2
+c39559ddf6,36,small displacement,,,0
+c3b0c6e180,20,small displacement,,,0
+c3b3d82e6c,36,eligible,2,,1
+c3be369fdb,19,eligible,3 2 1,1-2-0 2-3-0,3
+c3bf1e40c2,20,small displacement,,,0
+c3c760b015,20,no qualifying axis combination,,,0
+c3dd38bf98,30,small displacement,,,0
+c3e4274614,19,eligible,2,,1
+c3edc48cbd,36,eligible,1,,1
+c41e6587f5,20,interior visibility,,,0
+c4272227b0,20,eligible,,1-2-0,2
+c42917fe82,18,eligible,2,,1
+c438858117,36,endpoint or middle visibility,,,0
+c44676563f,36,no qualifying axis combination,,,0
+c44beb7472,36,no qualifying axis combination,,,0
+c45411dacb,19,small displacement,,,0
+c4571bedc8,19,small displacement,,,0
+c46deb2956,36,no qualifying axis combination,,,0
+c479ee052e,36,small displacement,,,0
+c47d551843,36,small displacement,,,0
+c49f07d46d,36,no qualifying axis combination,,,0
+c4cc40c1fc,20,eligible,1,,1
+c4f256f5d5,29,no qualifying axis combination,,,0
+c4f5b1ddcc,36,eligible,1,,1
+c4ff9b4885,30,eligible,4,,1
+c52bce43db,14,short,,,0
+c544da6854,17,no qualifying axis combination,,,0
+c55784c766,36,interior visibility,,,0
+c557b69fbf,36,no qualifying axis combination,,,0
+c593a3f7ab,19,small displacement,,,0
+c598faa682,36,no qualifying axis combination,,,0
+c5ab1f09c8,36,small displacement,,,0
+c5b6da8602,20,no qualifying axis combination,,,0
+c5b9128d94,20,no qualifying axis combination,,,0
+c5e845c6b7,30,small displacement,,,0
+c5fba7b341,30,no qualifying axis combination,,,0
+c60897f093,20,no qualifying axis combination,,,0
+c61fe6ed7c,20,eligible,1,,1
+c62188c536,20,no qualifying axis combination,,,0
+c64035b2e2,30,eligible,2 1,,2
+c69689f177,36,endpoint or middle visibility,,,0
+c6a12c131f,11,short,,,0
+c6bb6d2d5c,36,no qualifying axis combination,,,0
+c6c18e860f,30,no qualifying axis combination,,,0
+c6d9526e0d,36,eligible,4 1 3,,4
+c6e55c33f0,20,no qualifying axis combination,,,0
+c7030b28bd,20,no qualifying axis combination,,,0
+c70682c7cc,36,eligible,1,,2
+c70f9be8c5,18,no qualifying axis combination,,,0
+c71f30d7b6,36,small displacement,,,0
+c73c8e747f,36,no qualifying axis combination,,,0
+c760eeb8b3,29,eligible,1,,1
+c7637cab0a,30,no qualifying axis combination,,,0
+c7a1a17308,18,no qualifying axis combination,,,0
+c7bf937af5,19,eligible,,2-3-0,2
+c7c2860db3,36,endpoint or middle visibility,,,0
+c7cef4aee2,19,small displacement,,,0
+c7ebfc5d57,35,no qualifying axis combination,,,0
+c813dcf13c,19,endpoint or middle visibility,,,0
+c82235a49a,20,eligible,3,,1
+c82a7619a1,36,eligible,1,,1
+c82ecb90cb,36,small displacement,,,0
+c844f03dc7,20,no qualifying axis combination,,,0
+c8557963f3,19,no qualifying axis combination,,,0
+c89147e6e8,36,no qualifying axis combination,,,0
+c8a46ff0c8,30,eligible,4,,3
+c8ab107dd5,20,no qualifying axis combination,,,0
+c8b869a04a,20,small displacement,,,0
+c8c7b306a6,19,eligible,,1-2-0,2
+c8c8b28781,36,eligible,1,,1
+c8d79e3163,36,eligible,1 3,1-3-1 1-2-0 2-3-0,3
+c8edab0415,30,endpoint or middle visibility,,,0
+c8f494f416,20,no qualifying axis combination,,,0
+c8f6cba9fd,29,eligible,3 1,1-3-1,2
+c909ceea97,19,no qualifying axis combination,,,0
+c9188f4980,36,eligible,5,1-2-0 1-5-0,3
+c922365dd4,20,small displacement,,,0
+c92c8c3c75,20,no qualifying axis combination,,,0
+c937eb0b83,19,small displacement,,,0
+c94b31b5e5,36,no qualifying axis combination,,,0
+c95cd17749,36,small displacement,,,0
+c96379c03c,36,eligible,1,,1
+c96465ee65,36,small displacement,,,0
+c965afa713,29,small displacement,,,0
+c9734b451f,19,eligible,3,,2
+c9862d82dc,36,small displacement,,,0
+c98b6fe013,36,endpoint or middle visibility,,,0
+c9999b7c48,36,no qualifying axis combination,,,0
+c99e92aaf0,20,endpoint or middle visibility,,,0
+c9b3a8fbda,16,eligible,3,,1
+c9bf64e965,20,no qualifying axis combination,,,0
+c9c3cb3797,19,no qualifying axis combination,,,0
+c9d1c60cd0,29,eligible,1,,1
+c9de9c22c4,20,no qualifying axis combination,,,0
+ca1828fa54,20,no qualifying axis combination,,,0
+ca346f17eb,36,no qualifying axis combination,,,0
+ca3787d3d3,30,endpoint or middle visibility,,,0
+ca4b99cbac,20,small displacement,,,0
+ca91c69e3b,15,no qualifying axis combination,,,0
+ca91e99105,10,short,,,0
+caa8e97f81,20,no qualifying axis combination,,,0
+caac5807f8,36,no qualifying axis combination,,,0
+cabba242c2,20,no qualifying axis combination,,,0
+cad5a656a9,36,endpoint or middle visibility,,,0
+cad673e375,36,eligible,1,,1
+cad8a85930,30,small displacement,,,0
+cae7b0a02b,36,eligible,1,,1
+cae7ef3184,36,no qualifying axis combination,,,0
+caeb6b6cbb,30,no qualifying axis combination,,,0
+caecf0a5db,19,no qualifying axis combination,,,0
+cb15312003,16,no qualifying axis combination,,,0
+cb2e35d610,28,small displacement,,,0
+cb35a87504,30,endpoint or middle visibility,,,0
+cb3f22b0cf,20,no qualifying axis combination,,,0
+cbb410da64,19,endpoint or middle visibility,,,0
+cc8728052e,30,small displacement,,,0
+cc892997b8,36,no qualifying axis combination,,,0
+cce03c2a9b,29,no qualifying axis combination,,,0
+cd47a23e31,19,small displacement,,,0
+cd4dc03dc0,36,no qualifying axis combination,,,0
+cd5ae611da,20,no qualifying axis combination,,,0
+cd603bb9d1,29,small displacement,,,0
+cd8f49734c,36,no qualifying axis combination,,,0
+cdc6b1c032,19,eligible,1,,1
+cdcfe008ad,24,eligible,1,,1
+cdd57027c2,20,no qualifying axis combination,,,0
+ce1af99b4b,30,no qualifying axis combination,,,0
+ce1bc5743a,30,small displacement,,,0
+ce25872021,20,small displacement,,,0
+ce2776f78f,36,no qualifying axis combination,,,0
+ce49b1f474,36,small displacement,,,0
+ce4f0a266f,36,small displacement,,,0
+ce5641b195,36,interior visibility,,,0
+ce6866aa19,36,no qualifying axis combination,,,0
+ce712ed3c9,19,no qualifying axis combination,,,0
+ce7d1c8117,29,endpoint or middle visibility,,,0
+ce7dbeaa88,36,small displacement,,,0
+ce9b015a5e,36,small displacement,,,0
+cea7697b25,20,no qualifying axis combination,,,0
+cebbd826cf,30,small displacement,,,0
+cec3415361,30,no qualifying axis combination,,,0
+cec41ad4f4,36,no qualifying axis combination,,,0
+ced49d26df,36,eligible,1,,1
+ced7705ab2,29,eligible,1,,1
+cef824a1e1,19,no qualifying axis combination,,,0
+cf13f5c95a,29,endpoint or middle visibility,,,0
+cf4376a52d,36,no qualifying axis combination,,,0
+cf85ab28b5,36,eligible,1,,2
+cfc2e50b9d,30,small displacement,,,0
+cfcd571fff,29,eligible,1,,1
+cfd9d4ae47,36,no qualifying axis combination,,,0
+cfda2dcce5,30,no qualifying axis combination,,,0
+cff035928b,19,no qualifying axis combination,,,0
+cff8191891,10,short,,,0
+d01608c2a5,20,no qualifying axis combination,,,0
+d01a8f1f83,29,eligible,2,,1
+d021d68bca,36,no qualifying axis combination,,,0
+d04258ca14,30,eligible,2,1-2-1,2
+d0483573dc,30,no qualifying axis combination,,,0
+d04a90aaff,34,no qualifying axis combination,,,0
+d05279c0bd,36,small displacement,,,0
+d0696bd5fc,19,eligible,2 1,1-2-0,3
+d072fda75b,36,no qualifying axis combination,,,0
+d0a83bcd9f,30,eligible,1,,1
+d0ab39112e,36,small displacement,,,0
+d0acde820f,20,eligible,,1-2-0,2
+d0b4442c71,29,small displacement,,,0
+d0c65e9e95,36,endpoint or middle visibility,,,0
+d0fb600c73,30,no qualifying axis combination,,,0
+d107a1457c,13,short,,,0
+d123d674c1,14,short,,,0
+d14d1e9289,20,no qualifying axis combination,,,0
+d154e3388e,20,eligible,2,,1
+d177e9878a,20,endpoint or middle visibility,,,0
+d1802f69f8,30,eligible,1,,1
+d182c4483a,36,eligible,2,,2
+d195d31128,36,no qualifying axis combination,,,0
+d200838929,36,no qualifying axis combination,,,0
+d205e3cff5,36,no qualifying axis combination,,,0
+d247420c4c,36,small displacement,,,0
+d2484bff33,13,short,,,0
+d26f6ed9b0,30,eligible,1,,1
+d280fcd1cb,36,small displacement,,,0
+d2857f0faa,36,endpoint or middle visibility,,,0
+d292a50c7f,10,short,,,0
+d295ea2dc7,20,small displacement,,,0
+d2a58b4fa6,19,small displacement,,,0
+d2b026739a,30,eligible,1,,1
+d2ebe0890f,36,no qualifying axis combination,,,0
+d2ede5d862,18,no qualifying axis combination,,,0
+d301ca58cc,30,eligible,3,,1
+d3069da8bb,19,no qualifying axis combination,,,0
+d343d4a77d,23,eligible,3,,1
+d355e634ef,18,no qualifying axis combination,,,0
+d367fb5253,19,small displacement,,,0
+d36d16358e,16,no qualifying axis combination,,,0
+d38bc77e2c,21,eligible,2 1,1-2-0,3
+d38d1679e2,29,no qualifying axis combination,,,0
+d3932ad4bd,20,no qualifying axis combination,,,0
+d3987b2930,36,no qualifying axis combination,,,0
+d39934abe3,29,small displacement,,,0
+d3ae1c3f4c,19,eligible,1 2,,2
+d3b088e593,18,small displacement,,,0
+d3e6e05e16,30,eligible,1,,1
+d3eefae7c5,29,no qualifying axis combination,,,0
+d3f55f5ab8,36,eligible,1,,1
+d3f5c309cc,13,short,,,0
+d4034a7fdf,36,small displacement,,,0
+d4193011f3,29,small displacement,,,0
+d429c67630,35,small displacement,,,0
+d42c0ff975,36,no qualifying axis combination,,,0
+d44a764409,36,eligible,1,,1
+d44e6acd1d,13,short,,,0
+d45158c175,30,no qualifying axis combination,,,0
+d454e8444f,30,no qualifying axis combination,,,0
+d45f62717e,36,no qualifying axis combination,,,0
+d48ebdcf74,36,no qualifying axis combination,,,0
+d49ab52a25,18,no qualifying axis combination,,,0
+d4a607ad81,19,small displacement,,,0
+d4b063c7db,29,small displacement,,,0
+d4da13e9ba,20,eligible,,1-2-0,2
+d4dd1a7d00,36,small displacement,,,0
+d4f4f7c9c3,20,no qualifying axis combination,,,0
+d521aba02e,36,no qualifying axis combination,,,0
+d535bb1b97,19,small displacement,,,0
+d53b955f78,20,small displacement,,,0
+d55cb7a205,19,small displacement,,,0
+d55f247a45,30,no qualifying axis combination,,,0
+d5695544d8,36,small displacement,,,0
+d5853d9b8b,36,no qualifying axis combination,,,0
+d5b6c6d94a,20,endpoint or middle visibility,,,0
+d5cae12834,30,endpoint or middle visibility,,,0
+d5df027f0c,29,small displacement,,,0
+d5ee40e5d0,36,no qualifying axis combination,,,0
+d600046f73,29,eligible,1,,2
+d632fd3510,29,no qualifying axis combination,,,0
+d6476cad55,36,no qualifying axis combination,,,0
+d65a7bae86,30,eligible,1,1-2-0,2
+d664c89912,30,small displacement,,,0
+d689658f06,36,small displacement,,,0
+d6917db4be,20,endpoint or middle visibility,,,0
+d69967143e,20,eligible,1,,3
+d699d3d798,19,no qualifying axis combination,,,0
+d69f757a3f,36,eligible,1,,1
+d6ac0e065c,19,no qualifying axis combination,,,0
+d6c02bfda5,20,eligible,,1-2-0,2
+d6c1b5749e,19,eligible,1,,1
+d6e12ef6cc,19,no qualifying axis combination,,,0
+d6eed152c4,36,small displacement,,,0
+d6faaaf726,20,eligible,1,,1
+d704766646,36,eligible,1,,1
+d708e1350c,36,no qualifying axis combination,,,0
+d7135cf104,36,eligible,1,,1
+d7157a9f44,10,short,,,0
+d719cf9316,20,eligible,1,,2
+d724134cfd,29,endpoint or middle visibility,,,0
+d73a60a244,36,no qualifying axis combination,,,0
+d7411662da,17,no qualifying axis combination,,,0
+d74875ea7c,20,small displacement,,,0
+d756f5a694,19,eligible,2,,2
+d7572b7d8a,36,small displacement,,,0
+d763bd6d96,36,no qualifying axis combination,,,0
+d7697c8b13,20,no qualifying axis combination,,,0
+d7797196b4,30,no qualifying axis combination,,,0
+d79c834768,36,eligible,2 1,,2
+d7b34e5d73,17,eligible,1,,1
+d7bb6b37a7,30,eligible,1,,1
+d7c7e064a6,36,no qualifying axis combination,,,0
+d7fbf545b3,20,no qualifying axis combination,,,0
+d82a0aa15b,36,no qualifying axis combination,,,0
+d847e24abd,29,endpoint or middle visibility,,,0
+d8596701b7,29,eligible,1,,1
+d86101499c,29,eligible,1,1-3-0,2
+d87069ba86,30,endpoint or middle visibility,,,0
+d87160957b,29,eligible,1,,1
+d874654b52,19,endpoint or middle visibility,,,0
+d88a403092,20,eligible,1,,1
+d8aee40f3f,28,eligible,1,,1
+d8e77a222d,19,eligible,1,,1
+d8eb07c381,36,endpoint or middle visibility,,,0
+d9010348a1,14,short,,,0
+d90e3cf281,19,no qualifying axis combination,,,0
+d92532c7b2,36,eligible,2,,2
+d927fae122,29,no qualifying axis combination,,,0
+d95707bca8,19,no qualifying axis combination,,,0
+d973b31c00,29,small displacement,,,0
+d991cb471d,36,small displacement,,,0
+d992c69d37,30,small displacement,,,0
+d99d770820,36,small displacement,,,0
+d9b63abc11,36,no qualifying axis combination,,,0
+d9db6f1983,29,eligible,1,,1
+d9e52be2d2,20,eligible,3,,1
+d9edc82650,30,small displacement,,,0
+da01070697,20,no qualifying axis combination,,,0
+da070ea4b7,36,eligible,2 1,1-2-0 1-2-1,2
+da080507b9,30,eligible,2,,2
+da0e944cc4,36,no qualifying axis combination,,,0
+da28d94ff4,20,small displacement,,,0
+da5d78b9d1,36,no qualifying axis combination,,,0
+da6003fc72,30,eligible,2 1 3,2-3-0 1-3-0,3
+da690fee9f,36,no qualifying axis combination,,,0
+da6c68708f,36,small displacement,,,0
+da7a816676,29,endpoint or middle visibility,,,0
+dac361e828,36,eligible,2 1,1-2-0,2
+dac71659b8,20,eligible,1,,1
+dad980385d,20,no qualifying axis combination,,,0
+daebc12b77,30,small displacement,,,0
+db0968cdd3,30,no qualifying axis combination,,,0
+db231a7100,19,small displacement,,,0
+db59282ace,19,no qualifying axis combination,,,0
+db7f267c3f,36,small displacement,,,0
+dba35b87fd,20,no qualifying axis combination,,,0
+dbba735a50,18,no qualifying axis combination,,,0
+dbca076acd,36,small displacement,,,0
+dbd66dc3ac,36,small displacement,,,0
+dbdc3c292b,36,small displacement,,,0
+dbf4a5b32b,36,no qualifying axis combination,,,0
+dbfc417d28,36,no qualifying axis combination,,,0
+dc1745e0a2,19,no qualifying axis combination,,,0
+dc32a44804,36,small displacement,,,0
+dc34b35e30,30,eligible,1,,1
+dc504a4f79,19,eligible,1,,1
+dc704dd647,36,eligible,2,,1
+dc71bc6918,19,no qualifying axis combination,,,0
+dc7771b3be,36,small displacement,,,0
+dcf8c93617,20,eligible,1,,1
+dd0f4c9fb9,36,no qualifying axis combination,,,0
+dd415df125,24,eligible,2,,2
+dd601f9a3f,29,eligible,1 2,,2
+dd61d903df,30,small displacement,,,0
+dd77583736,30,no qualifying axis combination,,,0
+dd8636bd8b,36,no qualifying axis combination,,,0
+dd9fe6c6ac,19,no qualifying axis combination,,,0
+ddb2da4c14,36,small displacement,,,0
+ddcd450d47,29,eligible,,1-2-0,2
+dde8e67fb4,16,eligible,2,,1
+ddfc3f04d3,30,no qualifying axis combination,,,0
+de2ab79dfa,36,no qualifying axis combination,,,0
+de2f35b2fd,19,endpoint or middle visibility,,,0
+de30990a51,36,eligible,2,1-2-0,2
+de36b216da,20,no qualifying axis combination,,,0
+de37403340,36,eligible,1,,1
+de46e4943b,20,eligible,2,,1
+de4ddbccb1,36,no qualifying axis combination,,,0
+de5e480f05,20,no qualifying axis combination,,,0
+de6a9382ca,20,no qualifying axis combination,,,0
+de74a601d3,36,no qualifying axis combination,,,0
+de827c510d,19,eligible,,1-3-0,2
+ded6069f7b,36,small displacement,,,0
+defb71c741,20,no qualifying axis combination,,,0
+df01f277f1,36,eligible,1,,2
+df05214b82,19,no qualifying axis combination,,,0
+df0638b0a0,10,short,,,0
+df11931ffe,36,small displacement,,,0
+df1b0e4620,36,small displacement,,,0
+df20a8650d,19,small displacement,,,0
+df2bc56d7c,36,endpoint or middle visibility,,,0
+df365282c6,36,endpoint or middle visibility,,,0
+df39a0d9df,20,no qualifying axis combination,,,0
+df3c430c24,19,small displacement,,,0
+df5536cfb9,36,no qualifying axis combination,,,0
+df59cfd91d,20,no qualifying axis combination,,,0
+df5e2152b3,14,short,,,0
+df741313c9,20,no qualifying axis combination,,,0
+df7626172f,19,eligible,1,,1
+df8ad5deb9,36,no qualifying axis combination,,,0
+df96aa609a,20,endpoint or middle visibility,,,0
+df9705605c,36,no qualifying axis combination,,,0
+df9c91c4da,36,no qualifying axis combination,,,0
+dfc0d3d27a,36,no qualifying axis combination,,,0
+dfdbf91a99,36,small displacement,,,0
+e00baaae9b,36,eligible,2 1,1-2-0,2
+e0a938c6e7,19,no qualifying axis combination,,,0
+e0b2ceee6f,30,eligible,1,,1
+e0bdb5dfae,8,short,,,0
+e0be1f6e17,20,eligible,1,,1
+e0c478f775,30,no qualifying axis combination,,,0
+e0de82caa7,36,no qualifying axis combination,,,0
+e0f217dd59,19,no qualifying axis combination,,,0
+e0f7208874,35,eligible,1,,1
+e0fb58395e,36,small displacement,,,0
+e1194c2e9d,15,no qualifying axis combination,,,0
+e11adcd05d,23,eligible,1,,1
+e128124b9d,18,no qualifying axis combination,,,0
+e1495354e4,36,no qualifying axis combination,,,0
+e1561d6d4b,36,eligible,3 2,2-3-0,2
+e158805399,19,small displacement,,,0
+e16945b951,10,short,,,0
+e19edcd34b,36,endpoint or middle visibility,,,0
+e1a1544285,36,no qualifying axis combination,,,0
+e1ab7957f4,30,no qualifying axis combination,,,0
+e1d26d35be,20,eligible,1,,1
+e1e957085b,20,no qualifying axis combination,,,0
+e1f14510fa,36,small displacement,,,0
+e214b160f4,36,no qualifying axis combination,,,0
+e2167379b8,30,small displacement,,,0
+e21acb20ab,36,eligible,1,,1
+e221105579,36,no qualifying axis combination,,,0
+e22ddf8a1b,35,eligible,1,,1
+e22de45950,20,eligible,1 2,,2
+e22ffc469b,36,eligible,2,,1
+e23cca5244,20,eligible,1,,1
+e252f46f0b,36,no qualifying axis combination,,,0
+e25fa6cf39,36,no qualifying axis combination,,,0
+e26e486026,30,small displacement,,,0
+e275760245,20,small displacement,,,0
+e27bbedbfe,19,no qualifying axis combination,,,0
+e29e9868a8,36,no qualifying axis combination,,,0
+e2b37ff8af,20,eligible,1,,1
+e2b608d309,36,eligible,3,,2
+e2bef4da9a,20,eligible,2,,2
+e2c87a6421,20,small displacement,,,0
+e2ea25542c,29,eligible,1,,1
+e2fb1d6497,36,small displacement,,,0
+e2fcc99117,19,small displacement,,,0
+e33c18412a,15,eligible,1,1-2-0,2
+e348377191,19,no qualifying axis combination,,,0
+e352cb59c8,36,no qualifying axis combination,,,0
+e36ac982f0,19,eligible,2,1-2-0,2
+e391bc981e,20,small displacement,,,0
+e39e3e0a06,20,no qualifying axis combination,,,0
+e3bf38265f,11,short,,,0
+e3d5b2cd21,30,eligible,1,1-2-1,2
+e3d60e82d5,10,short,,,0
+e3e3245492,20,small displacement,,,0
+e3e4134877,30,endpoint or middle visibility,,,0
+e3f4635e03,36,endpoint or middle visibility,,,0
+e4004ee048,36,small displacement,,,0
+e402d1afa5,36,small displacement,,,0
+e415093d27,15,no qualifying axis combination,,,0
+e41ceb5d81,36,eligible,2,,1
+e424653b78,20,no qualifying axis combination,,,0
+e42b6d3dbb,20,eligible,3 1 2,1-2-1 2-3-0 1-3-0 2-3-1,3
+e42d60f0d4,36,no qualifying axis combination,,,0
+e436d0ff1e,36,small displacement,,,0
+e43d7ae2c5,19,no qualifying axis combination,,,0
+e4428801bc,20,no qualifying axis combination,,,0
+e44e0b4917,36,no qualifying axis combination,,,0
+e470345ede,36,no qualifying axis combination,,,0
+e48e8b4263,35,no qualifying axis combination,,,0
+e4922e3726,36,no qualifying axis combination,,,0
+e4936852bb,20,no qualifying axis combination,,,0
+e495f32c60,9,short,,,0
+e499228f26,30,eligible,2,,2
+e4af66e163,36,small displacement,,,0
+e4b2095f58,36,eligible,1,,1
+e4d19c8283,36,no qualifying axis combination,,,0
+e4d4872dab,20,eligible,2,,1
+e4e2983570,9,short,,,0
+e4eaa63aab,19,no qualifying axis combination,,,0
+e4ef0a3a34,19,no qualifying axis combination,,,0
+e4f8e5f46e,20,no qualifying axis combination,,,0
+e4ffb6d0dd,15,no qualifying axis combination,,,0
+e53e21aa02,36,eligible,1,,1
+e57f4f668b,36,no qualifying axis combination,,,0
+e588433c1e,20,no qualifying axis combination,,,0
+e597442c99,30,small displacement,,,0
+e5abc0e96b,19,no qualifying axis combination,,,0
+e5be628030,36,small displacement,,,0
+e5ce96a55d,13,short,,,0
+e5d6b70a9f,17,endpoint or middle visibility,,,0
+e5fde1574c,19,no qualifying axis combination,,,0
+e625e1d27b,36,small displacement,,,0
+e6261d2348,19,eligible,2,,2
+e6267d46bc,20,small displacement,,,0
+e6295f223f,36,no qualifying axis combination,,,0
+e63463d8c6,20,eligible,2,,2
+e6387bd1e0,36,no qualifying axis combination,,,0
+e653883384,20,no qualifying axis combination,,,0
+e65f134e0b,30,no qualifying axis combination,,,0
+e668ef5664,36,small displacement,,,0
+e672ccd250,19,no qualifying axis combination,,,0
+e674510b20,19,eligible,1,,1
+e676107765,30,small displacement,,,0
+e699da0cdf,36,eligible,1,,1
+e6be243065,10,short,,,0
+e6deab5e0b,16,endpoint or middle visibility,,,0
+e6f065f2b9,20,small displacement,,,0
+e71629e7b5,20,endpoint or middle visibility,,,0
+e72a7d7b0b,30,no qualifying axis combination,,,0
+e72f6104e1,19,no qualifying axis combination,,,0
+e75a466eea,15,small displacement,,,0
+e76c55933f,30,small displacement,,,0
+e7784ec8ad,36,small displacement,,,0
+e78922e5e6,10,short,,,0
+e78d450a9c,19,endpoint or middle visibility,,,0
+e7c6354e77,19,no qualifying axis combination,,,0
+e7c8de1fce,30,small displacement,,,0
+e7ea10db28,30,eligible,1,,1
+e803918710,36,small displacement,,,0
+e8073a140b,36,small displacement,,,0
+e828dd02db,30,small displacement,,,0
+e845994987,30,eligible,2,,2
+e8485a2615,20,no qualifying axis combination,,,0
+e85c5118a7,36,eligible,1,,1
+e88b6736e4,36,no qualifying axis combination,,,0
+e8962324e3,19,interior visibility,,,0
+e8b3018d36,19,no qualifying axis combination,,,0
+e8cee8bf0b,30,eligible,1,,1
+e8d97ebece,29,small displacement,,,0
+e8da49ea6a,20,eligible,1,,1
+e8ed1a3ccf,36,endpoint or middle visibility,,,0
+e8f7904326,15,no qualifying axis combination,,,0
+e8f8341dec,36,no qualifying axis combination,,,0
+e8fa21eb13,36,no qualifying axis combination,,,0
+e90c10fc4c,30,endpoint or middle visibility,,,0
+e914b8cac8,36,small displacement,,,0
+e92b6bfea4,10,short,,,0
+e92e1b7623,30,eligible,1,,1
+e93f83e512,19,no qualifying axis combination,,,0
+e9422ad240,10,short,,,0
+e9460b55f9,36,eligible,1,,1
+e9502628f6,36,small displacement,,,0
+e950befd5f,36,small displacement,,,0
+e9582bdd1b,19,no qualifying axis combination,,,0
+e95e5afe0f,20,no qualifying axis combination,,,0
+e97cfac475,20,eligible,2,1-2-1,2
+e98d57d99c,19,no qualifying axis combination,,,0
+e98eda8978,19,endpoint or middle visibility,,,0
+e99706b555,9,short,,,0
+e9bc0760ba,19,no qualifying axis combination,,,0
+e9d3c78bf3,18,eligible,1 2,,2
+e9ec1b7ea8,29,endpoint or middle visibility,,,0
+ea065cc205,36,eligible,1 2,,2
+ea138b6617,30,eligible,1,,1
+ea16d3fd48,36,no qualifying axis combination,,,0
+ea2545d64b,36,small displacement,,,0
+ea286a581c,30,small displacement,,,0
+ea320da917,20,no qualifying axis combination,,,0
+ea345f3627,19,small displacement,,,0
+ea3b94a591,36,eligible,1,,1
+ea444a37eb,15,eligible,1,,3
+ea4a01216b,36,small displacement,,,0
+ea5672ffa8,17,endpoint or middle visibility,,,0
+eaa99191cb,30,eligible,1,,1
+eaab4d746c,19,small displacement,,,0
+eac7a59bc1,30,small displacement,,,0
+ead5d3835a,20,eligible,1 3 2,,3
+eaec65cfa7,36,eligible,1,,1
+eaed1a87be,36,no qualifying axis combination,,,0
+eb2f821c6f,36,small displacement,,,0
+eb383cb82e,19,small displacement,,,0
+eb6992fe02,30,small displacement,,,0
+eb6ac20a01,19,no qualifying axis combination,,,0
+eb6d7ab39e,20,no qualifying axis combination,,,0
+eb7921facd,36,eligible,1,,1
+eb8fce51a6,36,small displacement,,,0
+ebbb90e9f9,19,endpoint or middle visibility,,,0
+ebbf5c9ee1,36,no qualifying axis combination,,,0
+ebc4ec32e6,19,eligible,2 1,,2
+ebe56e5ef8,36,no qualifying axis combination,,,0
+ec1299aee4,20,small displacement,,,0
+ec139ff675,36,eligible,1,,1
+ec193e1a01,36,no qualifying axis combination,,,0
+ec28252938,30,small displacement,,,0
+ec387be051,36,no qualifying axis combination,,,0
+ec3d4fac00,19,no qualifying axis combination,,,0
+ec4186ce12,19,no qualifying axis combination,,,0
+ec579c2f96,19,small displacement,,,0
+ecae59b782,36,endpoint or middle visibility,,,0
+ecb33a0448,36,no qualifying axis combination,,,0
+ece6bc9e92,30,small displacement,,,0
+ecfedd4035,19,no qualifying axis combination,,,0
+ecfff22fd6,36,eligible,2,,1
+ed3291c3d6,36,eligible,1,,1
+ed3cd5308d,35,eligible,1,,1
+ed3e6fc1a5,36,small displacement,,,0
+ed72ae8825,36,eligible,1,,1
+ed7455da68,19,endpoint or middle visibility,,,0
+ed844e879f,30,endpoint or middle visibility,,,0
+ed8f814b2b,19,no qualifying axis combination,,,0
+ed911a1f63,36,no qualifying axis combination,,,0
+ed9ff4f649,36,endpoint or middle visibility,,,0
+eda8ab984b,36,eligible,1,,2
+edb8878849,20,small displacement,,,0
+edbfdfe1b4,36,eligible,1,,2
+edd22c46a2,20,eligible,1,,1
+edd663afa3,36,endpoint or middle visibility,,,0
+ede3552eae,20,eligible,2 1,,2
+edeab61ee0,35,eligible,1,,1
+ee07583fc0,30,small displacement,,,0
+ee316eaed6,19,eligible,1,1-2-0,2
+ee3f509537,30,no qualifying axis combination,,,0
+ee40a1e491,19,eligible,1,,1
+ee4bf100f1,36,no qualifying axis combination,,,0
+ee6f9b01f9,36,eligible,1,,1
+ee947ed771,20,endpoint or middle visibility,,,0
+ee9706ac7f,19,eligible,1,,1
+ee9a7840ae,36,eligible,1,1-2-0,2
+eeb90cb569,36,small displacement,,,0
+eebf45e5c5,19,small displacement,,,0
+eeed0c7d73,18,eligible,1,,1
+ef0061a309,20,eligible,1,,1
+ef07f1a655,20,eligible,1,,2
+ef0a8e8f35,12,short,,,0
+ef232a2aed,30,no qualifying axis combination,,,0
+ef308ad2e9,36,no qualifying axis combination,,,0
+ef44945428,20,small displacement,,,0
+ef45ce3035,36,no qualifying axis combination,,,0
+ef5dde449d,36,eligible,2,,1
+ef5e770988,29,small displacement,,,0
+ef6359cea3,20,no qualifying axis combination,,,0
+ef65268834,36,small displacement,,,0
+ef6cb5eae0,18,no qualifying axis combination,,,0
+ef78972bc2,30,interior visibility,,,1
+ef8cfcfc4f,17,small displacement,,,0
+ef96501dd0,30,no qualifying axis combination,,,0
+ef9a2e976b,19,eligible,2 1 3,,3
+efb24f950f,36,endpoint or middle visibility,,,0
+efce0c1868,35,eligible,3,,2
+efe5ac6901,19,no qualifying axis combination,,,0
+efe828affa,36,small displacement,,,0
+efea4e0523,29,no qualifying axis combination,,,0
+f0268aa627,36,small displacement,,,0
+f0483250c8,36,eligible,1,,1
+f04cf99ee6,13,short,,,0
+f05b189097,20,eligible,,1-2-0,2
+f08928c6d3,20,small displacement,,,0
+f09d74856f,30,small displacement,,,0
+f0a7607d63,36,no qualifying axis combination,,,0
+f0ad38da27,15,no qualifying axis combination,,,0
+f0c34e1213,19,no qualifying axis combination,,,0
+f0c7f86c29,36,no qualifying axis combination,,,0
+f0dfa18ba7,30,eligible,1,1-2-0,2
+f0eb3179f7,36,eligible,,1-2-0,2
+f119bab27d,30,eligible,1,,1
+f14409b6a3,36,no qualifying axis combination,,,0
+f1489baff4,18,eligible,3 2 1,,3
+f14c18cf6a,36,small displacement,,,0
+f15c607b92,31,eligible,1,,2
+f1af214222,20,no qualifying axis combination,,,0
+f1b77bd309,36,small displacement,,,0
+f1ba9e1a3e,36,no qualifying axis combination,,,0
+f1d99239eb,14,short,,,0
+f1dc710cf4,36,no qualifying axis combination,,,0
+f1ec5c08fa,20,eligible,1,,1
+f22648fe12,36,no qualifying axis combination,,,0
+f22d21f1f1,29,eligible,1 2 5 4,2-5-1 4-5-1 1-5-1 1-4-0 1-2-0 3-5-1 1-5-0,5
+f233257395,19,eligible,1,,2
+f23e95dbe5,20,no qualifying axis combination,,,0
+f2445b1572,30,small displacement,,,0
+f253b3486d,28,small displacement,,,0
+f277c7a6a4,19,no qualifying axis combination,,,0
+f2ab2b84d6,18,no qualifying axis combination,,,0
+f2b7c9b1f3,30,no qualifying axis combination,,,0
+f2b83d5ce5,36,no qualifying axis combination,,,0
+f2c276018f,30,eligible,1,,1
+f2cfd94d64,30,no qualifying axis combination,,,0
+f2dd6e3add,30,no qualifying axis combination,,,0
+f2e7653f16,36,no qualifying axis combination,,,0
+f2f333ad06,20,no qualifying axis combination,,,0
+f2f55d6713,35,eligible,,3-4-0 2-4-0,4
+f2fdb6abec,31,endpoint or middle visibility,,,0
+f305a56d9f,10,short,,,0
+f3085d6570,20,no qualifying axis combination,,,0
+f3325c3338,36,no qualifying axis combination,,,0
+f3400f1204,36,no qualifying axis combination,,,0
+f34497c932,20,no qualifying axis combination,,,0
+f34a56525e,19,eligible,1,,1
+f36483c824,20,no qualifying axis combination,,,0
+f3704d5663,19,eligible,1,,1
+f3734c4913,30,no qualifying axis combination,,,0
+f38e5aa5b4,18,eligible,,1-3-0,2
+f3986fba44,36,no qualifying axis combination,,,0
+f3a0ffc7d9,30,no qualifying axis combination,,,0
+f3b24a7d28,20,endpoint or middle visibility,,,0
+f3e6c35ec3,36,no qualifying axis combination,,,0
+f3fc0ea80b,20,no qualifying axis combination,,,0
+f40a683fbe,36,no qualifying axis combination,,,0
+f4207ca554,36,eligible,1,,1
+f4377499c2,30,small displacement,,,0
+f46184f393,29,no qualifying axis combination,,,0
+f46c2d0a6d,36,no qualifying axis combination,,,0
+f46c364dca,36,no qualifying axis combination,,,0
+f46f7a0b63,36,small displacement,,,0
+f46fe141b0,19,no qualifying axis combination,,,0
+f470b9aeb0,36,small displacement,,,0
+f47eb7437f,20,eligible,1,,2
+f48b535719,19,small displacement,,,0
+f49e4866ac,36,small displacement,,,0
+f4aa882cfd,36,endpoint or middle visibility,,,0
+f4daa3dbd5,20,no qualifying axis combination,,,0
+f4dd51ac35,19,no qualifying axis combination,,,0
+f507a1b9dc,20,eligible,1,,1
+f51c5ac84b,18,no qualifying axis combination,,,0
+f52104164b,36,no qualifying axis combination,,,0
+f54c67b9bb,20,eligible,2,2-3-0 1-3-0,3
+f5966cadd2,36,small displacement,,,0
+f5bddf5598,19,eligible,2,,2
+f5d85cfd17,19,no qualifying axis combination,,,0
+f5e2e7d6a0,20,small displacement,,,0
+f5f051e9b4,36,small displacement,,,0
+f5f8a93a76,30,eligible,1,,1
+f6283e8af5,20,no qualifying axis combination,,,0
+f635e9568b,36,eligible,1,1-2-1,2
+f6474735be,29,eligible,1,,1
+f659251be2,30,eligible,1,,1
+f66981af4e,20,eligible,3,2-3-1,3
+f6708fa398,18,no qualifying axis combination,,,0
+f697fe8e8f,20,no qualifying axis combination,,,0
+f6adb12c42,16,eligible,1,,1
+f6c7906ca4,36,small displacement,,,0
+f6cd0a8016,29,small displacement,,,0
+f6d6f15ae7,29,endpoint or middle visibility,,,0
+f6e501892c,19,eligible,2,,2
+f6f59d986f,36,eligible,1,,1
+f6fe8c90a5,36,small displacement,,,0
+f714160545,29,no qualifying axis combination,,,0
+f74c3888d7,36,eligible,1,,1
+f7782c430e,30,no qualifying axis combination,,,0
+f7783ae5f2,20,small displacement,,,0
+f77ab47923,20,small displacement,,,0
+f788a98327,19,eligible,1,,1
+f7961ac1f0,20,no qualifying axis combination,,,0
+f7a71e7574,30,endpoint or middle visibility,,,0
+f7a8521432,36,no qualifying axis combination,,,0
+f7afbf4947,29,no qualifying axis combination,,,0
+f7b7cd5f44,17,no qualifying axis combination,,,0
+f7cf4b4a39,19,eligible,1,,2
+f7d49799ad,30,small displacement,,,0
+f7e0c9bb83,36,eligible,1,,1
+f7e5b84928,20,no qualifying axis combination,,,0
+f7e6bd58be,20,eligible,1,,1
+f7f2a38ac6,20,small displacement,,,0
+f7f6cb2d6d,30,small displacement,,,0
+f83f19e796,16,endpoint or middle visibility,,,0
+f85796a921,19,no qualifying axis combination,,,0
+f8603c26b2,35,small displacement,,,0
+f8819b42ec,29,eligible,1,,2
+f891f8eaa1,20,no qualifying axis combination,,,0
+f89288d10c,19,no qualifying axis combination,,,0
+f895ae8cc1,36,eligible,1,,1
+f8af30d4b6,20,no qualifying axis combination,,,0
+f8b4ac12f1,35,eligible,2,,1
+f8c3fb2b01,36,interior visibility,,,1
+f8c8de2764,36,no qualifying axis combination,,,0
+f8db369b40,19,no qualifying axis combination,,,0
+f8fcb6a78c,36,small displacement,,,0
+f94aafdeef,36,no qualifying axis combination,,,0
+f95d217b70,20,no qualifying axis combination,,,0
+f9681d5103,19,eligible,1,,1
+f9750192a4,19,small displacement,,,0
+f9823a32c2,20,small displacement,,,0
+f991ddb4c2,20,small displacement,,,0
+f99d535567,20,eligible,4,,1
+f9ae3d98b7,29,small displacement,,,0
+f9b6217959,19,no qualifying axis combination,,,0
+f9bd1fabf5,20,eligible,1,,1
+f9c68eaa64,36,small displacement,,,0
+f9d3e04c4f,19,no qualifying axis combination,,,0
+f9daf64494,35,eligible,1,,1
+f9e4cc5a0a,20,eligible,2 1,1-2-0,2
+f9ea6b7f31,20,eligible,2,,1
+f9f3852526,36,eligible,3 2,,2
+fa04c615cf,25,endpoint or middle visibility,,,0
+fa08e00a56,36,eligible,2,1-2-1,2
+fa4370d74d,36,small displacement,,,0
+fa67744af3,36,interior visibility,,,1
+fa88d48a92,30,no qualifying axis combination,,,0
+fa8b904cc9,19,no qualifying axis combination,,,0
+fa9526bdf1,30,small displacement,,,0
+fa9b9d2426,30,no qualifying axis combination,,,0
+fad633fbe1,30,endpoint or middle visibility,,,0
+faf5222dc3,19,small displacement,,,0
+faff0e15f1,36,eligible,2,1-2-0,2
+fb08c64e8c,36,small displacement,,,0
+fb23455a7f,30,small displacement,,,0
+fb2e19fa6e,36,eligible,1,,1
+fb34dfbb77,36,no qualifying axis combination,,,0
+fb47fcea1e,20,no qualifying axis combination,,,0
+fb49738155,36,small displacement,,,0
+fb4cbc514b,15,endpoint or middle visibility,,,0
+fb4e6062f7,36,eligible,1,,1
+fb5ba7ad6e,20,no qualifying axis combination,,,0
+fb63cd1236,20,small displacement,,,0
+fb81157a07,36,small displacement,,,0
+fb92abdaeb,36,small displacement,,,0
+fba22a6848,19,eligible,1,,3
+fbaca0c9df,36,interior visibility,,,0
+fbc645f602,20,eligible,1,,1
+fbd77444cd,20,small displacement,,,0
+fbe53dc8e8,20,small displacement,,,0
+fbe541dd73,20,no qualifying axis combination,,,0
+fbe8488798,19,no qualifying axis combination,,,0
+fbfd25174f,20,small displacement,,,0
+fc28cb305e,20,eligible,1,1-2-0,2
+fc33b1ffd6,30,small displacement,,,0
+fc6186f0bb,36,small displacement,,,0
+fc918e3a40,30,small displacement,,,0
+fc96cda9d8,30,no qualifying axis combination,,,0
+fc9832eea4,30,no qualifying axis combination,,,0
+fcb10d0f81,36,eligible,1,,2
+fcd20a2509,36,eligible,1,,1
+fcf637e3ab,19,no qualifying axis combination,,,0
+fcfd81727f,20,no qualifying axis combination,,,0
+fd31890379,36,no qualifying axis combination,,,0
+fd33551c28,29,no qualifying axis combination,,,0
+fd542da05e,29,no qualifying axis combination,,,0
+fd6789b3fe,36,eligible,2,,1
+fd77828200,36,small displacement,,,0
+fd7af75f4d,30,no qualifying axis combination,,,0
+fdb28d0fbb,30,small displacement,,,0
+fdb3d1fb1e,16,no qualifying axis combination,,,0
+fdb8b04124,20,small displacement,,,0
+fdc6e3d581,19,no qualifying axis combination,,,0
+fdfce7e6fc,36,no qualifying axis combination,,,0
+fe0f76d41b,36,eligible,1,,1
+fe24b0677d,36,no qualifying axis combination,,,0
+fe3c02699d,29,small displacement,,,0
+fe58b48235,20,eligible,1,,1
+fe6a5596b8,19,no qualifying axis combination,,,0
+fe6c244f63,14,short,,,0
+fe7afec086,36,small displacement,,,0
+fe985d510a,29,eligible,1,,1
+fe9db35d15,20,no qualifying axis combination,,,0
+fea8ffcd36,29,eligible,1,,1
+feb1080388,36,small displacement,,,0
+fed208bfca,36,eligible,1,,1
+feda5ad1c2,36,small displacement,,,0
+feec95b386,19,no qualifying axis combination,,,0
+ff15a5eff6,29,endpoint or middle visibility,,,0
+ff204daf4b,20,no qualifying axis combination,,,0
+ff25f55852,36,eligible,1,,2
+ff2ada194f,36,no qualifying axis combination,,,0
+ff2ce142e8,20,small displacement,,,0
+ff49d36d20,36,small displacement,,,0
+ff5a1ec4f3,36,eligible,2,1-3-0 1-2-0 2-4-1,4
+ff66152b25,36,no qualifying axis combination,,,0
+ff692fdc56,36,eligible,2,,1
+ff773b1a1e,20,small displacement,,,0
+ff97129478,29,small displacement,,,0
+ffb904207d,36,small displacement,,,0
+ffc43fc345,29,eligible,3,,1
+fffe5f8df6,36,eligible,1,,1

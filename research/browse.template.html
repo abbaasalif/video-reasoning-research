@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Video reasoning · Research log</title>
+<style>
+:root{--ink:#142a32;--muted:#526570;--link:#006459;--rule:#d6dedb;--wash:#e0eee9;--bg:#fafbf8;--white:#fff;--quiet:#f1f4f1}
+*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.57 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}a{color:var(--link);text-underline-offset:3px}button,input{font:inherit;color:inherit}button{cursor:pointer;border:none;background:transparent}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #148675;outline-offset:3px}button:hover,summary:hover{background:var(--quiet)}
+header{background:var(--ink);color:white}header>div,.wrap,footer{max-width:1220px;margin:auto;padding:0 30px}
+header>div{display:flex;align-items:center;gap:24px}.brand{margin-right:auto;font-weight:650;display:flex;gap:11px;align-items:center;padding:14px 0}.mark{display:inline-flex;align-items:end;gap:3px;height:23px}.mark i{display:block;width:5px;background:#a5e4d5;border-radius:1px;height:11px}.mark i:nth-child(2){height:21px}.mark i:nth-child(3){height:16px}
+.tabs{display:flex;gap:5px}.tabs button{border-bottom:3px solid transparent;padding:17px 14px 14px;font-size:15px;color:#cad7d6}.tabs button:hover{background:#263d46}.tabs .on{border-color:#94d7c8;color:white}
+.wrap{margin-top:37px}.intro{display:flex;align-items:baseline;gap:20px;justify-content:space-between}.eyebrow{font-size:12px;letter-spacing:.085em;text-transform:uppercase;font-weight:650;color:var(--muted)}
+h1,h2,h3,h4{line-height:1.2;margin:0;letter-spacing:-.035em;font-weight:630}h1,h2{font-family:Georgia,serif;font-weight:normal;font-size:clamp(32px,4.4vw,54px)}.lead{max-width:955px;font-size:17px;margin:13px 0 28px}.lead strong{font-weight:620}
+.search{display:flex;gap:24px;align-items:center;margin-bottom:25px}label{display:flex;flex:1;background:white;border:1px solid #afbeb8;border-radius:6px;padding:12px 16px;align-items:center;gap:10px}input{min-width:0;width:100%;padding:2px;border:none;background:none;font-size:17px}label:focus-within{outline:2px solid var(--link)}label input:focus-visible{outline:none}svg{flex:0 0 auto}.clear{font-size:14px;text-decoration:underline;color:var(--link);white-space:nowrap}
+.list{display:grid;grid-template-columns:238px minmax(0,1fr);gap:42px}.sidenav{display:flex;flex-direction:column;gap:5px;position:sticky;top:20px;align-self:start}.sidenav .eyebrow{margin-bottom:4px}.sidenav button{display:flex;justify-content:space-between;gap:8px;text-align:left;border-radius:5px;align-items:baseline;line-height:1.38;padding:10px 11px;font-size:14px}.sidenav button.on{color:#055247;background:var(--wash);font-weight:650}.sidenav b{font-size:12px;font-weight:500}
+.stats{display:flex;gap:16px;align-items:center;min-height:41px;border-bottom:1px solid #9fb2ad}.stats a,.stats button{color:var(--link);font-size:14px}.stats span{margin-right:auto;font-weight:620}.row{border-bottom:1px solid var(--rule);background:var(--bg)}
+summary{cursor:pointer;display:grid;grid-template-columns:44px 124px 1fr 16px;align-items:baseline;gap:9px;padding:16px 8px;list-style:none}summary::-webkit-details-marker{display:none}.id{font:600 13px ui-monospace,Consolas,monospace;color:var(--link)}.topic{color:var(--muted);font-size:14px;overflow-wrap:anywhere}.question{font-size:16px;font-weight:580;line-height:1.4}.arrow{justify-self:end;align-self:center}.arrow:after{content:"+";font-size:20px;line-height:1;color:var(--link)}details[open] .arrow:after{content:"−"}details[open]{background:var(--white);box-shadow:inset 3px 0 var(--link)}details[open] summary{padding-bottom:8px}.detail{padding:4px 34px 20px 61px}.detail .eyebrow{font-size:11px}.detail p{margin:6px 0 12px}.links{font-size:14px;color:#697e77}.links a{display:inline-block;margin:1px 3px}.links a:first-child{margin-left:0}
+article{max-width:960px;margin:auto;overflow-wrap:anywhere}article p,article ul{max-width:82ch}article h2{max-width:95%}article h3{font-size:25px;margin-top:40px}article h4{font-size:20px;margin-top:26px}article li{margin:8px 0}code{font:14px/1.45 Consolas,monospace;background:var(--wash);padding:2px 4px;border-radius:2px}.scroll{overflow:auto;border:1px solid var(--rule);border-radius:4px;margin:18px 0}table{border-collapse:collapse;width:100%;font-size:14px;background:white;line-height:1.42}td,th{text-align:left;border-bottom:1px solid var(--rule);padding:10px 11px;vertical-align:top;min-width:85px;overflow-wrap:normal}th{background:var(--wash);font-weight:650}tr:last-child td{border:0}.empty{padding:30px 0}
+footer{display:flex;flex-wrap:wrap;gap:15px;margin:55px auto 32px;color:var(--muted);font-size:13px}footer span{margin-right:auto}[hidden]{display:none!important}
+@media(max-width:930px){.list{grid-template-columns:186px minmax(0,1fr);gap:19px}summary{grid-template-columns:42px 1fr 18px;gap:5px 8px}.question{grid-column:2}.arrow{grid-row:1/3;grid-column:3}.detail{padding:3px 20px 18px 58px}.sidenav button{font-size:13px}.intro{flex-wrap:wrap;gap:8px}}
+@media(max-width:690px){header>div,.wrap,footer{padding:0 17px}header>div{display:block}.brand{padding-bottom:6px}.tabs button{padding:8px 6px 11px;font-size:14px}.wrap{margin-top:24px}.lead{font-size:15px}.list{display:block}.sidenav{position:static;flex-direction:row;overflow:auto;padding:4px 1px 10px}.sidenav button{white-space:nowrap;background:var(--quiet)}.sidenav .eyebrow{display:none}.search{margin-bottom:10px}.detail{padding:6px 14px 18px 16px}.stats{gap:9px}.stats span{font-size:14px}.stats button{font-size:13px}.links{line-height:2}.intro{display:block}.eyebrow{margin-top:10px}input{font-size:16px}.scroll{margin-right:-5px}article h3{font-size:22px}}
+@media print{header,.search,.sidenav,.stats,footer,.arrow{display:none}.list{display:block}details{break-inside:avoid}.scroll{overflow:visible}body{font-size:12px}td,th{font-size:10px;min-width:unset;padding:5px}.wrap{padding:0}summary{padding:8px}.detail{padding:3px 12px 12px}article h3{break-after:avoid}}
+#log,#notes,#validation{scroll-margin-top:140px}
+</style></head>
+<body>
+<header><div><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Video reasoning</div>
+<nav class="tabs" aria-label="Views"><button data-tab="log" class="on">Research log</button><button data-tab="notes">Research notes</button><button data-tab="validation">Evidence checks</button></nav></div></header>
+<main class="wrap">
+<section id="log">
+<div class="intro"><h1>What have we tried?</h1><div class="eyebrow">Reviewed @@REVIEW@@</div></div>
+<p class="lead"><strong>Are we going in circles?</strong> @@SUMMARY@@</p>
+<div class="search"><label for="query"><svg width="19" height="19" viewBox="0 0 22 22" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="7"/><path d="M14 14l6 6"/></svg><input type="search" id="query" placeholder="Search by method, study ID or dataset" aria-label="Search the experiment log" autocomplete="off" spellcheck="false"></label><button class="clear" id="clear">Reset</button></div>
+<div class="list">
+<nav class="sidenav" aria-label="Study groups"><div class="eyebrow">Research areas</div>
+<button class="on" data-set="all"><span>All entries</span><b>@@TOTAL@@</b></button>@@NAV@@</nav>
+<div><div class="stats"><span id="count" aria-live="polite">@@TOTAL@@ entries</span><button id="expand">Expand results</button></div>
+<div class="empty" hidden>Nothing matches. Try a shorter term or reset the filters.</div>
+@@ITEMS@@
+</div></div></section>
+<article id="notes" hidden>@@NOTES@@</article>
+<article id="validation" hidden>@@VALIDATION@@</article>
+</main>
+<footer><span>Built from the local Markdown log. Search stays on this device.</span>
+<a href="../RESEARCH_LOG.md">Original log</a><a href="NOTES.md">Notes file</a><a href="VALIDATION.md">Checks file</a></footer>
+<script>
+"use strict";
+const $ = s => document.querySelector(s), all = s => [...document.querySelectorAll(s)];
+const rows = all('.row'), tabs = all('.tabs button'), filters = all('.sidenav button'), input = $('#query');
+const normalize = x => x.toLowerCase().replaceAll('²','2').replace(/\b(self|fine|arc)\s+(?=supervi|tun|evol|sort)/g,'$1').replace(/[-_]/g,'').replace(/[^a-z0-9.]+/g,' ').trim();
+const synonyms = Object.entries(@@ALIASES@@).map(([k,v])=>normalize(k+' '+v).split(' '));
+let group = 'all';
+for (const row of rows) {
+    row.keywords=normalize(Array.from(row.querySelectorAll('.topic,.question,.eyebrow,p')).map(el=>el.textContent).join(' ')+' '+row.id+' '+row.dataset.terms).split(' ');
+    row.addEventListener('toggle', updateButton);
+}
+function selected(){return rows.filter(row=>!row.hidden)}
+function updateButton(){
+    const visible=selected();
+    $('#expand').disabled=!visible.length;
+    $('#expand').textContent=visible.length && visible.every(row=>row.open)?'Collapse results':'Expand results';
+}
+function apply(){
+    const keys=normalize(input.value).split(' ').filter(Boolean);
+    const terms=keys.map(k=>synonyms.find(g=>g.includes(k))||[k]);
+    const study=keys.length===1 && /^e\d{2}$/.test(keys[0]) ? keys[0] : null;
+    const allHits=rows.filter(row=>study ? row.id===study : terms.every(g=>g.some(k=>row.keywords.some(w=>w.startsWith(k)))));
+    for (const row of rows) row.hidden=!allHits.includes(row)||(group!=='all'&&row.dataset.set!==group);
+    const n=selected().length;
+    for(const btn of filters){
+        const active=btn.dataset.set===group;
+        btn.classList.toggle('on',active);btn.setAttribute('aria-pressed',String(active));
+        btn.querySelector('b').textContent=allHits.filter(row=>btn.dataset.set==='all'||btn.dataset.set===row.dataset.set).length;
+    }
+    $('#count').textContent=n+(n===1?' entry':' entries');
+    $('.empty').hidden=!!n;
+    updateButton();
+}
+input.addEventListener('input',apply);
+$('#clear').onclick=()=>{input.value='';group='all';rows.forEach(r=>r.open=false);apply();input.focus()};
+$('#expand').onclick=()=>{const open=selected().some(r=>!r.open);selected().forEach(r=>r.open=open);updateButton()};
+for(const b of filters) b.onclick=()=>{group=b.dataset.set;apply()};
+function route(){
+    const key=location.hash.slice(1);
+    const tab=['notes','validation'].includes(key)?key:'log';
+    for(const t of tabs){
+        const active=t.dataset.tab===tab;
+        t.classList.toggle('on',active);
+        t.setAttribute('aria-pressed',String(active));
+        document.getElementById(t.dataset.tab).hidden=!active;
+    }
+    const row=rows.find(r=>r.id===key);
+    if(row){input.value='';group='all';apply();row.open=true;row.scrollIntoView({block:'center'})}
+    else scrollTo(0,0);
+}
+for(const t of tabs) t.onclick=()=>{location.hash=t.dataset.tab;route()};
+window.addEventListener('hashchange',route);
+apply();route();
+</script>
+</body></html>

@@ -1,0 +1,337 @@
+﻿model,id,task,source,answer,prediction,correct
+claude,S01-08-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+claude,S01-08-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+claude,S01-16-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+claude,S01-16-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+claude,S02-08-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+claude,S02-08-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+claude,S02-16-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+claude,S02-16-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+claude,S03-08-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+claude,S03-08-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+claude,S03-16-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+claude,S03-16-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+claude,S04-08-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+claude,S04-08-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+claude,S04-16-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+claude,S04-16-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+claude,S05-08-1,count,deterministic OpenCV,"5,4","5,4",1
+claude,S05-08-2,count,deterministic OpenCV,"5,4","5,4",1
+claude,S05-16-1,count,deterministic OpenCV,"5,4","5,4",1
+claude,S05-16-2,count,deterministic OpenCV,"5,4","5,4",1
+claude,S06-08-1,count,deterministic OpenCV,"3,6","3,6",1
+claude,S06-08-2,count,deterministic OpenCV,"3,6","3,6",1
+claude,S06-16-1,count,deterministic OpenCV,"3,6","3,6",1
+claude,S06-16-2,count,deterministic OpenCV,"3,6","3,6",1
+claude,S07-08-1,count,deterministic OpenCV,"6,5","6,5",1
+claude,S07-08-2,count,deterministic OpenCV,"6,5","6,5",1
+claude,S07-16-1,count,deterministic OpenCV,"6,5","6,5",1
+claude,S07-16-2,count,deterministic OpenCV,"6,5","6,5",1
+claude,S08-08-1,count,deterministic OpenCV,"4,3","4,3",1
+claude,S08-08-2,count,deterministic OpenCV,"4,3","4,3",1
+claude,S08-16-1,count,deterministic OpenCV,"4,3","4,3",1
+claude,S08-16-2,count,deterministic OpenCV,"4,3","4,3",1
+claude,T01-0,motion,deterministic OpenCV,RED,RED,1
+claude,T01-1,motion,deterministic OpenCV,BLUE,BLUE,1
+claude,T02-0,motion,deterministic OpenCV,BLUE,BLUE,1
+claude,T02-1,motion,deterministic OpenCV,RED,RED,1
+claude,T03-0,motion,deterministic OpenCV,BLUE,BLUE,1
+claude,T03-1,motion,deterministic OpenCV,RED,RED,1
+claude,T04-0,motion,deterministic OpenCV,RED,RED,1
+claude,T04-1,motion,deterministic OpenCV,BLUE,BLUE,1
+claude,T05-0,motion,deterministic OpenCV,RED,RED,1
+claude,T05-1,motion,deterministic OpenCV,BLUE,BLUE,1
+claude,T06-0,motion,deterministic OpenCV,BLUE,BLUE,1
+claude,T06-1,motion,deterministic OpenCV,RED,RED,1
+claude,T07-0,motion,deterministic OpenCV,BLUE,BLUE,1
+claude,T07-1,motion,deterministic OpenCV,RED,RED,1
+claude,T08-0,motion,deterministic OpenCV,RED,RED,1
+claude,T08-1,motion,deterministic OpenCV,BLUE,BLUE,1
+gemini,S01-08-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+gemini,S01-08-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+gemini,S01-16-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+gemini,S01-16-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+gemini,S02-08-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+gemini,S02-08-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+gemini,S02-16-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+gemini,S02-16-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+gemini,S03-08-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+gemini,S03-08-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+gemini,S03-16-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+gemini,S03-16-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+gemini,S04-08-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+gemini,S04-08-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+gemini,S04-16-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+gemini,S04-16-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+gemini,S05-08-1,count,deterministic OpenCV,"5,4","5,4",1
+gemini,S05-08-2,count,deterministic OpenCV,"5,4","5,4",1
+gemini,S05-16-1,count,deterministic OpenCV,"5,4","5,4",1
+gemini,S05-16-2,count,deterministic OpenCV,"5,4","5,4",1
+gemini,S06-08-1,count,deterministic OpenCV,"3,6","3,6",1
+gemini,S06-08-2,count,deterministic OpenCV,"3,6","3,6",1
+gemini,S06-16-1,count,deterministic OpenCV,"3,6","3,6",1
+gemini,S06-16-2,count,deterministic OpenCV,"3,6","3,6",1
+gemini,S07-08-1,count,deterministic OpenCV,"6,5","6,5",1
+gemini,S07-08-2,count,deterministic OpenCV,"6,5","6,5",1
+gemini,S07-16-1,count,deterministic OpenCV,"6,5","6,5",1
+gemini,S07-16-2,count,deterministic OpenCV,"6,5","6,5",1
+gemini,S08-08-1,count,deterministic OpenCV,"4,3","4,3",1
+gemini,S08-08-2,count,deterministic OpenCV,"4,3","4,3",1
+gemini,S08-16-1,count,deterministic OpenCV,"4,3","4,3",1
+gemini,S08-16-2,count,deterministic OpenCV,"4,3","4,3",1
+gemini,T01-0,motion,deterministic OpenCV,RED,RED,1
+gemini,T01-1,motion,deterministic OpenCV,BLUE,BLUE,1
+gemini,T02-0,motion,deterministic OpenCV,BLUE,BLUE,1
+gemini,T02-1,motion,deterministic OpenCV,RED,RED,1
+gemini,T03-0,motion,deterministic OpenCV,BLUE,BLUE,1
+gemini,T03-1,motion,deterministic OpenCV,RED,RED,1
+gemini,T04-0,motion,deterministic OpenCV,RED,RED,1
+gemini,T04-1,motion,deterministic OpenCV,BLUE,BLUE,1
+gemini,T05-0,motion,deterministic OpenCV,RED,RED,1
+gemini,T05-1,motion,deterministic OpenCV,BLUE,BLUE,1
+gemini,T06-0,motion,deterministic OpenCV,BLUE,BLUE,1
+gemini,T06-1,motion,deterministic OpenCV,RED,RED,1
+gemini,T07-0,motion,deterministic OpenCV,BLUE,BLUE,1
+gemini,T07-1,motion,deterministic OpenCV,RED,RED,1
+gemini,T08-0,motion,deterministic OpenCV,RED,RED,1
+gemini,T08-1,motion,deterministic OpenCV,BLUE,BLUE,1
+gpt,S01-08-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+gpt,S01-08-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+gpt,S01-16-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+gpt,S01-16-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+gpt,S02-08-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+gpt,S02-08-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+gpt,S02-16-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+gpt,S02-16-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+gpt,S03-08-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+gpt,S03-08-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+gpt,S03-16-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+gpt,S03-16-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+gpt,S04-08-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+gpt,S04-08-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+gpt,S04-16-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+gpt,S04-16-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+gpt,S05-08-1,count,deterministic OpenCV,"5,4","5,4",1
+gpt,S05-08-2,count,deterministic OpenCV,"5,4","5,4",1
+gpt,S05-16-1,count,deterministic OpenCV,"5,4","5,4",1
+gpt,S05-16-2,count,deterministic OpenCV,"5,4","5,4",1
+gpt,S06-08-1,count,deterministic OpenCV,"3,6","3,6",1
+gpt,S06-08-2,count,deterministic OpenCV,"3,6","3,6",1
+gpt,S06-16-1,count,deterministic OpenCV,"3,6","3,6",1
+gpt,S06-16-2,count,deterministic OpenCV,"3,6","3,6",1
+gpt,S07-08-1,count,deterministic OpenCV,"6,5","6,5",1
+gpt,S07-08-2,count,deterministic OpenCV,"6,5","6,5",1
+gpt,S07-16-1,count,deterministic OpenCV,"6,5","6,5",1
+gpt,S07-16-2,count,deterministic OpenCV,"6,5","6,5",1
+gpt,S08-08-1,count,deterministic OpenCV,"4,3","4,3",1
+gpt,S08-08-2,count,deterministic OpenCV,"4,3","4,3",1
+gpt,S08-16-1,count,deterministic OpenCV,"4,3","4,3",1
+gpt,S08-16-2,count,deterministic OpenCV,"4,3","4,3",1
+gpt,T01-0,motion,deterministic OpenCV,RED,RED,1
+gpt,T01-1,motion,deterministic OpenCV,BLUE,BLUE,1
+gpt,T02-0,motion,deterministic OpenCV,BLUE,BLUE,1
+gpt,T02-1,motion,deterministic OpenCV,RED,RED,1
+gpt,T03-0,motion,deterministic OpenCV,BLUE,BLUE,1
+gpt,T03-1,motion,deterministic OpenCV,RED,RED,1
+gpt,T04-0,motion,deterministic OpenCV,RED,RED,1
+gpt,T04-1,motion,deterministic OpenCV,BLUE,BLUE,1
+gpt,T05-0,motion,deterministic OpenCV,RED,RED,1
+gpt,T05-1,motion,deterministic OpenCV,BLUE,BLUE,1
+gpt,T06-0,motion,deterministic OpenCV,BLUE,BLUE,1
+gpt,T06-1,motion,deterministic OpenCV,RED,RED,1
+gpt,T07-0,motion,deterministic OpenCV,BLUE,BLUE,1
+gpt,T07-1,motion,deterministic OpenCV,RED,RED,1
+gpt,T08-0,motion,deterministic OpenCV,RED,RED,1
+gpt,T08-1,motion,deterministic OpenCV,BLUE,BLUE,1
+muse,S01-08-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+muse,S01-08-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+muse,S01-16-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+muse,S01-16-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+muse,S02-08-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+muse,S02-08-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+muse,S02-16-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+muse,S02-16-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+muse,S03-08-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+muse,S03-08-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+muse,S03-16-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+muse,S03-16-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+muse,S04-08-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+muse,S04-08-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+muse,S04-16-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+muse,S04-16-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+muse,S05-08-1,count,deterministic OpenCV,"5,4","5,4",1
+muse,S05-08-2,count,deterministic OpenCV,"5,4","5,4",1
+muse,S05-16-1,count,deterministic OpenCV,"5,4","5,4",1
+muse,S05-16-2,count,deterministic OpenCV,"5,4","5,4",1
+muse,S06-08-1,count,deterministic OpenCV,"3,6","3,6",1
+muse,S06-08-2,count,deterministic OpenCV,"3,6","3,6",1
+muse,S06-16-1,count,deterministic OpenCV,"3,6","3,6",1
+muse,S06-16-2,count,deterministic OpenCV,"3,6","3,6",1
+muse,S07-08-1,count,deterministic OpenCV,"6,5","6,5",1
+muse,S07-08-2,count,deterministic OpenCV,"6,5","6,5",1
+muse,S07-16-1,count,deterministic OpenCV,"6,5","6,5",1
+muse,S07-16-2,count,deterministic OpenCV,"6,5","6,5",1
+muse,S08-08-1,count,deterministic OpenCV,"4,3","4,3",1
+muse,S08-08-2,count,deterministic OpenCV,"4,3","4,3",1
+muse,S08-16-1,count,deterministic OpenCV,"4,3","4,3",1
+muse,S08-16-2,count,deterministic OpenCV,"4,3","4,3",1
+muse,T01-0,motion,deterministic OpenCV,RED,RED,1
+muse,T01-1,motion,deterministic OpenCV,BLUE,BLUE,1
+muse,T02-0,motion,deterministic OpenCV,BLUE,BLUE,1
+muse,T02-1,motion,deterministic OpenCV,RED,RED,1
+muse,T03-0,motion,deterministic OpenCV,BLUE,BLUE,1
+muse,T03-1,motion,deterministic OpenCV,RED,RED,1
+muse,T04-0,motion,deterministic OpenCV,RED,RED,1
+muse,T04-1,motion,deterministic OpenCV,BLUE,BLUE,1
+muse,T05-0,motion,deterministic OpenCV,RED,RED,1
+muse,T05-1,motion,deterministic OpenCV,BLUE,BLUE,1
+muse,T06-0,motion,deterministic OpenCV,BLUE,BLUE,1
+muse,T06-1,motion,deterministic OpenCV,RED,RED,1
+muse,T07-0,motion,deterministic OpenCV,BLUE,BLUE,1
+muse,T07-1,motion,deterministic OpenCV,RED,RED,1
+muse,T08-0,motion,deterministic OpenCV,RED,RED,1
+muse,T08-1,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen25,S01-08-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+qwen25,S01-08-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+qwen25,S01-16-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+qwen25,S01-16-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+qwen25,S02-08-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+qwen25,S02-08-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+qwen25,S02-16-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+qwen25,S02-16-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+qwen25,S03-08-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+qwen25,S03-08-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+qwen25,S03-16-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+qwen25,S03-16-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+qwen25,S04-08-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+qwen25,S04-08-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+qwen25,S04-16-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+qwen25,S04-16-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+qwen25,S05-08-1,count,deterministic OpenCV,"5,4","5,4",1
+qwen25,S05-08-2,count,deterministic OpenCV,"5,4","5,4",1
+qwen25,S05-16-1,count,deterministic OpenCV,"5,4","5,4",1
+qwen25,S05-16-2,count,deterministic OpenCV,"5,4","5,4",1
+qwen25,S06-08-1,count,deterministic OpenCV,"3,6","3,6",1
+qwen25,S06-08-2,count,deterministic OpenCV,"3,6","3,6",1
+qwen25,S06-16-1,count,deterministic OpenCV,"3,6","3,6",1
+qwen25,S06-16-2,count,deterministic OpenCV,"3,6","3,6",1
+qwen25,S07-08-1,count,deterministic OpenCV,"6,5","6,5",1
+qwen25,S07-08-2,count,deterministic OpenCV,"6,5","6,5",1
+qwen25,S07-16-1,count,deterministic OpenCV,"6,5","6,5",1
+qwen25,S07-16-2,count,deterministic OpenCV,"6,5","6,5",1
+qwen25,S08-08-1,count,deterministic OpenCV,"4,3","4,3",1
+qwen25,S08-08-2,count,deterministic OpenCV,"4,3","4,3",1
+qwen25,S08-16-1,count,deterministic OpenCV,"4,3","4,3",1
+qwen25,S08-16-2,count,deterministic OpenCV,"4,3","4,3",1
+qwen25,T01-0,motion,deterministic OpenCV,RED,RED,1
+qwen25,T01-1,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen25,T02-0,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen25,T02-1,motion,deterministic OpenCV,RED,RED,1
+qwen25,T03-0,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen25,T03-1,motion,deterministic OpenCV,RED,RED,1
+qwen25,T04-0,motion,deterministic OpenCV,RED,RED,1
+qwen25,T04-1,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen25,T05-0,motion,deterministic OpenCV,RED,RED,1
+qwen25,T05-1,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen25,T06-0,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen25,T06-1,motion,deterministic OpenCV,RED,RED,1
+qwen25,T07-0,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen25,T07-1,motion,deterministic OpenCV,RED,RED,1
+qwen25,T08-0,motion,deterministic OpenCV,RED,RED,1
+qwen25,T08-1,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen3,S01-08-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+qwen3,S01-08-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+qwen3,S01-16-1,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+qwen3,S01-16-2,code,model on fused image,YUVHSXMZ,YUVHSXMZ,1
+qwen3,S02-08-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+qwen3,S02-08-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+qwen3,S02-16-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+qwen3,S02-16-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+qwen3,S03-08-1,code,model on fused image,RKVEHZYX,RKVHZYXK,0
+qwen3,S03-08-2,code,model on fused image,RKVEHZYX,RKVHZYXK,0
+qwen3,S03-16-1,code,model on fused image,RKVEHZYX,RKVHZYXK,0
+qwen3,S03-16-2,code,model on fused image,RKVEHZYX,RKVHZYXK,0
+qwen3,S04-08-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+qwen3,S04-08-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+qwen3,S04-16-1,code,model on fused image,TFEYWPND,TFEYWPND,1
+qwen3,S04-16-2,code,model on fused image,TFEYWPND,TFEYWPND,1
+qwen3,S05-08-1,count,deterministic OpenCV,"5,4","5,4",1
+qwen3,S05-08-2,count,deterministic OpenCV,"5,4","5,4",1
+qwen3,S05-16-1,count,deterministic OpenCV,"5,4","5,4",1
+qwen3,S05-16-2,count,deterministic OpenCV,"5,4","5,4",1
+qwen3,S06-08-1,count,deterministic OpenCV,"3,6","3,6",1
+qwen3,S06-08-2,count,deterministic OpenCV,"3,6","3,6",1
+qwen3,S06-16-1,count,deterministic OpenCV,"3,6","3,6",1
+qwen3,S06-16-2,count,deterministic OpenCV,"3,6","3,6",1
+qwen3,S07-08-1,count,deterministic OpenCV,"6,5","6,5",1
+qwen3,S07-08-2,count,deterministic OpenCV,"6,5","6,5",1
+qwen3,S07-16-1,count,deterministic OpenCV,"6,5","6,5",1
+qwen3,S07-16-2,count,deterministic OpenCV,"6,5","6,5",1
+qwen3,S08-08-1,count,deterministic OpenCV,"4,3","4,3",1
+qwen3,S08-08-2,count,deterministic OpenCV,"4,3","4,3",1
+qwen3,S08-16-1,count,deterministic OpenCV,"4,3","4,3",1
+qwen3,S08-16-2,count,deterministic OpenCV,"4,3","4,3",1
+qwen3,T01-0,motion,deterministic OpenCV,RED,RED,1
+qwen3,T01-1,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen3,T02-0,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen3,T02-1,motion,deterministic OpenCV,RED,RED,1
+qwen3,T03-0,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen3,T03-1,motion,deterministic OpenCV,RED,RED,1
+qwen3,T04-0,motion,deterministic OpenCV,RED,RED,1
+qwen3,T04-1,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen3,T05-0,motion,deterministic OpenCV,RED,RED,1
+qwen3,T05-1,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen3,T06-0,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen3,T06-1,motion,deterministic OpenCV,RED,RED,1
+qwen3,T07-0,motion,deterministic OpenCV,BLUE,BLUE,1
+qwen3,T07-1,motion,deterministic OpenCV,RED,RED,1
+qwen3,T08-0,motion,deterministic OpenCV,RED,RED,1
+qwen3,T08-1,motion,deterministic OpenCV,BLUE,BLUE,1
+smol,S01-08-1,code,model on fused image,YUVHSXMZ,?,0
+smol,S01-08-2,code,model on fused image,YUVHSXMZ,?,0
+smol,S01-16-1,code,model on fused image,YUVHSXMZ,?,0
+smol,S01-16-2,code,model on fused image,YUVHSXMZ,?,0
+smol,S02-08-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+smol,S02-08-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+smol,S02-16-1,code,model on fused image,AWTHGURY,AWTHGURY,1
+smol,S02-16-2,code,model on fused image,AWTHGURY,AWTHGURY,1
+smol,S03-08-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+smol,S03-08-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+smol,S03-16-1,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+smol,S03-16-2,code,model on fused image,RKVEHZYX,RKVEHZYX,1
+smol,S04-08-1,code,model on fused image,TFEYWPND,?,0
+smol,S04-08-2,code,model on fused image,TFEYWPND,?,0
+smol,S04-16-1,code,model on fused image,TFEYWPND,?,0
+smol,S04-16-2,code,model on fused image,TFEYWPND,?,0
+smol,S05-08-1,count,deterministic OpenCV,"5,4","5,4",1
+smol,S05-08-2,count,deterministic OpenCV,"5,4","5,4",1
+smol,S05-16-1,count,deterministic OpenCV,"5,4","5,4",1
+smol,S05-16-2,count,deterministic OpenCV,"5,4","5,4",1
+smol,S06-08-1,count,deterministic OpenCV,"3,6","3,6",1
+smol,S06-08-2,count,deterministic OpenCV,"3,6","3,6",1
+smol,S06-16-1,count,deterministic OpenCV,"3,6","3,6",1
+smol,S06-16-2,count,deterministic OpenCV,"3,6","3,6",1
+smol,S07-08-1,count,deterministic OpenCV,"6,5","6,5",1
+smol,S07-08-2,count,deterministic OpenCV,"6,5","6,5",1
+smol,S07-16-1,count,deterministic OpenCV,"6,5","6,5",1
+smol,S07-16-2,count,deterministic OpenCV,"6,5","6,5",1
+smol,S08-08-1,count,deterministic OpenCV,"4,3","4,3",1
+smol,S08-08-2,count,deterministic OpenCV,"4,3","4,3",1
+smol,S08-16-1,count,deterministic OpenCV,"4,3","4,3",1
+smol,S08-16-2,count,deterministic OpenCV,"4,3","4,3",1
+smol,T01-0,motion,deterministic OpenCV,RED,RED,1
+smol,T01-1,motion,deterministic OpenCV,BLUE,BLUE,1
+smol,T02-0,motion,deterministic OpenCV,BLUE,BLUE,1
+smol,T02-1,motion,deterministic OpenCV,RED,RED,1
+smol,T03-0,motion,deterministic OpenCV,BLUE,BLUE,1
+smol,T03-1,motion,deterministic OpenCV,RED,RED,1
+smol,T04-0,motion,deterministic OpenCV,RED,RED,1
+smol,T04-1,motion,deterministic OpenCV,BLUE,BLUE,1
+smol,T05-0,motion,deterministic OpenCV,RED,RED,1
+smol,T05-1,motion,deterministic OpenCV,BLUE,BLUE,1
+smol,T06-0,motion,deterministic OpenCV,BLUE,BLUE,1
+smol,T06-1,motion,deterministic OpenCV,RED,RED,1
+smol,T07-0,motion,deterministic OpenCV,BLUE,BLUE,1
+smol,T07-1,motion,deterministic OpenCV,RED,RED,1
+smol,T08-0,motion,deterministic OpenCV,RED,RED,1
+smol,T08-1,motion,deterministic OpenCV,BLUE,BLUE,1

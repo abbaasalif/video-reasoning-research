@@ -1,0 +1,26 @@
+pattern,label,description,questions,recordings,example
+later_length,Later start read as duration,"For the later start, independent words selected length.",0,0,
+later_end,Later start read as finish,"For the later start, independent words selected end.",820,256,Explore.html#O001/forward/short/start/max
+letters_fix,Joint letter fixed the operation,Map A. The two separate letters gave a wrong program. One letter was exact.,1409,240,Explore.html#O001/forward/short/end/min
+letters_loss,Joint letter lost the operation,Map A. Both independent letter choices were correct. One letter gave a wrong program.,2000,253,Explore.html#O001/forward/short/start/min
+words_fix,Quantity first fixed the operation,Both words were correct together after an independent component failed.,712,256,Explore.html#O001/forward/short/count/min
+words_loss,Quantity first lost the operation,Independent words were correct but the quantity-first path was wrong.,2256,256,Explore.html#O001/forward/short/end/max
+order,Word order changed the operation,Putting the comparison before the quantity changed the selected operation.,4617,256,Explore.html#O001/forward/short/start/max
+reverse_fix,Comparison first fixed the operation,The comparison-first response was exact after independent words missed.,1995,256,Explore.html#O001/forward/short/start/max
+reverse_loss,Comparison first lost the operation,The comparison-first response missed after correct independent words.,1710,255,Explore.html#O001/forward/short/end/max
+incidental,"Right answer, wrong operation",Independent words produced the winning ID using a different calculation.,1595,250,Explore.html#O001/forward/short/count/max
+cancel,Two errors cancelled,Independent words got both components wrong and returned the correct ID.,241,150,Explore.html#O002/forward/short/count/min
+shortcut,The wrong quantity failed,Independent words selected a wrong quantity with the correct comparison and lost the answer.,1298,256,Explore.html#O001/forward/short/start/max
+reassign,Different letters changed the meaning,The full operation differs after only the mapping of the letters changes.,7825,256,Explore.html#O001/forward/short/start/min
+unchanged,"Same letter, different operation",Qwen returned the same joint letter despite a complete reassignment.,2493,248,Explore.html#O001/forward/short/length/min
+copy_error,Could not copy the operation,"With the calculation specified, the joint letter gave a different program on map A.",2621,256,Explore.html#O001/forward/copy/start/min
+tree_gain,Full search fixed the operation,Searching all quantity-first paths recovered the correct operation.,81,61,Explore.html#O001/reverse/short/length/max
+tree_loss,Full search lost the operation,Searching all quantity-first paths lost a correct greedy operation.,23,21,Explore.html#O003/reverse/short/length/max
+direct_only,Direct answer alone succeeded,Direct ID succeeded while the two letter and three plain-word main methods failed.,64,45,Explore.html#O014/forward/alternate/length/min
+all_wrong,All main answers failed,The direct answer and the five main executed answers were wrong.,62,43,Explore.html#O002/reverse/alternate/length/min
+all_exact,All main operations were exact,Both letter methods with map A and all three main word methods selected the requested operation.,783,235,Explore.html#O001/forward/alternate/count/max
+new_wording,Rephrasing changed the operation,Independent words chose a different operation on the alternate wording.,1959,256,Explore.html#O001/forward/short/start/min
+playback,Reversal changed the operation,Independent words selected a different operation on reverse playback.,386,203,Explore.html#O003/forward/alternate/start/min
+text_change,Removing frames changed the operation,The same short text without images produced a different operation using independent words.,1714,256,Explore.html#O001/forward/short/end/min
+conflict,All other quantities conflict,"The later starting action finished earlier, lasted fewer frames and occurred fewer times.",256,32,Explore.html#O001/forward/short/start/min
+nested,Start and finish disagree,The later start belongs to the action that finished earlier.,1024,128,Explore.html#O001/forward/short/start/min

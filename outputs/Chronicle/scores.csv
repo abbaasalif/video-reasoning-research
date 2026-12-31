@@ -1,0 +1,526 @@
+family,model,method,n,correct,accuracy,invalid,audit
+all,all,uniform,432,223,51.62,0,223
+all,all,raw,432,235,54.4,0,235
+all,all,previous,432,234,54.17,0,234
+all,all,reset,432,227,52.55,0,227
+all,all,persistent,432,224,51.85,0,224
+all,hosted,uniform,216,124,57.41,0,124
+all,hosted,raw,216,135,62.5,0,135
+all,hosted,previous,216,131,60.65,0,131
+all,hosted,reset,216,128,59.26,0,128
+all,hosted,persistent,216,128,59.26,0,128
+all,open,uniform,216,99,45.83,0,99
+all,open,raw,216,100,46.3,0,100
+all,open,previous,216,103,47.69,0,103
+all,open,reset,216,99,45.83,0,99
+all,open,persistent,216,96,44.44,0,96
+all,gpt,uniform,36,16,44.44,0,16
+all,gpt,raw,36,19,52.78,0,19
+all,gpt,previous,36,15,41.67,0,15
+all,gpt,reset,36,18,50.0,0,18
+all,gpt,persistent,36,21,58.33,0,21
+all,astra,uniform,36,25,69.44,0,25
+all,astra,raw,36,28,77.78,0,28
+all,astra,previous,36,25,69.44,0,25
+all,astra,reset,36,27,75.0,0,27
+all,astra,persistent,36,26,72.22,0,26
+all,claude,uniform,36,13,36.11,0,13
+all,claude,raw,36,14,38.89,0,14
+all,claude,previous,36,18,50.0,0,18
+all,claude,reset,36,16,44.44,0,16
+all,claude,persistent,36,15,41.67,0,15
+all,sonnet,uniform,36,21,58.33,0,21
+all,sonnet,raw,36,22,61.11,0,22
+all,sonnet,previous,36,20,55.56,0,20
+all,sonnet,reset,36,22,61.11,0,22
+all,sonnet,persistent,36,17,47.22,0,17
+all,gemini,uniform,36,20,55.56,0,20
+all,gemini,raw,36,22,61.11,0,22
+all,gemini,previous,36,22,61.11,0,22
+all,gemini,reset,36,16,44.44,0,16
+all,gemini,persistent,36,22,61.11,0,22
+all,neon,uniform,36,29,80.56,0,29
+all,neon,raw,36,30,83.33,0,30
+all,neon,previous,36,31,86.11,0,31
+all,neon,reset,36,29,80.56,0,29
+all,neon,persistent,36,27,75.0,0,27
+all,qwen25,uniform,36,17,47.22,0,17
+all,qwen25,raw,36,17,47.22,0,17
+all,qwen25,previous,36,18,50.0,0,18
+all,qwen25,reset,36,17,47.22,0,17
+all,qwen25,persistent,36,16,44.44,0,16
+all,qwen3,uniform,36,14,38.89,0,14
+all,qwen3,raw,36,17,47.22,0,17
+all,qwen3,previous,36,16,44.44,0,16
+all,qwen3,reset,36,15,41.67,0,15
+all,qwen3,persistent,36,16,44.44,0,16
+all,qwen35,uniform,36,17,47.22,0,17
+all,qwen35,raw,36,15,41.67,0,15
+all,qwen35,previous,36,16,44.44,0,16
+all,qwen35,reset,36,16,44.44,0,16
+all,qwen35,persistent,36,16,44.44,0,16
+all,qwen4,uniform,36,18,50.0,0,18
+all,qwen4,raw,36,18,50.0,0,18
+all,qwen4,previous,36,19,52.78,0,19
+all,qwen4,reset,36,18,50.0,0,18
+all,qwen4,persistent,36,17,47.22,0,17
+all,smol,uniform,36,16,44.44,0,16
+all,smol,raw,36,15,41.67,0,15
+all,smol,previous,36,17,47.22,0,17
+all,smol,reset,36,17,47.22,0,17
+all,smol,persistent,36,16,44.44,0,16
+all,muse,uniform,36,17,47.22,0,17
+all,muse,raw,36,18,50.0,0,18
+all,muse,previous,36,17,47.22,0,17
+all,muse,reset,36,16,44.44,0,16
+all,muse,persistent,36,15,41.67,0,15
+action counting,all,uniform,72,34,47.22,0,34
+action counting,all,raw,72,35,48.61,0,35
+action counting,all,previous,72,36,50.0,0,36
+action counting,all,reset,72,31,43.06,0,31
+action counting,all,persistent,72,32,44.44,0,32
+action counting,hosted,uniform,36,19,52.78,0,19
+action counting,hosted,raw,36,23,63.89,0,23
+action counting,hosted,previous,36,21,58.33,0,21
+action counting,hosted,reset,36,17,47.22,0,17
+action counting,hosted,persistent,36,20,55.56,0,20
+action counting,open,uniform,36,15,41.67,0,15
+action counting,open,raw,36,12,33.33,0,12
+action counting,open,previous,36,15,41.67,0,15
+action counting,open,reset,36,14,38.89,0,14
+action counting,open,persistent,36,12,33.33,0,12
+action counting,gpt,uniform,6,3,50.0,0,3
+action counting,gpt,raw,6,3,50.0,0,3
+action counting,gpt,previous,6,3,50.0,0,3
+action counting,gpt,reset,6,1,16.67,0,1
+action counting,gpt,persistent,6,4,66.67,0,4
+action counting,astra,uniform,6,4,66.67,0,4
+action counting,astra,raw,6,5,83.33,0,5
+action counting,astra,previous,6,4,66.67,0,4
+action counting,astra,reset,6,4,66.67,0,4
+action counting,astra,persistent,6,5,83.33,0,5
+action counting,claude,uniform,6,2,33.33,0,2
+action counting,claude,raw,6,3,50.0,0,3
+action counting,claude,previous,6,3,50.0,0,3
+action counting,claude,reset,6,3,50.0,0,3
+action counting,claude,persistent,6,3,50.0,0,3
+action counting,sonnet,uniform,6,3,50.0,0,3
+action counting,sonnet,raw,6,4,66.67,0,4
+action counting,sonnet,previous,6,3,50.0,0,3
+action counting,sonnet,reset,6,3,50.0,0,3
+action counting,sonnet,persistent,6,2,33.33,0,2
+action counting,gemini,uniform,6,2,33.33,0,2
+action counting,gemini,raw,6,3,50.0,0,3
+action counting,gemini,previous,6,3,50.0,0,3
+action counting,gemini,reset,6,1,16.67,0,1
+action counting,gemini,persistent,6,3,50.0,0,3
+action counting,neon,uniform,6,5,83.33,0,5
+action counting,neon,raw,6,5,83.33,0,5
+action counting,neon,previous,6,5,83.33,0,5
+action counting,neon,reset,6,5,83.33,0,5
+action counting,neon,persistent,6,3,50.0,0,3
+action counting,qwen25,uniform,6,3,50.0,0,3
+action counting,qwen25,raw,6,2,33.33,0,2
+action counting,qwen25,previous,6,3,50.0,0,3
+action counting,qwen25,reset,6,3,50.0,0,3
+action counting,qwen25,persistent,6,2,33.33,0,2
+action counting,qwen3,uniform,6,2,33.33,0,2
+action counting,qwen3,raw,6,2,33.33,0,2
+action counting,qwen3,previous,6,2,33.33,0,2
+action counting,qwen3,reset,6,1,16.67,0,1
+action counting,qwen3,persistent,6,1,16.67,0,1
+action counting,qwen35,uniform,6,3,50.0,0,3
+action counting,qwen35,raw,6,2,33.33,0,2
+action counting,qwen35,previous,6,2,33.33,0,2
+action counting,qwen35,reset,6,2,33.33,0,2
+action counting,qwen35,persistent,6,2,33.33,0,2
+action counting,qwen4,uniform,6,3,50.0,0,3
+action counting,qwen4,raw,6,3,50.0,0,3
+action counting,qwen4,previous,6,4,66.67,0,4
+action counting,qwen4,reset,6,4,66.67,0,4
+action counting,qwen4,persistent,6,3,50.0,0,3
+action counting,smol,uniform,6,2,33.33,0,2
+action counting,smol,raw,6,1,16.67,0,1
+action counting,smol,previous,6,2,33.33,0,2
+action counting,smol,reset,6,2,33.33,0,2
+action counting,smol,persistent,6,2,33.33,0,2
+action counting,muse,uniform,6,2,33.33,0,2
+action counting,muse,raw,6,2,33.33,0,2
+action counting,muse,previous,6,2,33.33,0,2
+action counting,muse,reset,6,2,33.33,0,2
+action counting,muse,persistent,6,2,33.33,0,2
+change detection,all,uniform,72,46,63.89,0,46
+change detection,all,raw,72,48,66.67,0,48
+change detection,all,previous,72,50,69.44,0,50
+change detection,all,reset,72,48,66.67,0,48
+change detection,all,persistent,72,48,66.67,0,48
+change detection,hosted,uniform,36,23,63.89,0,23
+change detection,hosted,raw,36,26,72.22,0,26
+change detection,hosted,previous,36,27,75.0,0,27
+change detection,hosted,reset,36,25,69.44,0,25
+change detection,hosted,persistent,36,26,72.22,0,26
+change detection,open,uniform,36,23,63.89,0,23
+change detection,open,raw,36,22,61.11,0,22
+change detection,open,previous,36,23,63.89,0,23
+change detection,open,reset,36,23,63.89,0,23
+change detection,open,persistent,36,22,61.11,0,22
+change detection,gpt,uniform,6,5,83.33,0,5
+change detection,gpt,raw,6,5,83.33,0,5
+change detection,gpt,previous,6,6,100.0,0,6
+change detection,gpt,reset,6,5,83.33,0,5
+change detection,gpt,persistent,6,5,83.33,0,5
+change detection,astra,uniform,6,5,83.33,0,5
+change detection,astra,raw,6,6,100.0,0,6
+change detection,astra,previous,6,5,83.33,0,5
+change detection,astra,reset,6,6,100.0,0,6
+change detection,astra,persistent,6,5,83.33,0,5
+change detection,claude,uniform,6,1,16.67,0,1
+change detection,claude,raw,6,3,50.0,0,3
+change detection,claude,previous,6,3,50.0,0,3
+change detection,claude,reset,6,2,33.33,0,2
+change detection,claude,persistent,6,2,33.33,0,2
+change detection,sonnet,uniform,6,2,33.33,0,2
+change detection,sonnet,raw,6,3,50.0,0,3
+change detection,sonnet,previous,6,3,50.0,0,3
+change detection,sonnet,reset,6,4,66.67,0,4
+change detection,sonnet,persistent,6,3,50.0,0,3
+change detection,gemini,uniform,6,5,83.33,0,5
+change detection,gemini,raw,6,4,66.67,0,4
+change detection,gemini,previous,6,5,83.33,0,5
+change detection,gemini,reset,6,3,50.0,0,3
+change detection,gemini,persistent,6,6,100.0,0,6
+change detection,neon,uniform,6,5,83.33,0,5
+change detection,neon,raw,6,5,83.33,0,5
+change detection,neon,previous,6,5,83.33,0,5
+change detection,neon,reset,6,5,83.33,0,5
+change detection,neon,persistent,6,5,83.33,0,5
+change detection,qwen25,uniform,6,4,66.67,0,4
+change detection,qwen25,raw,6,4,66.67,0,4
+change detection,qwen25,previous,6,4,66.67,0,4
+change detection,qwen25,reset,6,4,66.67,0,4
+change detection,qwen25,persistent,6,4,66.67,0,4
+change detection,qwen3,uniform,6,4,66.67,0,4
+change detection,qwen3,raw,6,4,66.67,0,4
+change detection,qwen3,previous,6,4,66.67,0,4
+change detection,qwen3,reset,6,4,66.67,0,4
+change detection,qwen3,persistent,6,4,66.67,0,4
+change detection,qwen35,uniform,6,5,83.33,0,5
+change detection,qwen35,raw,6,4,66.67,0,4
+change detection,qwen35,previous,6,5,83.33,0,5
+change detection,qwen35,reset,6,5,83.33,0,5
+change detection,qwen35,persistent,6,5,83.33,0,5
+change detection,qwen4,uniform,6,3,50.0,0,3
+change detection,qwen4,raw,6,3,50.0,0,3
+change detection,qwen4,previous,6,3,50.0,0,3
+change detection,qwen4,reset,6,3,50.0,0,3
+change detection,qwen4,persistent,6,2,33.33,0,2
+change detection,smol,uniform,6,2,33.33,0,2
+change detection,smol,raw,6,2,33.33,0,2
+change detection,smol,previous,6,2,33.33,0,2
+change detection,smol,reset,6,2,33.33,0,2
+change detection,smol,persistent,6,2,33.33,0,2
+change detection,muse,uniform,6,5,83.33,0,5
+change detection,muse,raw,6,5,83.33,0,5
+change detection,muse,previous,6,5,83.33,0,5
+change detection,muse,reset,6,5,83.33,0,5
+change detection,muse,persistent,6,5,83.33,0,5
+collision,all,uniform,72,34,47.22,0,34
+collision,all,raw,72,36,50.0,0,36
+collision,all,previous,72,34,47.22,0,34
+collision,all,reset,72,37,51.39,0,37
+collision,all,persistent,72,32,44.44,0,32
+collision,hosted,uniform,36,23,63.89,0,23
+collision,hosted,raw,36,25,69.44,0,25
+collision,hosted,previous,36,23,63.89,0,23
+collision,hosted,reset,36,26,72.22,0,26
+collision,hosted,persistent,36,24,66.67,0,24
+collision,open,uniform,36,11,30.56,0,11
+collision,open,raw,36,11,30.56,0,11
+collision,open,previous,36,11,30.56,0,11
+collision,open,reset,36,11,30.56,0,11
+collision,open,persistent,36,8,22.22,0,8
+collision,gpt,uniform,6,1,16.67,0,1
+collision,gpt,raw,6,2,33.33,0,2
+collision,gpt,previous,6,2,33.33,0,2
+collision,gpt,reset,6,4,66.67,0,4
+collision,gpt,persistent,6,4,66.67,0,4
+collision,astra,uniform,6,6,100.0,0,6
+collision,astra,raw,6,6,100.0,0,6
+collision,astra,previous,6,6,100.0,0,6
+collision,astra,reset,6,6,100.0,0,6
+collision,astra,persistent,6,6,100.0,0,6
+collision,claude,uniform,6,2,33.33,0,2
+collision,claude,raw,6,2,33.33,0,2
+collision,claude,previous,6,1,16.67,0,1
+collision,claude,reset,6,2,33.33,0,2
+collision,claude,persistent,6,2,33.33,0,2
+collision,sonnet,uniform,6,6,100.0,0,6
+collision,sonnet,raw,6,6,100.0,0,6
+collision,sonnet,previous,6,5,83.33,0,5
+collision,sonnet,reset,6,6,100.0,0,6
+collision,sonnet,persistent,6,4,66.67,0,4
+collision,gemini,uniform,6,2,33.33,0,2
+collision,gemini,raw,6,3,50.0,0,3
+collision,gemini,previous,6,3,50.0,0,3
+collision,gemini,reset,6,2,33.33,0,2
+collision,gemini,persistent,6,2,33.33,0,2
+collision,neon,uniform,6,6,100.0,0,6
+collision,neon,raw,6,6,100.0,0,6
+collision,neon,previous,6,6,100.0,0,6
+collision,neon,reset,6,6,100.0,0,6
+collision,neon,persistent,6,6,100.0,0,6
+collision,qwen25,uniform,6,1,16.67,0,1
+collision,qwen25,raw,6,1,16.67,0,1
+collision,qwen25,previous,6,1,16.67,0,1
+collision,qwen25,reset,6,1,16.67,0,1
+collision,qwen25,persistent,6,1,16.67,0,1
+collision,qwen3,uniform,6,1,16.67,0,1
+collision,qwen3,raw,6,1,16.67,0,1
+collision,qwen3,previous,6,1,16.67,0,1
+collision,qwen3,reset,6,1,16.67,0,1
+collision,qwen3,persistent,6,1,16.67,0,1
+collision,qwen35,uniform,6,1,16.67,0,1
+collision,qwen35,raw,6,1,16.67,0,1
+collision,qwen35,previous,6,1,16.67,0,1
+collision,qwen35,reset,6,1,16.67,0,1
+collision,qwen35,persistent,6,1,16.67,0,1
+collision,qwen4,uniform,6,3,50.0,0,3
+collision,qwen4,raw,6,2,33.33,0,2
+collision,qwen4,previous,6,3,50.0,0,3
+collision,qwen4,reset,6,3,50.0,0,3
+collision,qwen4,persistent,6,2,33.33,0,2
+collision,smol,uniform,6,3,50.0,0,3
+collision,smol,raw,6,3,50.0,0,3
+collision,smol,previous,6,3,50.0,0,3
+collision,smol,reset,6,3,50.0,0,3
+collision,smol,persistent,6,2,33.33,0,2
+collision,muse,uniform,6,2,33.33,0,2
+collision,muse,raw,6,3,50.0,0,3
+collision,muse,previous,6,2,33.33,0,2
+collision,muse,reset,6,2,33.33,0,2
+collision,muse,persistent,6,1,16.67,0,1
+event recall,all,uniform,72,32,44.44,0,32
+event recall,all,raw,72,37,51.39,0,37
+event recall,all,previous,72,34,47.22,0,34
+event recall,all,reset,72,30,41.67,0,30
+event recall,all,persistent,72,33,45.83,0,33
+event recall,hosted,uniform,36,11,30.56,0,11
+event recall,hosted,raw,36,15,41.67,0,15
+event recall,hosted,previous,36,12,33.33,0,12
+event recall,hosted,reset,36,10,27.78,0,10
+event recall,hosted,persistent,36,11,30.56,0,11
+event recall,open,uniform,36,21,58.33,0,21
+event recall,open,raw,36,22,61.11,0,22
+event recall,open,previous,36,22,61.11,0,22
+event recall,open,reset,36,20,55.56,0,20
+event recall,open,persistent,36,22,61.11,0,22
+event recall,gpt,uniform,6,2,33.33,0,2
+event recall,gpt,raw,6,3,50.0,0,3
+event recall,gpt,previous,6,0,0.0,0,0
+event recall,gpt,reset,6,2,33.33,0,2
+event recall,gpt,persistent,6,3,50.0,0,3
+event recall,astra,uniform,6,0,0.0,0,0
+event recall,astra,raw,6,2,33.33,0,2
+event recall,astra,previous,6,1,16.67,0,1
+event recall,astra,reset,6,2,33.33,0,2
+event recall,astra,persistent,6,2,33.33,0,2
+event recall,claude,uniform,6,1,16.67,0,1
+event recall,claude,raw,6,1,16.67,0,1
+event recall,claude,previous,6,2,33.33,0,2
+event recall,claude,reset,6,1,16.67,0,1
+event recall,claude,persistent,6,2,33.33,0,2
+event recall,sonnet,uniform,6,1,16.67,0,1
+event recall,sonnet,raw,6,1,16.67,0,1
+event recall,sonnet,previous,6,2,33.33,0,2
+event recall,sonnet,reset,6,1,16.67,0,1
+event recall,sonnet,persistent,6,0,0.0,0,0
+event recall,gemini,uniform,6,4,66.67,0,4
+event recall,gemini,raw,6,5,83.33,0,5
+event recall,gemini,previous,6,3,50.0,0,3
+event recall,gemini,reset,6,2,33.33,0,2
+event recall,gemini,persistent,6,2,33.33,0,2
+event recall,neon,uniform,6,3,50.0,0,3
+event recall,neon,raw,6,3,50.0,0,3
+event recall,neon,previous,6,4,66.67,0,4
+event recall,neon,reset,6,2,33.33,0,2
+event recall,neon,persistent,6,2,33.33,0,2
+event recall,qwen25,uniform,6,4,66.67,0,4
+event recall,qwen25,raw,6,4,66.67,0,4
+event recall,qwen25,previous,6,4,66.67,0,4
+event recall,qwen25,reset,6,4,66.67,0,4
+event recall,qwen25,persistent,6,4,66.67,0,4
+event recall,qwen3,uniform,6,4,66.67,0,4
+event recall,qwen3,raw,6,5,83.33,0,5
+event recall,qwen3,previous,6,4,66.67,0,4
+event recall,qwen3,reset,6,4,66.67,0,4
+event recall,qwen3,persistent,6,5,83.33,0,5
+event recall,qwen35,uniform,6,4,66.67,0,4
+event recall,qwen35,raw,6,4,66.67,0,4
+event recall,qwen35,previous,6,4,66.67,0,4
+event recall,qwen35,reset,6,4,66.67,0,4
+event recall,qwen35,persistent,6,4,66.67,0,4
+event recall,qwen4,uniform,6,2,33.33,0,2
+event recall,qwen4,raw,6,3,50.0,0,3
+event recall,qwen4,previous,6,3,50.0,0,3
+event recall,qwen4,reset,6,2,33.33,0,2
+event recall,qwen4,persistent,6,3,50.0,0,3
+event recall,smol,uniform,6,3,50.0,0,3
+event recall,smol,raw,6,2,33.33,0,2
+event recall,smol,previous,6,3,50.0,0,3
+event recall,smol,reset,6,3,50.0,0,3
+event recall,smol,persistent,6,3,50.0,0,3
+event recall,muse,uniform,6,4,66.67,0,4
+event recall,muse,raw,6,4,66.67,0,4
+event recall,muse,previous,6,4,66.67,0,4
+event recall,muse,reset,6,3,50.0,0,3
+event recall,muse,persistent,6,3,50.0,0,3
+object permanence,all,uniform,72,37,51.39,0,37
+object permanence,all,raw,72,36,50.0,0,36
+object permanence,all,previous,72,41,56.94,0,41
+object permanence,all,reset,72,39,54.17,0,39
+object permanence,all,persistent,72,40,55.56,0,40
+object permanence,hosted,uniform,36,25,69.44,0,25
+object permanence,hosted,raw,36,22,61.11,0,22
+object permanence,hosted,previous,36,26,72.22,0,26
+object permanence,hosted,reset,36,25,69.44,0,25
+object permanence,hosted,persistent,36,26,72.22,0,26
+object permanence,open,uniform,36,12,33.33,0,12
+object permanence,open,raw,36,14,38.89,0,14
+object permanence,open,previous,36,15,41.67,0,15
+object permanence,open,reset,36,14,38.89,0,14
+object permanence,open,persistent,36,14,38.89,0,14
+object permanence,gpt,uniform,6,3,50.0,0,3
+object permanence,gpt,raw,6,3,50.0,0,3
+object permanence,gpt,previous,6,3,50.0,0,3
+object permanence,gpt,reset,6,3,50.0,0,3
+object permanence,gpt,persistent,6,3,50.0,0,3
+object permanence,astra,uniform,6,6,100.0,0,6
+object permanence,astra,raw,6,5,83.33,0,5
+object permanence,astra,previous,6,5,83.33,0,5
+object permanence,astra,reset,6,5,83.33,0,5
+object permanence,astra,persistent,6,5,83.33,0,5
+object permanence,claude,uniform,6,2,33.33,0,2
+object permanence,claude,raw,6,2,33.33,0,2
+object permanence,claude,previous,6,4,66.67,0,4
+object permanence,claude,reset,6,4,66.67,0,4
+object permanence,claude,persistent,6,3,50.0,0,3
+object permanence,sonnet,uniform,6,5,83.33,0,5
+object permanence,sonnet,raw,6,4,66.67,0,4
+object permanence,sonnet,previous,6,4,66.67,0,4
+object permanence,sonnet,reset,6,4,66.67,0,4
+object permanence,sonnet,persistent,6,5,83.33,0,5
+object permanence,gemini,uniform,6,4,66.67,0,4
+object permanence,gemini,raw,6,3,50.0,0,3
+object permanence,gemini,previous,6,5,83.33,0,5
+object permanence,gemini,reset,6,4,66.67,0,4
+object permanence,gemini,persistent,6,5,83.33,0,5
+object permanence,neon,uniform,6,5,83.33,0,5
+object permanence,neon,raw,6,5,83.33,0,5
+object permanence,neon,previous,6,5,83.33,0,5
+object permanence,neon,reset,6,5,83.33,0,5
+object permanence,neon,persistent,6,5,83.33,0,5
+object permanence,qwen25,uniform,6,1,16.67,0,1
+object permanence,qwen25,raw,6,1,16.67,0,1
+object permanence,qwen25,previous,6,2,33.33,0,2
+object permanence,qwen25,reset,6,1,16.67,0,1
+object permanence,qwen25,persistent,6,1,16.67,0,1
+object permanence,qwen3,uniform,6,1,16.67,0,1
+object permanence,qwen3,raw,6,3,50.0,0,3
+object permanence,qwen3,previous,6,3,50.0,0,3
+object permanence,qwen3,reset,6,3,50.0,0,3
+object permanence,qwen3,persistent,6,3,50.0,0,3
+object permanence,qwen35,uniform,6,2,33.33,0,2
+object permanence,qwen35,raw,6,2,33.33,0,2
+object permanence,qwen35,previous,6,2,33.33,0,2
+object permanence,qwen35,reset,6,2,33.33,0,2
+object permanence,qwen35,persistent,6,2,33.33,0,2
+object permanence,qwen4,uniform,6,2,33.33,0,2
+object permanence,qwen4,raw,6,2,33.33,0,2
+object permanence,qwen4,previous,6,2,33.33,0,2
+object permanence,qwen4,reset,6,2,33.33,0,2
+object permanence,qwen4,persistent,6,2,33.33,0,2
+object permanence,smol,uniform,6,4,66.67,0,4
+object permanence,smol,raw,6,4,66.67,0,4
+object permanence,smol,previous,6,4,66.67,0,4
+object permanence,smol,reset,6,4,66.67,0,4
+object permanence,smol,persistent,6,4,66.67,0,4
+object permanence,muse,uniform,6,2,33.33,0,2
+object permanence,muse,raw,6,2,33.33,0,2
+object permanence,muse,previous,6,2,33.33,0,2
+object permanence,muse,reset,6,2,33.33,0,2
+object permanence,muse,persistent,6,2,33.33,0,2
+sequencing,all,uniform,72,40,55.56,0,40
+sequencing,all,raw,72,43,59.72,0,43
+sequencing,all,previous,72,39,54.17,0,39
+sequencing,all,reset,72,42,58.33,0,42
+sequencing,all,persistent,72,39,54.17,0,39
+sequencing,hosted,uniform,36,23,63.89,0,23
+sequencing,hosted,raw,36,24,66.67,0,24
+sequencing,hosted,previous,36,22,61.11,0,22
+sequencing,hosted,reset,36,25,69.44,0,25
+sequencing,hosted,persistent,36,21,58.33,0,21
+sequencing,open,uniform,36,17,47.22,0,17
+sequencing,open,raw,36,19,52.78,0,19
+sequencing,open,previous,36,17,47.22,0,17
+sequencing,open,reset,36,17,47.22,0,17
+sequencing,open,persistent,36,18,50.0,0,18
+sequencing,gpt,uniform,6,2,33.33,0,2
+sequencing,gpt,raw,6,3,50.0,0,3
+sequencing,gpt,previous,6,1,16.67,0,1
+sequencing,gpt,reset,6,3,50.0,0,3
+sequencing,gpt,persistent,6,2,33.33,0,2
+sequencing,astra,uniform,6,4,66.67,0,4
+sequencing,astra,raw,6,4,66.67,0,4
+sequencing,astra,previous,6,4,66.67,0,4
+sequencing,astra,reset,6,4,66.67,0,4
+sequencing,astra,persistent,6,3,50.0,0,3
+sequencing,claude,uniform,6,5,83.33,0,5
+sequencing,claude,raw,6,3,50.0,0,3
+sequencing,claude,previous,6,5,83.33,0,5
+sequencing,claude,reset,6,4,66.67,0,4
+sequencing,claude,persistent,6,3,50.0,0,3
+sequencing,sonnet,uniform,6,4,66.67,0,4
+sequencing,sonnet,raw,6,4,66.67,0,4
+sequencing,sonnet,previous,6,3,50.0,0,3
+sequencing,sonnet,reset,6,4,66.67,0,4
+sequencing,sonnet,persistent,6,3,50.0,0,3
+sequencing,gemini,uniform,6,3,50.0,0,3
+sequencing,gemini,raw,6,4,66.67,0,4
+sequencing,gemini,previous,6,3,50.0,0,3
+sequencing,gemini,reset,6,4,66.67,0,4
+sequencing,gemini,persistent,6,4,66.67,0,4
+sequencing,neon,uniform,6,5,83.33,0,5
+sequencing,neon,raw,6,6,100.0,0,6
+sequencing,neon,previous,6,6,100.0,0,6
+sequencing,neon,reset,6,6,100.0,0,6
+sequencing,neon,persistent,6,6,100.0,0,6
+sequencing,qwen25,uniform,6,4,66.67,0,4
+sequencing,qwen25,raw,6,5,83.33,0,5
+sequencing,qwen25,previous,6,4,66.67,0,4
+sequencing,qwen25,reset,6,4,66.67,0,4
+sequencing,qwen25,persistent,6,4,66.67,0,4
+sequencing,qwen3,uniform,6,2,33.33,0,2
+sequencing,qwen3,raw,6,2,33.33,0,2
+sequencing,qwen3,previous,6,2,33.33,0,2
+sequencing,qwen3,reset,6,2,33.33,0,2
+sequencing,qwen3,persistent,6,2,33.33,0,2
+sequencing,qwen35,uniform,6,2,33.33,0,2
+sequencing,qwen35,raw,6,2,33.33,0,2
+sequencing,qwen35,previous,6,2,33.33,0,2
+sequencing,qwen35,reset,6,2,33.33,0,2
+sequencing,qwen35,persistent,6,2,33.33,0,2
+sequencing,qwen4,uniform,6,5,83.33,0,5
+sequencing,qwen4,raw,6,5,83.33,0,5
+sequencing,qwen4,previous,6,4,66.67,0,4
+sequencing,qwen4,reset,6,4,66.67,0,4
+sequencing,qwen4,persistent,6,5,83.33,0,5
+sequencing,smol,uniform,6,2,33.33,0,2
+sequencing,smol,raw,6,3,50.0,0,3
+sequencing,smol,previous,6,3,50.0,0,3
+sequencing,smol,reset,6,3,50.0,0,3
+sequencing,smol,persistent,6,3,50.0,0,3
+sequencing,muse,uniform,6,2,33.33,0,2
+sequencing,muse,raw,6,2,33.33,0,2
+sequencing,muse,previous,6,2,33.33,0,2
+sequencing,muse,reset,6,2,33.33,0,2
+sequencing,muse,persistent,6,2,33.33,0,2

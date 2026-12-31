@@ -1,0 +1,372 @@
+[
+ {
+  "question": "direction",
+  "arm": "image",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "xy",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "xy_other",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal -20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "xy_target",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical -9.646. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "xy_both",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal -20.722, vertical -9.646. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "yx",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646, horizontal +20.722. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "yx_other",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646, horizontal -20.722. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "yx_target",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical -9.646, horizontal +20.722. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "yx_both",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical -9.646, horizontal -20.722. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "single",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "explicit",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Negative horizontal means left. Positive vertical means down. Negative vertical means up. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "bare",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "polarity",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical positive. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "word_gloss",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "word",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "positions",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Visible center positions in pixels at the two endpoints, in playback order. Vertical [56.271, 65.917]. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "text_xy",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "text_single",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "text_polarity",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical positive. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "text_word",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "direction",
+  "arm": "text_positions",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Visible center positions in pixels at the two endpoints, in playback order. Vertical [56.271, 65.917]. Positive horizontal means right. Positive vertical means down. From the first frame to the last, which way does its visible center move on the vertical image axis?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "image",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "xy",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "xy_other",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal -20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "xy_target",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical -9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "xy_both",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal -20.722, vertical -9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "yx",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646, horizontal +20.722. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "yx_other",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646, horizontal -20.722. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "yx_target",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical -9.646, horizontal +20.722. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "yx_both",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical -9.646, horizontal -20.722. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "single",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "explicit",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Negative horizontal means left. Positive vertical means down. Negative vertical means up. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "bare",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "polarity",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical positive. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "word_gloss",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "word",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "positions",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Visible center positions in pixels at the two endpoints, in playback order. Vertical [56.271, 65.917]. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "text_xy",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "text_single",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "text_polarity",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical positive. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "text_word",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "endpoint",
+  "arm": "text_positions",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Visible center positions in pixels at the two endpoints, in playback order. Vertical [56.271, 65.917]. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "axis",
+  "arm": "image",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. To decide in which of the first and last frames the visible center is lowest, which image axis should you compare?\nA. horizontal\nB. vertical\nReply with only A or B."
+ },
+ {
+  "question": "axis",
+  "arm": "xy",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. To decide in which of the first and last frames the visible center is lowest, which image axis should you compare?\nA. horizontal\nB. vertical\nReply with only A or B."
+ },
+ {
+  "question": "axis",
+  "arm": "text_xy",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. To decide in which of the first and last frames the visible center is lowest, which image axis should you compare?\nA. horizontal\nB. vertical\nReply with only A or B."
+ },
+ {
+  "question": "lookup",
+  "arm": "xy",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. Which of the two printed changes is the vertical change in pixels?\nA. +20.722\nB. +9.646\nReply with only A or B."
+ },
+ {
+  "question": "lookup",
+  "arm": "yx",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646, horizontal +20.722. Positive horizontal means right. Positive vertical means down. Which of the two printed changes is the vertical change in pixels?\nA. +20.722\nB. +9.646\nReply with only A or B."
+ },
+ {
+  "question": "lookup",
+  "arm": "text_xy",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. Which of the two printed changes is the vertical change in pixels?\nA. +20.722\nB. +9.646\nReply with only A or B."
+ },
+ {
+  "question": "lookup",
+  "arm": "text_yx",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646, horizontal +20.722. Positive horizontal means right. Positive vertical means down. Which of the two printed changes is the vertical change in pixels?\nA. +20.722\nB. +9.646\nReply with only A or B."
+ },
+ {
+  "question": "sign",
+  "arm": "xy",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. What is the sign of the printed vertical change?\nA. negative\nB. positive\nReply with only A or B."
+ },
+ {
+  "question": "sign",
+  "arm": "yx",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646, horizontal +20.722. Positive horizontal means right. Positive vertical means down. What is the sign of the printed vertical change?\nA. negative\nB. positive\nReply with only A or B."
+ },
+ {
+  "question": "sign",
+  "arm": "xy_other",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal -20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. What is the sign of the printed vertical change?\nA. negative\nB. positive\nReply with only A or B."
+ },
+ {
+  "question": "sign",
+  "arm": "yx_other",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646, horizontal -20.722. Positive horizontal means right. Positive vertical means down. What is the sign of the printed vertical change?\nA. negative\nB. positive\nReply with only A or B."
+ },
+ {
+  "question": "sign",
+  "arm": "single",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. What is the sign of the printed vertical change?\nA. negative\nB. positive\nReply with only A or B."
+ },
+ {
+  "question": "sign",
+  "arm": "bare",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. What is the sign of the printed vertical change?\nA. negative\nB. positive\nReply with only A or B."
+ },
+ {
+  "question": "sign",
+  "arm": "text_xy",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. What is the sign of the printed vertical change?\nA. negative\nB. positive\nReply with only A or B."
+ },
+ {
+  "question": "sign",
+  "arm": "text_single",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. What is the sign of the printed vertical change?\nA. negative\nB. positive\nReply with only A or B."
+ },
+ {
+  "question": "sign",
+  "arm": "text_bare",
+  "stimulus": "The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. What is the sign of the printed vertical change?\nA. negative\nB. positive\nReply with only A or B."
+ },
+ {
+  "question": "rephrase_dir",
+  "arm": "xy",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. Compare the two ends of this clip. On the vertical image axis, where does its center finish relative to where it started?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "rephrase_dir",
+  "arm": "single",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. Compare the two ends of this clip. On the vertical image axis, where does its center finish relative to where it started?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "rephrase_dir",
+  "arm": "word",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. Compare the two ends of this clip. On the vertical image axis, where does its center finish relative to where it started?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "rephrase_dir",
+  "arm": "positions",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Visible center positions in pixels at the two endpoints, in playback order. Vertical [56.271, 65.917]. Positive horizontal means right. Positive vertical means down. Compare the two ends of this clip. On the vertical image axis, where does its center finish relative to where it started?\nA. up\nB. down\nReply with only A or B."
+ },
+ {
+  "question": "rephrase_end",
+  "arm": "xy",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. Looking only at the two ends of this clip, when is the visible center lower down on the screen?\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "rephrase_end",
+  "arm": "single",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. Looking only at the two ends of this clip, when is the visible center lower down on the screen?\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "rephrase_end",
+  "arm": "word",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. Looking only at the two ends of this clip, when is the visible center lower down on the screen?\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "rephrase_end",
+  "arm": "positions",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Visible center positions in pixels at the two endpoints, in playback order. Vertical [56.271, 65.917]. Positive horizontal means right. Positive vertical means down. Looking only at the two ends of this clip, when is the visible center lower down on the screen?\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "opposite",
+  "arm": "xy",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center highest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "opposite",
+  "arm": "single",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center highest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "opposite",
+  "arm": "word",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. In which frame is its visible center highest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "opposite",
+  "arm": "positions",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Visible center positions in pixels at the two endpoints, in playback order. Vertical [56.271, 65.917]. Positive horizontal means right. Positive vertical means down. In which frame is its visible center highest in the image? Compare the first and last frames only.\nA. first frame\nB. last frame\nReply with only A or B."
+ },
+ {
+  "question": "rename",
+  "arm": "xy",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Horizontal +20.722, vertical +9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. start\nB. end\nReply with only A or B."
+ },
+ {
+  "question": "rename",
+  "arm": "single",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Estimated change of the object center from first to last in pixels. Vertical +9.646. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. start\nB. end\nReply with only A or B."
+ },
+ {
+  "question": "rename",
+  "arm": "word",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. From the first frame to the last, the visible center moved down on the vertical image axis. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. start\nB. end\nReply with only A or B."
+ },
+ {
+  "question": "rename",
+  "arm": "positions",
+  "stimulus": "These 15 frames are in playback order. The target is the object marked by a magenta dot in the middle frame. Use image coordinates, including any camera movement. Visible center positions in pixels at the two endpoints, in playback order. Vertical [56.271, 65.917]. Positive horizontal means right. Positive vertical means down. In which frame is its visible center lowest in the image? Compare the first and last frames only.\nA. start\nB. end\nReply with only A or B."
+ }
+]

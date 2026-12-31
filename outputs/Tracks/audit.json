@@ -1,0 +1,22 @@
+{
+ "counts": {
+  "kept": 134,
+  "small movement": 33,
+  "visibility": 38
+ },
+ "sources": 400,
+ "pairs": 53600,
+ "minimum": 0.3358024691358025,
+ "splits": {
+  "train": {
+   "anchors": 23040,
+   "both": 10507,
+   "moving": 3095
+  },
+  "validation": {
+   "anchors": 5184,
+   "both": 2458,
+   "moving": 970
+  }
+ }
+}

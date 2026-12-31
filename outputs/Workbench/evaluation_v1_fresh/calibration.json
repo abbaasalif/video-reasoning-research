@@ -1,0 +1,1370 @@
+[
+  {
+    "prior": {
+      "context": 0.55,
+      "local": 0.25,
+      "gap": 0.5,
+      "bracket": 0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "sha256": "5d00e0fb642642c5923797dec92257ceaa09ebac936e8f01fd4386ab50fad814",
+        "window": [
+          0,
+          239
+        ]
+      },
+      "budget": 10,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            59,
+            96,
+            110,
+            143,
+            169,
+            191,
+            220,
+            239
+          ],
+          "loss": 28.168,
+          "worst_gap": 48,
+          "tail": 31.1531
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            17,
+            22,
+            52,
+            120,
+            133,
+            167,
+            174,
+            227,
+            239
+          ],
+          "loss": 33.48681,
+          "worst_gap": 68,
+          "tail": 39.2285
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            40,
+            59,
+            80,
+            110,
+            120,
+            159,
+            199,
+            220,
+            239
+          ],
+          "loss": 30.52229,
+          "worst_gap": 40,
+          "tail": 36.4667
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1
+          },
+          "frames": [
+            0,
+            17,
+            54,
+            55,
+            120,
+            166,
+            167,
+            173,
+            174,
+            239
+          ],
+          "loss": 29.17725,
+          "worst_gap": 65,
+          "tail": 30.6905
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            59,
+            96,
+            110,
+            143,
+            169,
+            191,
+            220,
+            239
+          ],
+          "loss": 28.168,
+          "worst_gap": 48,
+          "tail": 31.1531
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            59,
+            96,
+            110,
+            143,
+            169,
+            191,
+            220,
+            239
+          ],
+          "loss": 28.168,
+          "worst_gap": 48,
+          "tail": 31.1531
+        }
+      ],
+      "adopted": false,
+      "winner": "prior",
+      "version": 0
+    },
+    "parent": 0,
+    "id": 1
+  },
+  {
+    "prior": {
+      "context": 0.55,
+      "local": 0.25,
+      "gap": 0.5,
+      "bracket": 0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "sha256": "b915b9d86aebf659f481a2e14adc33cc648d82d55e4515c277bc5c0926bec6c6",
+        "window": [
+          0,
+          239
+        ]
+      },
+      "budget": 10,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            64,
+            96,
+            106,
+            133,
+            143,
+            175,
+            191,
+            239
+          ],
+          "loss": 27.84288,
+          "worst_gap": 48,
+          "tail": 29.36
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            7,
+            15,
+            64,
+            99,
+            106,
+            120,
+            133,
+            170,
+            239
+          ],
+          "loss": 28.45304,
+          "worst_gap": 69,
+          "tail": 28.8639
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            40,
+            64,
+            80,
+            120,
+            138,
+            159,
+            175,
+            199,
+            239
+          ],
+          "loss": 30.26035,
+          "worst_gap": 40,
+          "tail": 34.3984
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1
+          },
+          "frames": [
+            0,
+            63,
+            64,
+            120,
+            132,
+            133,
+            137,
+            138,
+            170,
+            239
+          ],
+          "loss": 29.35349,
+          "worst_gap": 69,
+          "tail": 29.1976
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            64,
+            96,
+            106,
+            133,
+            143,
+            175,
+            191,
+            239
+          ],
+          "loss": 27.84288,
+          "worst_gap": 48,
+          "tail": 29.36
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            64,
+            96,
+            106,
+            133,
+            143,
+            175,
+            191,
+            239
+          ],
+          "loss": 27.84288,
+          "worst_gap": 48,
+          "tail": 29.36
+        }
+      ],
+      "adopted": false,
+      "winner": "prior",
+      "version": 1
+    },
+    "parent": 1,
+    "id": 2
+  },
+  {
+    "prior": {
+      "context": 0.55,
+      "local": 0.25,
+      "gap": 0.5,
+      "bracket": 0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "sha256": "10f2a279619421b0b88b3f72cb9884bcc9e44fa3c19251737b6223b8ba6ba18a",
+        "window": [
+          0,
+          239
+        ]
+      },
+      "budget": 10,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            25,
+            48,
+            62,
+            96,
+            143,
+            191,
+            215,
+            222,
+            239
+          ],
+          "loss": 27.25831,
+          "worst_gap": 48,
+          "tail": 28.1752
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            21,
+            25,
+            62,
+            100,
+            120,
+            187,
+            215,
+            222,
+            239
+          ],
+          "loss": 29.79774,
+          "worst_gap": 67,
+          "tail": 30.9797
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            25,
+            40,
+            80,
+            120,
+            159,
+            187,
+            199,
+            215,
+            239
+          ],
+          "loss": 26.99246,
+          "worst_gap": 40,
+          "tail": 28.0055
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1
+          },
+          "frames": [
+            0,
+            25,
+            120,
+            186,
+            187,
+            214,
+            215,
+            221,
+            222,
+            239
+          ],
+          "loss": 29.9106,
+          "worst_gap": 95,
+          "tail": 28.3148
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            25,
+            48,
+            62,
+            96,
+            143,
+            191,
+            215,
+            222,
+            239
+          ],
+          "loss": 27.25831,
+          "worst_gap": 48,
+          "tail": 28.1752
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.64,
+            "local": 0.185,
+            "gap": 0.65,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            25,
+            48,
+            62,
+            96,
+            143,
+            191,
+            215,
+            222,
+            239
+          ],
+          "loss": 27.25831,
+          "worst_gap": 48,
+          "tail": 28.1752
+        }
+      ],
+      "adopted": false,
+      "winner": "prior",
+      "version": 2
+    },
+    "parent": 2,
+    "id": 3
+  },
+  {
+    "prior": {
+      "context": 0.55,
+      "local": 0.25,
+      "gap": 0.5,
+      "bracket": 0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "sha256": "41ede480a7aaa3d70b228a90c7f4735c1e0ff1593686d70a19ac943fb44a8965",
+        "window": [
+          0,
+          239
+        ]
+      },
+      "budget": 10,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            59,
+            96,
+            110,
+            143,
+            165,
+            191,
+            220,
+            239
+          ],
+          "loss": 27.92672,
+          "worst_gap": 48,
+          "tail": 29.6054
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            19,
+            44,
+            116,
+            120,
+            166,
+            172,
+            223,
+            228,
+            239
+          ],
+          "loss": 32.10396,
+          "worst_gap": 72,
+          "tail": 34.947
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            40,
+            59,
+            80,
+            110,
+            120,
+            159,
+            199,
+            220,
+            239
+          ],
+          "loss": 28.81698,
+          "worst_gap": 40,
+          "tail": 32.5874
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1
+          },
+          "frames": [
+            0,
+            19,
+            116,
+            117,
+            120,
+            222,
+            223,
+            227,
+            228,
+            239
+          ],
+          "loss": 34.76542,
+          "worst_gap": 102,
+          "tail": 35.4779
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            59,
+            96,
+            110,
+            143,
+            165,
+            191,
+            220,
+            239
+          ],
+          "loss": 27.92672,
+          "worst_gap": 48,
+          "tail": 29.6054
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            59,
+            96,
+            110,
+            143,
+            165,
+            191,
+            220,
+            239
+          ],
+          "loss": 27.92672,
+          "worst_gap": 48,
+          "tail": 29.6054
+        }
+      ],
+      "adopted": false,
+      "winner": "prior",
+      "version": 3
+    },
+    "parent": 3,
+    "id": 4
+  },
+  {
+    "prior": {
+      "context": 0.55,
+      "local": 0.25,
+      "gap": 0.5,
+      "bracket": 0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "sha256": "cdcb91845bbf48546f53c5cf244442b47d08609e2040c334e52d8e64c8ad1ce9",
+        "window": [
+          0,
+          239
+        ]
+      },
+      "budget": 10,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            11,
+            48,
+            96,
+            143,
+            151,
+            157,
+            191,
+            215,
+            239
+          ],
+          "loss": 26.02142,
+          "worst_gap": 48,
+          "tail": 26.2183
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            11,
+            94,
+            100,
+            120,
+            151,
+            157,
+            215,
+            221,
+            239
+          ],
+          "loss": 27.27431,
+          "worst_gap": 83,
+          "tail": 26.6159
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            11,
+            40,
+            80,
+            100,
+            120,
+            159,
+            199,
+            215,
+            239
+          ],
+          "loss": 27.21885,
+          "worst_gap": 40,
+          "tail": 29.8223
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1
+          },
+          "frames": [
+            0,
+            4,
+            5,
+            94,
+            120,
+            150,
+            151,
+            214,
+            215,
+            239
+          ],
+          "loss": 30.34919,
+          "worst_gap": 89,
+          "tail": 29.8566
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            11,
+            48,
+            96,
+            143,
+            151,
+            157,
+            191,
+            215,
+            239
+          ],
+          "loss": 26.02142,
+          "worst_gap": 48,
+          "tail": 26.2183
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            11,
+            48,
+            96,
+            143,
+            151,
+            157,
+            191,
+            215,
+            239
+          ],
+          "loss": 26.02142,
+          "worst_gap": 48,
+          "tail": 26.2183
+        }
+      ],
+      "adopted": false,
+      "winner": "prior",
+      "version": 4
+    },
+    "parent": 4,
+    "id": 5
+  },
+  {
+    "prior": {
+      "context": 0.73,
+      "local": 0.12,
+      "gap": 0.8,
+      "bracket": 0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "sha256": "be75a87ea20d46e087991862f97d6e1aac390f7eafc59349f7506168853170d7",
+        "window": [
+          0,
+          239
+        ]
+      },
+      "budget": 10,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            30,
+            48,
+            77,
+            96,
+            143,
+            149,
+            191,
+            231,
+            239
+          ],
+          "loss": 30.4878,
+          "worst_gap": 47,
+          "tail": 32.7499
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            30,
+            37,
+            120,
+            141,
+            149,
+            188,
+            192,
+            231,
+            239
+          ],
+          "loss": 29.86863,
+          "worst_gap": 83,
+          "tail": 29.3367
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            40,
+            80,
+            96,
+            120,
+            141,
+            159,
+            199,
+            231,
+            239
+          ],
+          "loss": 27.92555,
+          "worst_gap": 40,
+          "tail": 29.1938
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1
+          },
+          "frames": [
+            0,
+            120,
+            140,
+            141,
+            191,
+            192,
+            230,
+            231,
+            236,
+            239
+          ],
+          "loss": 33.41964,
+          "worst_gap": 120,
+          "tail": 31.2162
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            30,
+            48,
+            77,
+            96,
+            143,
+            149,
+            191,
+            231,
+            239
+          ],
+          "loss": 30.4878,
+          "worst_gap": 47,
+          "tail": 32.7499
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.525,
+            "local": 0.485,
+            "gap": 0.525,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            30,
+            60,
+            120,
+            141,
+            149,
+            179,
+            192,
+            231,
+            239
+          ],
+          "loss": 28.89887,
+          "worst_gap": 60,
+          "tail": 29.782
+        }
+      ],
+      "adopted": true,
+      "winner": "edit-2",
+      "version": 5
+    },
+    "parent": 5,
+    "id": 6
+  },
+  {
+    "prior": {
+      "context": 0.55,
+      "local": 0.25,
+      "gap": 0.5,
+      "bracket": 0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "sha256": "15cd301c5ee535d1e092bdd09365a1a6742bfed788bf0903c3db771875f1d9e1",
+        "window": [
+          0,
+          239
+        ]
+      },
+      "budget": 10,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            40,
+            59,
+            80,
+            110,
+            120,
+            159,
+            199,
+            220,
+            239
+          ],
+          "loss": 30.43437,
+          "worst_gap": 40,
+          "tail": 36.303
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            63,
+            114,
+            120,
+            137,
+            141,
+            167,
+            175,
+            219,
+            239
+          ],
+          "loss": 29.84261,
+          "worst_gap": 63,
+          "tail": 33.4787
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            40,
+            59,
+            80,
+            110,
+            120,
+            159,
+            199,
+            220,
+            239
+          ],
+          "loss": 30.43437,
+          "worst_gap": 40,
+          "tail": 36.303
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1
+          },
+          "frames": [
+            0,
+            113,
+            114,
+            117,
+            118,
+            120,
+            137,
+            218,
+            219,
+            239
+          ],
+          "loss": 41.54662,
+          "worst_gap": 113,
+          "tail": 41.9484
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            59,
+            96,
+            114,
+            143,
+            165,
+            191,
+            220,
+            239
+          ],
+          "loss": 28.53136,
+          "worst_gap": 48,
+          "tail": 31.9627
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.435,
+            "local": 0.55,
+            "gap": 0.375,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            55,
+            66,
+            80,
+            114,
+            137,
+            159,
+            169,
+            220,
+            239
+          ],
+          "loss": 38.12853,
+          "worst_gap": 55,
+          "tail": 45.4396
+        }
+      ],
+      "adopted": true,
+      "winner": "edit-4",
+      "version": 6
+    },
+    "parent": 6,
+    "id": 7
+  },
+  {
+    "prior": {
+      "context": 0.55,
+      "local": 0.25,
+      "gap": 0.5,
+      "bracket": 0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "sha256": "9b8d75e01ef773736ebab9f80e05f813bc9a1a587c9a332dea771e3323124ffb",
+        "window": [
+          0,
+          239
+        ]
+      },
+      "budget": 10,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            56,
+            96,
+            125,
+            143,
+            186,
+            191,
+            203,
+            239
+          ],
+          "loss": 27.07079,
+          "worst_gap": 48,
+          "tail": 27.6383
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            52,
+            56,
+            91,
+            120,
+            125,
+            131,
+            186,
+            194,
+            239
+          ],
+          "loss": 28.18188,
+          "worst_gap": 55,
+          "tail": 28.4593
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            40,
+            56,
+            80,
+            120,
+            144,
+            159,
+            186,
+            199,
+            239
+          ],
+          "loss": 26.62373,
+          "worst_gap": 40,
+          "tail": 27.9925
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1
+          },
+          "frames": [
+            0,
+            52,
+            55,
+            56,
+            120,
+            124,
+            125,
+            185,
+            186,
+            239
+          ],
+          "loss": 28.73258,
+          "worst_gap": 64,
+          "tail": 28.376
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            48,
+            56,
+            96,
+            125,
+            143,
+            186,
+            191,
+            203,
+            239
+          ],
+          "loss": 27.07079,
+          "worst_gap": 48,
+          "tail": 27.6383
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.64,
+            "local": 0.185,
+            "gap": 0.65,
+            "bracket": 0
+          },
+          "frames": [
+            0,
+            24,
+            48,
+            56,
+            72,
+            96,
+            125,
+            143,
+            191,
+            239
+          ],
+          "loss": 26.86427,
+          "worst_gap": 48,
+          "tail": 27.6604
+        }
+      ],
+      "adopted": false,
+      "winner": "prior",
+      "version": 7
+    },
+    "parent": 7,
+    "id": 8
+  }
+]

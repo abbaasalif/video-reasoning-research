@@ -1,0 +1,9 @@
+domain,method,benefit,helps
+simulation,initial,-0.31463,0.17538
+simulation,learned,-0.05555,0.3359
+simulation,color,0.40687,0.74541
+simulation,oracle,0.52913,0.89945
+VSTAT,initial,-0.23095,0.22688
+VSTAT,learned,-0.05087,0.34545
+VSTAT,color,0.4438,0.75639
+VSTAT,oracle,0.64451,0.9464

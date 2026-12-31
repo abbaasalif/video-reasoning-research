@@ -1,0 +1,16 @@
+﻿panel,n,always_right,variable,never,constant_valid_wrong,adapter_errors,physics_errors,only_other_methods_could_fix_adapter,valid_plans,guided_gain_in_valid
+All readers,1536,591,405,540,464,735,736,195,1408,-11
+Hosted,768,357,267,144,107,266,269,122,640,-7
+Open weights,768,234,138,396,357,469,467,73,768,-4
+GPT-5.4 mini,128,23,76,29,17,67,72,38,128,6
+GPT-6.3 Astra,128,82,37,9,6,24,22,15,128,-3
+Claude Sonnet 4.6,128,49,29,50,39,65,61,15,0,0
+Claude Sonnet 5.6,128,72,38,18,16,37,37,19,128,-6
+Gemini 3.5 Flash Lite,128,37,64,27,20,59,55,32,128,-3
+Gemini 4 Neon,128,94,23,11,9,14,22,3,128,-1
+Qwen2.5-VL 3B,128,40,26,62,58,76,73,14,128,0
+Qwen3-VL 2B,128,38,19,71,67,84,84,13,128,1
+Qwen3.5 4B,128,37,25,66,57,80,79,14,128,-8
+Qwen4 35B-A3B,128,39,39,50,36,70,70,20,128,-2
+SmolVLM2 2.2B,128,38,14,76,71,82,83,6,128,3
+Muse Glimmer 1.5 30B,128,42,15,71,68,77,78,6,128,2

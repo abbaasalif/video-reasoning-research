@@ -1,0 +1,13 @@
+{
+  "reviewed": 252,
+  "manifest_hash": "1fd6e7bbe13619b9ac21da7d2c3dad0cccfc85380433cf3c24664f2ebf78360a",
+  "method": "Visual screen of start, middle and end before scoring. Check larger middle frames of suspected repeats. Remove the later candidate if footage plausibly shares a filming session, even if the exact shot changed. Source IDs alone may count different cuts separately. No obvious synthetic footage or corruption identified in the shortlist.",
+  "exclude": {
+    "eda8ab984b": "possible same filming session as a3c502bec3 (rabbit in bare room)",
+    "6bf584200f": "possible same filming session as a977126596 (rabbit hutch)",
+    "18bb5144d5": "possible same filming session as cae7b0a02b (lizards in tub)",
+    "72a810a799": "possible same filming session as 84d95c4350 (fox on leaf litter)",
+    "1122c1d16a": "possible same filming session as 92ebab216a (parrots at cage)",
+    "077d32af19": "possible same filming session as f507a1b9dc (LSM train at station)"
+  }
+}

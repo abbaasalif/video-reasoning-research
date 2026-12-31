@@ -1,0 +1,13 @@
+scope,model,n,correct,both
+corrected,original,268,138,7
+corrected,tracks,268,140,8
+corrected,with_vector,268,186,79
+corrected,text,268,182,70
+initial,original,268,138,7
+initial,tracks,268,140,8
+initial,with_vector,268,189,81
+initial,text,268,183,71
+unaffected,original,248,128,7
+unaffected,tracks,248,130,8
+unaffected,with_vector,248,176,76
+unaffected,text,248,171,66

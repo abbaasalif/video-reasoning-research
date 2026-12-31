@@ -1,0 +1,22 @@
+[
+ {
+  "panel": "main",
+  "targets": 160,
+  "stationary_both": 35,
+  "stationary_all": 26,
+  "centroid_both": 137,
+  "centroid_all": 114,
+  "centroid_shift_both": 127,
+  "centroid_shift_all": 109
+ },
+ {
+  "panel": "opposite",
+  "targets": 128,
+  "stationary_both": 44,
+  "stationary_all": 31,
+  "centroid_both": 113,
+  "centroid_all": 86,
+  "centroid_shift_both": 102,
+  "centroid_shift_all": 81
+ }
+]

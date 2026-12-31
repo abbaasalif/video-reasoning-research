@@ -1,0 +1,4 @@
+interface,primary_pass,primary_checks,start_direction_pass,start_direction_checks,replace
+letters,0,8,0,28,0
+quantity_first,0,8,0,28,0
+comparison_first,1,8,6,28,0

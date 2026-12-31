@@ -1,0 +1,25 @@
+﻿tier,model,planned,observed,missing,video,done
+Fixed,gpt,168,0,168,image controls only,0
+Fixed,astra,168,0,168,image controls only,0
+Fixed,claude,168,168,0,image controls only,1
+Fixed,sonnet,168,168,0,image controls only,1
+Fixed,gemini,216,216,0,supported,1
+Fixed,neon,216,216,0,supported,1
+Fixed,qwen25,216,216,0,supported,1
+Fixed,qwen3,216,216,0,supported,1
+Fixed,qwen35,216,216,0,supported,1
+Fixed,qwen4,216,216,0,supported,1
+Fixed,smol,216,216,0,supported,1
+Fixed,muse,216,216,0,supported,1
+Moving,gpt,168,0,168,image controls only,0
+Moving,astra,168,0,168,image controls only,0
+Moving,claude,168,168,0,image controls only,1
+Moving,sonnet,168,168,0,image controls only,1
+Moving,gemini,216,198,18,supported,0
+Moving,neon,216,63,153,supported,0
+Moving,qwen25,216,216,0,supported,1
+Moving,qwen3,216,216,0,supported,1
+Moving,qwen35,216,216,0,supported,1
+Moving,qwen4,216,216,0,supported,1
+Moving,smol,216,216,0,supported,1
+Moving,muse,216,216,0,supported,1

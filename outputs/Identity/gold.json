@@ -1,0 +1,98 @@
+{
+  "shell_game_rotate-0045": {
+    "answer": "A",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ]
+  },
+  "shell_game_rotate-0046": {
+    "answer": "A",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ]
+  },
+  "shell_game_rotate-0047": {
+    "answer": "C",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ]
+  },
+  "shell_game_rotate-0048": {
+    "answer": "B",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ]
+  },
+  "shell_game_rotate-0049": {
+    "answer": "C",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ]
+  },
+  "shell_game_rotate-0050": {
+    "answer": "A",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ]
+  },
+  "shell_game-0001": {
+    "answer": "B",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ]
+  },
+  "shell_game-0006": {
+    "answer": "A",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ]
+  },
+  "shell_game-0007": {
+    "answer": "C",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ]
+  },
+  "shell_game-0008": {
+    "answer": "B",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ]
+  },
+  "shell_game-0009": {
+    "answer": "B",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ]
+  },
+  "shell_game-0010": {
+    "answer": "A",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ]
+  }
+}

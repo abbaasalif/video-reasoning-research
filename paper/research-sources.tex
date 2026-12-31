@@ -1,0 +1,35 @@
+\newpart{references}{Sources and credits}
+\leaf{sources}{SOURCES \quad / \quad READING LIST}{Where the questions came from}
+\intro{The two motivating papers ask related questions. One tests whether visual evidence from different moments can be combined. The other asks whether a system can keep updating what it knows about an object.}
+
+\sub{Two starting points}
+\textbf{Sethuraman T V and colleagues, 2026.} \href{https://arxiv.org/abs/2602.11244}{\emph{Stress Tests REVEAL Fragile Temporal and Visual Grounding in Video-Language Models}}. Appendix B.3, page 24 of the version used here, describes the Sequential Mosaic Test. E01 to E03 use our own scenes and methods. The scores in this report belong to those experiments.
+
+\textbf{Sihyun Yu and colleagues, 2026.} \href{https://arxiv.org/abs/2606.03920}{\emph{Benchmarking Visual State Tracking in Multimodal Video Understanding}}. See the authors' \href{https://github.com/vision-x-nyu/vstat}{VSTAT evaluation code} and \href{https://huggingface.co/datasets/nyu-visionx/vstat}{dataset}. E14 began with examples and four families. Related experiments changed video subsets, interfaces, available tools and answer formats.
+
+\sub{Collections with questions or action intervals}
+\textbf{NExT-QA.} Xiao and colleagues, 2021. \href{https://arxiv.org/abs/2105.08276}{\emph{Next Phase of Question-Answering to Explaining Temporal Actions}}. The project received videos with parts hidden in moving strips and associated question files. T01 comes from this material.
+
+\textbf{Video-MME.} Fu and colleagues. \href{https://arxiv.org/abs/2405.21075}{Benchmark paper} and \href{https://video-mme.github.io/home_page.html}{project site}. We used supplied silent, visually altered material. The Semaphore question illustrates one of its keys.
+
+\textbf{Perception Test.} Viorica P\u{a}tr\u{a}ucean and colleagues, 2023. \href{https://arxiv.org/abs/2305.13786}{\emph{A Diagnostic Benchmark for Multimodal Video Models}}. See the \href{https://github.com/google-deepmind/perception_test}{dataset and evaluation resources} and \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. We selected validation items, sampled and resized frames, changed playback order, assigned identifiers, derived measurements and wrote additional questions. The source authors did not evaluate these modifications.
+
+\pageend{A source citation identifies the underlying work. Our conclusions are specific to the alterations and comparisons in this report. See the \jump{data}{dataset map} for each use.}
+
+\leaf{credits}{SOURCES \quad / \quad METHODS AND ACCESS}{Where to inspect the methods}
+\sub{Other video sources}
+\textbf{TempCompass.} Liu and colleagues, 2024. \href{https://arxiv.org/abs/2403.00476}{\emph{Do Video LLMs Really Understand Videos?}} and \href{https://github.com/llyx97/TempCompass}{project materials}. The single-image screening and reverse pairs in E33 were additional project procedures.
+
+\textbf{DAVIS.} Pont-Tuset and colleagues. \href{https://arxiv.org/abs/1704.00675}{\emph{The 2017 DAVIS Challenge on Video Object Segmentation}}. \textbf{YouTube-VOS.} Xu and colleagues, \href{https://arxiv.org/abs/1809.00461}{dataset paper} and \href{https://youtube-vos.org/challenge/2019/}{2019 challenge}. We used visible object masks to build custom motion questions. We report results for these questions, not official segmentation scores.
+
+\sub{Software and methods}
+\href{https://opencv.org/}{OpenCV} supplied image operations and point tracking. \href{https://mujoco.org/}{MuJoCo} supplied the physical dynamics. \href{https://www.mitsuba-renderer.org/}{Mitsuba} rendered the marble scenes. The \href{https://github.com/google-research/harness2}{Harness Squared project} inspired our bounded search over sampling settings and instructions. We did not implement its entire system.
+
+We used \href{https://github.com/facebookresearch/dinov3}{DINOv3} representations, a \href{https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.detection.ssdlite320_mobilenet_v3_large.html}{Torchvision detector} and separate checks with \href{https://github.com/Athlitix/arcsort}{ARC-SORT}. The \href{https://arxiv.org/abs/2106.09685}{LoRA paper by Hu and colleagues} describes the type of small language update used in E31. See the \href{https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct}{Qwen3-VL} and \href{https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct}{SmolVLM2} model cards, and the \jump{models}{reader inventory} for the recorded versions.
+
+\sub{What belongs to this report}
+This project report describes saved experiments. It is not a peer-reviewed publication. The synthetic illustrations are frames from the project. The \repo{evidence/paper-figures.csv}{figure inventory} identifies the original files. The experiment summaries and numerical tables have editable sources in the \href{https://github.com/abbaasalif/video-reasoning-research}{private repository}. Access to evidence links requires permission there.
+
+The report can be read on its own. A full rerun would also require applicable dataset permissions, model access, compatible software and appropriate hardware. The authors and maintainers of the underlying resources are credited for those resources alone.
+
+\pageend{Video reasoning project \quad / \quad Research record E01--E39 \hfill \jump{guide}{Return to the guide}}

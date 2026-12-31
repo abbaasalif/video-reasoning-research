@@ -1,0 +1,15 @@
+arm,scope,input,tools,measurement
+single,all,first PNG only,none,guessing from incomplete evidence
+frames,all,8 or 16 ordered PNGs,none,cross-frame integration
+grid,all,four-column contact sheet,none,spatial layout control
+fuse,all,one channelwise maximum,none,lossless static restoration and motion order removal
+menu,all,ordered PNGs,exact operation name in text or direct answer,unguided tool selection
+guided,all,ordered PNGs,text menu with task-specific strategy hint,tool selection with guidance
+video,open checkpoints and Gemini,native video with all indices or original FFV1 clip at 4 fps,none,input modality
+matched motion,all ordered images plus video for Gemini and open checkpoints,16 motion clips with identical endpoints to originals and swapped event times,none,post hoc check for reliance on endpoint cues using previously recorded originals
+native,hosted,ordered PNGs,same menu plus optional native function schemas,additional effect of function interface
+auto,hosted,ordered PNGs,shorter prompt with optional functions,prompt sensitivity
+required,hosted,ordered PNGs,shorter prompt with one required function,forced selection
+timing,hosted,correct tracking numbers only,none,post hoc red or blue first crossed with explicit comparison instruction
+fixed_route,offline,decoded frames,select known correct operation from question family,hybrid diagnostic using recorded fused OCR and deterministic counts and timing
+programs,hosted,task description alone or with a strategy hint,no tool access during generation,write and separately test a Python function for static recovery or event order

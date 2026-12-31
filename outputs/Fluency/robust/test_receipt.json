@@ -1,0 +1,58 @@
+{
+ "utc": "2026-12-31T01:25:15.607888+00:00",
+ "readers": {
+  "qwen": {
+   "videos": 160,
+   "requests": 51200,
+   "prompt_sha256": "d04f6f3cf0ccb4adf871bd6e7c341b0cccd124ec93cbc2ab46e670486717786c",
+   "stops": {
+    "eos": 50401,
+    "cap": 799
+   },
+   "generated_tokens": {
+    "matched": 262642
+   },
+   "input_tokens": {
+    "matched": 30987520
+   },
+   "batch_sizes": [
+    16,
+    48
+   ],
+   "visual_tokens": [
+    360
+   ],
+   "spot_checks": 24,
+   "same_top": 23,
+   "lowest_cosine": 0.9993120431900024,
+   "max_top_regret": 0.125,
+   "verified": true
+  },
+  "smol": {
+   "videos": 160,
+   "requests": 51200,
+   "prompt_sha256": "55f3357c16fd6b4852b1aee9116ab11ff06c13b8e32fcc146d9f31fd35803a25",
+   "stops": {
+    "eos": 51200
+   },
+   "generated_tokens": {
+    "matched": 146935
+   },
+   "input_tokens": {
+    "matched": 75116480
+   },
+   "batch_sizes": [
+    16,
+    48
+   ],
+   "visual_tokens": [
+    1215
+   ],
+   "spot_checks": 24,
+   "same_top": 24,
+   "lowest_cosine": 0.9985137581825256,
+   "max_top_regret": 0.0,
+   "verified": true
+  }
+ }
+}

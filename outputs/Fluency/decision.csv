@@ -1,0 +1,3 @@
+reader,dev_copy,test_copy,both_primary,both_strict,all_subgroups,overall,other_fields,adopt
+qwen,False,True,False,True,False,False,False,False
+smol,False,False,False,True,False,False,False,False

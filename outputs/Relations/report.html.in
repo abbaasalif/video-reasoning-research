@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>E37 · <!--HEAD--></title>
+<style>
+:root{--ink:#142634;--sub:#455d6d;--line:#d8e1e5;--blue:#154d97;--cyan:#006a62;--orange:#a44912;--slate:#566b7c;--paper:#f5f7f7}
+*{box-sizing:border-box}html{scroll-padding:35px}body{margin:0;color:var(--ink);font:16px/1.61 'Segoe UI',system-ui,sans-serif}
+a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+header{background:#132c3c;color:white}header a{color:white}
+header>div,main,footer{max-width:1140px;margin:0 auto;padding:0 32px}
+header>div{min-height:58px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:.95rem;font-size:13px;font-weight:600;letter-spacing:.03em}
+.brand svg{width:44px;color:#80e2d5}
+nav{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}
+.hero{max-width:970px;padding:42px 0 22px}
+.sub{font-size:14px;color:var(--sub);margin:0}
+h1,h2,h3,p{margin:0 0 .8em}
+h1{font-size:clamp(32px,4vw,49px);font-weight:690;letter-spacing:-.045em;line-height:1.1;margin:12px 0 22px;text-wrap:balance}
+h2{font-size:clamp(21px,3vw,28px);line-height:1.25;letter-spacing:-.028em;margin-bottom:.7em}
+h3{font-size:19px;letter-spacing:-.01em;line-height:1.35;margin-top:1.3em}
+.hero p{max-width:900px;font-size:18px;color:#294456}
+.hero .sub{font-weight:600;color:var(--blue);letter-spacing:.025em;font-size:14px}
+.hero strong{font-weight:660;color:#102e46}
+strong{font-weight:650}
+#chart{padding:24px 28px 18px;border:1px solid #d0dee4;border-radius:14px;background:#f8fbfc}
+.charthead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.charthead h2{margin:0}
+.charthead a{font-size:14px;font-weight:600}
+.options{display:flex;justify-content:space-between;align-items:center;margin:20px 0 8px;gap:8px;flex-wrap:wrap}
+button,select{font:inherit;font-size:14px;color:inherit;cursor:pointer;border:1px solid #aebfc8;background:#fff;min-height:35px;padding:6px 11px;border-radius:6px}
+button:hover,select:hover{background:#e9f0f6}button[aria-pressed=true]{border-color:#164678;background:#164678;color:#fff}
+:focus-visible{outline:3px solid #3586ce;outline-offset:2px}
+.segment{display:flex;gap:5px;flex-wrap:wrap}
+.tabs{display:flex;flex-wrap:wrap;gap:18px;margin-top:13px;border-bottom:1px solid #d0dee4}
+.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:#44586d;padding:6px 2px}
+.tabs button[aria-pressed=true]{color:#114a85;background:none;font-weight:650;border-bottom:3px solid #154d97}
+.tabs button:hover{background:#e9f0f6}
+#set{min-height:44px}
+.plot{margin-top:12px;display:grid;gap:12px}
+.lines{display:grid;gap:6px}
+.entry{display:grid;grid-template-columns:235px minmax(100px,1fr) 65px 102px;gap:12px;align-items:center;min-height:28px;font-size:14px;font-variant-numeric:tabular-nums}
+.entry .pct{text-align:right;color:var(--color);font-weight:720;font-size:15px}
+.frac{text-align:right;font-size:14px;color:var(--sub)}
+.rail{height:15px;background:#e4eaee;border-radius:3px}
+.fill{height:100%;background:var(--color);border-radius:3px}
+.series{font-size:12px;text-transform:uppercase;letter-spacing:.09em;font-weight:700;display:flex;gap:10px;align-items:center;color:var(--color)}
+.series::after{content:'';flex:1;height:1px;background:#d8e1e5}
+.footline{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin:20px 0 8px}
+.footline label{color:var(--sub);font-size:14px;cursor:pointer}
+.footline input{width:15px;height:15px;vertical-align:middle;accent-color:#124f77}
+#caption{font-size:14px;color:var(--sub);margin:0}
+.content{display:grid;grid-template-columns:minmax(0,1fr) 198px;gap:42px;margin:32px 0 22px}
+article{min-width:0}
+aside{position:sticky;top:26px;align-self:start;font-size:14px;line-height:1.35}
+aside h3{font-size:14px;margin:0 0 8px}
+aside a{display:block;color:#365467;text-decoration:none;padding:7px 0 7px 12px;border-left:2px solid #d6e1e6}
+aside a:hover{background:#eff5f8}
+aside a[aria-current=true]{border-left-color:#17599c;color:#143e65;font-weight:650}
+.block{margin:0 0 30px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.block:last-child{border:none;margin-bottom:0}
+.block p,.block li{max-width:85ch}
+.block p:last-child{margin-bottom:0}
+ul,ol{padding-left:1.3em}li{padding-left:.15em;margin:0 0 .4em}
+.tablewrap{overflow-x:auto;max-width:100%;margin:16px 0 18px}
+table{border-spacing:0;border-collapse:collapse;width:100%;font-size:14px;line-height:1.45;font-variant-numeric:tabular-nums}
+td,th{padding:9px 9px;text-align:left;border-bottom:1px solid #d7e0e3}
+th{font-size:13px;background:#eef3f6;font-weight:650}
+td:not(:first-child),th:not(:first-child){white-space:nowrap}
+tbody tr:hover{background:#f4f9fd}
+td:first-child{font-weight:550}
+code{font:90% Consolas,'SFMono-Regular',monospace;padding:.08em .25em;background:#f0f4f6;border-radius:3px}
+blockquote{margin:16px 0;border-left:3px solid var(--cyan);background:#f0f7f5;padding:12px 16px}
+img{display:block;max-width:100%;border-radius:6px;margin:12px 0}
+footer{padding-top:20px;padding-bottom:30px;border-top:1px solid var(--line);color:var(--sub);font-size:14px}
+@media(max-width:960px){.content{grid-template-columns:minmax(0,1fr)}aside{display:none}.hero{padding-top:28px}#chart{padding:22px}.entry{grid-template-columns:200px minmax(64px,1fr) 56px 96px;gap:8px}.hero p{font-size:17px}.options{margin:15px 0 10px}#set{min-height:26px}}
+@media(max-width:660px){main,header>div,footer{padding-left:15px;padding-right:15px}header>div{display:grid;gap:7px;padding-top:10px;padding-bottom:10px}nav{gap:14px;font-size:13px}.hero{padding:23px 0 10px}.hero p{font-size:16px}.hero p.sub{font-size:13px}#chart{padding:16px 13px}.entry{grid-template-columns:minmax(102px,1fr) 55px 80px;gap:4px;min-height:auto;line-height:1.25;font-size:13px}.lines{gap:10px}.entry .pct{font-size:14px}.frac{font-size:12px}.rail{grid-column:1/-1;grid-row:2;height:8px}.charthead{gap:3px}.options{gap:8px}button,select{font-size:13px;padding:6px 8px}.series{font-size:11px}.options select{width:100%}#set,#caption{font-size:13px}.tablewrap{border-right:1px solid #e1e9ec}td,th{font-size:13px;padding:8px}td:first-child{min-width:118px}}
+@media print{header,.options,aside,.footline{display:none}.content{display:block}#chart,.entry,.tablewrap,.block li,tr,img{break-inside:avoid}h2,h3{break-after:avoid}.hero{padding-top:0}.block{margin:0 0 12px;padding-bottom:12px}body{font-size:11pt}.tablewrap{overflow:visible}td,th{font-size:9pt;padding:4px}*{print-color-adjust:exact}main{padding:0}}
+</style>
+</head>
+<body>
+<header><div>
+<div class="brand"><svg viewBox="0 0 44 22" aria-hidden="true" fill="currentColor"><rect x="0" y="2" width="9" height="18" rx="1"/><rect x="13" y="2" width="16" height="18" rx="1"/><rect x="33" y="2" width="10" height="18" rx="1"/></svg>VIDEO REASONING &nbsp;/&nbsp; E37</div>
+<nav><a href="Explore.html">Explore cases</a><a href="protocol.md">Protocol</a><a href="README.md">Reproduce</a></nav>
+</div></header>
+<main>
+<div class="hero"><p class="sub"><!--CHECKPOINT--></p><h1><!--HEAD--></h1><!--LEAD--></div>
+<section id="chart" aria-label="Compare results">
+<div class="charthead"><h2>What changes the answer?</h2><a href="Explore.html">Inspect individual predictions ↗</a></div>
+<div class="tabs" role="group" aria-label="Study sample"><button data-panel="primary" aria-pressed="true">Planned tests · 144 videos</button><button data-panel="reserved" aria-pressed="false">Distinct IDs · 120 reserved videos</button></div>
+<div class="options"><div class="segment" role="group" aria-label="Relationship">
+<button data-f="all" aria-pressed="true">All</button>
+<button data-f="start" aria-pressed="false">First start</button>
+<button data-f="length" aria-pressed="false">Total frames</button>
+<button data-f="count" aria-pressed="false">Occurrences</button>
+</div>
+<select id="unit" aria-label="Scoring rule">
+<option value="0">Both opposite questions</option>
+<option value="2">Individual answers</option>
+<option value="4">All eight answers</option>
+</select></div>
+<p id="set" class="sub"></p><div class="plot" id="plot" aria-live="polite"></div>
+<div class="footline"><label><input type="checkbox" id="technical"> Show program components</label><label><input type="checkbox" id="alternate"> Break exact score ties with the last listed token</label></div>
+<p id="caption">A supplied name gives away the winning action. A supplied operation gives the field and IDs without the winner. Execution takes four model decisions. Each direct answer takes one.</p>
+<noscript>Read the static results tables below or open results.csv.</noscript>
+</section>
+<div class="content">
+<article><!--ARTICLE--></article>
+<aside><h3>On this page</h3><!--NAV--></aside>
+</div>
+</main>
+<footer>Private research copy · Qwen3-VL-2B-Instruct · <a href="Findings.md">Markdown version</a> · <a href="results.csv">Score table</a> · <a href="Explore.html">Prompts and video frames</a></footer>
+<script type="application/json" id="scores"><!--SCORES--></script>
+<script>
+'use strict';
+const $=s=>document.getElementById(s);
+const scores=JSON.parse($('scores').textContent);
+const groups=[
+ ['Direct answer','#154d97',[['id','Event ID'],['row','Table row'],['letter','Choice letter']]],
+ ['Winning action supplied','#006a62',[['given_id','Report the ID'],['given_row','Report the row'],['given_letter','Report the letter']]],
+ ['Operation or execution','#a44912',[['recipe','Given operation → ID'],['program','Execute selected program']]],
+ ['Program components','#495d75',[['field','Select quantity'],['operator','Select min or max'],['args','Copy the two IDs'],['exact','All components correct']]]
+];
+const reserved=[
+ ['One decision','#154d97',[['id','Direct event ID']]],
+ ['Four decisions and a comparison','#006a62',[['program','Choose IDs independently'],['joint_program','Require distinct IDs']]],
+ ['Exact programs','#a44912',[['exact','Independent IDs'],['joint_exact','Distinct IDs']]],
+ ['Both argument IDs correct','#495d75',[['args','Independent IDs'],['joint_args','Distinct IDs']]]
+];
+const maincaption=$('caption').textContent;
+const rules=['Both opposites must be right in the same presentation. Each recording contributes four presentations per relationship.','Score each answer separately. Each recording contributes eight questions per relationship.','Require both opposites on both playbacks and both ID assignments. Each recording contributes one result per relationship.'];
+let active='all',panel='primary';
+const num=n=>n.toLocaleString('en-US');
+function redraw(){
+  const z=scores[panel][$('alternate').checked?'last':'first'][active];
+  const primary=panel==='primary';
+  $('caption').textContent=primary?maincaption:'Exploratory. The decoder chooses the highest combined score for two different IDs, using the same four calls. A correct result counts as exact only if both IDs, the quantity and the min or max operation were right.';
+  const offset=Number($('unit').value);
+  const unit=['pairs','individual answers','recording and relationship combinations'][offset/2];
+  $('set').textContent=num(z.id[offset+1])+' '+unit+'. '+rules[offset/2];
+  $('plot').innerHTML=(primary?groups:reserved).slice(0,$('technical').checked?4:3).map(([name,color,entries])=>{
+    const lines=entries.map(([k,display])=>{
+      const a=z[k][offset],b=z[k][offset+1],pct=100*a/b;
+      return '<div class="entry"><span>'+display+'</span><div class="rail" aria-hidden="true"><div class="fill" style="width:'+pct+'%"></div></div><span class="pct">'+pct.toFixed(1)+'%</span><span class="frac">'+num(a)+' / '+num(b)+'</span></div>';
+    }).join('');
+    return '<div class="lines" style="--color:'+color+'"><div class="series">'+name+'</div>'+lines+'</div>'
+  }).join('');
+}
+const selectors=document.querySelectorAll('button[data-f]');
+const tabs=document.querySelectorAll('button[data-panel]');
+tabs.forEach(btn=>btn.onclick=()=>{
+  panel=btn.dataset.panel;
+  tabs.forEach(b=>b.setAttribute('aria-pressed',String(btn===b)));
+  redraw()
+});
+selectors.forEach(btn=>btn.onclick=()=>{
+  active=btn.dataset.f;
+  selectors.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+  redraw()
+});
+$('technical').onchange=redraw;$('alternate').onchange=redraw;$('unit').onchange=redraw;redraw();
+const sections=Array.from(document.querySelectorAll('article section'));
+const links=Array.from(document.querySelectorAll('aside a'));
+function here(){const current=sections.filter(s=>s.getBoundingClientRect().top<window.innerHeight*.35).pop();links.forEach(a=>a.setAttribute('aria-current',String(!!current&&a.hash==='#'+current.id)))}
+window.addEventListener('scroll',here,{passive:true});here();
+</script>
+</body></html>

@@ -1,0 +1,8 @@
+﻿model,arm,n,original,extended,retries,invalid_after
+sonnet,X,24,24,24,0,0
+sonnet,Y,24,20,23,3,0
+sonnet,C,24,22,23,1,0
+sonnet,D,24,19,23,5,0
+sonnet,E,24,19,23,5,0
+sonnet,F,24,8,14,8,2
+sonnet,G,24,15,18,7,0

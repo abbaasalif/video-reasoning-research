@@ -1,0 +1,590 @@
+scope,probe,token_id,quoted_text,allowed,n
+alternate,comparison,34,"""C""",1,1237
+alternate,comparison,33,"""B""",1,1180
+alternate,comparison,32,"""A""",1,1171
+alternate,comparison,37,"""F""",1,1109
+alternate,comparison,39,"""H""",1,986
+alternate,comparison,35,"""D""",1,916
+alternate,comparison,38,"""G""",1,803
+alternate,comparison,36,"""E""",1,789
+alternate,comparison,42,"""K""",0,1
+alternate,direct,56,"""Y""",1,625
+alternate,direct,53,"""V""",1,445
+alternate,direct,57,"""Z""",1,390
+alternate,direct,54,"""W""",1,362
+alternate,direct,50,"""S""",1,357
+alternate,direct,48,"""Q""",1,353
+alternate,direct,42,"""K""",1,334
+alternate,direct,49,"""R""",1,254
+alternate,direct,51,"""T""",1,209
+alternate,direct,45,"""N""",1,196
+alternate,direct,47,"""P""",1,187
+alternate,direct,44,"""M""",1,185
+alternate,direct,43,"""L""",1,78
+alternate,direct,41,"""J""",1,64
+alternate,direct,1249,"""To""",0,57
+alternate,given_count,320,""" (""",0,3359
+alternate,given_count,220,""" """,0,737
+alternate,given_end,220,""" """,0,3763
+alternate,given_end,320,""" (""",0,329
+alternate,given_end,3084,""" length""",0,4
+alternate,given_length,220,""" """,0,3897
+alternate,given_length,320,""" (""",0,185
+alternate,given_length,1760,""" count""",0,10
+alternate,given_length,835,""" end""",0,4
+alternate,given_max,320,""" (""",0,3270
+alternate,given_max,220,""" """,0,739
+alternate,given_max,1308,""" min""",0,37
+alternate,given_max,1207,""" Q""",0,22
+alternate,given_max,809,""" Y""",0,8
+alternate,given_max,467,""" W""",0,7
+alternate,given_max,328,""" S""",0,4
+alternate,given_max,350,""" T""",0,3
+alternate,given_max,451,""" N""",0,2
+alternate,given_max,1760,""" count""",1,2
+alternate,given_max,444,""" L""",0,1
+alternate,given_max,1863,""" Z""",0,1
+alternate,given_min,320,""" (""",0,2473
+alternate,given_min,220,""" """,0,1132
+alternate,given_min,1932,""" max""",0,346
+alternate,given_min,809,""" Y""",0,37
+alternate,given_min,1207,""" Q""",0,33
+alternate,given_min,328,""" S""",0,19
+alternate,given_min,1863,""" Z""",0,16
+alternate,given_min,350,""" T""",0,11
+alternate,given_min,386,""" M""",0,10
+alternate,given_min,451,""" N""",0,6
+alternate,given_min,467,""" W""",0,6
+alternate,given_min,431,""" R""",0,4
+alternate,given_min,647,""" V""",0,2
+alternate,given_min,619,""" J""",0,1
+alternate,given_start,220,""" """,0,4057
+alternate,given_start,320,""" (""",0,39
+alternate,o_first,14146,"""(min""",0,845
+alternate,o_first,3189,"""(M""",0,330
+alternate,o_first,3759,"""(S""",0,298
+alternate,o_first,14031,"""(W""",0,294
+alternate,o_first,6253,"""(Q""",0,283
+alternate,o_first,4140,"""(T""",0,282
+alternate,o_first,27855,"""(Z""",0,277
+alternate,o_first,16738,"""(K""",0,270
+alternate,o_first,4957,"""(L""",0,195
+alternate,o_first,8204,"""(N""",0,186
+alternate,o_first,12410,"""(V""",0,181
+alternate,o_first,5304,"""(P""",0,179
+alternate,o_first,2785,"""(R""",0,177
+alternate,o_first,20206,"""(Y""",0,145
+alternate,o_first,16368,"""(J""",0,85
+alternate,o_first,8739,"""(max""",0,28
+alternate,o_first,56,"""Y""",0,8
+alternate,o_first,54,"""W""",0,7
+alternate,o_first,47,"""P""",0,5
+alternate,o_first,50,"""S""",0,5
+alternate,o_first,43,"""L""",0,4
+alternate,o_first,53,"""V""",0,3
+alternate,o_first,42,"""K""",0,2
+alternate,o_first,45,"""N""",0,2
+alternate,o_first,11512,"""(count""",0,2
+alternate,o_first,41,"""J""",0,1
+alternate,o_first,44,"""M""",0,1
+alternate,o_first,48,"""Q""",0,1
+alternate,program,32,"""A""",1,2343
+alternate,program,34,"""C""",1,2256
+alternate,program,33,"""B""",1,1799
+alternate,program,35,"""D""",1,574
+alternate,program,37,"""F""",1,513
+alternate,program,39,"""H""",1,275
+alternate,program,36,"""E""",1,219
+alternate,program,38,"""G""",1,175
+alternate,program,1249,"""To""",0,25
+alternate,program,785,"""The""",0,9
+alternate,program,48,"""Q""",0,3
+alternate,program,57,"""Z""",0,1
+alternate,q_first,7,"""(""",0,3030
+alternate,q_first,1830,"""count""",1,572
+alternate,q_first,48,"""Q""",0,109
+alternate,q_first,41,"""J""",0,59
+alternate,q_first,42,"""K""",0,45
+alternate,q_first,56,"""Y""",0,41
+alternate,q_first,54,"""W""",0,36
+alternate,q_first,49,"""R""",0,30
+alternate,q_first,50,"""S""",0,24
+alternate,q_first,57,"""Z""",0,20
+alternate,q_first,45,"""N""",0,19
+alternate,q_first,43,"""L""",0,18
+alternate,q_first,53,"""V""",0,17
+alternate,q_first,44,"""M""",0,13
+alternate,q_first,47,"""P""",0,12
+alternate,q_first,51,"""T""",0,12
+alternate,q_first,11512,"""(count""",0,11
+alternate,q_first,3759,"""(S""",0,8
+alternate,q_first,3189,"""(M""",0,4
+alternate,q_first,14031,"""(W""",0,3
+alternate,q_first,27855,"""(Z""",0,3
+alternate,q_first,16,"""1""",0,2
+alternate,q_first,4140,"""(T""",0,2
+alternate,q_first,5304,"""(P""",0,2
+alternate,q_first,8204,"""(N""",0,2
+alternate,q_first,4957,"""(L""",0,1
+alternate,q_first,6253,"""(Q""",0,1
+alternate,quantity,34,"""C""",1,1578
+alternate,quantity,33,"""B""",1,1573
+alternate,quantity,32,"""A""",1,1315
+alternate,quantity,35,"""D""",1,925
+alternate,quantity,37,"""F""",1,874
+alternate,quantity,39,"""H""",1,716
+alternate,quantity,36,"""E""",1,704
+alternate,quantity,38,"""G""",1,501
+alternate,quantity,49,"""R""",0,5
+alternate,quantity,57,"""Z""",0,1
+alternate,word_o,2810,"""max""",1,2807
+alternate,word_o,1065,"""min""",1,1262
+alternate,word_o,44,"""M""",0,4
+alternate,word_o,48,"""Q""",0,4
+alternate,word_o,54,"""W""",0,4
+alternate,word_o,49,"""R""",0,3
+alternate,word_o,42,"""K""",0,2
+alternate,word_o,50,"""S""",0,2
+alternate,word_o,51,"""T""",0,2
+alternate,word_o,53,"""V""",0,2
+alternate,word_o,56,"""Y""",0,2
+alternate,word_o,57,"""Z""",0,2
+alternate,word_q,408,"""end""",1,2310
+alternate,word_q,1830,"""count""",1,960
+alternate,word_q,2468,"""start""",1,678
+alternate,word_q,4129,"""length""",1,85
+alternate,word_q,56,"""Y""",0,12
+alternate,word_q,48,"""Q""",0,11
+alternate,word_q,49,"""R""",0,11
+alternate,word_q,50,"""S""",0,7
+alternate,word_q,53,"""V""",0,5
+alternate,word_q,42,"""K""",0,4
+alternate,word_q,57,"""Z""",0,4
+alternate,word_q,51,"""T""",0,3
+alternate,word_q,44,"""M""",0,2
+alternate,word_q,47,"""P""",0,2
+alternate,word_q,43,"""L""",0,1
+alternate,word_q,45,"""N""",0,1
+copy,comparison,33,"""B""",1,1167
+copy,comparison,37,"""F""",1,1116
+copy,comparison,32,"""A""",1,1102
+copy,comparison,34,"""C""",1,1087
+copy,comparison,39,"""H""",1,1055
+copy,comparison,35,"""D""",1,955
+copy,comparison,36,"""E""",1,879
+copy,comparison,38,"""G""",1,831
+copy,program,33,"""B""",1,2899
+copy,program,34,"""C""",1,2499
+copy,program,32,"""A""",1,1468
+copy,program,35,"""D""",1,477
+copy,program,37,"""F""",1,347
+copy,program,39,"""H""",1,276
+copy,program,36,"""E""",1,79
+copy,program,785,"""The""",0,74
+copy,program,38,"""G""",1,73
+copy,quantity,33,"""B""",1,2046
+copy,quantity,34,"""C""",1,1844
+copy,quantity,32,"""A""",1,1344
+copy,quantity,39,"""H""",1,873
+copy,quantity,35,"""D""",1,650
+copy,quantity,37,"""F""",1,627
+copy,quantity,36,"""E""",1,558
+copy,quantity,38,"""G""",1,250
+main,comparison,34,"""C""",1,2376
+main,comparison,32,"""A""",1,2314
+main,comparison,33,"""B""",1,2308
+main,comparison,37,"""F""",1,2200
+main,comparison,39,"""H""",1,1942
+main,comparison,35,"""D""",1,1873
+main,comparison,36,"""E""",1,1688
+main,comparison,38,"""G""",1,1682
+main,comparison,42,"""K""",0,1
+main,direct,56,"""Y""",1,1143
+main,direct,53,"""V""",1,806
+main,direct,57,"""Z""",1,737
+main,direct,42,"""K""",1,705
+main,direct,50,"""S""",1,668
+main,direct,54,"""W""",1,655
+main,direct,48,"""Q""",1,621
+main,direct,1249,"""To""",0,557
+main,direct,49,"""R""",1,487
+main,direct,51,"""T""",1,391
+main,direct,45,"""N""",1,374
+main,direct,47,"""P""",1,345
+main,direct,44,"""M""",1,342
+main,direct,41,"""J""",1,181
+main,direct,43,"""L""",1,180
+main,given_count,320,""" (""",0,6563
+main,given_count,220,""" """,0,1629
+main,given_end,220,""" """,0,7341
+main,given_end,320,""" (""",0,671
+main,given_end,835,""" end""",0,57
+main,given_end,3084,""" length""",0,46
+main,given_end,1191,""" start""",0,42
+main,given_end,1932,""" max""",1,10
+main,given_end,431,""" R""",0,7
+main,given_end,393,""" P""",0,3
+main,given_end,467,""" W""",0,3
+main,given_end,647,""" V""",0,3
+main,given_end,350,""" T""",0,2
+main,given_end,386,""" M""",0,2
+main,given_end,809,""" Y""",0,2
+main,given_end,328,""" S""",0,1
+main,given_end,1207,""" Q""",0,1
+main,given_end,1308,""" min""",1,1
+main,given_length,220,""" """,0,6981
+main,given_length,835,""" end""",0,905
+main,given_length,320,""" (""",0,245
+main,given_length,1760,""" count""",0,38
+main,given_length,386,""" M""",0,5
+main,given_length,809,""" Y""",0,4
+main,given_length,1207,""" Q""",0,4
+main,given_length,647,""" V""",0,3
+main,given_length,1191,""" start""",0,3
+main,given_length,730,""" K""",0,2
+main,given_length,1863,""" Z""",0,2
+main,given_max,320,""" (""",0,6697
+main,given_max,220,""" """,0,1388
+main,given_max,1308,""" min""",0,50
+main,given_max,1207,""" Q""",0,29
+main,given_max,809,""" Y""",0,8
+main,given_max,467,""" W""",0,7
+main,given_max,328,""" S""",0,4
+main,given_max,350,""" T""",0,3
+main,given_max,451,""" N""",0,2
+main,given_max,1760,""" count""",1,2
+main,given_max,444,""" L""",0,1
+main,given_max,1863,""" Z""",0,1
+main,given_min,320,""" (""",0,5004
+main,given_min,220,""" """,0,2641
+main,given_min,1932,""" max""",0,390
+main,given_min,809,""" Y""",0,39
+main,given_min,1207,""" Q""",0,35
+main,given_min,328,""" S""",0,20
+main,given_min,1863,""" Z""",0,16
+main,given_min,350,""" T""",0,12
+main,given_min,386,""" M""",0,12
+main,given_min,451,""" N""",0,6
+main,given_min,467,""" W""",0,6
+main,given_min,431,""" R""",0,4
+main,given_min,835,""" end""",1,4
+main,given_min,647,""" V""",0,2
+main,given_min,619,""" J""",0,1
+main,given_start,220,""" """,0,8107
+main,given_start,835,""" end""",0,46
+main,given_start,320,""" (""",0,39
+main,o_first,14146,"""(min""",0,3389
+main,o_first,8739,"""(max""",0,468
+main,o_first,3189,"""(M""",0,448
+main,o_first,14031,"""(W""",0,374
+main,o_first,3759,"""(S""",0,361
+main,o_first,4140,"""(T""",0,356
+main,o_first,15076,"""(end""",0,341
+main,o_first,27855,"""(Z""",0,341
+main,o_first,16738,"""(K""",0,337
+main,o_first,6253,"""(Q""",0,335
+main,o_first,8204,"""(N""",0,233
+main,o_first,4957,"""(L""",0,232
+main,o_first,2785,"""(R""",0,221
+main,o_first,12410,"""(V""",0,213
+main,o_first,5304,"""(P""",0,201
+main,o_first,20206,"""(Y""",0,181
+main,o_first,16368,"""(J""",0,94
+main,o_first,21370,"""(length""",0,22
+main,o_first,56,"""Y""",0,8
+main,o_first,54,"""W""",0,7
+main,o_first,47,"""P""",0,5
+main,o_first,50,"""S""",0,5
+main,o_first,43,"""L""",0,4
+main,o_first,10639,"""(start""",0,4
+main,o_first,53,"""V""",0,3
+main,o_first,42,"""K""",0,2
+main,o_first,45,"""N""",0,2
+main,o_first,11512,"""(count""",0,2
+main,o_first,41,"""J""",0,1
+main,o_first,44,"""M""",0,1
+main,o_first,48,"""Q""",0,1
+main,program,34,"""C""",1,4498
+main,program,32,"""A""",1,3784
+main,program,33,"""B""",1,3317
+main,program,35,"""D""",1,1399
+main,program,37,"""F""",1,1339
+main,program,39,"""H""",1,805
+main,program,36,"""E""",1,546
+main,program,38,"""G""",1,384
+main,program,1249,"""To""",0,217
+main,program,785,"""The""",0,66
+main,program,57,"""Z""",0,10
+main,program,42,"""K""",0,8
+main,program,49,"""R""",0,4
+main,program,48,"""Q""",0,3
+main,program,41,"""J""",0,2
+main,program,43,"""L""",0,2
+main,q_first,7,"""(""",0,6614
+main,q_first,1830,"""count""",1,668
+main,q_first,48,"""Q""",0,186
+main,q_first,41,"""J""",0,99
+main,q_first,42,"""K""",0,85
+main,q_first,56,"""Y""",0,85
+main,q_first,49,"""R""",0,53
+main,q_first,54,"""W""",0,52
+main,q_first,50,"""S""",0,47
+main,q_first,53,"""V""",0,38
+main,q_first,45,"""N""",0,34
+main,q_first,43,"""L""",0,33
+main,q_first,57,"""Z""",0,33
+main,q_first,44,"""M""",0,25
+main,q_first,47,"""P""",0,22
+main,q_first,51,"""T""",0,22
+main,q_first,10639,"""(start""",0,15
+main,q_first,11512,"""(count""",0,13
+main,q_first,16,"""1""",0,12
+main,q_first,3759,"""(S""",0,8
+main,q_first,15076,"""(end""",0,8
+main,q_first,20,"""5""",0,5
+main,q_first,90546,"""(quantity""",0,5
+main,q_first,3189,"""(M""",0,4
+main,q_first,18,"""3""",0,3
+main,q_first,6253,"""(Q""",0,3
+main,q_first,14031,"""(W""",0,3
+main,q_first,27855,"""(Z""",0,3
+main,q_first,17,"""2""",0,2
+main,q_first,19,"""4""",0,2
+main,q_first,915,"""ID""",0,2
+main,q_first,4140,"""(T""",0,2
+main,q_first,5304,"""(P""",0,2
+main,q_first,8204,"""(N""",0,2
+main,q_first,2468,"""start""",1,1
+main,q_first,4957,"""(L""",0,1
+main,quantity,33,"""B""",1,2939
+main,quantity,34,"""C""",1,2898
+main,quantity,32,"""A""",1,2515
+main,quantity,35,"""D""",1,1856
+main,quantity,37,"""F""",1,1796
+main,quantity,39,"""H""",1,1595
+main,quantity,36,"""E""",1,1536
+main,quantity,38,"""G""",1,1236
+main,quantity,49,"""R""",0,8
+main,quantity,42,"""K""",0,3
+main,quantity,57,"""Z""",0,2
+main,word_o,2810,"""max""",1,5791
+main,word_o,1065,"""min""",1,2374
+main,word_o,44,"""M""",0,4
+main,word_o,48,"""Q""",0,4
+main,word_o,54,"""W""",0,4
+main,word_o,49,"""R""",0,3
+main,word_o,42,"""K""",0,2
+main,word_o,50,"""S""",0,2
+main,word_o,51,"""T""",0,2
+main,word_o,53,"""V""",0,2
+main,word_o,56,"""Y""",0,2
+main,word_o,57,"""Z""",0,2
+main,word_q,408,"""end""",1,5180
+main,word_q,2468,"""start""",1,1190
+main,word_q,1830,"""count""",1,1077
+main,word_q,4129,"""length""",1,682
+main,word_q,56,"""Y""",0,12
+main,word_q,48,"""Q""",0,11
+main,word_q,49,"""R""",0,11
+main,word_q,50,"""S""",0,7
+main,word_q,53,"""V""",0,5
+main,word_q,42,"""K""",0,4
+main,word_q,57,"""Z""",0,4
+main,word_q,51,"""T""",0,3
+main,word_q,44,"""M""",0,2
+main,word_q,47,"""P""",0,2
+main,word_q,43,"""L""",0,1
+main,word_q,45,"""N""",0,1
+short,comparison,32,"""A""",1,1143
+short,comparison,34,"""C""",1,1139
+short,comparison,33,"""B""",1,1128
+short,comparison,37,"""F""",1,1091
+short,comparison,35,"""D""",1,957
+short,comparison,39,"""H""",1,956
+short,comparison,36,"""E""",1,899
+short,comparison,38,"""G""",1,879
+short,direct,56,"""Y""",1,518
+short,direct,1249,"""To""",0,500
+short,direct,42,"""K""",1,371
+short,direct,53,"""V""",1,361
+short,direct,57,"""Z""",1,347
+short,direct,50,"""S""",1,311
+short,direct,54,"""W""",1,293
+short,direct,48,"""Q""",1,268
+short,direct,49,"""R""",1,233
+short,direct,51,"""T""",1,182
+short,direct,45,"""N""",1,178
+short,direct,47,"""P""",1,158
+short,direct,44,"""M""",1,157
+short,direct,41,"""J""",1,117
+short,direct,43,"""L""",1,102
+short,given_count,320,""" (""",0,3204
+short,given_count,220,""" """,0,892
+short,given_end,220,""" """,0,3578
+short,given_end,320,""" (""",0,342
+short,given_end,835,""" end""",0,57
+short,given_end,1191,""" start""",0,42
+short,given_end,3084,""" length""",0,42
+short,given_end,1932,""" max""",1,10
+short,given_end,431,""" R""",0,7
+short,given_end,393,""" P""",0,3
+short,given_end,467,""" W""",0,3
+short,given_end,647,""" V""",0,3
+short,given_end,350,""" T""",0,2
+short,given_end,386,""" M""",0,2
+short,given_end,809,""" Y""",0,2
+short,given_end,328,""" S""",0,1
+short,given_end,1207,""" Q""",0,1
+short,given_end,1308,""" min""",1,1
+short,given_length,220,""" """,0,3084
+short,given_length,835,""" end""",0,901
+short,given_length,320,""" (""",0,60
+short,given_length,1760,""" count""",0,28
+short,given_length,386,""" M""",0,5
+short,given_length,809,""" Y""",0,4
+short,given_length,1207,""" Q""",0,4
+short,given_length,647,""" V""",0,3
+short,given_length,1191,""" start""",0,3
+short,given_length,730,""" K""",0,2
+short,given_length,1863,""" Z""",0,2
+short,given_max,320,""" (""",0,3427
+short,given_max,220,""" """,0,649
+short,given_max,1308,""" min""",0,13
+short,given_max,1207,""" Q""",0,7
+short,given_min,320,""" (""",0,2531
+short,given_min,220,""" """,0,1509
+short,given_min,1932,""" max""",0,44
+short,given_min,835,""" end""",1,4
+short,given_min,386,""" M""",0,2
+short,given_min,809,""" Y""",0,2
+short,given_min,1207,""" Q""",0,2
+short,given_min,328,""" S""",0,1
+short,given_min,350,""" T""",0,1
+short,given_start,220,""" """,0,4050
+short,given_start,835,""" end""",0,46
+short,o_first,14146,"""(min""",0,2544
+short,o_first,8739,"""(max""",0,440
+short,o_first,15076,"""(end""",0,341
+short,o_first,3189,"""(M""",0,118
+short,o_first,14031,"""(W""",0,80
+short,o_first,4140,"""(T""",0,74
+short,o_first,16738,"""(K""",0,67
+short,o_first,27855,"""(Z""",0,64
+short,o_first,3759,"""(S""",0,63
+short,o_first,6253,"""(Q""",0,52
+short,o_first,8204,"""(N""",0,47
+short,o_first,2785,"""(R""",0,44
+short,o_first,4957,"""(L""",0,37
+short,o_first,20206,"""(Y""",0,36
+short,o_first,12410,"""(V""",0,32
+short,o_first,5304,"""(P""",0,22
+short,o_first,21370,"""(length""",0,22
+short,o_first,16368,"""(J""",0,9
+short,o_first,10639,"""(start""",0,4
+short,program,34,"""C""",1,2242
+short,program,33,"""B""",1,1518
+short,program,32,"""A""",1,1441
+short,program,37,"""F""",1,826
+short,program,35,"""D""",1,825
+short,program,39,"""H""",1,530
+short,program,36,"""E""",1,327
+short,program,38,"""G""",1,209
+short,program,1249,"""To""",0,192
+short,program,785,"""The""",0,57
+short,program,57,"""Z""",0,9
+short,program,42,"""K""",0,8
+short,program,49,"""R""",0,4
+short,program,41,"""J""",0,2
+short,program,43,"""L""",0,2
+short,q_first,7,"""(""",0,3584
+short,q_first,1830,"""count""",1,96
+short,q_first,48,"""Q""",0,77
+short,q_first,56,"""Y""",0,44
+short,q_first,41,"""J""",0,40
+short,q_first,42,"""K""",0,40
+short,q_first,49,"""R""",0,23
+short,q_first,50,"""S""",0,23
+short,q_first,53,"""V""",0,21
+short,q_first,54,"""W""",0,16
+short,q_first,43,"""L""",0,15
+short,q_first,45,"""N""",0,15
+short,q_first,10639,"""(start""",0,15
+short,q_first,57,"""Z""",0,13
+short,q_first,44,"""M""",0,12
+short,q_first,16,"""1""",0,10
+short,q_first,47,"""P""",0,10
+short,q_first,51,"""T""",0,10
+short,q_first,15076,"""(end""",0,8
+short,q_first,20,"""5""",0,5
+short,q_first,90546,"""(quantity""",0,5
+short,q_first,18,"""3""",0,3
+short,q_first,17,"""2""",0,2
+short,q_first,19,"""4""",0,2
+short,q_first,915,"""ID""",0,2
+short,q_first,6253,"""(Q""",0,2
+short,q_first,11512,"""(count""",0,2
+short,q_first,2468,"""start""",1,1
+short,quantity,33,"""B""",1,1366
+short,quantity,34,"""C""",1,1320
+short,quantity,32,"""A""",1,1200
+short,quantity,35,"""D""",1,931
+short,quantity,37,"""F""",1,922
+short,quantity,39,"""H""",1,879
+short,quantity,36,"""E""",1,832
+short,quantity,38,"""G""",1,735
+short,quantity,42,"""K""",0,3
+short,quantity,49,"""R""",0,3
+short,quantity,57,"""Z""",0,1
+short,word_o,2810,"""max""",1,2984
+short,word_o,1065,"""min""",1,1112
+short,word_q,408,"""end""",1,2870
+short,word_q,4129,"""length""",1,597
+short,word_q,2468,"""start""",1,512
+short,word_q,1830,"""count""",1,117
+text,comparison,1249,"""To""",0,1740
+text,comparison,1654,"""We""",0,1694
+text,comparison,48,"""Q""",0,81
+text,comparison,42,"""K""",0,73
+text,comparison,49,"""R""",0,73
+text,comparison,41,"""J""",0,57
+text,comparison,47,"""P""",0,48
+text,comparison,50,"""S""",0,44
+text,comparison,53,"""V""",0,44
+text,comparison,915,"""ID""",0,39
+text,comparison,51,"""T""",0,36
+text,comparison,54,"""W""",0,35
+text,comparison,56,"""Y""",0,31
+text,comparison,57,"""Z""",0,29
+text,comparison,43,"""L""",0,26
+text,comparison,44,"""M""",0,25
+text,comparison,45,"""N""",0,15
+text,comparison,27374,"""Compare""",0,6
+text,program,1654,"""We""",0,4089
+text,program,1249,"""To""",0,6
+text,program,915,"""ID""",0,1
+text,quantity,1654,"""We""",0,3676
+text,quantity,1249,"""To""",0,343
+text,quantity,915,"""ID""",0,53
+text,quantity,27374,"""Compare""",0,15
+text,quantity,50,"""S""",0,4
+text,quantity,42,"""K""",0,3
+text,quantity,45,"""N""",0,2
+text,word_o,1065,"""min""",1,1690
+text,word_o,2810,"""max""",1,1657
+text,word_o,408,"""end""",0,745
+text,word_o,42,"""K""",0,2
+text,word_o,41,"""J""",0,1
+text,word_o,47,"""P""",0,1
+text,word_q,408,"""end""",1,1536
+text,word_q,1830,"""count""",1,1003
+text,word_q,4129,"""length""",1,976
+text,word_q,2468,"""start""",1,512
+text,word_q,48,"""Q""",0,16
+text,word_q,41,"""J""",0,15
+text,word_q,51,"""T""",0,9
+text,word_q,42,"""K""",0,8
+text,word_q,54,"""W""",0,7
+text,word_q,45,"""N""",0,6
+text,word_q,50,"""S""",0,5
+text,word_q,49,"""R""",0,2
+text,word_q,57,"""Z""",0,1

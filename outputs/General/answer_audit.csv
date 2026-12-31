@@ -1,0 +1,50 @@
+model,group,family,clip,method,truth,prediction,correct,sensitivity,sensitivity_correct,invalid,direct,blind,fixed,broke,agrees_blind,actions,edit,revisions,fallback,program,executed,calls,panels,timestamps,largest_gap_sec,pattern
+claude,hosted,keyboard,v100,dense,C,,0,B,0,1,B,B,0,0,0,,,0,0,,,1,36,36,0.43,invalid reply
+claude,hosted,morse,v101,blind,C,,0,C,1,1,,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+claude,hosted,morse,v101,direct,C,,0,C,1,1,,,0,0,0,,,0,0,,,1,12,12,1.74,invalid reply
+claude,hosted,morse,v101,python,C,,0,C,1,1,,,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.74,invalid reply
+claude,hosted,keyboard,v102,dense,A,,0,A,1,1,B,A,0,0,0,,,0,0,,,1,36,36,0.57,invalid reply
+claude,hosted,morse,v103,adaptive,B,,0,B,1,1,B,B,0,1,0,,,0,0,,,1,12,12,3.67,invalid reply
+claude,hosted,cup_stacking,v105,direct,A,,0,C,0,1,,C,0,0,0,,,0,0,,,1,12,12,5.51,invalid reply
+claude,hosted,cup_stacking,v105,adaptive,A,,0,C,0,1,,C,0,0,0,,,0,0,,,1,12,12,10.08,invalid reply
+claude,hosted,cup_stacking,v105,dense,A,,0,C,0,1,,C,0,0,0,,,0,0,,,1,36,36,1.74,invalid reply
+claude,hosted,numberpad,v106,direct,C,,0,C,1,1,,C,0,0,0,,,0,0,,,1,12,12,2.13,invalid reply
+claude,hosted,funnel_ball,v107,evolve,B,,0,B,1,1,C,B,0,0,0,KL,B,1,0,,,4,36,33,2.5,invalid reply
+claude,hosted,funnel_ball,v108,python,D,,0,B,0,1,B,C,0,0,0,,,0,0,sampling / grayscale,1,2,24,23,1.83,invalid reply
+claude,hosted,funnel_ball,v108,memory,D,,0,B,0,1,B,C,0,0,0,KL,B,1,0,,,4,36,35,2.33,invalid reply
+claude,hosted,cup_stacking,v111,dense,D,,0,A,0,1,A,A,0,0,0,,,0,0,,,1,36,36,1.43,invalid reply
+claude,hosted,funnel_ball,v112,python,C,,0,C,1,1,B,C,0,0,0,,,0,0,sampling / grayscale,1,2,24,23,2.0,invalid reply
+claude,hosted,funnel_ball,v113,direct,A,,0,C,0,1,,B,0,0,0,,,0,0,,,1,12,12,1.96,invalid reply
+claude,hosted,keyboard,v114,direct,B,,0,B,1,1,,B,0,0,0,,,0,0,,,1,12,12,1.5,invalid reply
+claude,hosted,numberpad,v115,adaptive,D,,0,C,0,1,D,D,0,1,0,,,0,0,,,1,12,12,3.8,invalid reply
+claude,hosted,numberpad,v115,python,D,,0,D,1,1,D,D,0,1,0,,,0,0,crop,1,2,24,22,2.07,invalid reply
+claude,hosted,morse,v117,direct,D,,0,D,1,1,,D,0,0,0,,,0,0,,,1,12,12,2.34,invalid reply
+claude,hosted,morse,v117,python,D,,0,D,1,1,,D,0,0,0,,,0,0,crop,1,2,24,22,2.34,invalid reply
+claude,hosted,morse,v117,tools,D,,0,D,1,1,,D,0,0,0,LM,,0,0,,,3,36,36,1.9,invalid reply
+claude,hosted,keyboard,v118,direct,D,,0,C,0,1,,C,0,0,0,,,0,0,,,1,12,12,1.6,invalid reply
+claude,hosted,keyboard,v118,adaptive,D,,0,C,0,1,,C,0,0,0,,,0,0,,,1,12,12,2.9,invalid reply
+claude,hosted,keyboard,v118,python,D,,0,C,0,1,,C,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.6,invalid reply
+claude,hosted,keyboard,v118,evolve,D,,0,C,0,1,,C,0,0,0,AK,A,0,1,,,4,36,29,2.23,invalid reply
+claude,hosted,numberpad,v119,memory,A,,0,C,0,1,B,C,0,0,0,BK,A,0,1,,,4,36,31,1.7,invalid reply
+claude,hosted,numberpad,v120,adaptive,B,,0,B,1,1,A,C,0,0,0,,,0,0,,,1,12,12,3.87,invalid reply
+claude,hosted,morse,v123,adaptive,A,,0,A,1,1,A,A,0,1,0,,,0,0,,,1,12,12,3.77,invalid reply
+sonnet,hosted,keyboard,v102,blind,A,,0,,0,1,B,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,morse,v103,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,numberpad,v106,blind,C,,0,B,0,1,C,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,shuffle_puzzle,v110,blind,A,,0,,0,1,A,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,numberpad,v115,blind,D,,0,,0,1,A,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,shuffle_puzzle,v116,blind,D,,0,,0,1,D,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,numberpad,v119,blind,A,,0,,0,1,B,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,numberpad,v120,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,shuffle_puzzle,v121,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,shuffle_puzzle,v122,blind,C,,0,,0,1,C,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,keyboard,v102,blind,A,,0,,0,1,A,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,cup_stacking,v104,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,cup_stacking,v105,blind,A,,0,,0,1,B,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,numberpad,v106,blind,C,,0,,0,1,C,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,cup_stacking,v109,blind,C,,0,,0,1,C,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,cup_stacking,v111,blind,D,,0,,0,1,C,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,shuffle_puzzle,v121,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,shuffle_puzzle,v122,adaptive,C,,0,,0,1,D,A,0,0,0,,,0,0,,,1,12,12,3.33,invalid reply
+gemini,hosted,shuffle_puzzle,v122,python,C,,0,,0,1,D,A,0,0,0,,,0,0,sampling / grayscale,1,2,24,22,1.79,invalid reply
+gemini,hosted,shuffle_puzzle,v122,evolve,C,,0,,0,1,D,A,0,0,0,KJ,A,0,1,,,4,36,23,2.25,invalid reply

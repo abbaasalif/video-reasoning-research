@@ -1,0 +1,3234 @@
+[
+  {
+    "video_id": "0001_pt1",
+    "video_path": "videos/synthetic/dice/0001_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion",
+      "action_ambiguity",
+      "camera_motion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0001",
+    "agent": false
+  },
+  {
+    "video_id": "0002_pt1",
+    "video_path": "videos/synthetic/dice/0002_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0002",
+    "agent": false
+  },
+  {
+    "video_id": "0003_pt1",
+    "video_path": "videos/synthetic/dice/0003_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 5,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0003",
+    "agent": false
+  },
+  {
+    "video_id": "0004_pt1",
+    "video_path": "videos/synthetic/dice/0004_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Blue** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0004",
+    "agent": false
+  },
+  {
+    "video_id": "0005_pt1",
+    "video_path": "videos/synthetic/dice/0005_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0005",
+    "agent": false
+  },
+  {
+    "video_id": "0006_pt1",
+    "video_path": "videos/synthetic/dice/0006_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0006",
+    "agent": false
+  },
+  {
+    "video_id": "0007_pt1",
+    "video_path": "videos/synthetic/dice/0007_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0007",
+    "agent": false
+  },
+  {
+    "video_id": "0008_pt1",
+    "video_path": "videos/synthetic/dice/0008_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Red** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0008",
+    "agent": false
+  },
+  {
+    "video_id": "0009_pt1",
+    "video_path": "videos/synthetic/dice/0009_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0009",
+    "agent": false
+  },
+  {
+    "video_id": "0010_pt1",
+    "video_path": "videos/synthetic/dice/0010_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Red** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0010",
+    "agent": false
+  },
+  {
+    "video_id": "0011_pt1",
+    "video_path": "videos/synthetic/dice/0011_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0011",
+    "agent": false
+  },
+  {
+    "video_id": "0012_pt1",
+    "video_path": "videos/synthetic/dice/0012_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Green** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0012",
+    "agent": false
+  },
+  {
+    "video_id": "0013_pt1",
+    "video_path": "videos/synthetic/dice/0013_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Green** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0013",
+    "agent": false
+  },
+  {
+    "video_id": "0014_pt1",
+    "video_path": "videos/synthetic/dice/0014_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0014",
+    "agent": false
+  },
+  {
+    "video_id": "0015_pt1",
+    "video_path": "videos/synthetic/dice/0015_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0015",
+    "agent": false
+  },
+  {
+    "video_id": "0016_pt1",
+    "video_path": "videos/synthetic/dice/0016_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Blue** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0016",
+    "agent": false
+  },
+  {
+    "video_id": "0017_pt1",
+    "video_path": "videos/synthetic/dice/0017_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Green** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0017",
+    "agent": false
+  },
+  {
+    "video_id": "0018_pt1",
+    "video_path": "videos/synthetic/dice/0018_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Green** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0018",
+    "agent": false
+  },
+  {
+    "video_id": "0019_pt1",
+    "video_path": "videos/synthetic/dice/0019_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0019",
+    "agent": false
+  },
+  {
+    "video_id": "0020_pt1",
+    "video_path": "videos/synthetic/dice/0020_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 0,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0020",
+    "agent": false
+  },
+  {
+    "video_id": "0021_pt1",
+    "video_path": "videos/synthetic/dice/0021_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0021",
+    "agent": false
+  },
+  {
+    "video_id": "0022_pt1",
+    "video_path": "videos/synthetic/dice/0022_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Green** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0022",
+    "agent": false
+  },
+  {
+    "video_id": "0023_pt1",
+    "video_path": "videos/synthetic/dice/0023_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 5,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0023",
+    "agent": false
+  },
+  {
+    "video_id": "0024_pt1",
+    "video_path": "videos/synthetic/dice/0024_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0024",
+    "agent": false
+  },
+  {
+    "video_id": "0025_pt1",
+    "video_path": "videos/synthetic/dice/0025_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Blue** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0025",
+    "agent": false
+  },
+  {
+    "video_id": "0026_pt1",
+    "video_path": "videos/synthetic/dice/0026_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 5,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0026",
+    "agent": false
+  },
+  {
+    "video_id": "0027_pt1",
+    "video_path": "videos/synthetic/dice/0027_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **White** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0027",
+    "agent": false
+  },
+  {
+    "video_id": "0028_pt1",
+    "video_path": "videos/synthetic/dice/0028_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0028",
+    "agent": false
+  },
+  {
+    "video_id": "0029_pt1",
+    "video_path": "videos/synthetic/dice/0029_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Green** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0029",
+    "agent": false
+  },
+  {
+    "video_id": "0030_pt1",
+    "video_path": "videos/synthetic/dice/0030_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Green** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0030",
+    "agent": false
+  },
+  {
+    "video_id": "0031_pt1",
+    "video_path": "videos/synthetic/dice/0031_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0031",
+    "agent": false
+  },
+  {
+    "video_id": "0032_pt1",
+    "video_path": "videos/synthetic/dice/0032_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Red** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0032",
+    "agent": false
+  },
+  {
+    "video_id": "0033_pt1",
+    "video_path": "videos/synthetic/dice/0033_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0033",
+    "agent": false
+  },
+  {
+    "video_id": "0034_pt1",
+    "video_path": "videos/synthetic/dice/0034_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0034",
+    "agent": false
+  },
+  {
+    "video_id": "0035_pt1",
+    "video_path": "videos/synthetic/dice/0035_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0035",
+    "agent": true
+  },
+  {
+    "video_id": "0036_pt1",
+    "video_path": "videos/synthetic/dice/0036_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **White** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 0,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0036",
+    "agent": false
+  },
+  {
+    "video_id": "0037_pt1",
+    "video_path": "videos/synthetic/dice/0037_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 5,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0037",
+    "agent": false
+  },
+  {
+    "video_id": "0038_pt1",
+    "video_path": "videos/synthetic/dice/0038_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **White** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0038",
+    "agent": false
+  },
+  {
+    "video_id": "0039_pt1",
+    "video_path": "videos/synthetic/dice/0039_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Blue** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0039",
+    "agent": false
+  },
+  {
+    "video_id": "0040_pt1",
+    "video_path": "videos/synthetic/dice/0040_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0040",
+    "agent": false
+  },
+  {
+    "video_id": "0041_pt1",
+    "video_path": "videos/synthetic/dice/0041_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Red** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0041",
+    "agent": false
+  },
+  {
+    "video_id": "0042_pt1",
+    "video_path": "videos/synthetic/dice/0042_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0042",
+    "agent": false
+  },
+  {
+    "video_id": "0043_pt1",
+    "video_path": "videos/synthetic/dice/0043_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Green** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0043",
+    "agent": false
+  },
+  {
+    "video_id": "0044_pt1",
+    "video_path": "videos/synthetic/dice/0044_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0044",
+    "agent": false
+  },
+  {
+    "video_id": "0045_pt1",
+    "video_path": "videos/synthetic/dice/0045_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Pink** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 5,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0045",
+    "agent": false
+  },
+  {
+    "video_id": "0046_pt1",
+    "video_path": "videos/synthetic/dice/0046_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Yellow** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0046",
+    "agent": false
+  },
+  {
+    "video_id": "0047_pt1",
+    "video_path": "videos/synthetic/dice/0047_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Red** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 0,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0047",
+    "agent": false
+  },
+  {
+    "video_id": "0048_pt1",
+    "video_path": "videos/synthetic/dice/0048_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Red** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0048",
+    "agent": false
+  },
+  {
+    "video_id": "0049_pt1",
+    "video_path": "videos/synthetic/dice/0049_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Red** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0049",
+    "agent": false
+  },
+  {
+    "video_id": "0050_pt1",
+    "video_path": "videos/synthetic/dice/0050_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "dice",
+    "question": "During the roll, how many times did the **Blue** face land on the bottom? (Consecutive stays count as 1, including the initial position)",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "count",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "dice-0050",
+    "agent": false
+  },
+  {
+    "video_id": "0001_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0001_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0001",
+    "agent": false
+  },
+  {
+    "video_id": "0002_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0002_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0002",
+    "agent": false
+  },
+  {
+    "video_id": "0003_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0003_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0003",
+    "agent": false
+  },
+  {
+    "video_id": "0004_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0004_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Right\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Right",
+      "Left"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0004",
+    "agent": false
+  },
+  {
+    "video_id": "0005_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0005_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Right\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Right",
+      "Left"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0005",
+    "agent": false
+  },
+  {
+    "video_id": "0006_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0006_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Right\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Right",
+      "Center"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0006",
+    "agent": false
+  },
+  {
+    "video_id": "0007_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0007_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0007",
+    "agent": false
+  },
+  {
+    "video_id": "0008_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0008_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0008",
+    "agent": false
+  },
+  {
+    "video_id": "0009_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0009_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0009",
+    "agent": false
+  },
+  {
+    "video_id": "0010_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0010_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0010",
+    "agent": false
+  },
+  {
+    "video_id": "0011_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0011_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0011",
+    "agent": false
+  },
+  {
+    "video_id": "0012_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0012_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Left\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0012",
+    "agent": false
+  },
+  {
+    "video_id": "0013_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0013_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Right\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Right",
+      "Center"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0013",
+    "agent": false
+  },
+  {
+    "video_id": "0014_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0014_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Right\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Right",
+      "Left"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0014",
+    "agent": false
+  },
+  {
+    "video_id": "0015_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0015_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0015",
+    "agent": false
+  },
+  {
+    "video_id": "0016_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0016_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0016",
+    "agent": false
+  },
+  {
+    "video_id": "0017_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0017_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0017",
+    "agent": false
+  },
+  {
+    "video_id": "0018_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0018_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Left\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0018",
+    "agent": false
+  },
+  {
+    "video_id": "0019_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0019_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Right\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Right",
+      "Center"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0019",
+    "agent": false
+  },
+  {
+    "video_id": "0020_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0020_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0020",
+    "agent": false
+  },
+  {
+    "video_id": "0021_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0021_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Right\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Right",
+      "Left"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0021",
+    "agent": false
+  },
+  {
+    "video_id": "0022_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0022_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0022",
+    "agent": false
+  },
+  {
+    "video_id": "0023_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0023_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Left\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0023",
+    "agent": false
+  },
+  {
+    "video_id": "0024_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0024_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0024",
+    "agent": false
+  },
+  {
+    "video_id": "0025_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0025_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Right\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Right",
+      "Center"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0025",
+    "agent": false
+  },
+  {
+    "video_id": "0026_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0026_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0026",
+    "agent": false
+  },
+  {
+    "video_id": "0027_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0027_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0027",
+    "agent": false
+  },
+  {
+    "video_id": "0028_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0028_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0028",
+    "agent": false
+  },
+  {
+    "video_id": "0029_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0029_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Right\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Right",
+      "Left"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0029",
+    "agent": false
+  },
+  {
+    "video_id": "0030_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0030_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Left\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0030",
+    "agent": false
+  },
+  {
+    "video_id": "0031_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0031_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0031",
+    "agent": false
+  },
+  {
+    "video_id": "0032_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0032_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0032",
+    "agent": false
+  },
+  {
+    "video_id": "0033_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0033_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0033",
+    "agent": false
+  },
+  {
+    "video_id": "0034_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0034_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0034",
+    "agent": false
+  },
+  {
+    "video_id": "0035_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0035_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0035",
+    "agent": false
+  },
+  {
+    "video_id": "0036_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0036_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0036",
+    "agent": false
+  },
+  {
+    "video_id": "0037_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0037_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0037",
+    "agent": false
+  },
+  {
+    "video_id": "0038_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0038_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0038",
+    "agent": false
+  },
+  {
+    "video_id": "0039_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0039_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Right\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Right",
+      "Center"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0039",
+    "agent": false
+  },
+  {
+    "video_id": "0040_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0040_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0040",
+    "agent": false
+  },
+  {
+    "video_id": "0041_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0041_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Right\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Right",
+      "Center"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0041",
+    "agent": false
+  },
+  {
+    "video_id": "0042_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0042_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Right\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Right",
+      "Center"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0042",
+    "agent": false
+  },
+  {
+    "video_id": "0043_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0043_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Left\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0043",
+    "agent": false
+  },
+  {
+    "video_id": "0044_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0044_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Right\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Right",
+      "Center"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0044",
+    "agent": false
+  },
+  {
+    "video_id": "0045_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0045_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Left\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0045",
+    "agent": false
+  },
+  {
+    "video_id": "0046_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0046_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0046",
+    "agent": false
+  },
+  {
+    "video_id": "0047_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0047_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0047",
+    "agent": false
+  },
+  {
+    "video_id": "0048_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0048_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0048",
+    "agent": false
+  },
+  {
+    "video_id": "0049_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0049_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0049",
+    "agent": true
+  },
+  {
+    "video_id": "0050_pt1",
+    "video_path": "videos/synthetic/shell_game_rotate/0050_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "shell_game_rotate",
+    "question": "At the end of the video, which position is the Cup_B (that contains the ball) in? Left, Center, or Right?\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "action_ambiguity",
+      "camera_motion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game_rotate-0050",
+    "agent": false
+  },
+  {
+    "video_id": "0001_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0001_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 4 (Bottom-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0001",
+    "agent": false
+  },
+  {
+    "video_id": "0002_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0002_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0002",
+    "agent": false
+  },
+  {
+    "video_id": "0003_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0003_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0003",
+    "agent": false
+  },
+  {
+    "video_id": "0004_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0004_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0004",
+    "agent": false
+  },
+  {
+    "video_id": "0005_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0005_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0005",
+    "agent": false
+  },
+  {
+    "video_id": "0006_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0006_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0006",
+    "agent": false
+  },
+  {
+    "video_id": "0007_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0007_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0007",
+    "agent": true
+  },
+  {
+    "video_id": "0008_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0008_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0008",
+    "agent": false
+  },
+  {
+    "video_id": "0009_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0009_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0009",
+    "agent": false
+  },
+  {
+    "video_id": "0010_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0010_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0010",
+    "agent": false
+  },
+  {
+    "video_id": "0011_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0011_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0011",
+    "agent": false
+  },
+  {
+    "video_id": "0012_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0012_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0012",
+    "agent": false
+  },
+  {
+    "video_id": "0013_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0013_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 4 (Bottom-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0013",
+    "agent": false
+  },
+  {
+    "video_id": "0014_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0014_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 4 (Bottom-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0014",
+    "agent": false
+  },
+  {
+    "video_id": "0015_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0015_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0015",
+    "agent": false
+  },
+  {
+    "video_id": "0016_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0016_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0016",
+    "agent": false
+  },
+  {
+    "video_id": "0017_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0017_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0017",
+    "agent": false
+  },
+  {
+    "video_id": "0018_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0018_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0018",
+    "agent": false
+  },
+  {
+    "video_id": "0019_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0019_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0019",
+    "agent": false
+  },
+  {
+    "video_id": "0020_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0020_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 4 (Bottom-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0020",
+    "agent": false
+  },
+  {
+    "video_id": "0021_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0021_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0021",
+    "agent": false
+  },
+  {
+    "video_id": "0022_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0022_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0022",
+    "agent": false
+  },
+  {
+    "video_id": "0023_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0023_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0023",
+    "agent": false
+  },
+  {
+    "video_id": "0024_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0024_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0024",
+    "agent": false
+  },
+  {
+    "video_id": "0025_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0025_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0025",
+    "agent": false
+  },
+  {
+    "video_id": "0026_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0026_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0026",
+    "agent": false
+  },
+  {
+    "video_id": "0027_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0027_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0027",
+    "agent": false
+  },
+  {
+    "video_id": "0028_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0028_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 4 (Bottom-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0028",
+    "agent": false
+  },
+  {
+    "video_id": "0029_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0029_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 2,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0029",
+    "agent": false
+  },
+  {
+    "video_id": "0030_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0030_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0030",
+    "agent": false
+  },
+  {
+    "video_id": "0031_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0031_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 4 (Bottom-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0031",
+    "agent": false
+  },
+  {
+    "video_id": "0032_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0032_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0032",
+    "agent": false
+  },
+  {
+    "video_id": "0033_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0033_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0033",
+    "agent": false
+  },
+  {
+    "video_id": "0034_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0034_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 4 (Bottom-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0034",
+    "agent": false
+  },
+  {
+    "video_id": "0035_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0035_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0035",
+    "agent": false
+  },
+  {
+    "video_id": "0036_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0036_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0036",
+    "agent": false
+  },
+  {
+    "video_id": "0037_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0037_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 4 (Bottom-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0037",
+    "agent": false
+  },
+  {
+    "video_id": "0038_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0038_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0038",
+    "agent": false
+  },
+  {
+    "video_id": "0039_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0039_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0039",
+    "agent": false
+  },
+  {
+    "video_id": "0040_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0040_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0040",
+    "agent": false
+  },
+  {
+    "video_id": "0041_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0041_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0041",
+    "agent": false
+  },
+  {
+    "video_id": "0042_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0042_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0042",
+    "agent": false
+  },
+  {
+    "video_id": "0043_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0043_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0043",
+    "agent": false
+  },
+  {
+    "video_id": "0044_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0044_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 4 (Bottom-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0044",
+    "agent": false
+  },
+  {
+    "video_id": "0045_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0045_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0045",
+    "agent": false
+  },
+  {
+    "video_id": "0046_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0046_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 4,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0046",
+    "agent": false
+  },
+  {
+    "video_id": "0047_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0047_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 1,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0047",
+    "agent": false
+  },
+  {
+    "video_id": "0048_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0048_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 3 (Bottom-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0048",
+    "agent": false
+  },
+  {
+    "video_id": "0049_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0049_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 2 (Top-Right). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0049",
+    "agent": false
+  },
+  {
+    "video_id": "0050_pt1",
+    "video_path": "videos/synthetic/tilt_v2/0050_pt1.mp4",
+    "video_source": "synthetic",
+    "source_task": "tilt_v2",
+    "question": "A ball was placed at corner 1 (Top-Left). After the lid was closed and the box was tilted 6 times, at which corner (1-4) is the ball now? Corner mapping: 1=Top-Left, 2=Top-Right, 3=Bottom-Right, 4=Bottom-Left.",
+    "answer_type": "numeric",
+    "answer": 3,
+    "perceptual_complexity": [
+      "occlusion"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "choices": [],
+    "answer_index": null,
+    "id": "tilt_v2-0050",
+    "agent": false
+  },
+  {
+    "video_id": "0001_pt1",
+    "video_path": "videos/self_recorded/shell_game/0001_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Left\n(B) Center\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Left",
+      "Center",
+      "Right"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0001",
+    "agent": true
+  },
+  {
+    "video_id": "0002_pt1",
+    "video_path": "videos/self_recorded/shell_game/0002_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Left\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0002",
+    "agent": false
+  },
+  {
+    "video_id": "0003_pt1",
+    "video_path": "videos/self_recorded/shell_game/0003_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Center\n(B) Right\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Right",
+      "Left"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0003",
+    "agent": false
+  },
+  {
+    "video_id": "0004_pt1",
+    "video_path": "videos/self_recorded/shell_game/0004_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0004",
+    "agent": false
+  },
+  {
+    "video_id": "0005_pt1",
+    "video_path": "videos/self_recorded/shell_game/0005_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Center\n(B) Left\n(C) Right",
+    "answer_type": "mcq",
+    "choices": [
+      "Center",
+      "Left",
+      "Right"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0005",
+    "agent": false
+  },
+  {
+    "video_id": "0006_pt1",
+    "video_path": "videos/self_recorded/shell_game/0006_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Left\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0006",
+    "agent": false
+  },
+  {
+    "video_id": "0007_pt1",
+    "video_path": "videos/self_recorded/shell_game/0007_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0007",
+    "agent": false
+  },
+  {
+    "video_id": "0008_pt1",
+    "video_path": "videos/self_recorded/shell_game/0008_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0008",
+    "agent": false
+  },
+  {
+    "video_id": "0009_pt1",
+    "video_path": "videos/self_recorded/shell_game/0009_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Left\n(C) Center",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Left",
+      "Center"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0009",
+    "agent": false
+  },
+  {
+    "video_id": "0010_pt1",
+    "video_path": "videos/self_recorded/shell_game/0010_pt1.mp4",
+    "video_source": "self_recorded",
+    "source_task": "shell_game",
+    "question": "At the end of the video, which position is the cup (that contains the smaller cup) in? Left, Center, or Right? Answer from the viewer's perspective.\n\n(A) Right\n(B) Center\n(C) Left",
+    "answer_type": "mcq",
+    "choices": [
+      "Right",
+      "Center",
+      "Left"
+    ],
+    "answer": "A",
+    "answer_index": 0,
+    "perceptual_complexity": [
+      "occlusion",
+      "homogeneity"
+    ],
+    "state_element_type": "location",
+    "state_structure": "atomic",
+    "id": "shell_game-0010",
+    "agent": false
+  }
+]

@@ -1,0 +1,264 @@
+{
+ "utc": "2026-12-30T20:06:25.607683+00:00",
+ "chosen": {
+  "qwen": "last",
+  "smol": "list"
+ },
+ "development_pass": {
+  "qwen": true,
+  "smol": false
+ },
+ "scores": [
+  {
+   "reader": "qwen",
+   "style": "last",
+   "method": "independent",
+   "n": 128,
+   "exact": 127,
+   "parsed": 128,
+   "invalid": 0,
+   "misread": 1
+  },
+  {
+   "reader": "qwen",
+   "style": "last",
+   "method": "conditional",
+   "n": 128,
+   "exact": 128,
+   "parsed": 128,
+   "invalid": 0,
+   "misread": 0
+  },
+  {
+   "reader": "qwen",
+   "style": "last",
+   "method": "joint",
+   "n": 128,
+   "exact": 128,
+   "parsed": 128,
+   "invalid": 0,
+   "misread": 0
+  },
+  {
+   "reader": "qwen",
+   "style": "plain",
+   "method": "independent",
+   "n": 128,
+   "exact": 0,
+   "parsed": 0,
+   "invalid": 128,
+   "misread": 0
+  },
+  {
+   "reader": "qwen",
+   "style": "plain",
+   "method": "conditional",
+   "n": 128,
+   "exact": 0,
+   "parsed": 0,
+   "invalid": 128,
+   "misread": 0
+  },
+  {
+   "reader": "qwen",
+   "style": "plain",
+   "method": "joint",
+   "n": 128,
+   "exact": 0,
+   "parsed": 0,
+   "invalid": 128,
+   "misread": 0
+  },
+  {
+   "reader": "qwen",
+   "style": "request",
+   "method": "independent",
+   "n": 128,
+   "exact": 71,
+   "parsed": 98,
+   "invalid": 30,
+   "misread": 27
+  },
+  {
+   "reader": "qwen",
+   "style": "request",
+   "method": "conditional",
+   "n": 128,
+   "exact": 104,
+   "parsed": 104,
+   "invalid": 24,
+   "misread": 0
+  },
+  {
+   "reader": "qwen",
+   "style": "request",
+   "method": "joint",
+   "n": 128,
+   "exact": 128,
+   "parsed": 128,
+   "invalid": 0,
+   "misread": 0
+  },
+  {
+   "reader": "qwen",
+   "style": "list",
+   "method": "independent",
+   "n": 128,
+   "exact": 84,
+   "parsed": 128,
+   "invalid": 0,
+   "misread": 44
+  },
+  {
+   "reader": "qwen",
+   "style": "list",
+   "method": "conditional",
+   "n": 128,
+   "exact": 128,
+   "parsed": 128,
+   "invalid": 0,
+   "misread": 0
+  },
+  {
+   "reader": "qwen",
+   "style": "list",
+   "method": "joint",
+   "n": 128,
+   "exact": 128,
+   "parsed": 128,
+   "invalid": 0,
+   "misread": 0
+  },
+  {
+   "reader": "smol",
+   "style": "last",
+   "method": "independent",
+   "n": 128,
+   "exact": 0,
+   "parsed": 22,
+   "invalid": 106,
+   "misread": 22
+  },
+  {
+   "reader": "smol",
+   "style": "last",
+   "method": "conditional",
+   "n": 128,
+   "exact": 20,
+   "parsed": 22,
+   "invalid": 106,
+   "misread": 2
+  },
+  {
+   "reader": "smol",
+   "style": "last",
+   "method": "joint",
+   "n": 128,
+   "exact": 104,
+   "parsed": 127,
+   "invalid": 1,
+   "misread": 23
+  },
+  {
+   "reader": "smol",
+   "style": "plain",
+   "method": "independent",
+   "n": 128,
+   "exact": 0,
+   "parsed": 1,
+   "invalid": 127,
+   "misread": 1
+  },
+  {
+   "reader": "smol",
+   "style": "plain",
+   "method": "conditional",
+   "n": 128,
+   "exact": 0,
+   "parsed": 0,
+   "invalid": 128,
+   "misread": 0
+  },
+  {
+   "reader": "smol",
+   "style": "plain",
+   "method": "joint",
+   "n": 128,
+   "exact": 0,
+   "parsed": 0,
+   "invalid": 128,
+   "misread": 0
+  },
+  {
+   "reader": "smol",
+   "style": "request",
+   "method": "independent",
+   "n": 128,
+   "exact": 4,
+   "parsed": 11,
+   "invalid": 117,
+   "misread": 7
+  },
+  {
+   "reader": "smol",
+   "style": "request",
+   "method": "conditional",
+   "n": 128,
+   "exact": 2,
+   "parsed": 2,
+   "invalid": 126,
+   "misread": 0
+  },
+  {
+   "reader": "smol",
+   "style": "request",
+   "method": "joint",
+   "n": 128,
+   "exact": 0,
+   "parsed": 0,
+   "invalid": 128,
+   "misread": 0
+  },
+  {
+   "reader": "smol",
+   "style": "list",
+   "method": "independent",
+   "n": 128,
+   "exact": 4,
+   "parsed": 32,
+   "invalid": 96,
+   "misread": 28
+  },
+  {
+   "reader": "smol",
+   "style": "list",
+   "method": "conditional",
+   "n": 128,
+   "exact": 36,
+   "parsed": 45,
+   "invalid": 83,
+   "misread": 9
+  },
+  {
+   "reader": "smol",
+   "style": "list",
+   "method": "joint",
+   "n": 128,
+   "exact": 58,
+   "parsed": 66,
+   "invalid": 62,
+   "misread": 8
+  }
+ ],
+ "proof": {
+  "dev.json": "09cd0037ecabdba4df399cc20bb654aca8f8eb5dc6193377d64e4299a7d14bb9",
+  "dev_receipt.json": "1cf32818bb28ab6b44d40cf9fe70a26f45c0d36c0f79e6fbeb47fc9f64894c4e",
+  "dev_scores.csv": "7e0fe675ea225e26e9ec53bb52c9f9d8359b06dbd419adacfaba519967307bcd",
+  "dev_calls.csv": "1d2c414c18d7a7fe821d2fef58b0e57f0f64058d55eb0ace855ea6118b1ac018",
+  "dev_trials.csv": "fa7faaf22452a50a545a7a4087ca4696b230c726c555038b2c7136f93bee1286",
+  "calibrate.py": "492624fac581552ea5a637ecb0f81e550f1ec079d1968f7daf0b2499497cfaed",
+  "responses.py": "db4692ba71f648421ec5cb0a793f71a0079789124f176c0de6a52c0a19cdfb3e",
+  "policies.py": "42b8798470f78cf8d2da06a70776a969a18b149c8ed6d700bcbb90858e2e5839",
+  "protocol.md": "caab1568e5eb15ccc626dac5c31c1ef9db9ed928012e24f36f25ca6a008d86ad"
+ }
+}

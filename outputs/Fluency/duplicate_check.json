@@ -1,0 +1,12 @@
+{
+ "old": "E28, v23, video_5752",
+ "candidate": "video_10156",
+ "decoded": 676,
+ "exact_frames": 676,
+ "mean_pixel_abs_diff": 0.0,
+ "maximum_of_frame_means": 0.0,
+ "pixel_range": [
+  0,
+  255
+ ]
+}

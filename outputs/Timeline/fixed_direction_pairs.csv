@@ -1,0 +1,15 @@
+﻿tag,subset,n,image,ordered,shuffled
+all,real,30,4,26,10
+all,controlled,300,16,28,20
+qwen25,real,5,1,5,4
+qwen25,controlled,50,2,4,2
+qwen3,real,5,0,2,1
+qwen3,controlled,50,1,4,5
+qwen35,real,5,0,5,2
+qwen35,controlled,50,5,3,3
+qwen4,real,5,1,5,1
+qwen4,controlled,50,1,5,3
+smol,real,5,0,4,0
+smol,controlled,50,3,3,2
+muse,real,5,2,5,2
+muse,controlled,50,4,9,5

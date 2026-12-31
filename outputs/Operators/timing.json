@@ -1,0 +1,130 @@
+[
+ {
+  "id": "O200",
+  "source": "video_4604",
+  "reported": 699,
+  "decoded": 716,
+  "first_seconds": 0.0,
+  "last_seconds": 25.741647465437786,
+  "published_fps": 27.77610969543457,
+  "decoder_fps": 27.776,
+  "all_monotonic": true,
+  "valid_frames": 716,
+  "max_published_rate_error_frames": 0.002823741205247643,
+  "last_action_endpoint": 690,
+  "winner_checks": [
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "L",
+    "decoded": "L"
+   },
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "M",
+    "decoded": "M"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "L",
+    "decoded": "L"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "M",
+    "decoded": "M"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "M",
+    "decoded": "M"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "L",
+    "decoded": "L"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "L",
+    "decoded": "L"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "M",
+    "decoded": "M"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "M",
+    "decoded": "M"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "L",
+    "decoded": "L"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "M",
+    "decoded": "M"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "L",
+    "decoded": "L"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "M",
+    "decoded": "M"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "L",
+    "decoded": "L"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "L",
+    "decoded": "L"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "M",
+    "decoded": "M"
+   }
+  ]
+ }
+]

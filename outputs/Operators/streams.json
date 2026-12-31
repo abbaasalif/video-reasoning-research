@@ -1,0 +1,7422 @@
+{
+ "O001": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     52,
+     180
+    ],
+    [
+     406,
+     457
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to pour from something into something",
+   "spans": [
+    [
+     197,
+     327
+    ]
+   ]
+  }
+ ],
+ "O002": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     103,
+     168
+    ],
+    [
+     252,
+     285
+    ],
+    [
+     295,
+     328
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     358,
+     580
+    ]
+   ]
+  }
+ ],
+ "O003": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     53,
+     111
+    ],
+    [
+     123,
+     148
+    ],
+    [
+     157,
+     176
+    ],
+    [
+     185,
+     204
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     434,
+     594
+    ]
+   ]
+  }
+ ],
+ "O004": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     439,
+     447
+    ],
+    [
+     724,
+     824
+    ],
+    [
+     836,
+     844
+    ]
+   ]
+  },
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     555,
+     720
+    ]
+   ]
+  }
+ ],
+ "O005": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     55,
+     87
+    ],
+    [
+     530,
+     557
+    ]
+   ]
+  },
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     463,
+     529
+    ]
+   ]
+  }
+ ],
+ "O006": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     0,
+     63
+    ],
+    [
+     379,
+     409
+    ]
+   ]
+  },
+  {
+   "title": "Pulling something",
+   "spans": [
+    [
+     424,
+     459
+    ]
+   ]
+  }
+ ],
+ "O007": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     212,
+     240
+    ],
+    [
+     250,
+     277
+    ],
+    [
+     287,
+     317
+    ],
+    [
+     327,
+     361
+    ],
+    [
+     456,
+     497
+    ]
+   ]
+  },
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     104,
+     195
+    ]
+   ]
+  }
+ ],
+ "O008": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     321,
+     420
+    ],
+    [
+     431,
+     542
+    ],
+    [
+     553,
+     646
+    ]
+   ]
+  },
+  {
+   "title": "Clapping hands",
+   "spans": [
+    [
+     146,
+     164
+    ]
+   ]
+  }
+ ],
+ "O009": [
+  {
+   "title": "Turning something off",
+   "spans": [
+    [
+     577,
+     609
+    ],
+    [
+     664,
+     716
+    ]
+   ]
+  },
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     529,
+     745
+    ]
+   ]
+  }
+ ],
+ "O010": [
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     511,
+     525
+    ],
+    [
+     540,
+     553
+    ],
+    [
+     562,
+     570
+    ],
+    [
+     579,
+     587
+    ],
+    [
+     603,
+     610
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     0,
+     663
+    ]
+   ]
+  }
+ ],
+ "O011": [
+  {
+   "title": "Rotating something",
+   "spans": [
+    [
+     0,
+     54
+    ],
+    [
+     92,
+     738
+    ]
+   ]
+  },
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     374,
+     520
+    ]
+   ]
+  }
+ ],
+ "O012": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     543,
+     573
+    ],
+    [
+     598,
+     629
+    ],
+    [
+     656,
+     681
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     388,
+     504
+    ]
+   ]
+  }
+ ],
+ "O013": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     154,
+     188
+    ],
+    [
+     201,
+     230
+    ],
+    [
+     244,
+     273
+    ],
+    [
+     284,
+     319
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     65,
+     139
+    ]
+   ]
+  }
+ ],
+ "O014": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     930,
+     985
+    ],
+    [
+     997,
+     1010
+    ],
+    [
+     1024,
+     1035
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     537,
+     624
+    ]
+   ]
+  }
+ ],
+ "O015": [
+  {
+   "title": "Browsing through something",
+   "spans": [
+    [
+     22,
+     131
+    ],
+    [
+     231,
+     316
+    ]
+   ]
+  },
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     77,
+     102
+    ]
+   ]
+  }
+ ],
+ "O016": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     239,
+     257
+    ],
+    [
+     762,
+     777
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     60,
+     176
+    ]
+   ]
+  }
+ ],
+ "O017": [
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     554,
+     743
+    ],
+    [
+     881,
+     1049
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to put something into something",
+   "spans": [
+    [
+     141,
+     395
+    ]
+   ]
+  }
+ ],
+ "O018": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     18,
+     87
+    ],
+    [
+     103,
+     176
+    ],
+    [
+     202,
+     225
+    ],
+    [
+     245,
+     334
+    ],
+    [
+     350,
+     434
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     450,
+     563
+    ]
+   ]
+  }
+ ],
+ "O019": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     446,
+     477
+    ],
+    [
+     639,
+     689
+    ]
+   ]
+  },
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     597,
+     636
+    ]
+   ]
+  }
+ ],
+ "O020": [
+  {
+   "title": "Pretending to write or draw on a piece of paper",
+   "spans": [
+    [
+     48,
+     106
+    ],
+    [
+     117,
+     180
+    ]
+   ]
+  },
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     275,
+     493
+    ]
+   ]
+  }
+ ],
+ "O021": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     384,
+     390
+    ],
+    [
+     683,
+     742
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     412,
+     541
+    ]
+   ]
+  }
+ ],
+ "O022": [
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     360,
+     407
+    ],
+    [
+     451,
+     508
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     38,
+     70
+    ]
+   ]
+  }
+ ],
+ "O023": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     520,
+     562
+    ],
+    [
+     595,
+     635
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     390,
+     447
+    ]
+   ]
+  }
+ ],
+ "O024": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     220,
+     249
+    ],
+    [
+     268,
+     297
+    ],
+    [
+     314,
+     339
+    ],
+    [
+     353,
+     382
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     125,
+     207
+    ]
+   ]
+  }
+ ],
+ "O025": [
+  {
+   "title": "Writing or drawing something on a piece of paper",
+   "spans": [
+    [
+     59,
+     145
+    ],
+    [
+     149,
+     200
+    ],
+    [
+     204,
+     259
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     5,
+     45
+    ]
+   ]
+  }
+ ],
+ "O026": [
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     0,
+     174
+    ],
+    [
+     189,
+     343
+    ],
+    [
+     447,
+     654
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     661,
+     909
+    ],
+    [
+     933,
+     1048
+    ]
+   ]
+  }
+ ],
+ "O027": [
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     44,
+     92
+    ],
+    [
+     103,
+     169
+    ]
+   ]
+  },
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     177,
+     331
+    ]
+   ]
+  }
+ ],
+ "O028": [
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     537,
+     578
+    ],
+    [
+     622,
+     644
+    ],
+    [
+     673,
+     716
+    ]
+   ]
+  },
+  {
+   "title": "Turning something off",
+   "spans": [
+    [
+     588,
+     615
+    ],
+    [
+     648,
+     660
+    ]
+   ]
+  }
+ ],
+ "O029": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     62,
+     185
+    ],
+    [
+     470,
+     557
+    ]
+   ]
+  },
+  {
+   "title": "Other",
+   "spans": [
+    [
+     764,
+     1032
+    ]
+   ]
+  }
+ ],
+ "O030": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     141,
+     229
+    ],
+    [
+     561,
+     609
+    ],
+    [
+     755,
+     832
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     0,
+     57
+    ],
+    [
+     924,
+     986
+    ]
+   ]
+  }
+ ],
+ "O031": [
+  {
+   "title": "Clapping hands",
+   "spans": [
+    [
+     360,
+     371
+    ],
+    [
+     378,
+     392
+    ]
+   ]
+  },
+  {
+   "title": "Juggling something",
+   "spans": [
+    [
+     122,
+     213
+    ]
+   ]
+  }
+ ],
+ "O032": [
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     563,
+     614
+    ],
+    [
+     644,
+     671
+    ],
+    [
+     698,
+     720
+    ],
+    [
+     756,
+     783
+    ],
+    [
+     821,
+     863
+    ]
+   ]
+  },
+  {
+   "title": "Turning something off",
+   "spans": [
+    [
+     616,
+     643
+    ],
+    [
+     678,
+     696
+    ],
+    [
+     721,
+     755
+    ],
+    [
+     784,
+     820
+    ]
+   ]
+  }
+ ],
+ "O033": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     147,
+     181
+    ],
+    [
+     248,
+     288
+    ],
+    [
+     316,
+     344
+    ],
+    [
+     513,
+     581
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     269,
+     291
+    ]
+   ]
+  }
+ ],
+ "O034": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     0,
+     24
+    ],
+    [
+     35,
+     84
+    ],
+    [
+     101,
+     116
+    ]
+   ]
+  },
+  {
+   "title": "Pulling something",
+   "spans": [
+    [
+     122,
+     274
+    ],
+    [
+     373,
+     518
+    ]
+   ]
+  }
+ ],
+ "O035": [
+  {
+   "title": "Clapping hands",
+   "spans": [
+    [
+     453,
+     463
+    ],
+    [
+     472,
+     484
+    ],
+    [
+     493,
+     504
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to pour from something into something",
+   "spans": [
+    [
+     316,
+     394
+    ]
+   ]
+  }
+ ],
+ "O036": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     116,
+     231
+    ],
+    [
+     237,
+     289
+    ],
+    [
+     299,
+     362
+    ],
+    [
+     371,
+     432
+    ],
+    [
+     442,
+     489
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     21,
+     68
+    ],
+    [
+     505,
+     539
+    ]
+   ]
+  }
+ ],
+ "O037": [
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     209,
+     247
+    ],
+    [
+     263,
+     295
+    ],
+    [
+     325,
+     377
+    ]
+   ]
+  },
+  {
+   "title": "Turning something off",
+   "spans": [
+    [
+     126,
+     163
+    ],
+    [
+     506,
+     535
+    ]
+   ]
+  }
+ ],
+ "O038": [
+  {
+   "title": "Folding something",
+   "spans": [
+    [
+     67,
+     170
+    ],
+    [
+     184,
+     679
+    ],
+    [
+     691,
+     911
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     53,
+     72
+    ],
+    [
+     906,
+     927
+    ]
+   ]
+  }
+ ],
+ "O039": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     82,
+     202
+    ],
+    [
+     256,
+     428
+    ],
+    [
+     458,
+     581
+    ]
+   ]
+  },
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     343,
+     431
+    ]
+   ]
+  }
+ ],
+ "O040": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     10,
+     23
+    ],
+    [
+     99,
+     130
+    ]
+   ]
+  },
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     309,
+     366
+    ]
+   ]
+  }
+ ],
+ "O041": [
+  {
+   "title": "Browsing through something",
+   "spans": [
+    [
+     439,
+     560
+    ],
+    [
+     793,
+     984
+    ]
+   ]
+  },
+  {
+   "title": "Rotating something",
+   "spans": [
+    [
+     221,
+     335
+    ]
+   ]
+  }
+ ],
+ "O042": [
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     462,
+     553
+    ],
+    [
+     592,
+     681
+    ],
+    [
+     692,
+     724
+    ]
+   ]
+  },
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     879,
+     905
+    ]
+   ]
+  }
+ ],
+ "O043": [
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     425,
+     455
+    ],
+    [
+     507,
+     525
+    ],
+    [
+     534,
+     583
+    ],
+    [
+     590,
+     618
+    ]
+   ]
+  },
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     372,
+     731
+    ]
+   ]
+  }
+ ],
+ "O044": [
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     72,
+     154
+    ],
+    [
+     170,
+     278
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to cover something",
+   "spans": [
+    [
+     288,
+     354
+    ]
+   ]
+  }
+ ],
+ "O045": [
+  {
+   "title": "Clapping hands",
+   "spans": [
+    [
+     55,
+     66
+    ],
+    [
+     74,
+     85
+    ],
+    [
+     92,
+     103
+    ],
+    [
+     111,
+     122
+    ],
+    [
+     130,
+     163
+    ]
+   ]
+  },
+  {
+   "title": "Folding something",
+   "spans": [
+    [
+     290,
+     517
+    ]
+   ]
+  }
+ ],
+ "O046": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     22,
+     131
+    ],
+    [
+     714,
+     783
+    ],
+    [
+     787,
+     837
+    ]
+   ]
+  },
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     492,
+     649
+    ],
+    [
+     839,
+     930
+    ]
+   ]
+  }
+ ],
+ "O047": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     37,
+     64
+    ],
+    [
+     76,
+     103
+    ],
+    [
+     107,
+     134
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     358,
+     469
+    ]
+   ]
+  }
+ ],
+ "O048": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     19,
+     106
+    ],
+    [
+     224,
+     277
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     122,
+     216
+    ]
+   ]
+  }
+ ],
+ "O049": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     248,
+     388
+    ],
+    [
+     435,
+     537
+    ]
+   ]
+  },
+  {
+   "title": "Breaking something",
+   "spans": [
+    [
+     132,
+     240
+    ]
+   ]
+  }
+ ],
+ "O050": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     120,
+     185
+    ],
+    [
+     283,
+     352
+    ],
+    [
+     551,
+     676
+    ]
+   ]
+  },
+  {
+   "title": "Dropping something on top of something",
+   "spans": [
+    [
+     433,
+     455
+    ]
+   ]
+  }
+ ],
+ "O051": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     372,
+     480
+    ],
+    [
+     500,
+     529
+    ],
+    [
+     541,
+     578
+    ]
+   ]
+  },
+  {
+   "title": "Cutting something with something",
+   "spans": [
+    [
+     0,
+     362
+    ]
+   ]
+  }
+ ],
+ "O052": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     11,
+     90
+    ],
+    [
+     679,
+     711
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     271,
+     427
+    ]
+   ]
+  }
+ ],
+ "O053": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     120,
+     197
+    ],
+    [
+     208,
+     296
+    ],
+    [
+     306,
+     348
+    ],
+    [
+     358,
+     423
+    ],
+    [
+     537,
+     589
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     41,
+     67
+    ],
+    [
+     72,
+     105
+    ],
+    [
+     596,
+     699
+    ]
+   ]
+  }
+ ],
+ "O054": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     0,
+     90
+    ],
+    [
+     424,
+     503
+    ],
+    [
+     512,
+     584
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     96,
+     379
+    ]
+   ]
+  }
+ ],
+ "O055": [
+  {
+   "title": "Ironing something",
+   "spans": [
+    [
+     105,
+     282
+    ],
+    [
+     377,
+     456
+    ],
+    [
+     537,
+     619
+    ],
+    [
+     660,
+     733
+    ],
+    [
+     751,
+     805
+    ]
+   ]
+  },
+  {
+   "title": "Folding something",
+   "spans": [
+    [
+     294,
+     368
+    ],
+    [
+     468,
+     511
+    ],
+    [
+     623,
+     654
+    ],
+    [
+     727,
+     750
+    ]
+   ]
+  }
+ ],
+ "O056": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     172,
+     247
+    ],
+    [
+     271,
+     365
+    ],
+    [
+     420,
+     468
+    ]
+   ]
+  },
+  {
+   "title": "Indicating a region with the hand",
+   "spans": [
+    [
+     28,
+     82
+    ],
+    [
+     509,
+     593
+    ]
+   ]
+  }
+ ],
+ "O057": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     240,
+     290
+    ],
+    [
+     374,
+     439
+    ],
+    [
+     513,
+     567
+    ],
+    [
+     598,
+     709
+    ],
+    [
+     754,
+     1045
+    ]
+   ]
+  },
+  {
+   "title": "Indicating a region with the hand",
+   "spans": [
+    [
+     44,
+     168
+    ]
+   ]
+  }
+ ],
+ "O058": [
+  {
+   "title": "Pretending to write or draw on a piece of paper",
+   "spans": [
+    [
+     22,
+     104
+    ],
+    [
+     108,
+     157
+    ],
+    [
+     163,
+     211
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     250,
+     392
+    ]
+   ]
+  }
+ ],
+ "O059": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     504,
+     536
+    ],
+    [
+     906,
+     959
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     616,
+     903
+    ]
+   ]
+  }
+ ],
+ "O060": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     109,
+     163
+    ],
+    [
+     185,
+     239
+    ],
+    [
+     266,
+     360
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     18,
+     93
+    ],
+    [
+     363,
+     441
+    ]
+   ]
+  }
+ ],
+ "O061": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     94,
+     160
+    ],
+    [
+     602,
+     677
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     183,
+     415
+    ]
+   ]
+  }
+ ],
+ "O062": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     69,
+     128
+    ],
+    [
+     139,
+     191
+    ],
+    [
+     201,
+     249
+    ],
+    [
+     260,
+     330
+    ],
+    [
+     335,
+     378
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     377,
+     400
+    ],
+    [
+     666,
+     685
+    ]
+   ]
+  }
+ ],
+ "O063": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     299,
+     464
+    ],
+    [
+     588,
+     803
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     559,
+     570
+    ]
+   ]
+  }
+ ],
+ "O064": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     509,
+     574
+    ],
+    [
+     581,
+     623
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     583,
+     596
+    ]
+   ]
+  }
+ ],
+ "O065": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     122,
+     189
+    ],
+    [
+     516,
+     576
+    ],
+    [
+     595,
+     657
+    ]
+   ]
+  },
+  {
+   "title": "Turning something off",
+   "spans": [
+    [
+     432,
+     464
+    ]
+   ]
+  }
+ ],
+ "O066": [
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     507,
+     573
+    ],
+    [
+     595,
+     652
+    ],
+    [
+     715,
+     845
+    ],
+    [
+     932,
+     971
+    ],
+    [
+     1011,
+     1049
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     378,
+     494
+    ]
+   ]
+  }
+ ],
+ "O067": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     158,
+     246
+    ],
+    [
+     258,
+     299
+    ],
+    [
+     466,
+     529
+    ]
+   ]
+  },
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     80,
+     152
+    ],
+    [
+     534,
+     577
+    ]
+   ]
+  }
+ ],
+ "O068": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     130,
+     214
+    ],
+    [
+     244,
+     355
+    ],
+    [
+     366,
+     436
+    ],
+    [
+     520,
+     559
+    ],
+    [
+     568,
+     664
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     438,
+     481
+    ],
+    [
+     671,
+     729
+    ]
+   ]
+  }
+ ],
+ "O069": [
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     341,
+     420
+    ],
+    [
+     480,
+     501
+    ]
+   ]
+  },
+  {
+   "title": "Browsing through something",
+   "spans": [
+    [
+     84,
+     285
+    ]
+   ]
+  }
+ ],
+ "O070": [
+  {
+   "title": "Turning something off",
+   "spans": [
+    [
+     234,
+     248
+    ],
+    [
+     251,
+     260
+    ],
+    [
+     277,
+     284
+    ]
+   ]
+  },
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     60,
+     224
+    ],
+    [
+     288,
+     493
+    ]
+   ]
+  }
+ ],
+ "O071": [
+  {
+   "title": "Browsing through something",
+   "spans": [
+    [
+     224,
+     412
+    ],
+    [
+     619,
+     670
+    ]
+   ]
+  },
+  {
+   "title": "Plugging something into something",
+   "spans": [
+    [
+     408,
+     530
+    ]
+   ]
+  }
+ ],
+ "O072": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     292,
+     302
+    ],
+    [
+     311,
+     325
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     147,
+     667
+    ]
+   ]
+  }
+ ],
+ "O073": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     118,
+     160
+    ],
+    [
+     240,
+     269
+    ],
+    [
+     316,
+     348
+    ]
+   ]
+  },
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     75,
+     104
+    ],
+    [
+     391,
+     415
+    ]
+   ]
+  }
+ ],
+ "O074": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     464,
+     515
+    ],
+    [
+     531,
+     580
+    ],
+    [
+     595,
+     646
+    ],
+    [
+     663,
+     718
+    ],
+    [
+     738,
+     773
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     0,
+     51
+    ],
+    [
+     938,
+     1009
+    ]
+   ]
+  }
+ ],
+ "O075": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     236,
+     255
+    ],
+    [
+     264,
+     282
+    ]
+   ]
+  },
+  {
+   "title": "Rotating something",
+   "spans": [
+    [
+     431,
+     538
+    ]
+   ]
+  }
+ ],
+ "O076": [
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     670,
+     711
+    ],
+    [
+     714,
+     743
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     359,
+     497
+    ]
+   ]
+  }
+ ],
+ "O077": [
+  {
+   "title": "Rotating something",
+   "spans": [
+    [
+     283,
+     310
+    ],
+    [
+     332,
+     366
+    ],
+    [
+     574,
+     603
+    ],
+    [
+     628,
+     666
+    ]
+   ]
+  },
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     705,
+     726
+    ]
+   ]
+  }
+ ],
+ "O078": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     351,
+     390
+    ],
+    [
+     418,
+     449
+    ],
+    [
+     489,
+     507
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     218,
+     548
+    ]
+   ]
+  }
+ ],
+ "O079": [
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     208,
+     213
+    ],
+    [
+     221,
+     229
+    ],
+    [
+     237,
+     254
+    ],
+    [
+     266,
+     308
+    ]
+   ]
+  },
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     172,
+     207
+    ]
+   ]
+  }
+ ],
+ "O080": [
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     51,
+     86
+    ],
+    [
+     663,
+     687
+    ]
+   ]
+  },
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     150,
+     221
+    ]
+   ]
+  }
+ ],
+ "O081": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     0,
+     34
+    ],
+    [
+     469,
+     544
+    ],
+    [
+     662,
+     712
+    ]
+   ]
+  },
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     61,
+     138
+    ],
+    [
+     504,
+     604
+    ]
+   ]
+  }
+ ],
+ "O082": [
+  {
+   "title": "Writing or drawing something on a piece of paper",
+   "spans": [
+    [
+     55,
+     78
+    ],
+    [
+     85,
+     107
+    ],
+    [
+     114,
+     130
+    ],
+    [
+     135,
+     178
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     32,
+     186
+    ],
+    [
+     514,
+     544
+    ]
+   ]
+  }
+ ],
+ "O083": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     59,
+     131
+    ],
+    [
+     493,
+     567
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     148,
+     487
+    ]
+   ]
+  }
+ ],
+ "O084": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     89,
+     107
+    ],
+    [
+     674,
+     679
+    ],
+    [
+     759,
+     783
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     112,
+     122
+    ],
+    [
+     243,
+     255
+    ]
+   ]
+  }
+ ],
+ "O085": [
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     369,
+     485
+    ],
+    [
+     646,
+     728
+    ],
+    [
+     916,
+     960
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     109,
+     1016
+    ]
+   ]
+  }
+ ],
+ "O086": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     125,
+     265
+    ],
+    [
+     276,
+     317
+    ],
+    [
+     333,
+     395
+    ],
+    [
+     547,
+     590
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     100,
+     117
+    ],
+    [
+     481,
+     540
+    ],
+    [
+     547,
+     598
+    ]
+   ]
+  }
+ ],
+ "O087": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     186,
+     259
+    ],
+    [
+     275,
+     342
+    ],
+    [
+     363,
+     431
+    ],
+    [
+     442,
+     489
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     113,
+     128
+    ],
+    [
+     138,
+     163
+    ],
+    [
+     513,
+     560
+    ]
+   ]
+  }
+ ],
+ "O088": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     316,
+     393
+    ],
+    [
+     747,
+     837
+    ],
+    [
+     861,
+     874
+    ],
+    [
+     924,
+     939
+    ]
+   ]
+  },
+  {
+   "title": "Writing or drawing something on a piece of paper",
+   "spans": [
+    [
+     20,
+     317
+    ]
+   ]
+  }
+ ],
+ "O089": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     148,
+     189
+    ],
+    [
+     192,
+     218
+    ],
+    [
+     309,
+     362
+    ],
+    [
+     375,
+     423
+    ],
+    [
+     495,
+     528
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     5,
+     114
+    ],
+    [
+     233,
+     296
+    ],
+    [
+     434,
+     485
+    ],
+    [
+     538,
+     644
+    ]
+   ]
+  }
+ ],
+ "O090": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     21,
+     37
+    ],
+    [
+     162,
+     196
+    ],
+    [
+     244,
+     322
+    ],
+    [
+     374,
+     465
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     9,
+     18
+    ],
+    [
+     143,
+     161
+    ],
+    [
+     283,
+     293
+    ]
+   ]
+  }
+ ],
+ "O091": [
+  {
+   "title": "Dropping something on top of something",
+   "spans": [
+    [
+     61,
+     94
+    ],
+    [
+     139,
+     174
+    ],
+    [
+     217,
+     238
+    ]
+   ]
+  },
+  {
+   "title": "Trying to close something but something prevents that",
+   "spans": [
+    [
+     397,
+     521
+    ]
+   ]
+  }
+ ],
+ "O092": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     31,
+     57
+    ],
+    [
+     68,
+     96
+    ],
+    [
+     210,
+     221
+    ]
+   ]
+  },
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     0,
+     262
+    ]
+   ]
+  }
+ ],
+ "O093": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     288,
+     352
+    ],
+    [
+     419,
+     448
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     486,
+     522
+    ]
+   ]
+  }
+ ],
+ "O094": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     96,
+     113
+    ],
+    [
+     581,
+     610
+    ],
+    [
+     634,
+     655
+    ],
+    [
+     662,
+     719
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     201,
+     515
+    ]
+   ]
+  }
+ ],
+ "O095": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     266,
+     310
+    ],
+    [
+     326,
+     362
+    ],
+    [
+     384,
+     413
+    ],
+    [
+     428,
+     468
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     78,
+     950
+    ]
+   ]
+  }
+ ],
+ "O096": [
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     85,
+     211
+    ],
+    [
+     383,
+     449
+    ],
+    [
+     690,
+     762
+    ],
+    [
+     812,
+     946
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     50,
+     73
+    ],
+    [
+     792,
+     803
+    ],
+    [
+     996,
+     1048
+    ]
+   ]
+  }
+ ],
+ "O097": [
+  {
+   "title": "Trying to turn something on but not working",
+   "spans": [
+    [
+     561,
+     586
+    ],
+    [
+     612,
+     627
+    ],
+    [
+     642,
+     663
+    ]
+   ]
+  },
+  {
+   "title": "Unplugging something from something",
+   "spans": [
+    [
+     261,
+     306
+    ]
+   ]
+  }
+ ],
+ "O098": [
+  {
+   "title": "Folding something",
+   "spans": [
+    [
+     309,
+     424
+    ],
+    [
+     574,
+     774
+    ]
+   ]
+  },
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     777,
+     838
+    ]
+   ]
+  }
+ ],
+ "O099": [
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     144,
+     172
+    ],
+    [
+     315,
+     333
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to put something into something",
+   "spans": [
+    [
+     256,
+     313
+    ]
+   ]
+  }
+ ],
+ "O100": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     53,
+     178
+    ],
+    [
+     285,
+     394
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     200,
+     284
+    ]
+   ]
+  }
+ ],
+ "O101": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     31,
+     96
+    ],
+    [
+     290,
+     303
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     108,
+     136
+    ]
+   ]
+  }
+ ],
+ "O102": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     240,
+     283
+    ],
+    [
+     301,
+     367
+    ],
+    [
+     410,
+     440
+    ]
+   ]
+  },
+  {
+   "title": "Indicating a region with the hand",
+   "spans": [
+    [
+     28,
+     124
+    ],
+    [
+     545,
+     605
+    ]
+   ]
+  }
+ ],
+ "O103": [
+  {
+   "title": "Pretending to put something into something",
+   "spans": [
+    [
+     84,
+     190
+    ],
+    [
+     211,
+     302
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to break something",
+   "spans": [
+    [
+     0,
+     83
+    ]
+   ]
+  }
+ ],
+ "O104": [
+  {
+   "title": "Writing or drawing something on a piece of paper",
+   "spans": [
+    [
+     89,
+     238
+    ],
+    [
+     252,
+     311
+    ],
+    [
+     323,
+     424
+    ]
+   ]
+  },
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     445,
+     497
+    ]
+   ]
+  }
+ ],
+ "O105": [
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     498,
+     569
+    ],
+    [
+     586,
+     649
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     132,
+     302
+    ]
+   ]
+  }
+ ],
+ "O106": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     396,
+     408
+    ],
+    [
+     445,
+     457
+    ],
+    [
+     464,
+     526
+    ],
+    [
+     555,
+     641
+    ],
+    [
+     899,
+     977
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     105,
+     325
+    ],
+    [
+     711,
+     854
+    ]
+   ]
+  }
+ ],
+ "O107": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     208,
+     330
+    ],
+    [
+     345,
+     378
+    ]
+   ]
+  },
+  {
+   "title": "Breaking something",
+   "spans": [
+    [
+     7,
+     206
+    ]
+   ]
+  }
+ ],
+ "O108": [
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     154,
+     200
+    ],
+    [
+     204,
+     210
+    ],
+    [
+     214,
+     221
+    ],
+    [
+     225,
+     247
+    ]
+   ]
+  },
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     0,
+     138
+    ],
+    [
+     607,
+     712
+    ]
+   ]
+  }
+ ],
+ "O109": [
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     644,
+     770
+    ],
+    [
+     861,
+     1048
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to drink from something",
+   "spans": [
+    [
+     795,
+     854
+    ]
+   ]
+  }
+ ],
+ "O110": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     282,
+     327
+    ],
+    [
+     395,
+     424
+    ],
+    [
+     490,
+     554
+    ],
+    [
+     633,
+     685
+    ],
+    [
+     770,
+     815
+    ]
+   ]
+  },
+  {
+   "title": "Indicating a region with the hand",
+   "spans": [
+    [
+     51,
+     194
+    ]
+   ]
+  }
+ ],
+ "O111": [
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     153,
+     187
+    ],
+    [
+     199,
+     235
+    ],
+    [
+     309,
+     371
+    ],
+    [
+     596,
+     657
+    ]
+   ]
+  },
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     95,
+     134
+    ],
+    [
+     678,
+     716
+    ]
+   ]
+  }
+ ],
+ "O112": [
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     21,
+     124
+    ],
+    [
+     135,
+     220
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to cover something",
+   "spans": [
+    [
+     243,
+     280
+    ]
+   ]
+  }
+ ],
+ "O113": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     7,
+     40
+    ],
+    [
+     52,
+     129
+    ],
+    [
+     170,
+     202
+    ]
+   ]
+  },
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     289,
+     337
+    ]
+   ]
+  }
+ ],
+ "O114": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     370,
+     396
+    ],
+    [
+     500,
+     521
+    ],
+    [
+     573,
+     656
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     352,
+     403
+    ]
+   ]
+  }
+ ],
+ "O115": [
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     79,
+     190
+    ],
+    [
+     227,
+     316
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     95,
+     352
+    ]
+   ]
+  }
+ ],
+ "O116": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     73,
+     120
+    ],
+    [
+     265,
+     333
+    ],
+    [
+     515,
+     576
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     19,
+     35
+    ],
+    [
+     245,
+     333
+    ]
+   ]
+  }
+ ],
+ "O117": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     282,
+     332
+    ],
+    [
+     389,
+     417
+    ],
+    [
+     476,
+     512
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     107,
+     177
+    ],
+    [
+     188,
+     267
+    ]
+   ]
+  }
+ ],
+ "O118": [
+  {
+   "title": "Clicking something",
+   "spans": [
+    [
+     140,
+     188
+    ],
+    [
+     215,
+     245
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     80,
+     450
+    ]
+   ]
+  }
+ ],
+ "O119": [
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     94,
+     165
+    ],
+    [
+     685,
+     769
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     200,
+     244
+    ]
+   ]
+  }
+ ],
+ "O120": [
+  {
+   "title": "Rotating something",
+   "spans": [
+    [
+     185,
+     212
+    ],
+    [
+     224,
+     239
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     113,
+     173
+    ]
+   ]
+  }
+ ],
+ "O121": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     0,
+     55
+    ],
+    [
+     62,
+     142
+    ],
+    [
+     149,
+     236
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     250,
+     292
+    ]
+   ]
+  }
+ ],
+ "O122": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     56,
+     122
+    ],
+    [
+     184,
+     203
+    ],
+    [
+     297,
+     315
+    ],
+    [
+     564,
+     710
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     0,
+     36
+    ],
+    [
+     564,
+     707
+    ],
+    [
+     741,
+     882
+    ]
+   ]
+  }
+ ],
+ "O123": [
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     301,
+     343
+    ],
+    [
+     408,
+     418
+    ]
+   ]
+  },
+  {
+   "title": "Unplugging something from something",
+   "spans": [
+    [
+     147,
+     218
+    ]
+   ]
+  }
+ ],
+ "O124": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     169,
+     234
+    ],
+    [
+     253,
+     310
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to tear something into pieces",
+   "spans": [
+    [
+     30,
+     118
+    ]
+   ]
+  }
+ ],
+ "O125": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     359,
+     398
+    ],
+    [
+     493,
+     525
+    ],
+    [
+     573,
+     627
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     162,
+     697
+    ]
+   ]
+  }
+ ],
+ "O126": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     509,
+     535
+    ],
+    [
+     592,
+     610
+    ]
+   ]
+  },
+  {
+   "title": "Plugging something into something",
+   "spans": [
+    [
+     86,
+     201
+    ]
+   ]
+  }
+ ],
+ "O127": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     193,
+     222
+    ],
+    [
+     387,
+     428
+    ]
+   ]
+  },
+  {
+   "title": "Trying to close something but something prevents that",
+   "spans": [
+    [
+     655,
+     763
+    ]
+   ]
+  }
+ ],
+ "O128": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     19,
+     110
+    ],
+    [
+     118,
+     172
+    ],
+    [
+     188,
+     306
+    ]
+   ]
+  },
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     357,
+     446
+    ],
+    [
+     499,
+     560
+    ]
+   ]
+  }
+ ],
+ "O129": [
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     287,
+     307
+    ],
+    [
+     310,
+     315
+    ],
+    [
+     321,
+     328
+    ],
+    [
+     334,
+     340
+    ],
+    [
+     344,
+     365
+    ]
+   ]
+  },
+  {
+   "title": "Turning something off",
+   "spans": [
+    [
+     186,
+     195
+    ],
+    [
+     931,
+     941
+    ],
+    [
+     957,
+     966
+    ]
+   ]
+  }
+ ],
+ "O130": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     321,
+     407
+    ],
+    [
+     693,
+     719
+    ]
+   ]
+  },
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     18,
+     68
+    ]
+   ]
+  }
+ ],
+ "O131": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     111,
+     148
+    ],
+    [
+     347,
+     418
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     150,
+     319
+    ]
+   ]
+  }
+ ],
+ "O132": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     347,
+     390
+    ],
+    [
+     639,
+     668
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     396,
+     490
+    ]
+   ]
+  }
+ ],
+ "O133": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     423,
+     442
+    ],
+    [
+     486,
+     494
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     503,
+     559
+    ]
+   ]
+  }
+ ],
+ "O134": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     241,
+     281
+    ],
+    [
+     292,
+     339
+    ],
+    [
+     344,
+     390
+    ],
+    [
+     400,
+     458
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     163,
+     480
+    ]
+   ]
+  }
+ ],
+ "O135": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     353,
+     367
+    ],
+    [
+     387,
+     401
+    ],
+    [
+     437,
+     448
+    ],
+    [
+     486,
+     515
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     196,
+     302
+    ]
+   ]
+  }
+ ],
+ "O136": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     413,
+     498
+    ],
+    [
+     569,
+     643
+    ],
+    [
+     725,
+     820
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     119,
+     407
+    ]
+   ]
+  }
+ ],
+ "O137": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     76,
+     162
+    ],
+    [
+     694,
+     789
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     269,
+     547
+    ]
+   ]
+  }
+ ],
+ "O138": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     36,
+     59
+    ],
+    [
+     224,
+     265
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     92,
+     220
+    ]
+   ]
+  }
+ ],
+ "O139": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     119,
+     190
+    ],
+    [
+     205,
+     268
+    ],
+    [
+     288,
+     343
+    ],
+    [
+     355,
+     468
+    ],
+    [
+     507,
+     551
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     70,
+     105
+    ],
+    [
+     510,
+     523
+    ]
+   ]
+  }
+ ],
+ "O140": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     119,
+     160
+    ],
+    [
+     170,
+     225
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     21,
+     400
+    ]
+   ]
+  }
+ ],
+ "O141": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     59,
+     127
+    ],
+    [
+     134,
+     209
+    ],
+    [
+     220,
+     296
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     0,
+     37
+    ],
+    [
+     315,
+     376
+    ]
+   ]
+  }
+ ],
+ "O142": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     101,
+     168
+    ],
+    [
+     178,
+     232
+    ],
+    [
+     312,
+     384
+    ]
+   ]
+  },
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     24,
+     90
+    ],
+    [
+     393,
+     447
+    ]
+   ]
+  }
+ ],
+ "O143": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     35,
+     117
+    ],
+    [
+     478,
+     501
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     158,
+     294
+    ]
+   ]
+  }
+ ],
+ "O144": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     11,
+     54
+    ],
+    [
+     424,
+     455
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     511,
+     606
+    ]
+   ]
+  }
+ ],
+ "O145": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     157,
+     170
+    ],
+    [
+     362,
+     370
+    ],
+    [
+     534,
+     547
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     646,
+     657
+    ]
+   ]
+  }
+ ],
+ "O146": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     353,
+     398
+    ],
+    [
+     528,
+     547
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     23,
+     65
+    ]
+   ]
+  }
+ ],
+ "O147": [
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     155,
+     191
+    ],
+    [
+     291,
+     386
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     35,
+     82
+    ]
+   ]
+  }
+ ],
+ "O148": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     439,
+     489
+    ],
+    [
+     504,
+     570
+    ],
+    [
+     724,
+     867
+    ]
+   ]
+  },
+  {
+   "title": "Tearing something into pieces",
+   "spans": [
+    [
+     20,
+     107
+    ],
+    [
+     134,
+     406
+    ]
+   ]
+  }
+ ],
+ "O149": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     152,
+     176
+    ],
+    [
+     185,
+     207
+    ],
+    [
+     216,
+     250
+    ],
+    [
+     256,
+     279
+    ],
+    [
+     289,
+     323
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     64,
+     144
+    ],
+    [
+     459,
+     494
+    ]
+   ]
+  }
+ ],
+ "O150": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     29,
+     120
+    ],
+    [
+     240,
+     283
+    ],
+    [
+     293,
+     343
+    ]
+   ]
+  },
+  {
+   "title": "Pulling something",
+   "spans": [
+    [
+     126,
+     229
+    ],
+    [
+     455,
+     670
+    ]
+   ]
+  }
+ ],
+ "O151": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     169,
+     193
+    ],
+    [
+     644,
+     693
+    ]
+   ]
+  },
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     706,
+     795
+    ]
+   ]
+  }
+ ],
+ "O152": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     457,
+     523
+    ],
+    [
+     537,
+     585
+    ],
+    [
+     595,
+     615
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     386,
+     1048
+    ]
+   ]
+  }
+ ],
+ "O153": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     77,
+     148
+    ],
+    [
+     441,
+     523
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     165,
+     335
+    ]
+   ]
+  }
+ ],
+ "O154": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     33,
+     51
+    ],
+    [
+     94,
+     109
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to tie something",
+   "spans": [
+    [
+     110,
+     130
+    ]
+   ]
+  }
+ ],
+ "O155": [
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     306,
+     329
+    ],
+    [
+     852,
+     884
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     57,
+     181
+    ]
+   ]
+  }
+ ],
+ "O156": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     18,
+     100
+    ],
+    [
+     471,
+     522
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to open something",
+   "spans": [
+    [
+     411,
+     462
+    ]
+   ]
+  }
+ ],
+ "O157": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     165,
+     264
+    ],
+    [
+     649,
+     810
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     301,
+     514
+    ]
+   ]
+  }
+ ],
+ "O158": [
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     84,
+     102
+    ],
+    [
+     396,
+     402
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     460,
+     597
+    ]
+   ]
+  }
+ ],
+ "O159": [
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     46,
+     71
+    ],
+    [
+     126,
+     162
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     257,
+     405
+    ]
+   ]
+  }
+ ],
+ "O160": [
+  {
+   "title": "Pretending to put something into something",
+   "spans": [
+    [
+     100,
+     178
+    ],
+    [
+     390,
+     431
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     46,
+     440
+    ]
+   ]
+  }
+ ],
+ "O161": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     0,
+     22
+    ],
+    [
+     60,
+     109
+    ],
+    [
+     151,
+     195
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     235,
+     310
+    ]
+   ]
+  }
+ ],
+ "O162": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     85,
+     171
+    ],
+    [
+     215,
+     253
+    ],
+    [
+     287,
+     317
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     118,
+     362
+    ]
+   ]
+  }
+ ],
+ "O163": [
+  {
+   "title": "Rotating something",
+   "spans": [
+    [
+     7,
+     26
+    ],
+    [
+     40,
+     64
+    ],
+    [
+     74,
+     97
+    ],
+    [
+     104,
+     127
+    ],
+    [
+     140,
+     211
+    ]
+   ]
+  },
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     235,
+     249
+    ],
+    [
+     254,
+     272
+    ],
+    [
+     276,
+     291
+    ],
+    [
+     296,
+     311
+    ]
+   ]
+  }
+ ],
+ "O164": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     347,
+     373
+    ],
+    [
+     401,
+     452
+    ],
+    [
+     494,
+     539
+    ],
+    [
+     582,
+     620
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     279,
+     330
+    ],
+    [
+     667,
+     715
+    ]
+   ]
+  }
+ ],
+ "O165": [
+  {
+   "title": "Pulling something",
+   "spans": [
+    [
+     54,
+     94
+    ],
+    [
+     217,
+     283
+    ]
+   ]
+  },
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     95,
+     214
+    ]
+   ]
+  }
+ ],
+ "O166": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     95,
+     121
+    ],
+    [
+     340,
+     358
+    ]
+   ]
+  },
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     159,
+     242
+    ]
+   ]
+  }
+ ],
+ "O167": [
+  {
+   "title": "Clapping hands",
+   "spans": [
+    [
+     63,
+     69
+    ],
+    [
+     75,
+     82
+    ],
+    [
+     89,
+     96
+    ],
+    [
+     103,
+     111
+    ],
+    [
+     118,
+     129
+    ]
+   ]
+  },
+  {
+   "title": "Folding something",
+   "spans": [
+    [
+     358,
+     522
+    ]
+   ]
+  }
+ ],
+ "O168": [
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     439,
+     542
+    ],
+    [
+     768,
+     870
+    ]
+   ]
+  },
+  {
+   "title": "Clapping hands",
+   "spans": [
+    [
+     54,
+     87
+    ]
+   ]
+  }
+ ],
+ "O169": [
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     77,
+     93
+    ],
+    [
+     100,
+     114
+    ],
+    [
+     122,
+     129
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     393,
+     475
+    ]
+   ]
+  }
+ ],
+ "O170": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     121,
+     282
+    ],
+    [
+     335,
+     378
+    ],
+    [
+     432,
+     450
+    ],
+    [
+     566,
+     606
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     0,
+     76
+    ],
+    [
+     819,
+     832
+    ]
+   ]
+  }
+ ],
+ "O171": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     593,
+     644
+    ],
+    [
+     775,
+     826
+    ]
+   ]
+  },
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     635,
+     753
+    ]
+   ]
+  }
+ ],
+ "O172": [
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     440,
+     578
+    ],
+    [
+     645,
+     677
+    ],
+    [
+     802,
+     852
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     86,
+     106
+    ],
+    [
+     966,
+     1009
+    ]
+   ]
+  }
+ ],
+ "O173": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     641,
+     663
+    ],
+    [
+     669,
+     713
+    ]
+   ]
+  },
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     495,
+     582
+    ]
+   ]
+  }
+ ],
+ "O174": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     92,
+     130
+    ],
+    [
+     340,
+     444
+    ],
+    [
+     479,
+     638
+    ]
+   ]
+  },
+  {
+   "title": "Breaking something",
+   "spans": [
+    [
+     199,
+     339
+    ]
+   ]
+  }
+ ],
+ "O175": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     14,
+     115
+    ],
+    [
+     131,
+     180
+    ],
+    [
+     191,
+     239
+    ],
+    [
+     255,
+     385
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     54,
+     66
+    ]
+   ]
+  }
+ ],
+ "O176": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     66,
+     112
+    ],
+    [
+     134,
+     189
+    ],
+    [
+     210,
+     234
+    ],
+    [
+     250,
+     290
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     43,
+     79
+    ],
+    [
+     372,
+     395
+    ]
+   ]
+  }
+ ],
+ "O177": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     135,
+     171
+    ],
+    [
+     479,
+     519
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     216,
+     361
+    ]
+   ]
+  }
+ ],
+ "O178": [
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     256,
+     421
+    ],
+    [
+     493,
+     585
+    ],
+    [
+     801,
+     899
+    ]
+   ]
+  },
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     20,
+     77
+    ],
+    [
+     932,
+     1006
+    ]
+   ]
+  }
+ ],
+ "O179": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     729,
+     742
+    ],
+    [
+     852,
+     894
+    ]
+   ]
+  },
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     970,
+     1049
+    ]
+   ]
+  }
+ ],
+ "O180": [
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     210,
+     269
+    ],
+    [
+     331,
+     360
+    ],
+    [
+     907,
+     925
+    ]
+   ]
+  },
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     55,
+     164
+    ],
+    [
+     962,
+     1051
+    ]
+   ]
+  }
+ ],
+ "O181": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     440,
+     510
+    ],
+    [
+     794,
+     819
+    ]
+   ]
+  },
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     522,
+     624
+    ]
+   ]
+  }
+ ],
+ "O182": [
+  {
+   "title": "Pretending to clap hands",
+   "spans": [
+    [
+     75,
+     109
+    ],
+    [
+     120,
+     137
+    ],
+    [
+     148,
+     169
+    ],
+    [
+     179,
+     199
+    ]
+   ]
+  },
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     487,
+     550
+    ]
+   ]
+  }
+ ],
+ "O183": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     63,
+     111
+    ],
+    [
+     120,
+     145
+    ],
+    [
+     152,
+     208
+    ],
+    [
+     220,
+     268
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     45,
+     69
+    ],
+    [
+     336,
+     366
+    ]
+   ]
+  }
+ ],
+ "O184": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     114,
+     169
+    ],
+    [
+     552,
+     632
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     204,
+     499
+    ]
+   ]
+  }
+ ],
+ "O185": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     445,
+     473
+    ],
+    [
+     514,
+     538
+    ],
+    [
+     559,
+     603
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     227,
+     415
+    ]
+   ]
+  }
+ ],
+ "O186": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     58,
+     130
+    ],
+    [
+     209,
+     242
+    ],
+    [
+     272,
+     308
+    ],
+    [
+     356,
+     451
+    ],
+    [
+     467,
+     500
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     0,
+     564
+    ]
+   ]
+  }
+ ],
+ "O187": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     367,
+     394
+    ],
+    [
+     411,
+     436
+    ],
+    [
+     462,
+     483
+    ],
+    [
+     499,
+     526
+    ]
+   ]
+  },
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     189,
+     215
+    ],
+    [
+     553,
+     579
+    ]
+   ]
+  }
+ ],
+ "O188": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     208,
+     265
+    ],
+    [
+     282,
+     336
+    ],
+    [
+     347,
+     454
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     163,
+     198
+    ]
+   ]
+  }
+ ],
+ "O189": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     19,
+     125
+    ],
+    [
+     138,
+     238
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     256,
+     295
+    ]
+   ]
+  }
+ ],
+ "O190": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     140,
+     153
+    ],
+    [
+     165,
+     248
+    ],
+    [
+     256,
+     296
+    ],
+    [
+     306,
+     351
+    ],
+    [
+     592,
+     644
+    ]
+   ]
+  },
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     656,
+     774
+    ]
+   ]
+  }
+ ],
+ "O191": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     69,
+     142
+    ],
+    [
+     158,
+     201
+    ],
+    [
+     215,
+     258
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     60,
+     77
+    ],
+    [
+     293,
+     304
+    ]
+   ]
+  }
+ ],
+ "O192": [
+  {
+   "title": "Writing or drawing something on a piece of paper",
+   "spans": [
+    [
+     171,
+     233
+    ],
+    [
+     255,
+     300
+    ],
+    [
+     306,
+     357
+    ],
+    [
+     365,
+     417
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     87,
+     437
+    ],
+    [
+     724,
+     798
+    ]
+   ]
+  }
+ ],
+ "O193": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     123,
+     186
+    ],
+    [
+     476,
+     597
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     216,
+     460
+    ]
+   ]
+  }
+ ],
+ "O194": [
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     413,
+     487
+    ],
+    [
+     588,
+     683
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     489,
+     533
+    ]
+   ]
+  }
+ ],
+ "O195": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     428,
+     482
+    ],
+    [
+     877,
+     915
+    ]
+   ]
+  },
+  {
+   "title": "Indicating a region with the hand",
+   "spans": [
+    [
+     3,
+     102
+    ]
+   ]
+  }
+ ],
+ "O196": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     53,
+     87
+    ],
+    [
+     118,
+     135
+    ]
+   ]
+  },
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     558,
+     652
+    ]
+   ]
+  }
+ ],
+ "O197": [
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     206,
+     246
+    ],
+    [
+     550,
+     605
+    ]
+   ]
+  },
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     628,
+     638
+    ]
+   ]
+  }
+ ],
+ "O198": [
+  {
+   "title": "Clapping hands",
+   "spans": [
+    [
+     25,
+     38
+    ],
+    [
+     42,
+     59
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     521,
+     593
+    ]
+   ]
+  }
+ ],
+ "O199": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     11,
+     60
+    ],
+    [
+     77,
+     133
+    ],
+    [
+     651,
+     725
+    ],
+    [
+     738,
+     821
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     145,
+     644
+    ]
+   ]
+  }
+ ],
+ "O200": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     385,
+     426
+    ],
+    [
+     572,
+     644
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     147,
+     333
+    ]
+   ]
+  }
+ ],
+ "O201": [
+  {
+   "title": "Pretending to cover something",
+   "spans": [
+    [
+     207,
+     266
+    ],
+    [
+     293,
+     381
+    ]
+   ]
+  },
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     119,
+     188
+    ]
+   ]
+  }
+ ],
+ "O202": [
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     380,
+     481
+    ],
+    [
+     558,
+     621
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     188,
+     363
+    ]
+   ]
+  }
+ ],
+ "O203": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     0,
+     53
+    ],
+    [
+     77,
+     160
+    ],
+    [
+     177,
+     272
+    ],
+    [
+     291,
+     337
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     59,
+     88
+    ]
+   ]
+  }
+ ],
+ "O204": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     737,
+     767
+    ],
+    [
+     770,
+     786
+    ],
+    [
+     811,
+     839
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     474,
+     696
+    ]
+   ]
+  }
+ ],
+ "O205": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     79,
+     140
+    ],
+    [
+     159,
+     208
+    ],
+    [
+     231,
+     261
+    ]
+   ]
+  },
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     466,
+     531
+    ]
+   ]
+  }
+ ],
+ "O206": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     189,
+     273
+    ],
+    [
+     279,
+     353
+    ],
+    [
+     356,
+     431
+    ],
+    [
+     792,
+     851
+    ]
+   ]
+  },
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     125,
+     163
+    ],
+    [
+     965,
+     1002
+    ]
+   ]
+  }
+ ],
+ "O207": [
+  {
+   "title": "Writing or drawing something on a piece of paper",
+   "spans": [
+    [
+     132,
+     230
+    ],
+    [
+     252,
+     426
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     444,
+     570
+    ]
+   ]
+  }
+ ],
+ "O208": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     0,
+     82
+    ],
+    [
+     203,
+     264
+    ],
+    [
+     402,
+     453
+    ],
+    [
+     496,
+     544
+    ],
+    [
+     657,
+     707
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     156,
+     196
+    ],
+    [
+     330,
+     399
+    ],
+    [
+     612,
+     656
+    ]
+   ]
+  }
+ ],
+ "O209": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     58,
+     132
+    ],
+    [
+     166,
+     228
+    ]
+   ]
+  },
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     23,
+     48
+    ]
+   ]
+  }
+ ],
+ "O210": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     423,
+     513
+    ],
+    [
+     520,
+     579
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     203,
+     384
+    ]
+   ]
+  }
+ ],
+ "O211": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     261,
+     297
+    ],
+    [
+     384,
+     403
+    ],
+    [
+     546,
+     552
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to unplug something from something",
+   "spans": [
+    [
+     425,
+     441
+    ]
+   ]
+  }
+ ],
+ "O212": [
+  {
+   "title": "Folding something",
+   "spans": [
+    [
+     111,
+     251
+    ],
+    [
+     266,
+     467
+    ],
+    [
+     489,
+     698
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     65,
+     106
+    ],
+    [
+     706,
+     730
+    ]
+   ]
+  }
+ ],
+ "O213": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     64,
+     103
+    ],
+    [
+     198,
+     239
+    ]
+   ]
+  },
+  {
+   "title": "Rotating something",
+   "spans": [
+    [
+     338,
+     443
+    ]
+   ]
+  }
+ ],
+ "O214": [
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     172,
+     246
+    ],
+    [
+     324,
+     372
+    ],
+    [
+     417,
+     475
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     141,
+     485
+    ]
+   ]
+  }
+ ],
+ "O215": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     8,
+     53
+    ],
+    [
+     207,
+     221
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     233,
+     250
+    ]
+   ]
+  }
+ ],
+ "O216": [
+  {
+   "title": "Turning something on",
+   "spans": [
+    [
+     363,
+     394
+    ],
+    [
+     493,
+     550
+    ],
+    [
+     586,
+     617
+    ],
+    [
+     685,
+     753
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     0,
+     38
+    ],
+    [
+     861,
+     919
+    ]
+   ]
+  }
+ ],
+ "O217": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     381,
+     459
+    ],
+    [
+     489,
+     557
+    ],
+    [
+     592,
+     659
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     174,
+     368
+    ],
+    [
+     694,
+     770
+    ]
+   ]
+  }
+ ],
+ "O218": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     8,
+     51
+    ],
+    [
+     105,
+     163
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     171,
+     570
+    ]
+   ]
+  }
+ ],
+ "O219": [
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     64,
+     125
+    ],
+    [
+     147,
+     188
+    ],
+    [
+     231,
+     287
+    ],
+    [
+     320,
+     359
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     43,
+     379
+    ]
+   ]
+  }
+ ],
+ "O220": [
+  {
+   "title": "Turning something off",
+   "spans": [
+    [
+     222,
+     233
+    ],
+    [
+     246,
+     256
+    ],
+    [
+     268,
+     279
+    ]
+   ]
+  },
+  {
+   "title": "Clapping hands",
+   "spans": [
+    [
+     14,
+     161
+    ],
+    [
+     313,
+     336
+    ]
+   ]
+  }
+ ],
+ "O221": [
+  {
+   "title": "Writing or drawing something on a piece of paper",
+   "spans": [
+    [
+     64,
+     110
+    ],
+    [
+     115,
+     223
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     290,
+     473
+    ]
+   ]
+  }
+ ],
+ "O222": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     61,
+     86
+    ],
+    [
+     532,
+     547
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     201,
+     400
+    ]
+   ]
+  }
+ ],
+ "O223": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     289,
+     423
+    ],
+    [
+     745,
+     884
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     664,
+     731
+    ]
+   ]
+  }
+ ],
+ "O224": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     24,
+     112
+    ],
+    [
+     135,
+     267
+    ]
+   ]
+  },
+  {
+   "title": "Rotating something",
+   "spans": [
+    [
+     292,
+     324
+    ]
+   ]
+  }
+ ],
+ "O225": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     40,
+     69
+    ],
+    [
+     239,
+     264
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     82,
+     201
+    ]
+   ]
+  }
+ ],
+ "O226": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     162,
+     181
+    ],
+    [
+     224,
+     259
+    ],
+    [
+     305,
+     344
+    ],
+    [
+     395,
+     427
+    ],
+    [
+     475,
+     523
+    ]
+   ]
+  },
+  {
+   "title": "Indicating a region with the hand",
+   "spans": [
+    [
+     27,
+     122
+    ]
+   ]
+  }
+ ],
+ "O227": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     562,
+     581
+    ],
+    [
+     686,
+     701
+    ],
+    [
+     755,
+     770
+    ]
+   ]
+  },
+  {
+   "title": "Trying to close something but something prevents that",
+   "spans": [
+    [
+     475,
+     560
+    ],
+    [
+     733,
+     752
+    ]
+   ]
+  }
+ ],
+ "O228": [
+  {
+   "title": "Mixing something with something",
+   "spans": [
+    [
+     0,
+     181
+    ],
+    [
+     382,
+     569
+    ]
+   ]
+  },
+  {
+   "title": "Unplugging something from something",
+   "spans": [
+    [
+     241,
+     352
+    ]
+   ]
+  }
+ ],
+ "O229": [
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     225,
+     255
+    ],
+    [
+     733,
+     770
+    ]
+   ]
+  },
+  {
+   "title": "Lifting something and placing it back down",
+   "spans": [
+    [
+     478,
+     723
+    ]
+   ]
+  }
+ ],
+ "O230": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     2,
+     29
+    ],
+    [
+     315,
+     345
+    ],
+    [
+     732,
+     895
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     349,
+     473
+    ]
+   ]
+  }
+ ],
+ "O231": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     382,
+     416
+    ],
+    [
+     423,
+     454
+    ],
+    [
+     462,
+     513
+    ],
+    [
+     522,
+     551
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     82,
+     382
+    ]
+   ]
+  }
+ ],
+ "O232": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     57,
+     108
+    ],
+    [
+     125,
+     175
+    ],
+    [
+     196,
+     230
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     272,
+     332
+    ]
+   ]
+  }
+ ],
+ "O233": [
+  {
+   "title": "Writing or drawing something on a piece of paper",
+   "spans": [
+    [
+     41,
+     133
+    ],
+    [
+     139,
+     201
+    ],
+    [
+     204,
+     246
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     27,
+     34
+    ],
+    [
+     339,
+     419
+    ]
+   ]
+  }
+ ],
+ "O234": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     619,
+     651
+    ],
+    [
+     767,
+     835
+    ],
+    [
+     857,
+     879
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     441,
+     618
+    ]
+   ]
+  }
+ ],
+ "O235": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     197,
+     215
+    ],
+    [
+     224,
+     253
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     24,
+     262
+    ]
+   ]
+  }
+ ],
+ "O236": [
+  {
+   "title": "Dropping something on top of something",
+   "spans": [
+    [
+     60,
+     72
+    ],
+    [
+     95,
+     111
+    ],
+    [
+     124,
+     149
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     199,
+     384
+    ]
+   ]
+  }
+ ],
+ "O237": [
+  {
+   "title": "Tearing something into pieces",
+   "spans": [
+    [
+     102,
+     156
+    ],
+    [
+     183,
+     215
+    ]
+   ]
+  },
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     354,
+     453
+    ]
+   ]
+  }
+ ],
+ "O238": [
+  {
+   "title": "Clapping hands",
+   "spans": [
+    [
+     116,
+     135
+    ],
+    [
+     206,
+     217
+    ],
+    [
+     222,
+     232
+    ],
+    [
+     332,
+     339
+    ],
+    [
+     342,
+     354
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to clap hands",
+   "spans": [
+    [
+     156,
+     184
+    ],
+    [
+     250,
+     296
+    ],
+    [
+     316,
+     329
+    ]
+   ]
+  }
+ ],
+ "O239": [
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     79,
+     167
+    ],
+    [
+     437,
+     547
+    ]
+   ]
+  },
+  {
+   "title": "Shuffling objects",
+   "spans": [
+    [
+     191,
+     421
+    ]
+   ]
+  }
+ ],
+ "O240": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     62,
+     111
+    ],
+    [
+     118,
+     195
+    ],
+    [
+     209,
+     240
+    ]
+   ]
+  },
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     255,
+     312
+    ]
+   ]
+  }
+ ],
+ "O241": [
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     276,
+     308
+    ],
+    [
+     589,
+     608
+    ]
+   ]
+  },
+  {
+   "title": "Tearing something into pieces",
+   "spans": [
+    [
+     144,
+     208
+    ]
+   ]
+  }
+ ],
+ "O242": [
+  {
+   "title": "Covering something with something",
+   "spans": [
+    [
+     89,
+     214
+    ],
+    [
+     223,
+     279
+    ],
+    [
+     301,
+     465
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to cover something",
+   "spans": [
+    [
+     0,
+     51
+    ]
+   ]
+  }
+ ],
+ "O243": [
+  {
+   "title": "Pretending to put something into something",
+   "spans": [
+    [
+     416,
+     512
+    ],
+    [
+     528,
+     621
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     48,
+     698
+    ]
+   ]
+  }
+ ],
+ "O244": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     62,
+     87
+    ],
+    [
+     127,
+     162
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     45,
+     297
+    ]
+   ]
+  }
+ ],
+ "O245": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     89,
+     110
+    ],
+    [
+     136,
+     162
+    ],
+    [
+     183,
+     207
+    ],
+    [
+     224,
+     265
+    ],
+    [
+     293,
+     328
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     370,
+     393
+    ]
+   ]
+  }
+ ],
+ "O246": [
+  {
+   "title": "Writing or drawing something on a piece of paper",
+   "spans": [
+    [
+     108,
+     136
+    ],
+    [
+     151,
+     183
+    ],
+    [
+     193,
+     213
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     80,
+     225
+    ],
+    [
+     525,
+     555
+    ]
+   ]
+  }
+ ],
+ "O247": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     24,
+     81
+    ],
+    [
+     94,
+     127
+    ],
+    [
+     140,
+     181
+    ],
+    [
+     198,
+     249
+    ],
+    [
+     265,
+     333
+    ]
+   ]
+  },
+  {
+   "title": "Trying to close something but something prevents that",
+   "spans": [
+    [
+     374,
+     465
+    ]
+   ]
+  }
+ ],
+ "O248": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     57,
+     86
+    ],
+    [
+     153,
+     188
+    ],
+    [
+     278,
+     324
+    ],
+    [
+     400,
+     459
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     565,
+     764
+    ]
+   ]
+  }
+ ],
+ "O249": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     106,
+     113
+    ],
+    [
+     122,
+     210
+    ],
+    [
+     219,
+     318
+    ],
+    [
+     456,
+     505
+    ]
+   ]
+  },
+  {
+   "title": "Pouring something from something into something",
+   "spans": [
+    [
+     327,
+     442
+    ]
+   ]
+  }
+ ],
+ "O250": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     177,
+     229
+    ],
+    [
+     268,
+     316
+    ]
+   ]
+  },
+  {
+   "title": "Holding something in a state",
+   "spans": [
+    [
+     131,
+     606
+    ]
+   ]
+  }
+ ],
+ "O251": [
+  {
+   "title": "Opening something",
+   "spans": [
+    [
+     210,
+     310
+    ],
+    [
+     449,
+     548
+    ],
+    [
+     669,
+     754
+    ]
+   ]
+  },
+  {
+   "title": "Closing something",
+   "spans": [
+    [
+     140,
+     209
+    ],
+    [
+     364,
+     448
+    ]
+   ]
+  }
+ ],
+ "O252": [
+  {
+   "title": "Hitting something against/with something",
+   "spans": [
+    [
+     371,
+     384
+    ],
+    [
+     589,
+     605
+    ]
+   ]
+  },
+  {
+   "title": "Pretending to open something",
+   "spans": [
+    [
+     397,
+     468
+    ]
+   ]
+  }
+ ],
+ "O253": [
+  {
+   "title": "Putting something into something",
+   "spans": [
+    [
+     206,
+     282
+    ],
+    [
+     358,
+     396
+    ],
+    [
+     404,
+     481
+    ]
+   ]
+  },
+  {
+   "title": "Moving object(s) around",
+   "spans": [
+    [
+     44,
+     94
+    ],
+    [
+     699,
+     754
+    ]
+   ]
+  }
+ ],
+ "O254": [
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     330,
+     374
+    ],
+    [
+     400,
+     454
+    ],
+    [
+     515,
+     556
+    ]
+   ]
+  },
+  {
+   "title": "Showing something to the camera",
+   "spans": [
+    [
+     173,
+     325
+    ]
+   ]
+  }
+ ],
+ "O255": [
+  {
+   "title": "Tearing something into pieces",
+   "spans": [
+    [
+     203,
+     252
+    ],
+    [
+     260,
+     294
+    ]
+   ]
+  },
+  {
+   "title": "Taking something out of something",
+   "spans": [
+    [
+     133,
+     195
+    ]
+   ]
+  }
+ ],
+ "O256": [
+  {
+   "title": "Launching something",
+   "spans": [
+    [
+     152,
+     193
+    ],
+    [
+     214,
+     270
+    ],
+    [
+     292,
+     342
+    ]
+   ]
+  },
+  {
+   "title": "Putting something on top of something",
+   "spans": [
+    [
+     72,
+     125
+    ],
+    [
+     365,
+     429
+    ]
+   ]
+  }
+ ]
+}

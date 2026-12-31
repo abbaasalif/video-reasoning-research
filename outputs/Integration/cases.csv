@@ -1,0 +1,51 @@
+﻿id,kind,question,target,models,correct,abstain,invalid,claude,gemini,gpt,muse,qwen25,qwen3,smol
+T24,CH,how does the woman in black dress gets in the front seat,B,7,0,5,0,F,F,F,F,E,F,E
+T01,TN,what did the baby do after throwing the green cup away while on the floor near the end,C,7,1,2,1,?,C,E,F,D,F,D
+T05,TN,what did the baby do after the hand adjusted the food on the table at the middle of the video,C,7,1,0,1,E,?,E,E,C,A,E
+T10,CH,how did the cameraman interacted with the baby,B,7,1,2,0,C,C,D,F,D,F,B
+T12,TN,what does the woman in grey do after approaching the grey object at the start,B,7,1,0,0,C,C,C,C,B,C,C
+T13,TN,what does the bike rider do after falling down from the bridge,B,7,1,5,0,F,F,F,F,B,F,D
+S12,CW,why did the lady in green cover her mouth and bend down in the middle,A,7,2,1,1,?,C,A,A,E,F,D
+T17,CH,how does the boy show affection to the rabbit,D,7,2,0,1,D,?,D,B,B,B,B
+S03,CW,why is the man in green playing the instrument wearing a cap,D,7,3,3,0,F,F,D,F,D,D,B
+S06,CW,why do the ladies take precaution while crossing from one end to the other,B,7,3,4,0,F,F,B,F,B,F,B
+S10,CW,why does the lady assist the baby in the beginning,C,7,3,0,1,?,C,C,C,B,B,D
+S11,CW,why did the adult squat down and opened his arm at the end of the video,A,7,3,1,1,A,?,D,A,D,F,A
+S21,CW,why did the man in blue go over to the bench near the fencing match,E,7,3,3,1,E,?,F,F,E,F,E
+T03,CH,how does the nearest parrot move across the cage,B,7,3,1,0,B,B,A,A,B,F,A
+T04,CH,how did the baby reach for toys that are further to him,D,7,3,2,0,D,C,D,F,C,F,D
+T09,TN,what did the guy in grey shirt do after the other guy raised his hand,E,7,3,3,0,B,F,E,F,E,F,E
+T11,TN,what did the person do after she took the black item away,A,7,3,3,0,A,A,D,F,A,F,F
+T16,CH,how did the man tried to film the goat,B,7,3,2,1,F,?,C,F,B,B,B
+S05,CW,why did the lady with flower shirt moved her hands in the middle of the video,B,7,4,1,0,B,B,B,B,E,F,E
+S18,CW,why were there flashes of light at the baby seat near the start,E,7,4,2,0,D,E,E,F,E,F,E
+T25,CH,how is the bird with the food eating it,C,7,4,2,0,D,F,C,C,C,F,C
+S01,CW,why is the stick on the floor near the end of the video,E,7,5,2,0,E,E,F,E,E,F,E
+S08,CW,why does the person in the pink hat move his hand from his ear after the mechanism hits the bell the first time,E,7,5,1,0,E,E,E,E,E,F,D
+S09,CW,why is the man running with the white dog,C,7,5,1,0,F,C,C,C,C,C,E
+S13,CW,why does the baby keep putting his hand in his mouth,D,7,5,0,1,D,?,D,D,D,D,E
+S23,CW,why does the woman in blue swipe her eyes near the end of the video,B,7,5,1,0,B,B,B,F,A,B,B
+T15,TN,what did the lady in purple do after she touched the baby s head,B,7,5,2,0,B,F,B,F,B,B,B
+T21,CH,how is the baby held,C,7,5,0,1,C,?,C,C,C,C,E
+T22,TN,how did the girl in braids feel after she finally found the item under the sofa at the end of the video,E,7,5,2,0,F,F,E,E,E,E,E
+S02,DO,what was the colour of the cotton stick,A,7,6,0,1,?,A,A,A,A,A,A
+S04,CW,why does the man pull the baby sitting on the sled by the rope,D,7,6,0,1,D,?,D,D,D,D,D
+S07,CW,why are the people dressed in raincoats,B,7,6,0,0,B,B,B,B,B,D,B
+S14,CW,why did the girl in pink lift her hands up,C,7,6,0,0,C,C,C,C,D,C,C
+S15,CW,why is the cars in the street not moving,E,7,6,1,0,F,E,E,E,E,E,E
+S16,CW,why did the the woman with apron bend down after moving to the left of the stage,D,7,6,0,1,D,?,D,D,D,D,D
+S17,CW,why does the person in red step forward when hitting the other person with the sword,D,7,6,1,0,D,D,D,D,D,F,D
+S20,DO,what do the letters on the thing mean,C,7,6,1,0,F,C,C,C,C,C,C
+S24,CW,why does the lady bend down after putting the baby on the ground,C,7,6,0,0,C,C,C,C,A,C,C
+S25,CW,why did the person hold tightly to the handle in the water sport,B,7,6,0,1,B,?,B,B,B,B,B
+T02,CH,how did the cat pee,A,7,6,0,0,A,A,A,A,A,A,E
+T07,CH,how does the woman attempt to turn the baby over at the start,C,7,6,1,0,C,C,C,C,C,F,C
+T20,TN,what did the woman do after the boy raised his hand at the start of the video,D,7,6,0,0,D,D,D,D,D,D,B
+T23,TN,what does the man do after falling out from the skateboard,C,7,6,1,0,C,F,C,C,C,C,C
+S19,DO,what gesture does both the kids share,A,7,7,0,0,A,A,A,A,A,A,A
+S22,CW,why are there people inside the building,A,7,7,0,0,A,A,A,A,A,A,A
+T06,TN,what expression did the girl give after she pointed at the camera,C,7,7,0,0,C,C,C,C,C,C,C
+T08,CH,how does the lady in orange help the boy in blue,E,7,7,0,0,E,E,E,E,E,E,E
+T14,CH,how did the cats ensure they are comfortable,E,7,7,0,0,E,E,E,E,E,E,E
+T18,CH,how does the baby play the instrument,B,7,7,0,0,B,B,B,B,B,B,B
+T19,CH,how does the boy flip the red boat,D,7,7,0,0,D,D,D,D,D,D,D

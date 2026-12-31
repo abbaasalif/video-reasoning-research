@@ -1,0 +1,10 @@
+{
+ "registered_utc": "2026-12-29T19:36:08.757416+00:00",
+ "inspected_through": 12,
+ "inspected_decisions": 7872,
+ "source_block": "43da47d52bf022221e877236e062be7c35de61fc6c2000c5f739c26ec7e7e171",
+ "plan_sha256": "cf1fc075400bcc0ed4e7906144641dd038a05bacf072f97be1461eba6ec4dd23",
+ "preflight_sha256": "c71a353a24b2147296dd55edc4520c8d30c524740f32a4ae55e3b189dd64827e",
+ "excluded_through": 24,
+ "held_out": 120
+}

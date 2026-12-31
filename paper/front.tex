@@ -1,0 +1,69 @@
+\thispagestyle{empty}
+\pdfbookmark[0]{What happened first?}{cover}
+\noindent{\sffamily\bfseries\color{Sea}VIDEO REASONING PROJECT\hfill\color{Slate}31 DECEMBER 2026\par}
+\vspace{1.5mm}\textcolor{Sea}{\rule{\linewidth}{1.2pt}}\par
+\vspace{11mm}
+{\sffamily\bfseries\fontsize{39}{43}\selectfont\raggedright What happened first?\par}
+\vspace{1.5mm}
+{\sffamily\fontsize{17.6}{22.5}\selectfont\color{Slate}\raggedright How video models find a moment, follow an object\\and decide which event came first\par}
+\vspace{10mm}
+\noindent{\sffamily\bfseries\fontsize{14}{17}\selectfont Which crossed first, the red disk or the blue disk?\par}
+\captiontext{Read each row from left to right. The starts match. The finishes match.}
+\vspace{1.5mm}
+\newcommand{\racepic}[2]{\includegraphics[width=.314\linewidth]{figures/#1-#2.png}}
+\noindent\racepic{T}{00}\hfill\racepic{T}{03}\hfill\racepic{T}{07}\par
+\vspace{1pt}
+\noindent\racepic{C}{00}\hfill\racepic{C}{03}\hfill\racepic{C}{07}\par
+\noindent{\sffamily\fontsize{9.6}{12}\selectfont\color{Slate}First picture\hfill Fourth picture\hfill Last picture\par}
+\vspace{3mm}
+{\sffamily\fontsize{12.5}{16.6}\selectfont\raggedright \textbf{Red wins the top race. Blue wins the bottom one.} The middle pictures show the only difference that matters for this question.\par}
+\vfill
+\captiontext{From \studyref{E03}, paths T01-0 and C01-0. These six pictures are original frames from the experiment.}
+\vspace{1mm}\textcolor{Line}{\rule{\linewidth}{.7pt}}\par
+{\sffamily\bfseries\fontsize{10.2}{12.4}\selectfont\color{Sea}38 MEASURED STUDIES\quad / \quad 1 SUPERSEDED PROTOTYPE\hfill\hyperref[guide]{START READING $\rightarrow$}\par}
+\newpart{intro}{A first reading}
+\leaf{guide}{READING GUIDE}{What we wanted to find out}
+\intro{Can software around a video model help it understand what changed, when it changed and which object was involved, even in a kind of video the software was never designed for?}
+We call the answering model the \textbf{reader}. We call the software around it the \textbf{harness}. A harness can pick pictures from a video, save them, inspect a region, calculate a movement or sort recorded events. For most of this work we changed the harness while keeping the reader fixed.
+
+\sub{What we found}
+A program could recover a picture from pieces and improve answers. It could also follow some objects in tightly controlled scenes. On unfamiliar real videos, the four main comparisons that gave readers sixteen pictures showed no reliable gain over pictures spread across the recording. We then changed one reader through training. It gained a few answers in one test even when choices moved, yet many answers changed. Training did little for questions that required following the action in both directions.
+
+Even with reliable measurements, a reader could pick the wrong operation and still get the right answer. This report explains how we found that out. It also shows why these tests cannot prove a limit on what all video models can learn.
+
+\sub{Choose a route}
+\guideitem{firstcase}{Start with a real answer}{Two actions, two possible comparisons and one correct answer reached by the wrong rule.}
+\guideitem{recovery}{Follow the research story}{How combining pictures led to memory, tracking, simulation and changes inside a model.}
+\guideitem{conclusion}{See the decisions}{What worked, what to keep as a comparison and what still needs a test.}
+\guideitem{data}{Check the design}{Sources, question examples, controls, training recipes and steps for repeating a score.}
+\guideitem{studylist}{Look up any experiment}{One record per study with direct links to the evidence in the private repository.}
+\guideitem{counts}{Check the numbers}{All 146 comparisons in the saved audit, including failed checks of the research hypotheses.}
+\pageend{To check an answer yourself, try the \jump{firststeps}{five-minute exercise on page \pageref{firststeps}}. All pages count from the cover. The paper stands alone. The linked data require repository access.}
+\leaf{firstcase}{A WORKED EXAMPLE \quad / \quad E39}{One right answer, two different rules}
+\intro{A person tears something into pieces twice and pretends to pour something once. Which action began later the first time it occurred?}
+A video is a series of still pictures called \textbf{frames}. We count them from zero in this example. The first picture in which an action occurs is its start. The labels M and V are random short names for the two actions in this recording.
+
+\sub{The measurements the model could read}
+{\tbl
+\begin{tabularx}{\linewidth}{@{}lYrrrr@{}}
+\toprule
+\headcell{ID}&\headcell{Action}&\headcell{Start}&\headcell{Finish}&\headcell{Active frames}&\headcell{Count}\\\midrule
+M & Tearing something into pieces & 19 & 166 & 134 & 2\\
+V & Pretending to pour & 388 & 510 & 123 & 1\\\bottomrule
+\end{tabularx}\par}
+\newcommand{\intervalbar}[5]{\noindent\makebox[21pt][l]{\sffamily\bfseries #1}\makebox[0pt][l]{\textcolor{Light}{\rule{389pt}{10pt}}}\makebox[0pt][l]{\hspace{#2pt}\textcolor{#5}{\rule{#3pt}{10pt}}}\makebox[389pt][l]{#4}\par}
+\vspace{3pt}
+\intervalbar{M}{14.4638}{85.2603}{\hspace{110.3816pt}\textcolor{Sky}{\rule{16.7476pt}{10pt}}}{Sky}
+\intervalbar{V}{295.3659}{93.6341}{}{Sea}
+{\capfont\hspace{21pt}\makebox[389pt][s]{Frame 0\hfill First 511 of 814 frames, read from left to right\hfill Frame 510}\par}
+\captiontext{The marked intervals in F007 are 19--130 and 145--166 for M, and 388--510 for V. Active frames exclude the gap. The drawing stops at the last marked action.}
+\sub{Two ways to get V}
+\textbf{The intended rule.} Read the start column. The larger number is 388. V started later. If we ask which started earlier, the smaller number is 19. M started earlier.
+
+\textbf{What Qwen3-VL 2B did.} We gave it the table, fifteen matching pictures in forward order and the short question. It chose \emph{smaller}. We started its next reply with \emph{Use the smaller}. It finished with \emph{count}. One is smaller than two, so the program also returned V. This is the \emph{prefix} method.
+
+\sub{A second recording exposes the mistake}
+In F001, J (moving objects) began at frame 252, lasted 118 frames and happened four times. T (turning something on) began at 136, lasted 146 frames and happened twice. The smaller count now gives T, but J started later. Using the same method Qwen chose the longer duration and also got T.
+
+\take{Why we score both}{A correct ID means the program returned the right action. An exact rule means the model requested the comparison the question called for. These can disagree.}
+\pageend{Sources \enspace \src{Fluency/events.csv}{Original event intervals}\quad \jump{actual}{Exact questions and replies}\quad \studyref{E39} on page \pageref{E39}.}

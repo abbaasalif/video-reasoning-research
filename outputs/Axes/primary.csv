@@ -1,0 +1,5 @@
+axis,contrast,scope,label,base,alternative,n,before,after,fixed,lost,neither,both,delta_pp,low_pp,high_pp,p,holm_p,clear,delta_B_pp,fixed_B,lost_B
+y,A,primary,Remove the other number,sign.xy,sign.single,160,154,160,6,0,0,154,3.75,1.25,6.875,0.03125,0.0625,0,4.375,7,0
+y,B,primary,Replace signed decimal by polarity word,direction.single,direction.polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,1.0,0,0.0,0,0
+y,C,primary,Read sign instead of translating it into direction,direction.single,sign.single,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,5.473822126268817e-48,1,100.0,160,0
+y,D,primary,Copy direction instead of inferring the endpoint,endpoint.word,direction.word,160,0,59,59,0,101,0,36.875,29.375,44.375,3.469446951953614e-18,1.0408340855860843e-17,1,51.25,82,0

@@ -1,0 +1,5 @@
+reader,base,alternative,field,endpoint,recordings,n,before,after,fixed,lost,both,neither,videos_up,videos_down,delta_pp,lo,hi,p,holm,material
+qwen,independent,conditional,start,exact,160,960,0,0,0,0,0,960,0,0,0.0,0.0,0.0,1.0,1.0,0
+qwen,independent,conditional,start,answer_ok,160,960,171,193,126,104,67,663,66,44,2.2916666666666665,-0.3125,5.104166666666667,0.205233430666634,0.615700291999902,0
+smol,independent,conditional,start,exact,160,960,0,0,0,0,0,960,0,0,0.0,0.0,0.0,1.0,1.0,0
+smol,independent,conditional,start,answer_ok,160,960,92,0,0,92,0,868,0,61,-9.583333333333334,-11.875,-7.5,8.673617379884035e-19,3.469446951953614e-18,1

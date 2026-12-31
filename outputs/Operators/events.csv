@@ -1,0 +1,513 @@
+id,source,cell,event_id,name,row,mention,start,end,length,count,intervals
+O001,video_10146,early_last_long,N,Putting something into something,2,1,52,457,181,2,52-180 406-457
+O001,video_10146,early_last_long,J,Pretending to pour from something into something,1,2,197,327,131,1,197-327
+O002,video_10630,early_first_short,K,Putting something on top of something,1,2,103,328,134,3,103-168 252-285 295-328
+O002,video_10630,early_first_short,R,Closing something,2,1,358,580,223,1,358-580
+O003,video_2981,early_first_short,M,Putting something on top of something,1,2,53,204,125,4,53-111 123-148 157-176 185-204
+O003,video_2981,early_first_short,R,Shuffling objects,2,1,434,594,161,1,434-594
+O004,video_6696,early_last_short,L,Moving object(s) around,2,1,439,844,119,3,439-447 724-824 836-844
+O004,video_6696,early_last_short,Y,Putting something on top of something,1,2,555,720,166,1,555-720
+O005,video_2354,early_last_short,L,Moving object(s) around,2,2,55,557,61,2,55-87 530-557
+O005,video_2354,early_last_short,T,Covering something with something,1,1,463,529,67,1,463-529
+O006,video_7400,early_first_long,Y,Moving object(s) around,1,1,0,409,95,2,0-63 379-409
+O006,video_7400,early_first_long,Q,Pulling something,2,2,424,459,36,1,424-459
+O007,video_1399,late_last_long,N,Putting something on top of something,1,1,212,497,165,5,212-240 250-277 287-317 327-361 456-497
+O007,video_1399,late_last_long,T,Turning something on,2,2,104,195,92,1,104-195
+O008,video_3268,late_last_long,Z,Putting something into something,2,2,321,646,306,3,321-420 431-542 553-646
+O008,video_3268,late_last_long,S,Clapping hands,1,1,146,164,19,1,146-164
+O009,video_2968,late_first_short,V,Turning something off,2,2,577,716,86,2,577-609 664-716
+O009,video_2968,late_first_short,Q,Lifting something and placing it back down,1,1,529,745,217,1,529-745
+O010,video_7822,late_first_short,Y,Turning something on,1,1,511,610,55,5,511-525 540-553 562-570 579-587 603-610
+O010,video_7822,late_first_short,P,Holding something in a state,2,2,0,663,664,1,0-663
+O011,video_3382,early_last_long,T,Rotating something,1,2,0,738,702,2,0-54 92-738
+O011,video_3382,early_last_long,S,Turning something on,2,1,374,520,147,1,374-520
+O012,video_3159,late_last_short,V,Putting something on top of something,1,1,543,681,89,3,543-573 598-629 656-681
+O012,video_3159,late_last_short,K,Showing something to the camera,2,2,388,504,117,1,388-504
+O013,video_1550,late_last_long,V,Putting something into something,2,2,154,319,131,4,154-188 201-230 244-273 284-319
+O013,video_1550,late_last_long,Q,Opening something,1,1,65,139,75,1,65-139
+O014,video_3623,late_last_short,W,Moving object(s) around,2,2,930,1035,82,3,930-985 997-1010 1024-1035
+O014,video_3623,late_last_short,T,Holding something in a state,1,1,537,624,88,1,537-624
+O015,video_988,early_last_long,J,Browsing through something,1,2,22,316,196,2,22-131 231-316
+O015,video_988,early_last_long,S,Putting something into something,2,1,77,102,26,1,77-102
+O016,video_5315,late_last_short,Y,Moving object(s) around,2,1,239,777,35,2,239-257 762-777
+O016,video_5315,late_last_short,P,Shuffling objects,1,2,60,176,117,1,60-176
+O017,video_7743,late_last_long,K,Mixing something with something,2,1,554,1049,359,2,554-743 881-1049
+O017,video_7743,late_last_long,Y,Pretending to put something into something,1,2,141,395,255,1,141-395
+O018,video_10900,early_first_long,W,Moving object(s) around,1,1,18,434,343,5,18-87 103-176 202-225 245-334 350-434
+O018,video_10900,early_first_long,Z,Showing something to the camera,2,2,450,563,114,1,450-563
+O019,video_11075,early_last_long,L,Moving object(s) around,2,1,446,689,83,2,446-477 639-689
+O019,video_11075,early_last_long,W,Covering something with something,1,2,597,636,40,1,597-636
+O020,video_3806,early_first_short,J,Pretending to write or draw on a piece of paper,1,1,48,180,123,2,48-106 117-180
+O020,video_3806,early_first_short,V,Lifting something and placing it back down,2,2,275,493,219,1,275-493
+O021,video_7905,early_last_short,P,Putting something into something,1,1,384,742,67,2,384-390 683-742
+O021,video_7905,early_last_short,R,Pouring something from something into something,2,2,412,541,130,1,412-541
+O022,video_8892,late_last_long,Y,Taking something out of something,2,1,360,508,106,2,360-407 451-508
+O022,video_8892,late_last_long,Q,Opening something,1,2,38,70,33,1,38-70
+O023,video_11555,late_last_long,M,Putting something on top of something,1,2,520,635,84,2,520-562 595-635
+O023,video_11555,late_last_long,J,Showing something to the camera,2,1,390,447,58,1,390-447
+O024,video_5396,late_last_long,Z,Putting something on top of something,2,1,220,382,116,4,220-249 268-297 314-339 353-382
+O024,video_5396,late_last_long,R,Showing something to the camera,1,2,125,207,83,1,125-207
+O025,video_1716,late_last_long,V,Writing or drawing something on a piece of paper,2,1,59,259,195,3,59-145 149-200 204-259
+O025,video_1716,late_last_long,S,Opening something,1,2,5,45,41,1,5-45
+O026,video_6553,early_first_long,V,Pouring something from something into something,1,1,0,654,538,3,0-174 189-343 447-654
+O026,video_6553,early_first_long,Y,Showing something to the camera,2,2,661,1048,365,2,661-909 933-1048
+O027,video_8700,early_first_short,K,Taking something out of something,1,1,44,169,116,2,44-92 103-169
+O027,video_8700,early_first_short,Z,Lifting something and placing it back down,2,2,177,331,155,1,177-331
+O028,video_9599,early_last_long,R,Turning something on,2,1,537,716,109,3,537-578 622-644 673-716
+O028,video_9599,early_last_long,K,Turning something off,1,2,588,660,41,2,588-615 648-660
+O029,video_9966,early_first_short,Q,Opening something,1,1,62,557,212,2,62-185 470-557
+O029,video_9966,early_first_short,L,Other,2,2,764,1032,269,1,764-1032
+O030,video_1306,late_first_long,J,Putting something into something,1,2,141,832,216,3,141-229 561-609 755-832
+O030,video_1306,late_first_long,P,Shuffling objects,2,1,0,986,121,2,0-57 924-986
+O031,video_9945,late_last_short,L,Clapping hands,1,1,360,392,27,2,360-371 378-392
+O031,video_9945,late_last_short,P,Juggling something,2,2,122,213,92,1,122-213
+O032,video_2147,early_last_long,V,Turning something on,2,1,563,863,174,5,563-614 644-671 698-720 756-783 821-863
+O032,video_2147,early_last_long,L,Turning something off,1,2,616,820,119,4,616-643 678-696 721-755 784-820
+O033,video_8269,early_last_long,R,Putting something on top of something,2,2,147,581,174,4,147-181 248-288 316-344 513-581
+O033,video_8269,early_last_long,S,Holding something in a state,1,1,269,291,23,1,269-291
+O034,video_11224,early_first_short,N,Moving object(s) around,2,1,0,116,91,3,0-24 35-84 101-116
+O034,video_11224,early_first_short,Q,Pulling something,1,2,122,518,299,2,122-274 373-518
+O035,video_5962,late_last_short,S,Clapping hands,2,2,453,504,36,3,453-463 472-484 493-504
+O035,video_5962,late_last_short,K,Pretending to pour from something into something,1,1,316,394,79,1,316-394
+O036,video_2096,late_first_long,N,Putting something into something,2,1,116,489,343,5,116-231 237-289 299-362 371-432 442-489
+O036,video_2096,late_first_long,Z,Closing something,1,2,21,539,83,2,21-68 505-539
+O037,video_5153,late_first_long,K,Hitting something against/with something,2,1,209,377,125,3,209-247 263-295 325-377
+O037,video_5153,late_first_long,N,Turning something off,1,2,126,535,68,2,126-163 506-535
+O038,video_8986,late_first_long,N,Folding something,2,1,67,911,821,3,67-170 184-679 691-911
+O038,video_8986,late_first_long,Z,Moving object(s) around,1,2,53,927,42,2,53-72 906-927
+O039,video_28,early_last_long,Q,Showing something to the camera,1,1,82,581,418,3,82-202 256-428 458-581
+O039,video_28,early_last_long,N,Hitting something against/with something,2,2,343,431,89,1,343-431
+O040,video_1758,early_first_short,M,Opening something,2,1,10,130,46,2,10-23 99-130
+O040,video_1758,early_first_short,J,Mixing something with something,1,2,309,366,58,1,309-366
+O041,video_4673,late_last_long,M,Browsing through something,1,2,439,984,314,2,439-560 793-984
+O041,video_4673,late_last_long,Q,Rotating something,2,1,221,335,115,1,221-335
+O042,video_2499,early_first_long,P,Turning something on,1,2,462,724,215,3,462-553 592-681 692-724
+O042,video_2499,early_first_long,W,Putting something on top of something,2,1,879,905,27,1,879-905
+O043,video_9921,late_first_short,N,Turning something on,1,1,425,618,129,4,425-455 507-525 534-583 590-618
+O043,video_9921,late_first_short,Y,Lifting something and placing it back down,2,2,372,731,360,1,372-731
+O044,video_10951,early_first_long,Z,Covering something with something,2,1,72,278,192,2,72-154 170-278
+O044,video_10951,early_first_long,S,Pretending to cover something,1,2,288,354,67,1,288-354
+O045,video_11003,early_first_short,Z,Clapping hands,2,1,55,163,82,5,55-66 74-85 92-103 111-122 130-163
+O045,video_11003,early_first_short,S,Folding something,1,2,290,517,228,1,290-517
+O046,video_1373,early_first_short,K,Putting something into something,1,1,22,837,231,3,22-131 714-783 787-837
+O046,video_1373,early_first_short,L,Mixing something with something,2,2,492,930,250,2,492-649 839-930
+O047,video_2283,early_first_short,J,Putting something on top of something,1,2,37,134,84,3,37-64 76-103 107-134
+O047,video_2283,early_first_short,L,Shuffling objects,2,1,358,469,112,1,358-469
+O048,video_3974,early_last_long,K,Putting something on top of something,2,1,19,277,142,2,19-106 224-277
+O048,video_3974,early_last_long,Q,Moving object(s) around,1,2,122,216,95,1,122-216
+O049,video_4022,late_last_long,S,Putting something into something,1,1,248,537,244,2,248-388 435-537
+O049,video_4022,late_last_long,W,Breaking something,2,2,132,240,109,1,132-240
+O050,video_1417,early_last_long,N,Showing something to the camera,2,1,120,676,262,3,120-185 283-352 551-676
+O050,video_1417,early_last_long,M,Dropping something on top of something,1,2,433,455,23,1,433-455
+O051,video_2259,late_last_short,V,Putting something into something,2,1,372,578,177,3,372-480 500-529 541-578
+O051,video_2259,late_last_short,T,Cutting something with something,1,2,0,362,363,1,0-362
+O052,video_908,early_last_short,Z,Opening something,1,2,11,711,113,2,11-90 679-711
+O052,video_908,early_last_short,K,Pouring something from something into something,2,1,271,427,157,1,271-427
+O053,video_2056,late_first_long,W,Putting something on top of something,1,2,120,589,329,5,120-197 208-296 306-348 358-423 537-589
+O053,video_2056,late_first_long,K,Moving object(s) around,2,1,41,699,165,3,41-67 72-105 596-699
+O054,video_9559,early_last_short,Y,Putting something into something,2,1,0,584,244,3,0-90 424-503 512-584
+O054,video_9559,early_last_short,V,Pouring something from something into something,1,2,96,379,284,1,96-379
+O055,video_11351,early_last_long,Y,Ironing something,2,2,105,805,470,5,105-282 377-456 537-619 660-733 751-805
+O055,video_11351,early_last_long,M,Folding something,1,1,294,750,175,4,294-368 468-511 623-654 727-750
+O056,video_3263,late_first_long,K,Putting something on top of something,2,2,172,468,220,3,172-247 271-365 420-468
+O056,video_3263,late_first_long,P,Indicating a region with the hand,1,1,28,593,140,2,28-82 509-593
+O057,video_8970,late_last_long,N,Showing something to the camera,1,2,240,1045,576,5,240-290 374-439 513-567 598-709 754-1045
+O057,video_8970,late_last_long,W,Indicating a region with the hand,2,1,44,168,125,1,44-168
+O058,video_2353,early_first_long,K,Pretending to write or draw on a piece of paper,1,2,22,211,182,3,22-104 108-157 163-211
+O058,video_2353,early_first_long,M,Showing something to the camera,2,1,250,392,143,1,250-392
+O059,video_1473,early_last_short,W,Moving object(s) around,2,1,504,959,87,2,504-536 906-959
+O059,video_1473,early_last_short,N,Closing something,1,2,616,903,288,1,616-903
+O060,video_136,late_first_long,N,Moving object(s) around,1,1,109,360,205,3,109-163 185-239 266-360
+O060,video_136,late_first_long,M,Showing something to the camera,2,2,18,441,155,2,18-93 363-441
+O061,video_2421,early_last_short,Q,Putting something into something,1,2,94,677,143,2,94-160 602-677
+O061,video_2421,early_last_short,Y,Pouring something from something into something,2,1,183,415,233,1,183-415
+O062,video_2716,early_first_long,N,Putting something into something,2,1,69,378,277,5,69-128 139-191 201-249 260-330 335-378
+O062,video_2716,early_first_long,S,Closing something,1,2,377,685,44,2,377-400 666-685
+O063,video_11291,early_last_long,V,Putting something into something,1,2,299,803,382,2,299-464 588-803
+O063,video_11291,early_last_long,Z,Opening something,2,1,559,570,12,1,559-570
+O064,video_10939,early_last_long,W,Putting something on top of something,2,2,509,623,109,2,509-574 581-623
+O064,video_10939,early_last_long,J,Moving object(s) around,1,1,583,596,14,1,583-596
+O065,video_10876,early_last_long,K,Putting something on top of something,1,2,122,657,192,3,122-189 516-576 595-657
+O065,video_10876,early_last_long,Z,Turning something off,2,1,432,464,33,1,432-464
+O066,video_9743,late_last_long,Q,Taking something out of something,2,1,507,1049,335,5,507-573 595-652 715-845 932-971 1011-1049
+O066,video_9743,late_last_long,T,Showing something to the camera,1,2,378,494,117,1,378-494
+O067,video_5723,late_first_long,N,Putting something into something,1,1,158,529,195,3,158-246 258-299 466-529
+O067,video_5723,late_first_long,Y,Putting something on top of something,2,2,80,577,117,2,80-152 534-577
+O068,video_3323,early_first_long,L,Putting something into something,1,2,130,664,405,5,130-214 244-355 366-436 520-559 568-664
+O068,video_3323,early_first_long,K,Closing something,2,1,438,729,103,2,438-481 671-729
+O069,video_4845,late_last_short,L,Closing something,2,2,341,501,102,2,341-420 480-501
+O069,video_4845,late_last_short,W,Browsing through something,1,1,84,285,202,1,84-285
+O070,video_9069,late_first_short,J,Turning something off,2,2,234,284,33,3,234-248 251-260 277-284
+O070,video_9069,late_first_short,Y,Mixing something with something,1,1,60,493,371,2,60-224 288-493
+O071,video_3342,early_last_long,M,Browsing through something,1,1,224,670,241,2,224-412 619-670
+O071,video_3342,early_last_long,K,Plugging something into something,2,2,408,530,123,1,408-530
+O072,video_7823,late_first_short,Z,Moving object(s) around,2,1,292,325,26,2,292-302 311-325
+O072,video_7823,late_first_short,W,Holding something in a state,1,2,147,667,521,1,147-667
+O073,video_10850,late_first_long,R,Moving object(s) around,1,1,118,348,106,3,118-160 240-269 316-348
+O073,video_10850,late_first_long,V,Putting something on top of something,2,2,75,415,55,2,75-104 391-415
+O074,video_5322,late_first_long,J,Putting something on top of something,1,2,464,773,246,5,464-515 531-580 595-646 663-718 738-773
+O074,video_5322,late_first_long,K,Opening something,2,1,0,1009,124,2,0-51 938-1009
+O075,video_11335,early_first_short,R,Moving object(s) around,1,2,236,282,39,2,236-255 264-282
+O075,video_11335,early_first_short,M,Rotating something,2,1,431,538,108,1,431-538
+O076,video_2955,late_last_short,J,Holding something in a state,2,1,670,743,72,2,670-711 714-743
+O076,video_2955,late_last_short,M,Showing something to the camera,1,2,359,497,139,1,359-497
+O077,video_6090,early_first_long,M,Rotating something,2,2,283,666,132,4,283-310 332-366 574-603 628-666
+O077,video_6090,early_first_long,J,Turning something on,1,1,705,726,22,1,705-726
+O078,video_11191,late_first_short,K,Putting something on top of something,2,1,351,507,91,3,351-390 418-449 489-507
+O078,video_11191,late_first_short,T,Holding something in a state,1,2,218,548,331,1,218-548
+O079,video_5409,late_last_long,S,Hitting something against/with something,2,2,208,308,76,4,208-213 221-229 237-254 266-308
+O079,video_5409,late_last_long,R,Taking something out of something,1,1,172,207,36,1,172-207
+O080,video_2165,early_last_short,Q,Turning something on,1,1,51,687,61,2,51-86 663-687
+O080,video_2165,early_last_short,S,Putting something into something,2,2,150,221,72,1,150-221
+O081,video_7028,early_last_short,Z,Opening something,1,2,0,712,162,3,0-34 469-544 662-712
+O081,video_7028,early_last_short,S,Putting something into something,2,1,61,604,179,2,61-138 504-604
+O082,video_6040,late_first_short,W,Writing or drawing something on a piece of paper,1,2,55,178,108,4,55-78 85-107 114-130 135-178
+O082,video_6040,late_first_short,N,Holding something in a state,2,1,32,544,186,2,32-186 514-544
+O083,video_11074,early_last_short,T,Showing something to the camera,2,1,59,567,148,2,59-131 493-567
+O083,video_11074,early_last_short,R,Shuffling objects,1,2,148,487,340,1,148-487
+O084,video_725,early_last_long,J,Putting something on top of something,1,1,89,783,50,3,89-107 674-679 759-783
+O084,video_725,early_last_long,Y,Opening something,2,2,112,255,24,2,112-122 243-255
+O085,video_6681,late_first_short,W,Hitting something against/with something,1,2,369,960,245,3,369-485 646-728 916-960
+O085,video_6681,late_first_short,K,Holding something in a state,2,1,109,1016,908,1,109-1016
+O086,video_6042,late_first_long,Y,Putting something into something,2,2,125,590,290,4,125-265 276-317 333-395 547-590
+O086,video_6042,late_first_long,J,Opening something,1,1,100,598,130,3,100-117 481-540 547-598
+O087,video_10220,late_first_long,S,Putting something on top of something,2,1,186,489,259,4,186-259 275-342 363-431 442-489
+O087,video_10220,late_first_long,P,Moving object(s) around,1,2,113,560,90,3,113-128 138-163 513-560
+O088,video_1188,late_last_short,T,Moving object(s) around,2,2,316,939,199,4,316-393 747-837 861-874 924-939
+O088,video_1188,late_last_short,Z,Writing or drawing something on a piece of paper,1,1,20,317,298,1,20-317
+O089,video_10027,late_first_short,M,Putting something on top of something,1,1,148,528,206,5,148-189 192-218 309-362 375-423 495-528
+O089,video_10027,late_first_short,S,Shuffling objects,2,2,5,644,333,4,5-114 233-296 434-485 538-644
+O090,video_8135,late_last_long,T,Putting something into something,2,1,21,465,223,4,21-37 162-196 244-322 374-465
+O090,video_8135,late_last_long,N,Opening something,1,2,9,293,40,3,9-18 143-161 283-293
+O091,video_6167,early_first_short,V,Dropping something on top of something,2,1,61,238,92,3,61-94 139-174 217-238
+O091,video_6167,early_first_short,M,Trying to close something but something prevents that,1,2,397,521,125,1,397-521
+O092,video_5038,late_first_short,J,Moving object(s) around,2,1,31,221,68,3,31-57 68-96 210-221
+O092,video_5038,late_first_short,Q,Turning something on,1,2,0,262,263,1,0-262
+O093,video_10841,early_first_long,Y,Putting something into something,2,2,288,448,95,2,288-352 419-448
+O093,video_10841,early_first_long,V,Moving object(s) around,1,1,486,522,37,1,486-522
+O094,video_4622,early_last_short,R,Putting something into something,1,1,96,719,128,4,96-113 581-610 634-655 662-719
+O094,video_4622,early_last_short,K,Pouring something from something into something,2,2,201,515,315,1,201-515
+O095,video_6396,late_first_short,J,Putting something into something,2,1,266,468,153,4,266-310 326-362 384-413 428-468
+O095,video_6396,late_first_short,P,Holding something in a state,1,2,78,950,873,1,78-950
+O096,video_4360,late_first_long,V,Holding something in a state,2,2,85,946,402,4,85-211 383-449 690-762 812-946
+O096,video_4360,late_first_long,Z,Closing something,1,1,50,1048,89,3,50-73 792-803 996-1048
+O097,video_8602,late_last_long,W,Trying to turn something on but not working,1,1,561,663,64,3,561-586 612-627 642-663
+O097,video_8602,late_last_long,Q,Unplugging something from something,2,2,261,306,46,1,261-306
+O098,video_11397,early_first_long,S,Folding something,2,2,309,774,317,2,309-424 574-774
+O098,video_11397,early_first_long,W,Lifting something and placing it back down,1,1,777,838,62,1,777-838
+O099,video_4308,early_last_short,R,Mixing something with something,1,1,144,333,48,2,144-172 315-333
+O099,video_4308,early_last_short,J,Pretending to put something into something,2,2,256,313,58,1,256-313
+O100,video_2359,early_last_long,Z,Showing something to the camera,1,1,53,394,236,2,53-178 285-394
+O100,video_2359,early_last_long,L,Shuffling objects,2,2,200,284,85,1,200-284
+O101,video_10134,early_last_long,M,Opening something,1,1,31,303,80,2,31-96 290-303
+O101,video_10134,early_last_long,K,Moving object(s) around,2,2,108,136,29,1,108-136
+O102,video_8465,late_first_short,S,Putting something on top of something,1,2,240,440,142,3,240-283 301-367 410-440
+O102,video_8465,late_first_short,Q,Indicating a region with the hand,2,1,28,605,158,2,28-124 545-605
+O103,video_3063,late_last_long,Y,Pretending to put something into something,1,1,84,302,199,2,84-190 211-302
+O103,video_3063,late_last_long,S,Pretending to break something,2,2,0,83,84,1,0-83
+O104,video_3993,early_first_long,V,Writing or drawing something on a piece of paper,1,2,89,424,312,3,89-238 252-311 323-424
+O104,video_3993,early_first_long,S,Covering something with something,2,1,445,497,53,1,445-497
+O105,video_6860,late_last_short,P,Lifting something and placing it back down,1,2,498,649,136,2,498-569 586-649
+O105,video_6860,late_last_short,J,Pouring something from something into something,2,1,132,302,171,1,132-302
+O106,video_1589,late_last_short,Y,Putting something into something,1,2,396,977,255,5,396-408 445-457 464-526 555-641 899-977
+O106,video_1589,late_last_short,K,Pouring something from something into something,2,1,105,854,365,2,105-325 711-854
+O107,video_596,late_last_short,Z,Putting something into something,1,1,208,378,157,2,208-330 345-378
+O107,video_596,late_last_short,N,Breaking something,2,2,7,206,200,1,7-206
+O108,video_9297,late_first_short,Q,Hitting something against/with something,2,2,154,247,85,4,154-200 204-210 214-221 225-247
+O108,video_9297,late_first_short,V,Putting something into something,1,1,0,712,245,2,0-138 607-712
+O109,video_3193,early_last_long,K,Mixing something with something,2,2,644,1048,315,2,644-770 861-1048
+O109,video_3193,early_last_long,Q,Pretending to drink from something,1,1,795,854,60,1,795-854
+O110,video_5527,late_last_long,L,Putting something on top of something,1,2,282,815,240,5,282-327 395-424 490-554 633-685 770-815
+O110,video_5527,late_last_long,S,Indicating a region with the hand,2,1,51,194,144,1,51-194
+O111,video_9369,late_first_long,N,Covering something with something,2,2,153,657,197,4,153-187 199-235 309-371 596-657
+O111,video_9369,late_first_long,J,Putting something into something,1,1,95,716,79,2,95-134 678-716
+O112,video_4550,early_first_long,J,Covering something with something,2,1,21,220,190,2,21-124 135-220
+O112,video_4550,early_first_long,T,Pretending to cover something,1,2,243,280,38,1,243-280
+O113,video_4217,early_first_long,Z,Putting something on top of something,1,2,7,202,145,3,7-40 52-129 170-202
+O113,video_4217,early_first_long,Q,Lifting something and placing it back down,2,1,289,337,49,1,289-337
+O114,video_10750,late_last_long,Q,Moving object(s) around,1,2,370,656,133,3,370-396 500-521 573-656
+O114,video_10750,late_last_long,N,Holding something in a state,2,1,352,403,52,1,352-403
+O115,video_5944,early_first_short,P,Taking something out of something,2,2,79,316,202,2,79-190 227-316
+O115,video_5944,early_first_short,S,Holding something in a state,1,1,95,352,258,1,95-352
+O116,video_6332,late_last_long,N,Moving object(s) around,1,1,73,576,179,3,73-120 265-333 515-576
+O116,video_6332,late_last_long,Z,Holding something in a state,2,2,19,333,106,2,19-35 245-333
+O117,video_181,late_last_short,Z,Launching something,2,1,282,512,117,3,282-332 389-417 476-512
+O117,video_181,late_last_short,S,Moving object(s) around,1,2,107,267,151,2,107-177 188-267
+O118,video_9440,late_first_short,Q,Clicking something,2,2,140,245,80,2,140-188 215-245
+O118,video_9440,late_first_short,J,Holding something in a state,1,1,80,450,371,1,80-450
+O119,video_10857,early_last_long,J,Shuffling objects,1,1,94,769,157,2,94-165 685-769
+O119,video_10857,early_last_long,Z,Opening something,2,2,200,244,45,1,200-244
+O120,video_7347,late_last_short,L,Rotating something,1,2,185,239,44,2,185-212 224-239
+O120,video_7347,late_last_short,Y,Moving object(s) around,2,1,113,173,61,1,113-173
+O121,video_9895,early_first_long,Q,Moving object(s) around,1,2,0,236,225,3,0-55 62-142 149-236
+O121,video_9895,early_first_long,V,Showing something to the camera,2,1,250,292,43,1,250-292
+O122,video_2193,late_first_short,Q,Putting something into something,1,1,56,710,253,4,56-122 184-203 297-315 564-710
+O122,video_2193,late_first_short,N,Holding something in a state,2,2,0,882,323,3,0-36 564-707 741-882
+O123,video_9486,late_last_short,L,Turning something on,1,2,301,418,54,2,301-343 408-418
+O123,video_9486,late_last_short,N,Unplugging something from something,2,1,147,218,72,1,147-218
+O124,video_6658,late_last_long,Z,Putting something on top of something,2,2,169,310,124,2,169-234 253-310
+O124,video_6658,late_last_long,V,Pretending to tear something into pieces,1,1,30,118,89,1,30-118
+O125,video_2795,late_first_short,V,Putting something on top of something,1,1,359,627,128,3,359-398 493-525 573-627
+O125,video_2795,late_first_short,R,Holding something in a state,2,2,162,697,536,1,162-697
+O126,video_8474,late_last_short,S,Moving object(s) around,1,2,509,610,46,2,509-535 592-610
+O126,video_8474,late_last_short,Y,Plugging something into something,2,1,86,201,116,1,86-201
+O127,video_5748,early_first_short,L,Moving object(s) around,1,1,193,428,72,2,193-222 387-428
+O127,video_5748,early_first_short,P,Trying to close something but something prevents that,2,2,655,763,109,1,655-763
+O128,video_5697,early_first_long,Y,Putting something into something,1,1,19,306,266,3,19-110 118-172 188-306
+O128,video_5697,early_first_long,R,Taking something out of something,2,2,357,560,152,2,357-446 499-560
+O129,video_10997,late_first_long,W,Hitting something against/with something,2,1,287,365,64,5,287-307 310-315 321-328 334-340 344-365
+O129,video_10997,late_first_long,M,Turning something off,1,2,186,966,31,3,186-195 931-941 957-966
+O130,video_3952,late_last_long,S,Moving object(s) around,1,1,321,719,114,2,321-407 693-719
+O130,video_3952,late_last_long,N,Putting something into something,2,2,18,68,51,1,18-68
+O131,video_8346,early_last_short,T,Showing something to the camera,2,2,111,418,110,2,111-148 347-418
+O131,video_8346,early_last_short,P,Shuffling objects,1,1,150,319,170,1,150-319
+O132,video_3096,early_last_short,V,Opening something,2,1,347,668,74,2,347-390 639-668
+O132,video_3096,early_last_short,W,Pouring something from something into something,1,2,396,490,95,1,396-490
+O133,video_9448,early_first_short,V,Moving object(s) around,1,1,423,494,29,2,423-442 486-494
+O133,video_9448,early_first_short,M,Closing something,2,2,503,559,57,1,503-559
+O134,video_259,late_first_short,K,Putting something on top of something,2,1,241,458,195,4,241-281 292-339 344-390 400-458
+O134,video_259,late_first_short,P,Holding something in a state,1,2,163,480,318,1,163-480
+O135,video_285,late_last_short,M,Moving object(s) around,2,1,353,515,72,4,353-367 387-401 437-448 486-515
+O135,video_285,late_last_short,V,Showing something to the camera,1,2,196,302,107,1,196-302
+O136,video_4831,late_last_short,M,Launching something,2,2,413,820,257,3,413-498 569-643 725-820
+O136,video_4831,late_last_short,Y,Moving object(s) around,1,1,119,407,289,1,119-407
+O137,video_9001,early_last_short,W,Putting something into something,2,2,76,789,183,2,76-162 694-789
+O137,video_9001,early_last_short,R,Pouring something from something into something,1,1,269,547,279,1,269-547
+O138,video_10595,early_last_short,Y,Showing something to the camera,1,1,36,265,66,2,36-59 224-265
+O138,video_10595,early_last_short,W,Shuffling objects,2,2,92,220,129,1,92-220
+O139,video_10108,late_last_long,R,Putting something into something,1,1,119,551,351,5,119-190 205-268 288-343 355-468 507-551
+O139,video_10108,late_last_long,N,Opening something,2,2,70,523,50,2,70-105 510-523
+O140,video_6177,late_first_short,K,Putting something on top of something,1,1,119,225,98,2,119-160 170-225
+O140,video_6177,late_first_short,T,Holding something in a state,2,2,21,400,380,1,21-400
+O141,video_4387,late_first_long,K,Launching something,2,2,59,296,222,3,59-127 134-209 220-296
+O141,video_4387,late_first_long,S,Holding something in a state,1,1,0,376,100,2,0-37 315-376
+O142,video_9928,late_first_long,W,Showing something to the camera,2,2,101,384,196,3,101-168 178-232 312-384
+O142,video_9928,late_first_long,Q,Lifting something and placing it back down,1,1,24,447,122,2,24-90 393-447
+O143,video_724,early_last_short,S,Putting something into something,1,1,35,501,107,2,35-117 478-501
+O143,video_724,early_last_short,K,Pouring something from something into something,2,2,158,294,137,1,158-294
+O144,video_5906,early_first_short,M,Putting something on top of something,2,1,11,455,76,2,11-54 424-455
+O144,video_5906,early_first_short,Q,Holding something in a state,1,2,511,606,96,1,511-606
+O145,video_11507,early_first_long,T,Opening something,2,2,157,547,37,3,157-170 362-370 534-547
+O145,video_11507,early_first_long,V,Closing something,1,1,646,657,12,1,646-657
+O146,video_9365,late_last_long,Q,Moving object(s) around,2,1,353,547,66,2,353-398 528-547
+O146,video_9365,late_last_long,T,Opening something,1,2,23,65,43,1,23-65
+O147,video_2615,late_last_long,K,Closing something,1,2,155,386,133,2,155-191 291-386
+O147,video_2615,late_last_long,N,Opening something,2,1,35,82,48,1,35-82
+O148,video_10617,late_last_short,R,Putting something into something,1,1,439,867,262,3,439-489 504-570 724-867
+O148,video_10617,late_last_short,Z,Tearing something into pieces,2,2,20,406,361,2,20-107 134-406
+O149,video_716,late_first_long,K,Putting something into something,1,2,152,323,142,5,152-176 185-207 216-250 256-279 289-323
+O149,video_716,late_first_long,Z,Opening something,2,1,64,494,117,2,64-144 459-494
+O150,video_11282,early_first_short,N,Moving object(s) around,1,2,29,343,187,3,29-120 240-283 293-343
+O150,video_11282,early_first_short,P,Pulling something,2,1,126,670,320,2,126-229 455-670
+O151,video_9152,early_first_short,Q,Putting something into something,2,2,169,693,75,2,169-193 644-693
+O151,video_9152,early_first_short,L,Mixing something with something,1,1,706,795,90,1,706-795
+O152,video_9011,late_first_short,N,Moving object(s) around,2,1,457,615,137,3,457-523 537-585 595-615
+O152,video_9011,late_first_short,L,Showing something to the camera,1,2,386,1048,663,1,386-1048
+O153,video_4667,early_last_short,J,Showing something to the camera,1,2,77,523,155,2,77-148 441-523
+O153,video_4667,early_last_short,T,Shuffling objects,2,1,165,335,171,1,165-335
+O154,video_3688,early_first_long,L,Moving object(s) around,2,2,33,109,35,2,33-51 94-109
+O154,video_3688,early_first_long,N,Pretending to tie something,1,1,110,130,21,1,110-130
+O155,video_4197,late_last_short,P,Covering something with something,2,2,306,884,57,2,306-329 852-884
+O155,video_4197,late_last_short,N,Shuffling objects,1,1,57,181,125,1,57-181
+O156,video_2400,early_last_long,L,Opening something,1,2,18,522,135,2,18-100 471-522
+O156,video_2400,early_last_long,V,Pretending to open something,2,1,411,462,52,1,411-462
+O157,video_3870,early_last_long,L,Putting something into something,2,2,165,810,262,2,165-264 649-810
+O157,video_3870,early_last_long,Y,Pouring something from something into something,1,1,301,514,214,1,301-514
+O158,video_8536,early_first_short,Y,Turning something on,2,1,84,402,26,2,84-102 396-402
+O158,video_8536,early_first_short,K,Opening something,1,2,460,597,138,1,460-597
+O159,video_4173,early_first_short,V,Taking something out of something,1,1,46,162,63,2,46-71 126-162
+O159,video_4173,early_first_short,P,Pouring something from something into something,2,2,257,405,149,1,257-405
+O160,video_11491,late_first_short,V,Pretending to put something into something,2,1,100,431,121,2,100-178 390-431
+O160,video_11491,late_first_short,T,Holding something in a state,1,2,46,440,395,1,46-440
+O161,video_4227,early_first_long,N,Launching something,2,1,0,195,118,3,0-22 60-109 151-195
+O161,video_4227,early_first_long,L,Holding something in a state,1,2,235,310,76,1,235-310
+O162,video_10920,early_first_short,S,Launching something,1,2,85,317,157,3,85-171 215-253 287-317
+O162,video_10920,early_first_short,K,Holding something in a state,2,1,118,362,245,1,118-362
+O163,video_7378,early_first_long,V,Rotating something,2,1,7,211,165,5,7-26 40-64 74-97 104-127 140-211
+O163,video_7378,early_first_long,T,Hitting something against/with something,1,2,235,311,66,4,235-249 254-272 276-291 296-311
+O164,video_7936,late_first_long,Y,Launching something,2,1,347,620,164,4,347-373 401-452 494-539 582-620
+O164,video_7936,late_first_long,W,Moving object(s) around,1,2,279,715,101,2,279-330 667-715
+O165,video_9695,early_last_short,Y,Pulling something,2,1,54,283,108,2,54-94 217-283
+O165,video_9695,early_last_short,P,Putting something on top of something,1,2,95,214,120,1,95-214
+O166,video_5004,early_last_short,W,Launching something,1,2,95,358,46,2,95-121 340-358
+O166,video_5004,early_last_short,Z,Putting something on top of something,2,1,159,242,84,1,159-242
+O167,video_5584,early_first_short,W,Clapping hands,1,2,63,129,44,5,63-69 75-82 89-96 103-111 118-129
+O167,video_5584,early_first_short,L,Folding something,2,1,358,522,165,1,358-522
+O168,video_3583,late_last_long,S,Mixing something with something,2,2,439,870,207,2,439-542 768-870
+O168,video_3583,late_last_long,W,Clapping hands,1,1,54,87,34,1,54-87
+O169,video_5304,early_first_short,N,Holding something in a state,2,2,77,129,40,3,77-93 100-114 122-129
+O169,video_5304,early_first_short,S,Shuffling objects,1,1,393,475,83,1,393-475
+O170,video_7623,late_first_long,Y,Showing something to the camera,2,1,121,606,266,4,121-282 335-378 432-450 566-606
+O170,video_7623,late_first_long,Q,Opening something,1,2,0,832,91,2,0-76 819-832
+O171,video_1736,early_last_short,S,Putting something on top of something,1,2,593,826,104,2,593-644 775-826
+O171,video_1736,early_last_short,Z,Putting something into something,2,1,635,753,119,1,635-753
+O172,video_4812,late_first_long,W,Holding something in a state,2,2,440,852,223,3,440-578 645-677 802-852
+O172,video_4812,late_first_long,Y,Closing something,1,1,86,1009,65,2,86-106 966-1009
+O173,video_2643,late_last_short,L,Moving object(s) around,1,1,641,713,68,2,641-663 669-713
+O173,video_2643,late_last_short,W,Mixing something with something,2,2,495,582,88,1,495-582
+O174,video_10190,early_last_long,V,Putting something into something,2,2,92,638,304,3,92-130 340-444 479-638
+O174,video_10190,early_last_long,M,Breaking something,1,1,199,339,141,1,199-339
+O175,video_11262,early_last_long,Y,Putting something into something,2,2,14,385,332,4,14-115 131-180 191-239 255-385
+O175,video_11262,early_last_long,S,Opening something,1,1,54,66,13,1,54-66
+O176,video_8980,late_first_long,R,Putting something into something,1,1,66,290,169,4,66-112 134-189 210-234 250-290
+O176,video_8980,late_first_long,Z,Opening something,2,2,43,395,61,2,43-79 372-395
+O177,video_7211,early_last_short,V,Showing something to the camera,1,2,135,519,78,2,135-171 479-519
+O177,video_7211,early_last_short,N,Shuffling objects,2,1,216,361,146,1,216-361
+O178,video_10071,late_first_long,Y,Holding something in a state,2,2,256,899,358,3,256-421 493-585 801-899
+O178,video_10071,late_first_long,P,Hitting something against/with something,1,1,20,1006,133,2,20-77 932-1006
+O179,video_1517,early_first_short,M,Opening something,2,2,729,894,57,2,729-742 852-894
+O179,video_1517,early_first_short,R,Mixing something with something,1,1,970,1049,80,1,970-1049
+O180,video_205,late_first_short,Y,Hitting something against/with something,1,2,210,925,109,3,210-269 331-360 907-925
+O180,video_205,late_first_short,N,Turning something on,2,1,55,1051,200,2,55-164 962-1051
+O181,video_8424,early_last_short,T,Putting something on top of something,2,1,440,819,97,2,440-510 794-819
+O181,video_8424,early_last_short,Y,Putting something into something,1,2,522,624,103,1,522-624
+O182,video_2609,early_first_long,P,Pretending to clap hands,2,2,75,199,96,4,75-109 120-137 148-169 179-199
+O182,video_2609,early_first_long,K,Turning something on,1,1,487,550,64,1,487-550
+O183,video_1392,late_first_long,T,Putting something into something,1,1,63,268,181,4,63-111 120-145 152-208 220-268
+O183,video_1392,late_first_long,Z,Opening something,2,2,45,366,56,2,45-69 336-366
+O184,video_4259,early_last_short,N,Showing something to the camera,2,1,114,632,137,2,114-169 552-632
+O184,video_4259,early_last_short,R,Shuffling objects,1,2,204,499,296,1,204-499
+O185,video_6408,late_last_short,Y,Putting something on top of something,1,1,445,603,99,3,445-473 514-538 559-603
+O185,video_6408,late_last_short,T,Showing something to the camera,2,2,227,415,189,1,227-415
+O186,video_8349,late_first_short,K,Putting something into something,1,2,58,500,274,5,58-130 209-242 272-308 356-451 467-500
+O186,video_8349,late_first_short,Z,Holding something in a state,2,1,0,564,565,1,0-564
+O187,video_1056,late_first_long,V,Putting something into something,1,1,367,526,104,4,367-394 411-436 462-483 499-526
+O187,video_1056,late_first_long,P,Putting something on top of something,2,2,189,579,54,2,189-215 553-579
+O188,video_10902,late_last_long,V,Putting something into something,1,2,208,454,221,3,208-265 282-336 347-454
+O188,video_10902,late_last_long,K,Opening something,2,1,163,198,36,1,163-198
+O189,video_4690,early_first_long,P,Opening something,1,2,19,238,208,2,19-125 138-238
+O189,video_4690,early_first_long,M,Moving object(s) around,2,1,256,295,40,1,256-295
+O190,video_8882,early_first_long,V,Putting something into something,1,1,140,644,238,5,140-153 165-248 256-296 306-351 592-644
+O190,video_8882,early_first_long,R,Mixing something with something,2,2,656,774,119,1,656-774
+O191,video_11528,late_first_long,Q,Putting something into something,1,2,69,258,162,3,69-142 158-201 215-258
+O191,video_11528,late_first_long,J,Opening something,2,1,60,304,30,2,60-77 293-304
+O192,video_10762,late_first_short,J,Writing or drawing something on a piece of paper,1,2,171,417,214,4,171-233 255-300 306-357 365-417
+O192,video_10762,late_first_short,Y,Holding something in a state,2,1,87,798,426,2,87-437 724-798
+O193,video_10511,early_last_short,Y,Showing something to the camera,2,2,123,597,186,2,123-186 476-597
+O193,video_10511,early_last_short,Z,Shuffling objects,1,1,216,460,245,1,216-460
+O194,video_1209,early_last_long,Y,Mixing something with something,1,2,413,683,171,2,413-487 588-683
+O194,video_1209,early_last_long,Q,Holding something in a state,2,1,489,533,45,1,489-533
+O195,video_3314,late_last_short,T,Putting something into something,1,2,428,915,94,2,428-482 877-915
+O195,video_3314,late_last_short,P,Indicating a region with the hand,2,1,3,102,100,1,3-102
+O196,video_6588,early_first_short,L,Opening something,2,1,53,135,53,2,53-87 118-135
+O196,video_6588,early_first_short,W,Lifting something and placing it back down,1,2,558,652,95,1,558-652
+O197,video_10142,early_first_long,P,Covering something with something,2,1,206,605,97,2,206-246 550-605
+O197,video_10142,early_first_long,R,Turning something on,1,2,628,638,11,1,628-638
+O198,video_511,early_first_short,Y,Clapping hands,2,2,25,59,32,2,25-38 42-59
+O198,video_511,early_first_short,T,Holding something in a state,1,1,521,593,73,1,521-593
+O199,video_6423,early_last_short,Y,Showing something to the camera,1,2,11,821,266,4,11-60 77-133 651-725 738-821
+O199,video_6423,early_last_short,R,Shuffling objects,2,1,145,644,500,1,145-644
+O200,video_4604,late_last_short,M,Putting something into something,2,2,385,644,115,2,385-426 572-644
+O200,video_4604,late_last_short,L,Shuffling objects,1,1,147,333,187,1,147-333
+O201,video_6132,late_last_long,T,Pretending to cover something,2,1,207,381,149,2,207-266 293-381
+O201,video_6132,late_last_long,W,Covering something with something,1,2,119,188,70,1,119-188
+O202,video_9014,late_last_short,N,Mixing something with something,2,2,380,621,166,2,380-481 558-621
+O202,video_9014,late_last_short,Q,Pouring something from something into something,1,1,188,363,176,1,188-363
+O203,video_397,early_last_long,Z,Putting something on top of something,1,2,0,337,281,4,0-53 77-160 177-272 291-337
+O203,video_397,early_last_long,W,Moving object(s) around,2,1,59,88,30,1,59-88
+O204,video_1945,late_last_short,S,Putting something on top of something,2,1,737,839,77,3,737-767 770-786 811-839
+O204,video_1945,late_last_short,J,Showing something to the camera,1,2,474,696,223,1,474-696
+O205,video_8618,early_first_long,T,Putting something into something,2,2,79,261,143,3,79-140 159-208 231-261
+O205,video_8618,early_first_long,L,Opening something,1,1,466,531,66,1,466-531
+O206,video_11110,late_first_long,T,Moving object(s) around,1,1,189,851,296,4,189-273 279-353 356-431 792-851
+O206,video_11110,late_first_long,S,Turning something on,2,2,125,1002,77,2,125-163 965-1002
+O207,video_796,early_first_long,Q,Writing or drawing something on a piece of paper,1,1,132,426,274,2,132-230 252-426
+O207,video_796,early_first_long,L,Showing something to the camera,2,2,444,570,127,1,444-570
+O208,video_2024,early_last_long,V,Launching something,1,2,0,707,297,5,0-82 203-264 402-453 496-544 657-707
+O208,video_2024,early_last_long,K,Moving object(s) around,2,1,156,656,156,3,156-196 330-399 612-656
+O209,video_4003,late_last_long,K,Putting something into something,2,2,58,228,138,2,58-132 166-228
+O209,video_4003,late_last_long,P,Putting something on top of something,1,1,23,48,26,1,23-48
+O210,video_2478,late_last_short,Q,Putting something on top of something,1,2,423,579,151,2,423-513 520-579
+O210,video_2478,late_last_short,K,Showing something to the camera,2,1,203,384,182,1,203-384
+O211,video_3641,early_last_long,N,Moving object(s) around,2,1,261,552,64,3,261-297 384-403 546-552
+O211,video_3641,early_last_long,P,Pretending to unplug something from something,1,2,425,441,17,1,425-441
+O212,video_206,late_first_long,V,Folding something,2,1,111,698,553,3,111-251 266-467 489-698
+O212,video_206,late_first_long,W,Moving object(s) around,1,2,65,730,67,2,65-106 706-730
+O213,video_10861,early_first_short,Z,Opening something,1,1,64,239,82,2,64-103 198-239
+O213,video_10861,early_first_short,T,Rotating something,2,2,338,443,106,1,338-443
+O214,video_7896,late_first_short,Q,Taking something out of something,2,2,172,475,183,3,172-246 324-372 417-475
+O214,video_7896,late_first_short,R,Holding something in a state,1,1,141,485,345,1,141-485
+O215,video_4916,early_first_long,V,Opening something,1,1,8,221,61,2,8-53 207-221
+O215,video_4916,early_first_long,Z,Closing something,2,2,233,250,18,1,233-250
+O216,video_4010,late_first_long,V,Turning something on,1,1,363,753,191,4,363-394 493-550 586-617 685-753
+O216,video_4010,late_first_long,K,Showing something to the camera,2,2,0,919,98,2,0-38 861-919
+O217,video_4885,late_first_short,J,Launching something,1,2,381,659,216,3,381-459 489-557 592-659
+O217,video_4885,late_first_short,K,Moving object(s) around,2,1,174,770,272,2,174-368 694-770
+O218,video_3162,early_first_short,P,Putting something on top of something,2,1,8,163,103,2,8-51 105-163
+O218,video_3162,early_first_short,S,Moving object(s) around,1,2,171,570,400,1,171-570
+O219,video_1217,late_first_short,Y,Taking something out of something,2,1,64,359,201,4,64-125 147-188 231-287 320-359
+O219,video_1217,late_first_short,J,Holding something in a state,1,2,43,379,337,1,43-379
+O220,video_9280,late_first_short,S,Turning something off,1,1,222,279,35,3,222-233 246-256 268-279
+O220,video_9280,late_first_short,K,Clapping hands,2,2,14,336,172,2,14-161 313-336
+O221,video_5960,early_first_short,R,Writing or drawing something on a piece of paper,2,2,64,223,156,2,64-110 115-223
+O221,video_5960,early_first_short,V,Showing something to the camera,1,1,290,473,184,1,290-473
+O222,video_4253,early_last_short,N,Opening something,2,2,61,547,42,2,61-86 532-547
+O222,video_4253,early_last_short,J,Pouring something from something into something,1,1,201,400,200,1,201-400
+O223,video_183,early_last_long,K,Putting something into something,2,2,289,884,275,2,289-423 745-884
+O223,video_183,early_last_long,Y,Shuffling objects,1,1,664,731,68,1,664-731
+O224,video_11040,early_first_long,J,Opening something,2,1,24,267,222,2,24-112 135-267
+O224,video_11040,early_first_long,Q,Rotating something,1,2,292,324,33,1,292-324
+O225,video_1947,early_last_short,M,Showing something to the camera,2,2,40,264,56,2,40-69 239-264
+O225,video_1947,early_last_short,Q,Shuffling objects,1,1,82,201,120,1,82-201
+O226,video_4241,late_last_long,N,Putting something on top of something,1,2,162,523,178,5,162-181 224-259 305-344 395-427 475-523
+O226,video_4241,late_last_long,M,Indicating a region with the hand,2,1,27,122,96,1,27-122
+O227,video_11510,late_last_short,L,Opening something,2,1,562,770,52,3,562-581 686-701 755-770
+O227,video_11510,late_last_short,N,Trying to close something but something prevents that,1,2,475,752,106,2,475-560 733-752
+O228,video_8559,early_last_long,L,Mixing something with something,1,1,0,569,370,2,0-181 382-569
+O228,video_8559,early_last_long,Z,Unplugging something from something,2,2,241,352,112,1,241-352
+O229,video_5482,early_last_short,S,Covering something with something,1,1,225,770,69,2,225-255 733-770
+O229,video_5482,early_last_short,Y,Lifting something and placing it back down,2,2,478,723,246,1,478-723
+O230,video_1384,early_last_long,M,Opening something,1,1,2,895,223,3,2-29 315-345 732-895
+O230,video_1384,early_last_long,Z,Pouring something from something into something,2,2,349,473,125,1,349-473
+O231,video_348,late_last_short,S,Putting something on top of something,1,1,382,551,149,4,382-416 423-454 462-513 522-551
+O231,video_348,late_last_short,N,Shuffling objects,2,2,82,382,301,1,82-382
+O232,video_1465,early_first_long,K,Putting something into something,2,1,57,230,138,3,57-108 125-175 196-230
+O232,video_1465,early_first_long,J,Closing something,1,2,272,332,61,1,272-332
+O233,video_2277,late_first_long,Q,Writing or drawing something on a piece of paper,1,2,41,246,199,3,41-133 139-201 204-246
+O233,video_2277,late_first_long,N,Moving object(s) around,2,1,27,419,89,2,27-34 339-419
+O234,video_11538,late_last_short,J,Moving object(s) around,1,2,619,879,125,3,619-651 767-835 857-879
+O234,video_11538,late_last_short,K,Showing something to the camera,2,1,441,618,178,1,441-618
+O235,video_8218,late_first_short,W,Moving object(s) around,1,1,197,253,49,2,197-215 224-253
+O235,video_8218,late_first_short,Z,Holding something in a state,2,2,24,262,239,1,24-262
+O236,video_11076,early_first_short,V,Dropping something on top of something,1,2,60,149,56,3,60-72 95-111 124-149
+O236,video_11076,early_first_short,N,Closing something,2,1,199,384,186,1,199-384
+O237,video_1069,early_first_short,V,Tearing something into pieces,2,2,102,215,88,2,102-156 183-215
+O237,video_1069,early_first_short,R,Hitting something against/with something,1,1,354,453,100,1,354-453
+O238,video_5989,early_last_short,J,Clapping hands,1,1,116,354,64,5,116-135 206-217 222-232 332-339 342-354
+O238,video_5989,early_last_short,S,Pretending to clap hands,2,2,156,329,90,3,156-184 250-296 316-329
+O239,video_8652,early_last_short,Z,Showing something to the camera,2,2,79,547,200,2,79-167 437-547
+O239,video_8652,early_last_short,Y,Shuffling objects,1,1,191,421,231,1,191-421
+O240,video_7036,early_first_long,M,Putting something into something,1,1,62,240,160,3,62-111 118-195 209-240
+O240,video_7036,early_first_long,R,Taking something out of something,2,2,255,312,58,1,255-312
+O241,video_4144,late_last_short,Q,Moving object(s) around,1,1,276,608,53,2,276-308 589-608
+O241,video_4144,late_last_short,S,Tearing something into pieces,2,2,144,208,65,1,144-208
+O242,video_11155,late_last_long,M,Covering something with something,1,1,89,465,348,3,89-214 223-279 301-465
+O242,video_11155,late_last_long,Y,Pretending to cover something,2,2,0,51,52,1,0-51
+O243,video_7008,late_first_short,M,Pretending to put something into something,1,2,416,621,191,2,416-512 528-621
+O243,video_7008,late_first_short,Y,Holding something in a state,2,1,48,698,651,1,48-698
+O244,video_5824,late_first_short,L,Putting something into something,2,2,62,162,62,2,62-87 127-162
+O244,video_5824,late_first_short,Z,Holding something in a state,1,1,45,297,253,1,45-297
+O245,video_11188,early_first_long,K,Putting something into something,1,2,89,328,152,5,89-110 136-162 183-207 224-265 293-328
+O245,video_11188,early_first_long,S,Closing something,2,1,370,393,24,1,370-393
+O246,video_4786,late_first_short,M,Writing or drawing something on a piece of paper,2,2,108,213,83,3,108-136 151-183 193-213
+O246,video_4786,late_first_short,L,Holding something in a state,1,1,80,555,177,2,80-225 525-555
+O247,video_2591,early_first_long,P,Putting something into something,2,2,24,333,255,5,24-81 94-127 140-181 198-249 265-333
+O247,video_2591,early_first_long,S,Trying to close something but something prevents that,1,1,374,465,92,1,374-465
+O248,video_9009,early_first_short,W,Putting something on top of something,2,2,57,459,173,4,57-86 153-188 278-324 400-459
+O248,video_9009,early_first_short,K,Closing something,1,1,565,764,200,1,565-764
+O249,video_3157,early_last_long,N,Putting something into something,2,1,106,505,247,4,106-113 122-210 219-318 456-505
+O249,video_3157,early_last_long,Z,Pouring something from something into something,1,2,327,442,116,1,327-442
+O250,video_11092,late_first_short,W,Putting something on top of something,2,2,177,316,102,2,177-229 268-316
+O250,video_11092,late_first_short,Q,Holding something in a state,1,1,131,606,476,1,131-606
+O251,video_7194,late_last_long,K,Opening something,2,2,210,754,287,3,210-310 449-548 669-754
+O251,video_7194,late_last_long,P,Closing something,1,1,140,448,155,2,140-209 364-448
+O252,video_5927,early_last_short,R,Hitting something against/with something,2,2,371,605,31,2,371-384 589-605
+O252,video_5927,early_last_short,T,Pretending to open something,1,1,397,468,72,1,397-468
+O253,video_5737,late_first_long,Z,Putting something into something,1,2,206,481,194,3,206-282 358-396 404-481
+O253,video_5737,late_first_long,P,Moving object(s) around,2,1,44,754,107,2,44-94 699-754
+O254,video_10362,late_last_short,P,Putting something on top of something,2,1,330,556,142,3,330-374 400-454 515-556
+O254,video_10362,late_last_short,Q,Showing something to the camera,1,2,173,325,153,1,173-325
+O255,video_2893,late_last_long,K,Tearing something into pieces,2,2,203,294,85,2,203-252 260-294
+O255,video_2893,late_last_long,R,Taking something out of something,1,1,133,195,63,1,133-195
+O256,video_11414,late_first_long,J,Launching something,1,2,152,342,150,3,152-193 214-270 292-342
+O256,video_11414,late_first_long,Y,Putting something on top of something,2,1,72,429,119,2,72-125 365-429

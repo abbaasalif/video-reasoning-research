@@ -1,0 +1,338 @@
+{
+ "u00": {
+  "family": "packing_order",
+  "source": "videos/self_recorded/packing_order/0004_pt1.mp4",
+  "question": "In the video, papers and chopsticks are being distributed into cups so that each cup has the same amount. How many green papers need to be added so that all cups have the same number of green papers?\n\n(A) 3\n(B) 5\n(C) 6\n(D) 7",
+  "choices": [
+   "3",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": "B",
+  "original": 5,
+  "numeric": true
+ },
+ "u01": {
+  "family": "make_coffee",
+  "source": "videos/synthetic/make_coffee/0023_pt1.mp4",
+  "question": "There is first a water-pouring phase and then a separate espresso-pouring phase. A cup counts as successful only if it receives both water in the first phase and espresso in the second phase. How many cups were successful?\n\n(A) 3\n(B) 2\n(C) 1\n(D) 0",
+  "choices": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "answer": "A",
+  "original": 3,
+  "numeric": true
+ },
+ "u02": {
+  "family": "tighten_untighten",
+  "source": "videos/synthetic/tighten_untighten/0048_pt1.mp4",
+  "question": "How many tightening actions (turning clockwise) were performed in the video?\n\n(A) 0\n(B) 6\n(C) 2\n(D) 1",
+  "choices": [
+   "0",
+   "6",
+   "2",
+   "1"
+  ],
+  "answer": "B",
+  "original": 6,
+  "numeric": true
+ },
+ "u03": {
+  "family": "tighten_untighten",
+  "source": "videos/synthetic/tighten_untighten/0002_pt1.mp4",
+  "question": "How many tightening actions (turning clockwise) were performed in the video?\n\n(A) 2\n(B) 1\n(C) 6\n(D) 0",
+  "choices": [
+   "2",
+   "1",
+   "6",
+   "0"
+  ],
+  "answer": "A",
+  "original": 2,
+  "numeric": true
+ },
+ "u04": {
+  "family": "book",
+  "source": "videos/self_recorded/book/0007_pt1.mp4",
+  "question": "From the reader's perspective, how many pages were turned? Answer with a positive number if the page number increased (turned forward), a negative number if it decreased (turned backward), or 0 if it remained the same.\n\n(A) -1\n(B) 5\n(C) 3\n(D) 0",
+  "choices": [
+   "-1",
+   "5",
+   "3",
+   "0"
+  ],
+  "answer": "B",
+  "original": 5,
+  "numeric": true
+ },
+ "u05": {
+  "family": "hockey",
+  "source": "videos/synthetic/hockey/0025_pt1.mp4",
+  "question": "Which game had the longest duration?\n\n(A) Game 4\n(B) Game 3\n(C) Game 2\n(D) Game 1",
+  "choices": [
+   "Game 4",
+   "Game 3",
+   "Game 2",
+   "Game 1"
+  ],
+  "answer": "D",
+  "original": "D",
+  "numeric": false
+ },
+ "u06": {
+  "family": "block_counting",
+  "source": "videos/synthetic/block_counting/0041_pt1.mp4",
+  "question": "The video first shows an initial central block structure. Then the camera keeps moving while a robot hand makes several add/remove attempts. After all actions finish, how many blocks remain in the central structure?\n\n(A) 8\n(B) 11\n(C) 9\n(D) 13",
+  "choices": [
+   "8",
+   "11",
+   "9",
+   "13"
+  ],
+  "answer": "B",
+  "original": 11,
+  "numeric": true
+ },
+ "u07": {
+  "family": "hockey",
+  "source": "videos/synthetic/hockey/0026_pt1.mp4",
+  "question": "Which game had the longest duration?\n\n(A) Game 1\n(B) Game 2\n(C) Game 4\n(D) Game 3",
+  "choices": [
+   "Game 1",
+   "Game 2",
+   "Game 4",
+   "Game 3"
+  ],
+  "answer": "B",
+  "original": "B",
+  "numeric": false
+ },
+ "u08": {
+  "family": "hockey",
+  "source": "videos/synthetic/hockey/0037_pt1.mp4",
+  "question": "Which game had the longest duration?\n\n(A) Game 4\n(B) Game 2\n(C) Game 1\n(D) Game 3",
+  "choices": [
+   "Game 4",
+   "Game 2",
+   "Game 1",
+   "Game 3"
+  ],
+  "answer": "A",
+  "original": "A",
+  "numeric": false
+ },
+ "u09": {
+  "family": "make_coffee",
+  "source": "videos/synthetic/make_coffee/0018_pt1.mp4",
+  "question": "There is first a water-pouring phase and then a separate espresso-pouring phase. A cup counts as successful only if it receives both water in the first phase and espresso in the second phase. How many cups were successful?\n\n(A) 2\n(B) 1\n(C) 3\n(D) 0",
+  "choices": [
+   "2",
+   "1",
+   "3",
+   "0"
+  ],
+  "answer": "B",
+  "original": 1,
+  "numeric": true
+ },
+ "u10": {
+  "family": "book",
+  "source": "videos/self_recorded/book/0003_pt1.mp4",
+  "question": "From the reader's perspective, how many pages were turned? Answer with a positive number if the page number increased (turned forward), a negative number if it decreased (turned backward), or 0 if it remained the same.\n\n(A) 3\n(B) 5\n(C) 0\n(D) -1",
+  "choices": [
+   "3",
+   "5",
+   "0",
+   "-1"
+  ],
+  "answer": "C",
+  "original": 0,
+  "numeric": true
+ },
+ "u11": {
+  "family": "make_coffee",
+  "source": "videos/synthetic/make_coffee/0032_pt1.mp4",
+  "question": "There is first a water-pouring phase and then a separate espresso-pouring phase. A cup counts as successful only if it receives both water in the first phase and espresso in the second phase. How many cups were successful?\n\n(A) 1\n(B) 3\n(C) 2\n(D) 0",
+  "choices": [
+   "1",
+   "3",
+   "2",
+   "0"
+  ],
+  "answer": "D",
+  "original": 0,
+  "numeric": true
+ },
+ "u12": {
+  "family": "hockey",
+  "source": "videos/synthetic/hockey/0029_pt1.mp4",
+  "question": "What is the final score (red-blue)?\n\n(A) 0-4\n(B) 2-2\n(C) 4-0\n(D) 1-3",
+  "choices": [
+   "0-4",
+   "2-2",
+   "4-0",
+   "1-3"
+  ],
+  "answer": "C",
+  "original": "C",
+  "numeric": false
+ },
+ "u13": {
+  "family": "packing_order",
+  "source": "videos/self_recorded/packing_order/0003_pt1.mp4",
+  "question": "In the video, papers and chopsticks are being distributed into cups so that each cup has the same amount. How many chopsticks need to be added so that all cups have the same number of chopsticks?\n\n(A) 7\n(B) 3\n(C) 6\n(D) 5",
+  "choices": [
+   "7",
+   "3",
+   "6",
+   "5"
+  ],
+  "answer": "C",
+  "original": 6,
+  "numeric": true
+ },
+ "u14": {
+  "family": "block_counting",
+  "source": "videos/synthetic/block_counting/0021_pt1.mp4",
+  "question": "The video first shows an initial central block structure. Then the camera keeps moving while a robot hand makes several add/remove attempts. After all actions finish, how many blocks remain in the central structure?\n\n(A) 13\n(B) 8\n(C) 9\n(D) 11",
+  "choices": [
+   "13",
+   "8",
+   "9",
+   "11"
+  ],
+  "answer": "C",
+  "original": 9,
+  "numeric": true
+ },
+ "u15": {
+  "family": "book",
+  "source": "videos/self_recorded/book/0008_pt1.mp4",
+  "question": "From the reader's perspective, how many pages were turned? Answer with a positive number if the page number increased (turned forward), a negative number if it decreased (turned backward), or 0 if it remained the same.\n\n(A) -1\n(B) 3\n(C) 5\n(D) 0",
+  "choices": [
+   "-1",
+   "3",
+   "5",
+   "0"
+  ],
+  "answer": "A",
+  "original": -1,
+  "numeric": true
+ },
+ "u16": {
+  "family": "block_counting",
+  "source": "videos/synthetic/block_counting/0016_pt1.mp4",
+  "question": "The video first shows an initial central block structure. Then the camera keeps moving while a robot hand makes several add/remove attempts. After all actions finish, how many blocks remain in the central structure?\n\n(A) 8\n(B) 9\n(C) 11\n(D) 13",
+  "choices": [
+   "8",
+   "9",
+   "11",
+   "13"
+  ],
+  "answer": "D",
+  "original": 13,
+  "numeric": true
+ },
+ "u17": {
+  "family": "make_coffee",
+  "source": "videos/synthetic/make_coffee/0028_pt1.mp4",
+  "question": "There is first a water-pouring phase and then a separate espresso-pouring phase. A cup counts as successful only if it receives both water in the first phase and espresso in the second phase. How many cups were successful?\n\n(A) 0\n(B) 1\n(C) 2\n(D) 3",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": "C",
+  "original": 2,
+  "numeric": true
+ },
+ "u18": {
+  "family": "tighten_untighten",
+  "source": "videos/synthetic/tighten_untighten/0013_pt1.mp4",
+  "question": "How many tightening actions (turning clockwise) were performed in the video?\n\n(A) 1\n(B) 6\n(C) 0\n(D) 2",
+  "choices": [
+   "1",
+   "6",
+   "0",
+   "2"
+  ],
+  "answer": "C",
+  "original": 0,
+  "numeric": true
+ },
+ "u19": {
+  "family": "block_counting",
+  "source": "videos/synthetic/block_counting/0034_pt1.mp4",
+  "question": "The video first shows an initial central block structure. Then the camera keeps moving while a robot hand makes several add/remove attempts. After all actions finish, how many blocks remain in the central structure?\n\n(A) 8\n(B) 9\n(C) 11\n(D) 13",
+  "choices": [
+   "8",
+   "9",
+   "11",
+   "13"
+  ],
+  "answer": "A",
+  "original": 8,
+  "numeric": true
+ },
+ "u20": {
+  "family": "packing_order",
+  "source": "videos/self_recorded/packing_order/0005_pt1.mp4",
+  "question": "In the video, papers and chopsticks are being distributed into cups so that each cup has the same amount. How many yellow papers need to be added so that all cups have the same number of yellow papers?\n\n(A) 3\n(B) 6\n(C) 7\n(D) 5",
+  "choices": [
+   "3",
+   "6",
+   "7",
+   "5"
+  ],
+  "answer": "A",
+  "original": 3,
+  "numeric": true
+ },
+ "u21": {
+  "family": "tighten_untighten",
+  "source": "videos/synthetic/tighten_untighten/0004_pt1.mp4",
+  "question": "How many tightening actions (turning clockwise) were performed in the video?\n\n(A) 2\n(B) 0\n(C) 6\n(D) 1",
+  "choices": [
+   "2",
+   "0",
+   "6",
+   "1"
+  ],
+  "answer": "D",
+  "original": 1,
+  "numeric": true
+ },
+ "u22": {
+  "family": "packing_order",
+  "source": "videos/self_recorded/packing_order/0006_pt1.mp4",
+  "question": "In the video, papers and chopsticks are being distributed into cups so that each cup has the same amount. How many blue papers need to be added so that all cups have the same number of blue papers?\n\n(A) 5\n(B) 6\n(C) 3\n(D) 7",
+  "choices": [
+   "5",
+   "6",
+   "3",
+   "7"
+  ],
+  "answer": "D",
+  "original": 7,
+  "numeric": true
+ },
+ "u23": {
+  "family": "book",
+  "source": "videos/self_recorded/book/0005_pt1.mp4",
+  "question": "From the reader's perspective, how many pages were turned? Answer with a positive number if the page number increased (turned forward), a negative number if it decreased (turned backward), or 0 if it remained the same.\n\n(A) 0\n(B) 5\n(C) -1\n(D) 3",
+  "choices": [
+   "0",
+   "5",
+   "-1",
+   "3"
+  ],
+  "answer": "D",
+  "original": 3,
+  "numeric": true
+ }
+}

@@ -1,0 +1,9 @@
+reader,field,equal_reply,equal_scores,equal_tokens,n
+qwen,count,960,960,960,960
+qwen,end,960,960,960,960
+qwen,length,960,960,960,960
+qwen,start,960,960,960,960
+smol,count,960,960,960,960
+smol,end,960,960,960,960
+smol,length,960,960,960,960
+smol,start,960,960,960,960

@@ -1,0 +1,141 @@
+{
+ "verified": true,
+ "analysis": {
+  "primary": {
+   "trials": 568320,
+   "pairs": 284160,
+   "bootstrap_contrasts": 4
+  },
+  "additional": {
+   "trials": 61440,
+   "pairs": 30720,
+   "bootstrap_contrasts": 4
+  }
+ },
+ "decisions": {
+  "qwen": {
+   "dev_copy": false,
+   "test_copy": true,
+   "both_primary": false,
+   "both_strict": true,
+   "all_subgroups": false,
+   "overall": false,
+   "other_fields": false,
+   "adopt": false
+  },
+  "smol": {
+   "dev_copy": false,
+   "test_copy": false,
+   "both_primary": false,
+   "both_strict": true,
+   "all_subgroups": false,
+   "overall": false,
+   "other_fields": false,
+   "adopt": false
+  }
+ },
+ "viewer": {
+  "generations": 506880,
+  "cases": 133120,
+  "decisions": 368640,
+  "chart_views": 105,
+  "method_rows": 295,
+  "example_links": 1189,
+  "stability_rows": 360
+ },
+ "recount": {
+  "development": {
+   "qwen": [
+    "sentence",
+    66,
+    319,
+    384
+   ],
+   "smol": [
+    "sentence",
+    51,
+    298,
+    377
+   ]
+  },
+  "dev_generations": 2560,
+  "test_generations": 404480,
+  "caps": {
+   "qwen": 22609,
+   "smol": 8375
+  },
+  "summary_rows_recomputed": {
+   "qwen": 140,
+   "smol": 95
+  },
+  "primary": [
+   {
+    "reader": "qwen",
+    "endpoint": "exact",
+    "n": 960,
+    "before": 0,
+    "after": 0,
+    "fixed": 0,
+    "lost": 0,
+    "p": 1.0,
+    "delta_pp": 0.0,
+    "holm": 1.0
+   },
+   {
+    "reader": "qwen",
+    "endpoint": "answer_ok",
+    "n": 960,
+    "before": 171,
+    "after": 193,
+    "fixed": 126,
+    "lost": 104,
+    "p": 0.205233430666634,
+    "delta_pp": 2.2916666666666665,
+    "holm": 0.615700291999902
+   },
+   {
+    "reader": "smol",
+    "endpoint": "exact",
+    "n": 960,
+    "before": 0,
+    "after": 0,
+    "fixed": 0,
+    "lost": 0,
+    "p": 1.0,
+    "delta_pp": 0.0,
+    "holm": 1.0
+   },
+   {
+    "reader": "smol",
+    "endpoint": "answer_ok",
+    "n": 960,
+    "before": 92,
+    "after": 0,
+    "fixed": 0,
+    "lost": 92,
+    "p": 8.673617379884035e-19,
+    "delta_pp": -9.583333333333334,
+    "holm": 3.469446951953614e-18
+   }
+  ],
+  "supplement": {
+   "development": {
+    "qwen": [
+     "last",
+     127,
+     383,
+     384
+    ],
+    "smol": [
+     "list",
+     4,
+     98,
+     143
+    ]
+   },
+   "dev_generations": 5120,
+   "test_generations": 102400,
+   "summary_rows_recomputed": 60
+  }
+ }
+}

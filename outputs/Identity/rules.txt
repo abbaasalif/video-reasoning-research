@@ -1,0 +1,45 @@
+guide=dict(base='',track='Verify the reveal, then prefer a continuous identity path. Do not switch to a nearby cup when they cross.',repair='Seek independent evidence. Compare the reverse path with the forward path. If they disagree, check a high-risk interval and use the corrected path as a provisional estimate.')
+menu={'A':'reveal and cover','B':'forward motion path','C':'reverse motion path','D':'early local risk peak','E':'middle local risk peak','F':'late local risk peak'}
+def available(r,first):
+    if not first:return 'ABCDEF'
+    return ''.join(c for c in menu if r['actions'][c]['hash']!=r['actions'][first]['hash'])
+def resolve(index,r,arm,phase):
+    if arm=='direct':return []
+    choices=[]
+    for t in range(1,phase):
+        allowed=available(r,choices[0] if choices else None)
+        got=parse(index[r['key'],arm,t])
+        choices.append(got if got and got in allowed else next(c for c in r['uncertain']+'ABCDEF' if c in allowed))
+    return choices
+def score(r,a,b):
+    x,y=[r['actions'][c] for c in (a,b)]
+    seen=set(x['frames']+y['frames'])
+    novelty=len(seen-set(r['indices']['evolve']))/24
+    track=bool(set(a+b)&set('BC'))
+    check='A' in a+b or set(a+b)==set('BC')
+    repair=r['uncertain'] in a+b and r['conflict']
+    return round(.4*track+.15*check+.15*repair+.2*(x['quality']+y['quality'])/2+.1*novelty,5)
+def case_job(r,arm,phase,hint,first=None,second=None):
+    mode='uniform' if arm in ['direct','tools'] else 'adaptive' if arm=='memory' else 'evolve'
+    mem=arm not in ['direct','tools']
+    pictures=[r[mode]]
+    text=['One silent video. First sheet is an overview, 4 columns read by rows. F is the source frame number. The last frame is F'+str(r['info']['frames']-1)+'.',r['question']]
+    if hint:text.append(hint)
+    for n,c in enumerate([first,second],1):
+        if c:
+            v=r['actions'][c];pictures.append(v['hash'])
+            text.append('Next sheet. Action '+str(n)+' '+c+'. '+v['summary'])
+    if mem:
+        if second:
+            pictures.append(r['memo'])
+            text.append('Visual memory, 5 columns. Top row shows the revised track at the start of tracking, three high-risk frames and the end. Bottom shows a single sweep for comparison. Rings are estimates. '+r['journal'])
+        else:
+            text.append('Memory. '+r['origin']+('Tracking directions disagree. ' if r['conflict'] else 'Tracking directions agree. ')+('Highest priority local check is '+r['uncertain']+'.' if r['seed_ok'] else 'Prioritize reveal verification.'))
+    if phase==3:
+        allowed='ABC'
+        text.append('Answer the original question. Give only its single option letter A, B or C.')
+    else:
+        allowed=available(r,first)
+        text+=['Select one OpenCV action to investigate the question. Do not give the answer yet.',', '.join(c+' '+menu[c] for c in allowed)+'.','Reply with only one action letter from '+allowed+'.']
+    return dict(id=r['key'],arm=arm,phase=phase,hashes=pictures,prompt='\n'.join(text),allowed=allowed)
+

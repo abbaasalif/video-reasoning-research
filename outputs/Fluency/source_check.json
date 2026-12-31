@@ -1,0 +1,18 @@
+{
+ "recordings": 176,
+ "prior_mp4": 1365,
+ "overlaps": 0,
+ "total_bytes": 2629668961,
+ "selected_labels": 44,
+ "duration_seconds": {
+  "minimum": 9.018746833305185,
+  "median": 26.787079572845965,
+  "maximum": 35.06432904473035
+ },
+ "decoded_minus_reported": {
+  "-1": 4,
+  "0": 171,
+  "2": 1
+ },
+ "all_verified": true
+}

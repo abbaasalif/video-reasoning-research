@@ -1,0 +1,7 @@
+﻿intervals,adapter_hits,recordings,decisions,fixes,losses,change_pp
+All intervals,More,22,528,22,21,+0.19
+All intervals,Same number,33,792,46,41,+0.63
+All intervals,Fewer,9,216,7,12,-2.31
+Up to one second,More,7,168,8,3,+2.98
+Up to one second,Same number,47,1128,54,61,-0.62
+Up to one second,Fewer,10,240,13,10,+1.25

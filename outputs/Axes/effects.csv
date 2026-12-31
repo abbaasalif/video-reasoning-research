@@ -1,0 +1,189 @@
+axis,contrast,scope,label,base,alternative,n,before,after,fixed,lost,neither,both,delta_pp,low_pp,high_pp,p,holm_p,clear,delta_B_pp,fixed_B,lost_B
+y,A,primary,Remove the other number,sign.xy,sign.single,160,154,160,6,0,0,154,3.75,1.25,6.875,0.03125,0.0625,0,4.375,7,0
+y,B,primary,Replace signed decimal by polarity word,direction.single,direction.polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,1.0,0,0.0,0,0
+y,C,primary,Read sign instead of translating it into direction,direction.single,sign.single,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,5.473822126268817e-48,1,100.0,160,0
+y,D,primary,Copy direction instead of inferring the endpoint,endpoint.word,direction.word,160,0,59,59,0,101,0,36.875,29.375,44.375,3.469446951953614e-18,1.0408340855860843e-17,1,51.25,82,0
+y,diagnostic,diagnostic,Supply the exact two components,direction.image,direction.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Reverse the order of the two fields,direction.xy,direction.yx,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Remove the other field,direction.xy,direction.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Remove the other field from y-first input,direction.yx,direction.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Remove the positive sign legend,direction.single,direction.bare,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Also define negative changes,direction.single,direction.explicit,160,0,1,1,0,159,0,0.625,0.0,1.875,1.0,,,0.625,1,0
+y,diagnostic,diagnostic,Show the two coordinates in playback order,direction.single,direction.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Supply the direction word and omit the legend,direction.single,direction.word,160,0,59,59,0,101,0,36.875,29.375,44.375,3.469446951953614e-18,,,51.25,82,0
+y,diagnostic,diagnostic,Use the direction word with the same legend,direction.polarity,direction.word_gloss,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add the positive sign legend to the word,direction.word,direction.word_gloss,160,59,0,0,59,101,0,-36.875,-44.375,-29.375,3.469446951953614e-18,,,-51.25,0,82
+y,diagnostic,diagnostic,Supply the direction in words,direction.image,direction.word,160,0,59,59,0,101,0,36.875,29.375,44.375,3.469446951953614e-18,,,51.25,82,0
+y,diagnostic,diagnostic,Add coordinates and legend,direction.image,direction.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Replace the number by direction, keep the legend",direction.single,direction.word_gloss,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Flip the other sign, x first",direction.xy,direction.xy_other,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Flip the other sign, y first",direction.yx,direction.yx_other,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Correct the target sign, x first",direction.xy_target,direction.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Correct the target sign, y first",direction.yx_target,direction.yx,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Correct both signs, x first",direction.xy_both,direction.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Correct both signs, y first",direction.yx_both,direction.yx,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Rephrase the question,direction.xy,rephrase_dir.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Rephrase the question,direction.single,rephrase_dir.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Rephrase the question,direction.word,rephrase_dir.word,160,59,154,96,1,5,58,59.375,51.875,66.875,1.2369338993865465e-27,,,46.875,75,0
+y,diagnostic,diagnostic,Rephrase the question,direction.positions,rephrase_dir.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Supply the exact two components,endpoint.image,endpoint.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Reverse the order of the two fields,endpoint.xy,endpoint.yx,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Remove the other field,endpoint.xy,endpoint.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Remove the other field from y-first input,endpoint.yx,endpoint.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Remove the positive sign legend,endpoint.single,endpoint.bare,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Also define negative changes,endpoint.single,endpoint.explicit,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Show the two coordinates in playback order,endpoint.single,endpoint.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Supply the direction word and omit the legend,endpoint.single,endpoint.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Use the direction word with the same legend,endpoint.polarity,endpoint.word_gloss,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add the positive sign legend to the word,endpoint.word,endpoint.word_gloss,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Supply the direction in words,endpoint.image,endpoint.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add coordinates and legend,endpoint.image,endpoint.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Replace the number by direction, keep the legend",endpoint.single,endpoint.word_gloss,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Flip the other sign, x first",endpoint.xy,endpoint.xy_other,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Flip the other sign, y first",endpoint.yx,endpoint.yx_other,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Correct the target sign, x first",endpoint.xy_target,endpoint.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Correct the target sign, y first",endpoint.yx_target,endpoint.yx,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Correct both signs, x first",endpoint.xy_both,endpoint.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Correct both signs, y first",endpoint.yx_both,endpoint.yx,160,1,0,0,1,159,0,-0.625,-1.875,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Use a polarity word for the endpoint,endpoint.single,endpoint.polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Rephrase the question,endpoint.xy,rephrase_end.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Ask for the opposite endpoint,endpoint.xy,opposite.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Replace first/last by start/end,endpoint.xy,rename.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Rephrase the question,endpoint.single,rephrase_end.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Ask for the opposite endpoint,endpoint.single,opposite.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Replace first/last by start/end,endpoint.single,rename.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Rephrase the question,endpoint.word,rephrase_end.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Ask for the opposite endpoint,endpoint.word,opposite.word,160,0,3,3,0,157,0,1.875,0.0,4.375,0.25,,,0.625,1,0
+y,diagnostic,diagnostic,Replace first/last by start/end,endpoint.word,rename.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Rephrase the question,endpoint.positions,rephrase_end.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Ask for the opposite endpoint,endpoint.positions,opposite.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Replace first/last by start/end,endpoint.positions,rename.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,direction.text_xy,direction.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,direction.text_single,direction.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,direction.text_polarity,direction.polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,direction.text_word,direction.word,160,160,59,0,101,0,59,-63.125,-70.625,-55.625,7.888609052210118e-31,,,-48.75,0,78
+y,diagnostic,diagnostic,Add frames and playback preamble,direction.text_positions,direction.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_xy,endpoint.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_single,endpoint.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_polarity,endpoint.polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_word,endpoint.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_positions,endpoint.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,axis.text_xy,axis.xy,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,lookup.text_xy,lookup.xy,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,lookup.text_yx,lookup.yx,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,sign.text_xy,sign.xy,160,0,154,154,0,6,0,96.25,93.125,98.75,8.758115402030107e-47,,,95.625,153,0
+y,diagnostic,diagnostic,Add frames and playback preamble,sign.text_single,sign.single,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Add frames and playback preamble,sign.text_bare,sign.bare,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Mention both components in the axis question,axis.image,axis.xy,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Reverse field order in lookup,lookup.xy,lookup.yx,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Reverse field order in sign,sign.xy,sign.yx,160,154,156,5,3,1,151,1.25,-1.875,5.0,0.7265625,,,2.5,5,1
+y,diagnostic,diagnostic,Remove other number from y-first input,sign.yx,sign.single,160,156,160,4,0,0,156,2.5,0.625,5.0,0.125,,,1.875,3,0
+y,diagnostic,diagnostic,Remove the positive sign legend,sign.single,sign.bare,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,"Change unrelated sign, x first",sign.xy,sign.xy_other,160,154,155,6,5,0,149,0.625,-3.125,5.0,1.0,,,-0.625,7,8
+y,diagnostic,diagnostic,"Change unrelated sign, y first",sign.yx,sign.yx_other,160,156,160,4,0,0,156,2.5,0.625,5.0,0.125,,,1.875,3,0
+y,diagnostic,diagnostic,Remove other number without images,sign.text_xy,sign.text_single,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+y,diagnostic,diagnostic,Use polarity without images,direction.text_single,direction.text_polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Read the single sign without images,direction.text_single,sign.text_single,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+y,diagnostic,diagnostic,Copy the word without images,endpoint.text_word,direction.text_word,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+y,diagnostic,diagnostic,Read direction from both numbers,endpoint.xy,direction.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Read direction from a single number,endpoint.single,direction.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Read direction from polarity,endpoint.polarity,direction.polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Read direction from positions,endpoint.positions,direction.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+y,diagnostic,diagnostic,Read sign from both numbers,direction.xy,sign.xy,160,0,154,154,0,6,0,96.25,93.125,98.75,8.758115402030107e-47,,,95.625,153,0
+y,diagnostic,diagnostic,Read the single sign without a legend,direction.bare,sign.bare,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+y,diagnostic,diagnostic,"Select a number rather than its sign, x first",sign.xy,lookup.xy,160,154,160,6,0,0,154,3.75,1.25,6.875,0.03125,,,4.375,7,0
+y,diagnostic,diagnostic,"Select a number rather than its sign, y first",sign.yx,lookup.yx,160,156,160,4,0,0,156,2.5,0.625,5.0,0.125,,,1.875,3,0
+x,A,diagnostic,Remove the other number,sign.xy,sign.single,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,B,diagnostic,Replace signed decimal by polarity word,direction.single,direction.polarity,160,160,4,0,156,0,4,-97.5,-99.375,-95.0,2.1895288505075267e-47,,,-97.5,0,156
+x,C,diagnostic,Read sign instead of translating it into direction,direction.single,sign.single,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,D,diagnostic,Copy direction instead of inferring the endpoint,endpoint.word,direction.word,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+x,diagnostic,diagnostic,Supply the exact two components,direction.image,direction.xy,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+x,diagnostic,diagnostic,Reverse the order of the two fields,direction.xy,direction.yx,160,160,133,0,27,0,133,-16.875,-23.125,-11.25,1.4901161193847656e-08,,,-18.75,0,30
+x,diagnostic,diagnostic,Remove the other field,direction.xy,direction.single,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Remove the other field from y-first input,direction.yx,direction.single,160,133,160,27,0,0,133,16.875,11.25,23.125,1.4901161193847656e-08,,,18.75,30,0
+x,diagnostic,diagnostic,Remove the positive sign legend,direction.single,direction.bare,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Also define negative changes,direction.single,direction.explicit,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Show the two coordinates in playback order,direction.single,direction.positions,160,160,0,0,160,0,0,-100.0,-100.0,-100.0,1.3684555315672042e-48,,,-100.0,0,160
+x,diagnostic,diagnostic,Supply the direction word and omit the legend,direction.single,direction.word,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Use the direction word with the same legend,direction.polarity,direction.word_gloss,160,4,160,156,0,0,4,97.5,95.0,99.375,2.1895288505075267e-47,,,97.5,156,0
+x,diagnostic,diagnostic,Add the positive sign legend to the word,direction.word,direction.word_gloss,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Supply the direction in words,direction.image,direction.word,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+x,diagnostic,diagnostic,Add coordinates and legend,direction.image,direction.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Replace the number by direction, keep the legend",direction.single,direction.word_gloss,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Flip the other sign, x first",direction.xy,direction.xy_other,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Flip the other sign, y first",direction.yx,direction.yx_other,160,133,126,27,34,0,99,-4.375,-13.75,5.0,0.4426260049464714,,,-1.875,30,33
+x,diagnostic,diagnostic,"Correct the target sign, x first",direction.xy_target,direction.xy,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+x,diagnostic,diagnostic,"Correct the target sign, y first",direction.yx_target,direction.yx,160,0,133,133,0,27,0,83.125,76.875,88.75,1.8367099231598242e-40,,,81.25,130,0
+x,diagnostic,diagnostic,"Correct both signs, x first",direction.xy_both,direction.xy,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+x,diagnostic,diagnostic,"Correct both signs, y first",direction.yx_both,direction.yx,160,0,133,133,0,27,0,83.125,76.875,88.75,1.8367099231598242e-40,,,81.25,130,0
+x,diagnostic,diagnostic,Rephrase the question,direction.xy,rephrase_dir.xy,160,160,125,0,35,0,125,-21.875,-28.125,-15.625,5.820766091346741e-11,,,-19.375,0,31
+x,diagnostic,diagnostic,Rephrase the question,direction.single,rephrase_dir.single,160,160,142,0,18,0,142,-11.25,-16.25,-6.875,7.62939453125e-06,,,-8.75,0,14
+x,diagnostic,diagnostic,Rephrase the question,direction.word,rephrase_dir.word,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Rephrase the question,direction.positions,rephrase_dir.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Supply the exact two components,endpoint.image,endpoint.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Reverse the order of the two fields,endpoint.xy,endpoint.yx,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Remove the other field,endpoint.xy,endpoint.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Remove the other field from y-first input,endpoint.yx,endpoint.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Remove the positive sign legend,endpoint.single,endpoint.bare,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Also define negative changes,endpoint.single,endpoint.explicit,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Show the two coordinates in playback order,endpoint.single,endpoint.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Supply the direction word and omit the legend,endpoint.single,endpoint.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Use the direction word with the same legend,endpoint.polarity,endpoint.word_gloss,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add the positive sign legend to the word,endpoint.word,endpoint.word_gloss,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Supply the direction in words,endpoint.image,endpoint.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add coordinates and legend,endpoint.image,endpoint.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Replace the number by direction, keep the legend",endpoint.single,endpoint.word_gloss,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Flip the other sign, x first",endpoint.xy,endpoint.xy_other,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Flip the other sign, y first",endpoint.yx,endpoint.yx_other,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Correct the target sign, x first",endpoint.xy_target,endpoint.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Correct the target sign, y first",endpoint.yx_target,endpoint.yx,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Correct both signs, x first",endpoint.xy_both,endpoint.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Correct both signs, y first",endpoint.yx_both,endpoint.yx,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Use a polarity word for the endpoint,endpoint.single,endpoint.polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Rephrase the question,endpoint.xy,rephrase_end.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Ask for the opposite endpoint,endpoint.xy,opposite.xy,160,0,32,32,0,128,0,20.0,13.75,26.25,4.656612873077393e-10,,,35.625,57,0
+x,diagnostic,diagnostic,Replace first/last by start/end,endpoint.xy,rename.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Rephrase the question,endpoint.single,rephrase_end.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Ask for the opposite endpoint,endpoint.single,opposite.single,160,0,9,9,0,151,0,5.625,2.5,9.375,0.00390625,,,9.375,15,0
+x,diagnostic,diagnostic,Replace first/last by start/end,endpoint.single,rename.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Rephrase the question,endpoint.word,rephrase_end.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Ask for the opposite endpoint,endpoint.word,opposite.word,160,0,125,125,0,35,0,78.125,71.25,84.375,4.70197740328915e-38,,,77.5,124,0
+x,diagnostic,diagnostic,Replace first/last by start/end,endpoint.word,rename.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Rephrase the question,endpoint.positions,rephrase_end.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Ask for the opposite endpoint,endpoint.positions,opposite.positions,160,0,5,5,0,155,0,3.125,0.625,6.25,0.0625,,,4.375,7,0
+x,diagnostic,diagnostic,Replace first/last by start/end,endpoint.positions,rename.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,direction.text_xy,direction.xy,160,126,160,34,0,0,126,21.25,15.0,27.5,1.1641532182693481e-10,,,17.5,28,0
+x,diagnostic,diagnostic,Add frames and playback preamble,direction.text_single,direction.single,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,direction.text_polarity,direction.polarity,160,0,4,4,0,156,0,2.5,0.625,5.0,0.125,,,-97.5,0,156
+x,diagnostic,diagnostic,Add frames and playback preamble,direction.text_word,direction.word,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,direction.text_positions,direction.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_xy,endpoint.xy,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_single,endpoint.single,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_polarity,endpoint.polarity,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_word,endpoint.word,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,endpoint.text_positions,endpoint.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,axis.text_xy,axis.xy,160,159,158,1,2,0,157,-0.625,-3.125,1.25,1.0,,,-0.625,1,2
+x,diagnostic,diagnostic,Add frames and playback preamble,lookup.text_xy,lookup.xy,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,lookup.text_yx,lookup.yx,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,sign.text_xy,sign.xy,160,117,160,43,0,0,117,26.875,20.0,33.75,2.2737367544323206e-13,,,20.625,33,0
+x,diagnostic,diagnostic,Add frames and playback preamble,sign.text_single,sign.single,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Add frames and playback preamble,sign.text_bare,sign.bare,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Mention both components in the axis question,axis.image,axis.xy,160,159,158,1,2,0,157,-0.625,-2.5,1.25,1.0,,,-1.25,1,3
+x,diagnostic,diagnostic,Reverse field order in lookup,lookup.xy,lookup.yx,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Reverse field order in sign,sign.xy,sign.yx,160,160,157,0,3,0,157,-1.875,-4.375,0.0,0.25,,,-1.875,0,3
+x,diagnostic,diagnostic,Remove other number from y-first input,sign.yx,sign.single,160,157,160,3,0,0,157,1.875,0.0,4.375,0.25,,,1.875,3,0
+x,diagnostic,diagnostic,Remove the positive sign legend,sign.single,sign.bare,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Change unrelated sign, x first",sign.xy,sign.xy_other,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Change unrelated sign, y first",sign.yx,sign.yx_other,160,157,155,3,5,0,152,-1.25,-5.0,1.875,0.7265625,,,-0.625,3,4
+x,diagnostic,diagnostic,Remove other number without images,sign.text_xy,sign.text_single,160,117,160,43,0,0,117,26.875,20.0,33.75,2.2737367544323206e-13,,,20.625,33,0
+x,diagnostic,diagnostic,Use polarity without images,direction.text_single,direction.text_polarity,160,160,0,0,160,0,0,-100.0,-100.0,-100.0,1.3684555315672042e-48,,,0.0,0,0
+x,diagnostic,diagnostic,Read the single sign without images,direction.text_single,sign.text_single,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Copy the word without images,endpoint.text_word,direction.text_word,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+x,diagnostic,diagnostic,Read direction from both numbers,endpoint.xy,direction.xy,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+x,diagnostic,diagnostic,Read direction from a single number,endpoint.single,direction.single,160,0,160,160,0,0,0,100.0,100.0,100.0,1.3684555315672042e-48,,,100.0,160,0
+x,diagnostic,diagnostic,Read direction from polarity,endpoint.polarity,direction.polarity,160,0,4,4,0,156,0,2.5,0.625,5.0,0.125,,,2.5,4,0
+x,diagnostic,diagnostic,Read direction from positions,endpoint.positions,direction.positions,160,0,0,0,0,160,0,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Read sign from both numbers,direction.xy,sign.xy,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,Read the single sign without a legend,direction.bare,sign.bare,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Select a number rather than its sign, x first",sign.xy,lookup.xy,160,160,160,0,0,0,160,0.0,0.0,0.0,1.0,,,0.0,0,0
+x,diagnostic,diagnostic,"Select a number rather than its sign, y first",sign.yx,lookup.yx,160,157,160,3,0,0,157,1.875,0.0,4.375,0.25,,,1.875,3,0

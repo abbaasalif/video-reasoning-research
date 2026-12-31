@@ -1,0 +1,9 @@
+﻿tag,id,stage,arm,original,alternative,target
+gemini,S09F-between,main,image,?,D,D
+gemini,S04F-repeat,main,image,?,D,C
+gemini,S05F-after,main,image,?,A,A
+gemini,S13R-before,main,image,?,B,D
+gemini,S13F-between,main,image,?,D,B
+gemini,PN011-after,main,image,?,A,A
+gemini,S18R-repeat,main,image,?,B,B
+gemini,S09F-before,main,image,?,B,C

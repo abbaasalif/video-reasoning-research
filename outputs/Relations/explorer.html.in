@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Inspect an answer · E37</title>
+<style>
+:root{--ink:#142634;--sub:#425969;--paper:#f4f6f6;--line:#d9e0e2;--blue:#154d97;--cyan:#006a62;--amber:#a24717;--bad:#922932;--soft:#e7f1fc;--okbg:#e2f2ed;--nobg:#fff0ea;--mono:Consolas,'SFMono-Regular',monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 'Segoe UI',system-ui,sans-serif}
+main,.bar,footer{max-width:1288px;margin:auto;padding:0 32px}
+header{background:#132c3c;color:white}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px}
+.brand{display:flex;align-items:center;gap:.85em;font-size:13px;font-weight:600}
+.brand svg{width:44px;color:#80e2d5}header a{color:white}
+a{color:var(--blue);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+nav{display:flex;gap:16px;font-size:14px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.65rem,3vw,2.05rem);letter-spacing:-.035em;line-height:1.2}
+h2{letter-spacing:-.02em;line-height:1.3;font-size:20px}
+h3{font-size:16px;margin-top:.6rem}
+p{color:var(--sub);font-size:14px}b,strong{font-weight:640}
+.title{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:24px 0 18px}
+.title p{margin-top:6px}
+.sub{color:var(--sub);font-size:13px}#prefix{color:#8a3717;font-weight:700}
+button,select,input{font:inherit;color:inherit;cursor:pointer}
+button,select{border:1px solid #b9c7ce;border-radius:6px;background:#fff;min-height:36px;padding:5px 10px;line-height:1.3}
+button:hover,select:hover{border-color:var(--blue);background:var(--soft)}
+:focus-visible{outline:3px solid #3779c8;outline-offset:2px}
+button:disabled{cursor:default;color:#81919b}
+select{max-width:100%;width:100%;font-size:14px}
+label{display:block;font-size:12px;font-weight:650;letter-spacing:.015em;color:var(--sub)}
+label select{display:block;color:var(--ink);margin-top:5px;letter-spacing:0;font-weight:450}
+#count{font:14px var(--mono);white-space:nowrap;min-width:100px;text-align:center}
+.nav{display:flex;gap:8px;align-items:center;flex-shrink:0}
+.nav button{font-size:20px;padding:3px 12px}
+.controls{display:grid;grid-template-columns:1.65fr .9fr 1fr .95fr;gap:12px;margin-bottom:16px}
+.box{background:white;border:1px solid var(--line);border-radius:12px;padding:18px 20px;min-width:0}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.question{background:#e6effb;border-left:4px solid var(--blue);border-radius:0 10px 10px 0;padding:12px 18px;margin-bottom:16px}
+.question h2{font-size:clamp(16px,2vw,21px)}
+.question p{color:#254566;margin-top:4px}
+.question button{font-size:14px;white-space:nowrap}
+#evidence{display:grid;grid-template-columns:1.04fr 1fr;gap:16px;align-items:stretch}
+.tag,.step{display:inline-flex;font-weight:600;padding:2px 6px;border-radius:4px;color:var(--blue);background:var(--soft);font-size:12px}
+.step{font:600 12px var(--mono);margin-right:6px;vertical-align:2px}
+.video{margin:14px 0 4px;display:grid;grid-template-columns:minmax(155px,39%) 1fr;gap:16px;align-items:center}
+#frame{aspect-ratio:1.5;position:relative;overflow:hidden;background:#12222d;border-radius:6px}
+#frame img{position:absolute;width:500%;height:300%;max-width:none;display:block}
+#playtime{font:13px var(--mono);margin:5px 0}
+input[type=range]{width:100%;accent-color:var(--blue);margin:8px 0}
+#clip{font-size:13px;font-weight:600;color:var(--sub)}
+#scene{min-height:42px;font-size:14px}
+#ruler{margin:16px 6px 12px 0;display:grid;grid-template-columns:28px 1fr;align-items:center;gap:6px}
+.track{position:relative;border-radius:2px;height:13px;background:#eef1f4}
+.track span{position:absolute;display:block;top:0;height:100%;border-radius:2px;background:var(--tone);opacity:.95}
+.marker{position:absolute;width:2px;background:#132736;top:-3px;bottom:-3px;z-index:2}
+.id{border-left:4px solid var(--tone);font:bold 14px var(--mono);padding-left:5px}
+.t0{--tone:#1864be}.t1{--tone:#c67921}.t2{--tone:#008578}
+.tick{font:12px var(--mono);color:var(--sub);display:flex;justify-content:space-between}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 6px;border-bottom:1px solid #e1e7e9;text-align:center}
+th{font-size:12px;color:var(--sub);font-weight:650}
+th:first-child,td:first-child{text-align:left;padding-left:2px}
+td:first-child{line-height:1.3}td:first-child small{display:block;color:var(--sub);margin-top:2px;font-size:11px}
+#facts td:first-child{width:42%;font-size:13px}
+#facts td:not(:first-child){font-family:var(--mono)}
+#facts .selected{font-weight:650;background:#e9f1fb;color:#133f77}
+#facts .target{box-shadow:inset 0 -2px 0 #1764bd}
+#facts .other{color:#647581}
+#facts .other .selected{background:transparent;color:inherit;font-weight:normal}
+.caption{font-size:13px;padding-top:8px;margin:0}
+#outcomes{margin-top:6px}
+#outcomes th:not(:first-child){width:21%}
+#outcomes td{padding:4px}
+#outcomes td:first-child{padding-left:0;font-size:13px}
+#outcomes tr:nth-child(2) td{border-bottom:1px solid #b1c5cf}
+#outcomes button,#steps button{display:block;line-height:1.2;width:100%;padding:7px 4px;font:600 14px var(--mono);border:1px solid transparent}
+#outcomes .ref{font:600 14px var(--mono);height:32px}
+.y{background:var(--okbg);color:var(--cyan)}.n{color:var(--bad);background:var(--nobg)}
+#outcomes button:hover,#steps button:hover{border-color:currentColor}
+#outcomes .viewing,#steps .viewing{outline:2px solid #213f65;outline-offset:1px}
+hr{margin:16px 0;border:none;border-top:1px solid var(--line)}
+#steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+#steps small{display:block;font:12px/1.3 'Segoe UI',system-ui,sans-serif;color:var(--sub);margin:4px 0 0}
+#steps button{font-size:14px}#steps .y small{color:#07574f}#steps .n small{color:#84272e}
+#result{font-size:14px;color:var(--ink);padding:7px 9px;background:#f2f5f7;border-radius:6px}
+#program{margin-top:16px}
+#joint{font-size:13px;line-height:1.45;color:#16483f;background:#edf7f5;border-left:3px solid #047c6f;margin-top:12px;padding:9px 11px}
+#joint b{display:block;margin-bottom:3px}
+#inspection{margin:16px 0}
+#stage{width:min(100%,330px)}
+.more{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;align-items:start;margin-top:12px}
+.more>div{min-width:0}
+pre{font:13px/1.52 var(--mono);margin:0;overflow-wrap:anywhere;white-space:pre-wrap;color:#173044;background:#f0f4f7;padding:14px;border-radius:6px}
+details{margin-top:10px;font-size:13px}
+summary{color:var(--blue);cursor:pointer}
+summary+pre{margin-top:6px}
+#logits td,#logits th{text-align:left}
+#logits td:nth-child(2){font-family:var(--mono)}
+#logits th:last-child,#logits td:last-child{text-align:right}
+#logits .chosen{background:#eaf1fa}
+#rawnote{margin-top:8px;overflow-wrap:anywhere}
+#explain{color:#182e3a;font-size:14px;padding-top:10px}
+#scope{font-size:12px;color:var(--sub)}
+footer{padding-bottom:30px}footer p{font-size:13px}
+@media(max-width:1020px){#evidence{grid-template-columns:1fr}.controls{grid-template-columns:1.5fr 1fr}.video{grid-template-columns:minmax(180px,34%) 1fr}.title{align-items:flex-start}.more{grid-template-columns:1fr}.box{padding:18px}.brand{font-size:12px}.bar{gap:12px}nav{font-size:13px}}
+@media(max-width:620px){.bar,main,footer{padding-left:14px;padding-right:14px}.bar{padding-top:10px;padding-bottom:10px;display:grid;gap:5px}.title{display:block;margin:18px 0 10px}.nav{margin-top:10px;justify-content:space-between}.title p{font-size:13px}.controls{grid-template-columns:1fr 1fr;gap:8px}.controls label:first-child{grid-column:1/-1}.controls label:last-child{grid-column:1/-1}.box{padding:14px}.topline{flex-wrap:wrap;gap:8px}.video{grid-template-columns:1fr;gap:8px}#frame{width:min(100%,300px);margin:auto}#scene{min-height:0}th,td{font-size:12px;padding:6px 3px}#facts td:first-child{font-size:12px;width:35%}#facts .id{font-size:12px}#outcomes button,#steps button{font-size:12px}#steps{gap:4px;grid-template-columns:1fr 1fr}#outcomes td:first-child{font-size:12px}h2{font-size:18px}#outcomes td{padding:4px 2px}.question{padding:12px}.sub{font-size:12px}.more{gap:12px}}
+@media print{header,.controls,.nav,footer,button#invert{display:none}main{padding:0}body{font-size:12px;background:#fff}#evidence{grid-template-columns:1fr 1fr}.box{padding:10px}.more{grid-template-columns:1fr}button{border:none}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<div class="brand"><svg viewBox="0 0 44 22" aria-hidden="true" fill="currentColor"><rect x="0" y="2" width="9" height="18" rx="1"/><rect x="13" y="2" width="16" height="18" rx="1"/><rect x="33" y="2" width="10" height="18" rx="1"/></svg>VIDEO REASONING &nbsp;/&nbsp; E37</div>
+<nav><a href="Findings.html">Findings</a><a href="case_notes.csv">Case index</a><a href="protocol.md">Protocol</a></nav>
+</div></header>
+<main>
+<div class="title"><div>
+<h1>Inspect an answer</h1><p id="prefix" hidden>Checkpoint preview · Incomplete sample</p>
+<p>Frozen Qwen3-VL 2B &nbsp;·&nbsp; <span id="info"></span> &nbsp;·&nbsp; Each decision uses a fresh prompt.</p></div>
+<div class="nav"><button id="prev" aria-label="Previous question" title="Previous question">←</button><span id="count" aria-live="polite"></span><button id="next" aria-label="Next question" title="Next question">→</button></div></div>
+<div class="controls">
+<label>Filter by response pattern<select id="filter"></select></label>
+<label>Recording<select id="record"></select></label>
+<label>Presentation<select id="mode"></select></label>
+<label>Comparison<select id="relation"></select></label>
+</div>
+<div class="question topline"><div><h2 id="question"></h2><p id="reference"></p></div><button id="invert">Show the opposite ↔</button></div>
+<div id="evidence">
+<section class="box">
+<div class="topline"><h2><span class="step">01</span> Video evidence</h2><span id="clip"></span></div>
+<div class="video"><div id="frame"><img id="sheet" alt=""></div>
+<div><div id="playtime"></div><input type="range" min="0" max="14" id="slider" aria-label="View sampled frame">
+<div class="sub" id="timing"></div><div id="scene"></div></div></div>
+<div id="ruler" aria-label="Action intervals in playback frames"></div>
+<table id="facts" aria-label="Codes and timing by action"></table>
+<p class="caption">The log counts annotated frames across all occurrences. Intervals and the frame marker are shown here for review. The model received separate images without overlays.</p>
+</section>
+<section class="box">
+<div class="topline"><h2><span class="step">02</span> Same question, different codes</h2></div>
+<p class="caption">✓ Correct &nbsp; × Incorrect &nbsp; * Tied top scores. Select a result to see its prompt below.</p>
+<table id="outcomes" aria-label="Measured choices by condition and output code"></table>
+<div id="explain"></div>
+<hr>
+<div class="topline"><h2><span class="step">03</span> Execute four choices</h2><span id="exact" class="tag"></span></div>
+<div id="steps"></div><p id="result"></p>
+<p class="caption">Qwen’s choices are in bold with each target below. Two independent calls copy the IDs in question order. The comparison accepts either order and rejects a repeated ID.</p>
+<div id="joint" hidden></div>
+</section>
+</div>
+<section class="box" id="inspection">
+<div class="topline"><h2><span class="step">04</span> Inspect the model call</h2><select id="stage" aria-label="Model call"></select></div>
+<p class="caption" id="scope"></p>
+<div class="more">
+<div><pre id="prompt"></pre><details><summary>Full chat template with image placeholders</summary><pre id="full"></pre></details></div>
+<div><table id="logits" aria-label="Legal tokens and model scores"></table><p id="rawnote"></p><p class="caption">Scores are next-token logits. The first highest legal token wins. The unrestricted first token can differ and is not a complete generated answer.</p></div></div>
+</section>
+<noscript>This offline viewer needs JavaScript. Use case_notes.csv and choices.csv to inspect the same results.</noscript>
+</main>
+<footer><p>Images and action ranges from <a href="https://github.com/google-deepmind/perception_test">Google DeepMind’s Perception Test</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Selected, resized and sometimes shown in reverse. Keep this folder together for offline viewing. <a href="sources.csv">Source IDs</a> · <a href="README.md">Reproduce the analysis</a></p></footer>
+<script type="application/json" id="records"><!--OFFLINE_DATA--></script>
+<script>
+'use strict';
+const $=x=>document.getElementById(x);
+const D=JSON.parse($('records').textContent);$('records').remove();
+const all=Object.keys(D.data).flatMap(id=>D.order.map(q=>id+'/'+q));
+const number=n=>n.toLocaleString('en-US');
+const modes={forward:'Original',reverse:'Reverse playback',renamed:'Swap event IDs',reverse_renamed:'Reverse + swap IDs',rows:'Swap table rows',letters:'Swap choice letters',paraphrase:'Reword the question',mentions:'Swap mention order',tie:'Equal counts',tie_reverse:'Equal counts in reverse'};
+const asks={'start/min':'Earlier start','start/max':'Later start','length/min':'Fewer frames','length/max':'More frames','count/min':'Fewer occurrences','count/max':'More occurrences'};
+const label={id:'Direct · event ID',row:'Direct · row',letter:'Direct · letter',given_id:'Name supplied · event ID',given_row:'Name supplied · row',given_letter:'Name supplied · letter',recipe:'Operation supplied · event ID',field:'Program · quantity',operator:'Program · operator',input1:'Program · first ID',input2:'Program · second ID',visual_id:'No numbers · event ID',visual_row:'No numbers · row',visual_letter:'No numbers · letter',text_id:'No images · event ID',text_row:'No images · row',text_letter:'No images · letter',wrong_id:'Wrong name supplied · event ID'};
+const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const option=(v,t)=>'<option value="'+esc(v)+'">'+esc(t)+'</option>';
+const fmt=(k,v)=>k+' '+v;
+const hash=()=>location.hash.slice(1).split('/');
+let pool=all,code,q,v,m,o,rec,truth,pair,found,binding,flags,exact,raw,book,stage,back,highlight;
+function rows(id,list){$(id).innerHTML=list.map(([k,t])=>option(k,t)).join('')}
+function sourceKey(path){const [id,...rest]=path.split('/');return D.data[id].queries[rest.join('/')]}
+function call(which){
+  const slot=D.stage[q][which];const [seq,opts,answer,goal,piece,score,n,...values]=rec.raw[slot];
+  const used=D.options[opts],top=D.vocab[piece],max=Math.max(...values);
+  const body=D.prompts[seq].map(i=>D.text[i]).join('\n');
+  return {slot,answer,goal,ok:answer===goal,used,top,n,values,score,body,tied:values.filter(x=>x===max).length>1};
+}
+function status(k){
+  if(k==='X')return 'tie';
+  if(k==='INVALID')return 'invalid';
+  const t=book.find(t=>t.id===k);return t?t.name:k
+}
+function decode(s,x){
+  if(s==='field')return {start:'First start',length:'Total frames',count:'Occurrences'}[x];
+  if(s==='operator')return x==='min'?'Smaller value':'Larger value';
+  if(x==='X')return 'Tie';
+  const col=s.endsWith('letter')?'letter':s.endsWith('row')?'row':'id';
+  const t=book.find(t=>t[col]===x);return t?'ID '+t.id+' · '+t.name:x;
+}
+function change(path,wanted='id',commit=true){
+  if(!all.includes(path))path=all[0];
+  if(!pool.includes(path)){pool=all;$('filter').value=''}
+  const [id,mode,metric,op]=path.split('/');
+  code=id;v=mode;m=metric;o=op;rec=D.data[code];q=[v,m,o].join('/');back=v.includes('reverse');
+  stage=Object.hasOwn(D.stage[q],wanted)?wanted:'id';
+  const [goal,a,b,res,bits,how,notes]=rec.queries[q];
+  truth=goal;pair=[a,b];found=res;exact=bits;binding=how;flags=notes;
+  book=rec.book[v].map(([i,id,row,letter,start,length,count])=>{
+    const e=rec.events[i];const spans=back?e.spans.map(([l,h])=>[rec.frames-1-h,rec.frames-1-l]).reverse():e.spans;
+    return {i,id,row,letter,start,length,count,name:e.name,spans}
+  }).sort((a,b)=>a.row-b.row);
+  $('record').value=code;$('mode').value=v;
+  rows('relation',Object.entries(asks).filter(([k])=>!v.startsWith('tie')||k.startsWith('count')));
+  $('relation').value=m+'/'+o;$('count').textContent=number(pool.indexOf(path)+1)+' / '+number(pool.length);
+  $('next').disabled=$('prev').disabled=pool.length<2;
+  $('question').textContent=call('id').body.split('\n').find(l=>l.startsWith('Compare ID'));
+  const [left,right]=pair.map(id=>book.find(e=>e.id===id));
+  const winner=book.find(t=>t.id===truth);
+  $('reference').textContent='Reference · '+left.id+' = '+left[m]+' and '+right.id+' = '+right[m]+'   →   '+(winner?winner.id+' · '+winner.name:'X · equal values');
+  $('clip').textContent=code+' · '+rec.source+(back?' · reversed':'');
+  $('sheet').src='sheets/'+code+'.jpg';
+  $('ruler').innerHTML=book.map(t=>'<span class="id t'+t.i+'">'+t.id+'</span><div class="track t'+t.i+'">'+t.spans.map(([a,b])=>'<span style="left:'+100*a/rec.frames+'%;width:'+100*(b+1-a)/rec.frames+'%" title="Frames '+a+'–'+b+'"></span>').join('')+'<div class="marker"></div></div>').join('')+'<span></span><div class="tick"><span>0</span><span>Playback frame</span><span>'+(rec.frames-1)+'</span></div>';
+  const cols=['id','row','letter','start','length','count'];
+  $('facts').innerHTML='<thead><tr><th>Source action</th>'+['ID','Row','Letter','Start','Frames','Count'].map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+book.map(t=>'<tr class="'+(pair.includes(t.id)?'':'other')+'"><td>'+esc(t.name)+'<small>'+(pair.includes(t.id)?'Compared':'Extra action')+'</small></td>'+cols.map(c=>'<td class="'+(c===m?'selected ':'')+(c===m&&(t.id===truth||truth==='X'&&pair.includes(t.id))?'target':'')+'">'+(c==='id'?'<span class="id t'+t.i+'">'+t.id+'</span>':t[c])+'</td>').join('')+'</tr>').join('')+'</tbody>';
+  const ref=winner||left;const [a1,b1]=ref.spans[0];const near=Math.floor((a1+b1)/2);
+  const ids=rec.indices.map(j=>back?rec.frames-1-j:j);
+  const idx=ids.reduce((i,c,j)=>Math.abs(c-near)<Math.abs(ids[i]-near)?j:i,0);
+  $('slider').value=back?14-idx:idx;frame();
+  function cell(k){
+    if(!k)return '<td>—</td>';
+    const c=call(k);
+    const t=label[k]+' · '+decode(k,c.answer)+(c.ok?' · correct':' · incorrect')+(c.tied?' · tied scores':'');
+    return '<td><button data-stage="'+k+'" class="'+(c.ok?'y':'n')+'" title="'+esc(t)+'" aria-label="'+esc(t)+'">'+(c.ok?'✓ ':'× ')+esc(c.answer)+(c.tied?'*':'')+'</button></td>'
+  }
+  function line(name,a,b,c){return '<tr><td>'+name+'</td>'+[a,b,c].map(cell).join('')+'</tr>'}
+  let body='<thead><tr><th>Condition</th><th>ID</th><th>Row</th><th>Letter</th></tr></thead><tbody>';
+  body+='<tr><td>Reference</td>'+['id','row','letter'].map(k=>'<td class="ref">'+(winner?winner[k]:'X')+'</td>').join('')+'</tr>';
+  body+=line('Direct','id','row','letter')+line('Winner named','given_id','given_row','given_letter')+line('Operation given','recipe');
+  if(D.stage[q].text_id!==undefined){
+    body+=line('Log without frames','text_id','text_row','text_letter')+line('Frames without log','visual_id','visual_row','visual_letter')+line('Wrong name supplied','wrong_id');
+  }
+  $('outcomes').innerHTML=body+'</tbody>';
+  const outs=['id','row','letter'].map(k=>call(k));
+  const choices=outs.map((t,i)=>t.answer==='X'?'X':book.find(e=>e[['id','row','letter'][i]]===t.answer).id);
+  $('explain').textContent='Decoded direct answers in order · '+choices.join(' / ')+'. '+(new Set(choices).size===1?'The three codes agree.':'The three codes disagree.')+(v==='forward'||v==='reverse'?' The wrong-name control is scored against the real winner.':'');
+  const probes=['field','operator','input1','input2'];
+  const probelabel=['Quantity','Operator','First ID','Second ID'];
+  $('steps').innerHTML=probes.map((k,i)=>{
+    const c=call(k);return '<button data-stage="'+k+'" class="'+(c.ok?'y':'n')+'" title="'+esc(label[k])+'">'+esc(c.answer)+(c.tied?'*':'')+'<small>'+probelabel[i]+' · '+esc(c.goal)+'</small></button>'
+  }).join('');
+  const success=found===truth;
+  $('exact').textContent=exact==='111'?'Exact program':'Different program';
+  $('exact').className='tag '+(exact==='111'?'y':'n');
+  const calc=call('operator').answer+'('+call('field').answer+', '+call('input1').answer+', '+call('input2').answer+')';
+  $('result').textContent=calc+' → '+found+'. '+(binding==='duplicate'?'One ID was selected twice.':success&&exact!=='111'?'Correct result despite a different program.':success?'Correct result.':'Incorrect result.')+(binding==='reversed'?' The input order is reversed.':binding==='distractor'?' The extra event was included.':'');
+  const joint=rec.queries[q][7];$('joint').hidden=!joint;
+  if(joint){
+    const [u,w,result,exactly,n]=joint;
+    const title=code>'R024'?'Reserved sample':'Development sample';
+    const tag=exactly==='1'?'Exact program.':result===truth?'Correct result from an incorrect program.':'Incorrect result.';
+    $('joint').innerHTML='<b>Exploratory check · '+title+'</b>Taking the highest combined score for two distinct IDs gives '+u+' and '+w+'. '+call('operator').answer+'('+call('field').answer+', '+u+', '+w+') → '+result+'. '+tag+(Number(n)>1?' The best pair score is tied.':'');
+  }
+  rows('stage',Object.keys(D.stage[q]).map(k=>[k,label[k]]));inspect(stage,commit)
+}
+function frame(){
+  const step=Number($('slider').value);const i=back?14-step:step;
+  const orig=rec.indices[i],t=back?rec.frames-1-orig:orig;
+  const img=$('sheet');img.style.left=-(i%5)*100+'%';img.style.top=-Math.floor(i/5)*100+'%';
+  img.alt='Sample '+(step+1)+' from '+rec.source+', source frame '+orig;
+  $('playtime').textContent='View '+(step+1)+' / 15  ·  frame '+t;
+  $('timing').textContent='Source frame '+orig+' · '+rec.seconds[i].toFixed(2)+' s';
+  const active=book.filter(e=>e.spans.some(([l,r])=>l<=t&&t<=r));
+  $('scene').textContent=active.map(e=>e.id+' · '+e.name).join(' / ')||'Outside the three selected action intervals';
+  for(const x of document.querySelectorAll('.marker'))x.style.left=Math.min(99.6,100*t/(rec.frames-1))+'%';
+}
+function inspect(s,commit=true){
+  stage=s;$('stage').value=s;
+  for(const x of document.querySelectorAll('[data-stage]')){
+    const chosen=x.dataset.stage===s;x.classList.toggle('viewing',chosen);x.setAttribute('aria-pressed',String(chosen))
+  }
+  const c=call(stage),n=stage.startsWith('text_')?0:15;
+  $('scope').textContent=code+' · slot '+c.slot+' · '+n+' images · '+c.n+' input tokens · '+(stage==='wrong_id'?'The cue names the other event.':'Fresh prompt.');
+  $('prompt').textContent=c.body;$('full').textContent=D.wrapper[n][0]+c.body+D.wrapper[n][1];
+  $('logits').innerHTML='<thead><tr><th>Token</th><th>Score</th><th>Meaning</th></tr></thead><tbody>'+c.used.map((x,i)=>'<tr class="'+(x===c.answer?'chosen':'')+'"><td><b>'+esc(x)+'</b>'+(x===c.answer?' ←':'')+(x===c.goal?' ✓':'')+'</td><td>'+c.values[i]+'</td><td>'+esc(decode(s,x))+'</td></tr>').join('')+'</tbody>';
+  const later=c.used[c.values.lastIndexOf(Math.max(...c.values))];
+  $('rawnote').textContent='← Selected '+c.answer+'   ·   ✓ Target '+c.goal+'. '+(c.tied?'Last-token tie rule selects '+later+'. ':'')+'Unrestricted first token '+JSON.stringify(c.top[1])+' (token '+c.top[0]+', score '+c.score+').';
+  if(commit){try{history.replaceState(null,'','#'+code+'/'+q+'/'+s)}catch(e){location.hash=code+'/'+q+'/'+s}}
+}
+function navigate(step){
+  const selected=$('filter').value;
+  const offset=pool.indexOf(code+'/'+q);
+  change(pool[(offset+step+pool.length)%pool.length],selected?D.cases.find(x=>x[0]===selected)[4]:stage)
+}
+function navigateManual(){
+  let mode=$('mode').value;let rel=$('relation').value;
+  if(mode.startsWith('tie'))rel='count/'+rel.split('/').pop();
+  change($('record').value+'/'+mode+'/'+rel,stage)
+}
+function loadHash(){const h=hash();change(h.slice(0,4).join('/'),h[4]||'id',false)}
+$('info').textContent=number(Object.keys(D.data).length)+' recordings · '+number(all.length)+' questions';
+$('prefix').hidden=!D.preview;
+rows('record',Object.entries(D.data).map(([k,t])=>[k,k+' · '+t.source]));
+rows('mode',Object.entries(modes));
+rows('filter',[['','All questions'],...D.cases.filter(x=>x[2]).map(([k,title,t,n])=>[k,title+' ('+number(t)+' / '+number(n)+')'])]);
+$('filter').onchange=()=>{
+  const f=$('filter').value;pool=f?all.filter(path=>sourceKey(path)[6].includes(f)):all;
+  change(f?pool[0]:code+'/'+q,f?D.cases.find(x=>x[0]===f)[4]:stage)
+};
+for(const id of ['record','mode','relation'])$(id).onchange=navigateManual;
+$('next').onclick=()=>navigate(1);$('prev').onclick=()=>navigate(-1);
+$('invert').onclick=()=>change([code,v,m,o==='min'?'max':'min'].join('/'),stage);
+$('slider').oninput=frame;
+$('stage').onchange=()=>inspect($('stage').value);
+$('evidence').addEventListener('click',e=>{
+  const b=e.target.closest('button[data-stage]');if(b){inspect(b.dataset.stage);$('inspection').scrollIntoView({block:'nearest'})}
+});
+window.addEventListener('hashchange',loadHash);loadHash();
+</script>
+</body></html>

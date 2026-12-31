@@ -1,0 +1,9650 @@
+{
+ "r0000": {
+  "id": "bear_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0001": {
+  "id": "bear_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0002": {
+  "id": "bear_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0003": {
+  "id": "bear_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0004": {
+  "id": "bear_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0005": {
+  "id": "bear_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0006": {
+  "id": "bike-packing_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0007": {
+  "id": "bike-packing_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0008": {
+  "id": "bike-packing_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0009": {
+  "id": "bike-packing_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0010": {
+  "id": "bike-packing_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0011": {
+  "id": "bike-packing_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0012": {
+  "id": "bike-packing_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0013": {
+  "id": "bike-packing_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0014": {
+  "id": "bike-packing_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0015": {
+  "id": "bike-packing_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0016": {
+  "id": "bike-packing_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0017": {
+  "id": "bike-packing_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0018": {
+  "id": "bmx-trees_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0019": {
+  "id": "bmx-trees_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0020": {
+  "id": "bmx-trees_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0021": {
+  "id": "bmx-trees_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0022": {
+  "id": "bmx-trees_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0023": {
+  "id": "bmx-trees_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0024": {
+  "id": "bmx-trees_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0025": {
+  "id": "bmx-trees_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0026": {
+  "id": "bmx-trees_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0027": {
+  "id": "bmx-trees_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0028": {
+  "id": "bmx-trees_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0029": {
+  "id": "bmx-trees_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0030": {
+  "id": "boat_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0031": {
+  "id": "boat_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0032": {
+  "id": "boat_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0033": {
+  "id": "boat_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0034": {
+  "id": "boat_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0035": {
+  "id": "boat_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0036": {
+  "id": "boxing-fisheye_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0037": {
+  "id": "boxing-fisheye_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0038": {
+  "id": "boxing-fisheye_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0039": {
+  "id": "boxing-fisheye_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0040": {
+  "id": "boxing-fisheye_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0041": {
+  "id": "boxing-fisheye_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0042": {
+  "id": "boxing-fisheye_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0043": {
+  "id": "boxing-fisheye_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0044": {
+  "id": "boxing-fisheye_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0045": {
+  "id": "boxing-fisheye_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0046": {
+  "id": "boxing-fisheye_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0047": {
+  "id": "boxing-fisheye_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0048": {
+  "id": "boxing-fisheye_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0049": {
+  "id": "boxing-fisheye_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0050": {
+  "id": "boxing-fisheye_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0051": {
+  "id": "boxing-fisheye_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0052": {
+  "id": "boxing-fisheye_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0053": {
+  "id": "boxing-fisheye_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0054": {
+  "id": "bus_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0055": {
+  "id": "bus_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0056": {
+  "id": "bus_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0057": {
+  "id": "bus_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0058": {
+  "id": "bus_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0059": {
+  "id": "bus_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0060": {
+  "id": "camel_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0061": {
+  "id": "camel_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0062": {
+  "id": "camel_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0063": {
+  "id": "camel_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0064": {
+  "id": "camel_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0065": {
+  "id": "camel_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0066": {
+  "id": "car-roundabout_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0067": {
+  "id": "car-roundabout_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0068": {
+  "id": "car-roundabout_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0069": {
+  "id": "car-roundabout_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0070": {
+  "id": "car-roundabout_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0071": {
+  "id": "car-roundabout_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0072": {
+  "id": "car-shadow_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0073": {
+  "id": "car-shadow_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0074": {
+  "id": "car-shadow_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0075": {
+  "id": "car-shadow_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0076": {
+  "id": "car-shadow_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0077": {
+  "id": "car-shadow_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0078": {
+  "id": "car-turn_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0079": {
+  "id": "car-turn_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0080": {
+  "id": "car-turn_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0081": {
+  "id": "car-turn_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0082": {
+  "id": "car-turn_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0083": {
+  "id": "car-turn_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0084": {
+  "id": "cat-girl_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0085": {
+  "id": "cat-girl_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0086": {
+  "id": "cat-girl_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0087": {
+  "id": "cat-girl_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0088": {
+  "id": "cat-girl_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0089": {
+  "id": "cat-girl_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0090": {
+  "id": "classic-car_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0091": {
+  "id": "classic-car_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0092": {
+  "id": "classic-car_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0093": {
+  "id": "classic-car_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0094": {
+  "id": "classic-car_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0095": {
+  "id": "classic-car_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0096": {
+  "id": "classic-car_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0097": {
+  "id": "classic-car_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0098": {
+  "id": "classic-car_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0099": {
+  "id": "classic-car_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0100": {
+  "id": "classic-car_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0101": {
+  "id": "classic-car_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0102": {
+  "id": "color-run_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0103": {
+  "id": "color-run_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0104": {
+  "id": "color-run_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0105": {
+  "id": "color-run_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0106": {
+  "id": "color-run_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0107": {
+  "id": "color-run_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0108": {
+  "id": "color-run_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0109": {
+  "id": "color-run_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0110": {
+  "id": "color-run_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0111": {
+  "id": "color-run_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0112": {
+  "id": "color-run_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0113": {
+  "id": "color-run_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0114": {
+  "id": "cows_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0115": {
+  "id": "cows_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0116": {
+  "id": "cows_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0117": {
+  "id": "cows_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0118": {
+  "id": "cows_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0119": {
+  "id": "cows_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0120": {
+  "id": "crossing_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0121": {
+  "id": "crossing_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0122": {
+  "id": "crossing_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0123": {
+  "id": "crossing_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0124": {
+  "id": "crossing_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0125": {
+  "id": "crossing_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0126": {
+  "id": "crossing_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0127": {
+  "id": "crossing_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0128": {
+  "id": "crossing_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0129": {
+  "id": "crossing_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0130": {
+  "id": "crossing_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0131": {
+  "id": "crossing_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0132": {
+  "id": "crossing_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0133": {
+  "id": "crossing_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0134": {
+  "id": "crossing_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0135": {
+  "id": "crossing_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0136": {
+  "id": "crossing_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0137": {
+  "id": "crossing_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0138": {
+  "id": "dance-jump_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0139": {
+  "id": "dance-jump_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0140": {
+  "id": "dance-jump_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0141": {
+  "id": "dance-jump_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0142": {
+  "id": "dance-jump_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0143": {
+  "id": "dance-jump_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0144": {
+  "id": "dance-twirl_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0145": {
+  "id": "dance-twirl_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0146": {
+  "id": "dance-twirl_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0147": {
+  "id": "dance-twirl_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0148": {
+  "id": "dance-twirl_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0149": {
+  "id": "dance-twirl_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0150": {
+  "id": "dancing_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0151": {
+  "id": "dancing_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0152": {
+  "id": "dancing_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0153": {
+  "id": "dancing_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0154": {
+  "id": "dancing_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0155": {
+  "id": "dancing_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0156": {
+  "id": "dancing_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0157": {
+  "id": "dancing_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0158": {
+  "id": "dancing_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0159": {
+  "id": "dancing_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0160": {
+  "id": "dancing_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0161": {
+  "id": "dancing_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0162": {
+  "id": "dancing_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0163": {
+  "id": "dancing_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0164": {
+  "id": "dancing_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0165": {
+  "id": "dancing_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0166": {
+  "id": "dancing_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0167": {
+  "id": "dancing_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0168": {
+  "id": "disc-jockey_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0169": {
+  "id": "disc-jockey_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0170": {
+  "id": "disc-jockey_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0171": {
+  "id": "disc-jockey_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0172": {
+  "id": "disc-jockey_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0173": {
+  "id": "disc-jockey_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0174": {
+  "id": "dog_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0175": {
+  "id": "dog_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0176": {
+  "id": "dog_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0177": {
+  "id": "dog_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0178": {
+  "id": "dog_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0179": {
+  "id": "dog_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0180": {
+  "id": "dog-agility_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0181": {
+  "id": "dog-agility_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0182": {
+  "id": "dog-agility_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0183": {
+  "id": "dog-agility_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0184": {
+  "id": "dog-agility_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0185": {
+  "id": "dog-agility_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0186": {
+  "id": "dog-gooses_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0187": {
+  "id": "dog-gooses_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0188": {
+  "id": "dog-gooses_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0189": {
+  "id": "dog-gooses_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0190": {
+  "id": "dog-gooses_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0191": {
+  "id": "dog-gooses_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0192": {
+  "id": "dog-gooses_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0193": {
+  "id": "dog-gooses_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0194": {
+  "id": "dog-gooses_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0195": {
+  "id": "dog-gooses_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0196": {
+  "id": "dog-gooses_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0197": {
+  "id": "dog-gooses_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0198": {
+  "id": "dog-gooses_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0199": {
+  "id": "dog-gooses_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0200": {
+  "id": "dog-gooses_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0201": {
+  "id": "dog-gooses_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0202": {
+  "id": "dog-gooses_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0203": {
+  "id": "dog-gooses_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0204": {
+  "id": "dog-gooses_4",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0205": {
+  "id": "dog-gooses_4",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0206": {
+  "id": "dog-gooses_4",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0207": {
+  "id": "dog-gooses_4",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0208": {
+  "id": "dog-gooses_4",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0209": {
+  "id": "dog-gooses_4",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0210": {
+  "id": "dog-gooses_5",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0211": {
+  "id": "dog-gooses_5",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0212": {
+  "id": "dog-gooses_5",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0213": {
+  "id": "dog-gooses_5",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0214": {
+  "id": "dog-gooses_5",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0215": {
+  "id": "dog-gooses_5",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0216": {
+  "id": "dogs-jump_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0217": {
+  "id": "dogs-jump_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0218": {
+  "id": "dogs-jump_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0219": {
+  "id": "dogs-jump_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0220": {
+  "id": "dogs-jump_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0221": {
+  "id": "dogs-jump_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0222": {
+  "id": "dogs-jump_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0223": {
+  "id": "dogs-jump_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0224": {
+  "id": "dogs-jump_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0225": {
+  "id": "dogs-jump_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0226": {
+  "id": "dogs-jump_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0227": {
+  "id": "dogs-jump_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0228": {
+  "id": "dogs-scale_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0229": {
+  "id": "dogs-scale_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0230": {
+  "id": "dogs-scale_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0231": {
+  "id": "dogs-scale_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0232": {
+  "id": "dogs-scale_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0233": {
+  "id": "dogs-scale_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0234": {
+  "id": "dogs-scale_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0235": {
+  "id": "dogs-scale_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0236": {
+  "id": "dogs-scale_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0237": {
+  "id": "dogs-scale_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0238": {
+  "id": "dogs-scale_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0239": {
+  "id": "dogs-scale_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0240": {
+  "id": "dogs-scale_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0241": {
+  "id": "dogs-scale_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0242": {
+  "id": "dogs-scale_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0243": {
+  "id": "dogs-scale_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0244": {
+  "id": "dogs-scale_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0245": {
+  "id": "dogs-scale_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0246": {
+  "id": "dogs-scale_4",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0247": {
+  "id": "dogs-scale_4",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0248": {
+  "id": "dogs-scale_4",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0249": {
+  "id": "dogs-scale_4",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0250": {
+  "id": "dogs-scale_4",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0251": {
+  "id": "dogs-scale_4",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0252": {
+  "id": "drift-chicane_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0253": {
+  "id": "drift-chicane_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0254": {
+  "id": "drift-chicane_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0255": {
+  "id": "drift-chicane_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0256": {
+  "id": "drift-chicane_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0257": {
+  "id": "drift-chicane_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0258": {
+  "id": "drift-straight_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0259": {
+  "id": "drift-straight_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0260": {
+  "id": "drift-straight_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0261": {
+  "id": "drift-straight_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0262": {
+  "id": "drift-straight_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0263": {
+  "id": "drift-straight_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0264": {
+  "id": "drift-turn_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0265": {
+  "id": "drift-turn_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0266": {
+  "id": "drift-turn_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0267": {
+  "id": "drift-turn_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0268": {
+  "id": "drift-turn_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0269": {
+  "id": "drift-turn_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0270": {
+  "id": "drone_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0271": {
+  "id": "drone_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0272": {
+  "id": "drone_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0273": {
+  "id": "drone_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0274": {
+  "id": "drone_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0275": {
+  "id": "drone_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0276": {
+  "id": "goat_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0277": {
+  "id": "goat_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0278": {
+  "id": "goat_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0279": {
+  "id": "goat_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0280": {
+  "id": "goat_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0281": {
+  "id": "goat_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0282": {
+  "id": "gold-fish_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0283": {
+  "id": "gold-fish_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0284": {
+  "id": "gold-fish_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0285": {
+  "id": "gold-fish_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0286": {
+  "id": "gold-fish_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0287": {
+  "id": "gold-fish_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0288": {
+  "id": "gold-fish_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0289": {
+  "id": "gold-fish_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0290": {
+  "id": "gold-fish_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0291": {
+  "id": "gold-fish_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0292": {
+  "id": "gold-fish_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0293": {
+  "id": "gold-fish_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0294": {
+  "id": "gold-fish_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0295": {
+  "id": "gold-fish_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0296": {
+  "id": "gold-fish_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0297": {
+  "id": "gold-fish_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0298": {
+  "id": "gold-fish_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0299": {
+  "id": "gold-fish_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0300": {
+  "id": "gold-fish_4",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0301": {
+  "id": "gold-fish_4",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0302": {
+  "id": "gold-fish_4",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0303": {
+  "id": "gold-fish_4",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0304": {
+  "id": "gold-fish_4",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0305": {
+  "id": "gold-fish_4",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0306": {
+  "id": "gold-fish_5",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0307": {
+  "id": "gold-fish_5",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0308": {
+  "id": "gold-fish_5",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0309": {
+  "id": "gold-fish_5",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0310": {
+  "id": "gold-fish_5",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0311": {
+  "id": "gold-fish_5",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0312": {
+  "id": "hockey_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0313": {
+  "id": "hockey_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0314": {
+  "id": "hockey_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0315": {
+  "id": "hockey_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0316": {
+  "id": "hockey_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0317": {
+  "id": "hockey_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0318": {
+  "id": "hockey_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0319": {
+  "id": "hockey_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0320": {
+  "id": "hockey_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0321": {
+  "id": "hockey_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0322": {
+  "id": "hockey_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0323": {
+  "id": "hockey_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0324": {
+  "id": "horsejump-high_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0325": {
+  "id": "horsejump-high_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0326": {
+  "id": "horsejump-high_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0327": {
+  "id": "horsejump-high_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0328": {
+  "id": "horsejump-high_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0329": {
+  "id": "horsejump-high_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0330": {
+  "id": "horsejump-high_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0331": {
+  "id": "horsejump-high_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0332": {
+  "id": "horsejump-high_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0333": {
+  "id": "horsejump-high_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0334": {
+  "id": "horsejump-high_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0335": {
+  "id": "horsejump-high_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0336": {
+  "id": "horsejump-low_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0337": {
+  "id": "horsejump-low_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0338": {
+  "id": "horsejump-low_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0339": {
+  "id": "horsejump-low_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0340": {
+  "id": "horsejump-low_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0341": {
+  "id": "horsejump-low_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0342": {
+  "id": "horsejump-low_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0343": {
+  "id": "horsejump-low_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0344": {
+  "id": "horsejump-low_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0345": {
+  "id": "horsejump-low_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0346": {
+  "id": "horsejump-low_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0347": {
+  "id": "horsejump-low_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0348": {
+  "id": "india_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0349": {
+  "id": "india_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0350": {
+  "id": "india_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0351": {
+  "id": "india_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0352": {
+  "id": "india_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0353": {
+  "id": "india_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0354": {
+  "id": "judo_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0355": {
+  "id": "judo_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0356": {
+  "id": "judo_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0357": {
+  "id": "judo_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0358": {
+  "id": "judo_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0359": {
+  "id": "judo_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0360": {
+  "id": "kid-football_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0361": {
+  "id": "kid-football_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0362": {
+  "id": "kid-football_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0363": {
+  "id": "kid-football_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0364": {
+  "id": "kid-football_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0365": {
+  "id": "kid-football_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0366": {
+  "id": "kid-football_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0367": {
+  "id": "kid-football_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0368": {
+  "id": "kid-football_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0369": {
+  "id": "kid-football_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0370": {
+  "id": "kid-football_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0371": {
+  "id": "kid-football_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0372": {
+  "id": "kite-surf_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0373": {
+  "id": "kite-surf_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0374": {
+  "id": "kite-surf_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0375": {
+  "id": "kite-surf_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0376": {
+  "id": "kite-surf_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0377": {
+  "id": "kite-surf_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0378": {
+  "id": "kite-surf_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0379": {
+  "id": "kite-surf_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0380": {
+  "id": "kite-surf_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0381": {
+  "id": "kite-surf_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0382": {
+  "id": "kite-surf_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0383": {
+  "id": "kite-surf_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0384": {
+  "id": "kite-walk_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0385": {
+  "id": "kite-walk_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0386": {
+  "id": "kite-walk_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0387": {
+  "id": "kite-walk_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0388": {
+  "id": "kite-walk_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0389": {
+  "id": "kite-walk_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0390": {
+  "id": "koala_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0391": {
+  "id": "koala_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0392": {
+  "id": "koala_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0393": {
+  "id": "koala_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0394": {
+  "id": "koala_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0395": {
+  "id": "koala_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0396": {
+  "id": "lab-coat_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0397": {
+  "id": "lab-coat_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0398": {
+  "id": "lab-coat_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0399": {
+  "id": "lab-coat_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0400": {
+  "id": "lab-coat_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0401": {
+  "id": "lab-coat_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0402": {
+  "id": "lab-coat_4",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0403": {
+  "id": "lab-coat_4",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0404": {
+  "id": "lab-coat_4",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0405": {
+  "id": "lab-coat_4",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0406": {
+  "id": "lab-coat_4",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0407": {
+  "id": "lab-coat_4",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0408": {
+  "id": "lab-coat_5",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0409": {
+  "id": "lab-coat_5",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0410": {
+  "id": "lab-coat_5",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0411": {
+  "id": "lab-coat_5",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0412": {
+  "id": "lab-coat_5",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0413": {
+  "id": "lab-coat_5",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0414": {
+  "id": "lindy-hop_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0415": {
+  "id": "lindy-hop_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0416": {
+  "id": "lindy-hop_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0417": {
+  "id": "lindy-hop_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0418": {
+  "id": "lindy-hop_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0419": {
+  "id": "lindy-hop_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0420": {
+  "id": "lindy-hop_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0421": {
+  "id": "lindy-hop_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0422": {
+  "id": "lindy-hop_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0423": {
+  "id": "lindy-hop_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0424": {
+  "id": "lindy-hop_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0425": {
+  "id": "lindy-hop_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0426": {
+  "id": "lindy-hop_5",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0427": {
+  "id": "lindy-hop_5",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0428": {
+  "id": "lindy-hop_5",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0429": {
+  "id": "lindy-hop_5",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0430": {
+  "id": "lindy-hop_5",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0431": {
+  "id": "lindy-hop_5",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0432": {
+  "id": "lindy-hop_7",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0433": {
+  "id": "lindy-hop_7",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0434": {
+  "id": "lindy-hop_7",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0435": {
+  "id": "lindy-hop_7",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0436": {
+  "id": "lindy-hop_7",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0437": {
+  "id": "lindy-hop_7",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0438": {
+  "id": "lindy-hop_8",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0439": {
+  "id": "lindy-hop_8",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0440": {
+  "id": "lindy-hop_8",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0441": {
+  "id": "lindy-hop_8",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0442": {
+  "id": "lindy-hop_8",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0443": {
+  "id": "lindy-hop_8",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0444": {
+  "id": "loading_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0445": {
+  "id": "loading_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0446": {
+  "id": "loading_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0447": {
+  "id": "loading_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0448": {
+  "id": "loading_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0449": {
+  "id": "loading_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0450": {
+  "id": "loading_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0451": {
+  "id": "loading_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0452": {
+  "id": "loading_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0453": {
+  "id": "loading_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0454": {
+  "id": "loading_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0455": {
+  "id": "loading_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0456": {
+  "id": "loading_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0457": {
+  "id": "loading_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0458": {
+  "id": "loading_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0459": {
+  "id": "loading_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0460": {
+  "id": "loading_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0461": {
+  "id": "loading_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0462": {
+  "id": "longboard_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0463": {
+  "id": "longboard_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0464": {
+  "id": "longboard_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0465": {
+  "id": "longboard_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0466": {
+  "id": "longboard_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0467": {
+  "id": "longboard_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0468": {
+  "id": "longboard_4",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0469": {
+  "id": "longboard_4",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0470": {
+  "id": "longboard_4",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0471": {
+  "id": "longboard_4",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0472": {
+  "id": "longboard_4",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0473": {
+  "id": "longboard_4",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0474": {
+  "id": "mallard-fly_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0475": {
+  "id": "mallard-fly_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0476": {
+  "id": "mallard-fly_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0477": {
+  "id": "mallard-fly_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0478": {
+  "id": "mallard-fly_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0479": {
+  "id": "mallard-fly_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0480": {
+  "id": "mbike-trick_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0481": {
+  "id": "mbike-trick_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0482": {
+  "id": "mbike-trick_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0483": {
+  "id": "mbike-trick_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0484": {
+  "id": "mbike-trick_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0485": {
+  "id": "mbike-trick_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0486": {
+  "id": "mbike-trick_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0487": {
+  "id": "mbike-trick_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0488": {
+  "id": "mbike-trick_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0489": {
+  "id": "mbike-trick_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0490": {
+  "id": "mbike-trick_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0491": {
+  "id": "mbike-trick_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0492": {
+  "id": "motocross-bumps_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0493": {
+  "id": "motocross-bumps_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0494": {
+  "id": "motocross-bumps_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0495": {
+  "id": "motocross-bumps_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0496": {
+  "id": "motocross-bumps_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0497": {
+  "id": "motocross-bumps_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0498": {
+  "id": "motocross-bumps_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0499": {
+  "id": "motocross-bumps_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0500": {
+  "id": "motocross-bumps_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0501": {
+  "id": "motocross-bumps_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0502": {
+  "id": "motocross-bumps_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0503": {
+  "id": "motocross-bumps_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0504": {
+  "id": "motocross-jump_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0505": {
+  "id": "motocross-jump_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0506": {
+  "id": "motocross-jump_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0507": {
+  "id": "motocross-jump_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0508": {
+  "id": "motocross-jump_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0509": {
+  "id": "motocross-jump_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0510": {
+  "id": "motocross-jump_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0511": {
+  "id": "motocross-jump_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0512": {
+  "id": "motocross-jump_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0513": {
+  "id": "motocross-jump_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0514": {
+  "id": "motocross-jump_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0515": {
+  "id": "motocross-jump_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0516": {
+  "id": "motorbike_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0517": {
+  "id": "motorbike_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0518": {
+  "id": "motorbike_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0519": {
+  "id": "motorbike_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0520": {
+  "id": "motorbike_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0521": {
+  "id": "motorbike_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0522": {
+  "id": "motorbike_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0523": {
+  "id": "motorbike_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0524": {
+  "id": "motorbike_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0525": {
+  "id": "motorbike_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0526": {
+  "id": "motorbike_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0527": {
+  "id": "motorbike_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0528": {
+  "id": "motorbike_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0529": {
+  "id": "motorbike_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0530": {
+  "id": "motorbike_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0531": {
+  "id": "motorbike_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0532": {
+  "id": "motorbike_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0533": {
+  "id": "motorbike_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0534": {
+  "id": "night-race_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0535": {
+  "id": "night-race_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0536": {
+  "id": "night-race_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0537": {
+  "id": "night-race_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0538": {
+  "id": "night-race_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0539": {
+  "id": "night-race_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0540": {
+  "id": "night-race_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0541": {
+  "id": "night-race_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0542": {
+  "id": "night-race_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0543": {
+  "id": "night-race_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0544": {
+  "id": "night-race_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0545": {
+  "id": "night-race_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0546": {
+  "id": "paragliding_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0547": {
+  "id": "paragliding_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0548": {
+  "id": "paragliding_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0549": {
+  "id": "paragliding_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0550": {
+  "id": "paragliding_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0551": {
+  "id": "paragliding_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0552": {
+  "id": "paragliding-launch_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0553": {
+  "id": "paragliding-launch_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0554": {
+  "id": "paragliding-launch_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0555": {
+  "id": "paragliding-launch_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0556": {
+  "id": "paragliding-launch_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0557": {
+  "id": "paragliding-launch_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0558": {
+  "id": "parkour_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0559": {
+  "id": "parkour_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0560": {
+  "id": "parkour_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0561": {
+  "id": "parkour_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0562": {
+  "id": "parkour_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0563": {
+  "id": "parkour_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0564": {
+  "id": "pigs_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0565": {
+  "id": "pigs_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0566": {
+  "id": "pigs_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0567": {
+  "id": "pigs_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0568": {
+  "id": "pigs_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0569": {
+  "id": "pigs_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0570": {
+  "id": "planes-water_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0571": {
+  "id": "planes-water_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0572": {
+  "id": "planes-water_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0573": {
+  "id": "planes-water_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0574": {
+  "id": "planes-water_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0575": {
+  "id": "planes-water_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0576": {
+  "id": "rollerblade_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0577": {
+  "id": "rollerblade_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0578": {
+  "id": "rollerblade_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0579": {
+  "id": "rollerblade_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0580": {
+  "id": "rollerblade_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0581": {
+  "id": "rollerblade_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0582": {
+  "id": "schoolgirls_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0583": {
+  "id": "schoolgirls_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0584": {
+  "id": "schoolgirls_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0585": {
+  "id": "schoolgirls_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0586": {
+  "id": "schoolgirls_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0587": {
+  "id": "schoolgirls_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0588": {
+  "id": "schoolgirls_4",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0589": {
+  "id": "schoolgirls_4",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0590": {
+  "id": "schoolgirls_4",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0591": {
+  "id": "schoolgirls_4",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0592": {
+  "id": "schoolgirls_4",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0593": {
+  "id": "schoolgirls_4",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0594": {
+  "id": "schoolgirls_5",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0595": {
+  "id": "schoolgirls_5",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0596": {
+  "id": "schoolgirls_5",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0597": {
+  "id": "schoolgirls_5",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0598": {
+  "id": "schoolgirls_5",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0599": {
+  "id": "schoolgirls_5",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0600": {
+  "id": "schoolgirls_6",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0601": {
+  "id": "schoolgirls_6",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0602": {
+  "id": "schoolgirls_6",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0603": {
+  "id": "schoolgirls_6",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0604": {
+  "id": "schoolgirls_6",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0605": {
+  "id": "schoolgirls_6",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0606": {
+  "id": "schoolgirls_7",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0607": {
+  "id": "schoolgirls_7",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0608": {
+  "id": "schoolgirls_7",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0609": {
+  "id": "schoolgirls_7",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0610": {
+  "id": "schoolgirls_7",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0611": {
+  "id": "schoolgirls_7",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0612": {
+  "id": "scooter-black_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0613": {
+  "id": "scooter-black_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0614": {
+  "id": "scooter-black_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0615": {
+  "id": "scooter-black_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0616": {
+  "id": "scooter-black_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0617": {
+  "id": "scooter-black_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0618": {
+  "id": "scooter-black_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0619": {
+  "id": "scooter-black_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0620": {
+  "id": "scooter-black_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0621": {
+  "id": "scooter-black_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0622": {
+  "id": "scooter-black_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0623": {
+  "id": "scooter-black_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0624": {
+  "id": "scooter-gray_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0625": {
+  "id": "scooter-gray_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0626": {
+  "id": "scooter-gray_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0627": {
+  "id": "scooter-gray_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0628": {
+  "id": "scooter-gray_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0629": {
+  "id": "scooter-gray_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0630": {
+  "id": "scooter-gray_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0631": {
+  "id": "scooter-gray_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0632": {
+  "id": "scooter-gray_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0633": {
+  "id": "scooter-gray_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0634": {
+  "id": "scooter-gray_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0635": {
+  "id": "scooter-gray_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0636": {
+  "id": "sheep_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0637": {
+  "id": "sheep_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0638": {
+  "id": "sheep_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0639": {
+  "id": "sheep_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0640": {
+  "id": "sheep_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0641": {
+  "id": "sheep_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0642": {
+  "id": "sheep_5",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0643": {
+  "id": "sheep_5",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0644": {
+  "id": "sheep_5",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0645": {
+  "id": "sheep_5",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0646": {
+  "id": "sheep_5",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0647": {
+  "id": "sheep_5",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0648": {
+  "id": "shooting_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0649": {
+  "id": "shooting_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0650": {
+  "id": "shooting_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0651": {
+  "id": "shooting_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0652": {
+  "id": "shooting_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0653": {
+  "id": "shooting_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0654": {
+  "id": "shooting_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0655": {
+  "id": "shooting_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0656": {
+  "id": "shooting_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0657": {
+  "id": "shooting_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0658": {
+  "id": "shooting_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0659": {
+  "id": "shooting_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0660": {
+  "id": "shooting_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0661": {
+  "id": "shooting_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0662": {
+  "id": "shooting_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0663": {
+  "id": "shooting_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0664": {
+  "id": "shooting_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0665": {
+  "id": "shooting_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0666": {
+  "id": "skate-park_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0667": {
+  "id": "skate-park_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0668": {
+  "id": "skate-park_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0669": {
+  "id": "skate-park_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0670": {
+  "id": "skate-park_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0671": {
+  "id": "skate-park_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0672": {
+  "id": "snowboard_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0673": {
+  "id": "snowboard_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0674": {
+  "id": "snowboard_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0675": {
+  "id": "snowboard_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0676": {
+  "id": "snowboard_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0677": {
+  "id": "snowboard_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0678": {
+  "id": "soapbox_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0679": {
+  "id": "soapbox_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0680": {
+  "id": "soapbox_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0681": {
+  "id": "soapbox_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0682": {
+  "id": "soapbox_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0683": {
+  "id": "soapbox_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0684": {
+  "id": "soapbox_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0685": {
+  "id": "soapbox_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0686": {
+  "id": "soapbox_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0687": {
+  "id": "soapbox_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0688": {
+  "id": "soapbox_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0689": {
+  "id": "soapbox_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0690": {
+  "id": "soapbox_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0691": {
+  "id": "soapbox_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0692": {
+  "id": "soapbox_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0693": {
+  "id": "soapbox_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0694": {
+  "id": "soapbox_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0695": {
+  "id": "soapbox_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0696": {
+  "id": "soccerball_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0697": {
+  "id": "soccerball_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0698": {
+  "id": "soccerball_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0699": {
+  "id": "soccerball_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0700": {
+  "id": "soccerball_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0701": {
+  "id": "soccerball_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0702": {
+  "id": "stroller_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0703": {
+  "id": "stroller_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0704": {
+  "id": "stroller_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0705": {
+  "id": "stroller_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0706": {
+  "id": "stroller_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0707": {
+  "id": "stroller_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0708": {
+  "id": "stroller_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0709": {
+  "id": "stroller_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0710": {
+  "id": "stroller_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0711": {
+  "id": "stroller_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0712": {
+  "id": "stroller_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0713": {
+  "id": "stroller_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0714": {
+  "id": "stunt_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0715": {
+  "id": "stunt_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0716": {
+  "id": "stunt_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0717": {
+  "id": "stunt_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0718": {
+  "id": "stunt_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0719": {
+  "id": "stunt_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0720": {
+  "id": "swing_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0721": {
+  "id": "swing_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0722": {
+  "id": "swing_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0723": {
+  "id": "swing_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0724": {
+  "id": "swing_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0725": {
+  "id": "swing_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0726": {
+  "id": "swing_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0727": {
+  "id": "swing_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0728": {
+  "id": "swing_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0729": {
+  "id": "swing_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0730": {
+  "id": "swing_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0731": {
+  "id": "swing_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0732": {
+  "id": "tractor-sand_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0733": {
+  "id": "tractor-sand_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0734": {
+  "id": "tractor-sand_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0735": {
+  "id": "tractor-sand_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0736": {
+  "id": "tractor-sand_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0737": {
+  "id": "tractor-sand_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0738": {
+  "id": "tractor-sand_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0739": {
+  "id": "tractor-sand_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0740": {
+  "id": "tractor-sand_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0741": {
+  "id": "tractor-sand_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0742": {
+  "id": "tractor-sand_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0743": {
+  "id": "tractor-sand_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0744": {
+  "id": "train_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0745": {
+  "id": "train_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0746": {
+  "id": "train_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0747": {
+  "id": "train_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0748": {
+  "id": "train_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0749": {
+  "id": "train_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0750": {
+  "id": "train_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0751": {
+  "id": "train_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0752": {
+  "id": "train_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0753": {
+  "id": "train_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0754": {
+  "id": "train_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0755": {
+  "id": "train_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0756": {
+  "id": "train_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0757": {
+  "id": "train_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0758": {
+  "id": "train_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0759": {
+  "id": "train_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0760": {
+  "id": "train_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0761": {
+  "id": "train_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0762": {
+  "id": "train_4",
+  "task": "direction",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0763": {
+  "id": "train_4",
+  "task": "direction",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "down",
+   "up"
+  ]
+ },
+ "r0764": {
+  "id": "train_4",
+  "task": "swapped",
+  "rev": false,
+  "axis": 1,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0765": {
+  "id": "train_4",
+  "task": "swapped",
+  "rev": true,
+  "axis": 1,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "up",
+   "down"
+  ]
+ },
+ "r0766": {
+  "id": "train_4",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 1,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0767": {
+  "id": "train_4",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 1,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0768": {
+  "id": "tuk-tuk_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0769": {
+  "id": "tuk-tuk_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0770": {
+  "id": "tuk-tuk_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0771": {
+  "id": "tuk-tuk_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0772": {
+  "id": "tuk-tuk_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0773": {
+  "id": "tuk-tuk_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0774": {
+  "id": "tuk-tuk_3",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0775": {
+  "id": "tuk-tuk_3",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0776": {
+  "id": "tuk-tuk_3",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0777": {
+  "id": "tuk-tuk_3",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0778": {
+  "id": "tuk-tuk_3",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0779": {
+  "id": "tuk-tuk_3",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0780": {
+  "id": "upside-down_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0781": {
+  "id": "upside-down_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0782": {
+  "id": "upside-down_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0783": {
+  "id": "upside-down_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0784": {
+  "id": "upside-down_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0785": {
+  "id": "upside-down_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0786": {
+  "id": "upside-down_2",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0787": {
+  "id": "upside-down_2",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0788": {
+  "id": "upside-down_2",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0789": {
+  "id": "upside-down_2",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0790": {
+  "id": "upside-down_2",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0791": {
+  "id": "upside-down_2",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0792": {
+  "id": "varanus-cage_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0793": {
+  "id": "varanus-cage_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0794": {
+  "id": "varanus-cage_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0795": {
+  "id": "varanus-cage_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0796": {
+  "id": "varanus-cage_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0797": {
+  "id": "varanus-cage_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "first frame",
+   "last frame"
+  ]
+ },
+ "r0798": {
+  "id": "walking_1",
+  "task": "direction",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0799": {
+  "id": "walking_1",
+  "task": "direction",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "right",
+   "left"
+  ]
+ },
+ "r0800": {
+  "id": "walking_1",
+  "task": "swapped",
+  "rev": false,
+  "axis": 0,
+  "truth": "B",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0801": {
+  "id": "walking_1",
+  "task": "swapped",
+  "rev": true,
+  "axis": 0,
+  "truth": "A",
+  "positive": "B",
+  "opts": [
+   "left",
+   "right"
+  ]
+ },
+ "r0802": {
+  "id": "walking_1",
+  "task": "endpoint",
+  "rev": false,
+  "axis": 0,
+  "truth": "A",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ },
+ "r0803": {
+  "id": "walking_1",
+  "task": "endpoint",
+  "rev": true,
+  "axis": 0,
+  "truth": "B",
+  "positive": "A",
+  "opts": [
+   "last frame",
+   "first frame"
+  ]
+ }
+}

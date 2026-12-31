@@ -1,0 +1,54 @@
+% Main file for Overleaf, pdfLaTeX or Tectonic. All tables are already typeset.
+\documentclass[11pt,a4paper,oneside]{article}
+\input{style}
+\begin{document}
+\bodytext
+\input{front}
+\input{research-story}
+\input{research-decisions}
+\input{research-design}
+\input{research-training}
+\input{research-reproduction}
+\newpart{ledger}{Experimental record}
+\anchorname{studylist}{Index of experiments}
+\eyebrow{FIELD GUIDE \quad 01--39}
+\bigt{Find an experiment}
+{\sffamily\fontsize{10.1}{12.1}\selectfont\color{Slate}Choose a title to read its setup, result and limits. E20 was superseded before testing.\par}
+\begingroup\setlength{\parskip}{0.7pt}\input{study-index}\endgroup
+\input{studies}
+\newpart{tables}{Recounted results}
+\input{research-countkey}
+\clearpage
+\anchorname{counts}{All 146 result checks}
+\eyebrow{NUMERICAL APPENDIX}
+\bigt{All 146 result checks}
+\smallbody
+Each line is one check from the project audit. The number in the third column applies to \emph{each} count in that row. A check can concern answers, visibility, incorrect choices or a change in score. Read the measure before comparing. The same videos occur in several rows. Never sum across rows to estimate a total success rate.
+
+Select the study number to return to its explanation. Each C number links to the underlying file in the private repository. The \repo{evidence/comparisons.csv}{machine-readable table} preserves the original labels. See the \jump{countkey}{key on page \pageref{countkey}} for the letter codes and expanded names. Lowercase x and y refer to horizontal and vertical motion. An ID is an event identifier. Exact means both parts of the requested rule were correct when the study required a rule.
+
+\begingroup
+\sffamily\fontsize{9.6}{12.15}\selectfont\setlength{\tabcolsep}{4pt}\setlength{\LTpre}{5pt}\setlength{\LTpost}{2pt}\setlength{\parskip}{0pt}\arrayrulecolor{Line}
+\renewcommand{\arraystretch}{1.1}
+\begin{longtable}{@{}P{28pt}P{107pt}rP{262pt}@{}}
+\toprule
+\headcell{Study} & \headcell{What was counted} & \headcell{Each} & \headcell{Condition and count}\\
+\midrule
+\endfirsthead
+\toprule
+\headcell{Study} & \headcell{What was counted} & \headcell{Each} & \headcell{Condition and count}\\
+\midrule
+\endhead
+\endfoot
+\input{counts}
+\end{longtable}
+\endgroup
+\sub{Why several counts refer to the same 160 videos}
+\smallbody
+E39 gives each recording six versions of an earlier and later question. The 960 observations for starts are pairs. The 3,840 include starts, finishes, active time and occurrence counts. \emph{Every start ID} counts whole recordings passing all six start pairs. The 640-pair replay keeps only two older wordings.
+
+Separate requests ask for the two decisions independently. A prefix starts the second answer with the first decision. A reminder puts that decision in the next question. Joint asks for one combined rule. Direct asks only for an event ID, so the rule is unknown. The names condition withholds both the numeric table and the pictures.
+
+\pageend{Read the \jump{fluency}{main comparison}, \jump{stress}{different response formats} and \jump{direct}{picture substitution check}. Each reuses the same test recordings.}
+\input{research-sources}
+\end{document}

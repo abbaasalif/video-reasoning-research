@@ -1,0 +1,6 @@
+{"utc": "2026-12-28T16:50:24.628474+00:00", "tag": "v28y  legacy", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-28T16:50:25.266437+00:00", "tag": "v28y  guided", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-28T16:50:27.191604+00:00", "tag": "v28y  real", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-28T16:50:28.476512+00:00", "tag": "v28y  uniform", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-28T16:50:30.393904+00:00", "tag": "v28y  timeline", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-28T16:50:39.216547+00:00", "tag": "v28y  legacy", "status": 0, "reason": "ReadTimeout", "attempt": 2}

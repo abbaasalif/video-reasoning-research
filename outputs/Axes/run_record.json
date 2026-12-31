@@ -1,0 +1,72 @@
+{
+  "study": "E36 Axes",
+  "date_utc": "2026-12-29",
+  "status": "complete",
+  "service": "Google Colab",
+  "gpu": "NVIDIA L4",
+  "unmodified_remote_metadata": "runtime.json",
+  "log": "run.log",
+  "setup": [
+    "The initial L4 CLI request ended without a live assignment.",
+    "Colab offered an empty T4 instead of L4 on reconnect. It was terminated before uploading any study data.",
+    "An A100 request initially encountered the single-session limit. Once the unused fallback was gone, Colab assigned an approved NVIDIA L4.",
+    "On recovery, a second CLI allocation attempt ended without an assignment. An empty T4 substituted for an L4 was released. A subsequent notebook request yielded a second L4.",
+    "The CLI verified both assigned GPUs. The job checked each device and all 164 transferred study files before scoring. Neither T4 ran any study decisions."
+  ],
+  "transfer_event": {
+    "utc": "2026-12-29T07:18:46Z",
+    "issue": "A download returned FileNotFoundError about one hour into the run. The same L4 assignment and its reader were still active.",
+    "resolution": "The normal CLI session path refreshed access. The helper now uses state.get_session for automatic renewal. Verified the 72-recording checkpoint, including the identical first 56 records. This first download failure did not interrupt inference."
+  },
+  "interruption": {
+    "utc_observed": "2026-12-29T07:51:37Z",
+    "confirmed_no_active_assignment": "2026-12-29T07:52:28Z",
+    "reason": "Colab reported that the first runtime disconnected due to inactivity. The original launcher returned after starting a background reader. Previously downloaded results end at A096.",
+    "launch_change": "For the second session, the launcher waits in a running Colab cell for the same frozen reader to finish and reports real progress. No model code, evaluation inputs or score rules changed.",
+    "checkpoint": "prefix96.zip",
+    "prefix_sha256": "339cd9ae608867c99eff39898f0e09b21a48658fba2a37dafef652d5523be583",
+    "checkpoint_utc_approx": "2026-12-29T07:37:45.166Z",
+    "first_runtime": "runtime_first.json",
+    "first_log": "run_first.log",
+    "last_saved": 96,
+    "decisions_saved": 56832,
+    "recovery": "Restored only the 96 complete verified records on another L4. The original frozen reader skipped that prefix and scored A097 through A160. Responses after A096 that the earlier runtime may have computed were unavailable and could have been recomputed. There was no selection among responses."
+  },
+  "scored_run": {
+    "start_utc": "2026-12-29T06:17:53.709Z",
+    "resume_utc": "2026-12-29T08:08:22.731Z",
+    "finish_utc_approx": "2026-12-29T09:02:03.504Z",
+    "retained_computation_seconds": 8012.2307460308075,
+    "recordings": 160,
+    "answers": 94720,
+    "missing": 0,
+    "images_and_text": 74240,
+    "text_only": 20480,
+    "conditions_per_axis": 74,
+    "presentations_per_case": 4,
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "cache": false,
+    "training": false,
+    "resumed": 96,
+    "batch_size": 4,
+    "receipt": "receipt.json",
+    "raw_archive_sha256": "042bf7a284c55d18cd91ddc17ae8fe4fea0216c50f1923df9c6b42a4de57cdb5",
+    "verified_previous_prefix": 152
+  },
+  "cost": {
+    "unit": "Colab compute units",
+    "observed_start": 232.43,
+    "observed_between_runtimes": 228.56,
+    "observed_end": 225.83,
+    "difference": 6.6,
+    "rate_seen_per_hour": 2.73,
+    "scope": "Observed change in account balance, including setup. A final billing update may lag."
+  },
+  "released": true,
+  "active_sessions_checked_after_release": 0,
+  "scope": "Research evidence held locally. The experiment used Colab with open weights. No hosted inference API was called.",
+  "protocol": "protocol.md",
+  "supplementary": "diagnostics.md",
+  "notes": "The selected recordings, input hashes, prompts, Qwen revision, four vertical tests and tie rule were fixed before inference. No response-dependent retuning, omissions or replacement recordings."
+}

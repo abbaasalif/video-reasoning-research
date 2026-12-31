@@ -1,0 +1,37 @@
+scope,sign_correct,cases,responses,estimate_answer_correct,estimate_always_follows,estimate_strict,exact_strict,exact_text_strict,exact_explicit_strict,estimate_explicit_strict,recovered,regressed
+main,1,494,1976,1250,131,131,132,110,133,137,1,0
+main,0,146,584,237,27,0,28,19,30,0,28,0
+main x,1,264,1056,790,131,131,132,110,132,131,1,0
+main x,0,56,224,57,27,0,28,19,28,0,28,0
+main x direction,1,132,528,526,131,131,132,110,132,131,1,0
+main x direction,0,28,112,1,27,0,28,19,28,0,28,0
+main x endpoint,1,132,528,264,0,0,0,0,0,0,0,0
+main x endpoint,0,28,112,56,0,0,0,0,0,0,0,0
+main y,1,230,920,460,0,0,0,0,1,6,0,0
+main y,0,90,360,180,0,0,0,0,2,0,0,0
+main y direction,1,115,460,230,0,0,0,0,1,6,0,0
+main y direction,0,45,180,90,0,0,0,0,2,0,0,0
+main y endpoint,1,115,460,230,0,0,0,0,0,0,0,0
+main y endpoint,0,45,180,90,0,0,0,0,0,0,0,0
+main direction,1,247,988,756,131,131,132,110,133,137,1,0
+main direction,0,73,292,91,27,0,28,19,30,0,28,0
+main endpoint,1,247,988,494,0,0,0,0,0,0,0,0
+main endpoint,0,73,292,146,0,0,0,0,0,0,0,0
+opposite,1,164,656,460,65,65,67,55,67,69,2,0
+opposite,0,92,368,114,35,0,35,26,35,0,35,0
+opposite x,1,134,536,400,65,65,67,55,67,66,2,0
+opposite x,0,70,280,70,35,0,35,26,35,0,35,0
+opposite x direction,1,67,268,266,65,65,67,55,67,66,2,0
+opposite x direction,0,35,140,0,35,0,35,26,35,0,35,0
+opposite x endpoint,1,67,268,134,0,0,0,0,0,0,0,0
+opposite x endpoint,0,35,140,70,0,0,0,0,0,0,0,0
+opposite y,1,30,120,60,0,0,0,0,0,3,0,0
+opposite y,0,22,88,44,0,0,0,0,0,0,0,0
+opposite y direction,1,15,60,30,0,0,0,0,0,3,0,0
+opposite y direction,0,11,44,22,0,0,0,0,0,0,0,0
+opposite y endpoint,1,15,60,30,0,0,0,0,0,0,0,0
+opposite y endpoint,0,11,44,22,0,0,0,0,0,0,0,0
+opposite direction,1,82,328,296,65,65,67,55,67,69,2,0
+opposite direction,0,46,184,22,35,0,35,26,35,0,35,0
+opposite endpoint,1,82,328,164,0,0,0,0,0,0,0,0
+opposite endpoint,0,46,184,92,0,0,0,0,0,0,0,0

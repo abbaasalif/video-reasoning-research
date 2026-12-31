@@ -1,0 +1,51 @@
+scope,unit,baseline,comparison,recordings,n,before,after,fixed,lost,net,delta_pp,low_pp,high_pp,p_signflip,videos_better,videos_worse,videos_tied
+main,axis sign,estimate,guided,160,320,247,311,67,3,64,20.0,15.3125,25.0,1.51684221e-14,55,2,103
+main,axis sign,estimate,trajectory,160,320,247,264,25,8,17,5.3125,1.875,8.75,0.00577587541,24,8,128
+main,axis sign,guided,guided_path,160,320,311,319,9,1,8,2.5,0.625,4.375,0.021484375,9,1,150
+main,axis sign,guided,grid,160,320,311,317,8,2,6,1.875,0.0,3.75,0.109375,8,2,150
+main,axis sign,estimate,grid,160,320,247,317,72,2,70,21.875,16.875,26.875,5.58580959e-16,60,2,98
+main,axis sign,scene,estimate,160,320,209,247,80,42,38,11.875,4.6875,19.0625,0.00181530379,57,30,73
+main,axis sign,lk,estimate,160,320,60,247,198,11,187,58.4375,50.9375,65.9375,3.45665236e-27,120,8,32
+main x,axis sign,estimate,guided,160,160,132,157,27,2,25,15.625,9.375,21.875,1.62422657e-06,27,2,131
+main x,axis sign,estimate,trajectory,160,160,132,138,11,5,6,3.75,-1.25,8.75,0.210113525,11,5,144
+main x,axis sign,guided,guided_path,160,160,157,159,3,1,2,1.25,-1.25,3.75,0.625,3,1,156
+main x,axis sign,guided,grid,160,160,157,158,2,1,1,0.625,-1.25,3.125,1.0,2,1,157
+main x,axis sign,estimate,grid,160,160,132,158,27,1,26,16.25,10.625,22.5,2.16066837e-07,27,1,132
+main x,axis sign,scene,estimate,160,160,98,132,50,16,34,21.25,11.875,30.625,3.32823502e-05,50,16,94
+main x,axis sign,lk,estimate,160,160,31,132,107,6,101,63.125,54.375,71.875,5.14917675e-25,107,6,47
+main y,axis sign,estimate,guided,160,160,115,154,40,1,39,24.375,17.5,31.25,3.81987775e-11,40,1,119
+main y,axis sign,estimate,trajectory,160,160,115,126,14,3,11,6.875,1.875,11.875,0.0127258301,14,3,143
+main y,axis sign,guided,guided_path,160,160,154,160,6,0,6,3.75,1.25,6.875,0.03125,6,0,154
+main y,axis sign,guided,grid,160,160,154,159,6,1,5,3.125,0.0,6.25,0.125,6,1,153
+main y,axis sign,estimate,grid,160,160,115,159,45,1,44,27.5,20.625,35.0,1.33582034e-12,45,1,114
+main y,axis sign,scene,estimate,160,160,111,115,30,26,4,2.5,-6.875,11.25,0.688879761,30,26,104
+main y,axis sign,lk,estimate,160,160,29,115,91,5,86,53.75,45.0,62.5,1.63057072e-21,91,5,64
+main,inside both endpoint masks,stationary,estimate,160,160,35,47,17,5,12,7.5,1.875,13.125,0.0169005394,17,5,138
+main,inside both endpoint masks,scene,estimate,160,160,49,47,16,18,-2,-1.25,-8.75,5.625,0.86416624,16,18,126
+main,inside both endpoint masks,lk,estimate,160,160,26,47,33,12,21,13.125,5.0,21.25,0.00245890032,33,12,115
+main,inside both endpoint masks,estimate,guided,160,160,47,88,43,2,41,25.625,18.75,33.125,5.88897819e-11,43,2,115
+opposite,axis sign,estimate,guided,64,128,82,123,42,1,41,32.0312,24.2188,39.8438,2.91038305e-11,36,0,28
+opposite,axis sign,estimate,trajectory,64,128,82,81,7,8,-1,-0.7812,-7.0312,5.4688,1.0,7,8,49
+opposite,axis sign,guided,guided_path,64,128,123,128,5,0,5,3.9062,0.7812,7.8125,0.0625,5,0,59
+opposite,axis sign,guided,grid,64,128,123,128,5,0,5,3.9062,0.7812,7.8125,0.0625,5,0,59
+opposite,axis sign,estimate,grid,64,128,82,128,46,0,46,35.9375,28.9062,43.75,9.09494702e-13,41,0,23
+opposite,axis sign,scene,estimate,64,128,59,82,43,20,23,17.9688,10.1562,25.7812,8.05146992e-05,25,4,35
+opposite,axis sign,lk,estimate,64,128,28,82,57,3,54,42.1875,32.8125,50.7812,9.6349595e-12,45,2,17
+opposite x,axis sign,estimate,guided,51,102,67,99,32,0,32,31.3725,22.549,40.1961,1.49011612e-08,27,0,24
+opposite x,axis sign,estimate,trajectory,51,102,67,65,5,7,-2,-1.9608,-8.8235,4.902,0.774414062,5,7,39
+opposite x,axis sign,guided,guided_path,51,102,99,102,3,0,3,2.9412,0.0,6.8627,0.25,3,0,48
+opposite x,axis sign,guided,grid,51,102,99,102,3,0,3,2.9412,0.0,6.8627,0.25,3,0,48
+opposite x,axis sign,estimate,grid,51,102,67,102,35,0,35,34.3137,25.4902,43.1373,1.86264515e-09,30,0,21
+opposite x,axis sign,scene,estimate,51,102,47,67,35,15,20,19.6078,9.8039,29.4118,0.000403940678,22,4,25
+opposite x,axis sign,lk,estimate,51,102,21,67,47,1,46,45.098,35.2941,54.902,3.92901711e-10,36,1,14
+opposite y,axis sign,estimate,guided,13,26,15,24,10,1,9,34.6154,23.0769,46.1538,0.00390625,9,0,4
+opposite y,axis sign,estimate,trajectory,13,26,15,16,2,1,1,3.8462,-7.6923,15.3846,1.0,2,1,10
+opposite y,axis sign,guided,guided_path,13,26,24,26,2,0,2,7.6923,0.0,19.2308,0.5,2,0,11
+opposite y,axis sign,guided,grid,13,26,24,26,2,0,2,7.6923,0.0,19.2308,0.5,2,0,11
+opposite y,axis sign,estimate,grid,13,26,15,26,11,0,11,42.3077,30.7692,50.0,0.0009765625,11,0,2
+opposite y,axis sign,scene,estimate,13,26,12,15,8,5,3,11.5385,0.0,23.0769,0.25,3,0,10
+opposite y,axis sign,lk,estimate,13,26,7,15,10,2,8,30.7692,11.5385,46.1538,0.021484375,9,1,3
+opposite,inside both endpoint masks,stationary,estimate,64,128,44,36,5,13,-8,-6.25,-13.2812,0.7812,0.135131836,5,11,48
+opposite,inside both endpoint masks,scene,estimate,64,128,46,36,10,20,-10,-7.8125,-14.8438,0.0,0.075350523,7,16,41
+opposite,inside both endpoint masks,lk,estimate,64,128,29,36,16,9,7,5.4688,-1.5625,13.2812,0.232177734,12,7,45
+opposite,inside both endpoint masks,estimate,guided,64,128,36,78,47,5,42,32.8125,22.6562,42.9688,7.63975549e-08,33,3,28

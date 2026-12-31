@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reading through the mask · NExT-QA</title>
+<style>
+:root{--paper:#f6f6f0;--text:#122e38;--quiet:#4a6069;--tone:#056e61;--line:#c6d2ce;--red:#a4421b}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:16px/1.55 system-ui,sans-serif;color:var(--text)}
+main{margin:auto;max-width:1140px;padding:24px 4vw 80px}header,nav,.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}
+header{border-top:6px solid var(--tone);padding:15px 0;justify-content:space-between}
+header,.cap{font-size:12px;letter-spacing:.1em;font-weight:750;text-transform:uppercase;color:var(--tone)}
+h1,h2,h3,p{margin:0 0 14px}h1,h2{font:normal clamp(42px,6.6vw,79px)/1.08 Georgia,serif;letter-spacing:-.045em;margin:16px 0}
+h2{font-size:clamp(30px,4.1vw,46px)}p{max-width:83ch}.lead{font-size:20px;max-width:74ch}
+nav{padding:16px 0}a{color:var(--tone);text-underline-offset:4px;font-weight:600}
+section{border-top:1px solid #9bafa8;margin-top:30px;padding-top:24px}.note,.caption{font-size:14px;color:var(--quiet)}
+.metrics,.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.metrics>div{background:#e3eeea;padding:14px 18px;border-top:3px solid var(--tone)}.metrics b{display:block;font:normal clamp(26px,4.1vw,47px) Georgia;color:var(--tone)}
+.metrics span{font-size:14px}.scroll{overflow:auto;margin:16px 0}table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{text-align:right;padding:9px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left;position:sticky;left:0;font-weight:600;background:var(--paper)}
+th,th:first-child{background:#e1eae7}tr:hover td{background:#dceee7}
+.good{color:var(--tone);font-weight:700}.bad{color:var(--red)}
+.controls{padding:9px 0}button,input,select{font:inherit;max-width:100%;border:1px solid var(--line);border-radius:5px;padding:5px 10px;accent-color:var(--tone);color:inherit;background:white}
+button{background:var(--tone);color:white;cursor:pointer}button:disabled{opacity:.5;cursor:auto}input{flex:1;min-width:110px}
+.frames img,.ref img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#091e26;display:block}
+figure{margin:0}figcaption{font-size:14px;font-weight:600;margin-bottom:5px}.ref{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:540px}
+#options{font-size:15px;white-space:pre-line}.short{padding:14px 18px;background:#e2edea;border-left:4px solid var(--tone);margin:16px 0}
+#strip{display:grid;grid-template-columns:repeat(8,1fr);gap:3px}#strip button{padding:0;border:3px solid transparent;background:#12313a}#strip img{display:block;width:100%}#strip .current{border-color:#e48632}
+summary{font-weight:650;cursor:pointer;margin:16px 0}
+@media(max-width:600px){main{padding:12px}.metrics{grid-template-columns:1fr}.metrics>div{padding:10px}.frames{grid-template-columns:1fr 1fr}.frames figure:last-child{grid-column:span 2;max-width:60%}#strip{grid-template-columns:repeat(4,1fr)}}
+</style></head>
+<body><main>
+<header><span>Study 03 &nbsp; / &nbsp; Persistence of vision</span><span>NExT-QA · 23 December 2026</span></header>
+<h1>Reading through the mask</h1>
+<p class="lead">A model can identify an action in a clearer image and still miss which action came first. We tested two operations on 50 real videos. One restores a sequence of views. The other locates two reference images in that sequence.</p>
+<div class="metrics"><div><b>8 → 38</b><span>GPT answers correct out of 50 after reconstruction</span></div><div><b>40 → 100</b><span>GPT order answers correct out of 100 with measured positions</span></div><div><b>@@n@@ models</b><span>@@count@@ question trials plus separate order and localization tests</span></div></div>
+<nav><a href="#scores">Results</a><a href="#inspect">Clip explorer</a><a href="#order">Order test</a><a href="#variants">Seven masks</a><a href="#method">Methods</a></nav>
+<section id="scores"><div class="cap">01 / Matched questions</div><h2>What changed on the same 50 clips?</h2>
+<p>Each model saw eight equally spaced frames from the 256-strip condition. In the local condition we rebuilt each view from nearby visible strips. Both calls used the same question and choices. The model still received eight images, while the preprocessor used extra frames.</p>
+@@pairs@@
+<p class="note">Raw, local and reverse are correct answers out of 50. Gains and losses count items changing from incorrect to correct and vice versa. Intervals are paired bootstrap estimates in percentage points. Reversal presents the restored views backwards with the original question and answer key. It tests sensitivity to order and is not scored as a new ground truth.</p>
+<h3>Where performance changed</h3>
+@@sub@@
+<p class="note">Each cell shows raw → local. The temporal file contains 11 “after” and 14 “how” questions. The spatial file contains 22 “why” questions and three object or attribute questions. The original group names only roughly describe the reasoning required. F means “cannot answer.” Invalid replies and abstentions stay in the denominator.</p>
+<p>GPT answered six of the 11 “after” questions after restoration, up from zero. Reversing the views still produced five matches to the original labels. The separate order test below checks whether the answer actually follows the presentation order.</p>
+<p>Qwen2.5-VL got ten of the 11 “after” questions right. Yet it kept exactly the same choice on 48 of 50 reversed sequences, and Qwen3-VL kept all 50. Muse Glimmer rose from 3/50 to 32/50 as abstentions fell from 47 to 14. It kept 48 choices unchanged after reversal.</p>
+<p>In case T12, six models picked C for what a woman did after approaching an object. Only Qwen2.5-VL picked the labeled answer B. Use the explorer to inspect the evidence and <b>cases.csv</b> to find common misses.</p>
+<h3>Does a more elaborate method help?</h3>
+@@other@@
+<p>For GPT, the nearest visible strip gave 38/50 and the local maximum gave 37/50. Claude favored the maximum with 36/50 against 31/50. Both methods use the same short windows. A maximum can leave trails when an object moves. The no-image condition estimates how often a model answers from the wording alone.</p>
+<p>The event locator first selected one of eight moments without seeing choices. We added eight nearby views to the original eight. The uniform comparison instead added eight views spread over the full clip. Focusing helped by one question for GPT and one for Claude relative to that control. Neither improved on the best eight-image result. The extra locator call also costs more.</p>
+<p class="short"><b>Answer format matters.</b> Gemini had 14 invalid raw replies and ten invalid restored replies. In a separate run with a constrained A–F response, the same inputs yielded 24/50 raw and 32/50 restored with no invalid answers. The eight-question gain is smaller than the original 14. This intervention also changes generation, so it cannot isolate the parser alone.</p>
+</section>
+<section id="inspect"><div class="cap">02 / Input and error inspection</div><h2>Compare the evidence</h2>
+<p>The thumbnails show what the model received at each anchor. Select a model to find cases it fixed or still missed. The last column shows the local maximum for comparison, even for models that did not receive it.</p>
+<div class="controls"><label>Case <select id="case"></select></label><label>Model <select id="model"></select></label><button id="wrong">Next error</button><button id="gain">Next gain</button></div>
+<h3 id="question"></h3><div id="options"></div><p class="good" id="target"></p>
+<div class="frames"><figure><figcaption>Raw mask</figcaption><img id="raw" alt="Masked view"></figure><figure><figcaption>Nearest visible strips</figcaption><img id="local" alt="Restored view"></figure><figure><figcaption>Local maximum</figcaption><img id="maxima" alt="Maximum in the same time window"></figure></div>
+<div class="controls"><button id="play">Play</button><input aria-label="View" type="range" id="slider" min="0" max="7" value="0"><span id="stamp"></span></div>
+<div id="strip"></div>
+<div class="scroll"><table><thead><tr><th>Model</th><th>Raw</th><th>Restored</th><th>Reverse</th><th>Max</th><th>Uniform 16</th><th>Focus 16</th></tr></thead><tbody id="answers"></tbody></table></div>
+<p class="note">A question mark means no valid choice was parsed. A dash indicates an untested condition. Playback steps through the sampled views at two per second. Times refer to the masked video.</p>
+<details><summary>See this clip’s reference-order test</summary><div class="ref"><figure><figcaption>Reference A</figcaption><img id="refA" alt="Reference A"></figure><figure><figcaption>Reference B</figcaption><img id="refB" alt="Reference B"></figure></div><p id="where"></p><div class="scroll"><table><thead><tr><th>Order</th><th>Target</th><th>GPT raw</th><th>GPT local</th><th>OpenCV local</th><th>GPT positions</th></tr></thead><tbody id="orders"></tbody></table></div></details>
+</section>
+<section id="order"><div class="cap">03 / Controlled time reversal</div><h2>Which view appeared first?</h2>
+<p>We selected two interior moments per source and took their reference images from a different mask setting. The test sequence came from the 256-strip video. Each test ran forwards and backwards. Reversal swaps the correct answer while keeping both reference images fixed.</p>
+@@ordertable@@
+<p>GPT received both references and eight test images. OpenCV separately compared standardized 32 × 24 color images using mean absolute differences. It selected the closest sample to each reference, abstaining on a tie between positions. With reconstructed images, comparing those two positions solved every pair. GPT also solved all pairs when given just those measured positions and the smaller-number rule.</p>
+<p class="short"><b>What 100/100 means.</b> This is retrieval of two supplied views from a short sequence. The references are time-aligned versions of the same source video, so visual matching is unusually favorable. It does not establish that a model can locate arbitrary events from text, understand their causes, or track through unrelated shots.</p>
+</section>
+<section id="variants"><div class="cap">04 / Robustness</div><h2>Seven ways to hide a video</h2><p>Gemini 3.5 Flash-Lite saw the same 50 questions under every mask. These rows share the same source videos and are correlated. The 256-strip row repeats the primary comparison.</p>
+@@variants@@
+<p class="note">Strip support is the mean percentage of rows or columns passing a brightness threshold. It measures detected content, not pixel accuracy. The multiplier comes from the folder name. All axes were inferred from frames. No supplied mask coordinates or unmasked clips entered the algorithm.</p>
+</section>
+<section id="method"><div class="cap">05 / Reproduction</div><h2>Scope and limits</h2>
+<p>We matched the supplied <a href="private-source">NExT-QA ablation archive</a> by filename, preserved question IDs, selected 25 distinct sources per file by deterministic hash and kept one question per source. The original files recorded Gemini 2.5 Pro answering 46/50 selected questions correctly on native videos. That historical result uses a different protocol and model.</p>
+<p>These are inference-time comparisons. We did not update model weights. Some models produce additional text or exhaust their token budget. All trials use one generation per condition. The small sample and exploratory follow-ups limit generalization.</p>
+<p>Estimated API usage was $@@cost@@ for this study. The observed Colab balance decreased by 1.05 units across the two GPU sessions. See README.md for model settings and commands, paired.csv for changes and uncertainty, failures.csv for misses and traces.jsonl for source frame indices and hashes. Review the report locally because its thumbnails come from the shared clips.</p>
+</section></main><script>
+const data=@@data@@, names=@@names@@, $=id=>document.getElementById(id);
+for(const c of data)$('case').add(new Option(c.id+' · '+c.kind,c.id));
+for(const [m,n] of Object.entries(names))$('model').add(new Option(n,m));
+let current, timer;
+function stop(){clearInterval(timer);timer=null;$('play').textContent='Play'}
+function show(j){
+ $('slider').value=j;
+ for(const a of ['raw','local','maxima'])$(a).src=current[a][j];
+ $('stamp').textContent='View '+(j+1)+' of 8 · '+current.seconds[j]+' s';
+ Array.from($('strip').children).forEach((el,k)=>el.classList.toggle('current',j===k))
+}
+function row(where,name,values,target){
+ let r=$(where).insertRow();r.insertCell().textContent=name;
+ for(let v of values){let cell=r.insertCell();cell.textContent=v||'—';if(v)cell.className=v===target?'good':'bad'}
+}
+function matches(c,a){let x=c.out[$('model').value];return a==='wrong'?x.local!==c.correct:x.local===c.correct&&x.raw!==c.correct}
+function load(){
+ stop();let c=current=data.find(v=>v.id===$('case').value);
+ $('question').textContent=c.question+'?';$('options').textContent=c.options;$('target').textContent='Answer key · '+c.correct;
+ $('strip').replaceChildren();$('answers').replaceChildren();$('orders').replaceChildren();
+ c.local.forEach((im,j)=>{let b=document.createElement('button'),el=new Image();el.src=im;el.alt='View '+(j+1);b.onclick=()=>{stop();show(j)};b.append(el);$('strip').append(b)});
+ for(const [m,n] of Object.entries(names))row('answers',n,['raw','local','reverse','maxima','uniform','focus'].map(a=>c.out[m][a]),c.correct);
+ $('refA').src=c.refs[0];$('refB').src=c.refs[1];$('where').textContent='Forward sample numbers · A at '+c.indices[0]+', B at '+c.indices[1];
+ for(let b=0;b<2;b++){let target=(c.indices[0]<c.indices[1])!==Boolean(b)?'A':'B';row('orders',b?'Reversed':'Forward',[target,...['gptraw','gptlocal','OpenCVlocal','gptpositions'].map(x=>c.order[x+b])],target)}
+ for(const a of ['wrong','gain'])$(a).disabled=!data.some(c=>matches(c,a));
+ show(0)
+}
+for(const a of ['wrong','gain'])$(a).onclick=()=>{const i=data.indexOf(current);let n=data.slice(i+1).concat(data.slice(0,i+1)).find(c=>matches(c,a));if(n){$('case').value=n.id;load()}};
+$('play').onclick=()=>{if(timer){stop();return}$('play').textContent='Pause';timer=setInterval(()=>show((+$('slider').value+1)%8),500)};
+$('slider').oninput=()=>{stop();show(+$('slider').value)};
+$('case').onchange=load;$('model').onchange=load;$('case').value='S07';$('model').value='gpt';load()
+</script></body></html>

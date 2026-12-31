@@ -1,0 +1,7 @@
+selector,reader,truth,chosen
+uniform,original,"{'A': 37, 'B': 46, 'C': 45}","{'A': 19, 'B': 42, 'C': 67}"
+uniform,tuned,"{'A': 37, 'B': 46, 'C': 45}","{'A': 24, 'B': 32, 'C': 72}"
+simulation,original,"{'A': 37, 'B': 46, 'C': 45}","{'A': 18, 'B': 41, 'C': 69}"
+simulation,tuned,"{'A': 37, 'B': 46, 'C': 45}","{'A': 20, 'B': 35, 'C': 73}"
+adapter,original,"{'A': 37, 'B': 46, 'C': 45}","{'A': 18, 'B': 42, 'C': 68}"
+adapter,tuned,"{'A': 37, 'B': 46, 'C': 45}","{'A': 22, 'B': 32, 'C': 74}"

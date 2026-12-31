@@ -1,0 +1,27 @@
+Selected Colab log lines in UTC, with CPU placement warnings from the Qwen4 server below.
+
+2026-12-24T07:00:12.883229+00:00 prepare_gguf.py ()
+2026-12-24T07:02:16.944376+00:00 prepare_gguf.py 0
+2026-12-24T07:02:16.944441+00:00 gguf.py ()
+ready 2026-12-24T07:02:43.149210+00:00
+unsuccessful set()
+Finished all
+2026-12-24T07:11:35.187908+00:00 gguf.py 0
+2026-12-24T07:11:35.216582+00:00 run8.py ()
+NVIDIA L4 5.24.1 usage(total=253055008768, used=35853348864, free=217184882688)
+Running muse 07:14:37
+image projection torch.bfloat16
+Finished muse
+Running qwen35 07:28:52
+Finished qwen35
+Running qwen3 07:33:23
+Finished qwen3
+Running qwen25 07:35:45
+Finished qwen25
+Running smol 07:40:55
+Finished smol
+Finished all
+2026-12-24T07:41:43.323585+00:00 run8.py 0
+2026-12-24T07:41:43.325151+00:00 ended [('native', 104), ('qwen4', 352), ('qwen35', 352), ('qwen3', 352), ('qwen25', 352), ('smol', 352), ('muse', 352)]
+0.07.862.115 W llama_model_loader: tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance
+0.23.569.090 W resolve_fused_ops: layer 1 is assigned to device CUDA0 but direct depthwise conv is assigned to device CPU (usually due to missing support)

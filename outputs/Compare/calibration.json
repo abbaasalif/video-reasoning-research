@@ -1,0 +1,527 @@
+[
+  {
+    "reason": "synthetic calibration v8",
+    "prior": {
+      "context": 0.24,
+      "local": 0.25,
+      "gap": 0.52,
+      "bracket": 0,
+      "transient": 4.0
+    },
+    "skills": [],
+    "parent": 0,
+    "id": 1
+  },
+  {
+    "prior": {
+      "context": 0.24,
+      "local": 0.25,
+      "gap": 0.52,
+      "bracket": 0,
+      "transient": 4.0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "key": "shell_game_rotate-0001"
+      },
+      "budget": 12,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.24,
+            "local": 0.25,
+            "gap": 0.52,
+            "bracket": 0,
+            "transient": 4.0
+          },
+          "frames": [
+            0,
+            42,
+            57,
+            126,
+            192,
+            242,
+            266,
+            288,
+            359,
+            442,
+            464,
+            485
+          ],
+          "loss": 58.12756,
+          "worst_gap": 83,
+          "tail": 60.7845,
+          "transient_loss": 0.80626,
+          "visual_loss": 50.06496
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0,
+            "transient": 4.0
+          },
+          "frames": [
+            0,
+            42,
+            57,
+            162,
+            192,
+            248,
+            266,
+            323,
+            433,
+            443,
+            464,
+            485
+          ],
+          "loss": 62.74056,
+          "worst_gap": 110,
+          "tail": 67.8838,
+          "transient_loss": 0.70262,
+          "visual_loss": 55.71436
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0,
+            "transient": 0
+          },
+          "frames": [
+            0,
+            61,
+            121,
+            156,
+            182,
+            242,
+            268,
+            303,
+            364,
+            424,
+            462,
+            485
+          ],
+          "loss": 58.62996,
+          "worst_gap": 61,
+          "tail": 58.9041,
+          "transient_loss": 1.1674,
+          "visual_loss": 46.95596
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1,
+            "transient": 4.0
+          },
+          "frames": [
+            0,
+            162,
+            192,
+            193,
+            248,
+            249,
+            266,
+            267,
+            323,
+            464,
+            465,
+            485
+          ],
+          "loss": 73.78568,
+          "worst_gap": 162,
+          "tail": 75.1615,
+          "transient_loss": 0.89422,
+          "visual_loss": 64.84348
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0,
+            "transient": 0
+          },
+          "frames": [
+            0,
+            54,
+            81,
+            126,
+            162,
+            242,
+            268,
+            323,
+            360,
+            404,
+            462,
+            485
+          ],
+          "loss": 57.5882,
+          "worst_gap": 80,
+          "tail": 56.0486,
+          "transient_loss": 1.17302,
+          "visual_loss": 45.858
+        },
+        {
+          "name": "edit-5",
+          "policy": {
+            "context": 0.24,
+            "local": 0.25,
+            "gap": 0.52,
+            "bracket": 0,
+            "transient": 4.0
+          },
+          "frames": [
+            0,
+            42,
+            57,
+            126,
+            192,
+            242,
+            266,
+            288,
+            359,
+            442,
+            464,
+            485
+          ],
+          "loss": 58.12756,
+          "worst_gap": 83,
+          "tail": 60.7845,
+          "transient_loss": 0.80626,
+          "visual_loss": 50.06496
+        },
+        {
+          "name": "edit-6",
+          "policy": {
+            "context": 0.42,
+            "local": 0.25,
+            "gap": 0.6,
+            "bracket": 0,
+            "transient": 2.0
+          },
+          "frames": [
+            0,
+            42,
+            57,
+            121,
+            192,
+            242,
+            266,
+            289,
+            364,
+            442,
+            464,
+            485
+          ],
+          "loss": 57.41433,
+          "worst_gap": 78,
+          "tail": 59.8828,
+          "transient_loss": 0.8025,
+          "visual_loss": 49.38933
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.485,
+            "local": 0.25,
+            "gap": 0.55,
+            "bracket": 0,
+            "transient": 1.0
+          },
+          "frames": [
+            0,
+            57,
+            97,
+            126,
+            194,
+            248,
+            266,
+            291,
+            388,
+            442,
+            464,
+            485
+          ],
+          "loss": 60.75698,
+          "worst_gap": 97,
+          "tail": 65.3455,
+          "transient_loss": 0.81902,
+          "visual_loss": 52.56678
+        }
+      ],
+      "adopted": false,
+      "winner": "prior",
+      "version": 1
+    },
+    "parent": 1,
+    "id": 2
+  },
+  {
+    "prior": {
+      "context": 0.55,
+      "local": 0.25,
+      "gap": 0.5,
+      "bracket": 0,
+      "transient": 0
+    },
+    "skills": [],
+    "reason": "sampling probe",
+    "evidence": {
+      "source": {
+        "key": "shell_game-0002"
+      },
+      "budget": 12,
+      "probes": [
+        {
+          "name": "prior",
+          "policy": {
+            "context": 0.24,
+            "local": 0.25,
+            "gap": 0.52,
+            "bracket": 0,
+            "transient": 4.0
+          },
+          "frames": [
+            0,
+            165,
+            388,
+            638,
+            729,
+            838,
+            892,
+            981,
+            1049,
+            1162,
+            1222,
+            1276
+          ],
+          "loss": 72.09818,
+          "worst_gap": 250,
+          "tail": 69.0036,
+          "transient_loss": 0.90382,
+          "visual_loss": 63.05998
+        },
+        {
+          "name": "edit-1",
+          "policy": {
+            "context": 0.32,
+            "local": 0.85,
+            "gap": 0.25,
+            "bracket": 0,
+            "transient": 4.0
+          },
+          "frames": [
+            0,
+            165,
+            386,
+            425,
+            668,
+            729,
+            851,
+            892,
+            981,
+            1049,
+            1222,
+            1276
+          ],
+          "loss": 70.87506,
+          "worst_gap": 243,
+          "tail": 68.8092,
+          "transient_loss": 0.91084,
+          "visual_loss": 61.76666
+        },
+        {
+          "name": "edit-2",
+          "policy": {
+            "context": 0.73,
+            "local": 0.12,
+            "gap": 0.8,
+            "bracket": 0,
+            "transient": 0
+          },
+          "frames": [
+            0,
+            160,
+            222,
+            319,
+            403,
+            478,
+            638,
+            727,
+            798,
+            957,
+            1116,
+            1276
+          ],
+          "loss": 70.0433,
+          "worst_gap": 160,
+          "tail": 70.4114,
+          "transient_loss": 1.059,
+          "visual_loss": 59.4533
+        },
+        {
+          "name": "edit-3",
+          "policy": {
+            "context": 0.3,
+            "local": 0.68,
+            "gap": 0.12,
+            "bracket": 1,
+            "transient": 4.0
+          },
+          "frames": [
+            0,
+            425,
+            668,
+            669,
+            838,
+            839,
+            851,
+            981,
+            982,
+            1049,
+            1050,
+            1276
+          ],
+          "loss": 79.21531,
+          "worst_gap": 425,
+          "tail": 80.7273,
+          "transient_loss": 0.9621,
+          "visual_loss": 69.59431
+        },
+        {
+          "name": "edit-4",
+          "policy": {
+            "context": 0.55,
+            "local": 0.25,
+            "gap": 0.5,
+            "bracket": 0,
+            "transient": 0
+          },
+          "frames": [
+            0,
+            133,
+            213,
+            425,
+            638,
+            728,
+            851,
+            983,
+            1063,
+            1135,
+            1224,
+            1276
+          ],
+          "loss": 68.84985,
+          "worst_gap": 213,
+          "tail": 67.7657,
+          "transient_loss": 1.00951,
+          "visual_loss": 58.75475
+        },
+        {
+          "name": "edit-5",
+          "policy": {
+            "context": 0.24,
+            "local": 0.25,
+            "gap": 0.52,
+            "bracket": 0,
+            "transient": 4.0
+          },
+          "frames": [
+            0,
+            165,
+            388,
+            638,
+            729,
+            838,
+            892,
+            981,
+            1049,
+            1162,
+            1222,
+            1276
+          ],
+          "loss": 72.09818,
+          "worst_gap": 250,
+          "tail": 69.0036,
+          "transient_loss": 0.90382,
+          "visual_loss": 63.05998
+        },
+        {
+          "name": "edit-6",
+          "policy": {
+            "context": 0.42,
+            "local": 0.25,
+            "gap": 0.6,
+            "bracket": 0,
+            "transient": 2.0
+          },
+          "frames": [
+            0,
+            165,
+            319,
+            388,
+            638,
+            729,
+            838,
+            957,
+            1049,
+            1110,
+            1222,
+            1276
+          ],
+          "loss": 72.90472,
+          "worst_gap": 250,
+          "tail": 72.9466,
+          "transient_loss": 0.9486,
+          "visual_loss": 63.41872
+        },
+        {
+          "name": "composition",
+          "policy": {
+            "context": 0.64,
+            "local": 0.185,
+            "gap": 0.65,
+            "bracket": 0,
+            "transient": 0.0
+          },
+          "frames": [
+            0,
+            182,
+            365,
+            547,
+            605,
+            669,
+            729,
+            838,
+            911,
+            983,
+            1094,
+            1276
+          ],
+          "loss": 70.45552,
+          "worst_gap": 183,
+          "tail": 70.6235,
+          "transient_loss": 0.98403,
+          "visual_loss": 60.61522
+        }
+      ],
+      "adopted": true,
+      "winner": "edit-4",
+      "version": 2
+    },
+    "parent": 2,
+    "id": 3
+  }
+]

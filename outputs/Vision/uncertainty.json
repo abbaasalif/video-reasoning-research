@@ -1,0 +1,100 @@
+{
+ "exact_two_sided": 0.125,
+ "changed_recordings": 4,
+ "ties": [
+  {
+   "id": "v43y",
+   "model": "original",
+   "top": "BC",
+   "truth": "C"
+  },
+  {
+   "id": "v31x",
+   "model": "tuned",
+   "top": "BC",
+   "truth": "C"
+  },
+  {
+   "id": "v15y",
+   "model": "original",
+   "top": "BC",
+   "truth": "C"
+  },
+  {
+   "id": "v15y",
+   "model": "tuned",
+   "top": "BC",
+   "truth": "C"
+  },
+  {
+   "id": "v09y",
+   "model": "original",
+   "top": "AB",
+   "truth": "C"
+  },
+  {
+   "id": "v00y",
+   "model": "tuned",
+   "top": "BC",
+   "truth": "B"
+  },
+  {
+   "id": "v25x",
+   "model": "tuned",
+   "top": "AB",
+   "truth": "B"
+  },
+  {
+   "id": "v63y",
+   "model": "original",
+   "top": "AB",
+   "truth": "C"
+  },
+  {
+   "id": "v56x",
+   "model": "original",
+   "top": "BC",
+   "truth": "A"
+  },
+  {
+   "id": "v53y",
+   "model": "original",
+   "top": "BC",
+   "truth": "B"
+  },
+  {
+   "id": "v01x",
+   "model": "tuned",
+   "top": "BC",
+   "truth": "B"
+  },
+  {
+   "id": "v07x",
+   "model": "original",
+   "top": "BC",
+   "truth": "A"
+  },
+  {
+   "id": "v07x",
+   "model": "tuned",
+   "top": "BC",
+   "truth": "A"
+  },
+  {
+   "id": "v54y",
+   "model": "original",
+   "top": "AC",
+   "truth": "A"
+  }
+ ],
+ "original": {
+  "first": 66,
+  "last": 66,
+  "equal": 66.0
+ },
+ "tuned": {
+  "first": 62,
+  "last": 63,
+  "equal": 62.5
+ }
+}

@@ -1,0 +1,266 @@
+\newpart{methods}{Study design and data}
+\leaf{data}{METHODS \quad / \quad A MAP OF THE EVIDENCE}{What counts as a new test?}
+\intro{A clip is one video. A frame is one still picture from it. One clip can yield several questions. One question can be shown in multiple ways to many readers. The size of the last number can be misleading.}
+
+\sub{Where each kind of evidence came from}
+{\tbl\begin{tabularx}{\linewidth}{@{}P{111pt}Y P{86pt}@{}}\toprule
+\headcell{Source} &\headcell{What we used it for}&\headcell{Studies}\\\midrule
+Constructed images and moving disks & Can we assemble pieces or recover a crossing order when the correct result is known by construction? & E01--03, E09--12\\
+NExT-QA and Video-MME & What happens around a reference action when alternating strips hide the scene? & E04--08, E10--12, E16\\
+Written signals and exchanges & Can the reader follow an owner or a time interval when it sees the full record? & E13\\
+VSTAT & Can it remember a hidden location or update a state over a long sequence? & E14--19, E23--24\\
+Generated flashes and physics & Can the system capture a brief event, distinguish nearly identical races or learn from motion? & E16, E20--30\\
+Perception Test & Can the system transfer to other real recordings? Can the reader use verified event facts? & E25--34, E37--39\\
+TempCompass & Does a joint model help on a different collection and on reversed versions? & E33\\
+DAVIS 2017 and YouTube-VOS 2019 & Can it track a marked object and interpret a measured change? & E34--36\\\bottomrule
+\end{tabularx}\par}
+\captiontext{A source can contribute to training, development, testing or more than one of those roles over time. E20 is a preserved prototype. E33 used Perception Test for training and TempCompass for evaluation.}
+
+\sub{Three levels of novelty}
+A new wording tests whether an answer survives a language change. A new recording tests transfer beyond a particular scene. A new family changes the kind of problem, such as replacing a cup game with typing. None of these establishes that a model never saw the source during its own training.
+
+\pageend{Use the \repo{evidence/QUESTIONS.md}{question index guide} to find the underlying files. \jump{sources}{The source list} gives the original collections. We used subsets and modified inputs throughout.}
+
+\leaf{masked}{METHODS \quad / \quad SHARED VIDEO VARIANTS}{How the real before and after tests grew}
+\intro{The source files contained altered videos and published questions. A frame could show only part of a scene. A neighboring frame might show the missing part, or a different moment entirely.}
+
+\sub{E04. Two files, fifty different recordings}
+Of 200 NExT-QA questions across two supplied groups, 117 had matching complete inputs. The fixed selection took 25 from each group with no repeated video. The groups were called temporal and spatial. Only eleven questions carried the TN category used for explicit temporal questions. Other examples asked for causes, descriptions or actions. The study kept eight pictures per reader.
+
+\sub{E05. A larger inventory}
+We now had 117 NExT-QA questions on 90 recordings with 256 strips. The Video-MME group provided 102 questions on 34 recordings in the forward vertical variant with 128 strips and 24 repeats. An extra 32 two-option probes used 16 references. We separated them from the 219 published questions.
+
+\sub{E06 to E11. Building a set with paired questions}
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+\headcell{How we built the set} &\headcell{Before}&\headcell{After}&\headcell{Total}\\\midrule
+Original event questions &4&36&40\\
+New pairs on 32 other clips &32&32&64\\\midrule
+Full set used for development &36&68&104\\
+Balanced subset within it &36&36&72\\\bottomrule
+\end{tabularx}\par}
+\captiontext{The balanced 72 contain all 40 originals and only the 32 newly written before questions. We held their 32 after partners out of this comparison. The paired test uses both new questions on each of the 32 clips.}
+
+\textbf{Why distinguish origin?} The original questions could mix ordering with a request for an explanation. The new pairs asked which view occurred on each side of a specified reference. We picked visible examples and plausible alternatives. The image used as a reference need not be the first or last frame of the whole action.
+
+\caveat{Where reuse matters.}{E07, E08, E10 and E11 preserve the same 104 question, clip and answer combinations. E06 uses the original forty. Improvements across these studies are development findings on this material.}
+\pageend{\src{EventMemory/labels.jsonl}{E05 question keys}\quad \src{Actor/labels.jsonl}{E07 origin and direction}\quad \src{Intervals/intervals.csv}{E11 timing review}.}
+
+\leaf{examples}{METHODS \quad / \quad QUESTION WORDING}{What would a participant actually see?}
+\intro{Below are two full questions from the saved requests. The original phrasing is preserved, including capitalization. The keys are shown here for teaching and were kept out of the reader's prompt.}
+
+\sub{NExT-QA \quad T01}
+\textbf{what did the baby do after throwing the green cup away while on the floor near the end}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}lYlY@{}}\toprule
+A & clap proudly & D & just picked it up\\
+B & the lady sitting down & E & crawl\\
+C & lay on floor & F & cannot answer\\\bottomrule
+\end{tabularx}\par}
+The recorded key is C. The reader must find the correct throw near the end, inspect what follows it and map the visible action to a phrase. An image of a cup alone does not resolve the question.
+
+\sub{Video-MME \quad M001-007-2}
+\textbf{What kind of communication is listed before Semaphore?}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}lYlY@{}}\toprule
+A & Telephone. & D & Pony express.\\
+B & Homing pigeon. & E & cannot answer\\
+C & Telegraph. & & \\\bottomrule
+\end{tabularx}\par}
+The key is D. The relevant order is the presentation in this video. A reader relying on general historical knowledge could choose a plausible but incorrect option. The added decline choice changes the output space in both examples.
+
+\sub{A different question can have no unique answer}
+In \studyref{E11} we placed eight shots in random order. Two were completely hidden. Another display showed a reference and four candidate pictures. In GM003-before, the hidden order could make the correct answer B or C. Exchanging the two hidden pictures changed none of the input pixels. E, cannot determine, was the correct response.
+
+In a matched visible case the evidence does determine the neighbor. A method that always refuses fails the pair. On the published examples above a refusal counts as a miss, even when the reader has little evidence.
+
+\pageend{\src{Integration/tasks.jsonl}{T01 prompt}\quad \src{Adaptive/tasks.jsonl}{Semaphore prompt}\quad \src{Intervals/gap_keys.jsonl}{Hidden exchanges and counterexamples}.}
+
+\leaf{constructed}{METHODS \quad / \quad GENERATED TASKS}{How we made the answer checkable}
+\intro{A useful synthetic test lets us change something decisive and hold the rest fixed. It also lets us detect shortcuts that an ordinary success rate would miss.}
+
+\sub{Visibility and order}
+In \studyref{E01} a picture was 384 pixels on each side. Each of four views revealed one quarter. In \studyref{E03}, we distributed a 16 by 16 grid across eight or sixteen frames. Each tile appeared once or twice. Eight original scenes with four visibility schedules produced 32 static clips. There were also 16 moving races, later joined by 16 matched controls.
+
+\sub{Fixed and moving gates}
+In \studyref{E09} red, green, blue and yellow disks moved through a gate. A white square marked a reference time. Each of twelve fixed-gate scenes and twelve moving-gate scenes played both ways. The fixed gate asked for the closest crossing strictly on each side of the flash. The moving gate asked for the second crossing on each side of the middle flash. A contact at the flash time was excluded.
+
+Try V22 in the fixed test. The recorded contacts are 5 green, 6 yellow, 9 blue, 12 red, 13 green and 17 red. The flash is at 10. The closest earlier crossing is blue. The closest later one is red. The two-letter key is BR. Both positions must match. This is an answer about two events. The first and last colors on screen will not tell you which crossings matter.
+
+\sub{How the timeline controls differ}
+In \studyref{E12}, 32 moving-gate schedules produced 64 playbacks and 256 main choices. Twelve schedules came from E09. A separate row-order check used 64 new schedules. The correct timestamp condition reduced an order question to looking up one row. Its gain measures the work saved when the correct time is supplied.
+
+Only five of 32 real-video pairs survived the timing checks. Those ten decisions per reader remain separate from the controlled panel. The question index marks all 64 screening questions and the ten retained uses.
+
+\pageend{\src{Order/keys.jsonl}{V22 and the fixed schedules}\quad \src{Order/Challenge/keys.jsonl}{Moving gate}\quad \src{Timeline/direction_labels.jsonl}{Additional schedules}.}
+
+\leaf{written}{METHODS \quad / \quad WRITTEN RECORDS}{Which time is included in an interval?}
+\intro{Two studies used different time conventions. Applying one convention to the other would silently change some answers.}
+
+\sub{Signal logs in E13}
+Here a signal starting at 40 and ending at 45 covers the five units 40 through 44. A signal starting at 45 shares no time with it. To measure how long two signals overlap, start at the later of their two starts and stop at the earlier of their ends. If the stop is no later than the start, the overlap is zero.
+
+In W01-32-lookup the question asks who sent the signal starting at 40. The answer is Mei, option C. Harder versions ask about the person who held a given key when someone sent a signal, or the owner after one more exchange. Every exchange changes two owners at once. Two possible meanings of a reference can point to the same answer, in which case the answer is still determined.
+
+The 24 generated worlds each had a 32-row and 96-row record. Ten primary questions per record gave 480. Another 240 rows tested altered inputs, intermediate help or extra rows. A separate group of 24 longer logs with 192 rows each gave 120 further checks.
+
+\sub{Action intervals in E37 to E39}
+Here both ends are frame numbers and both count. For N in O001 we have
+\[
+ (180-52+1)+(457-406+1)=129+52=181.
+\]
+Using the full span would give $457-52+1=406$, wrongly including the gap. The count is two. The first start is 52 and the final finish 457.
+
+\textbf{Reversal.} For a clip with $n$ frames numbered from zero, the interval $[a,b]$ becomes $[n-1-b,n-1-a]$. Reverse the order of occurrences too. Active time and count stay fixed. The first start now depends on the original last finish. The first start order need not reverse when one action surrounds another.
+
+\take{Check it on O001.}{There are 856 frames. Reversing gives N a start of $855-457=398$ and J a start of $855-327=528$. J starts later in both playbacks because it occurs between N's two appearances.}
+\pageend{\src{Depth/labels.jsonl}{Signal questions}\quad \src{Depth/stress_labels.jsonl}{Longer cases}\quad \src{Operators/inputs.json}{Action intervals}. The \jump{firststeps}{offline exercise} performs this arithmetic.}
+
+\leaf{sourcesvstat}{METHODS \quad / \quad FOLLOWING A STATE}{How we went from cups to other activities}
+\intro{A state is what we believe is true at a given moment. In a cup game it might be the current position of the cup hiding the ball. If the ball is under the left cup and the left and center cups swap, the new position is center.}
+
+\sub{What was in the first VSTAT set}
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+\headcell{Family} &\headcell{Available} & \headcell{Development} &\headcell{Tracker test}\\\midrule
+Count visits of a die face to the bottom &50&2&48\\
+Locate a hidden ball after board tilts &50&2&48\\
+Follow a cup in a rendered rotation &50&2&48\\
+Follow a cup in filmed play &10&2&8\\\midrule
+Total &160&8&152\\\bottomrule
+\end{tabularx}\par}
+
+In \studyref{E14} six hosted readers saw a smaller panel of 24 cases, six per family. We had seen the picture sheet and label for filmed game 0001 during development. The panel was partly exposed. In \studyref{E15} the 56 held-out cup games supplied the tracking test. The reader comparison used twelve games, six rendered and six filmed. The comparisons in \studyref{E17} and \studyref{E18} reused all twelve. E18 separately checked ARC-SORT on the twelve games plus 46 others. Adding all of these numbers would overcount the evidence.
+
+\sub{What changed on other families}
+In \studyref{E19} we selected four videos each from cup stacking, funnel ball, keyboard, Morse flashes, number pad and shuffle puzzle. One question asks what word was typed. Another asks which animal appears on the bottom cup. Selection balanced the four correct answer positions within a family. We froze the general tools first. The selectors in \studyref{E23} returned to these same 24 files.
+
+In \studyref{E24} we switched to blocks, page turns, hockey, coffee, packing and tightening. We retained the hockey options. For numeric items we formed alternatives from the other answers in the family. This creates a controlled four-way test. Its score need not match an open numeric response.
+
+\pageend{\src{VSTAT/questions.json}{VSTAT source items}\quad \src{Shell/tracking.csv}{Cup panel flags}\quad \src{General/labels.json}{E19 choices}\quad \src{Continuity/labels.json}{E24 choices}.}
+
+\leaf{panels}{METHODS \quad / \quad PERCEPTION TEST}{Which recordings were new at the time?}
+\intro{We used the validation split of the Perception Test. Its original questions let us test a sampler. Its action intervals let us write new questions with answers we could calculate.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}P{75pt}rY@{}}\toprule
+\headcell{Stage}&\headcell{New IDs}&\headcell{Use at that stage}\\\midrule
+E25 and E26 &36 + 48& One published three-choice question per video. We also tested links between sightings.\\
+E27 and E28 &32 + 32& Two questions on each video, so we could exchange the pictures requested for each.\\
+E29 and E30 &48 + 64& Two questions per recording. Compare learned selectors with the same final picture budget.\\
+E31 and E32 &64 + 64& Two published items per recording, plus 13 and 14 eligible pairs of custom questions respectively.\\\midrule
+Through E32 &388& Later training reused some of these recordings. No new Perception Test evaluation in E33--36.\\
+E37 &144& One repeated action type and two single types. Compare an event ID, a row, a letter and a program.\\
+E38 &256& Two fixed action types. Balance how their different measurements agree or disagree.\\
+E39 &16 + 160& Sixteen development and 160 test IDs. Both reply formats used the same test cases.\\\midrule
+Total &964& 948 evaluation IDs plus 16 development IDs.\\\bottomrule
+\end{tabularx}\par}
+\captiontext{These numbers count distinct source identifiers. They exclude the many repeated readings, reversals and alternative choices made from those recordings.}
+
+\sub{Why a unique file name is insufficient}
+During E39 screening, \code{video_10156} looked new by ID and file digest. All 676 decoded frames matched an older item, \code{video_5752} in E28. We excluded the candidate. Both IDs should stay out of future panels. The eleven manifests have distinct recorded file digests. We cannot certify that every scene in the collection is unique at the level of content.
+
+\pageend{\repo{research/VALIDATION.md}{All eleven manifests}\quad \src{Fluency/duplicate_check.json}{Duplicate check}\quad \src{Fluency/prior.csv}{Earlier 788 IDs}\quad \src{Fluency/sources.csv}{Last 176 IDs}.}
+
+\leaf{motiondata}{METHODS \quad / \quad REAL MOTION}{What did the motion labels mean?}
+\intro{A benchmark answer about an object and a displacement measured from a mask answer different questions. We moved between them to control what the system had to infer.}
+
+\sub{TempCompass. A different collection}
+We took 204 sources with numeric IDs. Screening one picture from each identified 118 likely live-action clips, 26 games or graphics and 60 uncertain examples. The 575 published questions on the first group are inside the 946 published questions on the full set. They cover action, direction, speed, order and an attribute changing. A second set contains 290 paired presentations, 80 in the screened group. Each pair has an original and a reversed question instance.
+
+\sub{DAVIS. A visible object}
+For each eligible target, an annotation marks pixels belonging to the object. We used 134 eligible targets from 73 recordings and fifteen sampled images per target. A dot on the middle image identifies which object to consider. We repeated six presentations for each of ten objects after correcting a marker that missed its mask. The 804 final presentations include the corrected versions just once.
+
+\sub{YouTube-VOS. Two directions on the same object}
+In E35, 160 recordings each gave one target on two axes. Another 64 supplied two objects with opposing displacement on one axis. That makes 288 targets in 224 recordings. E36 excluded all 252 previously reviewed recordings, including unused ones. It selected 160 different recordings, twenty for each combination of horizontal sign, vertical sign and which change was larger in magnitude.
+
+\sub{What a sign tells us}
+Calculate a visible center by averaging the horizontal and vertical positions of the object's marked pixels. Subtract its start from its finish. A positive horizontal change means right. A positive vertical change means down. A negative sign reverses the direction. An object can travel a long path and return close to where it began.
+
+\caveat{A measurement on the screen.}{The tests use visible centers. They cannot uniquely recover three-dimensional movement, the hidden part of a target or whether the camera or the object was responsible.}
+\pageend{\src{Joint/answers.csv}{TempCompass questions}\quad \src{Tracks/corrections.json}{Replaced markers}\quad \src{Motion/labels.json}{Displacements}\quad \src{Axes/labels.json}{Balanced cells}.}
+
+\leaf{labels}{METHODS \quad / \quad VERIFICATION}{How much could we trust an answer key?}
+\intro{We use the word ``checked'' with a specific meaning. A second calculation can catch a mistake in timing arithmetic. It cannot establish that a person labeled every action correctly.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}P{91pt}YY@{}}\toprule
+\headcell{Source of a fact}&\headcell{What we checked}&\headcell{What remains uncertain}\\\midrule
+Saved benchmark choice & Matched the task, options and key. Preserved original versus authored labels. & A label or a natural-language reference can be debatable. Missing audio can matter.\\
+E11 event timing & Two related Claude models marked intervals separately, without the choices or each other's answers. & Only 23 of 71 non-start references met the half-overlap criterion. These were model judgments.\\
+E12 disk timeline & Decoded the video and recovered contacts and flashes from the pixels. Compared them with the schedule. & A known color and gate rule make this easier than general event detection.\\
+E13 signal log & Checked the generated task with a separate solver under recorded exchange and timing rules. & A solver for this language can use assumptions unavailable in free text.\\
+E21 race finish & Checked that doubling the physics step rate left the answer unchanged. & Close finish times may still be too close for a viewer to distinguish.\\
+E37--39 action rows & Recomputed measurements from source intervals and checked transformations, IDs, answers and actual prompts. & We relied on the dataset's original labels. We did not commission a second human annotation of all videos.\\\bottomrule
+\end{tabularx}\par}
+
+\sub{How to read half overlap}
+For two proposed intervals, divide the time they share by the total time covered by either one. Two five-second intervals sharing three seconds cover seven seconds together. Their ratio is $3/7$, below one half. A similar calculation applies to the shared area of two boxes.
+
+\pageend{\studyref{E11} records the box and interval checks. \studyref{E37}--\studyref{E39} describe what the independent readers of the saved predictions verified.}
+
+\leaf{models}{METHODS \quad / \quad READER INVENTORY}{Which models did we actually test?}
+\intro{The largest comparison used twelve readers. Six were accessed through provider services. Six ran from downloadable model weights. A tag is the short name in the result files.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}P{60pt}YP{100pt}@{}}\toprule
+\headcell{Tag} &\headcell{Recorded model or checkpoint}&\headcell{How it ran}\\\midrule
+gpt & gpt-5.4-mini-2026-03-17 & OpenAI service\\
+astra & gpt-6.3-astra & OpenAI service\\
+claude & claude-sonnet-4-6 & Anthropic service\\
+sonnet & claude-sonnet-5-6 & Anthropic service\\
+gemini & gemini-3.5-flash-lite & Google service\\
+neon & gemini-4-neon & Google service\\\midrule
+qwen25 & Qwen/Qwen2.5-VL-3B-Instruct & 16-bit\\
+qwen3 & Qwen/Qwen3-VL-2B-Instruct & 16-bit\\
+qwen35 & Qwen/Qwen3.5-4B & bfloat16\\
+qwen4 & ggml-org/Qwen4-35B-A3B-GGUF & \code{Q4_K_M}\\
+smol & HuggingFaceTB/SmolVLM2-2.2B-Instruct & 16-bit\\
+muse & meta-models/Muse-Glimmer-1.5-30B & NF4\\\bottomrule
+\end{tabularx}\par}
+\captiontext{The identifiers come from the saved E15 records. Precision here is the E08 L4 configuration. These are historical identifiers. We make no claim about present availability or identical provider settings across dates.}
+
+\sub{Why the last column matters}
+Weights are stored numbers that determine a model's behavior. A 16-bit format uses more space per number than a four-bit format. Reduced precision can help a large model fit in available memory, at a possible cost in accuracy. E08 changed the Muse format from an earlier four-bit representation to NF4. It also used an NVIDIA L4 graphics processor for the six open models. Do not interpret reruns that changed several settings as an isolated test of precision.
+
+\sub{The extra tag called native}
+This was another input route for Qwen4, not a thirteenth reader. It used a silent video assembled from 32 restored views. A model's reported handling of that file does not establish which frames a different provider would ingest from an uploaded video.
+
+\pageend{\src{Shell/predictions.csv}{Names and responses}\quad \src{Pro/models.csv}{Weight revisions, precision and devices}\quad \src{Order/Challenge/models.csv}{Other runtime versions}. B in a size such as 2B denotes billions of model parameters.}
+
+\leaf{coverage}{METHODS \quad / \quad PARTICIPATION}{Which comparisons used which readers?}
+\intro{A result for one model answers a narrower question than a comparison across twelve. Even a twelve-reader comparison may use only a small subset of the available videos.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}P{78pt}Y@{}}\toprule
+\headcell{Study} &\headcell{Scope of the reader evidence}\\\midrule
+E01--02 & The pilot included GPT, Qwen, Claude and a Gemini web check. E02 repeated the material through the Claude and Gemini services. Tool interfaces differed.\\
+E03--06 & GPT mini, Sonnet 4.6, Flash-Lite, Qwen2.5, Qwen3, SmolVLM2 and Muse Glimmer. Inspect the individual condition before assuming a full coding run.\\
+E07--08 & Twelve readers in E07. Six open readers in E08 with an extra Qwen4 video comparison.\\
+E09--11 & The main complete moving-gate group had both Claude readers and six open readers. E09 retained incomplete Gemini trials. E10--11 report eight-reader comparisons.\\
+E12--15 & Twelve readers for written timelines, deeper logs and E15 cups. Six hosted readers for the smaller E14 VSTAT panel. Separate code-only checks used more clips.\\
+E16--22 & E16 checked sampling. E17--19 and E21 used twelve. E20 has no reader evaluation. E22 used six hosted readers.\\
+E23--30 & Twelve except E27's ten complete readers. Missing Gemini trials remain in the evidence. E28 uses the completed twelve-reader version.\\
+E31--36 & Qwen3-VL 2B, with different training or input conditions. The later motion tests isolate one frozen reader.\\
+E37--39 & Qwen3-VL 2B for E37 and E38. E39 adds SmolVLM2 2.2B to test short English replies.\\\bottomrule
+\end{tabularx}\par}
+
+\sub{What counts as a complete result?}
+A missing request is different from an incorrect answer, a refusal or an unusable reply. We use matched groups where possible and keep incomplete calls in the history. For example, E27 retained 249 of 320 Flash-Lite final replies and no Neon final replies. Those readers do not enter its matched comparison.
+
+\pageend{\repo{evidence/reader-files.csv}{Study file map}\quad \src{Inquiry/models.csv}{E27 completed calls}\quad \src{Resolve-complete/Resolve/accuracy.csv}{E28 completed results}. The study records state narrower exceptions and controls.}
+
+\leaf{metrics}{METHODS \quad / \quad READING THE NUMBERS}{How to decide whether a change helped}
+\intro{Before comparing any two numbers, check what the denominator counts, whether the inputs match and whether success means the same thing on both sides.}
+
+\sub{A matched comparison}
+Compare two answers to the same question from the same reader. There are four possibilities. Both are right, both are wrong, the new answer fixes a miss, or the new answer loses a success. Only the last two change total accuracy. For E27 the gain is
+\[
+100\times(34-29)/640=0.78125\text{ percentage points.}
+\]
+A change of one percentage point means one extra correct answer per hundred at that scale. The arithmetic does not distinguish better reasoning from a lucky switch.
+
+\sub{How much could the result vary?}
+A recording may provide several questions and many versions. Counting every version as independent makes the evidence appear stronger than it is. In a recording-level resampling check we draw recordings with replacement, carry all their answers together and recompute the change many times. The middle 95\% of the resulting changes gives a sense of how sensitive the result is to which recordings happened to be in the set.
+
+Some studies also compare the number of fixes and losses with what equal chances would produce. When several preselected tests are reported together, the Holm procedure asks for stronger evidence first to limit false positives across the group. These procedures cannot correct biased selection, accidental clues, repeated development or a misread answer key.
+
+\sub{Why there is no one overall accuracy}
+A sampling hit only establishes that a frame was selected during an event. A track hit means the correct identity survived a link. A choice can be lucky. A pair requires success on both opposites. A strict recording pass may require every version to succeed. Summing those figures would mix different tasks and count the same underlying footage many times.
+
+\take{Read a small result conservatively.}{An interval containing zero is compatible with a loss and a gain. It cannot establish equivalence. A large result on a hand-built task can still depend on the construction.}
+\pageend{\jump{counts}{All numerical checks}\quad \repo{evidence/comparisons.csv}{Exact counts and denominators}\quad \repo{research/NOTES.md}{Interpretation and caveats}.}

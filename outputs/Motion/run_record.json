@@ -1,0 +1,41 @@
+{
+  "study": "E35 Motion",
+  "date_utc": "2026-12-29",
+  "status": "complete",
+  "service": "Colab",
+  "gpu": "NVIDIA L4",
+  "unmodified_remote_metadata": "runtime.json",
+  "cache_test": {
+    "log": "cache_check.log",
+    "max_abs_logit_change": 0.375,
+    "saved_predictions": 0,
+    "action": "Stopped before scoring. Used the full image processor and model for every scored image query."
+  },
+  "scored_run": {
+    "start_utc": "2026-12-29T04:22:11.418Z",
+    "elapsed_seconds": 2730.250457763672,
+    "targets": 288,
+    "recordings": 224,
+    "unique_presentations": 3584,
+    "arms": 9,
+    "decisions": 32256,
+    "missing": 0,
+    "batch_size": 4,
+    "cache": false,
+    "training": false,
+    "archive_sha256": "7abddc12dde11d348394c2ed55dd5b36a6d5f496c1adba7784908a4a7fb42ca6",
+    "checkpoint_prefix_verified_targets": 275
+  },
+  "cost": {
+    "unit": "Colab compute units",
+    "observed_start": 234.66,
+    "observed_end": 232.43,
+    "difference": 2.23,
+    "scope": "Observed account balance change over the session including setup. No per-inference billing attribution."
+  },
+  "released": true,
+  "active_sessions_checked_after_release": 0,
+  "scope": "Private local copy. No hosted model API requests in this study.",
+  "planned": "protocol.md",
+  "supplementary": "A translated marker control, a direct calculation on the printed numbers and an exploratory comparison of logit margins were added as diagnostic checks. The planned scoring rule is unchanged."
+}

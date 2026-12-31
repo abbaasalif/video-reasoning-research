@@ -1,0 +1,9 @@
+﻿tag,maps,original_valid,recovered,strict_hits,expanded_hits,hybrid_hits,expanded_hybrid_hits
+claude,72,67,0,51,51,80,80
+muse,72,7,28,2,15,68,71
+qwen25,72,51,0,6,6,64,64
+qwen3,72,40,0,9,9,38,38
+qwen35,72,43,0,0,0,48,48
+qwen4,72,49,0,30,30,75,75
+smol,72,5,0,0,0,39,39
+sonnet,72,72,0,64,64,85,85

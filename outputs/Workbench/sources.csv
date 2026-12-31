@@ -1,0 +1,5 @@
+id,url,sha256
+dice-0001,https://huggingface.co/datasets/nyu-visionx/vstat/resolve/main/videos/synthetic/dice/0001_pt1.mp4,006e2f995c97992794ad1dd3ffde8cbef4b2dc027f819a7dbff52e6c09587eab
+shell_game_rotate-0047,https://huggingface.co/datasets/nyu-visionx/vstat/resolve/main/videos/synthetic/shell_game_rotate/0047_pt1.mp4,fca992711e655d195f914452a2dd6dda52389bf463a21e3d2ff893933a7119d6
+tilt_v2-0007,https://huggingface.co/datasets/nyu-visionx/vstat/resolve/main/videos/synthetic/tilt_v2/0007_pt1.mp4,127f5cd335d19d156bb6de0249c59891e908c85d257f98c898c7131069281faf
+shell_game-0001,https://huggingface.co/datasets/nyu-visionx/vstat/resolve/main/videos/self_recorded/shell_game/0001_pt1.mp4,5bf6523debe43233ae0024dfab15923a85539c68e6fd6d6a9093766576db3190

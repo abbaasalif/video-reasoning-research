@@ -1,0 +1,228 @@
+clip,camera,event,label,first,last,seconds,bin,uniform,raw,previous,reset,persistent
+r00,moving,0,Lifting something and placing it back down,242,318,2.531675,medium,1,1,1,1,1
+r00,moving,1,Lifting something and placing it back down,297,356,1.96538,medium,0,1,1,1,1
+r00,moving,2,Lifting something and placing it back down,371,417,1.53233,medium,1,0,0,0,0
+r00,moving,3,Showing something to the camera,421,467,1.53233,medium,0,1,1,1,1
+r00,moving,4,Showing something to the camera,487,536,1.632264,medium,0,1,0,0,0
+r00,moving,5,Showing something to the camera,535,598,2.098626,medium,1,0,0,1,1
+r00,moving,6,Shuffling objects,601,830,7.628339,long,2,2,4,2,3
+r00,moving,7,Lifting something and placing it back down,833,883,1.665576,medium,1,1,0,0,1
+r00,moving,8,Lifting something and placing it back down,872,929,1.898757,medium,0,0,0,1,0
+r00,moving,9,Lifting something and placing it back down,943,989,1.53233,medium,1,0,0,0,0
+r00,moving,10,Showing something to the camera,999,1035,1.199214,medium,0,0,0,0,0
+r00,moving,11,Showing something to the camera,1035,1049,0.466362,short,1,1,1,1,1
+r01,moving,0,Hitting something against/with something,36,51,0.523349,short,1,1,1,1,0
+r01,moving,1,Hitting something against/with something,58,71,0.453569,short,0,0,0,0,1
+r01,moving,2,Hitting something against/with something,77,91,0.488459,short,1,0,0,0,0
+r01,moving,3,Hitting something against/with something,96,110,0.488459,short,0,1,1,0,1
+r01,moving,4,Hitting something against/with something,116,128,0.418679,short,1,0,0,1,0
+r01,moving,5,Hitting something against/with something,134,148,0.488458,short,0,0,0,0,1
+r01,moving,6,Hitting something against/with something,153,166,0.453569,short,0,1,1,0,0
+r01,moving,7,Clapping hands,194,208,0.488458,short,0,1,1,0,0
+r01,moving,8,Clapping hands,222,232,0.348899,short,0,0,0,0,0
+r01,moving,9,Clapping hands,246,256,0.348899,short,1,1,1,0,0
+r01,moving,10,Clapping hands,270,279,0.314009,short,0,0,0,1,1
+r01,moving,11,Clapping hands,293,369,2.651634,medium,2,2,1,2,1
+r02,stationary,0,Launching something,62,75,0.433001,short,0,1,0,1,1
+r02,stationary,1,Launching something,239,269,0.999234,short,1,1,1,1,1
+r02,stationary,2,Putting something on top of something,170,206,1.199082,medium,0,0,1,0,1
+r03,stationary,0,Moving object(s) around,14,49,1.168061,medium,0,1,1,1,0
+r03,stationary,1,Moving object(s) around,53,79,0.867703,short,1,0,0,0,0
+r03,stationary,2,Moving object(s) around,93,120,0.901075,short,0,1,1,1,1
+r03,stationary,3,Moving object(s) around,125,147,0.734209,short,1,0,0,0,0
+r03,stationary,4,Tearing something into pieces,157,193,1.201434,medium,0,0,0,0,0
+r03,stationary,5,Tearing something into pieces,195,228,1.101314,medium,1,1,1,1,1
+r03,stationary,6,Putting something into something,230,239,0.300358,short,0,0,0,0,0
+r03,stationary,7,Putting something into something,254,284,1.001194,medium,0,0,0,0,0
+r03,stationary,8,Putting something into something,293,364,2.369494,medium,1,1,1,0,0
+r03,stationary,9,Putting something into something,380,419,1.301553,medium,0,2,0,1,1
+r03,stationary,10,Pouring something from something into something,429,620,6.374273,long,3,1,2,3,3
+r03,stationary,11,Putting something into something,636,668,1.067941,medium,1,0,0,0,0
+r03,stationary,12,Mixing something with something,669,768,3.303943,long,1,1,1,1,1
+r04,stationary,0,Putting something on top of something,0,171,5.700141,long,2,2,2,3,2
+r04,stationary,1,Moving object(s) around,172,834,22.067213,long,7,7,7,6,7
+r04,stationary,2,Lifting something and placing it back down,901,1050,4.96679,long,2,2,2,2,2
+r05,stationary,0,Launching something,28,88,2.002,medium,2,2,3,2,2
+r05,stationary,1,Launching something,135,193,1.935267,medium,2,2,2,2,2
+r05,stationary,2,Launching something,256,297,1.368033,medium,1,1,2,1,2
+r06,stationary,0,Launching something,75,81,0.201604,short,1,0,0,0,0
+r06,stationary,1,Launching something,132,162,1.00802,medium,0,1,1,1,1
+r06,stationary,2,Launching something,238,261,0.772814,short,1,2,1,1,1
+r07,moving,0,Putting something on top of something,3,55,1.733136,medium,1,1,1,1,1
+r07,moving,1,Launching something,141,202,2.033102,medium,2,2,1,1,1
+r07,moving,2,Lifting something and placing it back down,302,357,1.833125,medium,1,1,1,1,1
+r08,moving,0,Opening something,14,49,1.166319,medium,0,0,0,0,0
+r08,moving,1,Putting something into something,50,98,1.599522,medium,1,1,0,1,0
+r08,moving,2,Writing or drawing something on a piece of paper,100,255,5.165126,long,3,2,2,2,2
+r08,moving,3,Showing something to the camera,254,382,4.265394,long,2,3,3,3,3
+r08,moving,4,Putting something on top of something,409,427,0.599821,short,0,1,0,1,1
+r08,moving,5,Putting something on top of something,453,482,0.966378,short,0,0,1,0,0
+r08,moving,6,Moving object(s) around,525,537,0.399881,short,0,0,0,0,0
+r08,moving,7,Putting something on top of something,518,561,1.432906,medium,1,1,0,1,1
+r09,moving,0,Launching something,10,71,2.022414,medium,1,1,1,1,1
+r09,moving,1,Launching something,129,207,2.586037,medium,1,1,1,1,1
+r09,moving,2,Launching something,453,522,2.287649,medium,1,1,1,1,0
+r10,moving,0,Pretending to cover something,20,64,1.4664,medium,0,0,1,0,1
+r10,moving,1,Covering something with something,131,179,1.59971,medium,1,1,1,1,1
+r10,moving,2,Covering something with something,245,269,0.799855,short,0,0,0,1,1
+r10,moving,3,Opening something,279,307,0.933164,short,0,1,0,0,0
+r10,moving,4,Covering something with something,320,350,0.999819,short,0,0,1,1,1
+r10,moving,5,Covering something with something,371,513,4.732474,long,2,1,1,2,1
+r10,moving,6,Covering something with something,523,626,3.43271,long,2,1,1,1,1
+r10,moving,7,Lifting something and placing it back down,215,234,0.633218,short,1,1,0,1,1
+r11,moving,0,Lifting something and placing it back down,99,164,2.165832,medium,0,1,1,0,1
+r11,moving,1,Lifting something and placing it back down,174,235,2.03255,medium,1,1,1,1,1
+r11,moving,2,Lifting something and placing it back down,254,314,1.999229,medium,1,1,1,1,1
+r11,moving,3,Hitting something against/with something,355,482,4.231703,long,2,2,2,2,2
+r11,moving,4,Moving object(s) around,533,587,1.799307,medium,1,1,0,1,1
+r11,moving,5,Moving object(s) around,607,660,1.765987,medium,1,0,1,1,1
+r11,moving,6,Lifting something and placing it back down,710,781,2.365756,medium,1,2,1,0,2
+r11,moving,7,Lifting something and placing it back down,791,852,2.03255,medium,1,0,1,1,0
+r11,moving,8,Lifting something and placing it back down,863,916,1.765986,medium,1,1,0,1,1
+r12,stationary,0,Indicating a region with the hand,43,72,0.966667,short,1,0,1,0,0
+r12,stationary,1,Putting something on top of something,88,103,0.5,short,0,1,1,1,0
+r12,stationary,2,Putting something on top of something,118,137,0.633334,short,1,1,0,0,1
+r12,stationary,3,Putting something on top of something,166,188,0.733334,short,0,0,1,1,3
+r12,stationary,4,Putting something on top of something,202,220,0.6,short,1,0,0,1,1
+r12,stationary,5,Putting something on top of something,257,278,0.7,short,1,1,1,1,1
+r13,moving,0,Indicating a region with the hand,68,151,2.792887,medium,2,1,3,2,2
+r13,moving,1,Putting something on top of something,197,246,1.648813,medium,1,1,0,0,0
+r13,moving,2,Putting something on top of something,302,326,0.807582,short,0,0,0,1,1
+r13,moving,3,Putting something on top of something,362,408,1.547865,medium,0,0,0,1,0
+r13,moving,4,Putting something on top of something,458,479,0.706634,short,0,0,0,0,0
+r13,moving,5,Putting something on top of something,537,549,0.403791,short,0,0,0,1,0
+r13,moving,6,Putting something on top of something,605,660,1.850708,medium,1,1,0,0,0
+r13,moving,7,Putting something on top of something,711,725,0.471089,short,0,0,0,0,0
+r14,moving,0,Putting something on top of something,18,61,1.477854,medium,1,2,2,2,1
+r14,moving,1,Putting something on top of something,71,124,1.821541,medium,1,2,2,3,3
+r14,moving,2,Putting something on top of something,144,163,0.653005,short,1,1,1,0,1
+r14,moving,3,Holding something in a state,77,142,2.233965,medium,2,2,2,3,2
+r14,moving,4,Lifting something and placing it back down,198,240,1.443486,medium,1,1,2,1,1
+r14,moving,5,Moving object(s) around,278,307,0.996692,short,1,1,1,1,1
+r14,moving,6,Putting something on top of something,123,155,1.099798,medium,1,1,1,0,1
+r15,stationary,0,Clapping hands,31,39,0.266933,short,0,1,1,0,1
+r15,stationary,1,Clapping hands,47,53,0.2002,short,1,0,0,0,0
+r15,stationary,2,Clapping hands,60,68,0.266933,short,0,0,0,1,1
+r15,stationary,3,Clapping hands,75,82,0.233567,short,0,1,1,0,0
+r15,stationary,4,Clapping hands,95,104,0.3003,short,1,0,0,0,0
+r15,stationary,5,Hitting something against/with something,128,162,1.134467,medium,1,0,0,0,1
+r15,stationary,6,Hitting something against/with something,171,177,0.2002,short,0,0,0,0,0
+r15,stationary,7,Hitting something against/with something,185,191,0.2002,short,0,1,0,0,0
+r15,stationary,8,Hitting something against/with something,200,230,1.001,medium,0,1,0,0,1
+r15,stationary,9,Folding something,246,488,8.074733,long,5,4,3,4,3
+r16,stationary,0,Putting something on top of something,73,110,1.233007,medium,1,1,1,1,1
+r16,stationary,1,Putting something on top of something,109,146,1.233008,medium,0,1,1,1,0
+r16,stationary,2,Rotating something,177,583,13.529754,long,5,5,5,5,5
+r16,stationary,3,Putting something on top of something,736,860,4.13224,long,2,0,0,0,1
+r17,stationary,0,Clapping hands,82,93,0.362974,short,1,0,0,0,0
+r17,stationary,1,Clapping hands,98,104,0.197986,short,0,0,0,0,0
+r17,stationary,2,Clapping hands,108,116,0.263981,short,0,1,1,1,1
+r17,stationary,3,Clapping hands,121,128,0.230984,short,0,0,0,0,0
+r17,stationary,4,Clapping hands,133,140,0.230984,short,1,0,0,0,0
+r17,stationary,5,Clapping hands,146,163,0.56096,short,0,1,1,1,1
+r17,stationary,6,Hitting something against/with something,198,263,2.144847,medium,1,2,2,2,2
+r17,stationary,7,Hitting something against/with something,269,275,0.197986,short,0,0,0,0,0
+r17,stationary,8,Hitting something against/with something,281,287,0.197986,short,0,1,0,0,0
+r17,stationary,9,Hitting something against/with something,293,301,0.263981,short,0,0,1,1,1
+r17,stationary,10,Putting something on top of something,309,391,2.705807,medium,2,1,2,2,2
+r18,moving,0,Buttoning up a button,0,84,2.799469,medium,2,3,3,3,2
+r18,moving,1,Buttoning up a button,90,419,10.964586,long,7,6,6,5,6
+r18,moving,2,Buttoning up a button,422,514,3.066085,long,2,2,2,2,3
+r19,stationary,0,Moving object(s) around,0,31,1.032353,medium,1,1,1,1,1
+r19,stationary,1,Moving object(s) around,46,425,12.621352,long,8,9,9,9,9
+r19,stationary,2,Holding something in a state,0,33,1.098957,medium,1,1,1,1,1
+r20,stationary,0,Indicating a region with the hand,25,90,2.16723,medium,1,1,1,1,0
+r20,stationary,1,Putting something on top of something,117,174,1.900494,medium,1,0,2,2,2
+r20,stationary,2,Putting something on top of something,215,267,1.733784,medium,0,0,1,0,0
+r20,stationary,3,Putting something on top of something,297,353,1.867152,medium,1,0,1,1,1
+r20,stationary,4,Putting something on top of something,481,561,2.66736,medium,1,2,2,2,2
+r20,stationary,5,Putting something on top of something,392,453,2.033861,medium,1,1,0,1,1
+r20,stationary,6,Moving object(s) around,603,638,1.166969,medium,1,1,1,0,0
+r21,stationary,0,Clapping hands,88,103,0.5,short,1,0,1,0,0
+r21,stationary,1,Clapping hands,110,123,0.433333,short,0,1,1,1,1
+r21,stationary,2,Clapping hands,132,144,0.4,short,1,1,1,1,1
+r21,stationary,3,Clapping hands,153,166,0.433333,short,0,0,0,0,0
+r21,stationary,4,Clapping hands,175,188,0.433334,short,1,1,1,1,1
+r21,stationary,5,Clapping hands,197,233,1.2,medium,0,1,1,1,1
+r21,stationary,6,Hitting something against/with something,268,288,0.666667,short,1,0,0,1,0
+r21,stationary,7,Hitting something against/with something,298,307,0.3,short,0,0,0,0,0
+r21,stationary,8,Hitting something against/with something,320,331,0.366666,short,1,1,1,1,1
+r21,stationary,9,Hitting something against/with something,343,364,0.7,short,0,0,0,0,0
+r22,stationary,0,Putting something into something,94,256,5.409937,long,2,2,2,2,2
+r22,stationary,1,Pouring something from something into something,280,484,6.812513,long,3,2,2,2,2
+r22,stationary,2,Mixing something with something,505,613,3.606625,long,1,1,1,1,0
+r22,stationary,3,Shuffling objects,623,679,1.870102,medium,1,1,1,1,1
+r22,stationary,4,Opening something,695,743,1.602944,medium,0,0,0,0,0
+r22,stationary,5,Putting something into something,771,885,3.806992,long,1,2,1,1,2
+r22,stationary,6,Pouring something from something into something,897,989,3.07231,long,1,1,1,0,1
+r22,stationary,7,Mixing something with something,1011,1048,1.235603,medium,1,1,1,1,1
+r23,stationary,0,Showing something to the camera,67,206,4.634307,long,2,1,2,1,1
+r23,stationary,1,Showing something to the camera,222,343,4.03418,long,1,1,1,1,1
+r23,stationary,2,Showing something to the camera,351,521,5.667856,long,2,2,2,1,2
+r23,stationary,3,Showing something to the camera,530,690,5.334453,long,2,2,1,2,3
+r23,stationary,4,Showing something to the camera,696,860,5.467815,long,2,2,3,4,2
+r24,moving,0,Indicating a region with the hand,30,83,1.766385,medium,1,1,2,1,1
+r24,moving,1,Moving object(s) around,104,124,0.66656,short,1,1,1,0,1
+r24,moving,2,Moving object(s) around,152,163,0.366608,short,0,0,0,0,0
+r24,moving,3,Moving object(s) around,193,204,0.366608,short,1,0,0,1,1
+r24,moving,4,Moving object(s) around,239,240,0.033328,short,0,0,0,0,0
+r24,moving,5,Putting something on top of something,267,284,0.566576,short,1,1,1,1,0
+r25,stationary,0,Putting something into something,19,67,1.599479,medium,0,1,1,0,0
+r25,stationary,1,Closing something,82,104,0.733094,short,1,0,0,0,0
+r25,stationary,2,Pouring something from something into something,108,261,5.098339,long,1,1,1,1,1
+r25,stationary,3,Opening something,304,357,1.766091,medium,0,1,1,1,0
+r25,stationary,4,Putting something into something,357,411,1.799414,medium,1,0,0,0,1
+r25,stationary,5,Mixing something with something,412,524,3.732117,long,1,1,1,1,1
+r25,stationary,6,Shuffling objects,544,713,5.631498,long,2,2,2,3,3
+r25,stationary,7,Moving object(s) around,864,904,1.332899,medium,0,0,0,1,0
+r26,moving,0,Launching something,12,26,0.467547,short,0,1,1,1,0
+r26,moving,1,Launching something,125,136,0.367358,short,0,0,0,0,0
+r26,moving,2,Launching something,263,273,0.333961,short,0,0,0,0,0
+r26,moving,3,Launching something,75,80,0.166981,short,0,0,0,1,0
+r26,moving,4,Launching something,198,233,1.168867,medium,2,2,2,3,2
+r26,moving,5,Launching something,90,109,0.634528,short,0,0,1,1,0
+r27,stationary,0,Indicating a region with the hand,42,176,4.44824,long,1,1,3,2,1
+r27,stationary,1,Putting something on top of something,220,255,1.161854,medium,0,0,0,0,0
+r27,stationary,2,Putting something on top of something,298,355,1.892162,medium,0,1,0,1,1
+r27,stationary,3,Putting something on top of something,415,462,1.560204,medium,0,1,0,1,0
+r27,stationary,4,Putting something on top of something,557,609,1.726183,medium,1,0,0,0,0
+r27,stationary,5,Moving object(s) around,628,685,1.892162,medium,1,1,1,1,1
+r27,stationary,6,Putting something on top of something,737,811,2.456491,medium,1,1,1,1,1
+r27,stationary,7,Putting something on top of something,853,987,4.448241,long,2,2,2,2,2
+r28,moving,0,Lifting something and placing it back down,10,95,2.832964,medium,1,1,1,1,0
+r28,moving,1,Lifting something and placing it back down,103,184,2.699648,medium,1,1,0,0,0
+r28,moving,2,Lifting something and placing it back down,192,264,2.399687,medium,1,1,1,1,1
+r28,moving,3,Shuffling objects,267,615,11.598487,long,4,4,7,7,7
+r28,moving,4,Lifting something and placing it back down,621,687,2.199713,medium,1,1,1,0,0
+r28,moving,5,Lifting something and placing it back down,698,775,2.566332,medium,1,1,0,1,1
+r28,moving,6,Lifting something and placing it back down,788,861,2.433016,medium,1,1,0,0,1
+r30,moving,0,Writing or drawing something on a piece of paper,109,327,7.751259,long,2,4,2,3,3
+r30,moving,1,Putting something on top of something,510,533,0.817793,short,0,0,0,0,0
+r30,moving,2,Putting something on top of something,515,569,1.920037,medium,1,1,0,1,1
+r30,moving,3,Putting something on top of something,605,625,0.711125,short,1,0,0,0,0
+r30,moving,4,Showing something to the camera,328,420,3.271174,long,1,1,1,1,1
+r30,moving,5,Holding something in a state,320,420,3.555623,long,1,1,1,1,2
+r30,moving,6,Covering something with something,426,457,1.102244,medium,1,0,0,1,0
+r30,moving,7,Other,674,932,9.173508,long,3,3,3,3,3
+r30,moving,8,Putting something on top of something,458,481,0.817793,short,0,0,0,0,0
+r30,moving,9,Opening something,31,108,2.73783,medium,1,1,2,0,1
+r32,stationary,0,Buttoning up a button,10,171,5.441817,long,3,3,3,3,4
+r32,stationary,1,Buttoning up a button,182,287,3.549011,long,2,2,2,1,2
+r32,stationary,2,Buttoning up a button,300,363,2.129407,medium,1,1,1,1,1
+r33,moving,0,Indicating a region with the hand,149,234,2.830784,medium,1,1,1,1,1
+r33,moving,1,Putting something on top of something,303,324,0.69937,short,0,0,0,0,0
+r33,moving,2,Putting something on top of something,398,437,1.298831,medium,0,0,0,0,1
+r33,moving,3,Putting something on top of something,517,545,0.932494,short,0,0,0,0,0
+r33,moving,4,Putting something on top of something,636,684,1.59856,medium,1,0,1,1,0
+r33,moving,5,Putting something on top of something,762,798,1.198921,medium,1,1,1,1,1
+r33,moving,6,Putting something on top of something,883,932,1.631864,medium,0,0,0,0,1
+r33,moving,7,Putting something on top of something,889,952,2.098111,medium,0,1,1,1,1
+r34,stationary,0,Putting something into something,0,65,2.166667,medium,1,1,1,1,1
+r34,stationary,1,Putting something into something,78,137,1.966667,medium,1,1,1,1,1
+r34,stationary,2,Pouring something from something into something,286,670,12.8,long,4,4,3,4,4
+r34,stationary,3,Pouring something from something into something,652,780,4.266667,long,2,2,3,2,2
+r34,stationary,4,Mixing something with something,795,909,3.8,long,1,2,2,2,2
+r34,stationary,5,Moving object(s) around,915,939,0.8,short,0,0,0,0,0
+r34,stationary,6,Moving object(s) around,952,985,1.1,medium,0,0,1,1,1
+r34,stationary,7,Putting something into something,137,191,1.8,medium,1,0,0,0,0
+r34,stationary,8,Putting something into something,192,269,2.566667,medium,0,1,1,1,1

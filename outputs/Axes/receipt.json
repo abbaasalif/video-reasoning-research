@@ -1,0 +1,11 @@
+{
+ "archive": "042bf7a284c55d18cd91ddc17ae8fe4fea0216c50f1923df9c6b42a4de57cdb5",
+ "verified_videos": 160,
+ "decisions": 94720,
+ "identical_backup_records": 152,
+ "tokens": {
+  "images": 37323280,
+  "text": 2081200
+ },
+ "sha256": "817c93c1d9b2a25b02101e150033d6e8200931f6b6756ddd583cd1a1bdba5160"
+}

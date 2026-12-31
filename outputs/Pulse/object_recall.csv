@@ -1,0 +1,16 @@
+mode,group,boxes,matched,pct
+previous,small,5056,264,5.22
+previous,medium,8303,974,11.73
+previous,large,4885,463,9.48
+previous,person,948,110,11.6
+previous,other,17296,1591,9.2
+motion,small,5056,230,4.55
+motion,medium,8303,2496,30.06
+motion,large,4885,2676,54.78
+motion,person,948,644,67.93
+motion,other,17296,4758,27.51
+dino,small,5056,230,4.55
+dino,medium,8303,2496,30.06
+dino,large,4885,2676,54.78
+dino,person,948,644,67.93
+dino,other,17296,4758,27.51

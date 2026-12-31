@@ -1,0 +1,337 @@
+﻿tag,id,arm,error
+claude,V01,E,Program failed: ValueError unsupported operation or limit
+claude,V04,E,Program failed: ValueError unsupported operation or limit
+claude,V05,D,Program failed: ValueError unsupported operation or limit
+claude,V06,D,Program failed: ValueError unsupported operation or limit
+claude,V06,E,Program failed: ValueError unsupported operation or limit
+claude,V07,E,Program failed: ValueError unsupported operation or limit
+claude,V08,D,Program failed: ValueError unsupported operation or limit
+claude,V08,E,Program failed: IndexError list index out of range
+claude,V09,E,Program failed: ValueError unsupported operation or limit
+claude,V10,D,Program failed: ValueError FunctionDef unsupported
+claude,V10,E,Program failed: ValueError unsupported operation or limit
+claude,V11,E,Program failed: ValueError unsupported operation or limit
+claude,V13,D,Program failed: ValueError unsupported operation or limit
+claude,V13,E,Program failed: ValueError unsupported operation or limit
+claude,V14,E,Program failed: ValueError unsupported operation or limit
+claude,V15,E,Program failed: ValueError unsupported operation or limit
+claude,V16,D,Program failed: ValueError unsupported operation or limit
+claude,V16,E,Program failed: ValueError unsupported operation or limit
+claude,V17,E,Program failed: ValueError unsupported operation or limit
+claude,V18,E,Program failed: ValueError unsupported operation or limit
+claude,V20,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\arithm.cpp:2064: error: (-209:Sizes of input arg
+claude,V20,E,Program failed: ValueError unsupported operation or limit
+claude,V21,E,Program failed: ValueError unsupported operation or limit
+claude,V22,E,Program failed: ValueError unsupported operation or limit
+claude,V23,E,Program failed: ValueError unsupported operation or limit
+claude,V24,D,Program failed: ValueError unsupported operation or limit
+claude,V24,E,Program failed: ValueError unsupported operation or limit
+sonnet,V02,D,Program failed: ValueError unsupported operation or limit
+sonnet,V02,E,Program failed: ValueError unsupported operation or limit
+sonnet,V03,E,Program failed: ValueError unsupported operation or limit
+sonnet,V07,D,Program failed: ValueError FunctionDef unsupported
+sonnet,V08,D,Program failed: ValueError unsupported operation or limit
+sonnet,V08,E,Program failed: ValueError unsupported operation or limit
+sonnet,V09,E,Program failed: ValueError unsupported operation or limit
+sonnet,V10,D,Program failed: ValueError unsupported operation or limit
+sonnet,V11,D,Program failed: KeyError 'arange'
+sonnet,V13,D,Program failed: KeyError 'indices'
+sonnet,V14,E,Program failed: ValueError unsupported operation or limit
+sonnet,V16,D,Program failed: KeyError 'set'
+sonnet,V16,E,Program failed: ValueError FunctionDef unsupported
+sonnet,V18,D,Program failed: ValueError unsupported operation or limit
+sonnet,V18,E,Program failed: ValueError unsupported operation or limit
+sonnet,V20,E,Program failed: ValueError unsupported operation or limit
+sonnet,V21,D,Program failed: ValueError unsupported operation or limit
+sonnet,V21,E,Program failed: KeyError 'mgrid'
+gemini,V01,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:92: error: (-15:Bad nu
+gemini,V01,E,"Program failed: SyntaxError expected ':' (<unknown>, line 34)"
+gemini,V02,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:92: error: (-15:Bad nu
+gemini,V03,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 25)"
+gemini,V04,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:92: error: (-15:Bad nu
+gemini,V05,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:92: error: (-15:Bad nu
+gemini,V05,E,"Program failed: SyntaxError unterminated string literal (detected at line 24) (<unknown>, line 24)"
+gemini,V06,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:92: error: (-15:Bad nu
+gemini,V07,E,Program failed: ValueError Lambda unsupported
+gemini,V08,E,Program failed: ValueError Lambda unsupported
+gemini,V09,E,Program failed: ValueError unsupported operation or limit
+gemini,V10,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 33)"
+gemini,V10,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 32)"
+gemini,V11,D,"Program failed: SyntaxError expected ':' (<unknown>, line 28)"
+gemini,V11,E,Program failed: ValueError Lambda unsupported
+gemini,V12,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:92: error: (-15:Bad nu
+gemini,V12,E,"Program failed: IndentationError expected an indented block after 'else' statement on line 34 (<unknown>, line 34)"
+gemini,V13,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:92: error: (-15:Bad nu
+gemini,V15,E,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:92: error: (-15:Bad nu
+gemini,V16,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\color.simd_helpers.hpp:92: error: (-15:Bad nu
+gemini,V16,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 25)"
+gemini,V17,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 24)"
+gemini,V18,E,Program failed: KeyError 'prev'
+gemini,V19,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 28)"
+gemini,V21,E,"Program failed: IndentationError expected an indented block after 'for' statement on line 38 (<unknown>, line 38)"
+gemini,V22,E,Program failed: ValueError unsupported operation or limit
+gemini,V23,D,Program failed: error OpenCV(4.13.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\arithm.cpp:2064: error: (-209:Sizes of input arg
+gemini,V24,D,"Program failed: SyntaxError unterminated string literal (detected at line 27) (<unknown>, line 27)"
+gemini,V24,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 29)"
+neon,V04,E,Program failed: ValueError unsupported operation or limit
+neon,V06,D,Program failed: ValueError unsupported operation or limit
+neon,V10,D,Program failed: ValueError unsupported operation or limit
+neon,V14,E,Program failed: ValueError unsupported operation or limit
+neon,V15,D,Program failed: ValueError unsupported operation or limit
+neon,V21,E,Program failed: ValueError unsupported operation or limit
+neon,V24,E,Program failed: ValueError unsupported operation or limit
+qwen25,V01,D,Program failed: KeyError 'imread'
+qwen25,V01,E,Program failed: KeyError 'imread'
+qwen25,V02,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 11)"
+qwen25,V02,E,Program failed: KeyError 'imread'
+qwen25,V03,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 11)"
+qwen25,V03,E,Program failed: KeyError 'load'
+qwen25,V04,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 48)"
+qwen25,V04,E,Program failed: KeyError 'imread'
+qwen25,V05,D,Program failed: KeyError 'imread'
+qwen25,V05,E,Program failed: KeyError 'imread'
+qwen25,V06,D,Program failed: KeyError 'imread'
+qwen25,V06,E,Program failed: KeyError 'imread'
+qwen25,V07,D,Program failed: KeyError 'load'
+qwen25,V07,E,Program failed: KeyError 'imread'
+qwen25,V08,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/core/src/count_non_zero.dispatch.cpp:156: error: (-215:Assertion failed) src.channels(
+qwen25,V08,E,Program failed: KeyError 'imread'
+qwen25,V09,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 11)"
+qwen25,V09,E,Program failed: KeyError 'load'
+qwen25,V10,D,Program failed: KeyError 'imread'
+qwen25,V10,E,Program failed: KeyError 'imread'
+qwen25,V11,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/core/src/count_non_zero.dispatch.cpp:156: error: (-215:Assertion failed) src.channels(
+qwen25,V11,E,Program failed: KeyError 'imread'
+qwen25,V12,D,Program failed: KeyError 'imread'
+qwen25,V12,E,Program failed: KeyError 'imread'
+qwen25,V13,D,Program failed: KeyError 'imread'
+qwen25,V13,E,Program failed: KeyError 'imread'
+qwen25,V14,D,Program failed: KeyError 'imread'
+qwen25,V14,E,Program failed: KeyError 'imread'
+qwen25,V15,D,Program failed: KeyError 'imread'
+qwen25,V15,E,"Program failed: SyntaxError unterminated string literal (detected at line 44) (<unknown>, line 44)"
+qwen25,V16,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/core/src/count_non_zero.dispatch.cpp:156: error: (-215:Assertion failed) src.channels(
+qwen25,V16,E,Program failed: KeyError 'imread'
+qwen25,V17,D,"Program failed: SyntaxError unterminated f-string literal (detected at line 46) (<unknown>, line 46)"
+qwen25,V17,E,Program failed: KeyError 'imread'
+qwen25,V18,D,Program failed: KeyError 'imread'
+qwen25,V18,E,Program failed: KeyError 'imread'
+qwen25,V19,D,Program failed: KeyError 'imread'
+qwen25,V19,E,Program failed: KeyError 'imread'
+qwen25,V20,D,Program failed: KeyError 'imread'
+qwen25,V20,E,Program failed: KeyError 'imread'
+qwen25,V21,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/core/src/count_non_zero.dispatch.cpp:156: error: (-215:Assertion failed) src.channels(
+qwen25,V21,E,Program failed: KeyError 'imread'
+qwen25,V22,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 11)"
+qwen25,V22,E,Program failed: KeyError 'imread'
+qwen25,V23,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/core/src/count_non_zero.dispatch.cpp:156: error: (-215:Assertion failed) src.channels(
+qwen25,V23,E,Program failed: KeyError 'imread'
+qwen25,V24,D,Program failed: ValueError The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+qwen25,V24,E,Program failed: KeyError 'load'
+qwen3,V01,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 46 (<unknown>, line 47)"
+qwen3,V01,E,Program failed: KeyError 'getStructuringElement'
+qwen3,V02,D,"Program failed: SyntaxError invalid syntax (<unknown>, line 55)"
+qwen3,V02,E,Program failed: IndexError invalid index to scalar variable.
+qwen3,V03,D,"Program failed: SyntaxError expected ':' (<unknown>, line 51)"
+qwen3,V04,D,Program failed: ValueError attribute
+qwen3,V04,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 49)"
+qwen3,V05,E,Program failed: IndexError invalid index to scalar variable.
+qwen3,V06,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 47 (<unknown>, line 47)"
+qwen3,V06,E,Program failed: IndexError invalid index to scalar variable.
+qwen3,V07,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 51 (<unknown>, line 52)"
+qwen3,V07,E,Program failed: IndexError index 0 is out of bounds for axis 0 with size 0
+qwen3,V08,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 47)"
+qwen3,V08,E,Program failed: IndexError invalid index to scalar variable.
+qwen3,V09,E,"Program failed: SyntaxError '{' was never closed (<unknown>, line 48)"
+qwen3,V10,D,Program failed: ValueError attribute
+qwen3,V10,E,Program failed: IndexError invalid index to scalar variable.
+qwen3,V11,D,"Program failed: SyntaxError invalid syntax (<unknown>, line 42)"
+qwen3,V11,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 33)"
+qwen3,V12,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 46 (<unknown>, line 47)"
+qwen3,V12,E,"Program failed: IndentationError expected an indented block after 'if' statement on line 28 (<unknown>, line 41)"
+qwen3,V13,D,"Program failed: SyntaxError expected ':' (<unknown>, line 45)"
+qwen3,V13,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 48)"
+qwen3,V14,D,"Program failed: SyntaxError invalid syntax (<unknown>, line 45)"
+qwen3,V14,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 29)"
+qwen3,V15,D,"Program failed: SyntaxError invalid syntax (<unknown>, line 44)"
+qwen3,V15,E,"Program failed: IndentationError expected an indented block after 'for' statement on line 17 (<unknown>, line 30)"
+qwen3,V16,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 46)"
+qwen3,V16,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 48)"
+qwen3,V17,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 50 (<unknown>, line 51)"
+qwen3,V17,E,"Program failed: SyntaxError unterminated f-string literal (detected at line 49) (<unknown>, line 49)"
+qwen3,V18,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 49)"
+qwen3,V19,D,"Program failed: IndentationError expected an indented block after 'for' statement on line 48 (<unknown>, line 49)"
+qwen3,V19,E,Program failed: IndexError invalid index to scalar variable.
+qwen3,V20,E,Program failed: IndexError invalid index to scalar variable.
+qwen3,V21,D,Program failed: ValueError attribute
+qwen3,V21,E,"Program failed: SyntaxError unterminated string literal (detected at line 49) (<unknown>, line 49)"
+qwen3,V22,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 49 (<unknown>, line 49)"
+qwen3,V22,E,"Program failed: IndentationError expected an indented block after 'for' statement on line 45 (<unknown>, line 46)"
+qwen3,V23,D,"Program failed: SyntaxError invalid syntax (<unknown>, line 46)"
+qwen3,V23,E,"Program failed: IndentationError expected an indented block after 'for' statement on line 47 (<unknown>, line 48)"
+qwen3,V24,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 40 (<unknown>, line 41)"
+qwen3,V24,E,"Program failed: SyntaxError unterminated f-string literal (detected at line 49) (<unknown>, line 49)"
+qwen35,V01,D,"Program failed: SyntaxError invalid syntax (<unknown>, line 45)"
+qwen35,V01,E,Program failed: KeyError 'threshold'
+qwen35,V02,D,"Program failed: SyntaxError unterminated f-string literal (detected at line 44) (<unknown>, line 44)"
+qwen35,V02,E,"Program failed: SyntaxError invalid syntax (<unknown>, line 41)"
+qwen35,V03,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen35,V03,E,"Program failed: SyntaxError unterminated string literal (detected at line 45) (<unknown>, line 45)"
+qwen35,V04,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen35,V04,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen35,V05,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 33)"
+qwen35,V05,E,"Program failed: SyntaxError ':' expected after dictionary key (<unknown>, line 9)"
+qwen35,V06,D,"Program failed: SyntaxError ':' expected after dictionary key (<unknown>, line 10)"
+qwen35,V06,E,"Program failed: SyntaxError invalid syntax (<unknown>, line 41)"
+qwen35,V07,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen35,V07,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 34)"
+qwen35,V08,D,Program failed: ValueError FunctionDef unsupported
+qwen35,V08,E,Program failed: ValueError unsupported operation or limit
+qwen35,V09,D,Program failed: ValueError FunctionDef unsupported
+qwen35,V09,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 42)"
+qwen35,V10,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 45)"
+qwen35,V10,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/core/src/arithm.cpp:2063: error: (-209:Sizes of input arguments do not match) The lowe
+qwen35,V11,D,"Program failed: SyntaxError expected ':' (<unknown>, line 45)"
+qwen35,V11,E,Program failed: ValueError The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+qwen35,V12,D,"Program failed: SyntaxError ':' expected after dictionary key (<unknown>, line 7)"
+qwen35,V12,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 31)"
+qwen35,V13,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 45)"
+qwen35,V13,E,"Program failed: SyntaxError '{' was never closed (<unknown>, line 27)"
+qwen35,V14,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 44)"
+qwen35,V14,E,"Program failed: SyntaxError invalid syntax (<unknown>, line 37)"
+qwen35,V15,D,"Program failed: SyntaxError ':' expected after dictionary key (<unknown>, line 11)"
+qwen35,V15,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/core/src/arithm.cpp:2063: error: (-209:Sizes of input arguments do not match) The lowe
+qwen35,V16,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 48)"
+qwen35,V16,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 34)"
+qwen35,V17,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen35,V17,E,"Program failed: SyntaxError '{' was never closed (<unknown>, line 42)"
+qwen35,V18,D,Program failed: KeyError 'COLOR_RGB2GRAY'
+qwen35,V18,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 40)"
+qwen35,V19,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 46)"
+qwen35,V19,E,"Program failed: IndentationError expected an indented block after 'else' statement on line 35 (<unknown>, line 38)"
+qwen35,V20,D,Program failed: KeyError 'COLOR_RGB2GRAY'
+qwen35,V20,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen35,V21,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 41)"
+qwen35,V21,E,"Program failed: IndentationError expected an indented block after 'else' statement on line 33 (<unknown>, line 33)"
+qwen35,V22,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 39)"
+qwen35,V22,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen35,V23,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 34 (<unknown>, line 34)"
+qwen35,V23,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 35)"
+qwen35,V24,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen35,V24,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen4,V01,E,Program failed: ValueError Lambda unsupported
+qwen4,V02,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen4,V02,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 20)"
+qwen4,V03,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen4,V04,D,Program failed: KeyError 'threshold'
+qwen4,V04,E,Program failed: ValueError unsupported operation or limit
+qwen4,V05,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen4,V06,D,Program failed: ZeroDivisionError float division by zero
+qwen4,V06,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen4,V07,D,Program failed: ValueError FunctionDef unsupported
+qwen4,V07,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen4,V08,E,Program failed: ValueError unsupported operation or limit
+qwen4,V09,D,"Program failed: IndexError too many indices for array: array is 3-dimensional, but 4 were indexed"
+qwen4,V09,E,Program failed: IndexError list index out of range
+qwen4,V10,D,Program failed: ZeroDivisionError float division by zero
+qwen4,V10,E,"Program failed: SyntaxError unterminated f-string literal (detected at line 18) (<unknown>, line 18)"
+qwen4,V11,D,Program failed: KeyError 'threshold'
+qwen4,V11,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 20)"
+qwen4,V12,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 27)"
+qwen4,V12,E,Program failed: ValueError Lambda unsupported
+qwen4,V13,D,Program failed: KeyError 'threshold'
+qwen4,V14,D,"Program failed: SyntaxError '{' was never closed (<unknown>, line 28)"
+qwen4,V15,D,Program failed: KeyError 'threshold'
+qwen4,V15,E,Program failed: IndexError list index out of range
+qwen4,V16,D,"Program failed: SyntaxError '{' was never closed (<unknown>, line 25)"
+qwen4,V17,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 30)"
+qwen4,V17,E,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen4,V18,D,Program failed: KeyError 'threshold'
+qwen4,V18,E,Program failed: IndexError list index out of range
+qwen4,V19,E,Program failed: IndexError list index out of range
+qwen4,V20,D,Program failed: error OpenCV(4.14.0) /io/opencv/modules/imgproc/src/color.simd_helpers.hpp:92: error: (-15:Bad number of channels) in function
+qwen4,V20,E,Program failed: IndexError list index out of range
+qwen4,V21,D,"Program failed: error OpenCV(4.14.0) :-1: error: (-5:Bad argument) in function 'countNonZero'
+> Overload resolution failed:
+>  - src data type"
+qwen4,V21,E,Program failed: IndexError list index out of range
+qwen4,V22,E,Program failed: IndexError list index out of range
+qwen4,V23,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 22)"
+qwen4,V24,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 22)"
+smol,V01,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V01,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V02,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V02,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V03,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V03,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V04,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V04,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V05,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V05,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V06,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V06,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V07,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V07,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V08,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V08,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V09,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V09,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V10,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V10,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V11,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V11,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V12,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V12,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V13,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V13,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V14,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V14,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V15,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V15,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V16,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V16,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V17,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V17,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V18,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V18,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V19,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V19,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V20,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V20,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V21,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V21,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V22,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V22,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V23,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V23,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V24,D,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+smol,V24,E,"Program failed: SyntaxError '[' was never closed (<unknown>, line 4)"
+muse,V01,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 23)"
+muse,V01,E,Program failed: KeyError 'bincount'
+muse,V02,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 21)"
+muse,V02,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 25)"
+muse,V03,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 28)"
+muse,V04,D,Program failed: KeyError 'ys'
+muse,V05,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 26)"
+muse,V05,E,"Program failed: SyntaxError '{' was never closed (<unknown>, line 32)"
+muse,V06,E,Program failed: KeyError 'bincount'
+muse,V07,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 24)"
+muse,V08,D,"Program failed: IndentationError expected an indented block after 'else' statement on line 25 (<unknown>, line 25)"
+muse,V08,E,Program failed: KeyError 'bincount'
+muse,V09,D,Program failed: ValueError unsupported operation or limit
+muse,V09,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 31)"
+muse,V11,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 27)"
+muse,V12,E,"Program failed: SyntaxError unterminated string literal (detected at line 29) (<unknown>, line 29)"
+muse,V13,E,"Program failed: SyntaxError '{' was never closed (<unknown>, line 27)"
+muse,V14,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 25 (<unknown>, line 25)"
+muse,V15,D,Program failed: ValueError unsupported operation or limit
+muse,V16,D,"Program failed: SyntaxError unterminated f-string literal (detected at line 25) (<unknown>, line 25)"
+muse,V17,D,"Program failed: SyntaxError '(' was never closed (<unknown>, line 27)"
+muse,V17,E,Program failed: KeyError 'bincount'
+muse,V19,D,"Program failed: SyntaxError '{' was never closed (<unknown>, line 24)"
+muse,V19,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 28)"
+muse,V20,E,Program failed: KeyError 'bincount'
+muse,V21,D,"Program failed: IndentationError expected an indented block after 'if' statement on line 23 (<unknown>, line 24)"
+muse,V22,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 25)"
+muse,V23,E,"Program failed: SyntaxError '(' was never closed (<unknown>, line 25)"
+muse,V24,E,"Program failed: SyntaxError expected ':' (<unknown>, line 26)"

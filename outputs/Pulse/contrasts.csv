@@ -1,0 +1,946 @@
+family,group,method,baseline,n,gained,lost,delta,low,high
+all,all,motion,previous,576,45,32,2.26,-0.87,5.38
+all,all,dino,motion,576,34,35,-0.17,-3.12,2.95
+all,all,dino,previous,576,43,31,2.08,-0.35,4.51
+all,all,burst,dino,576,31,45,-2.43,-5.21,0.35
+all,all,burst,previous,576,37,39,-0.35,-3.3,2.6
+all,all,burst,uniform,576,33,42,-1.56,-4.51,1.39
+all,all,burst,raw,576,32,50,-3.12,-6.08,0.0
+all,hosted,motion,previous,288,38,19,6.6,1.74,11.46
+all,hosted,dino,motion,288,20,30,-3.47,-7.64,0.69
+all,hosted,dino,previous,288,32,23,3.12,-0.69,6.94
+all,hosted,burst,dino,288,24,28,-1.39,-5.56,3.12
+all,hosted,burst,previous,288,27,22,1.74,-3.12,6.6
+all,hosted,burst,uniform,288,20,24,-1.39,-5.56,2.78
+all,hosted,burst,raw,288,23,32,-3.12,-7.64,1.39
+all,open,motion,previous,288,7,13,-2.08,-5.21,1.04
+all,open,dino,motion,288,14,5,3.12,0.35,6.25
+all,open,dino,previous,288,11,8,1.04,-2.08,4.17
+all,open,burst,dino,288,7,17,-3.47,-6.94,-0.0
+all,open,burst,previous,288,10,17,-2.43,-5.9,1.04
+all,open,burst,uniform,288,13,18,-1.74,-5.21,2.08
+all,open,burst,raw,288,9,18,-3.12,-6.6,0.35
+all,gpt,motion,previous,48,15,4,22.92,8.33,37.5
+all,gpt,dino,motion,48,4,12,-16.67,-31.25,-2.08
+all,gpt,dino,previous,48,7,4,6.25,-6.25,18.75
+all,gpt,burst,dino,48,4,7,-6.25,-18.75,6.25
+all,gpt,burst,previous,48,6,6,0.0,-12.5,12.5
+all,gpt,burst,uniform,48,5,6,-2.08,-14.58,10.42
+all,gpt,burst,raw,48,5,9,-8.33,-22.92,6.25
+all,astra,motion,previous,48,4,2,4.17,-4.17,12.5
+all,astra,dino,motion,48,1,3,-4.17,-12.5,4.17
+all,astra,dino,previous,48,5,5,0.0,-12.5,12.5
+all,astra,burst,dino,48,4,3,2.08,-8.33,12.5
+all,astra,burst,previous,48,4,3,2.08,-6.25,12.5
+all,astra,burst,uniform,48,2,6,-8.33,-18.75,2.08
+all,astra,burst,raw,48,5,7,-4.17,-16.67,8.33
+all,claude,motion,previous,48,5,3,4.17,-6.25,14.58
+all,claude,dino,motion,48,3,4,-2.08,-12.5,8.33
+all,claude,dino,previous,48,4,3,2.08,-8.33,12.5
+all,claude,burst,dino,48,4,4,0.0,-10.42,10.42
+all,claude,burst,previous,48,4,3,2.08,-8.33,12.5
+all,claude,burst,uniform,48,3,2,2.08,-6.25,10.42
+all,claude,burst,raw,48,3,4,-2.08,-12.5,8.33
+all,sonnet,motion,previous,48,2,3,-2.08,-10.42,6.25
+all,sonnet,dino,motion,48,4,1,6.25,0.0,12.5
+all,sonnet,dino,previous,48,5,3,4.17,-4.17,12.5
+all,sonnet,burst,dino,48,3,5,-4.17,-12.5,6.25
+all,sonnet,burst,previous,48,2,2,0.0,-8.33,8.33
+all,sonnet,burst,uniform,48,7,3,8.33,-4.17,20.83
+all,sonnet,burst,raw,48,3,3,0.0,-8.33,8.33
+all,gemini,motion,previous,48,7,4,6.25,-6.25,16.67
+all,gemini,dino,motion,48,6,8,-4.17,-18.75,10.42
+all,gemini,dino,previous,48,8,7,2.08,-12.5,16.67
+all,gemini,burst,dino,48,7,5,4.17,-8.33,16.67
+all,gemini,burst,previous,48,9,6,6.25,-8.33,20.83
+all,gemini,burst,uniform,48,1,4,-6.25,-14.58,2.08
+all,gemini,burst,raw,48,4,4,0.0,-10.42,10.42
+all,neon,motion,previous,48,5,3,4.17,-6.25,14.58
+all,neon,dino,motion,48,2,2,0.0,-8.33,8.33
+all,neon,dino,previous,48,3,1,4.17,-2.08,12.5
+all,neon,burst,dino,48,2,4,-4.17,-14.58,4.17
+all,neon,burst,previous,48,2,2,0.0,-8.33,8.33
+all,neon,burst,uniform,48,2,3,-2.08,-10.42,6.25
+all,neon,burst,raw,48,3,5,-4.17,-12.5,4.17
+all,qwen25,motion,previous,48,2,2,0.0,-8.33,8.33
+all,qwen25,dino,motion,48,2,0,4.17,0.0,10.42
+all,qwen25,dino,previous,48,3,1,4.17,-2.08,12.5
+all,qwen25,burst,dino,48,1,6,-10.42,-20.83,-2.08
+all,qwen25,burst,previous,48,1,4,-6.25,-14.58,2.08
+all,qwen25,burst,uniform,48,0,3,-6.25,-12.5,0.0
+all,qwen25,burst,raw,48,1,6,-10.42,-20.83,0.0
+all,qwen3,motion,previous,48,2,4,-4.17,-14.58,4.17
+all,qwen3,dino,motion,48,2,2,0.0,-8.33,8.33
+all,qwen3,dino,previous,48,1,3,-4.17,-12.5,4.17
+all,qwen3,burst,dino,48,2,5,-6.25,-16.67,4.17
+all,qwen3,burst,previous,48,2,7,-10.42,-20.83,0.0
+all,qwen3,burst,uniform,48,1,7,-12.5,-22.92,-4.17
+all,qwen3,burst,raw,48,1,4,-6.25,-12.5,0.0
+all,qwen35,motion,previous,48,1,1,0.0,-4.17,6.25
+all,qwen35,dino,motion,48,2,0,4.17,0.0,10.42
+all,qwen35,dino,previous,48,2,0,4.17,0.0,10.42
+all,qwen35,burst,dino,48,1,2,-2.08,-8.33,4.17
+all,qwen35,burst,previous,48,2,1,2.08,-4.17,8.33
+all,qwen35,burst,uniform,48,3,2,2.08,-6.25,10.42
+all,qwen35,burst,raw,48,2,3,-2.08,-10.42,6.25
+all,qwen4,motion,previous,48,0,4,-8.33,-16.67,-2.08
+all,qwen4,dino,motion,48,5,2,6.25,-4.17,16.67
+all,qwen4,dino,previous,48,2,3,-2.08,-10.42,6.25
+all,qwen4,burst,dino,48,3,3,0.0,-10.42,10.42
+all,qwen4,burst,previous,48,3,4,-2.08,-12.5,8.33
+all,qwen4,burst,uniform,48,7,5,4.17,-10.42,18.75
+all,qwen4,burst,raw,48,3,5,-4.17,-14.58,6.25
+all,smol,motion,previous,48,2,1,2.08,-4.17,8.33
+all,smol,dino,motion,48,2,1,2.08,-4.17,8.33
+all,smol,dino,previous,48,2,0,4.17,0.0,10.42
+all,smol,burst,dino,48,0,1,-2.08,-6.25,0.0
+all,smol,burst,previous,48,1,0,2.08,0.0,6.25
+all,smol,burst,uniform,48,0,1,-2.08,-6.25,0.0
+all,smol,burst,raw,48,0,0,0.0,0.0,0.0
+all,muse,motion,previous,48,0,1,-2.08,-6.25,0.0
+all,muse,dino,motion,48,1,0,2.08,0.0,6.25
+all,muse,dino,previous,48,1,1,0.0,-4.17,4.17
+all,muse,burst,dino,48,0,0,0.0,0.0,0.0
+all,muse,burst,previous,48,1,1,0.0,-4.17,4.17
+all,muse,burst,uniform,48,2,0,4.17,0.0,10.42
+all,muse,burst,raw,48,2,0,4.17,0.0,10.42
+action counting,all,motion,previous,72,10,2,11.11,-1.39,27.78
+action counting,all,dino,motion,72,6,8,-2.78,-13.89,6.94
+action counting,all,dino,previous,72,11,5,8.33,-1.39,18.06
+action counting,all,burst,dino,72,6,10,-5.56,-16.67,5.56
+action counting,all,burst,previous,72,6,4,2.78,-2.78,9.72
+action counting,all,burst,uniform,72,8,9,-1.39,-11.11,8.33
+action counting,all,burst,raw,72,1,9,-11.11,-18.06,-5.56
+action counting,hosted,motion,previous,36,8,2,16.67,-2.78,38.89
+action counting,hosted,dino,motion,36,5,7,-5.56,-25.0,11.11
+action counting,hosted,dino,previous,36,8,4,11.11,-5.56,27.78
+action counting,hosted,burst,dino,36,5,6,-2.78,-19.44,16.67
+action counting,hosted,burst,previous,36,5,2,8.33,0.0,19.44
+action counting,hosted,burst,uniform,36,6,5,2.78,-16.67,19.44
+action counting,hosted,burst,raw,36,1,5,-11.11,-22.22,-2.78
+action counting,open,motion,previous,36,2,0,5.56,0.0,16.67
+action counting,open,dino,motion,36,1,1,0.0,-8.33,8.33
+action counting,open,dino,previous,36,3,1,5.56,-5.56,19.44
+action counting,open,burst,dino,36,1,4,-8.33,-22.22,2.78
+action counting,open,burst,previous,36,1,2,-2.78,-11.11,5.56
+action counting,open,burst,uniform,36,2,4,-5.56,-13.89,5.56
+action counting,open,burst,raw,36,0,4,-11.11,-22.22,-2.78
+action counting,gpt,motion,previous,6,3,0,50.0,16.67,83.33
+action counting,gpt,dino,motion,6,0,2,-33.33,-66.67,0.0
+action counting,gpt,dino,previous,6,1,0,16.67,0.0,50.0
+action counting,gpt,burst,dino,6,0,1,-16.67,-50.0,0.0
+action counting,gpt,burst,previous,6,0,0,0.0,0.0,0.0
+action counting,gpt,burst,uniform,6,1,0,16.67,0.0,50.0
+action counting,gpt,burst,raw,6,0,3,-50.0,-83.33,-16.67
+action counting,astra,motion,previous,6,2,0,33.33,0.0,66.67
+action counting,astra,dino,motion,6,1,1,0.0,-50.0,50.0
+action counting,astra,dino,previous,6,3,1,33.33,-33.33,83.33
+action counting,astra,burst,dino,6,2,2,0.0,-66.67,66.67
+action counting,astra,burst,previous,6,2,0,33.33,0.0,66.67
+action counting,astra,burst,uniform,6,2,1,16.67,-33.33,66.67
+action counting,astra,burst,raw,6,1,1,0.0,-50.0,50.0
+action counting,claude,motion,previous,6,0,0,0.0,0.0,0.0
+action counting,claude,dino,motion,6,0,1,-16.67,-50.0,0.0
+action counting,claude,dino,previous,6,0,1,-16.67,-50.0,0.0
+action counting,claude,burst,dino,6,2,0,33.33,0.0,66.67
+action counting,claude,burst,previous,6,1,0,16.67,0.0,50.0
+action counting,claude,burst,uniform,6,1,1,0.0,-50.0,50.0
+action counting,claude,burst,raw,6,0,0,0.0,0.0,0.0
+action counting,sonnet,motion,previous,6,1,0,16.67,0.0,50.0
+action counting,sonnet,dino,motion,6,0,0,0.0,0.0,0.0
+action counting,sonnet,dino,previous,6,1,0,16.67,0.0,50.0
+action counting,sonnet,burst,dino,6,0,0,0.0,0.0,0.0
+action counting,sonnet,burst,previous,6,1,0,16.67,0.0,50.0
+action counting,sonnet,burst,uniform,6,1,1,0.0,-50.0,50.0
+action counting,sonnet,burst,raw,6,0,0,0.0,0.0,0.0
+action counting,gemini,motion,previous,6,1,0,16.67,0.0,50.0
+action counting,gemini,dino,motion,6,3,2,16.67,-50.0,83.33
+action counting,gemini,dino,previous,6,3,1,33.33,-33.33,83.33
+action counting,gemini,burst,dino,6,0,3,-50.0,-83.33,-16.67
+action counting,gemini,burst,previous,6,1,2,-16.67,-66.67,33.33
+action counting,gemini,burst,uniform,6,0,2,-33.33,-66.67,0.0
+action counting,gemini,burst,raw,6,0,1,-16.67,-50.0,0.0
+action counting,neon,motion,previous,6,1,2,-16.67,-66.67,33.33
+action counting,neon,dino,motion,6,1,1,0.0,-50.0,50.0
+action counting,neon,dino,previous,6,0,1,-16.67,-50.0,0.0
+action counting,neon,burst,dino,6,1,0,16.67,0.0,50.0
+action counting,neon,burst,previous,6,0,0,0.0,0.0,0.0
+action counting,neon,burst,uniform,6,1,0,16.67,0.0,50.0
+action counting,neon,burst,raw,6,0,0,0.0,0.0,0.0
+action counting,qwen25,motion,previous,6,1,0,16.67,0.0,50.0
+action counting,qwen25,dino,motion,6,0,0,0.0,0.0,0.0
+action counting,qwen25,dino,previous,6,1,0,16.67,0.0,50.0
+action counting,qwen25,burst,dino,6,0,2,-33.33,-66.67,0.0
+action counting,qwen25,burst,previous,6,0,1,-16.67,-50.0,0.0
+action counting,qwen25,burst,uniform,6,0,1,-16.67,-50.0,0.0
+action counting,qwen25,burst,raw,6,0,1,-16.67,-50.0,0.0
+action counting,qwen3,motion,previous,6,0,0,0.0,0.0,0.0
+action counting,qwen3,dino,motion,6,0,0,0.0,0.0,0.0
+action counting,qwen3,dino,previous,6,0,0,0.0,0.0,0.0
+action counting,qwen3,burst,dino,6,0,0,0.0,0.0,0.0
+action counting,qwen3,burst,previous,6,0,0,0.0,0.0,0.0
+action counting,qwen3,burst,uniform,6,0,0,0.0,0.0,0.0
+action counting,qwen3,burst,raw,6,0,0,0.0,0.0,0.0
+action counting,qwen35,motion,previous,6,0,0,0.0,0.0,0.0
+action counting,qwen35,dino,motion,6,1,0,16.67,0.0,50.0
+action counting,qwen35,dino,previous,6,1,0,16.67,0.0,50.0
+action counting,qwen35,burst,dino,6,0,1,-16.67,-50.0,0.0
+action counting,qwen35,burst,previous,6,0,0,0.0,0.0,0.0
+action counting,qwen35,burst,uniform,6,0,1,-16.67,-50.0,0.0
+action counting,qwen35,burst,raw,6,0,2,-33.33,-66.67,0.0
+action counting,qwen4,motion,previous,6,0,0,0.0,0.0,0.0
+action counting,qwen4,dino,motion,6,0,1,-16.67,-50.0,0.0
+action counting,qwen4,dino,previous,6,0,1,-16.67,-50.0,0.0
+action counting,qwen4,burst,dino,6,1,1,0.0,-50.0,50.0
+action counting,qwen4,burst,previous,6,0,1,-16.67,-50.0,0.0
+action counting,qwen4,burst,uniform,6,2,2,0.0,-66.67,66.67
+action counting,qwen4,burst,raw,6,0,1,-16.67,-50.0,0.0
+action counting,smol,motion,previous,6,1,0,16.67,0.0,50.0
+action counting,smol,dino,motion,6,0,0,0.0,0.0,0.0
+action counting,smol,dino,previous,6,1,0,16.67,0.0,50.0
+action counting,smol,burst,dino,6,0,0,0.0,0.0,0.0
+action counting,smol,burst,previous,6,1,0,16.67,0.0,50.0
+action counting,smol,burst,uniform,6,0,0,0.0,0.0,0.0
+action counting,smol,burst,raw,6,0,0,0.0,0.0,0.0
+action counting,muse,motion,previous,6,0,0,0.0,0.0,0.0
+action counting,muse,dino,motion,6,0,0,0.0,0.0,0.0
+action counting,muse,dino,previous,6,0,0,0.0,0.0,0.0
+action counting,muse,burst,dino,6,0,0,0.0,0.0,0.0
+action counting,muse,burst,previous,6,0,0,0.0,0.0,0.0
+action counting,muse,burst,uniform,6,0,0,0.0,0.0,0.0
+action counting,muse,burst,raw,6,0,0,0.0,0.0,0.0
+action recognition,all,motion,previous,72,2,3,-1.39,-4.17,0.0
+action recognition,all,dino,motion,72,0,1,-1.39,-4.17,0.0
+action recognition,all,dino,previous,72,2,4,-2.78,-5.56,0.0
+action recognition,all,burst,dino,72,2,2,0.0,-5.56,5.56
+action recognition,all,burst,previous,72,3,5,-2.78,-5.56,0.0
+action recognition,all,burst,uniform,72,3,4,-1.39,-6.94,4.17
+action recognition,all,burst,raw,72,3,5,-2.78,-9.72,2.78
+action recognition,hosted,motion,previous,36,2,1,2.78,0.0,8.33
+action recognition,hosted,dino,motion,36,0,1,-2.78,-8.33,0.0
+action recognition,hosted,dino,previous,36,2,2,0.0,0.0,0.0
+action recognition,hosted,burst,dino,36,1,0,2.78,0.0,8.33
+action recognition,hosted,burst,previous,36,2,1,2.78,0.0,8.33
+action recognition,hosted,burst,uniform,36,2,1,2.78,0.0,8.33
+action recognition,hosted,burst,raw,36,2,2,0.0,-8.33,8.33
+action recognition,open,motion,previous,36,0,2,-5.56,-11.11,0.0
+action recognition,open,dino,motion,36,0,0,0.0,0.0,0.0
+action recognition,open,dino,previous,36,0,2,-5.56,-11.11,0.0
+action recognition,open,burst,dino,36,1,2,-2.78,-11.11,5.56
+action recognition,open,burst,previous,36,1,4,-8.33,-13.89,-2.78
+action recognition,open,burst,uniform,36,1,3,-5.56,-13.89,5.56
+action recognition,open,burst,raw,36,1,3,-5.56,-11.11,0.0
+action recognition,gpt,motion,previous,6,0,1,-16.67,-50.0,0.0
+action recognition,gpt,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,gpt,dino,previous,6,0,1,-16.67,-50.0,0.0
+action recognition,gpt,burst,dino,6,0,0,0.0,0.0,0.0
+action recognition,gpt,burst,previous,6,0,1,-16.67,-50.0,0.0
+action recognition,gpt,burst,uniform,6,0,0,0.0,0.0,0.0
+action recognition,gpt,burst,raw,6,0,1,-16.67,-50.0,0.0
+action recognition,astra,motion,previous,6,0,0,0.0,0.0,0.0
+action recognition,astra,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,astra,dino,previous,6,0,0,0.0,0.0,0.0
+action recognition,astra,burst,dino,6,0,0,0.0,0.0,0.0
+action recognition,astra,burst,previous,6,0,0,0.0,0.0,0.0
+action recognition,astra,burst,uniform,6,0,1,-16.67,-50.0,0.0
+action recognition,astra,burst,raw,6,0,1,-16.67,-50.0,0.0
+action recognition,claude,motion,previous,6,0,0,0.0,0.0,0.0
+action recognition,claude,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,claude,dino,previous,6,0,0,0.0,0.0,0.0
+action recognition,claude,burst,dino,6,0,0,0.0,0.0,0.0
+action recognition,claude,burst,previous,6,0,0,0.0,0.0,0.0
+action recognition,claude,burst,uniform,6,0,0,0.0,0.0,0.0
+action recognition,claude,burst,raw,6,0,0,0.0,0.0,0.0
+action recognition,sonnet,motion,previous,6,0,0,0.0,0.0,0.0
+action recognition,sonnet,dino,motion,6,0,1,-16.67,-50.0,0.0
+action recognition,sonnet,dino,previous,6,0,1,-16.67,-50.0,0.0
+action recognition,sonnet,burst,dino,6,1,0,16.67,0.0,50.0
+action recognition,sonnet,burst,previous,6,0,0,0.0,0.0,0.0
+action recognition,sonnet,burst,uniform,6,2,0,33.33,0.0,66.67
+action recognition,sonnet,burst,raw,6,1,0,16.67,0.0,50.0
+action recognition,gemini,motion,previous,6,2,0,33.33,0.0,66.67
+action recognition,gemini,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,gemini,dino,previous,6,2,0,33.33,0.0,66.67
+action recognition,gemini,burst,dino,6,0,0,0.0,0.0,0.0
+action recognition,gemini,burst,previous,6,2,0,33.33,0.0,66.67
+action recognition,gemini,burst,uniform,6,0,0,0.0,0.0,0.0
+action recognition,gemini,burst,raw,6,1,0,16.67,0.0,50.0
+action recognition,neon,motion,previous,6,0,0,0.0,0.0,0.0
+action recognition,neon,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,neon,dino,previous,6,0,0,0.0,0.0,0.0
+action recognition,neon,burst,dino,6,0,0,0.0,0.0,0.0
+action recognition,neon,burst,previous,6,0,0,0.0,0.0,0.0
+action recognition,neon,burst,uniform,6,0,0,0.0,0.0,0.0
+action recognition,neon,burst,raw,6,0,0,0.0,0.0,0.0
+action recognition,qwen25,motion,previous,6,0,1,-16.67,-50.0,0.0
+action recognition,qwen25,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,qwen25,dino,previous,6,0,1,-16.67,-50.0,0.0
+action recognition,qwen25,burst,dino,6,0,1,-16.67,-50.0,0.0
+action recognition,qwen25,burst,previous,6,0,2,-33.33,-66.67,0.0
+action recognition,qwen25,burst,uniform,6,0,1,-16.67,-50.0,0.0
+action recognition,qwen25,burst,raw,6,0,2,-33.33,-66.67,0.0
+action recognition,qwen3,motion,previous,6,0,1,-16.67,-50.0,0.0
+action recognition,qwen3,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,qwen3,dino,previous,6,0,1,-16.67,-50.0,0.0
+action recognition,qwen3,burst,dino,6,0,0,0.0,0.0,0.0
+action recognition,qwen3,burst,previous,6,0,1,-16.67,-50.0,0.0
+action recognition,qwen3,burst,uniform,6,0,1,-16.67,-50.0,0.0
+action recognition,qwen3,burst,raw,6,0,0,0.0,0.0,0.0
+action recognition,qwen35,motion,previous,6,0,0,0.0,0.0,0.0
+action recognition,qwen35,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,qwen35,dino,previous,6,0,0,0.0,0.0,0.0
+action recognition,qwen35,burst,dino,6,0,0,0.0,0.0,0.0
+action recognition,qwen35,burst,previous,6,0,0,0.0,0.0,0.0
+action recognition,qwen35,burst,uniform,6,0,0,0.0,0.0,0.0
+action recognition,qwen35,burst,raw,6,0,0,0.0,0.0,0.0
+action recognition,qwen4,motion,previous,6,0,0,0.0,0.0,0.0
+action recognition,qwen4,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,qwen4,dino,previous,6,0,0,0.0,0.0,0.0
+action recognition,qwen4,burst,dino,6,1,1,0.0,-50.0,50.0
+action recognition,qwen4,burst,previous,6,1,1,0.0,-50.0,50.0
+action recognition,qwen4,burst,uniform,6,1,1,0.0,-50.0,50.0
+action recognition,qwen4,burst,raw,6,1,1,0.0,-50.0,50.0
+action recognition,smol,motion,previous,6,0,0,0.0,0.0,0.0
+action recognition,smol,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,smol,dino,previous,6,0,0,0.0,0.0,0.0
+action recognition,smol,burst,dino,6,0,0,0.0,0.0,0.0
+action recognition,smol,burst,previous,6,0,0,0.0,0.0,0.0
+action recognition,smol,burst,uniform,6,0,0,0.0,0.0,0.0
+action recognition,smol,burst,raw,6,0,0,0.0,0.0,0.0
+action recognition,muse,motion,previous,6,0,0,0.0,0.0,0.0
+action recognition,muse,dino,motion,6,0,0,0.0,0.0,0.0
+action recognition,muse,dino,previous,6,0,0,0.0,0.0,0.0
+action recognition,muse,burst,dino,6,0,0,0.0,0.0,0.0
+action recognition,muse,burst,previous,6,0,0,0.0,0.0,0.0
+action recognition,muse,burst,uniform,6,0,0,0.0,0.0,0.0
+action recognition,muse,burst,raw,6,0,0,0.0,0.0,0.0
+change detection,all,motion,previous,72,4,4,0.0,-4.17,4.17
+change detection,all,dino,motion,72,4,3,1.39,-4.17,6.94
+change detection,all,dino,previous,72,5,4,1.39,-2.78,5.56
+change detection,all,burst,dino,72,3,6,-4.17,-11.11,2.78
+change detection,all,burst,previous,72,2,4,-2.78,-9.72,4.17
+change detection,all,burst,uniform,72,1,3,-2.78,-9.72,2.78
+change detection,all,burst,raw,72,1,4,-4.17,-9.72,0.0
+change detection,hosted,motion,previous,36,4,2,5.56,0.0,11.11
+change detection,hosted,dino,motion,36,1,3,-5.56,-13.89,5.56
+change detection,hosted,dino,previous,36,3,3,0.0,-8.33,8.33
+change detection,hosted,burst,dino,36,3,3,0.0,-16.67,16.67
+change detection,hosted,burst,previous,36,1,1,0.0,-8.33,8.33
+change detection,hosted,burst,uniform,36,0,0,0.0,0.0,0.0
+change detection,hosted,burst,raw,36,1,2,-2.78,-8.33,0.0
+change detection,open,motion,previous,36,0,2,-5.56,-11.11,0.0
+change detection,open,dino,motion,36,3,0,8.33,0.0,19.44
+change detection,open,dino,previous,36,2,1,2.78,-5.56,11.11
+change detection,open,burst,dino,36,0,3,-8.33,-13.89,-2.78
+change detection,open,burst,previous,36,1,3,-5.56,-19.44,5.56
+change detection,open,burst,uniform,36,1,3,-5.56,-19.44,5.56
+change detection,open,burst,raw,36,0,2,-5.56,-16.67,0.0
+change detection,gpt,motion,previous,6,2,0,33.33,0.0,66.67
+change detection,gpt,dino,motion,6,0,2,-33.33,-66.67,0.0
+change detection,gpt,dino,previous,6,1,1,0.0,-50.0,50.0
+change detection,gpt,burst,dino,6,1,1,0.0,-50.0,50.0
+change detection,gpt,burst,previous,6,0,0,0.0,0.0,0.0
+change detection,gpt,burst,uniform,6,0,0,0.0,0.0,0.0
+change detection,gpt,burst,raw,6,1,1,0.0,-50.0,50.0
+change detection,astra,motion,previous,6,0,0,0.0,0.0,0.0
+change detection,astra,dino,motion,6,0,0,0.0,0.0,0.0
+change detection,astra,dino,previous,6,0,0,0.0,0.0,0.0
+change detection,astra,burst,dino,6,0,0,0.0,0.0,0.0
+change detection,astra,burst,previous,6,0,0,0.0,0.0,0.0
+change detection,astra,burst,uniform,6,0,0,0.0,0.0,0.0
+change detection,astra,burst,raw,6,0,0,0.0,0.0,0.0
+change detection,claude,motion,previous,6,1,1,0.0,-50.0,50.0
+change detection,claude,dino,motion,6,1,0,16.67,0.0,50.0
+change detection,claude,dino,previous,6,1,0,16.67,0.0,50.0
+change detection,claude,burst,dino,6,0,1,-16.67,-50.0,0.0
+change detection,claude,burst,previous,6,1,1,0.0,-50.0,50.0
+change detection,claude,burst,uniform,6,0,0,0.0,0.0,0.0
+change detection,claude,burst,raw,6,0,1,-16.67,-50.0,0.0
+change detection,sonnet,motion,previous,6,0,0,0.0,0.0,0.0
+change detection,sonnet,dino,motion,6,0,0,0.0,0.0,0.0
+change detection,sonnet,dino,previous,6,0,0,0.0,0.0,0.0
+change detection,sonnet,burst,dino,6,0,0,0.0,0.0,0.0
+change detection,sonnet,burst,previous,6,0,0,0.0,0.0,0.0
+change detection,sonnet,burst,uniform,6,0,0,0.0,0.0,0.0
+change detection,sonnet,burst,raw,6,0,0,0.0,0.0,0.0
+change detection,gemini,motion,previous,6,0,1,-16.67,-50.0,0.0
+change detection,gemini,dino,motion,6,0,1,-16.67,-50.0,0.0
+change detection,gemini,dino,previous,6,0,2,-33.33,-66.67,0.0
+change detection,gemini,burst,dino,6,2,0,33.33,0.0,66.67
+change detection,gemini,burst,previous,6,0,0,0.0,0.0,0.0
+change detection,gemini,burst,uniform,6,0,0,0.0,0.0,0.0
+change detection,gemini,burst,raw,6,0,0,0.0,0.0,0.0
+change detection,neon,motion,previous,6,1,0,16.67,0.0,50.0
+change detection,neon,dino,motion,6,0,0,0.0,0.0,0.0
+change detection,neon,dino,previous,6,1,0,16.67,0.0,50.0
+change detection,neon,burst,dino,6,0,1,-16.67,-50.0,0.0
+change detection,neon,burst,previous,6,0,0,0.0,0.0,0.0
+change detection,neon,burst,uniform,6,0,0,0.0,0.0,0.0
+change detection,neon,burst,raw,6,0,0,0.0,0.0,0.0
+change detection,qwen25,motion,previous,6,0,0,0.0,0.0,0.0
+change detection,qwen25,dino,motion,6,1,0,16.67,0.0,50.0
+change detection,qwen25,dino,previous,6,1,0,16.67,0.0,50.0
+change detection,qwen25,burst,dino,6,0,1,-16.67,-50.0,0.0
+change detection,qwen25,burst,previous,6,0,0,0.0,0.0,0.0
+change detection,qwen25,burst,uniform,6,0,0,0.0,0.0,0.0
+change detection,qwen25,burst,raw,6,0,0,0.0,0.0,0.0
+change detection,qwen3,motion,previous,6,0,0,0.0,0.0,0.0
+change detection,qwen3,dino,motion,6,0,0,0.0,0.0,0.0
+change detection,qwen3,dino,previous,6,0,0,0.0,0.0,0.0
+change detection,qwen3,burst,dino,6,0,1,-16.67,-50.0,0.0
+change detection,qwen3,burst,previous,6,0,1,-16.67,-50.0,0.0
+change detection,qwen3,burst,uniform,6,0,1,-16.67,-50.0,0.0
+change detection,qwen3,burst,raw,6,0,0,0.0,0.0,0.0
+change detection,qwen35,motion,previous,6,0,0,0.0,0.0,0.0
+change detection,qwen35,dino,motion,6,0,0,0.0,0.0,0.0
+change detection,qwen35,dino,previous,6,0,0,0.0,0.0,0.0
+change detection,qwen35,burst,dino,6,0,1,-16.67,-50.0,0.0
+change detection,qwen35,burst,previous,6,0,1,-16.67,-50.0,0.0
+change detection,qwen35,burst,uniform,6,0,1,-16.67,-50.0,0.0
+change detection,qwen35,burst,raw,6,0,1,-16.67,-50.0,0.0
+change detection,qwen4,motion,previous,6,0,2,-33.33,-66.67,0.0
+change detection,qwen4,dino,motion,6,1,0,16.67,0.0,50.0
+change detection,qwen4,dino,previous,6,0,1,-16.67,-50.0,0.0
+change detection,qwen4,burst,dino,6,0,0,0.0,0.0,0.0
+change detection,qwen4,burst,previous,6,0,1,-16.67,-50.0,0.0
+change detection,qwen4,burst,uniform,6,0,1,-16.67,-50.0,0.0
+change detection,qwen4,burst,raw,6,0,1,-16.67,-50.0,0.0
+change detection,smol,motion,previous,6,0,0,0.0,0.0,0.0
+change detection,smol,dino,motion,6,0,0,0.0,0.0,0.0
+change detection,smol,dino,previous,6,0,0,0.0,0.0,0.0
+change detection,smol,burst,dino,6,0,0,0.0,0.0,0.0
+change detection,smol,burst,previous,6,0,0,0.0,0.0,0.0
+change detection,smol,burst,uniform,6,0,0,0.0,0.0,0.0
+change detection,smol,burst,raw,6,0,0,0.0,0.0,0.0
+change detection,muse,motion,previous,6,0,0,0.0,0.0,0.0
+change detection,muse,dino,motion,6,1,0,16.67,0.0,50.0
+change detection,muse,dino,previous,6,1,0,16.67,0.0,50.0
+change detection,muse,burst,dino,6,0,0,0.0,0.0,0.0
+change detection,muse,burst,previous,6,1,0,16.67,0.0,50.0
+change detection,muse,burst,uniform,6,1,0,16.67,0.0,50.0
+change detection,muse,burst,raw,6,0,0,0.0,0.0,0.0
+collision,all,motion,previous,72,8,5,4.17,-8.33,12.5
+collision,all,dino,motion,72,3,4,-1.39,-11.11,9.72
+collision,all,dino,previous,72,6,4,2.78,0.0,5.56
+collision,all,burst,dino,72,5,7,-2.78,-12.5,6.94
+collision,all,burst,previous,72,6,6,0.0,-9.72,9.72
+collision,all,burst,uniform,72,4,6,-2.78,-9.72,5.56
+collision,all,burst,raw,72,7,7,0.0,-9.72,11.11
+collision,hosted,motion,previous,36,7,2,13.89,5.56,22.22
+collision,hosted,dino,motion,36,1,3,-5.56,-13.89,5.56
+collision,hosted,dino,previous,36,5,2,8.33,2.78,13.89
+collision,hosted,burst,dino,36,2,5,-8.33,-16.67,2.78
+collision,hosted,burst,previous,36,4,4,0.0,-11.11,11.11
+collision,hosted,burst,uniform,36,1,5,-11.11,-16.67,0.0
+collision,hosted,burst,raw,36,3,6,-8.33,-16.67,2.78
+collision,open,motion,previous,36,1,3,-5.56,-25.0,8.33
+collision,open,dino,motion,36,2,1,2.78,-8.33,16.67
+collision,open,dino,previous,36,1,2,-2.78,-11.11,5.56
+collision,open,burst,dino,36,3,2,2.78,-11.11,16.67
+collision,open,burst,previous,36,2,2,0.0,-13.89,11.11
+collision,open,burst,uniform,36,3,1,5.56,-5.56,13.89
+collision,open,burst,raw,36,4,1,8.33,-5.56,19.44
+collision,gpt,motion,previous,6,3,0,50.0,16.67,83.33
+collision,gpt,dino,motion,6,0,2,-33.33,-66.67,0.0
+collision,gpt,dino,previous,6,1,0,16.67,0.0,50.0
+collision,gpt,burst,dino,6,0,2,-33.33,-66.67,0.0
+collision,gpt,burst,previous,6,1,2,-16.67,-66.67,33.33
+collision,gpt,burst,uniform,6,0,2,-33.33,-66.67,0.0
+collision,gpt,burst,raw,6,0,1,-16.67,-50.0,0.0
+collision,astra,motion,previous,6,1,0,16.67,0.0,50.0
+collision,astra,dino,motion,6,0,0,0.0,0.0,0.0
+collision,astra,dino,previous,6,1,0,16.67,0.0,50.0
+collision,astra,burst,dino,6,0,1,-16.67,-50.0,0.0
+collision,astra,burst,previous,6,0,0,0.0,0.0,0.0
+collision,astra,burst,uniform,6,0,1,-16.67,-50.0,0.0
+collision,astra,burst,raw,6,1,1,0.0,-50.0,50.0
+collision,claude,motion,previous,6,1,0,16.67,0.0,50.0
+collision,claude,dino,motion,6,0,0,0.0,0.0,0.0
+collision,claude,dino,previous,6,1,0,16.67,0.0,50.0
+collision,claude,burst,dino,6,0,1,-16.67,-50.0,0.0
+collision,claude,burst,previous,6,0,0,0.0,0.0,0.0
+collision,claude,burst,uniform,6,0,0,0.0,0.0,0.0
+collision,claude,burst,raw,6,0,1,-16.67,-50.0,0.0
+collision,sonnet,motion,previous,6,0,2,-33.33,-66.67,0.0
+collision,sonnet,dino,motion,6,0,0,0.0,0.0,0.0
+collision,sonnet,dino,previous,6,0,2,-33.33,-66.67,0.0
+collision,sonnet,burst,dino,6,1,0,16.67,0.0,50.0
+collision,sonnet,burst,previous,6,0,1,-16.67,-50.0,0.0
+collision,sonnet,burst,uniform,6,1,0,16.67,0.0,50.0
+collision,sonnet,burst,raw,6,0,1,-16.67,-50.0,0.0
+collision,gemini,motion,previous,6,1,0,16.67,0.0,50.0
+collision,gemini,dino,motion,6,1,1,0.0,-50.0,50.0
+collision,gemini,dino,previous,6,1,0,16.67,0.0,50.0
+collision,gemini,burst,dino,6,1,0,16.67,0.0,50.0
+collision,gemini,burst,previous,6,2,0,33.33,0.0,66.67
+collision,gemini,burst,uniform,6,0,1,-16.67,-50.0,0.0
+collision,gemini,burst,raw,6,2,0,33.33,0.0,66.67
+collision,neon,motion,previous,6,1,0,16.67,0.0,50.0
+collision,neon,dino,motion,6,0,0,0.0,0.0,0.0
+collision,neon,dino,previous,6,1,0,16.67,0.0,50.0
+collision,neon,burst,dino,6,0,1,-16.67,-50.0,0.0
+collision,neon,burst,previous,6,1,1,0.0,-50.0,50.0
+collision,neon,burst,uniform,6,0,1,-16.67,-50.0,0.0
+collision,neon,burst,raw,6,0,2,-33.33,-66.67,0.0
+collision,qwen25,motion,previous,6,1,1,0.0,-50.0,50.0
+collision,qwen25,dino,motion,6,1,0,16.67,0.0,50.0
+collision,qwen25,dino,previous,6,1,0,16.67,0.0,50.0
+collision,qwen25,burst,dino,6,0,2,-33.33,-66.67,0.0
+collision,qwen25,burst,previous,6,0,1,-16.67,-50.0,0.0
+collision,qwen25,burst,uniform,6,0,1,-16.67,-50.0,0.0
+collision,qwen25,burst,raw,6,0,1,-16.67,-50.0,0.0
+collision,qwen3,motion,previous,6,0,0,0.0,0.0,0.0
+collision,qwen3,dino,motion,6,0,0,0.0,0.0,0.0
+collision,qwen3,dino,previous,6,0,0,0.0,0.0,0.0
+collision,qwen3,burst,dino,6,1,0,16.67,0.0,50.0
+collision,qwen3,burst,previous,6,1,0,16.67,0.0,50.0
+collision,qwen3,burst,uniform,6,0,0,0.0,0.0,0.0
+collision,qwen3,burst,raw,6,1,0,16.67,0.0,50.0
+collision,qwen35,motion,previous,6,0,0,0.0,0.0,0.0
+collision,qwen35,dino,motion,6,0,0,0.0,0.0,0.0
+collision,qwen35,dino,previous,6,0,0,0.0,0.0,0.0
+collision,qwen35,burst,dino,6,1,0,16.67,0.0,50.0
+collision,qwen35,burst,previous,6,1,0,16.67,0.0,50.0
+collision,qwen35,burst,uniform,6,2,0,33.33,0.0,66.67
+collision,qwen35,burst,raw,6,2,0,33.33,0.0,66.67
+collision,qwen4,motion,previous,6,0,1,-16.67,-50.0,0.0
+collision,qwen4,dino,motion,6,1,1,0.0,-50.0,50.0
+collision,qwen4,dino,previous,6,0,1,-16.67,-50.0,0.0
+collision,qwen4,burst,dino,6,1,0,16.67,0.0,50.0
+collision,qwen4,burst,previous,6,0,0,0.0,0.0,0.0
+collision,qwen4,burst,uniform,6,1,0,16.67,0.0,50.0
+collision,qwen4,burst,raw,6,1,0,16.67,0.0,50.0
+collision,smol,motion,previous,6,0,0,0.0,0.0,0.0
+collision,smol,dino,motion,6,0,0,0.0,0.0,0.0
+collision,smol,dino,previous,6,0,0,0.0,0.0,0.0
+collision,smol,burst,dino,6,0,0,0.0,0.0,0.0
+collision,smol,burst,previous,6,0,0,0.0,0.0,0.0
+collision,smol,burst,uniform,6,0,0,0.0,0.0,0.0
+collision,smol,burst,raw,6,0,0,0.0,0.0,0.0
+collision,muse,motion,previous,6,0,1,-16.67,-50.0,0.0
+collision,muse,dino,motion,6,0,0,0.0,0.0,0.0
+collision,muse,dino,previous,6,0,1,-16.67,-50.0,0.0
+collision,muse,burst,dino,6,0,0,0.0,0.0,0.0
+collision,muse,burst,previous,6,0,1,-16.67,-50.0,0.0
+collision,muse,burst,uniform,6,0,0,0.0,0.0,0.0
+collision,muse,burst,raw,6,0,0,0.0,0.0,0.0
+event recall,all,motion,previous,72,5,6,-1.39,-12.5,9.72
+event recall,all,dino,motion,72,6,5,1.39,-6.94,9.72
+event recall,all,dino,previous,72,6,6,0.0,-5.56,5.56
+event recall,all,burst,dino,72,4,6,-2.78,-11.11,6.94
+event recall,all,burst,previous,72,6,8,-2.78,-15.28,11.11
+event recall,all,burst,uniform,72,5,4,1.39,-8.33,11.11
+event recall,all,burst,raw,72,1,8,-9.72,-15.28,-1.39
+event recall,hosted,motion,previous,36,5,5,0.0,-19.44,19.44
+event recall,hosted,dino,motion,36,4,5,-2.78,-16.67,8.33
+event recall,hosted,dino,previous,36,5,6,-2.78,-13.89,8.33
+event recall,hosted,burst,dino,36,4,5,-2.78,-16.67,13.89
+event recall,hosted,burst,previous,36,5,7,-5.56,-27.78,22.22
+event recall,hosted,burst,uniform,36,3,3,0.0,-13.89,16.67
+event recall,hosted,burst,raw,36,1,6,-13.89,-27.78,0.0
+event recall,open,motion,previous,36,0,1,-2.78,-8.33,0.0
+event recall,open,dino,motion,36,2,0,5.56,0.0,11.11
+event recall,open,dino,previous,36,1,0,2.78,0.0,8.33
+event recall,open,burst,dino,36,0,1,-2.78,-8.33,0.0
+event recall,open,burst,previous,36,1,1,0.0,-8.33,8.33
+event recall,open,burst,uniform,36,2,1,2.78,-8.33,16.67
+event recall,open,burst,raw,36,0,2,-5.56,-11.11,0.0
+event recall,gpt,motion,previous,6,1,2,-16.67,-66.67,33.33
+event recall,gpt,dino,motion,6,0,1,-16.67,-50.0,0.0
+event recall,gpt,dino,previous,6,0,2,-33.33,-66.67,0.0
+event recall,gpt,burst,dino,6,1,0,16.67,0.0,50.0
+event recall,gpt,burst,previous,6,1,2,-16.67,-66.67,33.33
+event recall,gpt,burst,uniform,6,1,0,16.67,0.0,50.0
+event recall,gpt,burst,raw,6,1,0,16.67,0.0,50.0
+event recall,astra,motion,previous,6,1,2,-16.67,-66.67,33.33
+event recall,astra,dino,motion,6,0,1,-16.67,-50.0,0.0
+event recall,astra,dino,previous,6,1,3,-33.33,-83.33,33.33
+event recall,astra,burst,dino,6,0,0,0.0,0.0,0.0
+event recall,astra,burst,previous,6,1,3,-33.33,-83.33,33.33
+event recall,astra,burst,uniform,6,0,1,-16.67,-50.0,0.0
+event recall,astra,burst,raw,6,0,3,-50.0,-83.33,-16.67
+event recall,claude,motion,previous,6,1,0,16.67,0.0,50.0
+event recall,claude,dino,motion,6,0,2,-33.33,-66.67,0.0
+event recall,claude,dino,previous,6,0,1,-16.67,-50.0,0.0
+event recall,claude,burst,dino,6,0,0,0.0,0.0,0.0
+event recall,claude,burst,previous,6,0,1,-16.67,-50.0,0.0
+event recall,claude,burst,uniform,6,0,1,-16.67,-50.0,0.0
+event recall,claude,burst,raw,6,0,0,0.0,0.0,0.0
+event recall,sonnet,motion,previous,6,1,0,16.67,0.0,50.0
+event recall,sonnet,dino,motion,6,3,0,50.0,16.67,83.33
+event recall,sonnet,dino,previous,6,4,0,66.67,33.33,100.0
+event recall,sonnet,burst,dino,6,1,4,-50.0,-100.0,16.67
+event recall,sonnet,burst,previous,6,1,0,16.67,0.0,50.0
+event recall,sonnet,burst,uniform,6,1,1,0.0,-50.0,50.0
+event recall,sonnet,burst,raw,6,0,1,-16.67,-50.0,0.0
+event recall,gemini,motion,previous,6,0,1,-16.67,-50.0,0.0
+event recall,gemini,dino,motion,6,1,0,16.67,0.0,50.0
+event recall,gemini,dino,previous,6,0,0,0.0,0.0,0.0
+event recall,gemini,burst,dino,6,1,1,0.0,-50.0,50.0
+event recall,gemini,burst,previous,6,1,1,0.0,-50.0,50.0
+event recall,gemini,burst,uniform,6,0,0,0.0,0.0,0.0
+event recall,gemini,burst,raw,6,0,2,-33.33,-66.67,0.0
+event recall,neon,motion,previous,6,1,0,16.67,0.0,50.0
+event recall,neon,dino,motion,6,0,1,-16.67,-50.0,0.0
+event recall,neon,dino,previous,6,0,0,0.0,0.0,0.0
+event recall,neon,burst,dino,6,1,0,16.67,0.0,50.0
+event recall,neon,burst,previous,6,1,0,16.67,0.0,50.0
+event recall,neon,burst,uniform,6,1,0,16.67,0.0,50.0
+event recall,neon,burst,raw,6,0,0,0.0,0.0,0.0
+event recall,qwen25,motion,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen25,dino,motion,6,0,0,0.0,0.0,0.0
+event recall,qwen25,dino,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen25,burst,dino,6,0,0,0.0,0.0,0.0
+event recall,qwen25,burst,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen25,burst,uniform,6,0,0,0.0,0.0,0.0
+event recall,qwen25,burst,raw,6,0,0,0.0,0.0,0.0
+event recall,qwen3,motion,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen3,dino,motion,6,0,0,0.0,0.0,0.0
+event recall,qwen3,dino,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen3,burst,dino,6,0,0,0.0,0.0,0.0
+event recall,qwen3,burst,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen3,burst,uniform,6,1,0,16.67,0.0,50.0
+event recall,qwen3,burst,raw,6,0,0,0.0,0.0,0.0
+event recall,qwen35,motion,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen35,dino,motion,6,0,0,0.0,0.0,0.0
+event recall,qwen35,dino,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen35,burst,dino,6,0,0,0.0,0.0,0.0
+event recall,qwen35,burst,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen35,burst,uniform,6,0,0,0.0,0.0,0.0
+event recall,qwen35,burst,raw,6,0,0,0.0,0.0,0.0
+event recall,qwen4,motion,previous,6,0,0,0.0,0.0,0.0
+event recall,qwen4,dino,motion,6,1,0,16.67,0.0,50.0
+event recall,qwen4,dino,previous,6,1,0,16.67,0.0,50.0
+event recall,qwen4,burst,dino,6,0,1,-16.67,-50.0,0.0
+event recall,qwen4,burst,previous,6,1,1,0.0,-50.0,50.0
+event recall,qwen4,burst,uniform,6,1,1,0.0,-50.0,50.0
+event recall,qwen4,burst,raw,6,0,2,-33.33,-66.67,0.0
+event recall,smol,motion,previous,6,0,1,-16.67,-50.0,0.0
+event recall,smol,dino,motion,6,1,0,16.67,0.0,50.0
+event recall,smol,dino,previous,6,0,0,0.0,0.0,0.0
+event recall,smol,burst,dino,6,0,0,0.0,0.0,0.0
+event recall,smol,burst,previous,6,0,0,0.0,0.0,0.0
+event recall,smol,burst,uniform,6,0,0,0.0,0.0,0.0
+event recall,smol,burst,raw,6,0,0,0.0,0.0,0.0
+event recall,muse,motion,previous,6,0,0,0.0,0.0,0.0
+event recall,muse,dino,motion,6,0,0,0.0,0.0,0.0
+event recall,muse,dino,previous,6,0,0,0.0,0.0,0.0
+event recall,muse,burst,dino,6,0,0,0.0,0.0,0.0
+event recall,muse,burst,previous,6,0,0,0.0,0.0,0.0
+event recall,muse,burst,uniform,6,0,0,0.0,0.0,0.0
+event recall,muse,burst,raw,6,0,0,0.0,0.0,0.0
+object permanence,all,motion,previous,72,8,4,5.56,-1.39,11.11
+object permanence,all,dino,motion,72,5,9,-5.56,-13.89,4.17
+object permanence,all,dino,previous,72,3,3,0.0,-8.33,6.94
+object permanence,all,burst,dino,72,4,3,1.39,-4.17,6.94
+object permanence,all,burst,previous,72,2,1,1.39,-4.17,8.33
+object permanence,all,burst,uniform,72,3,4,-1.39,-6.94,6.94
+object permanence,all,burst,raw,72,3,6,-4.17,-11.11,2.78
+object permanence,hosted,motion,previous,36,7,2,13.89,-2.78,30.56
+object permanence,hosted,dino,motion,36,2,8,-16.67,-30.56,0.0
+object permanence,hosted,dino,previous,36,2,3,-2.78,-16.67,11.11
+object permanence,hosted,burst,dino,36,4,2,5.56,-5.56,13.89
+object permanence,hosted,burst,previous,36,2,1,2.78,-8.33,16.67
+object permanence,hosted,burst,uniform,36,2,3,-2.78,-13.89,13.89
+object permanence,hosted,burst,raw,36,3,5,-5.56,-19.44,8.33
+object permanence,open,motion,previous,36,1,2,-2.78,-8.33,0.0
+object permanence,open,dino,motion,36,3,1,5.56,0.0,11.11
+object permanence,open,dino,previous,36,1,0,2.78,0.0,8.33
+object permanence,open,burst,dino,36,0,1,-2.78,-8.33,0.0
+object permanence,open,burst,previous,36,0,0,0.0,0.0,0.0
+object permanence,open,burst,uniform,36,1,1,0.0,0.0,0.0
+object permanence,open,burst,raw,36,0,1,-2.78,-8.33,0.0
+object permanence,gpt,motion,previous,6,3,0,50.0,16.67,83.33
+object permanence,gpt,dino,motion,6,0,3,-50.0,-83.33,-16.67
+object permanence,gpt,dino,previous,6,0,0,0.0,0.0,0.0
+object permanence,gpt,burst,dino,6,0,0,0.0,0.0,0.0
+object permanence,gpt,burst,previous,6,0,0,0.0,0.0,0.0
+object permanence,gpt,burst,uniform,6,0,1,-16.67,-50.0,0.0
+object permanence,gpt,burst,raw,6,0,1,-16.67,-50.0,0.0
+object permanence,astra,motion,previous,6,0,0,0.0,0.0,0.0
+object permanence,astra,dino,motion,6,0,1,-16.67,-50.0,0.0
+object permanence,astra,dino,previous,6,0,1,-16.67,-50.0,0.0
+object permanence,astra,burst,dino,6,2,0,33.33,0.0,66.67
+object permanence,astra,burst,previous,6,1,0,16.67,0.0,50.0
+object permanence,astra,burst,uniform,6,0,1,-16.67,-50.0,0.0
+object permanence,astra,burst,raw,6,1,0,16.67,0.0,50.0
+object permanence,claude,motion,previous,6,2,1,16.67,-33.33,66.67
+object permanence,claude,dino,motion,6,1,1,0.0,-50.0,50.0
+object permanence,claude,dino,previous,6,1,0,16.67,0.0,50.0
+object permanence,claude,burst,dino,6,1,1,0.0,-50.0,50.0
+object permanence,claude,burst,previous,6,1,0,16.67,0.0,50.0
+object permanence,claude,burst,uniform,6,1,0,16.67,0.0,50.0
+object permanence,claude,burst,raw,6,2,1,16.67,-33.33,66.67
+object permanence,sonnet,motion,previous,6,0,1,-16.67,-50.0,0.0
+object permanence,sonnet,dino,motion,6,1,0,16.67,0.0,50.0
+object permanence,sonnet,dino,previous,6,0,0,0.0,0.0,0.0
+object permanence,sonnet,burst,dino,6,0,0,0.0,0.0,0.0
+object permanence,sonnet,burst,previous,6,0,0,0.0,0.0,0.0
+object permanence,sonnet,burst,uniform,6,1,0,16.67,0.0,50.0
+object permanence,sonnet,burst,raw,6,0,0,0.0,0.0,0.0
+object permanence,gemini,motion,previous,6,1,0,16.67,0.0,50.0
+object permanence,gemini,dino,motion,6,0,3,-50.0,-83.33,-16.67
+object permanence,gemini,dino,previous,6,0,2,-33.33,-66.67,0.0
+object permanence,gemini,burst,dino,6,1,0,16.67,0.0,50.0
+object permanence,gemini,burst,previous,6,0,1,-16.67,-50.0,0.0
+object permanence,gemini,burst,uniform,6,0,1,-16.67,-50.0,0.0
+object permanence,gemini,burst,raw,6,0,1,-16.67,-50.0,0.0
+object permanence,neon,motion,previous,6,1,0,16.67,0.0,50.0
+object permanence,neon,dino,motion,6,0,0,0.0,0.0,0.0
+object permanence,neon,dino,previous,6,1,0,16.67,0.0,50.0
+object permanence,neon,burst,dino,6,0,1,-16.67,-50.0,0.0
+object permanence,neon,burst,previous,6,0,0,0.0,0.0,0.0
+object permanence,neon,burst,uniform,6,0,0,0.0,0.0,0.0
+object permanence,neon,burst,raw,6,0,2,-33.33,-66.67,0.0
+object permanence,qwen25,motion,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen25,dino,motion,6,0,0,0.0,0.0,0.0
+object permanence,qwen25,dino,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen25,burst,dino,6,0,0,0.0,0.0,0.0
+object permanence,qwen25,burst,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen25,burst,uniform,6,0,0,0.0,0.0,0.0
+object permanence,qwen25,burst,raw,6,0,1,-16.67,-50.0,0.0
+object permanence,qwen3,motion,previous,6,0,1,-16.67,-50.0,0.0
+object permanence,qwen3,dino,motion,6,1,0,16.67,0.0,50.0
+object permanence,qwen3,dino,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen3,burst,dino,6,0,0,0.0,0.0,0.0
+object permanence,qwen3,burst,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen3,burst,uniform,6,0,0,0.0,0.0,0.0
+object permanence,qwen3,burst,raw,6,0,0,0.0,0.0,0.0
+object permanence,qwen35,motion,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen35,dino,motion,6,0,0,0.0,0.0,0.0
+object permanence,qwen35,dino,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen35,burst,dino,6,0,0,0.0,0.0,0.0
+object permanence,qwen35,burst,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen35,burst,uniform,6,0,0,0.0,0.0,0.0
+object permanence,qwen35,burst,raw,6,0,0,0.0,0.0,0.0
+object permanence,qwen4,motion,previous,6,0,1,-16.67,-50.0,0.0
+object permanence,qwen4,dino,motion,6,1,0,16.67,0.0,50.0
+object permanence,qwen4,dino,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen4,burst,dino,6,0,0,0.0,0.0,0.0
+object permanence,qwen4,burst,previous,6,0,0,0.0,0.0,0.0
+object permanence,qwen4,burst,uniform,6,1,0,16.67,0.0,50.0
+object permanence,qwen4,burst,raw,6,0,0,0.0,0.0,0.0
+object permanence,smol,motion,previous,6,1,0,16.67,0.0,50.0
+object permanence,smol,dino,motion,6,1,1,0.0,-50.0,50.0
+object permanence,smol,dino,previous,6,1,0,16.67,0.0,50.0
+object permanence,smol,burst,dino,6,0,1,-16.67,-50.0,0.0
+object permanence,smol,burst,previous,6,0,0,0.0,0.0,0.0
+object permanence,smol,burst,uniform,6,0,1,-16.67,-50.0,0.0
+object permanence,smol,burst,raw,6,0,0,0.0,0.0,0.0
+object permanence,muse,motion,previous,6,0,0,0.0,0.0,0.0
+object permanence,muse,dino,motion,6,0,0,0.0,0.0,0.0
+object permanence,muse,dino,previous,6,0,0,0.0,0.0,0.0
+object permanence,muse,burst,dino,6,0,0,0.0,0.0,0.0
+object permanence,muse,burst,previous,6,0,0,0.0,0.0,0.0
+object permanence,muse,burst,uniform,6,0,0,0.0,0.0,0.0
+object permanence,muse,burst,raw,6,0,0,0.0,0.0,0.0
+sequencing,all,motion,previous,72,5,3,2.78,-2.78,9.72
+sequencing,all,dino,motion,72,6,2,5.56,-2.78,18.06
+sequencing,all,dino,previous,72,8,2,8.33,-1.39,19.44
+sequencing,all,burst,dino,72,2,7,-6.94,-13.89,0.0
+sequencing,all,burst,previous,72,6,5,1.39,-9.72,9.76
+sequencing,all,burst,uniform,72,5,7,-2.78,-13.89,6.94
+sequencing,all,burst,raw,72,4,6,-2.78,-13.89,8.33
+sequencing,hosted,motion,previous,36,4,1,8.33,-5.56,22.22
+sequencing,hosted,dino,motion,36,4,2,5.56,-5.56,19.44
+sequencing,hosted,dino,previous,36,6,1,13.89,0.0,27.78
+sequencing,hosted,burst,dino,36,2,5,-8.33,-16.67,2.78
+sequencing,hosted,burst,previous,36,5,3,5.56,-11.11,22.22
+sequencing,hosted,burst,uniform,36,3,5,-5.56,-19.44,5.56
+sequencing,hosted,burst,raw,36,2,5,-8.33,-22.22,5.56
+sequencing,open,motion,previous,36,1,2,-2.78,-8.33,0.0
+sequencing,open,dino,motion,36,2,0,5.56,0.0,16.67
+sequencing,open,dino,previous,36,2,1,2.78,-8.33,16.67
+sequencing,open,burst,dino,36,0,2,-5.56,-11.11,0.0
+sequencing,open,burst,previous,36,1,2,-2.78,-11.11,5.56
+sequencing,open,burst,uniform,36,2,2,0.0,-11.11,13.89
+sequencing,open,burst,raw,36,2,1,2.78,-5.56,11.11
+sequencing,gpt,motion,previous,6,2,1,16.67,-33.33,66.67
+sequencing,gpt,dino,motion,6,3,1,33.33,-33.33,83.33
+sequencing,gpt,dino,previous,6,3,0,50.0,16.67,83.33
+sequencing,gpt,burst,dino,6,1,2,-16.67,-66.67,33.33
+sequencing,gpt,burst,previous,6,3,1,33.33,-33.33,83.33
+sequencing,gpt,burst,uniform,6,3,2,16.67,-50.0,83.33
+sequencing,gpt,burst,raw,6,2,2,0.0,-66.67,66.67
+sequencing,astra,motion,previous,6,0,0,0.0,0.0,0.0
+sequencing,astra,dino,motion,6,0,0,0.0,0.0,0.0
+sequencing,astra,dino,previous,6,0,0,0.0,0.0,0.0
+sequencing,astra,burst,dino,6,0,0,0.0,0.0,0.0
+sequencing,astra,burst,previous,6,0,0,0.0,0.0,0.0
+sequencing,astra,burst,uniform,6,0,0,0.0,0.0,0.0
+sequencing,astra,burst,raw,6,0,0,0.0,0.0,0.0
+sequencing,claude,motion,previous,6,0,0,0.0,0.0,0.0
+sequencing,claude,dino,motion,6,1,0,16.67,0.0,50.0
+sequencing,claude,dino,previous,6,1,0,16.67,0.0,50.0
+sequencing,claude,burst,dino,6,0,1,-16.67,-50.0,0.0
+sequencing,claude,burst,previous,6,0,0,0.0,0.0,0.0
+sequencing,claude,burst,uniform,6,0,0,0.0,0.0,0.0
+sequencing,claude,burst,raw,6,0,1,-16.67,-50.0,0.0
+sequencing,sonnet,motion,previous,6,0,0,0.0,0.0,0.0
+sequencing,sonnet,dino,motion,6,0,0,0.0,0.0,0.0
+sequencing,sonnet,dino,previous,6,0,0,0.0,0.0,0.0
+sequencing,sonnet,burst,dino,6,0,1,-16.67,-50.0,0.0
+sequencing,sonnet,burst,previous,6,0,1,-16.67,-50.0,0.0
+sequencing,sonnet,burst,uniform,6,0,1,-16.67,-50.0,0.0
+sequencing,sonnet,burst,raw,6,0,1,-16.67,-50.0,0.0
+sequencing,gemini,motion,previous,6,2,0,33.33,0.0,66.67
+sequencing,gemini,dino,motion,6,0,1,-16.67,-50.0,0.0
+sequencing,gemini,dino,previous,6,2,1,16.67,-33.33,66.67
+sequencing,gemini,burst,dino,6,1,0,16.67,0.0,50.0
+sequencing,gemini,burst,previous,6,2,0,33.33,0.0,66.67
+sequencing,gemini,burst,uniform,6,0,0,0.0,0.0,0.0
+sequencing,gemini,burst,raw,6,0,0,0.0,0.0,0.0
+sequencing,neon,motion,previous,6,0,0,0.0,0.0,0.0
+sequencing,neon,dino,motion,6,0,0,0.0,0.0,0.0
+sequencing,neon,dino,previous,6,0,0,0.0,0.0,0.0
+sequencing,neon,burst,dino,6,0,1,-16.67,-50.0,0.0
+sequencing,neon,burst,previous,6,0,1,-16.67,-50.0,0.0
+sequencing,neon,burst,uniform,6,0,2,-33.33,-66.67,0.0
+sequencing,neon,burst,raw,6,0,1,-16.67,-50.0,0.0
+sequencing,qwen25,motion,previous,6,0,0,0.0,0.0,0.0
+sequencing,qwen25,dino,motion,6,0,0,0.0,0.0,0.0
+sequencing,qwen25,dino,previous,6,0,0,0.0,0.0,0.0
+sequencing,qwen25,burst,dino,6,0,0,0.0,0.0,0.0
+sequencing,qwen25,burst,previous,6,0,0,0.0,0.0,0.0
+sequencing,qwen25,burst,uniform,6,0,0,0.0,0.0,0.0
+sequencing,qwen25,burst,raw,6,0,0,0.0,0.0,0.0
+sequencing,qwen3,motion,previous,6,1,1,0.0,-50.0,50.0
+sequencing,qwen3,dino,motion,6,0,0,0.0,0.0,0.0
+sequencing,qwen3,dino,previous,6,1,1,0.0,-50.0,50.0
+sequencing,qwen3,burst,dino,6,0,2,-33.33,-66.67,0.0
+sequencing,qwen3,burst,previous,6,0,2,-33.33,-66.67,0.0
+sequencing,qwen3,burst,uniform,6,0,2,-33.33,-66.67,0.0
+sequencing,qwen3,burst,raw,6,0,1,-16.67,-50.0,0.0
+sequencing,qwen35,motion,previous,6,0,1,-16.67,-50.0,0.0
+sequencing,qwen35,dino,motion,6,1,0,16.67,0.0,50.0
+sequencing,qwen35,dino,previous,6,0,0,0.0,0.0,0.0
+sequencing,qwen35,burst,dino,6,0,0,0.0,0.0,0.0
+sequencing,qwen35,burst,previous,6,0,0,0.0,0.0,0.0
+sequencing,qwen35,burst,uniform,6,1,0,16.67,0.0,50.0
+sequencing,qwen35,burst,raw,6,0,0,0.0,0.0,0.0
+sequencing,qwen4,motion,previous,6,0,0,0.0,0.0,0.0
+sequencing,qwen4,dino,motion,6,1,0,16.67,0.0,50.0
+sequencing,qwen4,dino,previous,6,1,0,16.67,0.0,50.0
+sequencing,qwen4,burst,dino,6,0,0,0.0,0.0,0.0
+sequencing,qwen4,burst,previous,6,1,0,16.67,0.0,50.0
+sequencing,qwen4,burst,uniform,6,1,0,16.67,0.0,50.0
+sequencing,qwen4,burst,raw,6,1,0,16.67,0.0,50.0
+sequencing,smol,motion,previous,6,0,0,0.0,0.0,0.0
+sequencing,smol,dino,motion,6,0,0,0.0,0.0,0.0
+sequencing,smol,dino,previous,6,0,0,0.0,0.0,0.0
+sequencing,smol,burst,dino,6,0,0,0.0,0.0,0.0
+sequencing,smol,burst,previous,6,0,0,0.0,0.0,0.0
+sequencing,smol,burst,uniform,6,0,0,0.0,0.0,0.0
+sequencing,smol,burst,raw,6,0,0,0.0,0.0,0.0
+sequencing,muse,motion,previous,6,0,0,0.0,0.0,0.0
+sequencing,muse,dino,motion,6,0,0,0.0,0.0,0.0
+sequencing,muse,dino,previous,6,0,0,0.0,0.0,0.0
+sequencing,muse,burst,dino,6,0,0,0.0,0.0,0.0
+sequencing,muse,burst,previous,6,0,0,0.0,0.0,0.0
+sequencing,muse,burst,uniform,6,0,0,0.0,0.0,0.0
+sequencing,muse,burst,raw,6,1,0,16.67,0.0,50.0
+spatial relations,all,motion,previous,72,3,5,-2.78,-9.72,2.78
+spatial relations,all,dino,motion,72,4,3,1.39,-4.17,6.94
+spatial relations,all,dino,previous,72,2,3,-1.39,-5.56,2.78
+spatial relations,all,burst,dino,72,5,4,1.39,-2.78,5.56
+spatial relations,all,burst,previous,72,6,6,0.0,-5.56,5.56
+spatial relations,all,burst,uniform,72,4,5,-1.39,-6.94,6.94
+spatial relations,all,burst,raw,72,12,5,9.72,-2.78,20.83
+spatial relations,hosted,motion,previous,36,1,4,-8.33,-19.44,0.0
+spatial relations,hosted,dino,motion,36,3,1,5.56,0.0,11.11
+spatial relations,hosted,dino,previous,36,1,2,-2.78,-11.11,5.56
+spatial relations,hosted,burst,dino,36,3,2,2.78,-5.56,11.11
+spatial relations,hosted,burst,previous,36,3,3,0.0,-11.11,11.11
+spatial relations,hosted,burst,uniform,36,3,2,2.78,0.0,8.33
+spatial relations,hosted,burst,raw,36,10,1,25.0,5.56,44.44
+spatial relations,open,motion,previous,36,2,1,2.78,-5.56,11.11
+spatial relations,open,dino,motion,36,1,2,-2.78,-11.11,5.56
+spatial relations,open,dino,previous,36,1,1,0.0,-8.33,8.33
+spatial relations,open,burst,dino,36,2,2,0.0,-11.11,11.11
+spatial relations,open,burst,previous,36,3,3,0.0,-11.11,11.11
+spatial relations,open,burst,uniform,36,1,3,-5.56,-13.89,5.56
+spatial relations,open,burst,raw,36,2,4,-5.56,-19.44,11.11
+spatial relations,gpt,motion,previous,6,1,0,16.67,0.0,50.0
+spatial relations,gpt,dino,motion,6,1,1,0.0,-50.0,50.0
+spatial relations,gpt,dino,previous,6,1,0,16.67,0.0,50.0
+spatial relations,gpt,burst,dino,6,1,1,0.0,-50.0,50.0
+spatial relations,gpt,burst,previous,6,1,0,16.67,0.0,50.0
+spatial relations,gpt,burst,uniform,6,0,1,-16.67,-50.0,0.0
+spatial relations,gpt,burst,raw,6,1,0,16.67,0.0,50.0
+spatial relations,astra,motion,previous,6,0,0,0.0,0.0,0.0
+spatial relations,astra,dino,motion,6,0,0,0.0,0.0,0.0
+spatial relations,astra,dino,previous,6,0,0,0.0,0.0,0.0
+spatial relations,astra,burst,dino,6,0,0,0.0,0.0,0.0
+spatial relations,astra,burst,previous,6,0,0,0.0,0.0,0.0
+spatial relations,astra,burst,uniform,6,0,1,-16.67,-50.0,0.0
+spatial relations,astra,burst,raw,6,2,1,16.67,-33.33,66.67
+spatial relations,claude,motion,previous,6,0,1,-16.67,-50.0,0.0
+spatial relations,claude,dino,motion,6,0,0,0.0,0.0,0.0
+spatial relations,claude,dino,previous,6,0,1,-16.67,-50.0,0.0
+spatial relations,claude,burst,dino,6,1,0,16.67,0.0,50.0
+spatial relations,claude,burst,previous,6,1,1,0.0,-50.0,50.0
+spatial relations,claude,burst,uniform,6,1,0,16.67,0.0,50.0
+spatial relations,claude,burst,raw,6,1,0,16.67,0.0,50.0
+spatial relations,sonnet,motion,previous,6,0,0,0.0,0.0,0.0
+spatial relations,sonnet,dino,motion,6,0,0,0.0,0.0,0.0
+spatial relations,sonnet,dino,previous,6,0,0,0.0,0.0,0.0
+spatial relations,sonnet,burst,dino,6,0,0,0.0,0.0,0.0
+spatial relations,sonnet,burst,previous,6,0,0,0.0,0.0,0.0
+spatial relations,sonnet,burst,uniform,6,1,0,16.67,0.0,50.0
+spatial relations,sonnet,burst,raw,6,2,0,33.33,0.0,66.67
+spatial relations,gemini,motion,previous,6,0,2,-33.33,-66.67,0.0
+spatial relations,gemini,dino,motion,6,1,0,16.67,0.0,50.0
+spatial relations,gemini,dino,previous,6,0,1,-16.67,-50.0,0.0
+spatial relations,gemini,burst,dino,6,1,1,0.0,-50.0,50.0
+spatial relations,gemini,burst,previous,6,1,2,-16.67,-66.67,33.33
+spatial relations,gemini,burst,uniform,6,1,0,16.67,0.0,50.0
+spatial relations,gemini,burst,raw,6,1,0,16.67,0.0,50.0
+spatial relations,neon,motion,previous,6,0,1,-16.67,-50.0,0.0
+spatial relations,neon,dino,motion,6,1,0,16.67,0.0,50.0
+spatial relations,neon,dino,previous,6,0,0,0.0,0.0,0.0
+spatial relations,neon,burst,dino,6,0,0,0.0,0.0,0.0
+spatial relations,neon,burst,previous,6,0,0,0.0,0.0,0.0
+spatial relations,neon,burst,uniform,6,0,0,0.0,0.0,0.0
+spatial relations,neon,burst,raw,6,3,0,50.0,16.67,83.33
+spatial relations,qwen25,motion,previous,6,0,0,0.0,0.0,0.0
+spatial relations,qwen25,dino,motion,6,0,0,0.0,0.0,0.0
+spatial relations,qwen25,dino,previous,6,0,0,0.0,0.0,0.0
+spatial relations,qwen25,burst,dino,6,1,0,16.67,0.0,50.0
+spatial relations,qwen25,burst,previous,6,1,0,16.67,0.0,50.0
+spatial relations,qwen25,burst,uniform,6,0,0,0.0,0.0,0.0
+spatial relations,qwen25,burst,raw,6,1,1,0.0,-50.0,50.0
+spatial relations,qwen3,motion,previous,6,1,1,0.0,-50.0,50.0
+spatial relations,qwen3,dino,motion,6,1,2,-16.67,-66.67,33.33
+spatial relations,qwen3,dino,previous,6,0,1,-16.67,-50.0,0.0
+spatial relations,qwen3,burst,dino,6,1,2,-16.67,-66.67,33.33
+spatial relations,qwen3,burst,previous,6,1,3,-33.33,-83.33,33.33
+spatial relations,qwen3,burst,uniform,6,0,3,-50.0,-83.33,-16.67
+spatial relations,qwen3,burst,raw,6,0,3,-50.0,-83.33,-16.67
+spatial relations,qwen35,motion,previous,6,1,0,16.67,0.0,50.0
+spatial relations,qwen35,dino,motion,6,0,0,0.0,0.0,0.0
+spatial relations,qwen35,dino,previous,6,1,0,16.67,0.0,50.0
+spatial relations,qwen35,burst,dino,6,0,0,0.0,0.0,0.0
+spatial relations,qwen35,burst,previous,6,1,0,16.67,0.0,50.0
+spatial relations,qwen35,burst,uniform,6,0,0,0.0,0.0,0.0
+spatial relations,qwen35,burst,raw,6,0,0,0.0,0.0,0.0
+spatial relations,qwen4,motion,previous,6,0,0,0.0,0.0,0.0
+spatial relations,qwen4,dino,motion,6,0,0,0.0,0.0,0.0
+spatial relations,qwen4,dino,previous,6,0,0,0.0,0.0,0.0
+spatial relations,qwen4,burst,dino,6,0,0,0.0,0.0,0.0
+spatial relations,qwen4,burst,previous,6,0,0,0.0,0.0,0.0
+spatial relations,qwen4,burst,uniform,6,0,0,0.0,0.0,0.0
+spatial relations,qwen4,burst,raw,6,0,0,0.0,0.0,0.0
+spatial relations,smol,motion,previous,6,0,0,0.0,0.0,0.0
+spatial relations,smol,dino,motion,6,0,0,0.0,0.0,0.0
+spatial relations,smol,dino,previous,6,0,0,0.0,0.0,0.0
+spatial relations,smol,burst,dino,6,0,0,0.0,0.0,0.0
+spatial relations,smol,burst,previous,6,0,0,0.0,0.0,0.0
+spatial relations,smol,burst,uniform,6,0,0,0.0,0.0,0.0
+spatial relations,smol,burst,raw,6,0,0,0.0,0.0,0.0
+spatial relations,muse,motion,previous,6,0,0,0.0,0.0,0.0
+spatial relations,muse,dino,motion,6,0,0,0.0,0.0,0.0
+spatial relations,muse,dino,previous,6,0,0,0.0,0.0,0.0
+spatial relations,muse,burst,dino,6,0,0,0.0,0.0,0.0
+spatial relations,muse,burst,previous,6,0,0,0.0,0.0,0.0
+spatial relations,muse,burst,uniform,6,1,0,16.67,0.0,50.0
+spatial relations,muse,burst,raw,6,1,0,16.67,0.0,50.0

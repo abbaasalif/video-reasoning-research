@@ -1,0 +1,64 @@
+subset,contrast,clips,n,left,right,fixed,lost,switched,change_pp,lo,hi
+published,uniform,64,128,62,60,4,6,13,-1.56,-6.25,3.12
+published,simulation,64,128,64,63,1,2,3,-0.78,-3.91,1.56
+published,adapter,64,128,66,62,0,4,5,-3.12,-6.25,-0.78
+paired events,uniform,14,28,12,12,1,1,2,0.0,-10.71,10.71
+paired events,simulation,14,28,12,14,2,0,2,7.14,0.0,17.86
+paired events,adapter,14,28,13,14,1,0,2,3.57,0.0,10.71
+paired before,uniform,14,14,5,5,1,1,2,0.0,-21.43,21.43
+paired before,simulation,14,14,5,6,1,0,1,7.14,0.0,21.43
+paired before,adapter,14,14,5,6,1,0,1,7.14,0.0,21.43
+paired after,uniform,14,14,7,7,0,0,0,0.0,0.0,0.0
+paired after,simulation,14,14,7,8,1,0,1,7.14,0.0,21.43
+paired after,adapter,14,14,8,8,0,0,1,0.0,0.0,0.0
+tag action counting,uniform,9,9,2,4,2,0,3,22.22,0.0,55.56
+tag action counting,simulation,9,9,3,3,0,0,0,0.0,0.0,0.0
+tag action counting,adapter,9,9,3,3,0,0,1,0.0,0.0,0.0
+tag action recognition,uniform,11,14,7,7,0,0,0,0.0,0.0,0.0
+tag action recognition,simulation,11,14,6,6,0,0,0,0.0,0.0,0.0
+tag action recognition,adapter,11,14,6,6,0,0,0,0.0,0.0,0.0
+tag adversarial action,uniform,9,9,3,3,0,0,0,0.0,0.0,0.0
+tag adversarial action,simulation,9,9,3,3,0,0,0,0.0,0.0,0.0
+tag adversarial action,adapter,9,9,3,3,0,0,0,0.0,0.0,0.0
+tag containment,uniform,4,5,1,1,0,0,0,0.0,0.0,0.0
+tag containment,simulation,4,5,1,1,0,0,0,0.0,0.0,0.0
+tag containment,adapter,4,5,2,2,0,0,0,0.0,0.0,0.0
+tag motion,uniform,22,22,16,15,0,1,1,-4.55,-13.64,0.0
+tag motion,simulation,22,22,16,15,0,1,1,-4.55,-13.64,0.0
+tag motion,adapter,22,22,16,16,0,0,0,0.0,0.0,0.0
+tag object attributes,uniform,6,8,1,1,0,0,0,0.0,0.0,0.0
+tag object attributes,simulation,6,8,1,1,0,0,0,0.0,0.0,0.0
+tag object attributes,adapter,6,8,1,1,0,0,0,0.0,0.0,0.0
+tag object counting,uniform,18,21,5,6,1,0,2,4.76,0.0,15.79
+tag object counting,simulation,18,21,5,5,0,0,0,0.0,0.0,0.0
+tag object counting,adapter,18,21,7,6,0,1,2,-4.76,-14.29,0.0
+tag object recognition,uniform,14,16,3,1,1,3,6,-12.5,-35.29,12.5
+tag object recognition,simulation,14,16,4,5,1,0,1,6.25,0.0,20.0
+tag object recognition,adapter,14,16,4,3,0,1,1,-6.25,-20.0,0.0
+tag pattern discovery,uniform,5,5,0,0,0,0,0,0.0,0.0,0.0
+tag pattern discovery,simulation,5,5,0,0,0,0,0,0.0,0.0,0.0
+tag pattern discovery,adapter,5,5,0,0,0,0,0,0.0,0.0,0.0
+tag place recognition,uniform,10,10,8,8,0,0,0,0.0,0.0,0.0
+tag place recognition,simulation,10,10,8,8,0,0,0,0.0,0.0,0.0
+tag place recognition,adapter,10,10,8,8,0,0,0,0.0,0.0,0.0
+tag sequencing,uniform,20,20,5,5,1,1,4,0.0,-15.0,15.0
+tag sequencing,simulation,20,20,7,7,0,0,0,0.0,0.0,0.0
+tag sequencing,adapter,20,20,6,5,0,1,1,-5.0,-15.0,0.0
+tag spatial relations,uniform,19,23,14,12,1,3,4,-8.7,-26.09,8.33
+tag spatial relations,simulation,19,23,14,14,1,1,2,0.0,-13.04,13.04
+tag spatial relations,adapter,19,23,16,13,0,3,3,-13.04,-27.27,0.0
+tag state recognition,uniform,9,13,8,8,1,1,2,0.0,-25.0,20.0
+tag state recognition,simulation,9,13,9,9,0,0,0,0.0,0.0,0.0
+tag state recognition,adapter,9,13,9,8,0,1,1,-7.69,-27.27,0.0
+tag task completion,uniform,11,14,5,5,0,0,0,0.0,0.0,0.0
+tag task completion,simulation,11,14,5,5,0,0,0,0.0,0.0,0.0
+tag task completion,adapter,11,14,5,5,0,0,0,0.0,0.0,0.0
+published,original uniform to simulation,64,128,62,64,3,1,6,1.56,-1.56,4.69
+published,original uniform to adapter,64,128,62,66,5,1,8,3.12,0.0,7.03
+published,tuned uniform to simulation,64,128,60,63,5,2,11,2.34,-1.56,6.25
+published,tuned uniform to adapter,64,128,60,62,5,3,8,1.56,-3.12,6.25
+published,original uniform to tuned adapter,64,128,62,62,4,4,11,0.0,-4.69,3.91
+published,vision only,64,128,66,63,0,3,3,-2.34,-5.47,0.0
+published,projection only,64,128,66,61,1,6,8,-3.91,-7.81,0.0
+published,original unrelated to correct video,64,128,53,66,21,8,37,10.16,0.78,18.75
+published,tuned unrelated to correct video,64,128,51,62,21,10,40,8.59,-0.78,17.97

@@ -1,0 +1,80 @@
+{
+  "probes": [
+    {
+      "trial": "base",
+      "hint": "",
+      "evidence": [
+        {
+          "id": "shell_game_rotate-0001",
+          "first": "D",
+          "second": "E",
+          "value": 0.0
+        },
+        {
+          "id": "shell_game-0002",
+          "first": "B",
+          "second": "D",
+          "value": -0.2
+        }
+      ],
+      "score": -0.1
+    },
+    {
+      "trial": "track",
+      "hint": "Follow one candidate through motion. Check it from the other direction if a track survives. Treat unmarked frames and hand crossings as uncertain.",
+      "evidence": [
+        {
+          "id": "shell_game_rotate-0001",
+          "first": "D",
+          "second": "B",
+          "value": -0.1167
+        },
+        {
+          "id": "shell_game-0002",
+          "first": "B",
+          "second": "A",
+          "value": -0.2333
+        }
+      ],
+      "score": -0.175
+    },
+    {
+      "trial": "compose",
+      "hint": "If the track drifts or is lost, inspect a different temporal third around the uncertainty. Preserve context across camera changes.",
+      "evidence": [
+        {
+          "id": "shell_game_rotate-0001",
+          "first": "D",
+          "second": "E",
+          "value": 0.0
+        },
+        {
+          "id": "shell_game-0002",
+          "first": "B",
+          "second": "D",
+          "value": -0.2
+        }
+      ],
+      "score": -0.1
+    }
+  ],
+  "selected": {
+    "trial": "base",
+    "hint": "",
+    "evidence": [
+      {
+        "id": "shell_game_rotate-0001",
+        "first": "D",
+        "second": "E",
+        "value": 0.0
+      },
+      {
+        "id": "shell_game-0002",
+        "first": "B",
+        "second": "D",
+        "value": -0.2
+      }
+    ],
+    "score": -0.1
+  }
+}

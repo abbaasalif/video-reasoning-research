@@ -1,0 +1,2 @@
+﻿model,subset,base,arm,n,clips,gained,lost,delta_pp,lo_pp,hi_pp
+qwen4,both correct,global32,native,32,32,14,2,37.5,15.62,59.38

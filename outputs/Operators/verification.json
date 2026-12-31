@@ -1,0 +1,650 @@
+{
+ "verified": true,
+ "restarted_at_record": 2,
+ "prefix_checks": [
+  2,
+  4,
+  16,
+  32,
+  48,
+  64,
+  80,
+  96,
+  112,
+  128,
+  144,
+  160,
+  176,
+  192,
+  208,
+  224,
+  240,
+  256
+ ],
+ "uploaded_manifest_verified": true,
+ "first_record_unchanged": true,
+ "clock_only_change": true,
+ "recordings": 256,
+ "intervals": 1087,
+ "prompts": 184320,
+ "top_score_ties": 6865,
+ "question_texts": 16,
+ "program_rows_per_tie_rule": 151552,
+ "paired_rows_per_tie_rule": 75776,
+ "contrasts": 24,
+ "primary": [
+  [
+   2529,
+   1868,
+   1072,
+   1733
+  ],
+  [
+   3421,
+   2981,
+   1402,
+   1842
+  ],
+  [
+   526,
+   254,
+   163,
+   435
+  ],
+  [
+   836,
+   560,
+   241,
+   517
+  ],
+  [
+   669,
+   543,
+   189,
+   315
+  ],
+  [
+   1622,
+   754,
+   268,
+   1136
+  ],
+  [
+   148,
+   0,
+   0,
+   148
+  ],
+  [
+   500,
+   57,
+   18,
+   461
+  ],
+  [
+   669,
+   865,
+   520,
+   324
+  ],
+  [
+   1622,
+   1452,
+   756,
+   926
+  ],
+  [
+   148,
+   72,
+   72,
+   148
+  ],
+  [
+   500,
+   292,
+   142,
+   350
+  ]
+ ],
+ "totals": {
+  "main/start/separate": {
+   "n": 2048,
+   "exact": 526,
+   "answers": 836
+  },
+  "main/all/separate": {
+   "n": 8192,
+   "exact": 2529,
+   "answers": 3421
+  },
+  "main/start/joint": {
+   "n": 2048,
+   "exact": 254,
+   "answers": 560
+  },
+  "main/all/joint": {
+   "n": 8192,
+   "exact": 1868,
+   "answers": 2981
+  },
+  "main/start/marginal": {
+   "n": 2048,
+   "exact": 293,
+   "answers": 567
+  },
+  "main/all/marginal": {
+   "n": 8192,
+   "exact": 2083,
+   "answers": 3111
+  },
+  "main/start/plain": {
+   "n": 1024,
+   "exact": 148,
+   "answers": 500
+  },
+  "main/all/plain": {
+   "n": 4096,
+   "exact": 669,
+   "answers": 1622
+  },
+  "main/start/direct": {
+   "n": 1024,
+   "exact": 0,
+   "answers": 252
+  },
+  "main/all/direct": {
+   "n": 4096,
+   "exact": 0,
+   "answers": 738
+  },
+  "main/start/q_first": {
+   "n": 1024,
+   "exact": 0,
+   "answers": 57
+  },
+  "main/all/q_first": {
+   "n": 4096,
+   "exact": 543,
+   "answers": 754
+  },
+  "main/start/q_tree": {
+   "n": 1024,
+   "exact": 0,
+   "answers": 47
+  },
+  "main/all/q_tree": {
+   "n": 4096,
+   "exact": 523,
+   "answers": 752
+  },
+  "main/start/o_first": {
+   "n": 1024,
+   "exact": 72,
+   "answers": 292
+  },
+  "main/all/o_first": {
+   "n": 4096,
+   "exact": 865,
+   "answers": 1452
+  },
+  "main/start/o_tree": {
+   "n": 1024,
+   "exact": 70,
+   "answers": 290
+  },
+  "main/all/o_tree": {
+   "n": 4096,
+   "exact": 871,
+   "answers": 1471
+  },
+  "main/start/combined": {
+   "n": 1024,
+   "exact": 203,
+   "answers": 348
+  },
+  "main/all/combined": {
+   "n": 4096,
+   "exact": 1268,
+   "answers": 1779
+  },
+  "main/end/separate": {
+   "n": 2048,
+   "exact": 573,
+   "answers": 628
+  },
+  "main/end/joint": {
+   "n": 2048,
+   "exact": 328,
+   "answers": 445
+  },
+  "main/end/marginal": {
+   "n": 2048,
+   "exact": 395,
+   "answers": 529
+  },
+  "main/end/plain": {
+   "n": 1024,
+   "exact": 78,
+   "answers": 78
+  },
+  "main/end/direct": {
+   "n": 1024,
+   "exact": 0,
+   "answers": 61
+  },
+  "main/end/q_first": {
+   "n": 1024,
+   "exact": 1,
+   "answers": 64
+  },
+  "main/end/q_tree": {
+   "n": 1024,
+   "exact": 0,
+   "answers": 67
+  },
+  "main/end/o_first": {
+   "n": 1024,
+   "exact": 204,
+   "answers": 414
+  },
+  "main/end/o_tree": {
+   "n": 1024,
+   "exact": 164,
+   "answers": 369
+  },
+  "main/end/combined": {
+   "n": 1024,
+   "exact": 217,
+   "answers": 275
+  },
+  "main/length/separate": {
+   "n": 2048,
+   "exact": 630,
+   "answers": 1013
+  },
+  "main/length/joint": {
+   "n": 2048,
+   "exact": 465,
+   "answers": 941
+  },
+  "main/length/marginal": {
+   "n": 2048,
+   "exact": 551,
+   "answers": 998
+  },
+  "main/length/plain": {
+   "n": 1024,
+   "exact": 77,
+   "answers": 533
+  },
+  "main/length/direct": {
+   "n": 1024,
+   "exact": 0,
+   "answers": 209
+  },
+  "main/length/q_first": {
+   "n": 1024,
+   "exact": 34,
+   "answers": 125
+  },
+  "main/length/q_tree": {
+   "n": 1024,
+   "exact": 15,
+   "answers": 130
+  },
+  "main/length/o_first": {
+   "n": 1024,
+   "exact": 117,
+   "answers": 274
+  },
+  "main/length/o_tree": {
+   "n": 1024,
+   "exact": 119,
+   "answers": 294
+  },
+  "main/length/combined": {
+   "n": 1024,
+   "exact": 293,
+   "answers": 524
+  },
+  "main/count/separate": {
+   "n": 2048,
+   "exact": 800,
+   "answers": 944
+  },
+  "main/count/joint": {
+   "n": 2048,
+   "exact": 821,
+   "answers": 1035
+  },
+  "main/count/marginal": {
+   "n": 2048,
+   "exact": 844,
+   "answers": 1017
+  },
+  "main/count/plain": {
+   "n": 1024,
+   "exact": 366,
+   "answers": 511
+  },
+  "main/count/direct": {
+   "n": 1024,
+   "exact": 0,
+   "answers": 216
+  },
+  "main/count/q_first": {
+   "n": 1024,
+   "exact": 508,
+   "answers": 508
+  },
+  "main/count/q_tree": {
+   "n": 1024,
+   "exact": 508,
+   "answers": 508
+  },
+  "main/count/o_first": {
+   "n": 1024,
+   "exact": 472,
+   "answers": 472
+  },
+  "main/count/o_tree": {
+   "n": 1024,
+   "exact": 518,
+   "answers": 518
+  },
+  "main/count/combined": {
+   "n": 1024,
+   "exact": 555,
+   "answers": 632
+  },
+  "copy/start/separate": {
+   "n": 1024,
+   "exact": 408,
+   "answers": 637
+  },
+  "copy/all/separate": {
+   "n": 4096,
+   "exact": 1628,
+   "answers": 2546
+  },
+  "copy/start/joint": {
+   "n": 1024,
+   "exact": 63,
+   "answers": 202
+  },
+  "copy/all/joint": {
+   "n": 4096,
+   "exact": 429,
+   "answers": 1191
+  },
+  "copy/start/marginal": {
+   "n": 1024,
+   "exact": 150,
+   "answers": 299
+  },
+  "copy/all/marginal": {
+   "n": 4096,
+   "exact": 745,
+   "answers": 1521
+  },
+  "copy/start/combined": {
+   "n": 512,
+   "exact": 103,
+   "answers": 177
+  },
+  "copy/all/combined": {
+   "n": 2048,
+   "exact": 414,
+   "answers": 834
+  },
+  "copy/end/separate": {
+   "n": 1024,
+   "exact": 552,
+   "answers": 705
+  },
+  "copy/end/joint": {
+   "n": 1024,
+   "exact": 181,
+   "answers": 366
+  },
+  "copy/end/marginal": {
+   "n": 1024,
+   "exact": 266,
+   "answers": 433
+  },
+  "copy/end/combined": {
+   "n": 512,
+   "exact": 156,
+   "answers": 259
+  },
+  "copy/length/separate": {
+   "n": 1024,
+   "exact": 249,
+   "answers": 545
+  },
+  "copy/length/joint": {
+   "n": 1024,
+   "exact": 83,
+   "answers": 301
+  },
+  "copy/length/marginal": {
+   "n": 1024,
+   "exact": 142,
+   "answers": 377
+  },
+  "copy/length/combined": {
+   "n": 512,
+   "exact": 51,
+   "answers": 183
+  },
+  "copy/count/separate": {
+   "n": 1024,
+   "exact": 419,
+   "answers": 659
+  },
+  "copy/count/joint": {
+   "n": 1024,
+   "exact": 102,
+   "answers": 322
+  },
+  "copy/count/marginal": {
+   "n": 1024,
+   "exact": 187,
+   "answers": 412
+  },
+  "copy/count/combined": {
+   "n": 512,
+   "exact": 104,
+   "answers": 215
+  },
+  "text/start/separate": {
+   "n": 512,
+   "exact": 52,
+   "answers": 106
+  },
+  "text/all/separate": {
+   "n": 2048,
+   "exact": 374,
+   "answers": 533
+  },
+  "text/start/joint": {
+   "n": 512,
+   "exact": 12,
+   "answers": 73
+  },
+  "text/all/joint": {
+   "n": 2048,
+   "exact": 119,
+   "answers": 298
+  },
+  "text/start/marginal": {
+   "n": 512,
+   "exact": 22,
+   "answers": 82
+  },
+  "text/all/marginal": {
+   "n": 2048,
+   "exact": 138,
+   "answers": 336
+  },
+  "text/start/plain": {
+   "n": 512,
+   "exact": 0,
+   "answers": 256
+  },
+  "text/all/plain": {
+   "n": 2048,
+   "exact": 1459,
+   "answers": 1715
+  },
+  "text/end/separate": {
+   "n": 512,
+   "exact": 23,
+   "answers": 58
+  },
+  "text/end/joint": {
+   "n": 512,
+   "exact": 1,
+   "answers": 24
+  },
+  "text/end/marginal": {
+   "n": 512,
+   "exact": 6,
+   "answers": 32
+  },
+  "text/end/plain": {
+   "n": 512,
+   "exact": 435,
+   "answers": 435
+  },
+  "text/length/separate": {
+   "n": 512,
+   "exact": 209,
+   "answers": 242
+  },
+  "text/length/joint": {
+   "n": 512,
+   "exact": 97,
+   "answers": 158
+  },
+  "text/length/marginal": {
+   "n": 512,
+   "exact": 101,
+   "answers": 155
+  },
+  "text/length/plain": {
+   "n": 512,
+   "exact": 512,
+   "answers": 512
+  },
+  "text/count/separate": {
+   "n": 512,
+   "exact": 90,
+   "answers": 127
+  },
+  "text/count/joint": {
+   "n": 512,
+   "exact": 9,
+   "answers": 43
+  },
+  "text/count/marginal": {
+   "n": 512,
+   "exact": 9,
+   "answers": 67
+  },
+  "text/count/plain": {
+   "n": 512,
+   "exact": 512,
+   "answers": 512
+  }
+ },
+ "bootstrap_repetitions": 20000,
+ "bootstrap_intervals": 24,
+ "sensitivity_tests": 96,
+ "screened_clips": {
+  "remove_O200": 1,
+  "exact_frame_count": 7,
+  "omit_similar": 4,
+  "both_filters": 11
+ },
+ "decision_rules": [
+  {
+   "interface": "letters",
+   "primary_pass": "0",
+   "primary_checks": "8",
+   "start_direction_pass": "0",
+   "start_direction_checks": "28",
+   "replace": "0"
+  },
+  {
+   "interface": "quantity_first",
+   "primary_pass": "0",
+   "primary_checks": "8",
+   "start_direction_pass": "0",
+   "start_direction_checks": "28",
+   "replace": "0"
+  },
+  {
+   "interface": "comparison_first",
+   "primary_pass": "1",
+   "primary_checks": "8",
+   "start_direction_pass": "6",
+   "start_direction_checks": "28",
+   "replace": "0"
+  }
+ ],
+ "recombined_program_pairs": 65536,
+ "hashes": {
+  "verify.py": "52e3f718a02776b7ba5393442e03727fa8b5750edfc70c1eb890a3fd5b98cf9a",
+  "predictions.jsonl": "71e049a79bbc8636c6b11fa255f9e031967cdbf6420253dfb823ca587d20774f",
+  "tokens.csv": "42cbdc4fdb2985cb8e6cea3116216fe151db930b64e7dc4b95a9c0a5d0be575d",
+  "routes.csv": "15e13359f69c0c40dae4809fba2726a6cb6d6e4edd1ee114bd7c421d799b0320",
+  "routes_last.csv": "77a5ff6f1bd3ad3bc78d2a92f45ef7e4907e24c67352eedb102f56f8db28c430",
+  "pairs.csv": "f3ad4fee580529da45933526d14c755e2a4d02aaff146ce353c8a4ce6f6116af",
+  "pairs_last.csv": "c7aa0db79540e5e5454854dcc8b6b061b53de2ba2b7af57c531de11f14c40735",
+  "primary.csv": "7e7290c30ed6f20c076401877add2c58deab1ded6ccc211ed435f9e5f8dccf3a",
+  "tie_check.csv": "f652b586dafcaa09f709cfcafedc1a0251e2b845ffbf275ef40efd493bdf4260",
+  "start_splits.csv": "91f51dd92e5f8467a7ff2d27374b576c2f859316486b2c63e16c48ee86e0a021",
+  "by_video.csv": "5b57447b6d2c983828eda7f7173fb0aa90321cbaa288b3950f78862a91759a90",
+  "decision.csv": "1be5876937c34f065662cbcb6191560143e5c1cc1f1387564d2703e142c6dd54",
+  "results.csv": "e162a7c1346d843742ecbf22b8bd52ce29a450ba7cce40e8ea200533f393238f",
+  "results_last.csv": "f4f3222eaab50298fa01916dc03905a4ad5299d5190cb24414babfbebc3abe4e",
+  "strict.csv": "006d4732489c705b702140c1429ade0560759cd2e6113921289b85833eafbe62",
+  "strict_last.csv": "f99cf38b3bfac8a0aafc3669fb657005db04c1fae27fb236b9178351c9c09753",
+  "singles.csv": "3a3927b65afcd8cf2db32313351d3aa74990c156560ba8b0dc9b2c2b3ded452c",
+  "confusion.csv": "949e40a9333f08b99c99e8458f88d48689fb32362a0ab3789e1c1134f9d5101c",
+  "polarity.csv": "cdd68dc6dc02f0e6493c23a266b7402d49b220e43ad409cf8cbf8fadacea5d56",
+  "conflict.csv": "5455d459fcf83a432abef24b4bc051cadb7e8fa24c47ae640f93d4a5bc172789",
+  "secondary.csv": "029db63f9506b414c31fddb82eee94c6826253b7ec3477655da44a32dd240b4c",
+  "secondary_last.csv": "c07a307fa55c404c8a085068c9f107b8cd453fea6389982d32b8f29c28a1d51d",
+  "recoding.csv": "a59e4d9bcdda0b97c3da30875fede2942cb3dffe4da47670cecbb829cd2ca418",
+  "conditional.csv": "2d6299d502ab66215274a68f86a7936063c4b6a421723bb131c8eb58849710a9",
+  "conditional_pairs.csv": "7091165b25545c049096da55cda629501bc96cc3ae59b266bd4a8cac0173e215",
+  "position_use.csv": "01ac27ba932f9f667841d1f5eb86d268846926e8477cd22968456eedeb1d7c93",
+  "letter_use.csv": "f2a552cbb77b01e41ce1629455d457fc918dbc311991c55c0e46126cc4409b3c",
+  "tokens_summary.csv": "a39289a130fe5ef49bac1dd76ce65fbbd44adf92f0941943260326689f73adda",
+  "changes.csv": "307ad666f82c3168d6f48ca3076e77f3b1be929df8d4a52d3c6c8a9f4ade6d3f",
+  "pair_changes.csv": "b48f5c0e21cdcb3368668700f34f5c0691091f92ddbfe443334f889bd500dbd3",
+  "single_changes.csv": "0bbfe5d83dda29c0a201297650e86c8c7f5e3a71ecb38773c404d6841a6a4582",
+  "exclusions.json": "50190a8eab13b6c8b55a6c743a564ef811f3c7d8805b29b1a628e4e64a7528cd",
+  "sensitivity.csv": "afac05980ce8ae196de97c95b2c3b55a74ef1eb37f0a51629b0df986f5a5a116",
+  "case_flags.csv": "0189eb4ffa29a1716036767ee3b4d23dc85e548da81c798d320d371b7c24e212",
+  "case_notes.csv": "96959e47283564ed8629929b9884b4d349e4ce752114b946e425b14f9bd20d70",
+  "summary.py": "85420d7aba8b6e009ab88b5d7f3c052c13b05667e6354235401460129c061092",
+  "diagnostics.py": "4298afd80213cbf32ff2202c460f13ca5806f08eacb82f148650d84ada9c9dc5",
+  "casebook.py": "7e4e4d8db93e1274b6f16563390c4cb3c43ddc1cd3aad8ffc3fd1ec3b78aca09",
+  "decompose.py": "595dba3c1b9383f0955ee419330b3ee0ebfe9b3d5f29e8fee4e84eff6977ea9e",
+  "word_diagnostic.md": "c4aa419aa981f038e4bbb91f8110e95d56d965e782b4fcf98c2bc69c2a1c32d3",
+  "word_paths.csv": "f3c1d570d010f8643ff4bce244fd558e3c71892b4951c5c48c4da31fdea0707f",
+  "word_steps.csv": "60b40b05ab47088ae54babc066a0e338d4b9d680b7ab81089f5e1924d774f726",
+  "word_traces.csv": "6365eae9169d703d0983f76d7c201c37ce624032f7f279a9b6fb44d6b44cd356",
+  "transitions.csv": "57f6ec9fe15a0b3e20af2a15e96c8a28d88c07303dec89faded61c7ba044c8c3",
+  "format_check.py": "65fa290a22ee77dc551eacc44fe026b60b43ea5ff91d84af20c9ecc90fe259fa",
+  "format_tokens.csv": "0e7fad6268877ad106002ce8d087ff462a2fd24419964f64d56c1e3631e764a2",
+  "format_pairs.csv": "7467555bc45ebe0e41c7741c9696a27ea0d4dfcd26567d4b42c45610510a3353",
+  "letter_subsets.csv": "7d6a7ac94762c8b100f1a3818c440d4667712989adbb96d1c78e2ca33863425d",
+  "top_choices.csv": "55a25057a9074157218f5764fb8bde92897f33571a4f00bea45182462bb3801a",
+  "descriptive.py": "e242d35236091a9aed4485bbf157263675336d0e2cc1719af423822f126a72ce",
+  "word_intervals.csv": "9ae0837f6091f9a3a9361149e65c52226f1ab221c8b7059ab0555618a11edbfe"
+ }
+}

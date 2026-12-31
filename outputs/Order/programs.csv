@@ -1,0 +1,481 @@
+﻿tag,id,arm,reference_to_cv2,status,category,printed_chars,correct,corrected
+claude,V03,E,1,printed,printed,252,1,0
+claude,V09,D,1,printed,printed,1686,0,1
+claude,V10,E,1,error,unsupported or key,0,0,0
+claude,V08,D,1,printed,printed,1387,0,1
+claude,V23,E,1,printed,printed,680,1,1
+claude,V06,D,1,printed,printed,834,1,1
+claude,V22,D,1,error,unsupported or key,0,0,1
+claude,V04,D,1,printed,printed,1800,1,1
+claude,V18,D,1,printed,printed,1293,1,1
+claude,V07,D,1,printed,printed,882,0,0
+claude,V16,E,1,printed,printed,262,1,0
+claude,V08,E,1,printed,printed,931,1,0
+claude,V18,E,1,printed,printed,751,1,1
+claude,V05,D,1,error,unsupported or key,0,0,0
+claude,V22,E,1,error,unsupported or key,0,0,0
+claude,V24,E,1,printed,printed,189,1,1
+claude,V19,E,1,printed,printed,850,1,0
+claude,V20,D,1,printed,printed,1799,1,1
+claude,V09,E,1,printed,printed,254,1,1
+claude,V21,E,1,printed,printed,143,1,1
+claude,V02,E,1,printed,printed,848,1,0
+claude,V19,D,1,printed,printed,137,1,1
+claude,V14,D,1,printed,printed,1236,0,0
+claude,V17,D,1,printed,printed,897,1,0
+claude,V15,D,1,printed,printed,888,1,0
+claude,V03,D,1,printed,printed,856,1,0
+claude,V04,E,1,printed,printed,739,1,1
+claude,V16,D,1,printed,printed,859,1,0
+claude,V23,D,1,printed,printed,882,1,0
+claude,V01,E,1,printed,printed,725,1,1
+claude,V01,D,1,printed,printed,1036,1,1
+claude,V17,E,1,printed,printed,290,0,1
+claude,V20,E,1,error,unsupported or key,0,0,0
+claude,V12,D,1,printed,printed,1379,1,1
+claude,V02,D,1,printed,printed,719,1,0
+claude,V24,D,1,printed,printed,190,1,1
+claude,V21,D,1,printed,printed,1038,1,0
+claude,V06,E,1,printed,printed,434,1,0
+claude,V13,D,1,printed,printed,1106,1,0
+claude,V11,E,1,printed,printed,273,1,1
+claude,V05,E,1,printed,printed,1035,1,1
+claude,V12,E,1,printed,printed,736,1,1
+claude,V15,E,1,error,unsupported or key,0,0,1
+claude,V13,E,1,printed,printed,892,1,1
+claude,V14,E,1,error,unsupported or key,0,0,0
+claude,V07,E,1,printed,printed,679,1,1
+claude,V11,D,1,printed,printed,1028,1,1
+claude,V10,D,1,printed,printed,1027,1,1
+sonnet,V03,E,1,printed,printed,1348,1,0
+sonnet,V09,D,1,printed,printed,1800,1,0
+sonnet,V10,E,1,printed,printed,1799,1,1
+sonnet,V23,E,0,printed,printed,1524,1,0
+sonnet,V08,D,1,printed,printed,1800,1,1
+sonnet,V06,D,1,printed,printed,1799,1,0
+sonnet,V22,D,0,printed,printed,1799,1,0
+sonnet,V04,D,1,printed,printed,1800,1,1
+sonnet,V18,D,1,printed,printed,1800,1,1
+sonnet,V18,E,1,printed,printed,1336,1,0
+sonnet,V07,D,0,error,unsupported or key,0,1,0
+sonnet,V08,E,1,printed,printed,1614,1,1
+sonnet,V05,D,1,printed,printed,1799,1,0
+sonnet,V24,E,0,printed,printed,1681,1,0
+sonnet,V16,E,0,printed,printed,1651,1,1
+sonnet,V22,E,0,printed,printed,1800,1,0
+sonnet,V20,D,0,printed,printed,1731,1,0
+sonnet,V19,E,1,printed,printed,1555,1,0
+sonnet,V09,E,1,printed,printed,1328,1,1
+sonnet,V21,E,0,printed,printed,1800,1,0
+sonnet,V02,E,0,printed,printed,1524,1,0
+sonnet,V19,D,0,printed,printed,1799,1,0
+sonnet,V14,D,0,printed,printed,1299,1,1
+sonnet,V17,D,0,printed,printed,1799,1,0
+sonnet,V03,D,1,printed,printed,1800,1,0
+sonnet,V15,D,0,error,unsupported or key,0,1,0
+sonnet,V16,D,0,printed,printed,1662,1,0
+sonnet,V04,E,0,printed,printed,1799,1,0
+sonnet,V23,D,0,printed,printed,1383,1,0
+sonnet,V01,E,1,printed,printed,1800,1,0
+sonnet,V17,E,0,printed,printed,1800,1,0
+sonnet,V20,E,1,printed,printed,1799,1,0
+sonnet,V24,D,1,printed,printed,1295,1,0
+sonnet,V01,D,0,error,unsupported or key,0,1,0
+sonnet,V12,D,1,printed,printed,1800,1,1
+sonnet,V21,D,1,printed,printed,1712,1,0
+sonnet,V06,E,1,printed,printed,1800,1,0
+sonnet,V02,D,1,printed,printed,1800,1,0
+sonnet,V05,E,1,printed,printed,1696,1,0
+sonnet,V11,E,0,printed,printed,1799,1,0
+sonnet,V12,E,0,printed,printed,1653,1,0
+sonnet,V13,D,1,printed,printed,1800,1,0
+sonnet,V13,E,0,printed,printed,1800,1,0
+sonnet,V15,E,1,printed,printed,1799,1,1
+sonnet,V14,E,1,printed,printed,1800,1,1
+sonnet,V07,E,1,printed,printed,1800,1,0
+sonnet,V10,D,1,printed,printed,1800,1,0
+sonnet,V11,D,0,printed,printed,1799,1,1
+gemini,V19,D,1,printed,printed,469,0,0
+gemini,V17,D,1,printed,printed,60,0,0
+gemini,V23,D,1,error,syntax,0,0,0
+gemini,V07,E,1,error,unsupported or key,0,1,0
+gemini,V04,E,1,printed,printed,1800,0,0
+gemini,V02,D,1,printed,printed,37,0,0
+gemini,V10,E,1,printed,printed,422,0,0
+gemini,V01,D,1,error,OpenCV,0,0,0
+gemini,V04,D,1,printed,printed,187,0,0
+gemini,V18,E,1,printed,printed,316,0,0
+gemini,V21,E,1,printed,printed,46,0,0
+gemini,V14,E,1,printed,printed,72,0,0
+gemini,V08,D,1,printed,printed,191,0,0
+gemini,V22,E,1,printed,printed,64,0,0
+gemini,V02,E,1,printed,printed,601,0,0
+gemini,V24,E,1,printed,printed,103,0,0
+gemini,V09,D,1,printed,printed,61,0,0
+gemini,V12,D,1,printed,printed,45,0,0
+gemini,V06,D,1,printed,printed,107,1,0
+gemini,V11,D,1,printed,printed,535,0,0
+gemini,V17,E,0,printed,printed,146,1,0
+gemini,V13,D,1,printed,printed,107,0,0
+gemini,V18,D,1,printed,printed,125,0,0
+gemini,V13,E,1,printed,printed,74,0,0
+gemini,V10,D,1,printed,printed,18,0,0
+gemini,V09,E,1,error,OpenCV,0,0,0
+gemini,V03,E,1,error,OpenCV,0,0,0
+gemini,V20,E,1,printed,printed,357,1,0
+gemini,V11,E,1,error,OpenCV,0,0,0
+gemini,V03,D,1,error,syntax,0,1,0
+gemini,V08,E,1,printed,printed,92,0,0
+gemini,V23,E,1,printed,printed,120,0,0
+gemini,V21,D,1,error,unsupported or key,0,0,0
+gemini,V24,D,1,error,syntax,0,0,0
+gemini,V01,E,1,printed,printed,176,0,0
+gemini,V19,E,1,printed,printed,470,0,0
+gemini,V05,E,1,error,OpenCV,0,0,0
+gemini,V14,D,1,printed,printed,14,0,0
+gemini,V15,E,1,error,unsupported or key,0,0,0
+gemini,V16,E,1,printed,printed,326,0,0
+gemini,V15,D,1,error,syntax,0,0,0
+gemini,V16,D,1,error,unsupported or key,0,0,0
+gemini,V05,D,1,error,OpenCV,0,0,0
+gemini,V06,E,1,error,OpenCV,0,0,0
+gemini,V22,D,1,printed,printed,22,0,0
+gemini,V07,D,1,printed,printed,11,0,0
+gemini,V12,E,1,printed,printed,207,0,0
+gemini,V20,D,1,printed,printed,1194,0,0
+neon,V19,D,0,printed,printed,768,1,1
+neon,V17,D,0,printed,printed,1174,1,1
+neon,V23,D,0,printed,printed,701,1,1
+neon,V07,E,1,printed,printed,649,1,1
+neon,V04,E,0,printed,printed,678,1,0
+neon,V18,E,0,printed,printed,717,1,1
+neon,V10,E,0,printed,printed,719,1,1
+neon,V01,D,0,error,unsupported or key,0,1,0
+neon,V24,E,0,printed,printed,645,1,1
+neon,V02,D,0,printed,printed,1164,1,1
+neon,V04,D,0,printed,printed,839,1,1
+neon,V21,E,1,printed,printed,799,1,1
+neon,V14,E,1,printed,printed,680,1,0
+neon,V08,D,0,printed,printed,756,1,1
+neon,V22,E,0,printed,printed,666,1,1
+neon,V09,D,0,printed,printed,694,1,1
+neon,V12,D,0,printed,printed,1157,1,1
+neon,V02,E,0,printed,printed,1094,1,1
+neon,V13,D,0,printed,printed,763,1,1
+neon,V17,E,1,printed,printed,550,1,0
+neon,V06,D,0,printed,printed,1045,1,1
+neon,V11,D,0,printed,printed,1093,1,1
+neon,V09,E,1,printed,printed,900,1,0
+neon,V18,D,0,printed,printed,826,1,1
+neon,V20,E,1,printed,printed,606,1,0
+neon,V03,E,0,printed,printed,741,1,1
+neon,V10,D,0,printed,printed,836,1,1
+neon,V03,D,0,printed,printed,768,1,1
+neon,V13,E,0,printed,printed,591,1,0
+neon,V11,E,0,printed,printed,673,1,0
+neon,V08,E,1,printed,printed,653,1,1
+neon,V23,E,0,error,unsupported or key,0,1,0
+neon,V21,D,0,printed,printed,714,1,1
+neon,V24,D,0,printed,printed,707,1,1
+neon,V05,E,0,printed,printed,770,1,1
+neon,V14,D,0,printed,printed,1285,1,1
+neon,V01,E,0,error,unsupported or key,0,1,0
+neon,V15,E,1,printed,printed,601,1,1
+neon,V19,E,1,printed,printed,542,1,1
+neon,V16,E,0,printed,printed,1219,1,0
+neon,V05,D,0,printed,printed,743,1,1
+neon,V15,D,0,printed,printed,1073,1,1
+neon,V16,D,1,printed,printed,1240,1,1
+neon,V06,E,0,printed,printed,1049,1,0
+neon,V12,E,0,printed,printed,665,1,1
+neon,V22,D,0,printed,printed,859,1,0
+neon,V07,D,0,printed,printed,1234,1,1
+neon,V20,D,0,printed,printed,839,1,1
+qwen25,V16,D,0,error,runtime,0,0,0
+qwen25,V02,D,1,error,syntax,0,0,0
+qwen25,V20,D,1,error,unsupported or key,0,0,0
+qwen25,V01,D,0,error,unsupported or key,0,0,0
+qwen25,V17,D,0,error,runtime,0,0,0
+qwen25,V19,D,1,error,syntax,0,0,0
+qwen25,V05,D,0,error,unsupported or key,0,0,0
+qwen25,V04,D,1,error,syntax,0,0,0
+qwen25,V12,D,0,error,syntax,0,0,0
+qwen25,V09,D,0,error,unsupported or key,0,0,0
+qwen25,V23,D,0,error,unsupported or key,0,0,0
+qwen25,V11,D,1,error,unsupported or key,0,0,0
+qwen25,V06,D,0,error,unsupported or key,0,0,0
+qwen25,V03,D,0,printed,printed,81,0,0
+qwen25,V13,D,1,error,unsupported or key,0,0,0
+qwen25,V21,D,1,error,syntax,0,0,0
+qwen25,V18,D,0,error,unsupported or key,0,0,0
+qwen25,V07,D,0,error,runtime,0,0,0
+qwen25,V14,D,1,error,syntax,0,0,0
+qwen25,V15,D,0,error,unsupported or key,0,0,0
+qwen25,V24,D,0,error,runtime,0,0,0
+qwen25,V22,D,0,error,unsupported or key,0,0,0
+qwen25,V10,D,1,error,unsupported or key,0,0,0
+qwen25,V08,D,0,printed,printed,81,0,0
+qwen25,V16,E,1,error,unsupported or key,0,0,0
+qwen25,V02,E,1,error,syntax,0,0,0
+qwen25,V20,E,1,error,unsupported or key,0,0,0
+qwen25,V01,E,1,error,unsupported or key,0,0,0
+qwen25,V17,E,1,error,unsupported or key,0,0,0
+qwen25,V19,E,1,error,unsupported or key,0,0,0
+qwen25,V05,E,1,error,syntax,0,0,0
+qwen25,V04,E,1,error,unsupported or key,0,0,0
+qwen25,V12,E,1,error,syntax,0,0,0
+qwen25,V09,E,1,error,unsupported or key,0,0,0
+qwen25,V23,E,1,error,syntax,0,0,0
+qwen25,V11,E,1,error,unsupported or key,0,0,0
+qwen25,V06,E,1,error,unsupported or key,0,0,0
+qwen25,V03,E,1,error,syntax,0,0,0
+qwen25,V13,E,1,error,syntax,0,0,0
+qwen25,V21,E,1,error,syntax,0,0,0
+qwen25,V18,E,1,error,syntax,0,0,0
+qwen25,V07,E,1,error,syntax,0,0,0
+qwen25,V14,E,1,error,unsupported or key,0,0,0
+qwen25,V15,E,1,error,syntax,0,0,0
+qwen25,V24,E,1,error,unsupported or key,0,0,0
+qwen25,V22,E,1,error,unsupported or key,0,0,0
+qwen25,V10,E,1,error,unsupported or key,0,0,0
+qwen25,V08,E,1,error,unsupported or key,0,0,0
+qwen3,V16,D,1,error,syntax,0,0,0
+qwen3,V02,D,0,empty,empty,0,0,0
+qwen3,V20,D,0,error,unsupported or key,0,0,0
+qwen3,V01,D,1,error,unsupported or key,0,0,0
+qwen3,V17,D,0,error,unsupported or key,0,0,0
+qwen3,V19,D,1,error,syntax,0,0,0
+qwen3,V05,D,1,error,syntax,0,0,0
+qwen3,V04,D,1,error,syntax,0,0,0
+qwen3,V12,D,1,error,syntax,0,0,0
+qwen3,V09,D,1,error,syntax,0,0,0
+qwen3,V23,D,0,error,syntax,0,0,0
+qwen3,V11,D,1,error,OpenCV,0,0,0
+qwen3,V06,D,1,error,syntax,0,0,0
+qwen3,V03,D,1,error,syntax,0,0,0
+qwen3,V13,D,1,error,OpenCV,0,0,0
+qwen3,V21,D,0,error,unsupported or key,0,0,0
+qwen3,V18,D,1,error,syntax,0,0,0
+qwen3,V07,D,0,error,unsupported or key,0,0,0
+qwen3,V14,D,1,error,syntax,0,0,0
+qwen3,V15,D,0,error,syntax,0,0,0
+qwen3,V24,D,1,error,syntax,0,0,0
+qwen3,V22,D,1,error,unsupported or key,0,0,0
+qwen3,V10,D,1,error,syntax,0,0,0
+qwen3,V08,D,1,error,syntax,0,0,0
+qwen3,V16,E,1,error,OpenCV,0,0,0
+qwen3,V02,E,0,error,syntax,0,0,0
+qwen3,V20,E,1,error,syntax,0,0,0
+qwen3,V01,E,0,error,syntax,0,0,0
+qwen3,V17,E,0,error,unsupported or key,0,0,0
+qwen3,V19,E,0,error,unsupported or key,0,0,0
+qwen3,V05,E,0,error,runtime,0,0,0
+qwen3,V04,E,0,error,syntax,0,0,0
+qwen3,V12,E,0,printed,printed,55,0,0
+qwen3,V09,E,0,error,syntax,0,0,0
+qwen3,V23,E,0,error,unsupported or key,0,0,0
+qwen3,V11,E,0,printed,printed,55,0,0
+qwen3,V06,E,1,error,OpenCV,0,0,0
+qwen3,V03,E,0,error,syntax,0,0,0
+qwen3,V13,E,0,error,syntax,0,0,0
+qwen3,V21,E,1,error,syntax,0,0,0
+qwen3,V18,E,1,empty,empty,0,0,0
+qwen3,V07,E,0,error,runtime,0,0,0
+qwen3,V14,E,0,empty,empty,0,0,0
+qwen3,V15,E,0,error,unsupported or key,0,0,0
+qwen3,V24,E,1,error,syntax,0,0,0
+qwen3,V22,E,0,error,syntax,0,0,0
+qwen3,V10,E,0,error,syntax,0,0,0
+qwen3,V08,E,1,error,OpenCV,0,0,0
+qwen35,V16,D,1,error,syntax,0,0,0
+qwen35,V02,D,1,error,syntax,0,0,0
+qwen35,V20,D,1,error,syntax,0,0,0
+qwen35,V01,D,1,error,OpenCV,0,0,0
+qwen35,V17,D,1,error,syntax,0,0,0
+qwen35,V19,D,1,error,unsupported or key,0,0,0
+qwen35,V05,D,1,error,syntax,0,0,0
+qwen35,V04,D,1,error,syntax,0,0,0
+qwen35,V12,D,1,error,syntax,0,0,0
+qwen35,V09,D,1,error,syntax,0,0,0
+qwen35,V23,D,1,error,syntax,0,0,0
+qwen35,V11,D,1,error,OpenCV,0,0,0
+qwen35,V06,D,1,error,OpenCV,0,0,0
+qwen35,V03,D,1,error,syntax,0,1,0
+qwen35,V13,D,1,error,OpenCV,0,0,0
+qwen35,V21,D,1,error,syntax,0,0,0
+qwen35,V18,D,1,error,syntax,0,0,0
+qwen35,V07,D,1,error,syntax,0,0,0
+qwen35,V14,D,1,error,OpenCV,0,0,0
+qwen35,V15,D,1,error,syntax,0,0,0
+qwen35,V24,D,1,error,OpenCV,0,0,0
+qwen35,V22,D,1,error,OpenCV,0,0,0
+qwen35,V10,D,1,error,syntax,0,0,0
+qwen35,V08,D,1,error,unsupported or key,0,0,0
+qwen35,V16,E,1,error,syntax,0,0,0
+qwen35,V02,E,1,error,syntax,0,0,0
+qwen35,V20,E,1,error,syntax,0,0,0
+qwen35,V01,E,1,error,syntax,0,0,0
+qwen35,V17,E,1,error,OpenCV,0,0,0
+qwen35,V19,E,1,error,OpenCV,0,0,0
+qwen35,V05,E,1,error,syntax,0,0,0
+qwen35,V04,E,1,error,OpenCV,0,0,0
+qwen35,V12,E,1,error,unsupported or key,0,0,0
+qwen35,V09,E,1,error,syntax,0,0,0
+qwen35,V23,E,1,error,syntax,0,0,0
+qwen35,V11,E,1,error,syntax,0,0,0
+qwen35,V06,E,1,error,OpenCV,0,0,0
+qwen35,V03,E,1,error,syntax,0,0,0
+qwen35,V13,E,1,error,syntax,0,0,0
+qwen35,V21,E,1,error,unsupported or key,0,0,0
+qwen35,V18,E,1,error,OpenCV,0,0,0
+qwen35,V07,E,1,error,unsupported or key,0,0,0
+qwen35,V14,E,1,error,syntax,0,0,0
+qwen35,V15,E,1,error,syntax,0,0,0
+qwen35,V24,E,1,error,syntax,0,0,0
+qwen35,V22,E,0,printed,printed,86,0,0
+qwen35,V10,E,1,error,syntax,0,0,0
+qwen35,V08,E,1,error,syntax,0,0,0
+qwen4,V16,D,1,printed,printed,448,0,0
+qwen4,V02,D,1,printed,printed,532,0,0
+qwen4,V20,D,1,error,unsupported or key,0,1,0
+qwen4,V01,D,1,printed,printed,68,0,0
+qwen4,V17,D,1,error,runtime,0,0,0
+qwen4,V19,D,1,printed,printed,1206,0,0
+qwen4,V05,D,1,printed,printed,457,0,0
+qwen4,V04,D,1,printed,printed,1800,0,0
+qwen4,V12,D,0,error,syntax,0,0,0
+qwen4,V09,D,1,error,syntax,0,0,0
+qwen4,V23,D,1,printed,printed,367,0,0
+qwen4,V11,D,1,error,runtime,0,0,0
+qwen4,V06,D,1,printed,printed,512,0,0
+qwen4,V03,D,1,error,runtime,0,1,0
+qwen4,V13,D,1,error,runtime,0,0,0
+qwen4,V21,D,1,printed,printed,696,0,0
+qwen4,V18,D,1,printed,printed,519,0,0
+qwen4,V07,D,1,printed,printed,36,0,0
+qwen4,V14,D,1,printed,printed,1566,0,0
+qwen4,V15,D,1,printed,printed,506,0,0
+qwen4,V24,D,1,error,runtime,0,0,0
+qwen4,V22,D,1,printed,printed,223,0,0
+qwen4,V10,D,1,error,runtime,0,0,0
+qwen4,V08,D,1,printed,printed,430,1,0
+qwen4,V16,E,1,error,syntax,0,1,0
+qwen4,V02,E,1,error,OpenCV,0,0,0
+qwen4,V20,E,1,error,OpenCV,0,1,0
+qwen4,V01,E,1,printed,printed,97,0,0
+qwen4,V17,E,1,printed,printed,351,0,0
+qwen4,V19,E,1,printed,printed,145,0,0
+qwen4,V05,E,1,error,runtime,0,0,0
+qwen4,V04,E,1,printed,printed,650,1,0
+qwen4,V12,E,1,error,unsupported or key,0,0,0
+qwen4,V09,E,1,printed,printed,47,0,0
+qwen4,V23,E,1,error,unsupported or key,0,0,0
+qwen4,V11,E,1,error,syntax,0,0,0
+qwen4,V06,E,1,printed,printed,165,0,0
+qwen4,V03,E,1,error,OpenCV,0,0,0
+qwen4,V13,E,1,printed,printed,93,0,0
+qwen4,V21,E,1,error,OpenCV,0,0,0
+qwen4,V18,E,1,printed,printed,128,0,0
+qwen4,V07,E,1,error,OpenCV,0,0,0
+qwen4,V14,E,1,error,OpenCV,0,0,0
+qwen4,V15,E,1,error,OpenCV,0,0,0
+qwen4,V24,E,1,error,OpenCV,0,0,0
+qwen4,V22,E,1,error,OpenCV,0,0,0
+qwen4,V10,E,1,error,OpenCV,0,0,0
+qwen4,V08,E,1,error,unsupported or key,0,0,0
+smol,V16,D,0,error,syntax,0,0,0
+smol,V02,D,0,error,syntax,0,0,0
+smol,V20,D,0,error,syntax,0,0,0
+smol,V01,D,0,error,syntax,0,0,0
+smol,V17,D,0,error,syntax,0,0,0
+smol,V19,D,0,error,syntax,0,0,0
+smol,V05,D,0,error,syntax,0,0,0
+smol,V04,D,0,error,syntax,0,0,0
+smol,V12,D,0,error,syntax,0,0,0
+smol,V09,D,0,error,syntax,0,0,0
+smol,V23,D,0,error,syntax,0,0,0
+smol,V11,D,0,error,syntax,0,0,0
+smol,V06,D,0,error,syntax,0,0,0
+smol,V03,D,0,error,syntax,0,0,0
+smol,V13,D,0,error,syntax,0,1,0
+smol,V21,D,0,error,syntax,0,0,0
+smol,V18,D,0,error,syntax,0,0,0
+smol,V07,D,0,error,syntax,0,0,0
+smol,V14,D,0,error,syntax,0,0,0
+smol,V15,D,0,error,syntax,0,0,0
+smol,V24,D,0,error,syntax,0,0,0
+smol,V22,D,0,error,syntax,0,0,0
+smol,V10,D,0,error,syntax,0,0,0
+smol,V08,D,0,error,syntax,0,1,0
+smol,V16,E,0,error,syntax,0,0,0
+smol,V02,E,0,error,syntax,0,0,0
+smol,V20,E,0,error,syntax,0,0,0
+smol,V01,E,0,error,syntax,0,0,0
+smol,V17,E,0,error,syntax,0,0,0
+smol,V19,E,0,error,syntax,0,0,0
+smol,V05,E,0,error,syntax,0,0,0
+smol,V04,E,0,error,syntax,0,0,0
+smol,V12,E,0,error,syntax,0,0,0
+smol,V09,E,0,error,syntax,0,0,0
+smol,V23,E,0,error,syntax,0,0,0
+smol,V11,E,0,error,syntax,0,0,0
+smol,V06,E,0,error,syntax,0,0,0
+smol,V03,E,0,error,syntax,0,0,0
+smol,V13,E,0,error,syntax,0,1,0
+smol,V21,E,0,error,syntax,0,0,0
+smol,V18,E,0,error,syntax,0,0,0
+smol,V07,E,0,error,syntax,0,0,0
+smol,V14,E,0,error,syntax,0,0,0
+smol,V15,E,0,error,syntax,0,0,0
+smol,V24,E,0,error,syntax,0,0,0
+smol,V22,E,0,error,syntax,0,0,0
+smol,V10,E,0,error,syntax,0,0,0
+smol,V08,E,0,error,syntax,0,1,0
+muse,V16,D,1,printed,printed,1797,0,0
+muse,V02,D,0,printed,printed,1800,0,0
+muse,V20,D,1,printed,printed,1800,0,0
+muse,V01,D,0,printed,printed,1800,0,0
+muse,V17,D,1,error,unsupported or key,0,0,0
+muse,V19,D,1,printed,printed,1800,0,0
+muse,V05,D,1,error,syntax,0,0,0
+muse,V04,D,1,error,syntax,0,0,0
+muse,V12,D,0,printed,printed,1800,1,0
+muse,V09,D,1,printed,printed,1800,0,0
+muse,V23,D,1,error,OpenCV,0,0,0
+muse,V11,D,0,printed,printed,1800,0,0
+muse,V06,D,1,error,unsupported or key,0,0,0
+muse,V03,D,0,printed,printed,1800,0,0
+muse,V13,D,0,printed,printed,1249,0,0
+muse,V21,D,1,error,syntax,0,0,0
+muse,V18,D,0,error,syntax,0,0,0
+muse,V07,D,1,error,unsupported or key,0,0,0
+muse,V14,D,1,error,unsupported or key,0,0,0
+muse,V15,D,1,error,unsupported or key,0,0,0
+muse,V24,D,1,error,unsupported or key,0,0,0
+muse,V22,D,1,printed,printed,1799,0,0
+muse,V10,D,0,printed,printed,1800,0,0
+muse,V08,D,1,error,unsupported or key,0,0,0
+muse,V16,E,1,printed,printed,1799,1,0
+muse,V02,E,1,printed,printed,1042,0,0
+muse,V20,E,1,printed,printed,1799,0,0
+muse,V01,E,1,printed,printed,1244,1,0
+muse,V17,E,1,printed,printed,1057,0,0
+muse,V19,E,1,printed,printed,1260,1,0
+muse,V05,E,1,printed,printed,1261,0,0
+muse,V04,E,0,printed,printed,696,0,0
+muse,V12,E,1,printed,printed,1800,0,0
+muse,V09,E,1,printed,printed,1800,0,0
+muse,V23,E,1,printed,printed,936,0,0
+muse,V11,E,1,printed,printed,973,0,0
+muse,V06,E,1,printed,printed,1800,1,0
+muse,V03,E,1,printed,printed,1700,0,0
+muse,V13,E,1,printed,printed,1245,0,0
+muse,V21,E,1,printed,printed,984,0,0
+muse,V18,E,1,printed,printed,1799,1,0
+muse,V07,E,1,printed,printed,1800,0,0
+muse,V14,E,1,printed,printed,1254,0,0
+muse,V15,E,1,printed,printed,1083,0,0
+muse,V24,E,1,printed,printed,1238,0,0
+muse,V22,E,1,printed,printed,1268,0,0
+muse,V10,E,1,printed,printed,1265,0,0
+muse,V08,E,1,printed,printed,1018,0,0

@@ -1,0 +1,24 @@
+{
+ "verified": true,
+ "calls": 184320,
+ "questions": 16384,
+ "paths": 151552,
+ "recordings": 256,
+ "templates": 135168,
+ "answer_lists": 826,
+ "pattern_categories": 25,
+ "local_links": 199,
+ "hashes": {
+  "Findings.html": "a79961aac3e73b259ffcf4dd89c60ebd3b6e4bf9ef929ffa5be989ce5eae55b1",
+  "Findings.md": "6695702b6c5a4970ec11041e89335d24b0a2e92d50c7cfad760b277b1ffe1402",
+  "Explore.html": "4ec4769c1ed6fac54e5e2b976f35c4cb7de43d24ffe77e79d4852fe17458ffd3",
+  "README.md": "f1e11fb852995885de7df67fe6813c8fb6eac431bc67dc0569a69c980e3581cc",
+  "case_notes.csv": "96959e47283564ed8629929b9884b4d349e4ce752114b946e425b14f9bd20d70",
+  "case_flags.csv": "0189eb4ffa29a1716036767ee3b4d23dc85e548da81c798d320d371b7c24e212",
+  "explorer.html.in": "8979ed16e3cac3fc16d70f9580c8d049c42ac08b93ef12a1215eca194fa559d4",
+  "report.html.in": "83d5c0b832ebc25c0f390e58093e24c6dd9f7deace0d71ab5d14eceae2f8b2a1",
+  "check_view.py": "a3bf9bcb46afb47fcc4de8e7f5b7d1f1940ae528ec0c416ca071f6f961bd92c7",
+  "explore.py": "71711666d0f88ab7df22d66ef4644a7b576958a4b08da8d85e09a764e0ad2389",
+  "pages.py": "7c42ff755c4dd2076c1b7ce4b30015fedcd6e5f5766a457d4539d5493e926afd"
+ }
+}

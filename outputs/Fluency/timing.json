@@ -1,0 +1,642 @@
+[
+ {
+  "id": "F029",
+  "source": "video_3489",
+  "reported": 1058,
+  "decoded": 1057,
+  "first_seconds": 0.0,
+  "last_seconds": 34.985422740524776,
+  "published_fps": 30.184310913085938,
+  "decoder_fps": 30.184,
+  "all_monotonic": true,
+  "valid_frames": 1057,
+  "max_published_rate_error_frames": 0.010877425746912195,
+  "last_action_endpoint": 912,
+  "winner_checks": [
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "V",
+    "decoded": "V"
+   },
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "R",
+    "decoded": "R"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "V",
+    "decoded": "V"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "R",
+    "decoded": "R"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "R",
+    "decoded": "R"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "V",
+    "decoded": "V"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "R",
+    "decoded": "R"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "V",
+    "decoded": "V"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "R",
+    "decoded": "R"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "V",
+    "decoded": "V"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "R",
+    "decoded": "R"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "V",
+    "decoded": "V"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "R",
+    "decoded": "R"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "V",
+    "decoded": "V"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "R",
+    "decoded": "R"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "V",
+    "decoded": "V"
+   }
+  ]
+ },
+ {
+  "id": "F052",
+  "source": "video_6898",
+  "reported": 1051,
+  "decoded": 1050,
+  "first_seconds": 0.0,
+  "last_seconds": 34.96666666666667,
+  "published_fps": 30.0,
+  "decoder_fps": 30.0,
+  "all_monotonic": true,
+  "valid_frames": 1050,
+  "max_published_rate_error_frames": 1.1368683772161603e-13,
+  "last_action_endpoint": 1049,
+  "winner_checks": [
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "P",
+    "decoded": "P"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "P",
+    "decoded": "P"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "P",
+    "decoded": "P"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "P",
+    "decoded": "P"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "P",
+    "decoded": "P"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "P",
+    "decoded": "P"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "P",
+    "decoded": "P"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "P",
+    "decoded": "P"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   }
+  ]
+ },
+ {
+  "id": "F081",
+  "source": "video_10667",
+  "reported": 611,
+  "decoded": 610,
+  "first_seconds": 0.0,
+  "last_seconds": 20.593108578771176,
+  "published_fps": 29.57308578491211,
+  "decoder_fps": 29.573,
+  "all_monotonic": true,
+  "valid_frames": 610,
+  "max_published_rate_error_frames": 0.0017665780094375805,
+  "last_action_endpoint": 538,
+  "winner_checks": [
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "N",
+    "decoded": "N"
+   },
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "N",
+    "decoded": "N"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "N",
+    "decoded": "N"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "N",
+    "decoded": "N"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "N",
+    "decoded": "N"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "N",
+    "decoded": "N"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "N",
+    "decoded": "N"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "N",
+    "decoded": "N"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "T",
+    "decoded": "T"
+   }
+  ]
+ },
+ {
+  "id": "F108",
+  "source": "video_11554",
+  "reported": 856,
+  "decoded": 855,
+  "first_seconds": 0.0,
+  "last_seconds": 28.295010271022463,
+  "published_fps": 30.182209014892578,
+  "decoder_fps": 30.182,
+  "all_monotonic": true,
+  "valid_frames": 855,
+  "max_published_rate_error_frames": 0.005914078532214262,
+  "last_action_endpoint": 855,
+  "winner_checks": [
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "W",
+    "decoded": "W"
+   },
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "W",
+    "decoded": "W"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "W",
+    "decoded": "W"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "W",
+    "decoded": "W"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "W",
+    "decoded": "W"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "W",
+    "decoded": "W"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "W",
+    "decoded": "W"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "W",
+    "decoded": "W"
+   }
+  ]
+ },
+ {
+  "id": "F138",
+  "source": "video_4288",
+  "reported": 895,
+  "decoded": 897,
+  "first_seconds": 0.0,
+  "last_seconds": 29.910535451996264,
+  "published_fps": 29.956130981445312,
+  "decoder_fps": 29.956,
+  "all_monotonic": true,
+  "valid_frames": 897,
+  "max_published_rate_error_frames": 0.0039177251636601795,
+  "last_action_endpoint": 832,
+  "winner_checks": [
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": false,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "J",
+    "decoded": "J"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": false,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "J",
+    "decoded": "J"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "J",
+    "decoded": "J"
+   },
+   {
+    "reverse": false,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": false,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "J",
+    "decoded": "J"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "min",
+    "metadata": "J",
+    "decoded": "J"
+   },
+   {
+    "reverse": true,
+    "quantity": "start",
+    "comparison": "max",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "min",
+    "metadata": "J",
+    "decoded": "J"
+   },
+   {
+    "reverse": true,
+    "quantity": "end",
+    "comparison": "max",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "min",
+    "metadata": "J",
+    "decoded": "J"
+   },
+   {
+    "reverse": true,
+    "quantity": "length",
+    "comparison": "max",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "min",
+    "metadata": "S",
+    "decoded": "S"
+   },
+   {
+    "reverse": true,
+    "quantity": "count",
+    "comparison": "max",
+    "metadata": "J",
+    "decoded": "J"
+   }
+  ]
+ }
+]

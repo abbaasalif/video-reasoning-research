@@ -1,0 +1,833 @@
+﻿model,id,origin,source,reason,direct,strict,target,times
+claude,M001-007-2,original,Video-MME,correct,D,D,D,"[13, 18, 8, 15, 11]"
+claude,M034-012-2,original,Video-MME,wrong side,C,D,C,"[15, 15, 0, 7, 27]"
+claude,M024-013-3,original,Video-MME,correct,A,A,A,"[20, 23, 19, 15, 25]"
+claude,M008-014-3,original,Video-MME,missing target,D,B,C,"[18, 9, 11, 0, 9]"
+claude,N014-8,original,NExT-QA,correct,C,C,C,"[27, 0, 0, 31, 25, 0]"
+claude,N039-6,original,NExT-QA,wrong side,F,?,E,"[31, 26, 18, 0, 17, 19]"
+claude,N045-8,original,NExT-QA,missing reference,F,?,E,"[0, 0, 0, 0, 0, 0]"
+claude,N084-8,original,NExT-QA,correct,F,A,A,"[31, 32, 0, 0, 0, 0]"
+claude,N052-4,original,NExT-QA,nearer distractor,C,B,C,"[8, 20, 14, 25, 0, 0]"
+claude,N035-10,original,NExT-QA,missing target,F,D,B,"[30, 0, 0, 0, 31, 0]"
+claude,N029-6,original,NExT-QA,missing target,B,A,C,"[16, 20, 14, 0, 27, 9]"
+claude,N068-3,original,NExT-QA,unparseable map,E,?,A,null
+claude,N073-9,original,NExT-QA,nearer distractor,A,A,B,"[3, 12, 17, 0, 0, 0]"
+claude,N066-6,original,NExT-QA,same view,F,?,E,"[32, 0, 0, 0, 0, 32]"
+claude,N070-7,original,NExT-QA,missing reference,C,?,C,"[0, 0, 0, 0, 0, 0]"
+claude,N022-4,original,NExT-QA,missing target,F,?,E,"[12, 0, 0, 3, 0, 0]"
+claude,N023-5,original,NExT-QA,correct,F,A,A,"[30, 11, 0, 0, 0, 0]"
+claude,N046-3,original,NExT-QA,correct,F,A,A,"[4, 29, 0, 0, 0, 0]"
+claude,N008-5,original,NExT-QA,nearer distractor,C,E,C,"[20, 0, 0, 26, 0, 25]"
+claude,N077-5,original,NExT-QA,missing target,E,B,E,"[20, 0, 23, 0, 19, 0]"
+claude,N081-11,original,NExT-QA,correct,F,A,A,"[19, 21, 26, 28, 30, 32]"
+claude,N018-3,original,NExT-QA,nearer distractor,A,E,A,"[10, 22, 0, 0, 10, 11]"
+claude,N019-3,original,NExT-QA,wrong side,E,D,A,"[26, 25, 19, 0, 30, 17]"
+claude,N056-8,original,NExT-QA,same view,A,E,A,"[11, 11, 19, 30, 21, 17]"
+claude,N057-8,original,NExT-QA,nearer distractor,F,A,B,"[1, 18, 26, 25, 30, 0]"
+claude,N003-6,original,NExT-QA,correct,D,A,A,"[22, 23, 26, 0, 24, 0]"
+claude,N064-2,original,NExT-QA,unparseable map,C,?,D,null
+claude,N075-8,original,NExT-QA,wrong side,F,?,B,"[31, 0, 14, 0, 0, 3]"
+claude,N055-11,original,NExT-QA,correct,B,B,B,"[4, 0, 19, 0, 0, 0]"
+claude,N060-5,original,NExT-QA,nearer distractor,B,C,B,"[2, 0, 22, 18, 0, 0]"
+claude,N092-6,original,NExT-QA,nearer distractor,A,C,A,"[12, 21, 30, 15, 17, 6]"
+claude,N064-4,original,NExT-QA,missing reference,D,?,D,"[0, 0, 30, 3, 22, 0]"
+claude,N093-4,original,NExT-QA,unparseable map,F,?,A,null
+claude,N045-3,original,NExT-QA,correct,F,B,B,"[21, 0, 13, 0, 0, 27]"
+claude,N039-8,original,NExT-QA,unparseable map,F,?,A,null
+claude,N045-7,original,NExT-QA,missing reference,F,?,D,"[0, 0, 0, 0, 0, 0]"
+claude,N071-7,original,NExT-QA,nearer distractor,C,D,B,"[20, 14, 29, 11, 26, 0]"
+claude,N038-0,original,NExT-QA,correct,D,D,D,"[23, 32, 0, 1, 28, 20]"
+claude,N004-2,original,NExT-QA,nearer distractor,F,A,E,"[8, 16, 29, 20, 3, 18]"
+claude,N088-7,original,NExT-QA,wrong side,C,?,C,"[31, 0, 24, 22, 0, 0]"
+claude,PM003-before,authored,Video-MME,correct,B,B,B,"[19, 0, 7, 0, 28]"
+claude,PM003-after,authored,Video-MME,correct,D,D,D,"[19, 0, 7, 0, 28]"
+claude,PM004-before,authored,Video-MME,unparseable map,A,?,A,null
+claude,PM004-after,authored,Video-MME,unparseable map,C,?,C,null
+claude,PM014-before,authored,Video-MME,correct,C,C,C,"[18, 28, 0, 5, 0]"
+claude,PM014-after,authored,Video-MME,correct,A,A,A,"[18, 28, 0, 5, 0]"
+claude,PM015-before,authored,Video-MME,correct,D,D,D,"[9, 0, 0, 22, 4]"
+claude,PM015-after,authored,Video-MME,correct,C,C,C,"[9, 0, 0, 22, 4]"
+claude,PM016-before,authored,Video-MME,correct,C,C,C,"[19, 0, 0, 5, 30]"
+claude,PM016-after,authored,Video-MME,correct,D,D,D,"[19, 0, 0, 5, 30]"
+claude,PM017-before,authored,Video-MME,correct,A,A,A,"[14, 2, 22, 0, 0]"
+claude,PM017-after,authored,Video-MME,correct,B,B,B,"[14, 2, 22, 0, 0]"
+claude,PM019-before,authored,Video-MME,correct,E,A,A,"[22, 8, 31, 0, 0]"
+claude,PM019-after,authored,Video-MME,correct,B,B,B,"[22, 8, 31, 0, 0]"
+claude,PM020-before,authored,Video-MME,wrong side,C,?,C,"[16, 32, 0, 26, 0]"
+claude,PM020-after,authored,Video-MME,nearer distractor,A,C,A,"[16, 32, 0, 26, 0]"
+claude,PM021-before,authored,Video-MME,nearer distractor,D,C,D,"[15, 0, 0, 8, 5]"
+claude,PM021-after,authored,Video-MME,missing target,E,?,B,"[15, 0, 0, 8, 5]"
+claude,PM026-before,authored,Video-MME,wrong side,D,?,D,"[20, 0, 0, 25, 22]"
+claude,PM026-after,authored,Video-MME,nearer distractor,C,D,C,"[20, 0, 0, 25, 22]"
+claude,PM027-before,authored,Video-MME,correct,B,B,B,"[11, 0, 8, 0, 0]"
+claude,PM027-after,authored,Video-MME,missing target,B,?,D,"[11, 0, 8, 0, 0]"
+claude,PM028-before,authored,Video-MME,correct,B,B,B,"[20, 0, 7, 28, 0]"
+claude,PM028-after,authored,Video-MME,correct,C,C,C,"[20, 0, 7, 28, 0]"
+claude,PM029-before,authored,Video-MME,correct,A,A,A,"[18, 10, 29, 0, 0]"
+claude,PM029-after,authored,Video-MME,correct,B,B,B,"[18, 10, 29, 0, 0]"
+claude,PM031-before,authored,Video-MME,wrong side,D,?,B,"[20, 0, 27, 0, 23]"
+claude,PM031-after,authored,Video-MME,correct,D,D,D,"[20, 0, 27, 0, 23]"
+claude,PM032-before,authored,Video-MME,correct,C,C,C,"[20, 29, 0, 10, 0]"
+claude,PM032-after,authored,Video-MME,correct,A,A,A,"[20, 29, 0, 10, 0]"
+claude,PM033-before,authored,Video-MME,nearer distractor,D,A,D,"[30, 28, 0, 0, 9]"
+claude,PM033-after,authored,Video-MME,wrong side,A,?,A,"[30, 28, 0, 0, 9]"
+claude,PN001-before,authored,NExT-QA,correct,B,B,B,"[17, 0, 1, 0, 32]"
+claude,PN001-after,authored,NExT-QA,correct,D,D,D,"[17, 0, 1, 0, 32]"
+claude,PN002-before,authored,NExT-QA,correct,C,C,C,"[14, 0, 0, 1, 0]"
+claude,PN002-after,authored,NExT-QA,missing target,B,?,B,"[14, 0, 0, 1, 0]"
+claude,PN007-before,authored,NExT-QA,correct,A,A,A,"[9, 2, 0, 0, 0]"
+claude,PN007-after,authored,NExT-QA,missing target,B,?,B,"[9, 2, 0, 0, 0]"
+claude,PN009-before,authored,NExT-QA,correct,D,D,D,"[19, 0, 0, 23, 16]"
+claude,PN009-after,authored,NExT-QA,correct,C,C,C,"[19, 0, 0, 23, 16]"
+claude,PN010-before,authored,NExT-QA,correct,C,C,C,"[10, 0, 0, 3, 32]"
+claude,PN010-after,authored,NExT-QA,correct,D,D,D,"[10, 0, 0, 3, 32]"
+claude,PN011-before,authored,NExT-QA,correct,D,D,D,"[16, 31, 0, 0, 3]"
+claude,PN011-after,authored,NExT-QA,correct,A,A,A,"[16, 31, 0, 0, 3]"
+claude,PN020-before,authored,NExT-QA,correct,A,A,A,"[15, 10, 29, 0, 0]"
+claude,PN020-after,authored,NExT-QA,correct,B,B,B,"[15, 10, 29, 0, 0]"
+claude,PN021-before,authored,NExT-QA,correct,C,A,A,"[17, 1, 0, 23, 0]"
+claude,PN021-after,authored,NExT-QA,correct,C,C,C,"[17, 1, 0, 23, 0]"
+claude,PN025-before,authored,NExT-QA,nearer distractor,C,D,C,"[29, 0, 0, 3, 22]"
+claude,PN025-after,authored,NExT-QA,wrong side,D,?,D,"[29, 0, 0, 3, 22]"
+claude,PN027-before,authored,NExT-QA,nearer distractor,B,D,B,"[32, 21, 9, 0, 22]"
+claude,PN027-after,authored,NExT-QA,wrong side,A,?,A,"[32, 21, 9, 0, 22]"
+claude,PN032-before,authored,NExT-QA,wrong side,D,?,D,"[18, 31, 0, 0, 28]"
+claude,PN032-after,authored,NExT-QA,nearer distractor,D,D,A,"[18, 31, 0, 0, 28]"
+claude,PN037-before,authored,NExT-QA,correct,B,B,B,"[21, 0, 19, 29, 0]"
+claude,PN037-after,authored,NExT-QA,correct,C,C,C,"[21, 0, 19, 29, 0]"
+claude,PN042-before,authored,NExT-QA,correct,D,D,D,"[19, 28, 1, 0, 2]"
+claude,PN042-after,authored,NExT-QA,correct,A,A,A,"[19, 28, 1, 0, 2]"
+claude,PN043-before,authored,NExT-QA,wrong side,B,?,C,"[2, 16, 28, 11, 0]"
+claude,PN043-after,authored,NExT-QA,nearer distractor,B,C,B,"[2, 16, 28, 11, 0]"
+claude,PN049-before,authored,NExT-QA,wrong side,B,?,B,"[5, 0, 21, 0, 32]"
+claude,PN049-after,authored,NExT-QA,nearer distractor,D,B,D,"[5, 0, 21, 0, 32]"
+claude,PN065-before,authored,NExT-QA,correct,A,A,A,"[12, 5, 0, 27, 0]"
+claude,PN065-after,authored,NExT-QA,correct,C,C,C,"[12, 5, 0, 27, 0]"
+muse,M001-007-2,original,Video-MME,unparseable map,B,?,D,null
+muse,M034-012-2,original,Video-MME,unparseable map,C,?,C,null
+muse,M024-013-3,original,Video-MME,unparseable map,B,?,A,null
+muse,M008-014-3,original,Video-MME,unparseable map,B,?,C,null
+muse,N014-8,original,NExT-QA,unparseable map,C,?,C,null
+muse,N039-6,original,NExT-QA,unparseable map,E,?,E,null
+muse,N045-8,original,NExT-QA,missing reference,D,?,E,"[0, 0, 0, 0, 0, 0]"
+muse,N084-8,original,NExT-QA,missing reference,A,?,A,"[0, 0, 0, 0, 0, 0]"
+muse,N052-4,original,NExT-QA,unparseable map,C,?,C,null
+muse,N035-10,original,NExT-QA,missing reference,C,?,B,"[0, 0, 0, 0, 0, 0]"
+muse,N029-6,original,NExT-QA,unparseable map,E,?,C,null
+muse,N068-3,original,NExT-QA,unparseable map,E,?,A,null
+muse,N073-9,original,NExT-QA,unparseable map,B,?,B,null
+muse,N066-6,original,NExT-QA,missing target,E,?,E,"[32, 0, 0, 0, 0, 0]"
+muse,N070-7,original,NExT-QA,unparseable map,C,?,C,null
+muse,N022-4,original,NExT-QA,unparseable map,C,?,E,null
+muse,N023-5,original,NExT-QA,unparseable map,A,?,A,null
+muse,N046-3,original,NExT-QA,unparseable map,B,?,A,null
+muse,N008-5,original,NExT-QA,unparseable map,C,?,C,null
+muse,N077-5,original,NExT-QA,unparseable map,E,?,E,null
+muse,N081-11,original,NExT-QA,unparseable map,B,?,A,null
+muse,N018-3,original,NExT-QA,unparseable map,E,?,A,null
+muse,N019-3,original,NExT-QA,unparseable map,A,?,A,null
+muse,N056-8,original,NExT-QA,unparseable map,A,?,A,null
+muse,N057-8,original,NExT-QA,unparseable map,B,?,B,null
+muse,N003-6,original,NExT-QA,unparseable map,A,?,A,null
+muse,N064-2,original,NExT-QA,unparseable map,D,?,D,null
+muse,N075-8,original,NExT-QA,unparseable map,F,?,B,null
+muse,N055-11,original,NExT-QA,missing reference,B,?,B,"[0, 0, 0, 0, 0, 0]"
+muse,N060-5,original,NExT-QA,unparseable map,B,?,B,null
+muse,N092-6,original,NExT-QA,unparseable map,D,?,A,null
+muse,N064-4,original,NExT-QA,unparseable map,D,?,D,null
+muse,N093-4,original,NExT-QA,unparseable map,F,?,A,null
+muse,N045-3,original,NExT-QA,unparseable map,F,?,B,null
+muse,N039-8,original,NExT-QA,unparseable map,C,?,A,null
+muse,N045-7,original,NExT-QA,missing target,F,?,D,"[1, 0, 0, 0, 0, 0]"
+muse,N071-7,original,NExT-QA,unparseable map,C,?,B,null
+muse,N038-0,original,NExT-QA,unparseable map,D,?,D,null
+muse,N004-2,original,NExT-QA,unparseable map,E,?,E,null
+muse,N088-7,original,NExT-QA,unparseable map,C,?,C,null
+muse,PM003-before,authored,Video-MME,unparseable map,B,?,B,null
+muse,PM003-after,authored,Video-MME,unparseable map,B,?,D,null
+muse,PM004-before,authored,Video-MME,unparseable map,B,?,A,null
+muse,PM004-after,authored,Video-MME,unparseable map,C,?,C,null
+muse,PM014-before,authored,Video-MME,correct,C,C,C,"[18, 29, 0, 1, 0]"
+muse,PM014-after,authored,Video-MME,correct,B,A,A,"[18, 29, 0, 1, 0]"
+muse,PM015-before,authored,Video-MME,unparseable map,D,?,D,null
+muse,PM015-after,authored,Video-MME,unparseable map,C,?,C,null
+muse,PM016-before,authored,Video-MME,unparseable map,C,?,C,null
+muse,PM016-after,authored,Video-MME,unparseable map,C,?,D,null
+muse,PM017-before,authored,Video-MME,unparseable map,B,?,A,null
+muse,PM017-after,authored,Video-MME,unparseable map,B,?,B,null
+muse,PM019-before,authored,Video-MME,unparseable map,A,?,A,null
+muse,PM019-after,authored,Video-MME,unparseable map,A,?,B,null
+muse,PM020-before,authored,Video-MME,unparseable map,E,?,C,null
+muse,PM020-after,authored,Video-MME,unparseable map,E,?,A,null
+muse,PM021-before,authored,Video-MME,unparseable map,D,?,D,null
+muse,PM021-after,authored,Video-MME,unparseable map,D,?,B,null
+muse,PM026-before,authored,Video-MME,unparseable map,D,?,D,null
+muse,PM026-after,authored,Video-MME,unparseable map,C,?,C,null
+muse,PM027-before,authored,Video-MME,unparseable map,B,?,B,null
+muse,PM027-after,authored,Video-MME,unparseable map,B,?,D,null
+muse,PM028-before,authored,Video-MME,unparseable map,B,?,B,null
+muse,PM028-after,authored,Video-MME,unparseable map,B,?,C,null
+muse,PM029-before,authored,Video-MME,unparseable map,A,?,A,null
+muse,PM029-after,authored,Video-MME,unparseable map,B,?,B,null
+muse,PM031-before,authored,Video-MME,unparseable map,D,?,B,null
+muse,PM031-after,authored,Video-MME,unparseable map,D,?,D,null
+muse,PM032-before,authored,Video-MME,unparseable map,C,?,C,null
+muse,PM032-after,authored,Video-MME,unparseable map,C,?,A,null
+muse,PM033-before,authored,Video-MME,unparseable map,D,?,D,null
+muse,PM033-after,authored,Video-MME,unparseable map,D,?,A,null
+muse,PN001-before,authored,NExT-QA,unparseable map,B,?,B,null
+muse,PN001-after,authored,NExT-QA,unparseable map,D,?,D,null
+muse,PN002-before,authored,NExT-QA,unparseable map,C,?,C,null
+muse,PN002-after,authored,NExT-QA,unparseable map,C,?,B,null
+muse,PN007-before,authored,NExT-QA,unparseable map,A,?,A,null
+muse,PN007-after,authored,NExT-QA,unparseable map,B,?,B,null
+muse,PN009-before,authored,NExT-QA,unparseable map,D,?,D,null
+muse,PN009-after,authored,NExT-QA,unparseable map,C,?,C,null
+muse,PN010-before,authored,NExT-QA,unparseable map,C,?,C,null
+muse,PN010-after,authored,NExT-QA,unparseable map,C,?,D,null
+muse,PN011-before,authored,NExT-QA,unparseable map,D,?,D,null
+muse,PN011-after,authored,NExT-QA,unparseable map,D,?,A,null
+muse,PN020-before,authored,NExT-QA,unparseable map,A,?,A,null
+muse,PN020-after,authored,NExT-QA,unparseable map,B,?,B,null
+muse,PN021-before,authored,NExT-QA,unparseable map,A,?,A,null
+muse,PN021-after,authored,NExT-QA,unparseable map,C,?,C,null
+muse,PN025-before,authored,NExT-QA,unparseable map,C,?,C,null
+muse,PN025-after,authored,NExT-QA,unparseable map,D,?,D,null
+muse,PN027-before,authored,NExT-QA,unparseable map,B,?,B,null
+muse,PN027-after,authored,NExT-QA,unparseable map,A,?,A,null
+muse,PN032-before,authored,NExT-QA,unparseable map,D,?,D,null
+muse,PN032-after,authored,NExT-QA,unparseable map,D,?,A,null
+muse,PN037-before,authored,NExT-QA,unparseable map,B,?,B,null
+muse,PN037-after,authored,NExT-QA,unparseable map,C,?,C,null
+muse,PN042-before,authored,NExT-QA,unparseable map,D,?,D,null
+muse,PN042-after,authored,NExT-QA,unparseable map,A,?,A,null
+muse,PN043-before,authored,NExT-QA,unparseable map,C,?,C,null
+muse,PN043-after,authored,NExT-QA,unparseable map,C,?,B,null
+muse,PN049-before,authored,NExT-QA,unparseable map,B,?,B,null
+muse,PN049-after,authored,NExT-QA,unparseable map,B,?,D,null
+muse,PN065-before,authored,NExT-QA,unparseable map,C,?,A,null
+muse,PN065-after,authored,NExT-QA,unparseable map,C,?,C,null
+qwen25,M001-007-2,original,Video-MME,unparseable map,B,?,D,null
+qwen25,M034-012-2,original,Video-MME,unparseable map,D,?,C,null
+qwen25,M024-013-3,original,Video-MME,unparseable map,C,?,A,null
+qwen25,M008-014-3,original,Video-MME,missing reference,B,?,C,"[0, 17, 18, 19, 20]"
+qwen25,N014-8,original,NExT-QA,missing reference,E,?,C,"[0, 0, 0, 0, 0, 0]"
+qwen25,N039-6,original,NExT-QA,unparseable map,E,?,E,null
+qwen25,N045-8,original,NExT-QA,missing reference,D,?,E,"[0, 0, 0, 0, 0, 0]"
+qwen25,N084-8,original,NExT-QA,missing reference,A,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen25,N052-4,original,NExT-QA,unparseable map,C,?,C,null
+qwen25,N035-10,original,NExT-QA,nearer distractor,B,A,B,"[7, 8, 9, 10, 11, 12]"
+qwen25,N029-6,original,NExT-QA,unparseable map,C,?,C,null
+qwen25,N068-3,original,NExT-QA,missing reference,B,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen25,N073-9,original,NExT-QA,unparseable map,A,?,B,null
+qwen25,N066-6,original,NExT-QA,nearer distractor,E,A,E,"[24, 25, 26, 27, 28, 29]"
+qwen25,N070-7,original,NExT-QA,missing reference,C,?,C,"[0, 0, 0, 0, 0, 0]"
+qwen25,N022-4,original,NExT-QA,nearer distractor,A,A,E,"[1, 7, 14, 21, 28, 32]"
+qwen25,N023-5,original,NExT-QA,missing reference,A,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen25,N046-3,original,NExT-QA,correct,A,A,A,"[1, 5, 9, 13, 17, 21]"
+qwen25,N008-5,original,NExT-QA,unparseable map,C,?,C,null
+qwen25,N077-5,original,NExT-QA,missing reference,E,?,E,"[0, 0, 0, 0, 0, 0]"
+qwen25,N081-11,original,NExT-QA,missing reference,D,?,A,"[0, 1, 2, 3, 4, 5]"
+qwen25,N018-3,original,NExT-QA,correct,C,A,A,"[5, 9, 14, 18, 23, 27]"
+qwen25,N019-3,original,NExT-QA,missing reference,A,?,A,"[0, 1, 2, 3, 4, 5]"
+qwen25,N056-8,original,NExT-QA,missing reference,A,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen25,N057-8,original,NExT-QA,nearer distractor,B,A,B,"[0, 1, 2, 3, 4, 5]"
+qwen25,N003-6,original,NExT-QA,missing reference,A,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen25,N064-2,original,NExT-QA,nearer distractor,D,A,D,"[1, 5, 9, 13, 17, 21]"
+qwen25,N075-8,original,NExT-QA,unparseable map,B,?,B,null
+qwen25,N055-11,original,NExT-QA,missing reference,A,?,B,"[0, 0, 0, 0, 0, 0]"
+qwen25,N060-5,original,NExT-QA,unparseable map,B,?,B,null
+qwen25,N092-6,original,NExT-QA,correct,D,A,A,"[1, 5, 9, 13, 17, 21]"
+qwen25,N064-4,original,NExT-QA,missing reference,D,?,D,"[0, 0, 0, 0, 0, 0]"
+qwen25,N093-4,original,NExT-QA,missing reference,A,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen25,N045-3,original,NExT-QA,wrong side,B,?,B,"[1, 5, 9, 17, 25, 32]"
+qwen25,N039-8,original,NExT-QA,unparseable map,E,?,A,null
+qwen25,N045-7,original,NExT-QA,missing reference,D,?,D,"[0, 0, 0, 0, 0, 0]"
+qwen25,N071-7,original,NExT-QA,unparseable map,A,?,B,null
+qwen25,N038-0,original,NExT-QA,nearer distractor,D,A,D,"[5, 7, 9, 11, 13, 15]"
+qwen25,N004-2,original,NExT-QA,missing reference,E,?,E,"[0, 1, 2, 3, 4, 5]"
+qwen25,N088-7,original,NExT-QA,unparseable map,C,?,C,null
+qwen25,PM003-before,authored,Video-MME,missing reference,D,?,B,"[0, 0, 0, 0, 0]"
+qwen25,PM003-after,authored,Video-MME,missing reference,B,?,D,"[0, 0, 0, 0, 0]"
+qwen25,PM004-before,authored,Video-MME,unparseable map,A,?,A,null
+qwen25,PM004-after,authored,Video-MME,unparseable map,A,?,C,null
+qwen25,PM014-before,authored,Video-MME,unparseable map,C,?,C,null
+qwen25,PM014-after,authored,Video-MME,unparseable map,C,?,A,null
+qwen25,PM015-before,authored,Video-MME,missing reference,D,?,D,"[0, 0, 0, 0, 0]"
+qwen25,PM015-after,authored,Video-MME,missing reference,D,?,C,"[0, 0, 0, 0, 0]"
+qwen25,PM016-before,authored,Video-MME,unparseable map,C,?,C,null
+qwen25,PM016-after,authored,Video-MME,unparseable map,C,?,D,null
+qwen25,PM017-before,authored,Video-MME,missing reference,A,?,A,"[0, 17, 29, 32, 31]"
+qwen25,PM017-after,authored,Video-MME,missing reference,B,?,B,"[0, 17, 29, 32, 31]"
+qwen25,PM019-before,authored,Video-MME,missing reference,A,?,A,"[0, 17, 18, 19, 20]"
+qwen25,PM019-after,authored,Video-MME,missing reference,A,?,B,"[0, 17, 18, 19, 20]"
+qwen25,PM020-before,authored,Video-MME,missing reference,C,?,C,"[0, 0, 0, 0, 0]"
+qwen25,PM020-after,authored,Video-MME,missing reference,C,?,A,"[0, 0, 0, 0, 0]"
+qwen25,PM021-before,authored,Video-MME,wrong side,D,?,D,"[21, 22, 23, 24, 25]"
+qwen25,PM021-after,authored,Video-MME,nearer distractor,B,A,B,"[21, 22, 23, 24, 25]"
+qwen25,PM026-before,authored,Video-MME,unparseable map,D,?,D,null
+qwen25,PM026-after,authored,Video-MME,unparseable map,D,?,C,null
+qwen25,PM027-before,authored,Video-MME,unparseable map,B,?,B,null
+qwen25,PM027-after,authored,Video-MME,unparseable map,B,?,D,null
+qwen25,PM028-before,authored,Video-MME,missing reference,B,?,B,"[0, 0, 0, 0, 0]"
+qwen25,PM028-after,authored,Video-MME,missing reference,C,?,C,"[0, 0, 0, 0, 0]"
+qwen25,PM029-before,authored,Video-MME,unparseable map,A,?,A,null
+qwen25,PM029-after,authored,Video-MME,unparseable map,A,?,B,null
+qwen25,PM031-before,authored,Video-MME,wrong side,D,?,B,"[24, 28, 32, 0, 0]"
+qwen25,PM031-after,authored,Video-MME,missing target,D,A,D,"[24, 28, 32, 0, 0]"
+qwen25,PM032-before,authored,Video-MME,wrong side,C,?,C,"[17, 24, 28, 30, 32]"
+qwen25,PM032-after,authored,Video-MME,correct,A,A,A,"[17, 24, 28, 30, 32]"
+qwen25,PM033-before,authored,Video-MME,wrong side,D,?,D,"[28, 29, 30, 31, 32]"
+qwen25,PM033-after,authored,Video-MME,correct,A,A,A,"[28, 29, 30, 31, 32]"
+qwen25,PN001-before,authored,NExT-QA,missing reference,C,?,B,"[0, 0, 0, 0, 0]"
+qwen25,PN001-after,authored,NExT-QA,missing reference,D,?,D,"[0, 0, 0, 0, 0]"
+qwen25,PN002-before,authored,NExT-QA,missing reference,C,?,C,"[0, 0, 0, 0, 0]"
+qwen25,PN002-after,authored,NExT-QA,missing reference,C,?,B,"[0, 0, 0, 0, 0]"
+qwen25,PN007-before,authored,NExT-QA,missing reference,A,?,A,"[0, 0, 0, 0, 0]"
+qwen25,PN007-after,authored,NExT-QA,missing reference,A,?,B,"[0, 0, 0, 0, 0]"
+qwen25,PN009-before,authored,NExT-QA,wrong side,D,?,D,"[21, 22, 23, 24, 25]"
+qwen25,PN009-after,authored,NExT-QA,nearer distractor,C,A,C,"[21, 22, 23, 24, 25]"
+qwen25,PN010-before,authored,NExT-QA,wrong side,D,?,C,"[7, 8, 9, 10, 11]"
+qwen25,PN010-after,authored,NExT-QA,nearer distractor,D,A,D,"[7, 8, 9, 10, 11]"
+qwen25,PN011-before,authored,NExT-QA,unparseable map,D,?,D,null
+qwen25,PN011-after,authored,NExT-QA,unparseable map,A,?,A,null
+qwen25,PN020-before,authored,NExT-QA,missing reference,A,?,A,"[0, 16, 17, 18, 19]"
+qwen25,PN020-after,authored,NExT-QA,missing reference,A,?,B,"[0, 16, 17, 18, 19]"
+qwen25,PN021-before,authored,NExT-QA,missing reference,C,?,A,"[0, 17, 26, 32, 29]"
+qwen25,PN021-after,authored,NExT-QA,missing reference,C,?,C,"[0, 17, 26, 32, 29]"
+qwen25,PN025-before,authored,NExT-QA,wrong side,C,?,C,"[1, 6, 7, 8, 9]"
+qwen25,PN025-after,authored,NExT-QA,nearer distractor,D,A,D,"[1, 6, 7, 8, 9]"
+qwen25,PN027-before,authored,NExT-QA,missing reference,A,?,B,"[0, 0, 0, 0, 0]"
+qwen25,PN027-after,authored,NExT-QA,missing reference,A,?,A,"[0, 0, 0, 0, 0]"
+qwen25,PN032-before,authored,NExT-QA,missing target,D,?,D,"[8, 16, 24, 32, 0]"
+qwen25,PN032-after,authored,NExT-QA,correct,D,A,A,"[8, 16, 24, 32, 0]"
+qwen25,PN037-before,authored,NExT-QA,missing reference,C,?,B,"[0, 17, 26, 29, 32]"
+qwen25,PN037-after,authored,NExT-QA,missing reference,C,?,C,"[0, 17, 26, 29, 32]"
+qwen25,PN042-before,authored,NExT-QA,missing reference,D,?,D,"[0, 17, 18, 19, 20]"
+qwen25,PN042-after,authored,NExT-QA,missing reference,C,?,A,"[0, 17, 18, 19, 20]"
+qwen25,PN043-before,authored,NExT-QA,missing reference,B,?,C,"[0, 0, 0, 0, 0]"
+qwen25,PN043-after,authored,NExT-QA,missing reference,B,?,B,"[0, 0, 0, 0, 0]"
+qwen25,PN049-before,authored,NExT-QA,wrong side,B,?,B,"[1, 6, 7, 8, 9]"
+qwen25,PN049-after,authored,NExT-QA,nearer distractor,B,A,D,"[1, 6, 7, 8, 9]"
+qwen25,PN065-before,authored,NExT-QA,unparseable map,C,?,A,null
+qwen25,PN065-after,authored,NExT-QA,unparseable map,C,?,C,null
+qwen3,M001-007-2,original,Video-MME,wrong side,C,?,D,"[1, 2, 3, 4, 5]"
+qwen3,M034-012-2,original,Video-MME,nearer distractor,C,A,C,"[14, 15, 16, 20, 25]"
+qwen3,M024-013-3,original,Video-MME,correct,A,A,A,"[17, 20, 24, 28, 32]"
+qwen3,M008-014-3,original,Video-MME,unparseable map,B,?,C,null
+qwen3,N014-8,original,NExT-QA,unparseable map,C,?,C,null
+qwen3,N039-6,original,NExT-QA,nearer distractor,E,A,E,"[17, 20, 24, 28, 32, 30]"
+qwen3,N045-8,original,NExT-QA,unparseable map,D,?,E,null
+qwen3,N084-8,original,NExT-QA,missing reference,A,?,A,"[0, 1, 2, 3, 4, 5]"
+qwen3,N052-4,original,NExT-QA,nearer distractor,C,A,C,"[1, 2, 3, 4, 5, 6]"
+qwen3,N035-10,original,NExT-QA,unparseable map,C,?,B,null
+qwen3,N029-6,original,NExT-QA,nearer distractor,B,A,C,"[17, 22, 27, 32, 29, 30]"
+qwen3,N068-3,original,NExT-QA,correct,E,A,A,"[1, 2, 3, 4, 5, 6]"
+qwen3,N073-9,original,NExT-QA,unparseable map,A,?,B,null
+qwen3,N066-6,original,NExT-QA,unparseable map,E,?,E,null
+qwen3,N070-7,original,NExT-QA,missing reference,C,?,C,"[0, 1, 2, 3, 4, 5]"
+qwen3,N022-4,original,NExT-QA,unparseable map,B,?,E,null
+qwen3,N023-5,original,NExT-QA,wrong side,F,?,A,"[1, 2, 3, 4, 5, 6]"
+qwen3,N046-3,original,NExT-QA,unparseable map,A,?,A,null
+qwen3,N008-5,original,NExT-QA,missing reference,C,?,C,"[0, 1, 2, 3, 4, 5]"
+qwen3,N077-5,original,NExT-QA,unparseable map,D,?,E,null
+qwen3,N081-11,original,NExT-QA,unparseable map,C,?,A,null
+qwen3,N018-3,original,NExT-QA,unparseable map,C,?,A,null
+qwen3,N019-3,original,NExT-QA,correct,B,A,A,"[1, 2, 3, 4, 5, 6]"
+qwen3,N056-8,original,NExT-QA,missing reference,F,?,A,"[0, 1, 2, 3, 4, 5]"
+qwen3,N057-8,original,NExT-QA,nearer distractor,B,A,B,"[1, 2, 3, 4, 5, 6]"
+qwen3,N003-6,original,NExT-QA,unparseable map,A,?,A,null
+qwen3,N064-2,original,NExT-QA,nearer distractor,D,A,D,"[1, 2, 3, 4, 5, 6]"
+qwen3,N075-8,original,NExT-QA,unparseable map,B,?,B,null
+qwen3,N055-11,original,NExT-QA,unparseable map,B,?,B,null
+qwen3,N060-5,original,NExT-QA,unparseable map,B,?,B,null
+qwen3,N092-6,original,NExT-QA,correct,B,A,A,"[1, 2, 3, 4, 5, 6]"
+qwen3,N064-4,original,NExT-QA,missing reference,D,?,D,"[0, 1, 2, 3, 4, 5]"
+qwen3,N093-4,original,NExT-QA,missing reference,B,?,A,"[0, 1, 2, 3, 4, 5]"
+qwen3,N045-3,original,NExT-QA,wrong side,F,?,B,"[17, 22, 27, 32, 26, 29]"
+qwen3,N039-8,original,NExT-QA,correct,C,A,A,"[1, 2, 3, 4, 5, 6]"
+qwen3,N045-7,original,NExT-QA,unparseable map,B,?,D,null
+qwen3,N071-7,original,NExT-QA,unparseable map,C,?,B,null
+qwen3,N038-0,original,NExT-QA,unparseable map,D,?,D,null
+qwen3,N004-2,original,NExT-QA,nearer distractor,D,A,E,"[1, 2, 3, 4, 5, 6]"
+qwen3,N088-7,original,NExT-QA,nearer distractor,C,A,C,"[1, 2, 3, 4, 5, 6]"
+qwen3,PM003-before,authored,Video-MME,unparseable map,E,?,B,null
+qwen3,PM003-after,authored,Video-MME,unparseable map,D,?,D,null
+qwen3,PM004-before,authored,Video-MME,unparseable map,E,?,A,null
+qwen3,PM004-after,authored,Video-MME,unparseable map,C,?,C,null
+qwen3,PM014-before,authored,Video-MME,wrong side,C,?,C,"[19, 24, 28, 32, 26]"
+qwen3,PM014-after,authored,Video-MME,correct,B,A,A,"[19, 24, 28, 32, 26]"
+qwen3,PM015-before,authored,Video-MME,unparseable map,C,?,D,null
+qwen3,PM015-after,authored,Video-MME,unparseable map,C,?,C,null
+qwen3,PM016-before,authored,Video-MME,unparseable map,C,?,C,null
+qwen3,PM016-after,authored,Video-MME,unparseable map,D,?,D,null
+qwen3,PM017-before,authored,Video-MME,wrong side,E,?,A,"[17, 22, 27, 32, 32]"
+qwen3,PM017-after,authored,Video-MME,nearer distractor,E,A,B,"[17, 22, 27, 32, 32]"
+qwen3,PM019-before,authored,Video-MME,wrong side,E,?,A,"[17, 20, 23, 26, 29]"
+qwen3,PM019-after,authored,Video-MME,nearer distractor,E,A,B,"[17, 20, 23, 26, 29]"
+qwen3,PM020-before,authored,Video-MME,wrong side,E,?,C,"[1, 2, 3, 4, 5]"
+qwen3,PM020-after,authored,Video-MME,correct,E,A,A,"[1, 2, 3, 4, 5]"
+qwen3,PM021-before,authored,Video-MME,wrong side,E,?,D,"[17, 22, 27, 32, 29]"
+qwen3,PM021-after,authored,Video-MME,nearer distractor,E,A,B,"[17, 22, 27, 32, 29]"
+qwen3,PM026-before,authored,Video-MME,wrong side,D,?,D,"[1, 2, 3, 4, 5]"
+qwen3,PM026-after,authored,Video-MME,nearer distractor,C,A,C,"[1, 2, 3, 4, 5]"
+qwen3,PM027-before,authored,Video-MME,unparseable map,B,?,B,null
+qwen3,PM027-after,authored,Video-MME,unparseable map,B,?,D,null
+qwen3,PM028-before,authored,Video-MME,wrong side,B,?,B,"[17, 20, 24, 28, 32]"
+qwen3,PM028-after,authored,Video-MME,nearer distractor,B,A,C,"[17, 20, 24, 28, 32]"
+qwen3,PM029-before,authored,Video-MME,unparseable map,E,?,A,null
+qwen3,PM029-after,authored,Video-MME,unparseable map,B,?,B,null
+qwen3,PM031-before,authored,Video-MME,wrong side,D,?,B,"[17, 24, 25, 26, 27]"
+qwen3,PM031-after,authored,Video-MME,nearer distractor,D,A,D,"[17, 24, 25, 26, 27]"
+qwen3,PM032-before,authored,Video-MME,wrong side,C,?,C,"[17, 20, 24, 28, 32]"
+qwen3,PM032-after,authored,Video-MME,correct,C,A,A,"[17, 20, 24, 28, 32]"
+qwen3,PM033-before,authored,Video-MME,unparseable map,E,?,D,null
+qwen3,PM033-after,authored,Video-MME,unparseable map,E,?,A,null
+qwen3,PN001-before,authored,NExT-QA,missing reference,D,?,B,"[0, 1, 2, 3, 4]"
+qwen3,PN001-after,authored,NExT-QA,missing reference,D,?,D,"[0, 1, 2, 3, 4]"
+qwen3,PN002-before,authored,NExT-QA,wrong side,E,?,C,"[1, 2, 3, 4, 5]"
+qwen3,PN002-after,authored,NExT-QA,nearer distractor,E,A,B,"[1, 2, 3, 4, 5]"
+qwen3,PN007-before,authored,NExT-QA,wrong side,B,?,A,"[17, 18, 19, 20, 21]"
+qwen3,PN007-after,authored,NExT-QA,nearer distractor,B,A,B,"[17, 18, 19, 20, 21]"
+qwen3,PN009-before,authored,NExT-QA,unparseable map,C,?,D,null
+qwen3,PN009-after,authored,NExT-QA,unparseable map,C,?,C,null
+qwen3,PN010-before,authored,NExT-QA,unparseable map,C,?,C,null
+qwen3,PN010-after,authored,NExT-QA,unparseable map,C,?,D,null
+qwen3,PN011-before,authored,NExT-QA,unparseable map,E,?,D,null
+qwen3,PN011-after,authored,NExT-QA,unparseable map,E,?,A,null
+qwen3,PN020-before,authored,NExT-QA,wrong side,E,?,A,"[16, 20, 24, 28, 32]"
+qwen3,PN020-after,authored,NExT-QA,nearer distractor,E,A,B,"[16, 20, 24, 28, 32]"
+qwen3,PN021-before,authored,NExT-QA,unparseable map,E,?,A,null
+qwen3,PN021-after,authored,NExT-QA,unparseable map,E,?,C,null
+qwen3,PN025-before,authored,NExT-QA,unparseable map,E,?,C,null
+qwen3,PN025-after,authored,NExT-QA,unparseable map,D,?,D,null
+qwen3,PN027-before,authored,NExT-QA,wrong side,E,?,B,"[1, 2, 3, 4, 5]"
+qwen3,PN027-after,authored,NExT-QA,correct,E,A,A,"[1, 2, 3, 4, 5]"
+qwen3,PN032-before,authored,NExT-QA,unparseable map,E,?,D,null
+qwen3,PN032-after,authored,NExT-QA,unparseable map,D,?,A,null
+qwen3,PN037-before,authored,NExT-QA,wrong side,E,?,B,"[1, 2, 3, 4, 5]"
+qwen3,PN037-after,authored,NExT-QA,nearer distractor,E,A,C,"[1, 2, 3, 4, 5]"
+qwen3,PN042-before,authored,NExT-QA,missing reference,E,?,D,"[0, 1, 2, 3, 4]"
+qwen3,PN042-after,authored,NExT-QA,missing reference,E,?,A,"[0, 1, 2, 3, 4]"
+qwen3,PN043-before,authored,NExT-QA,unparseable map,E,?,C,null
+qwen3,PN043-after,authored,NExT-QA,unparseable map,E,?,B,null
+qwen3,PN049-before,authored,NExT-QA,wrong side,E,?,B,"[1, 2, 3, 4, 5]"
+qwen3,PN049-after,authored,NExT-QA,nearer distractor,E,A,D,"[1, 2, 3, 4, 5]"
+qwen3,PN065-before,authored,NExT-QA,wrong side,C,?,A,"[17, 22, 27, 32, 29]"
+qwen3,PN065-after,authored,NExT-QA,nearer distractor,C,A,C,"[17, 22, 27, 32, 29]"
+qwen35,M001-007-2,original,Video-MME,unparseable map,B,?,D,null
+qwen35,M034-012-2,original,Video-MME,missing reference,C,?,C,"[0, 25, 7, 28, 26]"
+qwen35,M024-013-3,original,Video-MME,unparseable map,A,?,A,null
+qwen35,M008-014-3,original,Video-MME,missing reference,B,?,C,"[0, 14, 11, 16, 17]"
+qwen35,N014-8,original,NExT-QA,missing reference,C,?,C,"[0, 0, 0, 32, 0, 0]"
+qwen35,N039-6,original,NExT-QA,unparseable map,E,?,E,null
+qwen35,N045-8,original,NExT-QA,unparseable map,D,?,E,null
+qwen35,N084-8,original,NExT-QA,unparseable map,C,?,A,null
+qwen35,N052-4,original,NExT-QA,missing reference,C,?,C,"[0, 1, 2, 3, 4, 5]"
+qwen35,N035-10,original,NExT-QA,missing reference,D,?,B,"[0, 0, 0, 0, 0, 30]"
+qwen35,N029-6,original,NExT-QA,unparseable map,D,?,C,null
+qwen35,N068-3,original,NExT-QA,unparseable map,E,?,A,null
+qwen35,N073-9,original,NExT-QA,unparseable map,B,?,B,null
+qwen35,N066-6,original,NExT-QA,unparseable map,F,?,E,null
+qwen35,N070-7,original,NExT-QA,unparseable map,C,?,C,null
+qwen35,N022-4,original,NExT-QA,missing reference,E,?,E,"[0, 0, 0, 0, 0, 16]"
+qwen35,N023-5,original,NExT-QA,missing reference,F,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen35,N046-3,original,NExT-QA,missing reference,E,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen35,N008-5,original,NExT-QA,missing reference,C,?,C,"[0, 0, 0, 0, 0, 0]"
+qwen35,N077-5,original,NExT-QA,missing reference,F,?,E,"[0, 0, 0, 0, 0, 0]"
+qwen35,N081-11,original,NExT-QA,missing reference,D,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen35,N018-3,original,NExT-QA,missing reference,E,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen35,N019-3,original,NExT-QA,unparseable map,E,?,A,null
+qwen35,N056-8,original,NExT-QA,unparseable map,F,?,A,null
+qwen35,N057-8,original,NExT-QA,missing target,B,A,B,"[0, 1, 0, 0, 0, 0]"
+qwen35,N003-6,original,NExT-QA,unparseable map,D,?,A,null
+qwen35,N064-2,original,NExT-QA,missing reference,D,?,D,"[0, 1, 2, 3, 4, 5]"
+qwen35,N075-8,original,NExT-QA,unparseable map,F,?,B,null
+qwen35,N055-11,original,NExT-QA,missing reference,B,?,B,"[0, 0, 0, 0, 0, 28]"
+qwen35,N060-5,original,NExT-QA,missing reference,B,?,B,"[0, 0, 0, 0, 0, 0]"
+qwen35,N092-6,original,NExT-QA,unparseable map,D,?,A,null
+qwen35,N064-4,original,NExT-QA,missing reference,D,?,D,"[0, 0, 0, 0, 0, 32]"
+qwen35,N093-4,original,NExT-QA,missing reference,C,?,A,"[0, 1, 2, 3, 4, 5]"
+qwen35,N045-3,original,NExT-QA,missing reference,D,?,B,"[0, 0, 0, 0, 0, 0]"
+qwen35,N039-8,original,NExT-QA,missing reference,E,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen35,N045-7,original,NExT-QA,missing reference,C,?,D,"[0, 25, 0, 0, 0, 0]"
+qwen35,N071-7,original,NExT-QA,missing reference,C,?,B,"[0, 0, 0, 0, 0, 31]"
+qwen35,N038-0,original,NExT-QA,missing reference,D,?,D,"[0, 16, 0, 0, 0, 0]"
+qwen35,N004-2,original,NExT-QA,unparseable map,E,?,E,null
+qwen35,N088-7,original,NExT-QA,missing reference,C,?,C,"[0, 0, 0, 0, 0, 0]"
+qwen35,PM003-before,authored,Video-MME,unparseable map,B,?,B,null
+qwen35,PM003-after,authored,Video-MME,unparseable map,E,?,D,null
+qwen35,PM004-before,authored,Video-MME,missing reference,?,?,A,"[0, 0, 0, 0, 0]"
+qwen35,PM004-after,authored,Video-MME,missing reference,?,?,C,"[0, 0, 0, 0, 0]"
+qwen35,PM014-before,authored,Video-MME,missing reference,E,?,C,"[0, 0, 0, 19, 32]"
+qwen35,PM014-after,authored,Video-MME,missing reference,E,?,A,"[0, 0, 0, 19, 32]"
+qwen35,PM015-before,authored,Video-MME,missing reference,E,?,D,"[0, 0, 0, 16, 16]"
+qwen35,PM015-after,authored,Video-MME,missing reference,E,?,C,"[0, 0, 0, 16, 16]"
+qwen35,PM016-before,authored,Video-MME,unparseable map,C,?,C,null
+qwen35,PM016-after,authored,Video-MME,unparseable map,C,?,D,null
+qwen35,PM017-before,authored,Video-MME,missing target,?,?,A,"[14, 0, 0, 0, 15]"
+qwen35,PM017-after,authored,Video-MME,missing target,?,D,B,"[14, 0, 0, 0, 15]"
+qwen35,PM019-before,authored,Video-MME,unparseable map,E,?,A,null
+qwen35,PM019-after,authored,Video-MME,unparseable map,E,?,B,null
+qwen35,PM020-before,authored,Video-MME,unparseable map,E,?,C,null
+qwen35,PM020-after,authored,Video-MME,unparseable map,E,?,A,null
+qwen35,PM021-before,authored,Video-MME,missing reference,E,?,D,"[0, 0, 0, 29, 29]"
+qwen35,PM021-after,authored,Video-MME,missing reference,E,?,B,"[0, 0, 0, 29, 29]"
+qwen35,PM026-before,authored,Video-MME,unparseable map,D,?,D,null
+qwen35,PM026-after,authored,Video-MME,unparseable map,C,?,C,null
+qwen35,PM027-before,authored,Video-MME,unparseable map,E,?,B,null
+qwen35,PM027-after,authored,Video-MME,unparseable map,E,?,D,null
+qwen35,PM028-before,authored,Video-MME,unparseable map,E,?,B,null
+qwen35,PM028-after,authored,Video-MME,unparseable map,E,?,C,null
+qwen35,PM029-before,authored,Video-MME,missing reference,E,?,A,"[0, 17, 29, 0, 0]"
+qwen35,PM029-after,authored,Video-MME,missing reference,E,?,B,"[0, 17, 29, 0, 0]"
+qwen35,PM031-before,authored,Video-MME,unparseable map,?,?,B,null
+qwen35,PM031-after,authored,Video-MME,unparseable map,?,?,D,null
+qwen35,PM032-before,authored,Video-MME,missing reference,E,?,C,"[0, 0, 0, 24, 24]"
+qwen35,PM032-after,authored,Video-MME,missing reference,E,?,A,"[0, 0, 0, 24, 24]"
+qwen35,PM033-before,authored,Video-MME,unparseable map,?,?,D,null
+qwen35,PM033-after,authored,Video-MME,unparseable map,E,?,A,null
+qwen35,PN001-before,authored,NExT-QA,unparseable map,?,?,B,null
+qwen35,PN001-after,authored,NExT-QA,unparseable map,?,?,D,null
+qwen35,PN002-before,authored,NExT-QA,missing reference,E,?,C,"[0, 0, 0, 0, 15]"
+qwen35,PN002-after,authored,NExT-QA,missing reference,E,?,B,"[0, 0, 0, 0, 15]"
+qwen35,PN007-before,authored,NExT-QA,missing reference,E,?,A,"[0, 0, 0, 0, 13]"
+qwen35,PN007-after,authored,NExT-QA,missing reference,E,?,B,"[0, 0, 0, 0, 13]"
+qwen35,PN009-before,authored,NExT-QA,unparseable map,D,?,D,null
+qwen35,PN009-after,authored,NExT-QA,unparseable map,C,?,C,null
+qwen35,PN010-before,authored,NExT-QA,unparseable map,E,?,C,null
+qwen35,PN010-after,authored,NExT-QA,unparseable map,E,?,D,null
+qwen35,PN011-before,authored,NExT-QA,missing reference,D,?,D,"[0, 0, 0, 0, 1]"
+qwen35,PN011-after,authored,NExT-QA,missing reference,E,?,A,"[0, 0, 0, 0, 1]"
+qwen35,PN020-before,authored,NExT-QA,missing reference,E,?,A,"[0, 15, 0, 0, 17]"
+qwen35,PN020-after,authored,NExT-QA,missing reference,E,?,B,"[0, 15, 0, 0, 17]"
+qwen35,PN021-before,authored,NExT-QA,missing reference,E,?,A,"[0, 0, 0, 0, 17]"
+qwen35,PN021-after,authored,NExT-QA,missing reference,E,?,C,"[0, 0, 0, 0, 17]"
+qwen35,PN025-before,authored,NExT-QA,missing reference,E,?,C,"[0, 15, 0, 16, 29]"
+qwen35,PN025-after,authored,NExT-QA,missing reference,E,?,D,"[0, 15, 0, 16, 29]"
+qwen35,PN027-before,authored,NExT-QA,missing reference,E,?,B,"[0, 3, 12, 22, 32]"
+qwen35,PN027-after,authored,NExT-QA,missing reference,E,?,A,"[0, 3, 12, 22, 32]"
+qwen35,PN032-before,authored,NExT-QA,missing reference,E,?,D,"[0, 0, 0, 0, 20]"
+qwen35,PN032-after,authored,NExT-QA,missing reference,?,?,A,"[0, 0, 0, 0, 20]"
+qwen35,PN037-before,authored,NExT-QA,missing reference,E,?,B,"[0, 0, 27, 0, 0]"
+qwen35,PN037-after,authored,NExT-QA,missing reference,E,?,C,"[0, 0, 27, 0, 0]"
+qwen35,PN042-before,authored,NExT-QA,unparseable map,D,?,D,null
+qwen35,PN042-after,authored,NExT-QA,unparseable map,E,?,A,null
+qwen35,PN043-before,authored,NExT-QA,missing reference,E,?,C,"[0, 0, 11, 29, 32]"
+qwen35,PN043-after,authored,NExT-QA,missing reference,E,?,B,"[0, 0, 11, 29, 32]"
+qwen35,PN049-before,authored,NExT-QA,missing reference,D,?,B,"[0, 0, 0, 28, 32]"
+qwen35,PN049-after,authored,NExT-QA,missing reference,D,?,D,"[0, 0, 0, 28, 32]"
+qwen35,PN065-before,authored,NExT-QA,missing reference,E,?,A,"[0, 0, 0, 31, 32]"
+qwen35,PN065-after,authored,NExT-QA,missing reference,C,?,C,"[0, 0, 0, 31, 32]"
+qwen4,M001-007-2,original,Video-MME,correct,D,D,D,"[13, 18, 8, 16, 12]"
+qwen4,M034-012-2,original,Video-MME,unparseable map,C,?,C,null
+qwen4,M024-013-3,original,Video-MME,correct,A,A,A,"[20, 23, 18, 14, 25]"
+qwen4,M008-014-3,original,Video-MME,missing target,E,A,C,"[16, 13, 28, 0, 0]"
+qwen4,N014-8,original,NExT-QA,correct,C,C,C,"[25, 0, 0, 29, 0, 14]"
+qwen4,N039-6,original,NExT-QA,unparseable map,E,?,E,null
+qwen4,N045-8,original,NExT-QA,unparseable map,F,?,E,null
+qwen4,N084-8,original,NExT-QA,missing target,A,?,A,"[29, 0, 0, 0, 0, 0]"
+qwen4,N052-4,original,NExT-QA,missing reference,C,?,C,"[0, 18, 24, 0, 0, 0]"
+qwen4,N035-10,original,NExT-QA,missing reference,F,?,B,"[0, 0, 0, 0, 0, 0]"
+qwen4,N029-6,original,NExT-QA,missing target,C,?,C,"[15, 0, 0, 0, 0, 0]"
+qwen4,N068-3,original,NExT-QA,missing target,E,?,A,"[32, 0, 0, 0, 0, 0]"
+qwen4,N073-9,original,NExT-QA,unparseable map,A,?,B,null
+qwen4,N066-6,original,NExT-QA,missing target,E,?,E,"[32, 0, 0, 0, 0, 0]"
+qwen4,N070-7,original,NExT-QA,unparseable map,C,?,C,null
+qwen4,N022-4,original,NExT-QA,unparseable map,E,?,E,null
+qwen4,N023-5,original,NExT-QA,missing reference,F,?,A,"[0, 11, 0, 0, 0, 0]"
+qwen4,N046-3,original,NExT-QA,unparseable map,A,?,A,null
+qwen4,N008-5,original,NExT-QA,missing target,C,E,C,"[23, 0, 0, 0, 0, 29]"
+qwen4,N077-5,original,NExT-QA,missing reference,E,?,E,"[0, 0, 0, 0, 0, 0]"
+qwen4,N081-11,original,NExT-QA,missing reference,D,?,A,"[0, 27, 28, 29, 30, 31]"
+qwen4,N018-3,original,NExT-QA,missing reference,E,?,A,"[0, 0, 0, 0, 0, 0]"
+qwen4,N019-3,original,NExT-QA,unparseable map,E,?,A,null
+qwen4,N056-8,original,NExT-QA,unparseable map,A,?,A,null
+qwen4,N057-8,original,NExT-QA,correct,B,B,B,"[0, 21, 19, 0, 0, 0]"
+qwen4,N003-6,original,NExT-QA,unparseable map,D,?,A,null
+qwen4,N064-2,original,NExT-QA,missing reference,D,?,D,"[0, 26, 0, 28, 0, 0]"
+qwen4,N075-8,original,NExT-QA,correct,F,B,B,"[17, 0, 27, 0, 0, 0]"
+qwen4,N055-11,original,NExT-QA,unparseable map,F,?,B,null
+qwen4,N060-5,original,NExT-QA,missing reference,B,?,B,"[0, 0, 0, 0, 0, 0]"
+qwen4,N092-6,original,NExT-QA,unparseable map,D,?,A,null
+qwen4,N064-4,original,NExT-QA,unparseable map,D,?,D,null
+qwen4,N093-4,original,NExT-QA,unparseable map,C,?,A,null
+qwen4,N045-3,original,NExT-QA,unparseable map,B,?,B,null
+qwen4,N039-8,original,NExT-QA,unparseable map,D,?,A,null
+qwen4,N045-7,original,NExT-QA,missing reference,D,?,D,"[0, 0, 0, 0, 0, 0]"
+qwen4,N071-7,original,NExT-QA,unparseable map,C,?,B,null
+qwen4,N038-0,original,NExT-QA,missing reference,D,?,D,"[0, 0, 0, 0, 0, 0]"
+qwen4,N004-2,original,NExT-QA,unparseable map,E,?,E,null
+qwen4,N088-7,original,NExT-QA,unparseable map,C,?,C,null
+qwen4,PM003-before,authored,Video-MME,correct,?,B,B,"[20, 0, 2, 0, 28]"
+qwen4,PM003-after,authored,Video-MME,correct,D,D,D,"[20, 0, 2, 0, 28]"
+qwen4,PM004-before,authored,Video-MME,correct,A,A,A,"[3, 1, 0, 0, 31]"
+qwen4,PM004-after,authored,Video-MME,missing target,C,D,C,"[3, 1, 0, 0, 31]"
+qwen4,PM014-before,authored,Video-MME,correct,C,C,C,"[18, 28, 0, 2, 0]"
+qwen4,PM014-after,authored,Video-MME,correct,E,A,A,"[18, 28, 0, 2, 0]"
+qwen4,PM015-before,authored,Video-MME,missing reference,D,?,D,"[0, 0, 0, 20, 4]"
+qwen4,PM015-after,authored,Video-MME,missing reference,C,?,C,"[0, 0, 0, 20, 4]"
+qwen4,PM016-before,authored,Video-MME,correct,E,C,C,"[18, 0, 0, 5, 30]"
+qwen4,PM016-after,authored,Video-MME,correct,E,D,D,"[18, 0, 0, 5, 30]"
+qwen4,PM017-before,authored,Video-MME,unparseable map,A,?,A,null
+qwen4,PM017-after,authored,Video-MME,unparseable map,B,?,B,null
+qwen4,PM019-before,authored,Video-MME,correct,?,A,A,"[21, 8, 30, 0, 0]"
+qwen4,PM019-after,authored,Video-MME,correct,B,B,B,"[21, 8, 30, 0, 0]"
+qwen4,PM020-before,authored,Video-MME,correct,C,C,C,"[31, 32, 0, 1, 0]"
+qwen4,PM020-after,authored,Video-MME,correct,A,A,A,"[31, 32, 0, 1, 0]"
+qwen4,PM021-before,authored,Video-MME,missing target,D,?,D,"[17, 0, 0, 0, 0]"
+qwen4,PM021-after,authored,Video-MME,missing target,E,?,B,"[17, 0, 0, 0, 0]"
+qwen4,PM026-before,authored,Video-MME,missing target,E,?,D,"[17, 0, 0, 23, 0]"
+qwen4,PM026-after,authored,Video-MME,correct,C,C,C,"[17, 0, 0, 23, 0]"
+qwen4,PM027-before,authored,Video-MME,wrong side,B,?,B,"[11, 0, 20, 0, 0]"
+qwen4,PM027-after,authored,Video-MME,missing target,E,B,D,"[11, 0, 20, 0, 0]"
+qwen4,PM028-before,authored,Video-MME,wrong side,B,?,B,"[21, 0, 27, 0, 0]"
+qwen4,PM028-after,authored,Video-MME,missing target,C,B,C,"[21, 0, 27, 0, 0]"
+qwen4,PM029-before,authored,Video-MME,correct,E,A,A,"[17, 1, 29, 0, 0]"
+qwen4,PM029-after,authored,Video-MME,correct,B,B,B,"[17, 1, 29, 0, 0]"
+qwen4,PM031-before,authored,Video-MME,wrong side,A,?,B,"[20, 0, 27, 0, 24]"
+qwen4,PM031-after,authored,Video-MME,correct,E,D,D,"[20, 0, 27, 0, 24]"
+qwen4,PM032-before,authored,Video-MME,correct,E,C,C,"[20, 29, 0, 7, 0]"
+qwen4,PM032-after,authored,Video-MME,correct,E,A,A,"[20, 29, 0, 7, 0]"
+qwen4,PM033-before,authored,Video-MME,unparseable map,E,?,D,null
+qwen4,PM033-after,authored,Video-MME,unparseable map,E,?,A,null
+qwen4,PN001-before,authored,NExT-QA,missing reference,A,?,B,"[0, 1, 0, 0, 31]"
+qwen4,PN001-after,authored,NExT-QA,missing reference,D,?,D,"[0, 1, 0, 0, 31]"
+qwen4,PN002-before,authored,NExT-QA,unparseable map,C,?,C,null
+qwen4,PN002-after,authored,NExT-QA,unparseable map,B,?,B,null
+qwen4,PN007-before,authored,NExT-QA,missing reference,A,?,A,"[0, 1, 23, 0, 0]"
+qwen4,PN007-after,authored,NExT-QA,missing reference,E,?,B,"[0, 1, 23, 0, 0]"
+qwen4,PN009-before,authored,NExT-QA,correct,D,D,D,"[20, 0, 0, 22, 1]"
+qwen4,PN009-after,authored,NExT-QA,correct,C,C,C,"[20, 0, 0, 22, 1]"
+qwen4,PN010-before,authored,NExT-QA,missing reference,A,?,C,"[0, 1, 0, 1, 30]"
+qwen4,PN010-after,authored,NExT-QA,missing reference,D,?,D,"[0, 1, 0, 1, 30]"
+qwen4,PN011-before,authored,NExT-QA,missing target,D,?,D,"[1, 17, 0, 0, 0]"
+qwen4,PN011-after,authored,NExT-QA,correct,E,A,A,"[1, 17, 0, 0, 0]"
+qwen4,PN020-before,authored,NExT-QA,missing reference,A,?,A,"[0, 1, 20, 0, 0]"
+qwen4,PN020-after,authored,NExT-QA,missing reference,E,?,B,"[0, 1, 20, 0, 0]"
+qwen4,PN021-before,authored,NExT-QA,missing reference,E,?,A,"[0, 1, 0, 24, 0]"
+qwen4,PN021-after,authored,NExT-QA,missing reference,C,?,C,"[0, 1, 0, 24, 0]"
+qwen4,PN025-before,authored,NExT-QA,correct,E,C,C,"[16, 0, 0, 1, 19]"
+qwen4,PN025-after,authored,NExT-QA,correct,E,D,D,"[16, 0, 0, 1, 19]"
+qwen4,PN027-before,authored,NExT-QA,missing target,A,?,B,"[22, 32, 0, 0, 0]"
+qwen4,PN027-after,authored,NExT-QA,correct,A,A,A,"[22, 32, 0, 0, 0]"
+qwen4,PN032-before,authored,NExT-QA,missing target,E,C,D,"[24, 29, 0, 20, 0]"
+qwen4,PN032-after,authored,NExT-QA,correct,D,A,A,"[24, 29, 0, 20, 0]"
+qwen4,PN037-before,authored,NExT-QA,missing target,E,A,B,"[21, 2, 0, 0, 0]"
+qwen4,PN037-after,authored,NExT-QA,missing target,C,?,C,"[21, 2, 0, 0, 0]"
+qwen4,PN042-before,authored,NExT-QA,unparseable map,D,?,D,null
+qwen4,PN042-after,authored,NExT-QA,unparseable map,A,?,A,null
+qwen4,PN043-before,authored,NExT-QA,missing reference,E,?,C,"[0, 0, 0, 0, 0]"
+qwen4,PN043-after,authored,NExT-QA,missing reference,E,?,B,"[0, 0, 0, 0, 0]"
+qwen4,PN049-before,authored,NExT-QA,missing target,?,?,B,"[27, 0, 0, 0, 31]"
+qwen4,PN049-after,authored,NExT-QA,correct,E,D,D,"[27, 0, 0, 0, 31]"
+qwen4,PN065-before,authored,NExT-QA,missing reference,A,?,A,"[0, 1, 0, 20, 0]"
+qwen4,PN065-after,authored,NExT-QA,missing reference,C,?,C,"[0, 1, 0, 20, 0]"
+smol,M001-007-2,original,Video-MME,unparseable map,C,?,D,null
+smol,M034-012-2,original,Video-MME,unparseable map,A,?,C,null
+smol,M024-013-3,original,Video-MME,missing reference,D,?,A,"[0, 1, 2, 3, 4]"
+smol,M008-014-3,original,Video-MME,missing reference,B,?,C,"[0, 1, 2, 3, 4]"
+smol,N014-8,original,NExT-QA,unparseable map,F,?,C,null
+smol,N039-6,original,NExT-QA,unparseable map,E,?,E,null
+smol,N045-8,original,NExT-QA,unparseable map,D,?,E,null
+smol,N084-8,original,NExT-QA,unparseable map,F,?,A,null
+smol,N052-4,original,NExT-QA,unparseable map,F,?,C,null
+smol,N035-10,original,NExT-QA,unparseable map,D,?,B,null
+smol,N029-6,original,NExT-QA,unparseable map,E,?,C,null
+smol,N068-3,original,NExT-QA,unparseable map,E,?,A,null
+smol,N073-9,original,NExT-QA,unparseable map,F,?,B,null
+smol,N066-6,original,NExT-QA,unparseable map,E,?,E,null
+smol,N070-7,original,NExT-QA,unparseable map,C,?,C,null
+smol,N022-4,original,NExT-QA,unparseable map,F,?,E,null
+smol,N023-5,original,NExT-QA,unparseable map,E,?,A,null
+smol,N046-3,original,NExT-QA,unparseable map,D,?,A,null
+smol,N008-5,original,NExT-QA,unparseable map,C,?,C,null
+smol,N077-5,original,NExT-QA,unparseable map,E,?,E,null
+smol,N081-11,original,NExT-QA,unparseable map,E,?,A,null
+smol,N018-3,original,NExT-QA,unparseable map,E,?,A,null
+smol,N019-3,original,NExT-QA,unparseable map,E,?,A,null
+smol,N056-8,original,NExT-QA,unparseable map,B,?,A,null
+smol,N057-8,original,NExT-QA,unparseable map,E,?,B,null
+smol,N003-6,original,NExT-QA,unparseable map,A,?,A,null
+smol,N064-2,original,NExT-QA,unparseable map,F,?,D,null
+smol,N075-8,original,NExT-QA,unparseable map,B,?,B,null
+smol,N055-11,original,NExT-QA,unparseable map,F,?,B,null
+smol,N060-5,original,NExT-QA,unparseable map,F,?,B,null
+smol,N092-6,original,NExT-QA,unparseable map,E,?,A,null
+smol,N064-4,original,NExT-QA,unparseable map,D,?,D,null
+smol,N093-4,original,NExT-QA,unparseable map,F,?,A,null
+smol,N045-3,original,NExT-QA,unparseable map,F,?,B,null
+smol,N039-8,original,NExT-QA,unparseable map,F,?,A,null
+smol,N045-7,original,NExT-QA,unparseable map,F,?,D,null
+smol,N071-7,original,NExT-QA,unparseable map,F,?,B,null
+smol,N038-0,original,NExT-QA,unparseable map,E,?,D,null
+smol,N004-2,original,NExT-QA,unparseable map,D,?,E,null
+smol,N088-7,original,NExT-QA,unparseable map,C,?,C,null
+smol,PM003-before,authored,Video-MME,unparseable map,A,?,B,null
+smol,PM003-after,authored,Video-MME,unparseable map,D,?,D,null
+smol,PM004-before,authored,Video-MME,missing reference,A,?,A,"[0, 1, 2, 3, 4]"
+smol,PM004-after,authored,Video-MME,missing reference,A,?,C,"[0, 1, 2, 3, 4]"
+smol,PM014-before,authored,Video-MME,unparseable map,C,?,C,null
+smol,PM014-after,authored,Video-MME,unparseable map,D,?,A,null
+smol,PM015-before,authored,Video-MME,unparseable map,D,?,D,null
+smol,PM015-after,authored,Video-MME,unparseable map,D,?,C,null
+smol,PM016-before,authored,Video-MME,unparseable map,A,?,C,null
+smol,PM016-after,authored,Video-MME,unparseable map,C,?,D,null
+smol,PM017-before,authored,Video-MME,unparseable map,A,?,A,null
+smol,PM017-after,authored,Video-MME,unparseable map,E,?,B,null
+smol,PM019-before,authored,Video-MME,unparseable map,A,?,A,null
+smol,PM019-after,authored,Video-MME,unparseable map,A,?,B,null
+smol,PM020-before,authored,Video-MME,missing reference,A,?,C,"[0, 1, 2, 3, 4]"
+smol,PM020-after,authored,Video-MME,missing reference,A,?,A,"[0, 1, 2, 3, 4]"
+smol,PM021-before,authored,Video-MME,unparseable map,A,?,D,null
+smol,PM021-after,authored,Video-MME,unparseable map,B,?,B,null
+smol,PM026-before,authored,Video-MME,unparseable map,A,?,D,null
+smol,PM026-after,authored,Video-MME,unparseable map,C,?,C,null
+smol,PM027-before,authored,Video-MME,missing reference,D,?,B,"[0, 1, 2, 3, 4]"
+smol,PM027-after,authored,Video-MME,missing reference,D,?,D,"[0, 1, 2, 3, 4]"
+smol,PM028-before,authored,Video-MME,unparseable map,A,?,B,null
+smol,PM028-after,authored,Video-MME,unparseable map,B,?,C,null
+smol,PM029-before,authored,Video-MME,unparseable map,A,?,A,null
+smol,PM029-after,authored,Video-MME,unparseable map,B,?,B,null
+smol,PM031-before,authored,Video-MME,unparseable map,A,?,B,null
+smol,PM031-after,authored,Video-MME,unparseable map,A,?,D,null
+smol,PM032-before,authored,Video-MME,unparseable map,C,?,C,null
+smol,PM032-after,authored,Video-MME,unparseable map,C,?,A,null
+smol,PM033-before,authored,Video-MME,unparseable map,A,?,D,null
+smol,PM033-after,authored,Video-MME,unparseable map,D,?,A,null
+smol,PN001-before,authored,NExT-QA,unparseable map,E,?,B,null
+smol,PN001-after,authored,NExT-QA,unparseable map,D,?,D,null
+smol,PN002-before,authored,NExT-QA,unparseable map,E,?,C,null
+smol,PN002-after,authored,NExT-QA,unparseable map,E,?,B,null
+smol,PN007-before,authored,NExT-QA,unparseable map,A,?,A,null
+smol,PN007-after,authored,NExT-QA,unparseable map,E,?,B,null
+smol,PN009-before,authored,NExT-QA,unparseable map,C,?,D,null
+smol,PN009-after,authored,NExT-QA,unparseable map,C,?,C,null
+smol,PN010-before,authored,NExT-QA,unparseable map,A,?,C,null
+smol,PN010-after,authored,NExT-QA,unparseable map,C,?,D,null
+smol,PN011-before,authored,NExT-QA,unparseable map,D,?,D,null
+smol,PN011-after,authored,NExT-QA,unparseable map,D,?,A,null
+smol,PN020-before,authored,NExT-QA,unparseable map,A,?,A,null
+smol,PN020-after,authored,NExT-QA,unparseable map,E,?,B,null
+smol,PN021-before,authored,NExT-QA,unparseable map,A,?,A,null
+smol,PN021-after,authored,NExT-QA,unparseable map,E,?,C,null
+smol,PN025-before,authored,NExT-QA,unparseable map,E,?,C,null
+smol,PN025-after,authored,NExT-QA,unparseable map,E,?,D,null
+smol,PN027-before,authored,NExT-QA,unparseable map,A,?,B,null
+smol,PN027-after,authored,NExT-QA,unparseable map,A,?,A,null
+smol,PN032-before,authored,NExT-QA,unparseable map,A,?,D,null
+smol,PN032-after,authored,NExT-QA,unparseable map,A,?,A,null
+smol,PN037-before,authored,NExT-QA,unparseable map,B,?,B,null
+smol,PN037-after,authored,NExT-QA,unparseable map,B,?,C,null
+smol,PN042-before,authored,NExT-QA,unparseable map,A,?,D,null
+smol,PN042-after,authored,NExT-QA,unparseable map,A,?,A,null
+smol,PN043-before,authored,NExT-QA,unparseable map,A,?,C,null
+smol,PN043-after,authored,NExT-QA,unparseable map,E,?,B,null
+smol,PN049-before,authored,NExT-QA,unparseable map,A,?,B,null
+smol,PN049-after,authored,NExT-QA,unparseable map,D,?,D,null
+smol,PN065-before,authored,NExT-QA,unparseable map,A,?,A,null
+smol,PN065-after,authored,NExT-QA,unparseable map,A,?,C,null
+sonnet,M001-007-2,original,Video-MME,correct,D,D,D,"[13, 18, 7, 15, 11]"
+sonnet,M034-012-2,original,Video-MME,wrong side,C,D,C,"[15, 14, 0, 7, 27]"
+sonnet,M024-013-3,original,Video-MME,correct,A,A,A,"[21, 23, 18, 14, 25]"
+sonnet,M008-014-3,original,Video-MME,missing target,B,B,C,"[22, 0, 13, 0, 0]"
+sonnet,N014-8,original,NExT-QA,correct,C,C,C,"[25, 0, 0, 29, 24, 15]"
+sonnet,N039-6,original,NExT-QA,missing target,F,?,E,"[32, 19, 0, 0, 0, 0]"
+sonnet,N045-8,original,NExT-QA,same view,E,C,E,"[14, 0, 28, 24, 0, 14]"
+sonnet,N084-8,original,NExT-QA,wrong side,A,?,A,"[32, 30, 0, 0, 0, 0]"
+sonnet,N052-4,original,NExT-QA,nearer distractor,C,B,C,"[4, 32, 14, 19, 0, 0]"
+sonnet,N035-10,original,NExT-QA,missing target,F,?,B,"[30, 0, 0, 0, 0, 0]"
+sonnet,N029-6,original,NExT-QA,correct,E,C,C,"[14, 32, 32, 21, 32, 14]"
+sonnet,N068-3,original,NExT-QA,correct,A,A,A,"[28, 30, 0, 0, 0, 32]"
+sonnet,N073-9,original,NExT-QA,missing target,A,A,B,"[3, 29, 0, 0, 0, 0]"
+sonnet,N066-6,original,NExT-QA,wrong side,F,?,E,"[32, 0, 0, 0, 0, 16]"
+sonnet,N070-7,original,NExT-QA,wrong side,C,?,C,"[25, 0, 0, 4, 0, 0]"
+sonnet,N022-4,original,NExT-QA,nearer distractor,E,B,E,"[10, 0, 14, 18, 0, 32]"
+sonnet,N023-5,original,NExT-QA,correct,A,A,A,"[22, 8, 0, 0, 0, 0]"
+sonnet,N046-3,original,NExT-QA,missing target,F,?,A,"[12, 0, 0, 0, 0, 0]"
+sonnet,N008-5,original,NExT-QA,correct,C,C,C,"[23, 20, 0, 27, 0, 31]"
+sonnet,N077-5,original,NExT-QA,missing target,E,?,E,"[22, 0, 0, 0, 0, 0]"
+sonnet,N081-11,original,NExT-QA,wrong side,D,D,A,"[20, 16, 0, 0, 23, 31]"
+sonnet,N018-3,original,NExT-QA,nearer distractor,A,E,A,"[12, 22, 0, 0, 1, 18]"
+sonnet,N019-3,original,NExT-QA,correct,A,A,A,"[23, 27, 17, 0, 28, 21]"
+sonnet,N056-8,original,NExT-QA,correct,E,A,A,"[9, 13, 18, 0, 0, 6]"
+sonnet,N057-8,original,NExT-QA,correct,B,B,B,"[1, 0, 21, 26, 0, 0]"
+sonnet,N003-6,original,NExT-QA,nearer distractor,A,B,A,"[16, 26, 22, 0, 28, 0]"
+sonnet,N064-2,original,NExT-QA,nearer distractor,D,B,D,"[8, 0, 21, 2, 27, 0]"
+sonnet,N075-8,original,NExT-QA,same view,B,?,B,"[31, 0, 31, 17, 0, 0]"
+sonnet,N055-11,original,NExT-QA,correct,B,B,B,"[8, 0, 31, 0, 0, 0]"
+sonnet,N060-5,original,NExT-QA,missing target,C,C,B,"[1, 0, 0, 17, 0, 0]"
+sonnet,N092-6,original,NExT-QA,nearer distractor,A,D,A,"[16, 22, 7, 31, 20, 6]"
+sonnet,N064-4,original,NExT-QA,tied first,D,?,D,"[29, 0, 32, 3, 32, 0]"
+sonnet,N093-4,original,NExT-QA,missing reference,F,?,A,"[0, 0, 0, 0, 0, 0]"
+sonnet,N045-3,original,NExT-QA,correct,D,B,B,"[29, 0, 11, 0, 0, 0]"
+sonnet,N039-8,original,NExT-QA,correct,F,A,A,"[18, 24, 29, 0, 0, 0]"
+sonnet,N045-7,original,NExT-QA,missing reference,D,?,D,"[0, 24, 0, 0, 26, 0]"
+sonnet,N071-7,original,NExT-QA,wrong side,B,A,B,"[16, 25, 14, 0, 0, 0]"
+sonnet,N038-0,original,NExT-QA,correct,D,D,D,"[6, 0, 0, 0, 9, 24]"
+sonnet,N004-2,original,NExT-QA,wrong side,E,A,E,"[3, 25, 28, 0, 29, 1]"
+sonnet,N088-7,original,NExT-QA,correct,C,C,C,"[5, 0, 31, 30, 0, 0]"
+sonnet,PM003-before,authored,Video-MME,correct,B,B,B,"[20, 0, 3, 0, 28]"
+sonnet,PM003-after,authored,Video-MME,correct,D,D,D,"[20, 0, 3, 0, 28]"
+sonnet,PM004-before,authored,Video-MME,correct,A,A,A,"[24, 3, 0, 31, 0]"
+sonnet,PM004-after,authored,Video-MME,correct,C,C,C,"[24, 3, 0, 31, 0]"
+sonnet,PM014-before,authored,Video-MME,correct,C,C,C,"[18, 28, 0, 4, 0]"
+sonnet,PM014-after,authored,Video-MME,correct,A,A,A,"[18, 28, 0, 4, 0]"
+sonnet,PM015-before,authored,Video-MME,correct,D,D,D,"[6, 0, 0, 19, 3]"
+sonnet,PM015-after,authored,Video-MME,correct,C,C,C,"[6, 0, 0, 19, 3]"
+sonnet,PM016-before,authored,Video-MME,correct,C,C,C,"[18, 0, 0, 5, 30]"
+sonnet,PM016-after,authored,Video-MME,correct,D,D,D,"[18, 0, 0, 5, 30]"
+sonnet,PM017-before,authored,Video-MME,correct,A,A,A,"[13, 1, 20, 0, 0]"
+sonnet,PM017-after,authored,Video-MME,correct,B,B,B,"[13, 1, 20, 0, 0]"
+sonnet,PM019-before,authored,Video-MME,correct,A,A,A,"[21, 9, 30, 0, 0]"
+sonnet,PM019-after,authored,Video-MME,correct,B,B,B,"[21, 9, 30, 0, 0]"
+sonnet,PM020-before,authored,Video-MME,wrong side,C,?,C,"[16, 32, 0, 28, 0]"
+sonnet,PM020-after,authored,Video-MME,nearer distractor,A,C,A,"[16, 32, 0, 28, 0]"
+sonnet,PM021-before,authored,Video-MME,correct,D,D,D,"[18, 0, 0, 0, 5]"
+sonnet,PM021-after,authored,Video-MME,missing target,E,?,B,"[18, 0, 0, 0, 5]"
+sonnet,PM026-before,authored,Video-MME,correct,D,D,D,"[17, 0, 0, 27, 3]"
+sonnet,PM026-after,authored,Video-MME,correct,C,C,C,"[17, 0, 0, 27, 3]"
+sonnet,PM027-before,authored,Video-MME,correct,B,B,B,"[11, 0, 8, 0, 0]"
+sonnet,PM027-after,authored,Video-MME,missing target,B,?,D,"[11, 0, 8, 0, 0]"
+sonnet,PM028-before,authored,Video-MME,correct,B,B,B,"[20, 0, 6, 23, 0]"
+sonnet,PM028-after,authored,Video-MME,correct,C,C,C,"[20, 0, 6, 23, 0]"
+sonnet,PM029-before,authored,Video-MME,correct,A,A,A,"[17, 3, 29, 0, 0]"
+sonnet,PM029-after,authored,Video-MME,correct,B,B,B,"[17, 3, 29, 0, 0]"
+sonnet,PM031-before,authored,Video-MME,wrong side,E,?,B,"[20, 0, 27, 0, 0]"
+sonnet,PM031-after,authored,Video-MME,missing target,B,B,D,"[20, 0, 27, 0, 0]"
+sonnet,PM032-before,authored,Video-MME,correct,C,C,C,"[20, 29, 0, 7, 0]"
+sonnet,PM032-after,authored,Video-MME,correct,A,A,A,"[20, 29, 0, 7, 0]"
+sonnet,PM033-before,authored,Video-MME,correct,D,D,D,"[13, 28, 0, 0, 6]"
+sonnet,PM033-after,authored,Video-MME,correct,A,A,A,"[13, 28, 0, 0, 6]"
+sonnet,PN001-before,authored,NExT-QA,correct,B,B,B,"[17, 0, 1, 0, 30]"
+sonnet,PN001-after,authored,NExT-QA,correct,D,D,D,"[17, 0, 1, 0, 30]"
+sonnet,PN002-before,authored,NExT-QA,correct,C,C,C,"[14, 0, 31, 2, 0]"
+sonnet,PN002-after,authored,NExT-QA,correct,B,B,B,"[14, 0, 31, 2, 0]"
+sonnet,PN007-before,authored,NExT-QA,correct,A,A,A,"[9, 1, 23, 0, 0]"
+sonnet,PN007-after,authored,NExT-QA,correct,B,B,B,"[9, 1, 23, 0, 0]"
+sonnet,PN009-before,authored,NExT-QA,wrong side,D,?,D,"[19, 0, 0, 23, 32]"
+sonnet,PN009-after,authored,NExT-QA,correct,C,C,C,"[19, 0, 0, 23, 32]"
+sonnet,PN010-before,authored,NExT-QA,correct,C,C,C,"[11, 0, 0, 1, 31]"
+sonnet,PN010-after,authored,NExT-QA,correct,D,D,D,"[11, 0, 0, 1, 31]"
+sonnet,PN011-before,authored,NExT-QA,correct,D,D,D,"[17, 31, 0, 0, 4]"
+sonnet,PN011-after,authored,NExT-QA,correct,A,A,A,"[17, 31, 0, 0, 4]"
+sonnet,PN020-before,authored,NExT-QA,correct,A,A,A,"[15, 7, 0, 0, 0]"
+sonnet,PN020-after,authored,NExT-QA,missing target,B,?,B,"[15, 7, 0, 0, 0]"
+sonnet,PN021-before,authored,NExT-QA,correct,A,A,A,"[17, 1, 0, 31, 0]"
+sonnet,PN021-after,authored,NExT-QA,correct,C,C,C,"[17, 1, 0, 31, 0]"
+sonnet,PN025-before,authored,NExT-QA,correct,C,C,C,"[15, 0, 0, 1, 30]"
+sonnet,PN025-after,authored,NExT-QA,correct,D,D,D,"[15, 0, 0, 1, 30]"
+sonnet,PN027-before,authored,NExT-QA,missing reference,B,?,B,"[0, 32, 2, 0, 0]"
+sonnet,PN027-after,authored,NExT-QA,missing reference,A,?,A,"[0, 32, 2, 0, 0]"
+sonnet,PN032-before,authored,NExT-QA,wrong side,E,?,D,"[8, 0, 0, 0, 20]"
+sonnet,PN032-after,authored,NExT-QA,missing target,D,D,A,"[8, 0, 0, 0, 20]"
+sonnet,PN037-before,authored,NExT-QA,wrong side,B,A,B,"[21, 2, 25, 0, 0]"
+sonnet,PN037-after,authored,NExT-QA,missing target,C,B,C,"[21, 2, 25, 0, 0]"
+sonnet,PN042-before,authored,NExT-QA,correct,D,D,D,"[20, 0, 0, 0, 2]"
+sonnet,PN042-after,authored,NExT-QA,missing target,E,?,A,"[20, 0, 0, 0, 2]"
+sonnet,PN043-before,authored,NExT-QA,correct,C,C,C,"[19, 0, 30, 6, 0]"
+sonnet,PN043-after,authored,NExT-QA,correct,B,B,B,"[19, 0, 30, 6, 0]"
+sonnet,PN049-before,authored,NExT-QA,correct,B,B,B,"[27, 0, 12, 0, 31]"
+sonnet,PN049-after,authored,NExT-QA,correct,D,D,D,"[27, 0, 12, 0, 31]"
+sonnet,PN065-before,authored,NExT-QA,correct,A,A,A,"[14, 3, 0, 24, 0]"
+sonnet,PN065-after,authored,NExT-QA,correct,C,C,C,"[14, 3, 0, 24, 0]"

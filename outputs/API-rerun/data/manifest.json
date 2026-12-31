@@ -1,0 +1,194 @@
+[
+  {
+    "id": "M01",
+    "kind": "word",
+    "answer": "SUNLIGHT",
+    "sha256": "6a55122c4088c2d49492c11018ab9671add828fc98a4ce1a3cb153c9603b81f0"
+  },
+  {
+    "id": "M02",
+    "kind": "count",
+    "answer": "2,3",
+    "sha256": "fc8bcbdd17cf4a83825a3b42b0626d8393fde1ee9bcf8a4a02d8a086f1e7d2dd"
+  },
+  {
+    "id": "M03",
+    "kind": "code",
+    "answer": "KAVUNELY",
+    "sha256": "6252a8834154babcd141d911b70acee3c28d1273b08460bdd0c29c3a779eeeec"
+  },
+  {
+    "id": "M04",
+    "kind": "split",
+    "answer": "2,3",
+    "sha256": "01d3cb96acfb688454bbc9f8ff6372a101970c566f3ef8eda442ff361788f9bb"
+  },
+  {
+    "id": "M05",
+    "kind": "word",
+    "answer": "BOOKCASE",
+    "sha256": "f4ab0fa60757dd918eaddcc0604bdccefcefc72c292edb7c21f0c743f5c96f3f"
+  },
+  {
+    "id": "M06",
+    "kind": "count",
+    "answer": "4,2",
+    "sha256": "1891a18e21c93bc556efc174f3c26a50fba19a5f19e71a774e9cc605ef3d9c13"
+  },
+  {
+    "id": "M07",
+    "kind": "code",
+    "answer": "KAVUDORU",
+    "sha256": "bb5cdc9fb66e97dacc6cb78026952d5af6ae219b797c9b35734fb0d6fab25733"
+  },
+  {
+    "id": "M08",
+    "kind": "split",
+    "answer": "4,2",
+    "sha256": "5fe834f5892b87d57dcb3747899d23b1518388c01d7d551957c47467ddb47237"
+  },
+  {
+    "id": "M09",
+    "kind": "word",
+    "answer": "STARFISH",
+    "sha256": "54bb25543a2082315ea802d877de37b43a569c02a76b518d5f27739f6bd044fb"
+  },
+  {
+    "id": "M10",
+    "kind": "count",
+    "answer": "3,4",
+    "sha256": "af1a946ce2d0898113d4c3c27bc470a65243518a2cdfc41603fe80bea6d5b94e"
+  },
+  {
+    "id": "M11",
+    "kind": "code",
+    "answer": "TEMONELY",
+    "sha256": "baeb35d1e07b4f6ddff9753e8f03a749246f9599613a57caaf2cc729952ccfa1"
+  },
+  {
+    "id": "M12",
+    "kind": "split",
+    "answer": "3,4",
+    "sha256": "557243298ee18d83f11986802d182c5341929286260b3451968ec36d173a71d8"
+  },
+  {
+    "id": "M13",
+    "kind": "word",
+    "answer": "BLUEBIRD",
+    "sha256": "28d7f80672c6fbae51c42156676b789b5b5d3a98730be0e060b12fecb3f95bd9"
+  },
+  {
+    "id": "M14",
+    "kind": "count",
+    "answer": "5,3",
+    "sha256": "b82542116b171282be44403631c9ac0c5e5e6c4dc469bc3e9c5febacc5049a14"
+  },
+  {
+    "id": "M15",
+    "kind": "code",
+    "answer": "TEMODORU",
+    "sha256": "b1a5804d0a96eaa5862ffd0d85d2cdfb7b86efe2565710c8a9747b241207c4a8"
+  },
+  {
+    "id": "M16",
+    "kind": "split",
+    "answer": "5,3",
+    "sha256": "5b982039e151b7f3ed9270151c0c0449d91780698fdd2a845b965158d5424a70"
+  },
+  {
+    "id": "M17",
+    "kind": "word",
+    "answer": "FOOTBALL",
+    "sha256": "e682152edb44e844e54df75b8438df9269ae82198e6ddbc18cef9ae79b93ef63"
+  },
+  {
+    "id": "M18",
+    "kind": "count",
+    "answer": "3,2",
+    "sha256": "bd8d19a73005829e248e7303bf494b92e5b4dc79133db279c513f2b80b711422"
+  },
+  {
+    "id": "M19",
+    "kind": "code",
+    "answer": "RIXANELY",
+    "sha256": "c7df817c2d85d7a9858132a9661a397d4894e7e5468facc36cb1b267ac752265"
+  },
+  {
+    "id": "M20",
+    "kind": "split",
+    "answer": "3,2",
+    "sha256": "0c1af1570616453c75b82af90ee7b19230f83104eff108d5528cb21cf63c504b"
+  },
+  {
+    "id": "M21",
+    "kind": "word",
+    "answer": "NOTEBOOK",
+    "sha256": "726e05e512c529ddf1c581a40cb47163cb26487840820dd796ad53bd5fabc8f8"
+  },
+  {
+    "id": "M22",
+    "kind": "count",
+    "answer": "2,4",
+    "sha256": "a479153ec4b0f07004b3b5a9fbf00ed7b6bfb1eeb3a94f2e5a19f28fa9e8217a"
+  },
+  {
+    "id": "M23",
+    "kind": "code",
+    "answer": "RIXADORU",
+    "sha256": "1a7f2b9ad44b2bb2e9839cce2a5fe677732cb3a99c12a7b02a3ef73ccc590008"
+  },
+  {
+    "id": "M24",
+    "kind": "split",
+    "answer": "2,4",
+    "sha256": "2eec19f42831a2b119b0b733a13fe46e63719af38e3fccf7981c7543a69482b3"
+  },
+  {
+    "id": "M25",
+    "kind": "word",
+    "answer": "RAINCOAT",
+    "sha256": "678b0f499ba6a52df955bd5602db8e426619c718df53546bef03dfa79c6b4a1f"
+  },
+  {
+    "id": "M26",
+    "kind": "count",
+    "answer": "4,3",
+    "sha256": "e635cfe04ed316686dfe459650335f99f1bb61d8178906426ab2e368be9f0328"
+  },
+  {
+    "id": "M27",
+    "kind": "code",
+    "answer": "PUZENELY",
+    "sha256": "b12590640bd15a5eed2d51ef056e3c848b0a7f6242db6da6205a67fe07b30f6b"
+  },
+  {
+    "id": "M28",
+    "kind": "split",
+    "answer": "4,3",
+    "sha256": "a62c5e6eff4b29f0db49df443fbef8b0f81a67d803aeda7834ddfab2408ab599"
+  },
+  {
+    "id": "M29",
+    "kind": "word",
+    "answer": "SNOWDROP",
+    "sha256": "866e80e2908871431759799b552cd0c5ae3056778f0cfbc62a596873887ab116"
+  },
+  {
+    "id": "M30",
+    "kind": "count",
+    "answer": "3,5",
+    "sha256": "e5caed50e9b8890cb93ea45274505f9cc73be078c037aecebffe669fd3731df0"
+  },
+  {
+    "id": "M31",
+    "kind": "code",
+    "answer": "PUZEDORU",
+    "sha256": "1ca9f5f618a7899bc6ed229c69e4fe79dde2e7108cc535d13eca8aae66e97823"
+  },
+  {
+    "id": "M32",
+    "kind": "split",
+    "answer": "3,5",
+    "sha256": "10f9976671db06f45ad85d2625a4df6c5318c7966a9d0490978102bf210900b7"
+  }
+]

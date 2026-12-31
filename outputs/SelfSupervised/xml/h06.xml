@@ -1,0 +1,33 @@
+<mujoco model="Marble table">
+<option timestep="0.000625" gravity="3.03 0 -9.3303" integrator="implicitfast" cone="elliptic" impratio="5" iterations="50" tolerance="1e-10"/>
+<default><geom condim="6" friction="0.235 0.00018 0.00011" solref=".0028 .45" solimp=".94 .99 .001" /></default>
+<worldbody>
+<geom name="felt" type="box" size=".6 .35 .025" pos="0 0 -.025" solref=".003 .9" />
+<geom name="side0" type="box" size=".60 .024 .037" pos="0 0.374 .022" />
+<geom name="end0" type="box" size=".024 .398 .037" pos="0.624 0 .022" solref=".005 .95"/>
+<geom name="side1" type="box" size=".60 .024 .037" pos="0 -0.374 .022" />
+<geom name="end1" type="box" size=".024 .398 .037" pos="-0.624 0 .022" solref=".005 .95"/>
+<geom name="pin0" type="cylinder" size="0.012 .028" pos="-0.42921 -0.2453 .028"/>
+<geom name="pin1" type="cylinder" size="0.012 .028" pos="-0.41847 -0.06417 .028"/>
+<geom name="pin2" type="cylinder" size="0.012 .028" pos="-0.42162 0.07138 .028"/>
+<geom name="pin3" type="cylinder" size="0.012 .028" pos="-0.42565 0.24446 .028"/>
+<geom name="pin4" type="cylinder" size="0.012 .028" pos="-0.23376 -0.11636 .028"/>
+<geom name="pin5" type="cylinder" size="0.012 .028" pos="-0.22621 0.27901 .028"/>
+<geom name="pin6" type="cylinder" size="0.012 .028" pos="-0.05011 -0.26087 .028"/>
+<geom name="pin7" type="cylinder" size="0.012 .028" pos="-0.05849 -0.06356 .028"/>
+<geom name="pin8" type="cylinder" size="0.012 .028" pos="-0.06263 0.08033 .028"/>
+<geom name="pin9" type="cylinder" size="0.012 .028" pos="-0.05992 0.23142 .028"/>
+<geom name="pin10" type="cylinder" size="0.012 .028" pos="0.12565 -0.26238 .028"/>
+<geom name="pin11" type="cylinder" size="0.012 .028" pos="0.11838 -0.14816 .028"/>
+<geom name="pin12" type="cylinder" size="0.012 .028" pos="0.11451 -0.02746 .028"/>
+<geom name="pin13" type="cylinder" size="0.012 .028" pos="0.11081 0.16557 .028"/>
+<geom name="pin14" type="cylinder" size="0.012 .028" pos="0.1138 0.27956 .028"/>
+<geom name="pin15" type="cylinder" size="0.012 .028" pos="0.27491 -0.21737 .028"/>
+<geom name="pin16" type="cylinder" size="0.012 .028" pos="0.26658 -0.06883 .028"/>
+<geom name="pin17" type="cylinder" size="0.012 .028" pos="0.27758 0.05696 .028"/>
+<geom name="pin18" type="cylinder" size="0.012 .028" pos="0.2845 0.2486 .028"/>
+<body name="red" pos="-.52 -0.24 0.024"><freejoint/><geom name="red" type="sphere" size="0.024" mass=".085" /></body>
+<body name="blue" pos="-.52 -0.07999999999999999 0.024"><freejoint/><geom name="blue" type="sphere" size="0.024" mass=".085" /></body>
+<body name="yellow" pos="-.52 0.08000000000000002 0.024"><freejoint/><geom name="yellow" type="sphere" size="0.024" mass=".085" /></body>
+<body name="white" pos="-.52 0.24 0.024"><freejoint/><geom name="white" type="sphere" size="0.024" mass=".085" /></body>
+</worldbody></mujoco>

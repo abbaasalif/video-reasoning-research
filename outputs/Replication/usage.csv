@@ -1,0 +1,8 @@
+﻿log,results,calls,input_tokens,output_tokens
+gpt,225,225,115261,2776
+programs,2,2,215,381
+actions,64,64,53696,838
+functions,128,229,140633,2664
+reasoning,32,32,23776,46928
+claude,128,128,82208,118654
+claude_low,2,2,1888,2588

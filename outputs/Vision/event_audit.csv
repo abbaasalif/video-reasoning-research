@@ -1,0 +1,85 @@
+id,selector,direction,reference,target,reference_frames,target_frames,actions_seen,original_ok,tuned_ok,original_time_ok,tuned_time_ok,answer,original,tuned,original_time,tuned_time
+v00b,uniform,before,Mixing something with something,Pouring something from something into something,2,3,4,0,1,0,0,A,B,A,C,C
+v00b,simulation,before,Mixing something with something,Pouring something from something into something,2,3,4,0,1,0,0,A,B,A,C,C
+v00b,adapter,before,Mixing something with something,Pouring something from something into something,2,3,4,0,1,0,0,A,B,A,C,C
+v00a,uniform,after,Mixing something with something,Hitting something against/with something,2,1,4,0,0,0,0,C,B,B,B,B
+v00a,simulation,after,Mixing something with something,Hitting something against/with something,2,1,4,0,0,0,0,C,B,B,B,B
+v00a,adapter,after,Mixing something with something,Hitting something against/with something,2,1,4,0,0,0,0,C,B,B,B,B
+v01b,uniform,before,Writing or drawing something on a piece of paper,Opening something,4,1,4,1,1,0,0,A,A,A,C,C
+v01b,simulation,before,Writing or drawing something on a piece of paper,Opening something,4,1,4,1,1,0,0,A,A,A,C,C
+v01b,adapter,before,Writing or drawing something on a piece of paper,Opening something,4,1,4,1,1,0,0,A,A,A,C,C
+v01a,uniform,after,Writing or drawing something on a piece of paper,Showing something to the camera,4,3,4,0,0,0,0,B,A,A,C,C
+v01a,simulation,after,Writing or drawing something on a piece of paper,Showing something to the camera,4,3,4,0,1,0,0,B,A,B,C,C
+v01a,adapter,after,Writing or drawing something on a piece of paper,Showing something to the camera,4,3,4,1,1,0,0,B,B,B,C,C
+v04b,uniform,before,Unplugging something from something,Putting something on top of something,2,2,4,1,1,0,0,A,A,A,C,C
+v04b,simulation,before,Unplugging something from something,Putting something on top of something,1,2,4,1,1,0,0,A,A,A,C,C
+v04b,adapter,before,Unplugging something from something,Putting something on top of something,2,2,4,1,1,0,0,A,A,A,C,C
+v04a,uniform,after,Unplugging something from something,Putting something into something,2,4,4,0,0,0,0,B,A,A,C,C
+v04a,simulation,after,Unplugging something from something,Putting something into something,1,4,4,0,0,0,0,B,A,A,C,C
+v04a,adapter,after,Unplugging something from something,Putting something into something,2,4,4,0,0,0,0,B,A,A,C,C
+v06b,uniform,before,Rotating something,Turning something on,4,1,4,0,0,0,0,B,A,A,C,C
+v06b,simulation,before,Rotating something,Turning something on,4,0,2,0,0,0,0,B,A,A,C,C
+v06b,adapter,before,Rotating something,Turning something on,4,1,4,0,0,0,0,B,A,A,C,C
+v06a,uniform,after,Rotating something,Putting something on top of something,4,2,4,1,1,0,0,A,A,A,C,C
+v06a,simulation,after,Rotating something,Putting something on top of something,4,2,2,1,1,0,0,A,A,A,C,C
+v06a,adapter,after,Rotating something,Putting something on top of something,4,2,4,1,1,0,0,A,A,A,C,C
+v17b,uniform,before,Putting something into something,Opening something,1,2,4,0,0,0,0,A,B,B,C,C
+v17b,simulation,before,Putting something into something,Opening something,1,2,4,0,0,0,0,A,B,B,C,C
+v17b,adapter,before,Putting something into something,Opening something,1,2,4,0,0,0,0,A,B,B,C,C
+v17a,uniform,after,Putting something into something,Taking something out of something,1,1,4,1,1,0,0,B,B,B,C,C
+v17a,simulation,after,Putting something into something,Taking something out of something,1,2,4,1,1,0,0,B,B,B,C,C
+v17a,adapter,after,Putting something into something,Taking something out of something,1,1,4,1,1,0,0,B,B,B,C,C
+v19b,uniform,before,Juggling something,Hitting something against/with something,2,1,3,0,0,1,1,C,A,A,C,C
+v19b,simulation,before,Juggling something,Hitting something against/with something,1,1,3,0,0,1,1,C,A,A,C,C
+v19b,adapter,before,Juggling something,Hitting something against/with something,2,1,3,0,0,1,1,C,A,A,C,C
+v19a,uniform,after,Juggling something,Putting something into something,2,1,3,1,1,0,0,A,A,A,C,C
+v19a,simulation,after,Juggling something,Putting something into something,1,2,3,1,1,0,0,A,A,A,C,C
+v19a,adapter,after,Juggling something,Putting something into something,2,1,3,1,1,0,0,A,A,A,C,C
+v21b,uniform,before,Breaking something,Shuffling objects,3,2,4,0,0,1,1,C,A,A,C,C
+v21b,simulation,before,Breaking something,Shuffling objects,3,3,4,0,0,1,1,C,A,A,C,C
+v21b,adapter,before,Breaking something,Shuffling objects,3,2,4,0,0,1,1,C,A,A,C,C
+v21a,uniform,after,Breaking something,Putting something into something,3,1,4,1,1,1,1,A,A,A,A,A
+v21a,simulation,after,Breaking something,Putting something into something,3,1,4,1,1,1,1,A,A,A,A,A
+v21a,adapter,after,Breaking something,Putting something into something,3,1,4,1,1,1,1,A,A,A,A,A
+v26b,uniform,before,Closing something,Putting something into something,0,2,3,0,0,0,0,B,A,A,C,C
+v26b,simulation,before,Closing something,Putting something into something,0,2,3,0,0,0,0,B,A,A,C,C
+v26b,adapter,before,Closing something,Putting something into something,0,2,3,0,0,0,0,B,A,A,C,C
+v26a,uniform,after,Closing something,Taking something out of something,0,1,3,1,1,1,1,C,C,C,C,C
+v26a,simulation,after,Closing something,Taking something out of something,0,1,3,1,1,1,1,C,C,C,C,C
+v26a,adapter,after,Closing something,Taking something out of something,0,1,3,1,1,1,1,C,C,C,C,C
+v27b,uniform,before,Shuffling objects,Putting something into something,2,1,4,1,1,0,0,A,A,A,C,C
+v27b,simulation,before,Shuffling objects,Putting something into something,3,1,4,1,1,0,0,A,A,A,C,C
+v27b,adapter,before,Shuffling objects,Putting something into something,2,1,4,1,1,0,0,A,A,A,C,C
+v27a,uniform,after,Shuffling objects,Mixing something with something,2,3,4,0,0,0,0,B,A,A,C,C
+v27a,simulation,after,Shuffling objects,Mixing something with something,3,2,4,0,0,0,0,B,A,A,C,C
+v27a,adapter,after,Shuffling objects,Mixing something with something,2,2,4,0,0,0,0,B,A,A,C,C
+v34b,uniform,before,Opening something,Putting something on top of something,2,2,4,0,0,0,0,B,A,A,C,C
+v34b,simulation,before,Opening something,Putting something on top of something,1,2,3,0,0,0,0,B,A,A,C,C
+v34b,adapter,before,Opening something,Putting something on top of something,2,2,4,0,0,0,0,B,A,A,C,C
+v34a,uniform,after,Opening something,Putting something into something,2,1,4,1,1,0,0,A,A,A,C,C
+v34a,simulation,after,Opening something,Putting something into something,1,1,3,1,1,0,0,A,A,A,C,C
+v34a,adapter,after,Opening something,Putting something into something,2,1,4,1,1,0,0,A,A,A,C,C
+v40b,uniform,before,Lifting something and placing it back down,Opening something,1,1,3,0,0,0,0,C,A,A,B,B
+v40b,simulation,before,Lifting something and placing it back down,Opening something,1,0,2,0,0,0,0,C,A,A,B,B
+v40b,adapter,before,Lifting something and placing it back down,Opening something,1,1,3,0,0,0,0,C,A,A,B,B
+v40a,uniform,after,Lifting something and placing it back down,Turning something on,1,0,3,0,0,0,0,A,B,B,B,B
+v40a,simulation,after,Lifting something and placing it back down,Turning something on,1,0,2,0,0,0,0,A,B,B,B,B
+v40a,adapter,after,Lifting something and placing it back down,Turning something on,1,0,3,0,0,0,0,A,B,B,B,B
+v41b,uniform,before,Opening something,Tearing something into pieces,1,0,3,0,0,1,1,B,A,A,B,B
+v41b,simulation,before,Opening something,Tearing something into pieces,2,1,4,0,0,1,1,B,A,A,B,B
+v41b,adapter,before,Opening something,Tearing something into pieces,1,0,3,0,0,1,1,B,A,A,B,B
+v41a,uniform,after,Opening something,Covering something with something,1,1,3,1,1,0,0,A,A,A,B,B
+v41a,simulation,after,Opening something,Covering something with something,2,1,4,1,1,0,0,A,A,A,B,B
+v41a,adapter,after,Opening something,Covering something with something,1,1,3,1,1,0,0,A,A,A,B,B
+v48b,uniform,before,Unplugging something from something,Rotating something,2,4,4,1,0,0,0,A,A,B,C,C
+v48b,simulation,before,Unplugging something from something,Rotating something,2,4,3,1,1,0,0,A,A,A,C,C
+v48b,adapter,before,Unplugging something from something,Rotating something,2,4,3,1,1,0,0,A,A,A,C,C
+v48a,uniform,after,Unplugging something from something,Turning something on,2,1,4,0,0,0,0,B,C,C,C,C
+v48a,simulation,after,Unplugging something from something,Turning something on,2,0,3,0,0,0,0,B,A,A,C,C
+v48a,adapter,after,Unplugging something from something,Turning something on,2,0,3,0,0,0,0,B,C,C,C,C
+v52b,uniform,before,Covering something with something,Turning something on,5,0,1,1,1,0,0,A,A,A,C,C
+v52b,simulation,before,Covering something with something,Turning something on,6,0,1,1,1,0,0,A,A,A,C,C
+v52b,adapter,before,Covering something with something,Turning something on,5,0,1,1,1,0,0,A,A,A,C,C
+v52a,uniform,after,Covering something with something,Turning something off,5,0,1,0,0,0,0,C,B,B,A,A
+v52a,simulation,after,Covering something with something,Turning something off,6,0,1,0,0,0,0,C,B,B,A,A
+v52a,adapter,after,Covering something with something,Turning something off,5,0,1,0,0,0,0,C,A,B,A,A

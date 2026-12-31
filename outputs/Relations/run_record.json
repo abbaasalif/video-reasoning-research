@@ -1,0 +1,116 @@
+{
+ "study": "E37 Relations",
+ "date": "2026-12-29",
+ "status": "complete",
+ "released": true,
+ "active_assignments_after_release": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+ "gpu": "NVIDIA L4",
+ "batch": 8,
+ "dtype": "torch.bfloat16",
+ "weights_frozen": true,
+ "training": false,
+ "cache": false,
+ "attention": "sdpa",
+ "allocation": "The initial CLI allocation did not produce a live assignment. The Colab interface assigned an L4. The actual device was checked before uploading the 149 study inputs.",
+ "session_count": 1,
+ "resumes": 0,
+ "reruns": 0,
+ "missing": 0,
+ "recordings": 144,
+ "decisions": 94464,
+ "decisions_per_recording": 656,
+ "image_and_text": 89280,
+ "text_only": 5184,
+ "images_per_visual_decision": 15,
+ "start_utc": "2026-12-29T19:05:41.272+00:00",
+ "finish_utc_approx": "2026-12-29T22:15:51.141+00:00",
+ "elapsed_seconds": 11409.86874461174,
+ "peak_gpu_gb_decimal": 4.824303104,
+ "compute_units": {
+  "before": 225.83,
+  "after": 217.06,
+  "difference": 8.77,
+  "observed_hourly_rate": 2.73,
+  "rate_times_reader_hours": 8.652,
+  "note": "The balance difference is approximate and can include allocation, weight download, transfer and reporting delay."
+ },
+ "checkpoint_note": "Each listed archive prefix was verified locally and every recording matched its final member. The members digest is over the individual SHA-256 values in order, each followed by a newline.",
+ "local_prefix_checks": [
+  {
+   "through": 24,
+   "verified_utc": "2026-12-29T19:40:55.067182+00:00",
+   "members": "dba9b25c8c3b00a7c5f226cc8f2ec2b59df5c68cee91c07e4e00b4d8f000a946"
+  },
+  {
+   "through": 36,
+   "verified_utc": "2026-12-29T19:53:31.488599+00:00",
+   "members": "43eb6677273f77d239dcb385ad2475009be01f40ccd60fc798359d40afb247d0"
+  },
+  {
+   "through": 48,
+   "verified_utc": "2026-12-29T20:09:27.540678+00:00",
+   "members": "821cc855671b30caede2fc2956394b67c40680558a3a8f1f25b5b4766cb9bf0e"
+  },
+  {
+   "through": 60,
+   "verified_utc": "2026-12-29T20:25:34.389261+00:00",
+   "members": "c9d559c0845cd4c5cd47cd0f072444a1c1f8a3abb0fe643f53d43596fb0e6d10"
+  },
+  {
+   "through": 64,
+   "verified_utc": "2026-12-29T20:30:49.486613+00:00",
+   "members": "57d285425720225d9d57eb8d2719a1d2a01a12d3a2e10ac50067a6d137626cf6"
+  },
+  {
+   "through": 68,
+   "verified_utc": "2026-12-29T20:35:45.472342+00:00",
+   "members": "7f98db1f6cdabada2a10670d70d92de3259242a94410b59658b338c1105c3f64"
+  },
+  {
+   "through": 72,
+   "verified_utc": "2026-12-29T20:41:22.320760+00:00",
+   "members": "e41ffdb3fc75af6307a4417859a8e66f9c5ac05aad66abe59c3588aaaf2f16a2"
+  },
+  {
+   "through": 84,
+   "verified_utc": "2026-12-29T20:57:31.589613+00:00",
+   "members": "c3e15aa3f8de6f7c4248038bd02a822a79eb3ddb6423e6b469e1c6af511dbf60"
+  },
+  {
+   "through": 96,
+   "verified_utc": "2026-12-29T21:13:52.490469+00:00",
+   "members": "7d0cbd8c467f65cf6b51d1a4d0d81ac761b6fce624e2a87d7dc85318e956cbea"
+  },
+  {
+   "through": 108,
+   "verified_utc": "2026-12-29T21:29:25.566137+00:00",
+   "members": "5c762a2b59a7bd5d466c3ce25786c5cc2f16c9dbc6c09ecf850dfbe317e312a5"
+  },
+  {
+   "through": 120,
+   "verified_utc": "2026-12-29T21:45:39.458553+00:00",
+   "members": "fd55211dc550f2c38a1499788966ac81f44135889ef0ff9f516a10c3ce73f99b"
+  },
+  {
+   "through": 132,
+   "verified_utc": "2026-12-29T22:01:02.832638+00:00",
+   "members": "e55b511f017a0529d9ac6383a77092a5f49c682358cecba930fd3840030f2472"
+  },
+  {
+   "through": 144,
+   "verified_utc": "2026-12-29T22:17:04.195390+00:00",
+   "members": "dbaba645525612130da508ae573b90b739a1374a02e8526300f803922c9db519"
+  }
+ ],
+ "exploratory_binding_lock": "2026-12-29T19:36:08.757416+00:00",
+ "first_24_done_utc_approx": "2026-12-29T19:37:06.872+00:00",
+ "primary_plan_sha256": "9f20df82b7ed89bdad56b56e7e729d55a51e328e4687b77db6f2222cc671f17a",
+ "input_lock_sha256": "c71a353a24b2147296dd55edc4520c8d30c524740f32a4ae55e3b189dd64827e",
+ "predictions_sha256": "2561faf0543e84cb2ae6264fd471d81e94cf5c2ec50f89e8cf6915c916ab64e6",
+ "raw_member_digests": "receipt.json",
+ "evidence_archive": "raw/block01.zip through raw/block12.zip",
+ "colab_metadata": "runtime.json",
+ "console": "run.log"
+}

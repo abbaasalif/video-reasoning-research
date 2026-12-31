@@ -1,0 +1,6 @@
+{"utc": "2026-12-28T03:45:35.436427+00:00", "tag": "v00x  plan", "status": 429, "reason": "insufficient_quota", "attempt": 1}
+{"utc": "2026-12-28T05:04:44.105618+00:00", "tag": "v00x  plan", "status": 429, "reason": "insufficient_quota", "attempt": 1}
+{"utc": "2026-12-28T16:50:28.912651+00:00", "tag": "v08x  repeat", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-28T16:57:27.500077+00:00", "tag": "v25x  active", "status": 503, "reason": "service_unavailable_error", "attempt": 1}
+{"utc": "2026-12-28T16:57:34.663302+00:00", "tag": "v25x  active", "status": 503, "reason": "service_unavailable_error", "attempt": 2}
+{"utc": "2026-12-28T16:57:58.355547+00:00", "tag": "v28y  swap", "status": 503, "reason": "service_unavailable_error", "attempt": 1}

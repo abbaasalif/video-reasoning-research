@@ -1,0 +1,3 @@
+split,n,events,types,both_repeat,moving,min_sec,median_sec,max_sec,near_old,old_match,old_distance,near_new,new_match,new_distance
+development,16,62,20,3,2,11.0,21.468344921013447,35.03195258435151,D013,train-sheet-video_3590,0.34074,D008,F086,0.35556
+test,160,647,41,29,19,9.018746833305185,27.29652935395756,35.06432904473035,F068,E38-O246,0.29136,F068,F070,0.35556

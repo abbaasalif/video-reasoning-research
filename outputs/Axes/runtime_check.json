@@ -1,0 +1,26 @@
+{
+ "identical_environment": [
+  "gpu",
+  "python",
+  "torch",
+  "transformers",
+  "pillow",
+  "attention",
+  "batch",
+  "choice_ids",
+  "training",
+  "cache",
+  "dtype",
+  "model",
+  "revision",
+  "hashes"
+ ],
+ "recordings_original": 96,
+ "recordings_resumed": 64,
+ "common_text_prompts": 32,
+ "common_text_decisions": 5120,
+ "max_logit_difference": 0.0,
+ "prompts_with_changed_choice": 0,
+ "prompts_with_different_raw_outputs": 0,
+ "scope": "Repeated text-only questions provide a technical cross-check. Visual questions cover different recordings on either side of the recovery boundary."
+}

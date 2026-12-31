@@ -1,0 +1,4 @@
+{"utc": "2026-12-26T03:01:31.254467+00:00", "tag": "S08F-after S08F ordered", "status": 429, "reason": "insufficient_quota", "attempt": 1}
+{"utc": "2026-12-26T04:13:32.171964+00:00", "tag": "S01R-between S01R ordered", "status": 429, "reason": "insufficient_quota", "attempt": 1}
+{"utc": "2026-12-26T06:55:58.720506+00:00", "tag": "S24R-repeat S24R lookup", "status": 503, "reason": "service_unavailable_error", "attempt": 1}
+{"utc": "2026-12-26T06:59:36.401963+00:00", "tag": "S24F-repeat S24F ordered", "status": 503, "reason": "service_unavailable_error", "attempt": 1}

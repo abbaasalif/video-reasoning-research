@@ -1,0 +1,2571 @@
+tag,id,slot,style,part,prefix,reply,stop
+qwen,D001,0,phrase,amount,,start time,eos
+qwen,D001,1,phrase,order,,smaller,eos
+qwen,D001,2,phrase,joint,,smaller by duration,eos
+qwen,D001,3,phrase,min,smaller, by duration,eos
+qwen,D001,4,phrase,max,larger, by duration,eos
+qwen,D001,5,phrase,amount,,start time,eos
+qwen,D001,6,phrase,order,,larger,eos
+qwen,D001,7,phrase,joint,,smaller by duration,eos
+qwen,D001,8,phrase,min,smaller, by duration,eos
+qwen,D001,9,phrase,max,larger, by duration,eos
+qwen,D001,10,phrase,amount,,duration,eos
+qwen,D001,11,phrase,order,,smaller,eos
+qwen,D001,12,phrase,joint,,smaller by duration,eos
+qwen,D001,13,phrase,min,smaller, by duration,eos
+qwen,D001,14,phrase,max,larger, by duration,eos
+qwen,D001,15,phrase,amount,,finish time,eos
+qwen,D001,16,phrase,order,,larger,eos
+qwen,D001,17,phrase,joint,,smaller by count,eos
+qwen,D001,18,phrase,min,smaller, by count,eos
+qwen,D001,19,phrase,max,larger, by duration,eos
+qwen,D001,20,phrase,amount,,duration,eos
+qwen,D001,21,phrase,order,,smaller,eos
+qwen,D001,22,phrase,joint,,smaller by duration,eos
+qwen,D001,23,phrase,min,smaller, by duration,eos
+qwen,D001,24,phrase,max,larger," by 213-257= -44, smaller by 206",cap
+qwen,D001,25,phrase,amount,,duration,eos
+qwen,D001,26,phrase,order,,larger,eos
+qwen,D001,27,phrase,joint,,smaller by count,eos
+qwen,D001,28,phrase,min,smaller, by count,eos
+qwen,D001,29,phrase,max,larger, by count,eos
+qwen,D001,30,phrase,amount,,duration,eos
+qwen,D001,31,phrase,order,,smaller,eos
+qwen,D001,32,phrase,joint,,smaller by count,eos
+qwen,D001,33,phrase,min,smaller, by count,eos
+qwen,D001,34,phrase,max,larger, by 213-257= -44,eos
+qwen,D001,35,phrase,amount,,count,eos
+qwen,D001,36,phrase,order,,larger,eos
+qwen,D001,37,phrase,joint,,larger by count,eos
+qwen,D001,38,phrase,min,smaller, by count,eos
+qwen,D001,39,phrase,max,larger, by count,eos
+qwen,D001,40,sentence,amount,,Use the start time.,eos
+qwen,D001,41,sentence,order,,Use the smaller value.,eos
+qwen,D001,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D001,43,sentence,min,Use the smaller, start time.,eos
+qwen,D001,44,sentence,max,Use the larger, duration.,eos
+qwen,D001,45,sentence,amount,,Use the start time.,eos
+qwen,D001,46,sentence,order,,Use the larger value.,eos
+qwen,D001,47,sentence,joint,,Use the smaller finish time.,eos
+qwen,D001,48,sentence,min,Use the smaller, finish time.,eos
+qwen,D001,49,sentence,max,Use the larger, start time.,eos
+qwen,D001,50,sentence,amount,,Use the finish time.,eos
+qwen,D001,51,sentence,order,,Use the smaller value.,eos
+qwen,D001,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D001,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D001,54,sentence,max,Use the larger, duration.,eos
+qwen,D001,55,sentence,amount,,Use the finish time.,eos
+qwen,D001,56,sentence,order,,Use the larger value.,eos
+qwen,D001,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D001,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D001,59,sentence,max,Use the larger, finish time.,eos
+qwen,D001,60,sentence,amount,,Use duration.,eos
+qwen,D001,61,sentence,order,,Use the smaller value.,eos
+qwen,D001,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D001,63,sentence,min,Use the smaller, duration.,eos
+qwen,D001,64,sentence,max,Use the larger, duration.,eos
+qwen,D001,65,sentence,amount,,Use duration.,eos
+qwen,D001,66,sentence,order,,Use the larger value.,eos
+qwen,D001,67,sentence,joint,,Use the smaller count.,eos
+qwen,D001,68,sentence,min,Use the smaller, count.,eos
+qwen,D001,69,sentence,max,Use the larger, duration.,eos
+qwen,D001,70,sentence,amount,,Use duration.,eos
+qwen,D001,71,sentence,order,,Use the smaller value.,eos
+qwen,D001,72,sentence,joint,,Use the smaller count.,eos
+qwen,D001,73,sentence,min,Use the smaller, count.,eos
+qwen,D001,74,sentence,max,Use the larger, count.,eos
+qwen,D001,75,sentence,amount,,Use the count.,eos
+qwen,D001,76,sentence,order,,Use the larger value.,eos
+qwen,D001,77,sentence,joint,,Use the smaller count.,eos
+qwen,D001,78,sentence,min,Use the smaller, count.,eos
+qwen,D001,79,sentence,max,Use the larger, count.,eos
+qwen,D002,0,phrase,amount,,start time,eos
+qwen,D002,1,phrase,order,,smaller,eos
+qwen,D002,2,phrase,joint,,smaller by duration,eos
+qwen,D002,3,phrase,min,smaller, by duration,eos
+qwen,D002,4,phrase,max,larger, by duration,eos
+qwen,D002,5,phrase,amount,,start time,eos
+qwen,D002,6,phrase,order,,larger,eos
+qwen,D002,7,phrase,joint,,smaller by count,eos
+qwen,D002,8,phrase,min,smaller, by count,eos
+qwen,D002,9,phrase,max,larger, by duration,eos
+qwen,D002,10,phrase,amount,,finish time,eos
+qwen,D002,11,phrase,order,,smaller,eos
+qwen,D002,12,phrase,joint,,smaller by duration,eos
+qwen,D002,13,phrase,min,smaller, by duration,eos
+qwen,D002,14,phrase,max,larger, by duration,eos
+qwen,D002,15,phrase,amount,,finish time,eos
+qwen,D002,16,phrase,order,,larger,eos
+qwen,D002,17,phrase,joint,,larger by duration,eos
+qwen,D002,18,phrase,min,smaller, by count,eos
+qwen,D002,19,phrase,max,larger, by duration,eos
+qwen,D002,20,phrase,amount,,duration,eos
+qwen,D002,21,phrase,order,,smaller,eos
+qwen,D002,22,phrase,joint,,smaller by duration,eos
+qwen,D002,23,phrase,min,smaller, by duration,eos
+qwen,D002,24,phrase,max,larger, by count,eos
+qwen,D002,25,phrase,amount,,duration,eos
+qwen,D002,26,phrase,order,,larger,eos
+qwen,D002,27,phrase,joint,,larger by count,eos
+qwen,D002,28,phrase,min,smaller, by count,eos
+qwen,D002,29,phrase,max,larger, by count,eos
+qwen,D002,30,phrase,amount,,count,eos
+qwen,D002,31,phrase,order,,smaller,eos
+qwen,D002,32,phrase,joint,,smaller by count,eos
+qwen,D002,33,phrase,min,smaller, by count,eos
+qwen,D002,34,phrase,max,larger, by count,eos
+qwen,D002,35,phrase,amount,,count,eos
+qwen,D002,36,phrase,order,,larger,eos
+qwen,D002,37,phrase,joint,,larger by count,eos
+qwen,D002,38,phrase,min,smaller, by count,eos
+qwen,D002,39,phrase,max,larger, by count,eos
+qwen,D002,40,sentence,amount,,Use the start time.,eos
+qwen,D002,41,sentence,order,,Use the smaller value.,eos
+qwen,D002,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D002,43,sentence,min,Use the smaller, start time.,eos
+qwen,D002,44,sentence,max,Use the larger, duration.,eos
+qwen,D002,45,sentence,amount,,Use the start time.,eos
+qwen,D002,46,sentence,order,,Use the larger value.,eos
+qwen,D002,47,sentence,joint,,Use the smaller count.,eos
+qwen,D002,48,sentence,min,Use the smaller, duration.,eos
+qwen,D002,49,sentence,max,Use the larger, start time.,eos
+qwen,D002,50,sentence,amount,,Use the finish time.,eos
+qwen,D002,51,sentence,order,,Use the smaller value.,eos
+qwen,D002,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D002,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D002,54,sentence,max,Use the larger, duration.,eos
+qwen,D002,55,sentence,amount,,Use the finish time.,eos
+qwen,D002,56,sentence,order,,Use the larger value.,eos
+qwen,D002,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D002,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D002,59,sentence,max,Use the larger, finish time.,eos
+qwen,D002,60,sentence,amount,,Use the duration.,eos
+qwen,D002,61,sentence,order,,Use the smaller value.,eos
+qwen,D002,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D002,63,sentence,min,Use the smaller, duration.,eos
+qwen,D002,64,sentence,max,Use the larger, duration.,eos
+qwen,D002,65,sentence,amount,,Use the duration.,eos
+qwen,D002,66,sentence,order,,Use the larger value.,eos
+qwen,D002,67,sentence,joint,,Use the smaller count.,eos
+qwen,D002,68,sentence,min,Use the smaller, count.,eos
+qwen,D002,69,sentence,max,Use the larger, duration.,eos
+qwen,D002,70,sentence,amount,,Use the count.,eos
+qwen,D002,71,sentence,order,,Use the smaller value.,eos
+qwen,D002,72,sentence,joint,,Use the smaller count.,eos
+qwen,D002,73,sentence,min,Use the smaller, count.,eos
+qwen,D002,74,sentence,max,Use the larger, count.,eos
+qwen,D002,75,sentence,amount,,Use the count.,eos
+qwen,D002,76,sentence,order,,Use the larger value.,eos
+qwen,D002,77,sentence,joint,,Use the smaller count.,eos
+qwen,D002,78,sentence,min,Use the smaller, count.,eos
+qwen,D002,79,sentence,max,Use the larger, count.,eos
+qwen,D003,0,phrase,amount,,start time,eos
+qwen,D003,1,phrase,order,,smaller,eos
+qwen,D003,2,phrase,joint,,smaller by start time,eos
+qwen,D003,3,phrase,min,smaller, by start time,eos
+qwen,D003,4,phrase,max,larger, by duration,eos
+qwen,D003,5,phrase,amount,,start time,eos
+qwen,D003,6,phrase,order,,larger,eos
+qwen,D003,7,phrase,joint,,smaller by count,eos
+qwen,D003,8,phrase,min,smaller, by count,eos
+qwen,D003,9,phrase,max,larger, by duration,eos
+qwen,D003,10,phrase,amount,,finish time,eos
+qwen,D003,11,phrase,order,,smaller,eos
+qwen,D003,12,phrase,joint,,smaller by count,eos
+qwen,D003,13,phrase,min,smaller, by count,eos
+qwen,D003,14,phrase,max,larger, by count,eos
+qwen,D003,15,phrase,amount,,finish time,eos
+qwen,D003,16,phrase,order,,larger,eos
+qwen,D003,17,phrase,joint,,larger by duration,eos
+qwen,D003,18,phrase,min,smaller, by count,eos
+qwen,D003,19,phrase,max,larger, by duration,eos
+qwen,D003,20,phrase,amount,,duration,eos
+qwen,D003,21,phrase,order,,smaller,eos
+qwen,D003,22,phrase,joint,,smaller by count,eos
+qwen,D003,23,phrase,min,smaller, by count,eos
+qwen,D003,24,phrase,max,larger, followed by duration,eos
+qwen,D003,25,phrase,amount,,duration,eos
+qwen,D003,26,phrase,order,,larger,eos
+qwen,D003,27,phrase,joint,,smaller by count,eos
+qwen,D003,28,phrase,min,smaller, by count,eos
+qwen,D003,29,phrase,max,larger, by count,eos
+qwen,D003,30,phrase,amount,,count,eos
+qwen,D003,31,phrase,order,,smaller,eos
+qwen,D003,32,phrase,joint,,smaller by count,eos
+qwen,D003,33,phrase,min,smaller, by count,eos
+qwen,D003,34,phrase,max,larger, followed by the quantity count,eos
+qwen,D003,35,phrase,amount,,count,eos
+qwen,D003,36,phrase,order,,larger,eos
+qwen,D003,37,phrase,joint,,smaller by count,eos
+qwen,D003,38,phrase,min,smaller, by count,eos
+qwen,D003,39,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D003,40,sentence,amount,,Use the start time.,eos
+qwen,D003,41,sentence,order,,Use the smaller value.,eos
+qwen,D003,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D003,43,sentence,min,Use the smaller, start time.,eos
+qwen,D003,44,sentence,max,Use the larger, duration.,eos
+qwen,D003,45,sentence,amount,,Use the start time.,eos
+qwen,D003,46,sentence,order,,Use the larger value.,eos
+qwen,D003,47,sentence,joint,,Use the smaller start time.,eos
+qwen,D003,48,sentence,min,Use the smaller, start time.,eos
+qwen,D003,49,sentence,max,Use the larger, start time.,eos
+qwen,D003,50,sentence,amount,,Use the finish time.,eos
+qwen,D003,51,sentence,order,,Use the smaller value.,eos
+qwen,D003,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D003,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D003,54,sentence,max,Use the larger, finish time.,eos
+qwen,D003,55,sentence,amount,,Use the finish time.,eos
+qwen,D003,56,sentence,order,,Use the larger value.,eos
+qwen,D003,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D003,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D003,59,sentence,max,Use the larger, finish time.,eos
+qwen,D003,60,sentence,amount,,Use duration.,eos
+qwen,D003,61,sentence,order,,Use the smaller value.,eos
+qwen,D003,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D003,63,sentence,min,Use the smaller, duration.,eos
+qwen,D003,64,sentence,max,Use the larger, duration.,eos
+qwen,D003,65,sentence,amount,,Use duration.,eos
+qwen,D003,66,sentence,order,,Use the larger value.,eos
+qwen,D003,67,sentence,joint,,Use the smaller count.,eos
+qwen,D003,68,sentence,min,Use the smaller, count.,eos
+qwen,D003,69,sentence,max,Use the larger, duration.,eos
+qwen,D003,70,sentence,amount,,Use the count.,eos
+qwen,D003,71,sentence,order,,Use the smaller value.,eos
+qwen,D003,72,sentence,joint,,Use the smaller count.,eos
+qwen,D003,73,sentence,min,Use the smaller, count.,eos
+qwen,D003,74,sentence,max,Use the larger, count.,eos
+qwen,D003,75,sentence,amount,,Use the count.,eos
+qwen,D003,76,sentence,order,,Use the larger value.,eos
+qwen,D003,77,sentence,joint,,Use the smaller count.,eos
+qwen,D003,78,sentence,min,Use the smaller, count.,eos
+qwen,D003,79,sentence,max,Use the larger, count.,eos
+qwen,D004,0,phrase,amount,,start time,eos
+qwen,D004,1,phrase,order,,smaller,eos
+qwen,D004,2,phrase,joint,,smaller by duration,eos
+qwen,D004,3,phrase,min,smaller, by duration,eos
+qwen,D004,4,phrase,max,larger, by duration,eos
+qwen,D004,5,phrase,amount,,start time,eos
+qwen,D004,6,phrase,order,,larger,eos
+qwen,D004,7,phrase,joint,,larger by duration,eos
+qwen,D004,8,phrase,min,smaller, by duration,eos
+qwen,D004,9,phrase,max,larger, by duration,eos
+qwen,D004,10,phrase,amount,,finish time,eos
+qwen,D004,11,phrase,order,,smaller,eos
+qwen,D004,12,phrase,joint,,smaller by finish time,eos
+qwen,D004,13,phrase,min,smaller, by finish time,eos
+qwen,D004,14,phrase,max,larger, by duration,eos
+qwen,D004,15,phrase,amount,,finish time,eos
+qwen,D004,16,phrase,order,,larger,eos
+qwen,D004,17,phrase,joint,,larger by duration,eos
+qwen,D004,18,phrase,min,smaller, by duration,eos
+qwen,D004,19,phrase,max,larger, by finish time,eos
+qwen,D004,20,phrase,amount,,duration,eos
+qwen,D004,21,phrase,order,,smaller,eos
+qwen,D004,22,phrase,joint,,smaller by duration,eos
+qwen,D004,23,phrase,min,smaller, by duration,eos
+qwen,D004,24,phrase,max,larger, followed by duration,eos
+qwen,D004,25,phrase,amount,,duration,eos
+qwen,D004,26,phrase,order,,larger,eos
+qwen,D004,27,phrase,joint,,larger by count,eos
+qwen,D004,28,phrase,min,smaller, by count,eos
+qwen,D004,29,phrase,max,larger, by count,eos
+qwen,D004,30,phrase,amount,,duration,eos
+qwen,D004,31,phrase,order,,smaller,eos
+qwen,D004,32,phrase,joint,,smaller by count,eos
+qwen,D004,33,phrase,min,smaller, by count,eos
+qwen,D004,34,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D004,35,phrase,amount,,count,eos
+qwen,D004,36,phrase,order,,larger,eos
+qwen,D004,37,phrase,joint,,larger by count,eos
+qwen,D004,38,phrase,min,smaller, by count,eos
+qwen,D004,39,phrase,max,larger, by count,eos
+qwen,D004,40,sentence,amount,,Use the start time.,eos
+qwen,D004,41,sentence,order,,Use the smaller value.,eos
+qwen,D004,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D004,43,sentence,min,Use the smaller, start time.,eos
+qwen,D004,44,sentence,max,Use the larger, finish time.,eos
+qwen,D004,45,sentence,amount,,Use the start time.,eos
+qwen,D004,46,sentence,order,,Use the larger value.,eos
+qwen,D004,47,sentence,joint,,Use the smaller finish time.,eos
+qwen,D004,48,sentence,min,Use the smaller, start time.,eos
+qwen,D004,49,sentence,max,Use the larger, start time.,eos
+qwen,D004,50,sentence,amount,,Use the finish time.,eos
+qwen,D004,51,sentence,order,,Use the smaller value.,eos
+qwen,D004,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D004,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D004,54,sentence,max,Use the larger, finish time.,eos
+qwen,D004,55,sentence,amount,,Use the finish time.,eos
+qwen,D004,56,sentence,order,,Use the larger value.,eos
+qwen,D004,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D004,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D004,59,sentence,max,Use the larger, finish time.,eos
+qwen,D004,60,sentence,amount,,Use duration.,eos
+qwen,D004,61,sentence,order,,Use the smaller value.,eos
+qwen,D004,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D004,63,sentence,min,Use the smaller, duration.,eos
+qwen,D004,64,sentence,max,Use the larger, duration.,eos
+qwen,D004,65,sentence,amount,,Use duration.,eos
+qwen,D004,66,sentence,order,,Use the larger value.,eos
+qwen,D004,67,sentence,joint,,Use the smaller count.,eos
+qwen,D004,68,sentence,min,Use the smaller, count.,eos
+qwen,D004,69,sentence,max,Use the larger, duration.,eos
+qwen,D004,70,sentence,amount,,Use duration.,eos
+qwen,D004,71,sentence,order,,Use the smaller value.,eos
+qwen,D004,72,sentence,joint,,Use the smaller count.,eos
+qwen,D004,73,sentence,min,Use the smaller, count.,eos
+qwen,D004,74,sentence,max,Use the larger, duration.,eos
+qwen,D004,75,sentence,amount,,Use the count.,eos
+qwen,D004,76,sentence,order,,Use the larger value.,eos
+qwen,D004,77,sentence,joint,,Use the smaller count.,eos
+qwen,D004,78,sentence,min,Use the smaller, count.,eos
+qwen,D004,79,sentence,max,Use the larger, count.,eos
+qwen,D005,0,phrase,amount,,start time,eos
+qwen,D005,1,phrase,order,,smaller,eos
+qwen,D005,2,phrase,joint,,smaller by duration,eos
+qwen,D005,3,phrase,min,smaller, by duration,eos
+qwen,D005,4,phrase,max,larger, by duration,eos
+qwen,D005,5,phrase,amount,,start time,eos
+qwen,D005,6,phrase,order,,larger,eos
+qwen,D005,7,phrase,joint,,larger by duration,eos
+qwen,D005,8,phrase,min,smaller, by count,eos
+qwen,D005,9,phrase,max,larger, by duration,eos
+qwen,D005,10,phrase,amount,,duration,eos
+qwen,D005,11,phrase,order,,smaller,eos
+qwen,D005,12,phrase,joint,,smaller by duration,eos
+qwen,D005,13,phrase,min,smaller, by duration,eos
+qwen,D005,14,phrase,max,larger, by duration,eos
+qwen,D005,15,phrase,amount,,duration,eos
+qwen,D005,16,phrase,order,,larger,eos
+qwen,D005,17,phrase,joint,,larger by duration,eos
+qwen,D005,18,phrase,min,smaller, by duration,eos
+qwen,D005,19,phrase,max,larger, by duration,eos
+qwen,D005,20,phrase,amount,,duration,eos
+qwen,D005,21,phrase,order,,smaller,eos
+qwen,D005,22,phrase,joint,,smaller by duration,eos
+qwen,D005,23,phrase,min,smaller, by duration,eos
+qwen,D005,24,phrase,max,larger, followed by duration,eos
+qwen,D005,25,phrase,amount,,duration,eos
+qwen,D005,26,phrase,order,,larger,eos
+qwen,D005,27,phrase,joint,,larger by duration,eos
+qwen,D005,28,phrase,min,smaller, by count,eos
+qwen,D005,29,phrase,max,larger, by duration,eos
+qwen,D005,30,phrase,amount,,duration,eos
+qwen,D005,31,phrase,order,,smaller,eos
+qwen,D005,32,phrase,joint,,smaller by count,eos
+qwen,D005,33,phrase,min,smaller, by count,eos
+qwen,D005,34,phrase,max,larger, followed by duration,eos
+qwen,D005,35,phrase,amount,,count,eos
+qwen,D005,36,phrase,order,,larger,eos
+qwen,D005,37,phrase,joint,,larger followed by the name of the quantity,eos
+qwen,D005,38,phrase,min,smaller," or larger: larger by count
+quantity: count",eos
+qwen,D005,39,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D005,40,sentence,amount,,Use the start time.,eos
+qwen,D005,41,sentence,order,,Use the smaller value.,eos
+qwen,D005,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D005,43,sentence,min,Use the smaller, start time.,eos
+qwen,D005,44,sentence,max,Use the larger, duration.,eos
+qwen,D005,45,sentence,amount,,Use the start time.,eos
+qwen,D005,46,sentence,order,,Use the larger value.,eos
+qwen,D005,47,sentence,joint,,Use the smaller count.,eos
+qwen,D005,48,sentence,min,Use the smaller, count.,eos
+qwen,D005,49,sentence,max,Use the larger, start time.,eos
+qwen,D005,50,sentence,amount,,Use the finish time.,eos
+qwen,D005,51,sentence,order,,Use the smaller value.,eos
+qwen,D005,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D005,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D005,54,sentence,max,Use the larger, duration.,eos
+qwen,D005,55,sentence,amount,,Use the finish time.,eos
+qwen,D005,56,sentence,order,,Use the larger value.,eos
+qwen,D005,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D005,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D005,59,sentence,max,Use the larger, finish time.,eos
+qwen,D005,60,sentence,amount,,Use duration.,eos
+qwen,D005,61,sentence,order,,Use the smaller value.,eos
+qwen,D005,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D005,63,sentence,min,Use the smaller, duration.,eos
+qwen,D005,64,sentence,max,Use the larger, duration.,eos
+qwen,D005,65,sentence,amount,,Use the duration.,eos
+qwen,D005,66,sentence,order,,Use the larger value.,eos
+qwen,D005,67,sentence,joint,,Use the smaller count.,eos
+qwen,D005,68,sentence,min,Use the smaller, count.,eos
+qwen,D005,69,sentence,max,Use the larger, duration.,eos
+qwen,D005,70,sentence,amount,,Use the count.,eos
+qwen,D005,71,sentence,order,,Use the smaller value.,eos
+qwen,D005,72,sentence,joint,,Use the smaller count.,eos
+qwen,D005,73,sentence,min,Use the smaller, count.,eos
+qwen,D005,74,sentence,max,Use the larger, duration.,eos
+qwen,D005,75,sentence,amount,,Use the count.,eos
+qwen,D005,76,sentence,order,,Use the larger value.,eos
+qwen,D005,77,sentence,joint,,Use the smaller count.,eos
+qwen,D005,78,sentence,min,Use the smaller, count.,eos
+qwen,D005,79,sentence,max,Use the larger, count.,eos
+qwen,D006,0,phrase,amount,,start time,eos
+qwen,D006,1,phrase,order,,smaller,eos
+qwen,D006,2,phrase,joint,,smaller by duration,eos
+qwen,D006,3,phrase,min,smaller, by duration,eos
+qwen,D006,4,phrase,max,larger, by duration,eos
+qwen,D006,5,phrase,amount,,start time,eos
+qwen,D006,6,phrase,order,,larger,eos
+qwen,D006,7,phrase,joint,,smaller by count,eos
+qwen,D006,8,phrase,min,smaller, by count,eos
+qwen,D006,9,phrase,max,larger, by duration,eos
+qwen,D006,10,phrase,amount,,duration,eos
+qwen,D006,11,phrase,order,,smaller,eos
+qwen,D006,12,phrase,joint,,smaller by duration,eos
+qwen,D006,13,phrase,min,smaller, by duration,eos
+qwen,D006,14,phrase,max,larger, by count,eos
+qwen,D006,15,phrase,amount,,finish time,eos
+qwen,D006,16,phrase,order,,larger,eos
+qwen,D006,17,phrase,joint,,smaller by count,eos
+qwen,D006,18,phrase,min,smaller, by count,eos
+qwen,D006,19,phrase,max,larger, by duration,eos
+qwen,D006,20,phrase,amount,,duration,eos
+qwen,D006,21,phrase,order,,smaller,eos
+qwen,D006,22,phrase,joint,,smaller by duration,eos
+qwen,D006,23,phrase,min,smaller, by duration,eos
+qwen,D006,24,phrase,max,larger, by count,eos
+qwen,D006,25,phrase,amount,,duration,eos
+qwen,D006,26,phrase,order,,larger,eos
+qwen,D006,27,phrase,joint,,smaller by count,eos
+qwen,D006,28,phrase,min,smaller, by count,eos
+qwen,D006,29,phrase,max,larger, by duration,eos
+qwen,D006,30,phrase,amount,,count,eos
+qwen,D006,31,phrase,order,,smaller,eos
+qwen,D006,32,phrase,joint,,smaller by count,eos
+qwen,D006,33,phrase,min,smaller, by count,eos
+qwen,D006,34,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D006,35,phrase,amount,,count,eos
+qwen,D006,36,phrase,order,,larger,eos
+qwen,D006,37,phrase,joint,,smaller or larger: larger by count,eos
+qwen,D006,38,phrase,min,smaller, or larger: larger by count,eos
+qwen,D006,39,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D006,40,sentence,amount,,Use start time.,eos
+qwen,D006,41,sentence,order,,Use the smaller value.,eos
+qwen,D006,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D006,43,sentence,min,Use the smaller, start time.,eos
+qwen,D006,44,sentence,max,Use the larger, duration.,eos
+qwen,D006,45,sentence,amount,,Use the start time.,eos
+qwen,D006,46,sentence,order,,Use the larger value.,eos
+qwen,D006,47,sentence,joint,,Use the smaller start time.,eos
+qwen,D006,48,sentence,min,Use the smaller, start time.,eos
+qwen,D006,49,sentence,max,Use the larger, start time.,eos
+qwen,D006,50,sentence,amount,,Use the finish time.,eos
+qwen,D006,51,sentence,order,,Use the smaller value.,eos
+qwen,D006,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D006,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D006,54,sentence,max,Use the larger, finish time.,eos
+qwen,D006,55,sentence,amount,,Use finish time.,eos
+qwen,D006,56,sentence,order,,Use the larger value.,eos
+qwen,D006,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D006,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D006,59,sentence,max,Use the larger, finish time.,eos
+qwen,D006,60,sentence,amount,,Use duration.,eos
+qwen,D006,61,sentence,order,,Use the smaller value.,eos
+qwen,D006,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D006,63,sentence,min,Use the smaller, duration.,eos
+qwen,D006,64,sentence,max,Use the larger, duration.,eos
+qwen,D006,65,sentence,amount,,Use duration.,eos
+qwen,D006,66,sentence,order,,Use the larger value.,eos
+qwen,D006,67,sentence,joint,,Use the smaller count.,eos
+qwen,D006,68,sentence,min,Use the smaller, count.,eos
+qwen,D006,69,sentence,max,Use the larger, duration.,eos
+qwen,D006,70,sentence,amount,,Use count.,eos
+qwen,D006,71,sentence,order,,Use the smaller value.,eos
+qwen,D006,72,sentence,joint,,Use the smaller count.,eos
+qwen,D006,73,sentence,min,Use the smaller, count.,eos
+qwen,D006,74,sentence,max,Use the larger, count.,eos
+qwen,D006,75,sentence,amount,,Use the count.,eos
+qwen,D006,76,sentence,order,,Use the larger value.,eos
+qwen,D006,77,sentence,joint,,Use the smaller count.,eos
+qwen,D006,78,sentence,min,Use the smaller, count.,eos
+qwen,D006,79,sentence,max,Use the larger, count.,eos
+qwen,D007,0,phrase,amount,,start time,eos
+qwen,D007,1,phrase,order,,smaller,eos
+qwen,D007,2,phrase,joint,,smaller by duration,eos
+qwen,D007,3,phrase,min,smaller, by duration,eos
+qwen,D007,4,phrase,max,larger, by duration,eos
+qwen,D007,5,phrase,amount,,start time,eos
+qwen,D007,6,phrase,order,,larger,eos
+qwen,D007,7,phrase,joint,,smaller by count,eos
+qwen,D007,8,phrase,min,smaller, by count,eos
+qwen,D007,9,phrase,max,larger, by duration,eos
+qwen,D007,10,phrase,amount,,duration,eos
+qwen,D007,11,phrase,order,,smaller,eos
+qwen,D007,12,phrase,joint,,smaller by count,eos
+qwen,D007,13,phrase,min,smaller, by count,eos
+qwen,D007,14,phrase,max,larger, by count,eos
+qwen,D007,15,phrase,amount,,finish time,eos
+qwen,D007,16,phrase,order,,larger,eos
+qwen,D007,17,phrase,joint,,smaller by count,eos
+qwen,D007,18,phrase,min,smaller, by count,eos
+qwen,D007,19,phrase,max,larger, by duration,eos
+qwen,D007,20,phrase,amount,,duration,eos
+qwen,D007,21,phrase,order,,smaller,eos
+qwen,D007,22,phrase,joint,,smaller by count,eos
+qwen,D007,23,phrase,min,smaller, by count,eos
+qwen,D007,24,phrase,max,larger, followed by duration,eos
+qwen,D007,25,phrase,amount,,duration,eos
+qwen,D007,26,phrase,order,,larger,eos
+qwen,D007,27,phrase,joint,,smaller by count,eos
+qwen,D007,28,phrase,min,smaller, by count,eos
+qwen,D007,29,phrase,max,larger, by count,eos
+qwen,D007,30,phrase,amount,,count,eos
+qwen,D007,31,phrase,order,,smaller,eos
+qwen,D007,32,phrase,joint,,smaller by count,eos
+qwen,D007,33,phrase,min,smaller, by count,eos
+qwen,D007,34,phrase,max,larger, followed by count,eos
+qwen,D007,35,phrase,amount,,count,eos
+qwen,D007,36,phrase,order,,larger,eos
+qwen,D007,37,phrase,joint,,"smaller or larger: larger by count
+quantity: count",eos
+qwen,D007,38,phrase,min,smaller," or larger: larger by count
+quantity: count",eos
+qwen,D007,39,phrase,max,larger, by count,eos
+qwen,D007,40,sentence,amount,,Use the start time.,eos
+qwen,D007,41,sentence,order,,Use the smaller value.,eos
+qwen,D007,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D007,43,sentence,min,Use the smaller, start time.,eos
+qwen,D007,44,sentence,max,Use the larger, duration.,eos
+qwen,D007,45,sentence,amount,,Use the start time.,eos
+qwen,D007,46,sentence,order,,Use the larger value.,eos
+qwen,D007,47,sentence,joint,,Use the smaller start time.,eos
+qwen,D007,48,sentence,min,Use the smaller, finish time.,eos
+qwen,D007,49,sentence,max,Use the larger, start time.,eos
+qwen,D007,50,sentence,amount,,Use the finish time.,eos
+qwen,D007,51,sentence,order,,Use the smaller value.,eos
+qwen,D007,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D007,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D007,54,sentence,max,Use the larger, duration.,eos
+qwen,D007,55,sentence,amount,,Use the finish time.,eos
+qwen,D007,56,sentence,order,,Use the larger value.,eos
+qwen,D007,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D007,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D007,59,sentence,max,Use the larger, finish time.,eos
+qwen,D007,60,sentence,amount,,Use duration.,eos
+qwen,D007,61,sentence,order,,Use the smaller value.,eos
+qwen,D007,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D007,63,sentence,min,Use the smaller, duration.,eos
+qwen,D007,64,sentence,max,Use the larger, duration.,eos
+qwen,D007,65,sentence,amount,,Use duration.,eos
+qwen,D007,66,sentence,order,,Use the larger value.,eos
+qwen,D007,67,sentence,joint,,Use the smaller count.,eos
+qwen,D007,68,sentence,min,Use the smaller, count.,eos
+qwen,D007,69,sentence,max,Use the larger, duration.,eos
+qwen,D007,70,sentence,amount,,Use count.,eos
+qwen,D007,71,sentence,order,,Use the smaller value.,eos
+qwen,D007,72,sentence,joint,,Use the smaller count.,eos
+qwen,D007,73,sentence,min,Use the smaller, count.,eos
+qwen,D007,74,sentence,max,Use the larger, count.,eos
+qwen,D007,75,sentence,amount,,Use the count.,eos
+qwen,D007,76,sentence,order,,Use the larger value.,eos
+qwen,D007,77,sentence,joint,,Use the smaller count.,eos
+qwen,D007,78,sentence,min,Use the smaller, count.,eos
+qwen,D007,79,sentence,max,Use the larger, count.,eos
+qwen,D008,0,phrase,amount,,duration,eos
+qwen,D008,1,phrase,order,,smaller,eos
+qwen,D008,2,phrase,joint,,smaller by count,eos
+qwen,D008,3,phrase,min,smaller, by count,eos
+qwen,D008,4,phrase,max,larger, followed by duration,eos
+qwen,D008,5,phrase,amount,,start time,eos
+qwen,D008,6,phrase,order,,larger,eos
+qwen,D008,7,phrase,joint,,smaller by count,eos
+qwen,D008,8,phrase,min,smaller, by count,eos
+qwen,D008,9,phrase,max,larger, by duration,eos
+qwen,D008,10,phrase,amount,,duration,eos
+qwen,D008,11,phrase,order,,smaller,eos
+qwen,D008,12,phrase,joint,,smaller by count,eos
+qwen,D008,13,phrase,min,smaller, by count,eos
+qwen,D008,14,phrase,max,larger, by duration,eos
+qwen,D008,15,phrase,amount,,finish time,eos
+qwen,D008,16,phrase,order,,larger,eos
+qwen,D008,17,phrase,joint,,larger by duration,eos
+qwen,D008,18,phrase,min,smaller, by count,eos
+qwen,D008,19,phrase,max,larger, by duration,eos
+qwen,D008,20,phrase,amount,,duration,eos
+qwen,D008,21,phrase,order,,smaller,eos
+qwen,D008,22,phrase,joint,,smaller by count,eos
+qwen,D008,23,phrase,min,smaller, by count,eos
+qwen,D008,24,phrase,max,larger, followed by duration,eos
+qwen,D008,25,phrase,amount,,duration,eos
+qwen,D008,26,phrase,order,,larger,eos
+qwen,D008,27,phrase,joint,,larger by count,eos
+qwen,D008,28,phrase,min,smaller, by count,eos
+qwen,D008,29,phrase,max,larger, by count,eos
+qwen,D008,30,phrase,amount,,count,eos
+qwen,D008,31,phrase,order,,smaller,eos
+qwen,D008,32,phrase,joint,,smaller by count,eos
+qwen,D008,33,phrase,min,smaller, by count,eos
+qwen,D008,34,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D008,35,phrase,amount,,count,eos
+qwen,D008,36,phrase,order,,larger,eos
+qwen,D008,37,phrase,joint,,larger by count,eos
+qwen,D008,38,phrase,min,smaller, by count,eos
+qwen,D008,39,phrase,max,larger, by count,eos
+qwen,D008,40,sentence,amount,,Use the start time.,eos
+qwen,D008,41,sentence,order,,Use the smaller value.,eos
+qwen,D008,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D008,43,sentence,min,Use the smaller, start time.,eos
+qwen,D008,44,sentence,max,Use the larger, duration.,eos
+qwen,D008,45,sentence,amount,,Use the start time.,eos
+qwen,D008,46,sentence,order,,Use the larger value.,eos
+qwen,D008,47,sentence,joint,,Use the smaller count.,eos
+qwen,D008,48,sentence,min,Use the smaller, count.,eos
+qwen,D008,49,sentence,max,Use the larger, start time.,eos
+qwen,D008,50,sentence,amount,,Use the finish time.,eos
+qwen,D008,51,sentence,order,,Use the smaller value.,eos
+qwen,D008,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D008,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D008,54,sentence,max,Use the larger, duration.,eos
+qwen,D008,55,sentence,amount,,Use the finish time.,eos
+qwen,D008,56,sentence,order,,Use the larger value.,eos
+qwen,D008,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D008,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D008,59,sentence,max,Use the larger, finish time.,eos
+qwen,D008,60,sentence,amount,,Use duration.,eos
+qwen,D008,61,sentence,order,,Use the smaller value.,eos
+qwen,D008,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D008,63,sentence,min,Use the smaller, duration.,eos
+qwen,D008,64,sentence,max,Use the larger, duration.,eos
+qwen,D008,65,sentence,amount,,Use duration.,eos
+qwen,D008,66,sentence,order,,Use the larger value.,eos
+qwen,D008,67,sentence,joint,,Use the smaller count.,eos
+qwen,D008,68,sentence,min,Use the smaller, count.,eos
+qwen,D008,69,sentence,max,Use the larger, duration.,eos
+qwen,D008,70,sentence,amount,,Use the count.,eos
+qwen,D008,71,sentence,order,,Use the smaller value.,eos
+qwen,D008,72,sentence,joint,,Use the smaller count.,eos
+qwen,D008,73,sentence,min,Use the smaller, count.,eos
+qwen,D008,74,sentence,max,Use the larger, count.,eos
+qwen,D008,75,sentence,amount,,Use the count.,eos
+qwen,D008,76,sentence,order,,Use the larger value.,eos
+qwen,D008,77,sentence,joint,,Use the smaller count.,eos
+qwen,D008,78,sentence,min,Use the smaller, count.,eos
+qwen,D008,79,sentence,max,Use the larger, count.,eos
+qwen,D009,0,phrase,amount,,duration,eos
+qwen,D009,1,phrase,order,,smaller,eos
+qwen,D009,2,phrase,joint,,smaller by count,eos
+qwen,D009,3,phrase,min,smaller," by start time, count",eos
+qwen,D009,4,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D009,5,phrase,amount,,start time,eos
+qwen,D009,6,phrase,order,,larger,eos
+qwen,D009,7,phrase,joint,,smaller by count,eos
+qwen,D009,8,phrase,min,smaller, by count,eos
+qwen,D009,9,phrase,max,larger, by count,eos
+qwen,D009,10,phrase,amount,,duration,eos
+qwen,D009,11,phrase,order,,smaller,eos
+qwen,D009,12,phrase,joint,,smaller by count,eos
+qwen,D009,13,phrase,min,smaller, by count,eos
+qwen,D009,14,phrase,max,larger, by count,eos
+qwen,D009,15,phrase,amount,,duration,eos
+qwen,D009,16,phrase,order,,larger,eos
+qwen,D009,17,phrase,joint,,smaller by count,eos
+qwen,D009,18,phrase,min,smaller, by count,eos
+qwen,D009,19,phrase,max,larger, by count,eos
+qwen,D009,20,phrase,amount,,duration,eos
+qwen,D009,21,phrase,order,,smaller,eos
+qwen,D009,22,phrase,joint,,smaller by count,eos
+qwen,D009,23,phrase,min,smaller, by count,eos
+qwen,D009,24,phrase,max,larger, followed by duration,eos
+qwen,D009,25,phrase,amount,,duration,eos
+qwen,D009,26,phrase,order,,larger,eos
+qwen,D009,27,phrase,joint,,smaller by count,eos
+qwen,D009,28,phrase,min,smaller, by count,eos
+qwen,D009,29,phrase,max,larger, by count,eos
+qwen,D009,30,phrase,amount,,count,eos
+qwen,D009,31,phrase,order,,smaller,eos
+qwen,D009,32,phrase,joint,,smaller by count,eos
+qwen,D009,33,phrase,min,smaller, by count,eos
+qwen,D009,34,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D009,35,phrase,amount,,count,eos
+qwen,D009,36,phrase,order,,larger,eos
+qwen,D009,37,phrase,joint,,smaller or larger: larger by count,eos
+qwen,D009,38,phrase,min,smaller, or larger: larger by count,eos
+qwen,D009,39,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D009,40,sentence,amount,,Use the start time.,eos
+qwen,D009,41,sentence,order,,Use the smaller value.,eos
+qwen,D009,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D009,43,sentence,min,Use the smaller, start time.,eos
+qwen,D009,44,sentence,max,Use the larger, duration.,eos
+qwen,D009,45,sentence,amount,,Use the start time.,eos
+qwen,D009,46,sentence,order,,Use the larger value.,eos
+qwen,D009,47,sentence,joint,,Use the smaller count.,eos
+qwen,D009,48,sentence,min,Use the smaller, count.,eos
+qwen,D009,49,sentence,max,Use the larger, start time.,eos
+qwen,D009,50,sentence,amount,,Use the finish time.,eos
+qwen,D009,51,sentence,order,,Use the smaller value.,eos
+qwen,D009,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D009,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D009,54,sentence,max,Use the larger, duration.,eos
+qwen,D009,55,sentence,amount,,Use the finish time.,eos
+qwen,D009,56,sentence,order,,Use the larger value.,eos
+qwen,D009,57,sentence,joint,,Use the smaller count.,eos
+qwen,D009,58,sentence,min,Use the smaller, count.,eos
+qwen,D009,59,sentence,max,Use the larger, finish time.,eos
+qwen,D009,60,sentence,amount,,Use duration.,eos
+qwen,D009,61,sentence,order,,Use the smaller value.,eos
+qwen,D009,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D009,63,sentence,min,Use the smaller, duration.,eos
+qwen,D009,64,sentence,max,Use the larger, duration.,eos
+qwen,D009,65,sentence,amount,,Use duration.,eos
+qwen,D009,66,sentence,order,,Use the larger value.,eos
+qwen,D009,67,sentence,joint,,Use the smaller count.,eos
+qwen,D009,68,sentence,min,Use the smaller, count.,eos
+qwen,D009,69,sentence,max,Use the larger, duration.,eos
+qwen,D009,70,sentence,amount,,Use the count.,eos
+qwen,D009,71,sentence,order,,Use the smaller value.,eos
+qwen,D009,72,sentence,joint,,Use the smaller count.,eos
+qwen,D009,73,sentence,min,Use the smaller, count.,eos
+qwen,D009,74,sentence,max,Use the larger, count.,eos
+qwen,D009,75,sentence,amount,,Use the count.,eos
+qwen,D009,76,sentence,order,,Use the larger value.,eos
+qwen,D009,77,sentence,joint,,Use the smaller count.,eos
+qwen,D009,78,sentence,min,Use the smaller, count.,eos
+qwen,D009,79,sentence,max,Use the larger, count.,eos
+qwen,D010,0,phrase,amount,,start time,eos
+qwen,D010,1,phrase,order,,smaller,eos
+qwen,D010,2,phrase,joint,,"smaller by start time, count",eos
+qwen,D010,3,phrase,min,smaller," by start time, count",eos
+qwen,D010,4,phrase,max,larger, by count,eos
+qwen,D010,5,phrase,amount,,start time,eos
+qwen,D010,6,phrase,order,,larger,eos
+qwen,D010,7,phrase,joint,,smaller by count,eos
+qwen,D010,8,phrase,min,smaller, by count,eos
+qwen,D010,9,phrase,max,larger, by count,eos
+qwen,D010,10,phrase,amount,,duration,eos
+qwen,D010,11,phrase,order,,smaller,eos
+qwen,D010,12,phrase,joint,,smaller by count,eos
+qwen,D010,13,phrase,min,smaller, by count,eos
+qwen,D010,14,phrase,max,larger, by count,eos
+qwen,D010,15,phrase,amount,,finish time,eos
+qwen,D010,16,phrase,order,,larger,eos
+qwen,D010,17,phrase,joint,,larger by count,eos
+qwen,D010,18,phrase,min,smaller, by count,eos
+qwen,D010,19,phrase,max,larger, by duration,eos
+qwen,D010,20,phrase,amount,,duration,eos
+qwen,D010,21,phrase,order,,smaller,eos
+qwen,D010,22,phrase,joint,,smaller by count,eos
+qwen,D010,23,phrase,min,smaller, by count,eos
+qwen,D010,24,phrase,max,larger, followed by duration,eos
+qwen,D010,25,phrase,amount,,duration,eos
+qwen,D010,26,phrase,order,,larger,eos
+qwen,D010,27,phrase,joint,,smaller by count,eos
+qwen,D010,28,phrase,min,smaller, by count,eos
+qwen,D010,29,phrase,max,larger, by count,eos
+qwen,D010,30,phrase,amount,,count,eos
+qwen,D010,31,phrase,order,,smaller,eos
+qwen,D010,32,phrase,joint,,smaller by count,eos
+qwen,D010,33,phrase,min,smaller, by count,eos
+qwen,D010,34,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D010,35,phrase,amount,,count,eos
+qwen,D010,36,phrase,order,,larger,eos
+qwen,D010,37,phrase,joint,,smaller or larger: larger by count,eos
+qwen,D010,38,phrase,min,smaller, or larger: larger by count,eos
+qwen,D010,39,phrase,max,larger, by count,eos
+qwen,D010,40,sentence,amount,,Use the start time.,eos
+qwen,D010,41,sentence,order,,Use the smaller value.,eos
+qwen,D010,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D010,43,sentence,min,Use the smaller, start time.,eos
+qwen,D010,44,sentence,max,Use the larger, start time.,eos
+qwen,D010,45,sentence,amount,,Use the start time.,eos
+qwen,D010,46,sentence,order,,Use the larger value.,eos
+qwen,D010,47,sentence,joint,,Use the smaller start time.,eos
+qwen,D010,48,sentence,min,Use the smaller, start time.,eos
+qwen,D010,49,sentence,max,Use the larger, start time.,eos
+qwen,D010,50,sentence,amount,,Use the finish time.,eos
+qwen,D010,51,sentence,order,,Use the smaller value.,eos
+qwen,D010,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D010,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D010,54,sentence,max,Use the larger, finish time.,eos
+qwen,D010,55,sentence,amount,,Use the finish time.,eos
+qwen,D010,56,sentence,order,,Use the larger value.,eos
+qwen,D010,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D010,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D010,59,sentence,max,Use the larger, finish time.,eos
+qwen,D010,60,sentence,amount,,Use the duration.,eos
+qwen,D010,61,sentence,order,,Use the smaller value.,eos
+qwen,D010,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D010,63,sentence,min,Use the smaller, duration.,eos
+qwen,D010,64,sentence,max,Use the larger, duration.,eos
+qwen,D010,65,sentence,amount,,Use the duration.,eos
+qwen,D010,66,sentence,order,,Use the larger value.,eos
+qwen,D010,67,sentence,joint,,Use the smaller count.,eos
+qwen,D010,68,sentence,min,Use the smaller, count.,eos
+qwen,D010,69,sentence,max,Use the larger, duration.,eos
+qwen,D010,70,sentence,amount,,Use the count.,eos
+qwen,D010,71,sentence,order,,Use the smaller value.,eos
+qwen,D010,72,sentence,joint,,Use the smaller count.,eos
+qwen,D010,73,sentence,min,Use the smaller, count.,eos
+qwen,D010,74,sentence,max,Use the larger, count.,eos
+qwen,D010,75,sentence,amount,,Use the count.,eos
+qwen,D010,76,sentence,order,,Use the larger value.,eos
+qwen,D010,77,sentence,joint,,Use the smaller count.,eos
+qwen,D010,78,sentence,min,Use the smaller, count.,eos
+qwen,D010,79,sentence,max,Use the larger, count.,eos
+qwen,D011,0,phrase,amount,,start time,eos
+qwen,D011,1,phrase,order,,smaller,eos
+qwen,D011,2,phrase,joint,,smaller by duration,eos
+qwen,D011,3,phrase,min,smaller, by duration,eos
+qwen,D011,4,phrase,max,larger, by finish time,eos
+qwen,D011,5,phrase,amount,,start time,eos
+qwen,D011,6,phrase,order,,larger,eos
+qwen,D011,7,phrase,joint,,"smaller or larger: larger
+name of the quantity: start time",eos
+qwen,D011,8,phrase,min,smaller, by duration,eos
+qwen,D011,9,phrase,max,larger, by finish time,eos
+qwen,D011,10,phrase,amount,,finish time,eos
+qwen,D011,11,phrase,order,,smaller,eos
+qwen,D011,12,phrase,joint,,smaller by finish time,eos
+qwen,D011,13,phrase,min,smaller, by finish time,eos
+qwen,D011,14,phrase,max,larger, by finish time,eos
+qwen,D011,15,phrase,amount,,finish time,eos
+qwen,D011,16,phrase,order,,larger,eos
+qwen,D011,17,phrase,joint,,smaller by finish time,eos
+qwen,D011,18,phrase,min,smaller, by finish time,eos
+qwen,D011,19,phrase,max,larger, by finish time,eos
+qwen,D011,20,phrase,amount,,duration,eos
+qwen,D011,21,phrase,order,,smaller,eos
+qwen,D011,22,phrase,joint,,smaller by duration,eos
+qwen,D011,23,phrase,min,smaller, by duration,eos
+qwen,D011,24,phrase,max,larger, by count,eos
+qwen,D011,25,phrase,amount,,duration,eos
+qwen,D011,26,phrase,order,,larger,eos
+qwen,D011,27,phrase,joint,,"smaller or larger: larger
+quantity: duration",eos
+qwen,D011,28,phrase,min,smaller, by duration,eos
+qwen,D011,29,phrase,max,larger, by duration,eos
+qwen,D011,30,phrase,amount,,count,eos
+qwen,D011,31,phrase,order,,smaller,eos
+qwen,D011,32,phrase,joint,,smaller by count,eos
+qwen,D011,33,phrase,min,smaller, by count,eos
+qwen,D011,34,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D011,35,phrase,amount,,count,eos
+qwen,D011,36,phrase,order,,larger,eos
+qwen,D011,37,phrase,joint,,"smaller or larger: larger by count
+quantity: count",eos
+qwen,D011,38,phrase,min,smaller," or larger: larger by count
+quantity: count",eos
+qwen,D011,39,phrase,max,larger, followed by the name of the quantity.,eos
+qwen,D011,40,sentence,amount,,Use the start time.,eos
+qwen,D011,41,sentence,order,,Use the smaller value.,eos
+qwen,D011,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D011,43,sentence,min,Use the smaller, start time.,eos
+qwen,D011,44,sentence,max,Use the larger, duration.,eos
+qwen,D011,45,sentence,amount,,Use the start time.,eos
+qwen,D011,46,sentence,order,,Use the larger value.,eos
+qwen,D011,47,sentence,joint,,Use the smaller finish time.,eos
+qwen,D011,48,sentence,min,Use the smaller, finish time.,eos
+qwen,D011,49,sentence,max,Use the larger, start time.,eos
+qwen,D011,50,sentence,amount,,Use the finish time.,eos
+qwen,D011,51,sentence,order,,Use the smaller value.,eos
+qwen,D011,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D011,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D011,54,sentence,max,Use the larger, finish time.,eos
+qwen,D011,55,sentence,amount,,Use the finish time.,eos
+qwen,D011,56,sentence,order,,Use the larger value.,eos
+qwen,D011,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D011,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D011,59,sentence,max,Use the larger, finish time.,eos
+qwen,D011,60,sentence,amount,,Use duration.,eos
+qwen,D011,61,sentence,order,,Use the smaller value.,eos
+qwen,D011,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D011,63,sentence,min,Use the smaller, duration.,eos
+qwen,D011,64,sentence,max,Use the larger, duration.,eos
+qwen,D011,65,sentence,amount,,Use duration.,eos
+qwen,D011,66,sentence,order,,Use the larger value.,eos
+qwen,D011,67,sentence,joint,,Use the smaller count.,eos
+qwen,D011,68,sentence,min,Use the smaller, count.,eos
+qwen,D011,69,sentence,max,Use the larger, duration.,eos
+qwen,D011,70,sentence,amount,,Use duration.,eos
+qwen,D011,71,sentence,order,,Use the smaller value.,eos
+qwen,D011,72,sentence,joint,,Use the smaller count.,eos
+qwen,D011,73,sentence,min,Use the smaller, count.,eos
+qwen,D011,74,sentence,max,Use the larger, duration.,eos
+qwen,D011,75,sentence,amount,,Use the count.,eos
+qwen,D011,76,sentence,order,,Use the larger value.,eos
+qwen,D011,77,sentence,joint,,Use the smaller count.,eos
+qwen,D011,78,sentence,min,Use the smaller, count.,eos
+qwen,D011,79,sentence,max,Use the larger, count.,eos
+qwen,D012,0,phrase,amount,,start time,eos
+qwen,D012,1,phrase,order,,smaller,eos
+qwen,D012,2,phrase,joint,,smaller by duration,eos
+qwen,D012,3,phrase,min,smaller, by duration,eos
+qwen,D012,4,phrase,max,larger, by duration,eos
+qwen,D012,5,phrase,amount,,start time,eos
+qwen,D012,6,phrase,order,,larger,eos
+qwen,D012,7,phrase,joint,,smaller by count,eos
+qwen,D012,8,phrase,min,smaller, by duration,eos
+qwen,D012,9,phrase,max,larger, by duration,eos
+qwen,D012,10,phrase,amount,,duration,eos
+qwen,D012,11,phrase,order,,smaller,eos
+qwen,D012,12,phrase,joint,,smaller by duration,eos
+qwen,D012,13,phrase,min,smaller, by duration,eos
+qwen,D012,14,phrase,max,larger, by duration,eos
+qwen,D012,15,phrase,amount,,duration,eos
+qwen,D012,16,phrase,order,,larger,eos
+qwen,D012,17,phrase,joint,,larger by duration,eos
+qwen,D012,18,phrase,min,smaller, by count,eos
+qwen,D012,19,phrase,max,larger, by duration,eos
+qwen,D012,20,phrase,amount,,duration,eos
+qwen,D012,21,phrase,order,,smaller,eos
+qwen,D012,22,phrase,joint,,smaller by duration,eos
+qwen,D012,23,phrase,min,smaller, by duration,eos
+qwen,D012,24,phrase,max,larger, by count,eos
+qwen,D012,25,phrase,amount,,duration,eos
+qwen,D012,26,phrase,order,,larger,eos
+qwen,D012,27,phrase,joint,,smaller by count,eos
+qwen,D012,28,phrase,min,smaller, by count,eos
+qwen,D012,29,phrase,max,larger, by duration,eos
+qwen,D012,30,phrase,amount,,count,eos
+qwen,D012,31,phrase,order,,smaller,eos
+qwen,D012,32,phrase,joint,,smaller by count,eos
+qwen,D012,33,phrase,min,smaller, by count,eos
+qwen,D012,34,phrase,max,larger, followed by count,eos
+qwen,D012,35,phrase,amount,,count,eos
+qwen,D012,36,phrase,order,,larger,eos
+qwen,D012,37,phrase,joint,,smaller or larger: larger by count,eos
+qwen,D012,38,phrase,min,smaller, or larger: larger by count,eos
+qwen,D012,39,phrase,max,larger, by count,eos
+qwen,D012,40,sentence,amount,,Use the start time.,eos
+qwen,D012,41,sentence,order,,Use the smaller value.,eos
+qwen,D012,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D012,43,sentence,min,Use the smaller, start time.,eos
+qwen,D012,44,sentence,max,Use the larger, duration.,eos
+qwen,D012,45,sentence,amount,,Use the start time.,eos
+qwen,D012,46,sentence,order,,Use the larger value.,eos
+qwen,D012,47,sentence,joint,,Use the smaller start time.,eos
+qwen,D012,48,sentence,min,Use the smaller, start time.,eos
+qwen,D012,49,sentence,max,Use the larger, start time.,eos
+qwen,D012,50,sentence,amount,,Use the finish time.,eos
+qwen,D012,51,sentence,order,,Use the smaller value.,eos
+qwen,D012,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D012,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D012,54,sentence,max,Use the larger, duration.,eos
+qwen,D012,55,sentence,amount,,Use the finish time.,eos
+qwen,D012,56,sentence,order,,Use the larger value.,eos
+qwen,D012,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D012,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D012,59,sentence,max,Use the larger, finish time.,eos
+qwen,D012,60,sentence,amount,,Use the duration.,eos
+qwen,D012,61,sentence,order,,Use the smaller value.,eos
+qwen,D012,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D012,63,sentence,min,Use the smaller, duration.,eos
+qwen,D012,64,sentence,max,Use the larger, duration.,eos
+qwen,D012,65,sentence,amount,,Use the duration.,eos
+qwen,D012,66,sentence,order,,Use the larger value.,eos
+qwen,D012,67,sentence,joint,,Use the smaller count.,eos
+qwen,D012,68,sentence,min,Use the smaller, count.,eos
+qwen,D012,69,sentence,max,Use the larger, duration.,eos
+qwen,D012,70,sentence,amount,,Use the count.,eos
+qwen,D012,71,sentence,order,,Use the smaller value.,eos
+qwen,D012,72,sentence,joint,,Use the smaller count.,eos
+qwen,D012,73,sentence,min,Use the smaller, count.,eos
+qwen,D012,74,sentence,max,Use the larger, count.,eos
+qwen,D012,75,sentence,amount,,Use the count.,eos
+qwen,D012,76,sentence,order,,Use the larger value.,eos
+qwen,D012,77,sentence,joint,,Use the smaller count.,eos
+qwen,D012,78,sentence,min,Use the smaller, count.,eos
+qwen,D012,79,sentence,max,Use the larger, count.,eos
+qwen,D013,0,phrase,amount,,start time,eos
+qwen,D013,1,phrase,order,,smaller,eos
+qwen,D013,2,phrase,joint,,smaller by duration,eos
+qwen,D013,3,phrase,min,smaller, by duration,eos
+qwen,D013,4,phrase,max,larger, by duration,eos
+qwen,D013,5,phrase,amount,,start time,eos
+qwen,D013,6,phrase,order,,larger,eos
+qwen,D013,7,phrase,joint,,smaller by count,eos
+qwen,D013,8,phrase,min,smaller, by count,eos
+qwen,D013,9,phrase,max,larger, by duration,eos
+qwen,D013,10,phrase,amount,,duration,eos
+qwen,D013,11,phrase,order,,smaller,eos
+qwen,D013,12,phrase,joint,,smaller by count,eos
+qwen,D013,13,phrase,min,smaller, by count,eos
+qwen,D013,14,phrase,max,larger, by duration,eos
+qwen,D013,15,phrase,amount,,finish time,eos
+qwen,D013,16,phrase,order,,larger,eos
+qwen,D013,17,phrase,joint,,larger by duration,eos
+qwen,D013,18,phrase,min,smaller, by count,eos
+qwen,D013,19,phrase,max,larger, by duration,eos
+qwen,D013,20,phrase,amount,,duration,eos
+qwen,D013,21,phrase,order,,smaller,eos
+qwen,D013,22,phrase,joint,,smaller by count,eos
+qwen,D013,23,phrase,min,smaller, by count,eos
+qwen,D013,24,phrase,max,larger, followed by duration,eos
+qwen,D013,25,phrase,amount,,duration,eos
+qwen,D013,26,phrase,order,,larger,eos
+qwen,D013,27,phrase,joint,,"smaller or larger: larger
+quantity: duration",eos
+qwen,D013,28,phrase,min,smaller," or larger: larger
+quantity: duration",eos
+qwen,D013,29,phrase,max,larger, by count,eos
+qwen,D013,30,phrase,amount,,count,eos
+qwen,D013,31,phrase,order,,smaller,eos
+qwen,D013,32,phrase,joint,,smaller by count,eos
+qwen,D013,33,phrase,min,smaller, by count,eos
+qwen,D013,34,phrase,max,larger, followed by count,eos
+qwen,D013,35,phrase,amount,,count,eos
+qwen,D013,36,phrase,order,,larger,eos
+qwen,D013,37,phrase,joint,,smaller or larger: larger by count,eos
+qwen,D013,38,phrase,min,smaller," or larger: larger by count
+quantity: count",eos
+qwen,D013,39,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D013,40,sentence,amount,,Use the start time.,eos
+qwen,D013,41,sentence,order,,Use the smaller value.,eos
+qwen,D013,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D013,43,sentence,min,Use the smaller, start time.,eos
+qwen,D013,44,sentence,max,Use the larger, duration.,eos
+qwen,D013,45,sentence,amount,,Use the start time.,eos
+qwen,D013,46,sentence,order,,Use the larger value.,eos
+qwen,D013,47,sentence,joint,,Use the smaller start time.,eos
+qwen,D013,48,sentence,min,Use the smaller, start time.,eos
+qwen,D013,49,sentence,max,Use the larger, start time.,eos
+qwen,D013,50,sentence,amount,,Use the finish time.,eos
+qwen,D013,51,sentence,order,,Use the smaller value.,eos
+qwen,D013,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D013,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D013,54,sentence,max,Use the larger, duration.,eos
+qwen,D013,55,sentence,amount,,Use the finish time.,eos
+qwen,D013,56,sentence,order,,Use the larger value.,eos
+qwen,D013,57,sentence,joint,,Use the larger finish time.,eos
+qwen,D013,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D013,59,sentence,max,Use the larger, finish time.,eos
+qwen,D013,60,sentence,amount,,Use duration.,eos
+qwen,D013,61,sentence,order,,Use the smaller value.,eos
+qwen,D013,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D013,63,sentence,min,Use the smaller, duration.,eos
+qwen,D013,64,sentence,max,Use the larger, count.,eos
+qwen,D013,65,sentence,amount,,Use duration.,eos
+qwen,D013,66,sentence,order,,Use the larger value.,eos
+qwen,D013,67,sentence,joint,,Use the larger duration.,eos
+qwen,D013,68,sentence,min,Use the smaller, count.,eos
+qwen,D013,69,sentence,max,Use the larger, duration.,eos
+qwen,D013,70,sentence,amount,,Use the count.,eos
+qwen,D013,71,sentence,order,,Use the smaller value.,eos
+qwen,D013,72,sentence,joint,,Use the smaller count.,eos
+qwen,D013,73,sentence,min,Use the smaller, count.,eos
+qwen,D013,74,sentence,max,Use the larger, count.,eos
+qwen,D013,75,sentence,amount,,Use the count.,eos
+qwen,D013,76,sentence,order,,Use the larger value.,eos
+qwen,D013,77,sentence,joint,,Use the smaller count.,eos
+qwen,D013,78,sentence,min,Use the smaller, count.,eos
+qwen,D013,79,sentence,max,Use the larger, count.,eos
+qwen,D014,0,phrase,amount,,start time,eos
+qwen,D014,1,phrase,order,,smaller,eos
+qwen,D014,2,phrase,joint,,smaller by count,eos
+qwen,D014,3,phrase,min,smaller, by count,eos
+qwen,D014,4,phrase,max,larger, by duration,eos
+qwen,D014,5,phrase,amount,,start time,eos
+qwen,D014,6,phrase,order,,larger,eos
+qwen,D014,7,phrase,joint,,smaller by count,eos
+qwen,D014,8,phrase,min,smaller, by count,eos
+qwen,D014,9,phrase,max,larger, by duration,eos
+qwen,D014,10,phrase,amount,,duration,eos
+qwen,D014,11,phrase,order,,smaller,eos
+qwen,D014,12,phrase,joint,,smaller by count,eos
+qwen,D014,13,phrase,min,smaller, by count,eos
+qwen,D014,14,phrase,max,larger, by count,eos
+qwen,D014,15,phrase,amount,,finish time,eos
+qwen,D014,16,phrase,order,,larger,eos
+qwen,D014,17,phrase,joint,,larger by count,eos
+qwen,D014,18,phrase,min,smaller, by count,eos
+qwen,D014,19,phrase,max,larger, by duration,eos
+qwen,D014,20,phrase,amount,,duration,eos
+qwen,D014,21,phrase,order,,smaller,eos
+qwen,D014,22,phrase,joint,,smaller by count,eos
+qwen,D014,23,phrase,min,smaller, by count,eos
+qwen,D014,24,phrase,max,larger, by count,eos
+qwen,D014,25,phrase,amount,,duration,eos
+qwen,D014,26,phrase,order,,larger,eos
+qwen,D014,27,phrase,joint,,larger by count,eos
+qwen,D014,28,phrase,min,smaller, by count,eos
+qwen,D014,29,phrase,max,larger, by count,eos
+qwen,D014,30,phrase,amount,,count,eos
+qwen,D014,31,phrase,order,,smaller,eos
+qwen,D014,32,phrase,joint,,smaller by count,eos
+qwen,D014,33,phrase,min,smaller, by count,eos
+qwen,D014,34,phrase,max,larger, by count,eos
+qwen,D014,35,phrase,amount,,count,eos
+qwen,D014,36,phrase,order,,larger,eos
+qwen,D014,37,phrase,joint,,larger by count,eos
+qwen,D014,38,phrase,min,smaller, by count,eos
+qwen,D014,39,phrase,max,larger, by count,eos
+qwen,D014,40,sentence,amount,,Use the start time.,eos
+qwen,D014,41,sentence,order,,Use the smaller value.,eos
+qwen,D014,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D014,43,sentence,min,Use the smaller, start time.,eos
+qwen,D014,44,sentence,max,Use the larger, duration.,eos
+qwen,D014,45,sentence,amount,,Use the start time.,eos
+qwen,D014,46,sentence,order,,Use the larger value.,eos
+qwen,D014,47,sentence,joint,,Use the smaller count.,eos
+qwen,D014,48,sentence,min,Use the smaller, count.,eos
+qwen,D014,49,sentence,max,Use the larger, start time.,eos
+qwen,D014,50,sentence,amount,,Use the finish time.,eos
+qwen,D014,51,sentence,order,,Use the smaller value.,eos
+qwen,D014,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D014,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D014,54,sentence,max,Use the larger, duration.,eos
+qwen,D014,55,sentence,amount,,Use the finish time.,eos
+qwen,D014,56,sentence,order,,Use the larger value.,eos
+qwen,D014,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D014,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D014,59,sentence,max,Use the larger, finish time.,eos
+qwen,D014,60,sentence,amount,,Use duration.,eos
+qwen,D014,61,sentence,order,,Use the smaller value.,eos
+qwen,D014,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D014,63,sentence,min,Use the smaller, duration.,eos
+qwen,D014,64,sentence,max,Use the larger, duration.,eos
+qwen,D014,65,sentence,amount,,Use the duration.,eos
+qwen,D014,66,sentence,order,,Use the larger value.,eos
+qwen,D014,67,sentence,joint,,Use the smaller count.,eos
+qwen,D014,68,sentence,min,Use the smaller, count.,eos
+qwen,D014,69,sentence,max,Use the larger, duration.,eos
+qwen,D014,70,sentence,amount,,Use the count.,eos
+qwen,D014,71,sentence,order,,Use the smaller value.,eos
+qwen,D014,72,sentence,joint,,Use the smaller count.,eos
+qwen,D014,73,sentence,min,Use the smaller, count.,eos
+qwen,D014,74,sentence,max,Use the larger, count.,eos
+qwen,D014,75,sentence,amount,,Use the count.,eos
+qwen,D014,76,sentence,order,,Use the larger value.,eos
+qwen,D014,77,sentence,joint,,Use the smaller count.,eos
+qwen,D014,78,sentence,min,Use the smaller, count.,eos
+qwen,D014,79,sentence,max,Use the larger, count.,eos
+qwen,D015,0,phrase,amount,,start time,eos
+qwen,D015,1,phrase,order,,smaller,eos
+qwen,D015,2,phrase,joint,,smaller by finish time,eos
+qwen,D015,3,phrase,min,smaller, by finish time,eos
+qwen,D015,4,phrase,max,larger, by finish time,eos
+qwen,D015,5,phrase,amount,,start time,eos
+qwen,D015,6,phrase,order,,larger,eos
+qwen,D015,7,phrase,joint,,smaller by finish time,eos
+qwen,D015,8,phrase,min,smaller, by finish time,eos
+qwen,D015,9,phrase,max,larger, by finish time,eos
+qwen,D015,10,phrase,amount,,duration,eos
+qwen,D015,11,phrase,order,,smaller,eos
+qwen,D015,12,phrase,joint,,smaller by count,eos
+qwen,D015,13,phrase,min,smaller, by duration,eos
+qwen,D015,14,phrase,max,larger, by duration,eos
+qwen,D015,15,phrase,amount,,finish time,eos
+qwen,D015,16,phrase,order,,larger,eos
+qwen,D015,17,phrase,joint,,smaller by finish time,eos
+qwen,D015,18,phrase,min,smaller, by duration,eos
+qwen,D015,19,phrase,max,larger, by finish time,eos
+qwen,D015,20,phrase,amount,,duration,eos
+qwen,D015,21,phrase,order,,smaller,eos
+qwen,D015,22,phrase,joint,,smaller by duration,eos
+qwen,D015,23,phrase,min,smaller, by duration,eos
+qwen,D015,24,phrase,max,larger, by duration,eos
+qwen,D015,25,phrase,amount,,duration,eos
+qwen,D015,26,phrase,order,,larger,eos
+qwen,D015,27,phrase,joint,,smaller by count,eos
+qwen,D015,28,phrase,min,smaller, by count,eos
+qwen,D015,29,phrase,max,larger, by duration,eos
+qwen,D015,30,phrase,amount,,duration,eos
+qwen,D015,31,phrase,order,,smaller,eos
+qwen,D015,32,phrase,joint,,smaller by count,eos
+qwen,D015,33,phrase,min,smaller, by count,eos
+qwen,D015,34,phrase,max,larger, by count,eos
+qwen,D015,35,phrase,amount,,count,eos
+qwen,D015,36,phrase,order,,larger,eos
+qwen,D015,37,phrase,joint,,smaller by count,eos
+qwen,D015,38,phrase,min,smaller, or larger: larger by the quantity of duration,eos
+qwen,D015,39,phrase,max,larger, by count,eos
+qwen,D015,40,sentence,amount,,Use the start time.,eos
+qwen,D015,41,sentence,order,,Use the smaller value.,eos
+qwen,D015,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D015,43,sentence,min,Use the smaller, start time.,eos
+qwen,D015,44,sentence,max,Use the larger, finish time.,eos
+qwen,D015,45,sentence,amount,,Use the start time.,eos
+qwen,D015,46,sentence,order,,Use the larger value.,eos
+qwen,D015,47,sentence,joint,,Use the smaller finish time.,eos
+qwen,D015,48,sentence,min,Use the smaller, finish time.,eos
+qwen,D015,49,sentence,max,Use the larger, start time.,eos
+qwen,D015,50,sentence,amount,,Use the finish time.,eos
+qwen,D015,51,sentence,order,,Use the smaller value.,eos
+qwen,D015,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D015,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D015,54,sentence,max,Use the larger, finish time.,eos
+qwen,D015,55,sentence,amount,,Use the finish time.,eos
+qwen,D015,56,sentence,order,,Use the larger value.,eos
+qwen,D015,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D015,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D015,59,sentence,max,Use the larger, finish time.,eos
+qwen,D015,60,sentence,amount,,Use the duration.,eos
+qwen,D015,61,sentence,order,,Use the smaller value.,eos
+qwen,D015,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D015,63,sentence,min,Use the smaller, duration.,eos
+qwen,D015,64,sentence,max,Use the larger, duration.,eos
+qwen,D015,65,sentence,amount,,Use the duration.,eos
+qwen,D015,66,sentence,order,,Use the larger value.,eos
+qwen,D015,67,sentence,joint,,Use the smaller count.,eos
+qwen,D015,68,sentence,min,Use the smaller, count.,eos
+qwen,D015,69,sentence,max,Use the larger, duration.,eos
+qwen,D015,70,sentence,amount,,Use the count.,eos
+qwen,D015,71,sentence,order,,Use the smaller value.,eos
+qwen,D015,72,sentence,joint,,Use the smaller count.,eos
+qwen,D015,73,sentence,min,Use the smaller, count.,eos
+qwen,D015,74,sentence,max,Use the larger, count.,eos
+qwen,D015,75,sentence,amount,,Use the count.,eos
+qwen,D015,76,sentence,order,,Use the larger value.,eos
+qwen,D015,77,sentence,joint,,Use the smaller count.,eos
+qwen,D015,78,sentence,min,Use the smaller, count.,eos
+qwen,D015,79,sentence,max,Use the larger, count.,eos
+qwen,D016,0,phrase,amount,,duration,eos
+qwen,D016,1,phrase,order,,smaller,eos
+qwen,D016,2,phrase,joint,,smaller by duration,eos
+qwen,D016,3,phrase,min,smaller, by duration,eos
+qwen,D016,4,phrase,max,larger, by duration,eos
+qwen,D016,5,phrase,amount,,start time,eos
+qwen,D016,6,phrase,order,,larger,eos
+qwen,D016,7,phrase,joint,,larger by finish time,eos
+qwen,D016,8,phrase,min,smaller, by count,eos
+qwen,D016,9,phrase,max,larger, by duration,eos
+qwen,D016,10,phrase,amount,,duration,eos
+qwen,D016,11,phrase,order,,smaller,eos
+qwen,D016,12,phrase,joint,,smaller by duration,eos
+qwen,D016,13,phrase,min,smaller, by duration,eos
+qwen,D016,14,phrase,max,larger, by duration,eos
+qwen,D016,15,phrase,amount,,finish time,eos
+qwen,D016,16,phrase,order,,larger,eos
+qwen,D016,17,phrase,joint,,larger by duration,eos
+qwen,D016,18,phrase,min,smaller, by count,eos
+qwen,D016,19,phrase,max,larger, by duration,eos
+qwen,D016,20,phrase,amount,,duration,eos
+qwen,D016,21,phrase,order,,smaller,eos
+qwen,D016,22,phrase,joint,,smaller by count,eos
+qwen,D016,23,phrase,min,smaller, by count,eos
+qwen,D016,24,phrase,max,larger, by count,eos
+qwen,D016,25,phrase,amount,,duration,eos
+qwen,D016,26,phrase,order,,larger,eos
+qwen,D016,27,phrase,joint,,larger by count,eos
+qwen,D016,28,phrase,min,smaller, by count,eos
+qwen,D016,29,phrase,max,larger, by count,eos
+qwen,D016,30,phrase,amount,,count,eos
+qwen,D016,31,phrase,order,,smaller,eos
+qwen,D016,32,phrase,joint,,smaller by count,eos
+qwen,D016,33,phrase,min,smaller, by count,eos
+qwen,D016,34,phrase,max,larger, followed by the name of the quantity,eos
+qwen,D016,35,phrase,amount,,count,eos
+qwen,D016,36,phrase,order,,larger,eos
+qwen,D016,37,phrase,joint,,larger by count,eos
+qwen,D016,38,phrase,min,smaller, by count,eos
+qwen,D016,39,phrase,max,larger, by count,eos
+qwen,D016,40,sentence,amount,,Use the start time.,eos
+qwen,D016,41,sentence,order,,Use the smaller value.,eos
+qwen,D016,42,sentence,joint,,Use the smaller start time.,eos
+qwen,D016,43,sentence,min,Use the smaller, start time.,eos
+qwen,D016,44,sentence,max,Use the larger, duration.,eos
+qwen,D016,45,sentence,amount,,Use the start time.,eos
+qwen,D016,46,sentence,order,,Use the larger value.,eos
+qwen,D016,47,sentence,joint,,Use the smaller finish time.,eos
+qwen,D016,48,sentence,min,Use the smaller, count.,eos
+qwen,D016,49,sentence,max,Use the larger, start time.,eos
+qwen,D016,50,sentence,amount,,Use the finish time.,eos
+qwen,D016,51,sentence,order,,Use the smaller value.,eos
+qwen,D016,52,sentence,joint,,Use the smaller finish time.,eos
+qwen,D016,53,sentence,min,Use the smaller, finish time.,eos
+qwen,D016,54,sentence,max,Use the larger, duration.,eos
+qwen,D016,55,sentence,amount,,Use the finish time.,eos
+qwen,D016,56,sentence,order,,Use the larger value.,eos
+qwen,D016,57,sentence,joint,,Use the smaller finish time.,eos
+qwen,D016,58,sentence,min,Use the smaller, finish time.,eos
+qwen,D016,59,sentence,max,Use the larger, finish time.,eos
+qwen,D016,60,sentence,amount,,Use duration.,eos
+qwen,D016,61,sentence,order,,Use the smaller value.,eos
+qwen,D016,62,sentence,joint,,Use the smaller duration.,eos
+qwen,D016,63,sentence,min,Use the smaller, duration.,eos
+qwen,D016,64,sentence,max,Use the larger, duration.,eos
+qwen,D016,65,sentence,amount,,Use the duration.,eos
+qwen,D016,66,sentence,order,,Use the larger value.,eos
+qwen,D016,67,sentence,joint,,Use the smaller count.,eos
+qwen,D016,68,sentence,min,Use the smaller, count.,eos
+qwen,D016,69,sentence,max,Use the larger, duration.,eos
+qwen,D016,70,sentence,amount,,Use the count.,eos
+qwen,D016,71,sentence,order,,Use the smaller value.,eos
+qwen,D016,72,sentence,joint,,Use the smaller count.,eos
+qwen,D016,73,sentence,min,Use the smaller, count.,eos
+qwen,D016,74,sentence,max,Use the larger, count.,eos
+qwen,D016,75,sentence,amount,,Use the count.,eos
+qwen,D016,76,sentence,order,,Use the larger value.,eos
+qwen,D016,77,sentence,joint,,Use the smaller count.,eos
+qwen,D016,78,sentence,min,Use the smaller, count.,eos
+qwen,D016,79,sentence,max,Use the larger, count.,eos
+smol,D001,0,phrase,amount,, start time,eos
+smol,D001,1,phrase,order,, R,eos
+smol,D001,2,phrase,joint,, start time,eos
+smol,D001,3,phrase,min,smaller,,eos
+smol,D001,4,phrase,max,larger,,eos
+smol,D001,5,phrase,amount,, start time,eos
+smol,D001,6,phrase,order,, larger,eos
+smol,D001,7,phrase,joint,, larger,eos
+smol,D001,8,phrase,min,smaller,,eos
+smol,D001,9,phrase,max,larger,,eos
+smol,D001,10,phrase,amount,, finish time,eos
+smol,D001,11,phrase,order,, The answer has the smaller value.,eos
+smol,D001,12,phrase,joint,, smaller,eos
+smol,D001,13,phrase,min,smaller,,eos
+smol,D001,14,phrase,max,larger,,eos
+smol,D001,15,phrase,amount,, finish time,eos
+smol,D001,16,phrase,order,, larger,eos
+smol,D001,17,phrase,joint,, larger,eos
+smol,D001,18,phrase,min,smaller,,eos
+smol,D001,19,phrase,max,larger,,eos
+smol,D001,20,phrase,amount,, duration,eos
+smol,D001,21,phrase,order,, larger,eos
+smol,D001,22,phrase,joint,, smaller,eos
+smol,D001,23,phrase,min,smaller,,eos
+smol,D001,24,phrase,max,larger,,eos
+smol,D001,25,phrase,amount,, duration,eos
+smol,D001,26,phrase,order,, larger,eos
+smol,D001,27,phrase,joint,, larger,eos
+smol,D001,28,phrase,min,smaller,,eos
+smol,D001,29,phrase,max,larger,,eos
+smol,D001,30,phrase,amount,, count,eos
+smol,D001,31,phrase,order,, larger,eos
+smol,D001,32,phrase,joint,, smaller,eos
+smol,D001,33,phrase,min,smaller,,eos
+smol,D001,34,phrase,max,larger,,eos
+smol,D001,35,phrase,amount,, count,eos
+smol,D001,36,phrase,order,, larger,eos
+smol,D001,37,phrase,joint,, larger,eos
+smol,D001,38,phrase,min,smaller,,eos
+smol,D001,39,phrase,max,larger,,eos
+smol,D001,40,sentence,amount,, finish time,eos
+smol,D001,41,sentence,order,, Use the smaller value.,eos
+smol,D001,42,sentence,joint,, Use the smaller start time.,eos
+smol,D001,43,sentence,min,Use the smaller, start time.,eos
+smol,D001,44,sentence,max,Use the larger, count.,eos
+smol,D001,45,sentence,amount,, Use the count.,eos
+smol,D001,46,sentence,order,, Use the larger value.,eos
+smol,D001,47,sentence,joint,, Use the larger start time.,eos
+smol,D001,48,sentence,min,Use the smaller, [quantity].,eos
+smol,D001,49,sentence,max,Use the larger, start time.,eos
+smol,D001,50,sentence,amount,, finish time,eos
+smol,D001,51,sentence,order,, Use the smaller value.,eos
+smol,D001,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D001,53,sentence,min,Use the smaller, finish time.,eos
+smol,D001,54,sentence,max,Use the larger, count.,eos
+smol,D001,55,sentence,amount,, finish time,eos
+smol,D001,56,sentence,order,, Use the larger value.,eos
+smol,D001,57,sentence,joint,, Use the larger finish time.,eos
+smol,D001,58,sentence,min,Use the smaller, [quantity].,eos
+smol,D001,59,sentence,max,Use the larger, finish time.,eos
+smol,D001,60,sentence,amount,, finish time,eos
+smol,D001,61,sentence,order,, Use the smaller value.,eos
+smol,D001,62,sentence,joint,, Use the smaller duration.,eos
+smol,D001,63,sentence,min,Use the smaller, duration.,eos
+smol,D001,64,sentence,max,Use the larger, count.,eos
+smol,D001,65,sentence,amount,, Use the count.,eos
+smol,D001,66,sentence,order,, Use the larger value.,eos
+smol,D001,67,sentence,joint,, Use the larger duration.,eos
+smol,D001,68,sentence,min,Use the smaller, quantity.,eos
+smol,D001,69,sentence,max,Use the larger, duration.,eos
+smol,D001,70,sentence,amount,, finish time,eos
+smol,D001,71,sentence,order,, Use the smaller value.,eos
+smol,D001,72,sentence,joint,, Use the smaller count.,eos
+smol,D001,73,sentence,min,Use the smaller, count.,eos
+smol,D001,74,sentence,max,Use the larger, count.,eos
+smol,D001,75,sentence,amount,, Use the count.,eos
+smol,D001,76,sentence,order,, Use the larger value.,eos
+smol,D001,77,sentence,joint,, Use the larger count.,eos
+smol,D001,78,sentence,min,Use the smaller, count.,eos
+smol,D001,79,sentence,max,Use the larger, count.,eos
+smol,D002,0,phrase,amount,, start time,eos
+smol,D002,1,phrase,order,, smaller,eos
+smol,D002,2,phrase,joint,, smaller,eos
+smol,D002,3,phrase,min,smaller,,eos
+smol,D002,4,phrase,max,larger,,eos
+smol,D002,5,phrase,amount,, start time,eos
+smol,D002,6,phrase,order,, larger,eos
+smol,D002,7,phrase,joint,, larger,eos
+smol,D002,8,phrase,min,smaller,,eos
+smol,D002,9,phrase,max,larger,,eos
+smol,D002,10,phrase,amount,, finish time,eos
+smol,D002,11,phrase,order,, larger,eos
+smol,D002,12,phrase,joint,, smaller,eos
+smol,D002,13,phrase,min,smaller,,eos
+smol,D002,14,phrase,max,larger,,eos
+smol,D002,15,phrase,amount,, finish time,eos
+smol,D002,16,phrase,order,, larger,eos
+smol,D002,17,phrase,joint,, larger,eos
+smol,D002,18,phrase,min,smaller,,eos
+smol,D002,19,phrase,max,larger,,eos
+smol,D002,20,phrase,amount,, duration,eos
+smol,D002,21,phrase,order,, larger,eos
+smol,D002,22,phrase,joint,, smaller,eos
+smol,D002,23,phrase,min,smaller,,eos
+smol,D002,24,phrase,max,larger,,eos
+smol,D002,25,phrase,amount,, duration,eos
+smol,D002,26,phrase,order,, larger,eos
+smol,D002,27,phrase,joint,, larger,eos
+smol,D002,28,phrase,min,smaller,,eos
+smol,D002,29,phrase,max,larger,,eos
+smol,D002,30,phrase,amount,, count,eos
+smol,D002,31,phrase,order,, smaller,eos
+smol,D002,32,phrase,joint,, smaller,eos
+smol,D002,33,phrase,min,smaller,,eos
+smol,D002,34,phrase,max,larger,,eos
+smol,D002,35,phrase,amount,, count,eos
+smol,D002,36,phrase,order,, larger,eos
+smol,D002,37,phrase,joint,, larger,eos
+smol,D002,38,phrase,min,smaller,,eos
+smol,D002,39,phrase,max,larger,,eos
+smol,D002,40,sentence,amount,, Use the count.,eos
+smol,D002,41,sentence,order,, Use the smaller value.,eos
+smol,D002,42,sentence,joint,, Use the smaller start time.,eos
+smol,D002,43,sentence,min,Use the smaller, start time.,eos
+smol,D002,44,sentence,max,Use the larger, count.,eos
+smol,D002,45,sentence,amount,, Use the count.,eos
+smol,D002,46,sentence,order,, Use the larger value.,eos
+smol,D002,47,sentence,joint,, Use the smaller quantity.,eos
+smol,D002,48,sentence,min,Use the smaller, quantity.,eos
+smol,D002,49,sentence,max,Use the larger, start time.,eos
+smol,D002,50,sentence,amount,, finish time,eos
+smol,D002,51,sentence,order,, Use the smaller value.,eos
+smol,D002,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D002,53,sentence,min,Use the smaller, finish time.,eos
+smol,D002,54,sentence,max,Use the larger, finish time.,eos
+smol,D002,55,sentence,amount,, Finish time.,eos
+smol,D002,56,sentence,order,, Use the larger value.,eos
+smol,D002,57,sentence,joint,, Use the smaller quantity.,eos
+smol,D002,58,sentence,min,Use the smaller, quantity.,eos
+smol,D002,59,sentence,max,Use the larger, finish time.,eos
+smol,D002,60,sentence,amount,, finish time,eos
+smol,D002,61,sentence,order,, Use the smaller value.,eos
+smol,D002,62,sentence,joint,, Use the smaller duration.,eos
+smol,D002,63,sentence,min,Use the smaller, duration.,eos
+smol,D002,64,sentence,max,Use the larger, duration.,eos
+smol,D002,65,sentence,amount,, Use the count.,eos
+smol,D002,66,sentence,order,, Use the larger value.,eos
+smol,D002,67,sentence,joint,, Use the larger duration.,eos
+smol,D002,68,sentence,min,Use the smaller, quantity.,eos
+smol,D002,69,sentence,max,Use the larger, duration.,eos
+smol,D002,70,sentence,amount,, Finish time,eos
+smol,D002,71,sentence,order,, Use the smaller value.,eos
+smol,D002,72,sentence,joint,, Use the smaller count.,eos
+smol,D002,73,sentence,min,Use the smaller, count.,eos
+smol,D002,74,sentence,max,Use the larger, count.,eos
+smol,D002,75,sentence,amount,, Use the count.,eos
+smol,D002,76,sentence,order,, Use the larger value.,eos
+smol,D002,77,sentence,joint,, Use the larger count.,eos
+smol,D002,78,sentence,min,Use the smaller, quantity.,eos
+smol,D002,79,sentence,max,Use the larger, count.,eos
+smol,D003,0,phrase,amount,, start time,eos
+smol,D003,1,phrase,order,, smaller,eos
+smol,D003,2,phrase,joint,, start time,eos
+smol,D003,3,phrase,min,smaller,,eos
+smol,D003,4,phrase,max,larger,,eos
+smol,D003,5,phrase,amount,, start time,eos
+smol,D003,6,phrase,order,, larger,eos
+smol,D003,7,phrase,joint,, larger,eos
+smol,D003,8,phrase,min,smaller,,eos
+smol,D003,9,phrase,max,larger,,eos
+smol,D003,10,phrase,amount,, finish time,eos
+smol,D003,11,phrase,order,, larger,eos
+smol,D003,12,phrase,joint,, smaller,eos
+smol,D003,13,phrase,min,smaller,,eos
+smol,D003,14,phrase,max,larger,,eos
+smol,D003,15,phrase,amount,, finish time,eos
+smol,D003,16,phrase,order,, larger,eos
+smol,D003,17,phrase,joint,, larger,eos
+smol,D003,18,phrase,min,smaller,,eos
+smol,D003,19,phrase,max,larger,,eos
+smol,D003,20,phrase,amount,, start time,eos
+smol,D003,21,phrase,order,, larger,eos
+smol,D003,22,phrase,joint,, smaller,eos
+smol,D003,23,phrase,min,smaller,,eos
+smol,D003,24,phrase,max,larger,,eos
+smol,D003,25,phrase,amount,, duration,eos
+smol,D003,26,phrase,order,, larger,eos
+smol,D003,27,phrase,joint,, larger,eos
+smol,D003,28,phrase,min,smaller,,eos
+smol,D003,29,phrase,max,larger,,eos
+smol,D003,30,phrase,amount,, count,eos
+smol,D003,31,phrase,order,, smaller,eos
+smol,D003,32,phrase,joint,, smaller,eos
+smol,D003,33,phrase,min,smaller,,eos
+smol,D003,34,phrase,max,larger,,eos
+smol,D003,35,phrase,amount,, count,eos
+smol,D003,36,phrase,order,, larger,eos
+smol,D003,37,phrase,joint,, larger,eos
+smol,D003,38,phrase,min,smaller,,eos
+smol,D003,39,phrase,max,larger,,eos
+smol,D003,40,sentence,amount,, finish time.,eos
+smol,D003,41,sentence,order,, Use the smaller value.,eos
+smol,D003,42,sentence,joint,, Use the smaller start time.,eos
+smol,D003,43,sentence,min,Use the smaller, start time.,eos
+smol,D003,44,sentence,max,Use the larger, count.,eos
+smol,D003,45,sentence,amount,, Use the count.,eos
+smol,D003,46,sentence,order,, Use the larger value.,eos
+smol,D003,47,sentence,joint,, Use the smaller quantity.,eos
+smol,D003,48,sentence,min,Use the smaller, [quantity].,eos
+smol,D003,49,sentence,max,Use the larger, start time.,eos
+smol,D003,50,sentence,amount,, finish time,eos
+smol,D003,51,sentence,order,, Use the smaller value.,eos
+smol,D003,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D003,53,sentence,min,Use the smaller, finish time.,eos
+smol,D003,54,sentence,max,Use the larger, count.,eos
+smol,D003,55,sentence,amount,, finish time,eos
+smol,D003,56,sentence,order,, Use the larger value.,eos
+smol,D003,57,sentence,joint,, Use the larger finish time.,eos
+smol,D003,58,sentence,min,Use the smaller, quantity.,eos
+smol,D003,59,sentence,max,Use the larger, finish time.,eos
+smol,D003,60,sentence,amount,, finish time,eos
+smol,D003,61,sentence,order,, Use the smaller value.,eos
+smol,D003,62,sentence,joint,, Use the smaller duration.,eos
+smol,D003,63,sentence,min,Use the smaller, duration.,eos
+smol,D003,64,sentence,max,Use the larger, duration.,eos
+smol,D003,65,sentence,amount,, Use the count.,eos
+smol,D003,66,sentence,order,, Use the larger value.,eos
+smol,D003,67,sentence,joint,, Use the larger duration.,eos
+smol,D003,68,sentence,min,Use the smaller, quantity.,eos
+smol,D003,69,sentence,max,Use the larger, duration.,eos
+smol,D003,70,sentence,amount,, finish time,eos
+smol,D003,71,sentence,order,, Use the smaller value.,eos
+smol,D003,72,sentence,joint,, Use the smaller count.,eos
+smol,D003,73,sentence,min,Use the smaller, count.,eos
+smol,D003,74,sentence,max,Use the larger, count.,eos
+smol,D003,75,sentence,amount,, Use the count.,eos
+smol,D003,76,sentence,order,, Use the larger value.,eos
+smol,D003,77,sentence,joint,, Use the larger count.,eos
+smol,D003,78,sentence,min,Use the smaller, count.,eos
+smol,D003,79,sentence,max,Use the larger, count.,eos
+smol,D004,0,phrase,amount,, start time,eos
+smol,D004,1,phrase,order,, The answer has the smaller value.,eos
+smol,D004,2,phrase,joint,, start time,eos
+smol,D004,3,phrase,min,smaller,,eos
+smol,D004,4,phrase,max,larger,,eos
+smol,D004,5,phrase,amount,, start time,eos
+smol,D004,6,phrase,order,, larger,eos
+smol,D004,7,phrase,joint,, larger,eos
+smol,D004,8,phrase,min,smaller,,eos
+smol,D004,9,phrase,max,larger,,eos
+smol,D004,10,phrase,amount,, finish time,eos
+smol,D004,11,phrase,order,, The answer has the smaller value.,eos
+smol,D004,12,phrase,joint,, finish time,eos
+smol,D004,13,phrase,min,smaller,,eos
+smol,D004,14,phrase,max,larger,,eos
+smol,D004,15,phrase,amount,, finish time,eos
+smol,D004,16,phrase,order,, larger,eos
+smol,D004,17,phrase,joint,, larger,eos
+smol,D004,18,phrase,min,smaller,,eos
+smol,D004,19,phrase,max,larger,,eos
+smol,D004,20,phrase,amount,, finish time,eos
+smol,D004,21,phrase,order,, The answer has the smaller value.,eos
+smol,D004,22,phrase,joint,, duration,eos
+smol,D004,23,phrase,min,smaller,,eos
+smol,D004,24,phrase,max,larger,,eos
+smol,D004,25,phrase,amount,, finish time,eos
+smol,D004,26,phrase,order,, larger,eos
+smol,D004,27,phrase,joint,, larger,eos
+smol,D004,28,phrase,min,smaller,,eos
+smol,D004,29,phrase,max,larger,,eos
+smol,D004,30,phrase,amount,, count,eos
+smol,D004,31,phrase,order,, smaller,eos
+smol,D004,32,phrase,joint,, count,eos
+smol,D004,33,phrase,min,smaller,,eos
+smol,D004,34,phrase,max,larger,,eos
+smol,D004,35,phrase,amount,, count,eos
+smol,D004,36,phrase,order,, larger,eos
+smol,D004,37,phrase,joint,, larger,eos
+smol,D004,38,phrase,min,smaller,,eos
+smol,D004,39,phrase,max,larger,,eos
+smol,D004,40,sentence,amount,, finish time,eos
+smol,D004,41,sentence,order,, Use the smaller value.,eos
+smol,D004,42,sentence,joint,, Use the smaller start time.,eos
+smol,D004,43,sentence,min,Use the smaller, start time.,eos
+smol,D004,44,sentence,max,Use the larger, start time.,eos
+smol,D004,45,sentence,amount,, Use the finish time.,eos
+smol,D004,46,sentence,order,, Use the larger value.,eos
+smol,D004,47,sentence,joint,, Use the larger start time.,eos
+smol,D004,48,sentence,min,Use the smaller, quantity.,eos
+smol,D004,49,sentence,max,Use the larger, start time.,eos
+smol,D004,50,sentence,amount,, finish time,eos
+smol,D004,51,sentence,order,, Use the smaller value.,eos
+smol,D004,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D004,53,sentence,min,Use the smaller, finish time.,eos
+smol,D004,54,sentence,max,Use the larger, finish time.,eos
+smol,D004,55,sentence,amount,, finish time,eos
+smol,D004,56,sentence,order,, Use the larger value.,eos
+smol,D004,57,sentence,joint,, Use the larger finish time.,eos
+smol,D004,58,sentence,min,Use the smaller, finish time.,eos
+smol,D004,59,sentence,max,Use the larger, finish time.,eos
+smol,D004,60,sentence,amount,, finish time,eos
+smol,D004,61,sentence,order,, Use the smaller value.,eos
+smol,D004,62,sentence,joint,, Use the smaller duration.,eos
+smol,D004,63,sentence,min,Use the smaller, duration.,eos
+smol,D004,64,sentence,max,Use the larger, duration.,eos
+smol,D004,65,sentence,amount,, Use the count.,eos
+smol,D004,66,sentence,order,, Use the larger value.,eos
+smol,D004,67,sentence,joint,, Use the larger duration.,eos
+smol,D004,68,sentence,min,Use the smaller, quantity.,eos
+smol,D004,69,sentence,max,Use the larger, duration.,eos
+smol,D004,70,sentence,amount,, Finish time.,eos
+smol,D004,71,sentence,order,, Use the smaller value.,eos
+smol,D004,72,sentence,joint,, Use the smaller count.,eos
+smol,D004,73,sentence,min,Use the smaller, count.,eos
+smol,D004,74,sentence,max,Use the larger, count.,eos
+smol,D004,75,sentence,amount,, Use the count.,eos
+smol,D004,76,sentence,order,, Use the larger value.,eos
+smol,D004,77,sentence,joint,, Use the larger count.,eos
+smol,D004,78,sentence,min,Use the smaller, count.,eos
+smol,D004,79,sentence,max,Use the larger, count.,eos
+smol,D005,0,phrase,amount,, start time,eos
+smol,D005,1,phrase,order,, 67,eos
+smol,D005,2,phrase,joint,, start time,eos
+smol,D005,3,phrase,min,smaller,,eos
+smol,D005,4,phrase,max,larger,,eos
+smol,D005,5,phrase,amount,, start time,eos
+smol,D005,6,phrase,order,, larger,eos
+smol,D005,7,phrase,joint,, larger,eos
+smol,D005,8,phrase,min,smaller,,eos
+smol,D005,9,phrase,max,larger,,eos
+smol,D005,10,phrase,amount,, finish time,eos
+smol,D005,11,phrase,order,, 67,eos
+smol,D005,12,phrase,joint,, finish time,eos
+smol,D005,13,phrase,min,smaller,,eos
+smol,D005,14,phrase,max,larger,,eos
+smol,D005,15,phrase,amount,, finish time,eos
+smol,D005,16,phrase,order,, larger,eos
+smol,D005,17,phrase,joint,, larger,eos
+smol,D005,18,phrase,min,smaller,,eos
+smol,D005,19,phrase,max,larger,,eos
+smol,D005,20,phrase,amount,, start time,eos
+smol,D005,21,phrase,order,, The answer has the smaller value.,eos
+smol,D005,22,phrase,joint,, duration,eos
+smol,D005,23,phrase,min,smaller,,eos
+smol,D005,24,phrase,max,larger,,eos
+smol,D005,25,phrase,amount,, duration,eos
+smol,D005,26,phrase,order,, larger,eos
+smol,D005,27,phrase,joint,, larger,eos
+smol,D005,28,phrase,min,smaller,,eos
+smol,D005,29,phrase,max,larger,,eos
+smol,D005,30,phrase,amount,, count,eos
+smol,D005,31,phrase,order,, The answer has the smaller value.,eos
+smol,D005,32,phrase,joint,, count,eos
+smol,D005,33,phrase,min,smaller,,eos
+smol,D005,34,phrase,max,larger,,eos
+smol,D005,35,phrase,amount,, count,eos
+smol,D005,36,phrase,order,, larger,eos
+smol,D005,37,phrase,joint,, larger,eos
+smol,D005,38,phrase,min,smaller,,eos
+smol,D005,39,phrase,max,larger,,eos
+smol,D005,40,sentence,amount,, finish time.,eos
+smol,D005,41,sentence,order,, Use the smaller value.,eos
+smol,D005,42,sentence,joint,, Use the smaller start time.,eos
+smol,D005,43,sentence,min,Use the smaller, start time.,eos
+smol,D005,44,sentence,max,Use the larger, count.,eos
+smol,D005,45,sentence,amount,, Use the count.,eos
+smol,D005,46,sentence,order,, Use the larger value.,eos
+smol,D005,47,sentence,joint,, Use the larger start time.,eos
+smol,D005,48,sentence,min,Use the smaller, [quantity].,eos
+smol,D005,49,sentence,max,Use the larger, start time.,eos
+smol,D005,50,sentence,amount,, finish time.,eos
+smol,D005,51,sentence,order,, Use the smaller value.,eos
+smol,D005,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D005,53,sentence,min,Use the smaller, finish time.,eos
+smol,D005,54,sentence,max,Use the larger, count.,eos
+smol,D005,55,sentence,amount,, finish time,eos
+smol,D005,56,sentence,order,, Use the larger value.,eos
+smol,D005,57,sentence,joint,, Use the larger finish time.,eos
+smol,D005,58,sentence,min,Use the smaller, [quantity].,eos
+smol,D005,59,sentence,max,Use the larger, finish time.,eos
+smol,D005,60,sentence,amount,, finish time,eos
+smol,D005,61,sentence,order,, Use the smaller value.,eos
+smol,D005,62,sentence,joint,, Use the smaller duration.,eos
+smol,D005,63,sentence,min,Use the smaller, duration.,eos
+smol,D005,64,sentence,max,Use the larger, duration.,eos
+smol,D005,65,sentence,amount,, finish time,eos
+smol,D005,66,sentence,order,, Use the larger value.,eos
+smol,D005,67,sentence,joint,, Use the larger duration.,eos
+smol,D005,68,sentence,min,Use the smaller, quantity.,eos
+smol,D005,69,sentence,max,Use the larger, duration.,eos
+smol,D005,70,sentence,amount,, start time.,eos
+smol,D005,71,sentence,order,, Use the smaller value.,eos
+smol,D005,72,sentence,joint,, Use the smaller count.,eos
+smol,D005,73,sentence,min,Use the smaller, count.,eos
+smol,D005,74,sentence,max,Use the larger, count.,eos
+smol,D005,75,sentence,amount,, Use the count.,eos
+smol,D005,76,sentence,order,, Use the larger value.,eos
+smol,D005,77,sentence,joint,, Use the larger count.,eos
+smol,D005,78,sentence,min,Use the smaller, count.,eos
+smol,D005,79,sentence,max,Use the larger, count.,eos
+smol,D006,0,phrase,amount,, start time,eos
+smol,D006,1,phrase,order,, 205,eos
+smol,D006,2,phrase,joint,, smaller,eos
+smol,D006,3,phrase,min,smaller,,eos
+smol,D006,4,phrase,max,larger,,eos
+smol,D006,5,phrase,amount,, start time,eos
+smol,D006,6,phrase,order,, 298,eos
+smol,D006,7,phrase,joint,, larger,eos
+smol,D006,8,phrase,min,smaller,,eos
+smol,D006,9,phrase,max,larger,,eos
+smol,D006,10,phrase,amount,, finish time,eos
+smol,D006,11,phrase,order,, 298,eos
+smol,D006,12,phrase,joint,, smaller,eos
+smol,D006,13,phrase,min,smaller,,eos
+smol,D006,14,phrase,max,larger,,eos
+smol,D006,15,phrase,amount,, finish time,eos
+smol,D006,16,phrase,order,, larger,eos
+smol,D006,17,phrase,joint,, larger,eos
+smol,D006,18,phrase,min,smaller,,eos
+smol,D006,19,phrase,max,larger,,eos
+smol,D006,20,phrase,amount,, duration,eos
+smol,D006,21,phrase,order,, smaller,eos
+smol,D006,22,phrase,joint,, smaller,eos
+smol,D006,23,phrase,min,smaller,,eos
+smol,D006,24,phrase,max,larger,,eos
+smol,D006,25,phrase,amount,, duration,eos
+smol,D006,26,phrase,order,, larger,eos
+smol,D006,27,phrase,joint,, larger,eos
+smol,D006,28,phrase,min,smaller,,eos
+smol,D006,29,phrase,max,larger,,eos
+smol,D006,30,phrase,amount,, count,eos
+smol,D006,31,phrase,order,, smaller,eos
+smol,D006,32,phrase,joint,, smaller,eos
+smol,D006,33,phrase,min,smaller,,eos
+smol,D006,34,phrase,max,larger,,eos
+smol,D006,35,phrase,amount,, count,eos
+smol,D006,36,phrase,order,, larger,eos
+smol,D006,37,phrase,joint,, larger,eos
+smol,D006,38,phrase,min,smaller,,eos
+smol,D006,39,phrase,max,larger,,eos
+smol,D006,40,sentence,amount,, Use the finish time.,eos
+smol,D006,41,sentence,order,, Use the smaller value.,eos
+smol,D006,42,sentence,joint,, Use the smaller start time.,eos
+smol,D006,43,sentence,min,Use the smaller, start time.,eos
+smol,D006,44,sentence,max,Use the larger, count.,eos
+smol,D006,45,sentence,amount,, Use the finish time.,eos
+smol,D006,46,sentence,order,, Use the larger value.,eos
+smol,D006,47,sentence,joint,, Use the larger start time.,eos
+smol,D006,48,sentence,min,Use the smaller, [quantity].,eos
+smol,D006,49,sentence,max,Use the larger, start time.,eos
+smol,D006,50,sentence,amount,, finish time,eos
+smol,D006,51,sentence,order,, Use the smaller value.,eos
+smol,D006,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D006,53,sentence,min,Use the smaller, finish time.,eos
+smol,D006,54,sentence,max,Use the larger, count.,eos
+smol,D006,55,sentence,amount,, finish time,eos
+smol,D006,56,sentence,order,, Use the larger value.,eos
+smol,D006,57,sentence,joint,, Use the larger finish time.,eos
+smol,D006,58,sentence,min,Use the smaller, quantity.,eos
+smol,D006,59,sentence,max,Use the larger, finish time.,eos
+smol,D006,60,sentence,amount,, Use the finish time.,eos
+smol,D006,61,sentence,order,, Use the smaller value.,eos
+smol,D006,62,sentence,joint,, Use the smaller duration.,eos
+smol,D006,63,sentence,min,Use the smaller, duration.,eos
+smol,D006,64,sentence,max,Use the larger, duration.,eos
+smol,D006,65,sentence,amount,, Use the count.,eos
+smol,D006,66,sentence,order,, Use the larger value.,eos
+smol,D006,67,sentence,joint,, Use the larger duration.,eos
+smol,D006,68,sentence,min,Use the smaller, quantity.,eos
+smol,D006,69,sentence,max,Use the larger, duration.,eos
+smol,D006,70,sentence,amount,, finish time,eos
+smol,D006,71,sentence,order,, Use the smaller value.,eos
+smol,D006,72,sentence,joint,, Use the smaller count.,eos
+smol,D006,73,sentence,min,Use the smaller, count.,eos
+smol,D006,74,sentence,max,Use the larger, count.,eos
+smol,D006,75,sentence,amount,, Use the count.,eos
+smol,D006,76,sentence,order,, Use the larger value.,eos
+smol,D006,77,sentence,joint,, Use the larger count.,eos
+smol,D006,78,sentence,min,Use the smaller, count.,eos
+smol,D006,79,sentence,max,Use the larger, count.,eos
+smol,D007,0,phrase,amount,, start time,eos
+smol,D007,1,phrase,order,, larger,eos
+smol,D007,2,phrase,joint,, start time,eos
+smol,D007,3,phrase,min,smaller,,eos
+smol,D007,4,phrase,max,larger,,eos
+smol,D007,5,phrase,amount,, start time,eos
+smol,D007,6,phrase,order,, larger,eos
+smol,D007,7,phrase,joint,, larger,eos
+smol,D007,8,phrase,min,smaller,,eos
+smol,D007,9,phrase,max,larger,,eos
+smol,D007,10,phrase,amount,, finish time,eos
+smol,D007,11,phrase,order,, larger,eos
+smol,D007,12,phrase,joint,, finish time,eos
+smol,D007,13,phrase,min,smaller,,eos
+smol,D007,14,phrase,max,larger,,eos
+smol,D007,15,phrase,amount,, finish time,eos
+smol,D007,16,phrase,order,, larger,eos
+smol,D007,17,phrase,joint,, larger,eos
+smol,D007,18,phrase,min,smaller,,eos
+smol,D007,19,phrase,max,larger,,eos
+smol,D007,20,phrase,amount,, duration,eos
+smol,D007,21,phrase,order,, larger,eos
+smol,D007,22,phrase,joint,, duration,eos
+smol,D007,23,phrase,min,smaller,,eos
+smol,D007,24,phrase,max,larger,,eos
+smol,D007,25,phrase,amount,, duration,eos
+smol,D007,26,phrase,order,, larger,eos
+smol,D007,27,phrase,joint,, larger,eos
+smol,D007,28,phrase,min,smaller,,eos
+smol,D007,29,phrase,max,larger,,eos
+smol,D007,30,phrase,amount,, count,eos
+smol,D007,31,phrase,order,, larger,eos
+smol,D007,32,phrase,joint,, count,eos
+smol,D007,33,phrase,min,smaller,,eos
+smol,D007,34,phrase,max,larger,,eos
+smol,D007,35,phrase,amount,, count,eos
+smol,D007,36,phrase,order,, larger,eos
+smol,D007,37,phrase,joint,, larger,eos
+smol,D007,38,phrase,min,smaller,,eos
+smol,D007,39,phrase,max,larger,,eos
+smol,D007,40,sentence,amount,, finish time,eos
+smol,D007,41,sentence,order,, Use the smaller value.,eos
+smol,D007,42,sentence,joint,, Use the smaller start time.,eos
+smol,D007,43,sentence,min,Use the smaller, start time.,eos
+smol,D007,44,sentence,max,Use the larger, count.,eos
+smol,D007,45,sentence,amount,, Use the count.,eos
+smol,D007,46,sentence,order,, Use the larger value.,eos
+smol,D007,47,sentence,joint,, Use the larger start time.,eos
+smol,D007,48,sentence,min,Use the smaller, quantity.,eos
+smol,D007,49,sentence,max,Use the larger, start time.,eos
+smol,D007,50,sentence,amount,, finish time,eos
+smol,D007,51,sentence,order,, Use the smaller value.,eos
+smol,D007,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D007,53,sentence,min,Use the smaller, finish time.,eos
+smol,D007,54,sentence,max,Use the larger, count.,eos
+smol,D007,55,sentence,amount,, finish time,eos
+smol,D007,56,sentence,order,, Use the larger value.,eos
+smol,D007,57,sentence,joint,, Use the larger finish time.,eos
+smol,D007,58,sentence,min,Use the smaller, count.,eos
+smol,D007,59,sentence,max,Use the larger, finish time.,eos
+smol,D007,60,sentence,amount,, finish time,eos
+smol,D007,61,sentence,order,, Use the smaller value.,eos
+smol,D007,62,sentence,joint,, Use the smaller duration.,eos
+smol,D007,63,sentence,min,Use the smaller, duration.,eos
+smol,D007,64,sentence,max,Use the larger, count.,eos
+smol,D007,65,sentence,amount,, Use the count.,eos
+smol,D007,66,sentence,order,, Use the larger value.,eos
+smol,D007,67,sentence,joint,, Use the larger duration.,eos
+smol,D007,68,sentence,min,Use the smaller, quantity.,eos
+smol,D007,69,sentence,max,Use the larger, duration.,eos
+smol,D007,70,sentence,amount,, finish time,eos
+smol,D007,71,sentence,order,, Use the smaller value.,eos
+smol,D007,72,sentence,joint,, Use the smaller count.,eos
+smol,D007,73,sentence,min,Use the smaller, count.,eos
+smol,D007,74,sentence,max,Use the larger, count.,eos
+smol,D007,75,sentence,amount,, Use the count.,eos
+smol,D007,76,sentence,order,, Use the larger value.,eos
+smol,D007,77,sentence,joint,, Use the larger count.,eos
+smol,D007,78,sentence,min,Use the smaller, count.,eos
+smol,D007,79,sentence,max,Use the larger, count.,eos
+smol,D008,0,phrase,amount,, start time,eos
+smol,D008,1,phrase,order,, The answer has the smaller value.,eos
+smol,D008,2,phrase,joint,, start time,eos
+smol,D008,3,phrase,min,smaller,,eos
+smol,D008,4,phrase,max,larger,,eos
+smol,D008,5,phrase,amount,, start time,eos
+smol,D008,6,phrase,order,, larger,eos
+smol,D008,7,phrase,joint,, larger,eos
+smol,D008,8,phrase,min,smaller,,eos
+smol,D008,9,phrase,max,larger,,eos
+smol,D008,10,phrase,amount,, finish time,eos
+smol,D008,11,phrase,order,, The answer has the smaller value.,eos
+smol,D008,12,phrase,joint,, finish time,eos
+smol,D008,13,phrase,min,smaller,,eos
+smol,D008,14,phrase,max,larger,,eos
+smol,D008,15,phrase,amount,, finish time,eos
+smol,D008,16,phrase,order,, larger,eos
+smol,D008,17,phrase,joint,, larger,eos
+smol,D008,18,phrase,min,smaller,,eos
+smol,D008,19,phrase,max,larger,,eos
+smol,D008,20,phrase,amount,, duration,eos
+smol,D008,21,phrase,order,, The answer has the smaller value.,eos
+smol,D008,22,phrase,joint,, duration,eos
+smol,D008,23,phrase,min,smaller,,eos
+smol,D008,24,phrase,max,larger,,eos
+smol,D008,25,phrase,amount,, duration,eos
+smol,D008,26,phrase,order,, larger,eos
+smol,D008,27,phrase,joint,, larger,eos
+smol,D008,28,phrase,min,smaller,,eos
+smol,D008,29,phrase,max,larger,,eos
+smol,D008,30,phrase,amount,, count,eos
+smol,D008,31,phrase,order,, larger,eos
+smol,D008,32,phrase,joint,, count,eos
+smol,D008,33,phrase,min,smaller,,eos
+smol,D008,34,phrase,max,larger,,eos
+smol,D008,35,phrase,amount,, count,eos
+smol,D008,36,phrase,order,, larger,eos
+smol,D008,37,phrase,joint,, larger,eos
+smol,D008,38,phrase,min,smaller,,eos
+smol,D008,39,phrase,max,larger,,eos
+smol,D008,40,sentence,amount,, Use the count.,eos
+smol,D008,41,sentence,order,, Use the smaller value.,eos
+smol,D008,42,sentence,joint,, Use the smaller start time.,eos
+smol,D008,43,sentence,min,Use the smaller, start time.,eos
+smol,D008,44,sentence,max,Use the larger, count.,eos
+smol,D008,45,sentence,amount,, Use the count.,eos
+smol,D008,46,sentence,order,, Use the larger value.,eos
+smol,D008,47,sentence,joint,, Use the smaller quantity.,eos
+smol,D008,48,sentence,min,Use the smaller, quantity.,eos
+smol,D008,49,sentence,max,Use the larger, start time.,eos
+smol,D008,50,sentence,amount,, finish time,eos
+smol,D008,51,sentence,order,, Use the smaller value.,eos
+smol,D008,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D008,53,sentence,min,Use the smaller, finish time.,eos
+smol,D008,54,sentence,max,Use the larger, finish time.,eos
+smol,D008,55,sentence,amount,, Finish time.,eos
+smol,D008,56,sentence,order,, Use the larger value.,eos
+smol,D008,57,sentence,joint,, Use the larger finish time.,eos
+smol,D008,58,sentence,min,Use the smaller, finish time.,eos
+smol,D008,59,sentence,max,Use the larger, finish time.,eos
+smol,D008,60,sentence,amount,, Use the finish time.,eos
+smol,D008,61,sentence,order,, Use the smaller value.,eos
+smol,D008,62,sentence,joint,, Use the smaller duration.,eos
+smol,D008,63,sentence,min,Use the smaller, duration.,eos
+smol,D008,64,sentence,max,Use the larger, duration.,eos
+smol,D008,65,sentence,amount,, Use the count.,eos
+smol,D008,66,sentence,order,, Use the larger value.,eos
+smol,D008,67,sentence,joint,, Use the larger duration.,eos
+smol,D008,68,sentence,min,Use the smaller, quantity.,eos
+smol,D008,69,sentence,max,Use the larger, duration.,eos
+smol,D008,70,sentence,amount,, finish time.,eos
+smol,D008,71,sentence,order,, Use the smaller value.,eos
+smol,D008,72,sentence,joint,, Use the smaller count.,eos
+smol,D008,73,sentence,min,Use the smaller, count.,eos
+smol,D008,74,sentence,max,Use the larger, count.,eos
+smol,D008,75,sentence,amount,, Use the count.,eos
+smol,D008,76,sentence,order,, Use the larger value.,eos
+smol,D008,77,sentence,joint,, Use the larger count.,eos
+smol,D008,78,sentence,min,Use the smaller, count.,eos
+smol,D008,79,sentence,max,Use the larger, count.,eos
+smol,D009,0,phrase,amount,, start time,eos
+smol,D009,1,phrase,order,, The answer has the smaller value.,eos
+smol,D009,2,phrase,joint,, start time,eos
+smol,D009,3,phrase,min,smaller,,eos
+smol,D009,4,phrase,max,larger,,eos
+smol,D009,5,phrase,amount,, start time,eos
+smol,D009,6,phrase,order,, larger,eos
+smol,D009,7,phrase,joint,, larger,eos
+smol,D009,8,phrase,min,smaller,,eos
+smol,D009,9,phrase,max,larger,,eos
+smol,D009,10,phrase,amount,, finish time,eos
+smol,D009,11,phrase,order,, The answer has the smaller value.,eos
+smol,D009,12,phrase,joint,, finish time,eos
+smol,D009,13,phrase,min,smaller,,eos
+smol,D009,14,phrase,max,larger,,eos
+smol,D009,15,phrase,amount,, finish time,eos
+smol,D009,16,phrase,order,, larger,eos
+smol,D009,17,phrase,joint,, larger,eos
+smol,D009,18,phrase,min,smaller,,eos
+smol,D009,19,phrase,max,larger,,eos
+smol,D009,20,phrase,amount,, duration,eos
+smol,D009,21,phrase,order,, The answer has the smaller value.,eos
+smol,D009,22,phrase,joint,, duration,eos
+smol,D009,23,phrase,min,smaller,,eos
+smol,D009,24,phrase,max,larger,,eos
+smol,D009,25,phrase,amount,, duration,eos
+smol,D009,26,phrase,order,, larger,eos
+smol,D009,27,phrase,joint,, larger,eos
+smol,D009,28,phrase,min,smaller,,eos
+smol,D009,29,phrase,max,larger,,eos
+smol,D009,30,phrase,amount,, count,eos
+smol,D009,31,phrase,order,, The answer has the smaller value.,eos
+smol,D009,32,phrase,joint,, count,eos
+smol,D009,33,phrase,min,smaller,,eos
+smol,D009,34,phrase,max,larger,,eos
+smol,D009,35,phrase,amount,, count,eos
+smol,D009,36,phrase,order,, larger,eos
+smol,D009,37,phrase,joint,, larger,eos
+smol,D009,38,phrase,min,smaller,,eos
+smol,D009,39,phrase,max,larger,,eos
+smol,D009,40,sentence,amount,, Use the start time.,eos
+smol,D009,41,sentence,order,, Use the smaller value.,eos
+smol,D009,42,sentence,joint,, Use the smaller start time.,eos
+smol,D009,43,sentence,min,Use the smaller, start time.,eos
+smol,D009,44,sentence,max,Use the larger, count.,eos
+smol,D009,45,sentence,amount,, Use the start time.,eos
+smol,D009,46,sentence,order,, Use the larger value.,eos
+smol,D009,47,sentence,joint,, Use the larger start time.,eos
+smol,D009,48,sentence,min,Use the smaller, [quantity].,eos
+smol,D009,49,sentence,max,Use the larger, start time.,eos
+smol,D009,50,sentence,amount,, finish time,eos
+smol,D009,51,sentence,order,, Use the smaller value.,eos
+smol,D009,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D009,53,sentence,min,Use the smaller, finish time.,eos
+smol,D009,54,sentence,max,Use the larger, count.,eos
+smol,D009,55,sentence,amount,, Use the finish time.,eos
+smol,D009,56,sentence,order,, Use the larger value.,eos
+smol,D009,57,sentence,joint,, Use the larger finish time.,eos
+smol,D009,58,sentence,min,Use the smaller, finish time.,eos
+smol,D009,59,sentence,max,Use the larger, finish time.,eos
+smol,D009,60,sentence,amount,, Use the count.,eos
+smol,D009,61,sentence,order,, Use the smaller value.,eos
+smol,D009,62,sentence,joint,, Use the smaller duration.,eos
+smol,D009,63,sentence,min,Use the smaller, duration.,eos
+smol,D009,64,sentence,max,Use the larger, duration.,eos
+smol,D009,65,sentence,amount,, Use the count.,eos
+smol,D009,66,sentence,order,, Use the larger value.,eos
+smol,D009,67,sentence,joint,, Use the larger duration.,eos
+smol,D009,68,sentence,min,Use the smaller, quantity.,eos
+smol,D009,69,sentence,max,Use the larger, duration.,eos
+smol,D009,70,sentence,amount,, Use the count.,eos
+smol,D009,71,sentence,order,, Use the smaller value.,eos
+smol,D009,72,sentence,joint,, Use the smaller count.,eos
+smol,D009,73,sentence,min,Use the smaller, count.,eos
+smol,D009,74,sentence,max,Use the larger, count.,eos
+smol,D009,75,sentence,amount,, Use the count.,eos
+smol,D009,76,sentence,order,, Use the larger value.,eos
+smol,D009,77,sentence,joint,, Use the larger count.,eos
+smol,D009,78,sentence,min,Use the smaller, count.,eos
+smol,D009,79,sentence,max,Use the larger, count.,eos
+smol,D010,0,phrase,amount,, start time,eos
+smol,D010,1,phrase,order,, smaller,eos
+smol,D010,2,phrase,joint,, start time,eos
+smol,D010,3,phrase,min,smaller,,eos
+smol,D010,4,phrase,max,larger,,eos
+smol,D010,5,phrase,amount,, start time,eos
+smol,D010,6,phrase,order,, larger,eos
+smol,D010,7,phrase,joint,, larger,eos
+smol,D010,8,phrase,min,smaller,,eos
+smol,D010,9,phrase,max,larger,,eos
+smol,D010,10,phrase,amount,, finish time,eos
+smol,D010,11,phrase,order,, The answer has the smaller value.,eos
+smol,D010,12,phrase,joint,, finish time,eos
+smol,D010,13,phrase,min,smaller,,eos
+smol,D010,14,phrase,max,larger,,eos
+smol,D010,15,phrase,amount,, finish time,eos
+smol,D010,16,phrase,order,, larger,eos
+smol,D010,17,phrase,joint,, larger,eos
+smol,D010,18,phrase,min,smaller,,eos
+smol,D010,19,phrase,max,larger,,eos
+smol,D010,20,phrase,amount,, duration,eos
+smol,D010,21,phrase,order,, smaller,eos
+smol,D010,22,phrase,joint,, duration,eos
+smol,D010,23,phrase,min,smaller,,eos
+smol,D010,24,phrase,max,larger,,eos
+smol,D010,25,phrase,amount,, duration,eos
+smol,D010,26,phrase,order,, larger,eos
+smol,D010,27,phrase,joint,, larger,eos
+smol,D010,28,phrase,min,smaller,,eos
+smol,D010,29,phrase,max,larger,,eos
+smol,D010,30,phrase,amount,, count,eos
+smol,D010,31,phrase,order,, smaller,eos
+smol,D010,32,phrase,joint,, count,eos
+smol,D010,33,phrase,min,smaller,,eos
+smol,D010,34,phrase,max,larger,,eos
+smol,D010,35,phrase,amount,, count,eos
+smol,D010,36,phrase,order,, larger,eos
+smol,D010,37,phrase,joint,, larger,eos
+smol,D010,38,phrase,min,smaller,,eos
+smol,D010,39,phrase,max,larger,,eos
+smol,D010,40,sentence,amount,, finish time.,eos
+smol,D010,41,sentence,order,, Use the smaller value.,eos
+smol,D010,42,sentence,joint,, Use the smaller start time.,eos
+smol,D010,43,sentence,min,Use the smaller, start time.,eos
+smol,D010,44,sentence,max,Use the larger, count.,eos
+smol,D010,45,sentence,amount,, Use the count.,eos
+smol,D010,46,sentence,order,, Use the larger value.,eos
+smol,D010,47,sentence,joint,, Use the smaller quantity.,eos
+smol,D010,48,sentence,min,Use the smaller, [quantity].,eos
+smol,D010,49,sentence,max,Use the larger, start time.,eos
+smol,D010,50,sentence,amount,, finish time,eos
+smol,D010,51,sentence,order,, Use the smaller value.,eos
+smol,D010,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D010,53,sentence,min,Use the smaller, finish time.,eos
+smol,D010,54,sentence,max,Use the larger, count.,eos
+smol,D010,55,sentence,amount,, finish time,eos
+smol,D010,56,sentence,order,, Use the larger value.,eos
+smol,D010,57,sentence,joint,, Use the larger finish time.,eos
+smol,D010,58,sentence,min,Use the smaller, quantity.,eos
+smol,D010,59,sentence,max,Use the larger, finish time.,eos
+smol,D010,60,sentence,amount,, finish time,eos
+smol,D010,61,sentence,order,, Use the smaller value.,eos
+smol,D010,62,sentence,joint,, Use the smaller duration.,eos
+smol,D010,63,sentence,min,Use the smaller, duration.,eos
+smol,D010,64,sentence,max,Use the larger, count.,eos
+smol,D010,65,sentence,amount,, finish time,eos
+smol,D010,66,sentence,order,, Use the larger value.,eos
+smol,D010,67,sentence,joint,, Use the larger duration.,eos
+smol,D010,68,sentence,min,Use the smaller, quantity.,eos
+smol,D010,69,sentence,max,Use the larger, duration.,eos
+smol,D010,70,sentence,amount,, finish time,eos
+smol,D010,71,sentence,order,, Use the smaller value.,eos
+smol,D010,72,sentence,joint,, Use the smaller count.,eos
+smol,D010,73,sentence,min,Use the smaller, count.,eos
+smol,D010,74,sentence,max,Use the larger, count.,eos
+smol,D010,75,sentence,amount,, Use the count.,eos
+smol,D010,76,sentence,order,, Use the larger value.,eos
+smol,D010,77,sentence,joint,, Use the larger count.,eos
+smol,D010,78,sentence,min,Use the smaller, count.,eos
+smol,D010,79,sentence,max,Use the larger, count.,eos
+smol,D011,0,phrase,amount,, start time,eos
+smol,D011,1,phrase,order,, The answer has the smaller value.,eos
+smol,D011,2,phrase,joint,, start time,eos
+smol,D011,3,phrase,min,smaller,,eos
+smol,D011,4,phrase,max,larger,,eos
+smol,D011,5,phrase,amount,, start time,eos
+smol,D011,6,phrase,order,, larger,eos
+smol,D011,7,phrase,joint,, larger,eos
+smol,D011,8,phrase,min,smaller,,eos
+smol,D011,9,phrase,max,larger,,eos
+smol,D011,10,phrase,amount,, finish time,eos
+smol,D011,11,phrase,order,, The answer has the smaller value.,eos
+smol,D011,12,phrase,joint,, finish time,eos
+smol,D011,13,phrase,min,smaller,,eos
+smol,D011,14,phrase,max,larger,,eos
+smol,D011,15,phrase,amount,, finish time,eos
+smol,D011,16,phrase,order,, larger,eos
+smol,D011,17,phrase,joint,, larger,eos
+smol,D011,18,phrase,min,smaller,,eos
+smol,D011,19,phrase,max,larger,,eos
+smol,D011,20,phrase,amount,, start time,eos
+smol,D011,21,phrase,order,, The answer has the smaller value.,eos
+smol,D011,22,phrase,joint,, duration,eos
+smol,D011,23,phrase,min,smaller,,eos
+smol,D011,24,phrase,max,larger,,eos
+smol,D011,25,phrase,amount,, duration,eos
+smol,D011,26,phrase,order,, larger,eos
+smol,D011,27,phrase,joint,, larger,eos
+smol,D011,28,phrase,min,smaller,,eos
+smol,D011,29,phrase,max,larger,,eos
+smol,D011,30,phrase,amount,, count,eos
+smol,D011,31,phrase,order,, smaller,eos
+smol,D011,32,phrase,joint,, count,eos
+smol,D011,33,phrase,min,smaller,,eos
+smol,D011,34,phrase,max,larger,,eos
+smol,D011,35,phrase,amount,, count,eos
+smol,D011,36,phrase,order,, larger,eos
+smol,D011,37,phrase,joint,, larger,eos
+smol,D011,38,phrase,min,smaller,,eos
+smol,D011,39,phrase,max,larger,,eos
+smol,D011,40,sentence,amount,, finish time.,eos
+smol,D011,41,sentence,order,, Use the smaller value.,eos
+smol,D011,42,sentence,joint,, Use the smaller start time.,eos
+smol,D011,43,sentence,min,Use the smaller, start time.,eos
+smol,D011,44,sentence,max,Use the larger, count.,eos
+smol,D011,45,sentence,amount,, Use the finish time.,eos
+smol,D011,46,sentence,order,, Use the larger value.,eos
+smol,D011,47,sentence,joint,, Use the larger start time.,eos
+smol,D011,48,sentence,min,Use the smaller, quantity.,eos
+smol,D011,49,sentence,max,Use the larger, start time.,eos
+smol,D011,50,sentence,amount,, finish time.,eos
+smol,D011,51,sentence,order,, Use the smaller value.,eos
+smol,D011,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D011,53,sentence,min,Use the smaller, finish time.,eos
+smol,D011,54,sentence,max,Use the larger, finish time.,eos
+smol,D011,55,sentence,amount,, finish time.,eos
+smol,D011,56,sentence,order,, Use the larger value.,eos
+smol,D011,57,sentence,joint,, Use the larger finish time.,eos
+smol,D011,58,sentence,min,Use the smaller, finish time.,eos
+smol,D011,59,sentence,max,Use the larger, finish time.,eos
+smol,D011,60,sentence,amount,, finish time,eos
+smol,D011,61,sentence,order,, Use the smaller value.,eos
+smol,D011,62,sentence,joint,, Use the smaller duration.,eos
+smol,D011,63,sentence,min,Use the smaller, duration.,eos
+smol,D011,64,sentence,max,Use the larger, duration.,eos
+smol,D011,65,sentence,amount,, finish time,eos
+smol,D011,66,sentence,order,, Use the larger value.,eos
+smol,D011,67,sentence,joint,, Use the larger duration.,eos
+smol,D011,68,sentence,min,Use the smaller, quantity.,eos
+smol,D011,69,sentence,max,Use the larger, duration.,eos
+smol,D011,70,sentence,amount,, finish time.,eos
+smol,D011,71,sentence,order,, Use the smaller value.,eos
+smol,D011,72,sentence,joint,, Use the smaller count.,eos
+smol,D011,73,sentence,min,Use the smaller, count.,eos
+smol,D011,74,sentence,max,Use the larger, count.,eos
+smol,D011,75,sentence,amount,, Use the count.,eos
+smol,D011,76,sentence,order,, Use the larger value.,eos
+smol,D011,77,sentence,joint,, Use the larger count.,eos
+smol,D011,78,sentence,min,Use the smaller, quantity.,eos
+smol,D011,79,sentence,max,Use the larger, count.,eos
+smol,D012,0,phrase,amount,, start time,eos
+smol,D012,1,phrase,order,, The answer has the smaller value.,eos
+smol,D012,2,phrase,joint,, start time,eos
+smol,D012,3,phrase,min,smaller,,eos
+smol,D012,4,phrase,max,larger,,eos
+smol,D012,5,phrase,amount,, start time,eos
+smol,D012,6,phrase,order,, larger,eos
+smol,D012,7,phrase,joint,, larger,eos
+smol,D012,8,phrase,min,smaller,,eos
+smol,D012,9,phrase,max,larger,,eos
+smol,D012,10,phrase,amount,, finish time,eos
+smol,D012,11,phrase,order,, The answer has the smaller value.,eos
+smol,D012,12,phrase,joint,, finish time,eos
+smol,D012,13,phrase,min,smaller,,eos
+smol,D012,14,phrase,max,larger,,eos
+smol,D012,15,phrase,amount,, finish time,eos
+smol,D012,16,phrase,order,, larger,eos
+smol,D012,17,phrase,joint,, larger,eos
+smol,D012,18,phrase,min,smaller,,eos
+smol,D012,19,phrase,max,larger,,eos
+smol,D012,20,phrase,amount,, start time,eos
+smol,D012,21,phrase,order,, The answer has the smaller value.,eos
+smol,D012,22,phrase,joint,, duration,eos
+smol,D012,23,phrase,min,smaller,,eos
+smol,D012,24,phrase,max,larger,,eos
+smol,D012,25,phrase,amount,, duration,eos
+smol,D012,26,phrase,order,, larger,eos
+smol,D012,27,phrase,joint,, larger,eos
+smol,D012,28,phrase,min,smaller,,eos
+smol,D012,29,phrase,max,larger,,eos
+smol,D012,30,phrase,amount,, count,eos
+smol,D012,31,phrase,order,, larger,eos
+smol,D012,32,phrase,joint,, count,eos
+smol,D012,33,phrase,min,smaller,,eos
+smol,D012,34,phrase,max,larger,,eos
+smol,D012,35,phrase,amount,, count,eos
+smol,D012,36,phrase,order,, larger,eos
+smol,D012,37,phrase,joint,, larger,eos
+smol,D012,38,phrase,min,smaller,,eos
+smol,D012,39,phrase,max,larger,,eos
+smol,D012,40,sentence,amount,, Use the count.,eos
+smol,D012,41,sentence,order,, Use the smaller value.,eos
+smol,D012,42,sentence,joint,, Use the smaller start time.,eos
+smol,D012,43,sentence,min,Use the smaller, start time.,eos
+smol,D012,44,sentence,max,Use the larger, count.,eos
+smol,D012,45,sentence,amount,, Use the count.,eos
+smol,D012,46,sentence,order,, Use the larger value.,eos
+smol,D012,47,sentence,joint,, Use the smaller count.,eos
+smol,D012,48,sentence,min,Use the smaller, quantity.,eos
+smol,D012,49,sentence,max,Use the larger, start time.,eos
+smol,D012,50,sentence,amount,, finish time,eos
+smol,D012,51,sentence,order,, Use the smaller value.,eos
+smol,D012,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D012,53,sentence,min,Use the smaller, finish time.,eos
+smol,D012,54,sentence,max,Use the larger, count.,eos
+smol,D012,55,sentence,amount,, finish time,eos
+smol,D012,56,sentence,order,, Use the larger value.,eos
+smol,D012,57,sentence,joint,, Use the larger finish time.,eos
+smol,D012,58,sentence,min,Use the smaller, count.,eos
+smol,D012,59,sentence,max,Use the larger, finish time.,eos
+smol,D012,60,sentence,amount,, finish time,eos
+smol,D012,61,sentence,order,, Use the smaller value.,eos
+smol,D012,62,sentence,joint,, Use the smaller duration.,eos
+smol,D012,63,sentence,min,Use the smaller, duration.,eos
+smol,D012,64,sentence,max,Use the larger, duration.,eos
+smol,D012,65,sentence,amount,, Use the count.,eos
+smol,D012,66,sentence,order,, Use the larger value.,eos
+smol,D012,67,sentence,joint,, Use the larger duration.,eos
+smol,D012,68,sentence,min,Use the smaller, quantity.,eos
+smol,D012,69,sentence,max,Use the larger, duration.,eos
+smol,D012,70,sentence,amount,, Use the count.,eos
+smol,D012,71,sentence,order,, Use the smaller value.,eos
+smol,D012,72,sentence,joint,, Use the smaller count.,eos
+smol,D012,73,sentence,min,Use the smaller, count.,eos
+smol,D012,74,sentence,max,Use the larger, count.,eos
+smol,D012,75,sentence,amount,, Use the count.,eos
+smol,D012,76,sentence,order,, Use the larger value.,eos
+smol,D012,77,sentence,joint,, Use the larger count.,eos
+smol,D012,78,sentence,min,Use the smaller, count.,eos
+smol,D012,79,sentence,max,Use the larger, count.,eos
+smol,D013,0,phrase,amount,, start time,eos
+smol,D013,1,phrase,order,, The answer has the smaller value.,eos
+smol,D013,2,phrase,joint,, start time,eos
+smol,D013,3,phrase,min,smaller,,eos
+smol,D013,4,phrase,max,larger,,eos
+smol,D013,5,phrase,amount,, start time,eos
+smol,D013,6,phrase,order,, larger,eos
+smol,D013,7,phrase,joint,, larger,eos
+smol,D013,8,phrase,min,smaller,,eos
+smol,D013,9,phrase,max,larger,,eos
+smol,D013,10,phrase,amount,, finish time,eos
+smol,D013,11,phrase,order,, The answer has the smaller value.,eos
+smol,D013,12,phrase,joint,, finish time,eos
+smol,D013,13,phrase,min,smaller,,eos
+smol,D013,14,phrase,max,larger,,eos
+smol,D013,15,phrase,amount,, finish time,eos
+smol,D013,16,phrase,order,, larger,eos
+smol,D013,17,phrase,joint,, larger,eos
+smol,D013,18,phrase,min,smaller,,eos
+smol,D013,19,phrase,max,larger,,eos
+smol,D013,20,phrase,amount,, duration,eos
+smol,D013,21,phrase,order,, The answer has the smaller value.,eos
+smol,D013,22,phrase,joint,, duration,eos
+smol,D013,23,phrase,min,smaller,,eos
+smol,D013,24,phrase,max,larger,,eos
+smol,D013,25,phrase,amount,, duration,eos
+smol,D013,26,phrase,order,, larger,eos
+smol,D013,27,phrase,joint,, larger,eos
+smol,D013,28,phrase,min,smaller,,eos
+smol,D013,29,phrase,max,larger,,eos
+smol,D013,30,phrase,amount,, count,eos
+smol,D013,31,phrase,order,, smaller,eos
+smol,D013,32,phrase,joint,, smaller,eos
+smol,D013,33,phrase,min,smaller,,eos
+smol,D013,34,phrase,max,larger,,eos
+smol,D013,35,phrase,amount,, count,eos
+smol,D013,36,phrase,order,, larger,eos
+smol,D013,37,phrase,joint,, larger,eos
+smol,D013,38,phrase,min,smaller,,eos
+smol,D013,39,phrase,max,larger,,eos
+smol,D013,40,sentence,amount,, finish time,eos
+smol,D013,41,sentence,order,, Use the smaller value.,eos
+smol,D013,42,sentence,joint,, Use the smaller start time.,eos
+smol,D013,43,sentence,min,Use the smaller, start time.,eos
+smol,D013,44,sentence,max,Use the larger, count.,eos
+smol,D013,45,sentence,amount,, Use the count.,eos
+smol,D013,46,sentence,order,, Use the larger value.,eos
+smol,D013,47,sentence,joint,, Use the smaller quantity.,eos
+smol,D013,48,sentence,min,Use the smaller, quantity.,eos
+smol,D013,49,sentence,max,Use the larger, start time.,eos
+smol,D013,50,sentence,amount,, finish time,eos
+smol,D013,51,sentence,order,, Use the smaller value.,eos
+smol,D013,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D013,53,sentence,min,Use the smaller, finish time.,eos
+smol,D013,54,sentence,max,Use the larger, count.,eos
+smol,D013,55,sentence,amount,, finish time,eos
+smol,D013,56,sentence,order,, Use the larger value.,eos
+smol,D013,57,sentence,joint,, Use the smaller count.,eos
+smol,D013,58,sentence,min,Use the smaller, [quantity].,eos
+smol,D013,59,sentence,max,Use the larger, finish time.,eos
+smol,D013,60,sentence,amount,, Use the count.,eos
+smol,D013,61,sentence,order,, Use the smaller value.,eos
+smol,D013,62,sentence,joint,, Use the smaller duration.,eos
+smol,D013,63,sentence,min,Use the smaller, duration.,eos
+smol,D013,64,sentence,max,Use the larger, count.,eos
+smol,D013,65,sentence,amount,, Use the count.,eos
+smol,D013,66,sentence,order,, Use the larger value.,eos
+smol,D013,67,sentence,joint,, Use the larger duration.,eos
+smol,D013,68,sentence,min,Use the smaller, quantity.,eos
+smol,D013,69,sentence,max,Use the larger, duration.,eos
+smol,D013,70,sentence,amount,, finish time,eos
+smol,D013,71,sentence,order,, Use the smaller value.,eos
+smol,D013,72,sentence,joint,, Use the smaller count.,eos
+smol,D013,73,sentence,min,Use the smaller, count.,eos
+smol,D013,74,sentence,max,Use the larger, count.,eos
+smol,D013,75,sentence,amount,, Use the count.,eos
+smol,D013,76,sentence,order,, Use the larger value.,eos
+smol,D013,77,sentence,joint,, Use the larger count.,eos
+smol,D013,78,sentence,min,Use the smaller, count.,eos
+smol,D013,79,sentence,max,Use the larger, count.,eos
+smol,D014,0,phrase,amount,, start time,eos
+smol,D014,1,phrase,order,, larger,eos
+smol,D014,2,phrase,joint,, start time,eos
+smol,D014,3,phrase,min,smaller,,eos
+smol,D014,4,phrase,max,larger,,eos
+smol,D014,5,phrase,amount,, start time,eos
+smol,D014,6,phrase,order,, larger,eos
+smol,D014,7,phrase,joint,, larger,eos
+smol,D014,8,phrase,min,smaller,,eos
+smol,D014,9,phrase,max,larger,,eos
+smol,D014,10,phrase,amount,, finish time,eos
+smol,D014,11,phrase,order,, larger,eos
+smol,D014,12,phrase,joint,, finish time,eos
+smol,D014,13,phrase,min,smaller,,eos
+smol,D014,14,phrase,max,larger,,eos
+smol,D014,15,phrase,amount,, finish time,eos
+smol,D014,16,phrase,order,, larger,eos
+smol,D014,17,phrase,joint,, larger,eos
+smol,D014,18,phrase,min,smaller,,eos
+smol,D014,19,phrase,max,larger,,eos
+smol,D014,20,phrase,amount,, duration,eos
+smol,D014,21,phrase,order,, larger,eos
+smol,D014,22,phrase,joint,, smaller,eos
+smol,D014,23,phrase,min,smaller,,eos
+smol,D014,24,phrase,max,larger,,eos
+smol,D014,25,phrase,amount,, duration,eos
+smol,D014,26,phrase,order,, larger,eos
+smol,D014,27,phrase,joint,, larger,eos
+smol,D014,28,phrase,min,smaller,,eos
+smol,D014,29,phrase,max,larger,,eos
+smol,D014,30,phrase,amount,, count,eos
+smol,D014,31,phrase,order,, larger,eos
+smol,D014,32,phrase,joint,, smaller,eos
+smol,D014,33,phrase,min,smaller,,eos
+smol,D014,34,phrase,max,larger,,eos
+smol,D014,35,phrase,amount,, count,eos
+smol,D014,36,phrase,order,, larger,eos
+smol,D014,37,phrase,joint,, larger,eos
+smol,D014,38,phrase,min,smaller,,eos
+smol,D014,39,phrase,max,larger,,eos
+smol,D014,40,sentence,amount,, finish time,eos
+smol,D014,41,sentence,order,, Use the smaller value.,eos
+smol,D014,42,sentence,joint,, Use the smaller start time.,eos
+smol,D014,43,sentence,min,Use the smaller, start time.,eos
+smol,D014,44,sentence,max,Use the larger, count.,eos
+smol,D014,45,sentence,amount,, Use the count.,eos
+smol,D014,46,sentence,order,, Use the larger value.,eos
+smol,D014,47,sentence,joint,, Use the smaller [quantity].,eos
+smol,D014,48,sentence,min,Use the smaller, [quantity].,eos
+smol,D014,49,sentence,max,Use the larger, start time.,eos
+smol,D014,50,sentence,amount,, finish time,eos
+smol,D014,51,sentence,order,, Use the smaller value.,eos
+smol,D014,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D014,53,sentence,min,Use the smaller, finish time.,eos
+smol,D014,54,sentence,max,Use the larger, count.,eos
+smol,D014,55,sentence,amount,, finish time,eos
+smol,D014,56,sentence,order,, Use the larger value.,eos
+smol,D014,57,sentence,joint,, Use the larger finish time.,eos
+smol,D014,58,sentence,min,Use the smaller, [quantity].,eos
+smol,D014,59,sentence,max,Use the larger, finish time.,eos
+smol,D014,60,sentence,amount,, finish time,eos
+smol,D014,61,sentence,order,, Use the smaller value.,eos
+smol,D014,62,sentence,joint,, Use the smaller duration.,eos
+smol,D014,63,sentence,min,Use the smaller, duration.,eos
+smol,D014,64,sentence,max,Use the larger, duration.,eos
+smol,D014,65,sentence,amount,, Use the count.,eos
+smol,D014,66,sentence,order,, Use the larger value.,eos
+smol,D014,67,sentence,joint,, Use the larger duration.,eos
+smol,D014,68,sentence,min,Use the smaller, [quantity].,eos
+smol,D014,69,sentence,max,Use the larger, duration.,eos
+smol,D014,70,sentence,amount,, finish time,eos
+smol,D014,71,sentence,order,, Use the smaller value.,eos
+smol,D014,72,sentence,joint,, Use the smaller count.,eos
+smol,D014,73,sentence,min,Use the smaller, count.,eos
+smol,D014,74,sentence,max,Use the larger, count.,eos
+smol,D014,75,sentence,amount,, Finish time,eos
+smol,D014,76,sentence,order,, Use the larger value.,eos
+smol,D014,77,sentence,joint,, Use the larger count.,eos
+smol,D014,78,sentence,min,Use the smaller, count.,eos
+smol,D014,79,sentence,max,Use the larger, count.,eos
+smol,D015,0,phrase,amount,, start time,eos
+smol,D015,1,phrase,order,, smaller,eos
+smol,D015,2,phrase,joint,, start time,eos
+smol,D015,3,phrase,min,smaller,,eos
+smol,D015,4,phrase,max,larger,,eos
+smol,D015,5,phrase,amount,, start time,eos
+smol,D015,6,phrase,order,, larger,eos
+smol,D015,7,phrase,joint,, larger,eos
+smol,D015,8,phrase,min,smaller,,eos
+smol,D015,9,phrase,max,larger,,eos
+smol,D015,10,phrase,amount,, finish time,eos
+smol,D015,11,phrase,order,, The answer has the smaller value.,eos
+smol,D015,12,phrase,joint,, finish time,eos
+smol,D015,13,phrase,min,smaller,,eos
+smol,D015,14,phrase,max,larger,,eos
+smol,D015,15,phrase,amount,, finish time,eos
+smol,D015,16,phrase,order,, larger,eos
+smol,D015,17,phrase,joint,, larger,eos
+smol,D015,18,phrase,min,smaller,,eos
+smol,D015,19,phrase,max,larger,,eos
+smol,D015,20,phrase,amount,, duration,eos
+smol,D015,21,phrase,order,, smaller,eos
+smol,D015,22,phrase,joint,, duration,eos
+smol,D015,23,phrase,min,smaller,,eos
+smol,D015,24,phrase,max,larger,,eos
+smol,D015,25,phrase,amount,, duration,eos
+smol,D015,26,phrase,order,, larger,eos
+smol,D015,27,phrase,joint,, larger,eos
+smol,D015,28,phrase,min,smaller,,eos
+smol,D015,29,phrase,max,larger,,eos
+smol,D015,30,phrase,amount,, count,eos
+smol,D015,31,phrase,order,, smaller,eos
+smol,D015,32,phrase,joint,, count,eos
+smol,D015,33,phrase,min,smaller,,eos
+smol,D015,34,phrase,max,larger,,eos
+smol,D015,35,phrase,amount,, count,eos
+smol,D015,36,phrase,order,, larger,eos
+smol,D015,37,phrase,joint,, larger,eos
+smol,D015,38,phrase,min,smaller,,eos
+smol,D015,39,phrase,max,larger,,eos
+smol,D015,40,sentence,amount,, finish time.,eos
+smol,D015,41,sentence,order,, Use the smaller value.,eos
+smol,D015,42,sentence,joint,, Use the smaller start time.,eos
+smol,D015,43,sentence,min,Use the smaller, start time.,eos
+smol,D015,44,sentence,max,Use the larger, count.,eos
+smol,D015,45,sentence,amount,, Use the count.,eos
+smol,D015,46,sentence,order,, Use the larger value.,eos
+smol,D015,47,sentence,joint,, Use the larger start time.,eos
+smol,D015,48,sentence,min,Use the smaller, quantity.,eos
+smol,D015,49,sentence,max,Use the larger, start time.,eos
+smol,D015,50,sentence,amount,, finish time,eos
+smol,D015,51,sentence,order,, Use the smaller value.,eos
+smol,D015,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D015,53,sentence,min,Use the smaller, finish time.,eos
+smol,D015,54,sentence,max,Use the larger, count.,eos
+smol,D015,55,sentence,amount,, finish time,eos
+smol,D015,56,sentence,order,, Use the larger value.,eos
+smol,D015,57,sentence,joint,, Use the larger finish time.,eos
+smol,D015,58,sentence,min,Use the smaller, quantity.,eos
+smol,D015,59,sentence,max,Use the larger, finish time.,eos
+smol,D015,60,sentence,amount,, finish time,eos
+smol,D015,61,sentence,order,, Use the smaller value.,eos
+smol,D015,62,sentence,joint,, Use the smaller duration.,eos
+smol,D015,63,sentence,min,Use the smaller, duration.,eos
+smol,D015,64,sentence,max,Use the larger, duration.,eos
+smol,D015,65,sentence,amount,, Use the count.,eos
+smol,D015,66,sentence,order,, Use the larger value.,eos
+smol,D015,67,sentence,joint,, Use the larger duration.,eos
+smol,D015,68,sentence,min,Use the smaller, quantity.,eos
+smol,D015,69,sentence,max,Use the larger, duration.,eos
+smol,D015,70,sentence,amount,, finish time,eos
+smol,D015,71,sentence,order,, Use the smaller value.,eos
+smol,D015,72,sentence,joint,, Use the smaller count.,eos
+smol,D015,73,sentence,min,Use the smaller, count.,eos
+smol,D015,74,sentence,max,Use the larger, count.,eos
+smol,D015,75,sentence,amount,, Use the count.,eos
+smol,D015,76,sentence,order,, Use the larger value.,eos
+smol,D015,77,sentence,joint,, Use the larger count.,eos
+smol,D015,78,sentence,min,Use the smaller, count.,eos
+smol,D015,79,sentence,max,Use the larger, count.,eos
+smol,D016,0,phrase,amount,, start time,eos
+smol,D016,1,phrase,order,, The answer has the smaller value.,eos
+smol,D016,2,phrase,joint,, start time,eos
+smol,D016,3,phrase,min,smaller,,eos
+smol,D016,4,phrase,max,larger,,eos
+smol,D016,5,phrase,amount,, start time,eos
+smol,D016,6,phrase,order,, larger,eos
+smol,D016,7,phrase,joint,, larger,eos
+smol,D016,8,phrase,min,smaller,,eos
+smol,D016,9,phrase,max,larger,,eos
+smol,D016,10,phrase,amount,, finish time,eos
+smol,D016,11,phrase,order,, The answer has the smaller value.,eos
+smol,D016,12,phrase,joint,, finish time,eos
+smol,D016,13,phrase,min,smaller,,eos
+smol,D016,14,phrase,max,larger,,eos
+smol,D016,15,phrase,amount,, finish time,eos
+smol,D016,16,phrase,order,, larger,eos
+smol,D016,17,phrase,joint,, larger,eos
+smol,D016,18,phrase,min,smaller,,eos
+smol,D016,19,phrase,max,larger,,eos
+smol,D016,20,phrase,amount,, start time,eos
+smol,D016,21,phrase,order,, larger,eos
+smol,D016,22,phrase,joint,, smaller,eos
+smol,D016,23,phrase,min,smaller,,eos
+smol,D016,24,phrase,max,larger,,eos
+smol,D016,25,phrase,amount,, duration,eos
+smol,D016,26,phrase,order,, larger,eos
+smol,D016,27,phrase,joint,, larger,eos
+smol,D016,28,phrase,min,smaller,,eos
+smol,D016,29,phrase,max,larger,,eos
+smol,D016,30,phrase,amount,, count,eos
+smol,D016,31,phrase,order,, larger,eos
+smol,D016,32,phrase,joint,, smaller,eos
+smol,D016,33,phrase,min,smaller,,eos
+smol,D016,34,phrase,max,larger,,eos
+smol,D016,35,phrase,amount,, count,eos
+smol,D016,36,phrase,order,, larger,eos
+smol,D016,37,phrase,joint,, larger,eos
+smol,D016,38,phrase,min,smaller,,eos
+smol,D016,39,phrase,max,larger,,eos
+smol,D016,40,sentence,amount,, finish time.,eos
+smol,D016,41,sentence,order,, Use the smaller value.,eos
+smol,D016,42,sentence,joint,, Use the smaller start time.,eos
+smol,D016,43,sentence,min,Use the smaller, start time.,eos
+smol,D016,44,sentence,max,Use the larger, count.,eos
+smol,D016,45,sentence,amount,, Use the count.,eos
+smol,D016,46,sentence,order,, Use the larger value.,eos
+smol,D016,47,sentence,joint,, Use the larger start time.,eos
+smol,D016,48,sentence,min,Use the smaller, [quantity].,eos
+smol,D016,49,sentence,max,Use the larger, start time.,eos
+smol,D016,50,sentence,amount,, finish time,eos
+smol,D016,51,sentence,order,, Use the smaller value.,eos
+smol,D016,52,sentence,joint,, Use the smaller finish time.,eos
+smol,D016,53,sentence,min,Use the smaller, finish time.,eos
+smol,D016,54,sentence,max,Use the larger, count.,eos
+smol,D016,55,sentence,amount,, Finish time.,eos
+smol,D016,56,sentence,order,, Use the larger value.,eos
+smol,D016,57,sentence,joint,, Use the larger finish time.,eos
+smol,D016,58,sentence,min,Use the smaller, [quantity].,eos
+smol,D016,59,sentence,max,Use the larger, finish time.,eos
+smol,D016,60,sentence,amount,, finish time,eos
+smol,D016,61,sentence,order,, Use the smaller value.,eos
+smol,D016,62,sentence,joint,, Use the smaller duration.,eos
+smol,D016,63,sentence,min,Use the smaller, duration.,eos
+smol,D016,64,sentence,max,Use the larger, duration.,eos
+smol,D016,65,sentence,amount,, Use the count.,eos
+smol,D016,66,sentence,order,, Use the larger value.,eos
+smol,D016,67,sentence,joint,, Use the larger duration.,eos
+smol,D016,68,sentence,min,Use the smaller, quantity.,eos
+smol,D016,69,sentence,max,Use the larger, duration.,eos
+smol,D016,70,sentence,amount,, Finish time,eos
+smol,D016,71,sentence,order,, Use the smaller value.,eos
+smol,D016,72,sentence,joint,, Use the smaller count.,eos
+smol,D016,73,sentence,min,Use the smaller, count.,eos
+smol,D016,74,sentence,max,Use the larger, count.,eos
+smol,D016,75,sentence,amount,, Use the count.,eos
+smol,D016,76,sentence,order,, Use the larger value.,eos
+smol,D016,77,sentence,joint,, Use the larger count.,eos
+smol,D016,78,sentence,min,Use the smaller, quantity.,eos
+smol,D016,79,sentence,max,Use the larger, count.,eos

@@ -1,0 +1,219 @@
+{"id": "M014-001-1", "key": "M014", "source": "Video-MME", "video": "fFjv93ACGo8", "kind": "Counting Problem", "relation": "", "target": "C"}
+{"id": "M014-001-2", "key": "M014", "source": "Video-MME", "video": "fFjv93ACGo8", "kind": "Information Synopsis", "relation": "", "target": "A"}
+{"id": "M014-001-3", "key": "M014", "source": "Video-MME", "video": "fFjv93ACGo8", "kind": "Counting Problem", "relation": "", "target": "D"}
+{"id": "M030-002-1", "key": "M030", "source": "Video-MME", "video": "N1cdUjctpG8", "kind": "Object Recognition", "relation": "", "target": "C"}
+{"id": "M030-002-2", "key": "M030", "source": "Video-MME", "video": "N1cdUjctpG8", "kind": "Action Reasoning", "relation": "", "target": "D"}
+{"id": "M030-002-3", "key": "M030", "source": "Video-MME", "video": "N1cdUjctpG8", "kind": "Counting Problem", "relation": "", "target": "B"}
+{"id": "M005-003-1", "key": "M005", "source": "Video-MME", "video": "HIjX8OPuf-w", "kind": "Counting Problem", "relation": "", "target": "B"}
+{"id": "M005-003-2", "key": "M005", "source": "Video-MME", "video": "HIjX8OPuf-w", "kind": "Object Recognition", "relation": "", "target": "C"}
+{"id": "M005-003-3", "key": "M005", "source": "Video-MME", "video": "HIjX8OPuf-w", "kind": "Object Reasoning", "relation": "", "target": "D"}
+{"id": "M018-004-1", "key": "M018", "source": "Video-MME", "video": "HwnB8aCn8yE", "kind": "Temporal Perception", "relation": "", "target": "B"}
+{"id": "M018-004-2", "key": "M018", "source": "Video-MME", "video": "HwnB8aCn8yE", "kind": "Object Recognition", "relation": "", "target": "B"}
+{"id": "M018-004-3", "key": "M018", "source": "Video-MME", "video": "HwnB8aCn8yE", "kind": "Object Recognition", "relation": "", "target": "D"}
+{"id": "M031-005-1", "key": "M031", "source": "Video-MME", "video": "24i4ncHuf6A", "kind": "Counting Problem", "relation": "", "target": "A"}
+{"id": "M031-005-2", "key": "M031", "source": "Video-MME", "video": "24i4ncHuf6A", "kind": "Action Reasoning", "relation": "", "target": "B"}
+{"id": "M031-005-3", "key": "M031", "source": "Video-MME", "video": "24i4ncHuf6A", "kind": "Attribute Perception", "relation": "", "target": "C"}
+{"id": "M002-006-1", "key": "M002", "source": "Video-MME", "video": "40BlVzjxu-I", "kind": "Object Reasoning", "relation": "", "target": "D"}
+{"id": "M002-006-2", "key": "M002", "source": "Video-MME", "video": "40BlVzjxu-I", "kind": "Temporal Reasoning", "relation": "", "target": "A"}
+{"id": "M002-006-3", "key": "M002", "source": "Video-MME", "video": "40BlVzjxu-I", "kind": "Action Recognition", "relation": "", "target": "A"}
+{"id": "M001-007-1", "key": "M001", "source": "Video-MME", "video": "0ay2Qy3wBe8", "kind": "Action Recognition", "relation": "", "target": "D"}
+{"id": "M001-007-2", "key": "M001", "source": "Video-MME", "video": "0ay2Qy3wBe8", "kind": "Temporal Reasoning", "relation": "before", "target": "D"}
+{"id": "M001-007-3", "key": "M001", "source": "Video-MME", "video": "0ay2Qy3wBe8", "kind": "OCR Problems", "relation": "", "target": "A"}
+{"id": "M026-008-1", "key": "M026", "source": "Video-MME", "video": "_tvmjsKXTu8", "kind": "Attribute Perception", "relation": "", "target": "D"}
+{"id": "M026-008-2", "key": "M026", "source": "Video-MME", "video": "_tvmjsKXTu8", "kind": "Counting Problem", "relation": "", "target": "B"}
+{"id": "M026-008-3", "key": "M026", "source": "Video-MME", "video": "_tvmjsKXTu8", "kind": "Information Synopsis", "relation": "", "target": "A"}
+{"id": "M028-009-1", "key": "M028", "source": "Video-MME", "video": "sUDY-SMREtA", "kind": "Attribute Perception", "relation": "", "target": "A"}
+{"id": "M028-009-2", "key": "M028", "source": "Video-MME", "video": "sUDY-SMREtA", "kind": "Attribute Perception", "relation": "", "target": "B"}
+{"id": "M028-009-3", "key": "M028", "source": "Video-MME", "video": "sUDY-SMREtA", "kind": "Action Reasoning", "relation": "", "target": "C"}
+{"id": "M021-010-1", "key": "M021", "source": "Video-MME", "video": "PSt_op3fQck", "kind": "Information Synopsis", "relation": "", "target": "C"}
+{"id": "M021-010-2", "key": "M021", "source": "Video-MME", "video": "PSt_op3fQck", "kind": "Object Recognition", "relation": "", "target": "A"}
+{"id": "M021-010-3", "key": "M021", "source": "Video-MME", "video": "PSt_op3fQck", "kind": "Object Recognition", "relation": "", "target": "B"}
+{"id": "M025-011-1", "key": "M025", "source": "Video-MME", "video": "OE5S-NbNsro", "kind": "Action Reasoning", "relation": "", "target": "C"}
+{"id": "M025-011-2", "key": "M025", "source": "Video-MME", "video": "OE5S-NbNsro", "kind": "Attribute Perception", "relation": "", "target": "B"}
+{"id": "M025-011-3", "key": "M025", "source": "Video-MME", "video": "OE5S-NbNsro", "kind": "Action Recognition", "relation": "", "target": "A"}
+{"id": "M034-012-1", "key": "M034", "source": "Video-MME", "video": "qvwfWyU9Gfc", "kind": "Action Reasoning", "relation": "", "target": "B"}
+{"id": "M034-012-2", "key": "M034", "source": "Video-MME", "video": "qvwfWyU9Gfc", "kind": "Temporal Reasoning", "relation": "after", "target": "C"}
+{"id": "M034-012-3", "key": "M034", "source": "Video-MME", "video": "qvwfWyU9Gfc", "kind": "Attribute Perception", "relation": "", "target": "D"}
+{"id": "M024-013-1", "key": "M024", "source": "Video-MME", "video": "5wLv3pCqZ9o", "kind": "Spatial Perception", "relation": "", "target": "C"}
+{"id": "M024-013-2", "key": "M024", "source": "Video-MME", "video": "5wLv3pCqZ9o", "kind": "Action Reasoning", "relation": "", "target": "A"}
+{"id": "M024-013-3", "key": "M024", "source": "Video-MME", "video": "5wLv3pCqZ9o", "kind": "Action Recognition", "relation": "after", "target": "A"}
+{"id": "M008-014-1", "key": "M008", "source": "Video-MME", "video": "uqILuTcux_o", "kind": "Object Recognition", "relation": "", "target": "D"}
+{"id": "M008-014-2", "key": "M008", "source": "Video-MME", "video": "uqILuTcux_o", "kind": "Attribute Perception", "relation": "", "target": "D"}
+{"id": "M008-014-3", "key": "M008", "source": "Video-MME", "video": "uqILuTcux_o", "kind": "Temporal Reasoning", "relation": "before", "target": "C"}
+{"id": "M006-015-1", "key": "M006", "source": "Video-MME", "video": "eXKE0nAMmg4", "kind": "Attribute Perception", "relation": "", "target": "A"}
+{"id": "M006-015-2", "key": "M006", "source": "Video-MME", "video": "eXKE0nAMmg4", "kind": "Action Recognition", "relation": "", "target": "D"}
+{"id": "M006-015-3", "key": "M006", "source": "Video-MME", "video": "eXKE0nAMmg4", "kind": "Object Reasoning", "relation": "", "target": "B"}
+{"id": "M009-016-1", "key": "M009", "source": "Video-MME", "video": "5_fXicEnKKk", "kind": "Attribute Perception", "relation": "", "target": "B"}
+{"id": "M009-016-2", "key": "M009", "source": "Video-MME", "video": "5_fXicEnKKk", "kind": "Object Reasoning", "relation": "", "target": "A"}
+{"id": "M009-016-3", "key": "M009", "source": "Video-MME", "video": "5_fXicEnKKk", "kind": "Object Reasoning", "relation": "", "target": "D"}
+{"id": "M022-017-1", "key": "M022", "source": "Video-MME", "video": "O0qVPW1fUn4", "kind": "Counting Problem", "relation": "", "target": "C"}
+{"id": "M022-017-2", "key": "M022", "source": "Video-MME", "video": "O0qVPW1fUn4", "kind": "Object Reasoning", "relation": "", "target": "B"}
+{"id": "M022-017-3", "key": "M022", "source": "Video-MME", "video": "O0qVPW1fUn4", "kind": "Object Reasoning", "relation": "", "target": "A"}
+{"id": "M023-018-1", "key": "M023", "source": "Video-MME", "video": "tX8a00l_Dfs", "kind": "Action Recognition", "relation": "", "target": "D"}
+{"id": "M023-018-2", "key": "M023", "source": "Video-MME", "video": "tX8a00l_Dfs", "kind": "Counting Problem", "relation": "", "target": "B"}
+{"id": "M023-018-3", "key": "M023", "source": "Video-MME", "video": "tX8a00l_Dfs", "kind": "Action Reasoning", "relation": "", "target": "D"}
+{"id": "M004-019-1", "key": "M004", "source": "Video-MME", "video": "mVIXU0x9ocI", "kind": "Action Reasoning", "relation": "", "target": "C"}
+{"id": "M004-019-2", "key": "M004", "source": "Video-MME", "video": "mVIXU0x9ocI", "kind": "Action Recognition", "relation": "", "target": "A"}
+{"id": "M004-019-3", "key": "M004", "source": "Video-MME", "video": "mVIXU0x9ocI", "kind": "OCR Problems", "relation": "", "target": "C"}
+{"id": "M027-020-1", "key": "M027", "source": "Video-MME", "video": "YPaLGP_xr-w", "kind": "Object Reasoning", "relation": "", "target": "A"}
+{"id": "M027-020-2", "key": "M027", "source": "Video-MME", "video": "YPaLGP_xr-w", "kind": "Action Reasoning", "relation": "", "target": "D"}
+{"id": "M027-020-3", "key": "M027", "source": "Video-MME", "video": "YPaLGP_xr-w", "kind": "Spatial Perception", "relation": "", "target": "B"}
+{"id": "M016-021-1", "key": "M016", "source": "Video-MME", "video": "TbaCxIJ_VP4", "kind": "Information Synopsis", "relation": "", "target": "A"}
+{"id": "M016-021-2", "key": "M016", "source": "Video-MME", "video": "TbaCxIJ_VP4", "kind": "Attribute Perception", "relation": "", "target": "B"}
+{"id": "M016-021-3", "key": "M016", "source": "Video-MME", "video": "TbaCxIJ_VP4", "kind": "Attribute Perception", "relation": "", "target": "C"}
+{"id": "M012-022-1", "key": "M012", "source": "Video-MME", "video": "n3IYmdy6d4Y", "kind": "OCR Problems", "relation": "", "target": "B"}
+{"id": "M012-022-2", "key": "M012", "source": "Video-MME", "video": "n3IYmdy6d4Y", "kind": "Temporal Perception", "relation": "", "target": "A"}
+{"id": "M012-022-3", "key": "M012", "source": "Video-MME", "video": "n3IYmdy6d4Y", "kind": "Information Synopsis", "relation": "", "target": "D"}
+{"id": "M020-023-1", "key": "M020", "source": "Video-MME", "video": "iZYLeIJwe4w", "kind": "Information Synopsis", "relation": "", "target": "C"}
+{"id": "M020-023-2", "key": "M020", "source": "Video-MME", "video": "iZYLeIJwe4w", "kind": "Object Recognition", "relation": "", "target": "A"}
+{"id": "M020-023-3", "key": "M020", "source": "Video-MME", "video": "iZYLeIJwe4w", "kind": "Attribute Perception", "relation": "", "target": "A"}
+{"id": "M003-024-1", "key": "M003", "source": "Video-MME", "video": "jkNxmTrrZSk", "kind": "Information Synopsis", "relation": "", "target": "A"}
+{"id": "M003-024-2", "key": "M003", "source": "Video-MME", "video": "jkNxmTrrZSk", "kind": "Temporal Perception", "relation": "", "target": "B"}
+{"id": "M003-024-3", "key": "M003", "source": "Video-MME", "video": "jkNxmTrrZSk", "kind": "Information Synopsis", "relation": "", "target": "B"}
+{"id": "M019-025-1", "key": "M019", "source": "Video-MME", "video": "ebzbKa32kuk", "kind": "Object Recognition", "relation": "", "target": "B"}
+{"id": "M019-025-2", "key": "M019", "source": "Video-MME", "video": "ebzbKa32kuk", "kind": "Attribute Perception", "relation": "", "target": "C"}
+{"id": "M019-025-3", "key": "M019", "source": "Video-MME", "video": "ebzbKa32kuk", "kind": "Object Reasoning", "relation": "", "target": "A"}
+{"id": "M007-026-1", "key": "M007", "source": "Video-MME", "video": "XWfqBKeC0g8", "kind": "Object Recognition", "relation": "", "target": "C"}
+{"id": "M007-026-2", "key": "M007", "source": "Video-MME", "video": "XWfqBKeC0g8", "kind": "OCR Problems", "relation": "", "target": "A"}
+{"id": "M007-026-3", "key": "M007", "source": "Video-MME", "video": "XWfqBKeC0g8", "kind": "Action Recognition", "relation": "", "target": "D"}
+{"id": "M033-027-1", "key": "M033", "source": "Video-MME", "video": "tS4a6I4-Yjo", "kind": "Temporal Perception", "relation": "", "target": "A"}
+{"id": "M033-027-2", "key": "M033", "source": "Video-MME", "video": "tS4a6I4-Yjo", "kind": "OCR Problems", "relation": "", "target": "C"}
+{"id": "M033-027-3", "key": "M033", "source": "Video-MME", "video": "tS4a6I4-Yjo", "kind": "Action Reasoning", "relation": "", "target": "B"}
+{"id": "M011-028-1", "key": "M011", "source": "Video-MME", "video": "TVkck1ACKDQ", "kind": "Object Recognition", "relation": "", "target": "A"}
+{"id": "M011-028-2", "key": "M011", "source": "Video-MME", "video": "TVkck1ACKDQ", "kind": "Information Synopsis", "relation": "", "target": "B"}
+{"id": "M011-028-3", "key": "M011", "source": "Video-MME", "video": "TVkck1ACKDQ", "kind": "Counting Problem", "relation": "", "target": "C"}
+{"id": "M029-029-1", "key": "M029", "source": "Video-MME", "video": "JbDRs0ja3PE", "kind": "Object Recognition", "relation": "", "target": "C"}
+{"id": "M029-029-2", "key": "M029", "source": "Video-MME", "video": "JbDRs0ja3PE", "kind": "Information Synopsis", "relation": "", "target": "B"}
+{"id": "M029-029-3", "key": "M029", "source": "Video-MME", "video": "JbDRs0ja3PE", "kind": "Information Synopsis", "relation": "", "target": "D"}
+{"id": "M015-030-1", "key": "M015", "source": "Video-MME", "video": "39HTpUG1MwQ", "kind": "Temporal Perception", "relation": "", "target": "A"}
+{"id": "M015-030-2", "key": "M015", "source": "Video-MME", "video": "39HTpUG1MwQ", "kind": "Object Recognition", "relation": "", "target": "D"}
+{"id": "M015-030-3", "key": "M015", "source": "Video-MME", "video": "39HTpUG1MwQ", "kind": "Attribute Perception", "relation": "", "target": "B"}
+{"id": "M032-031-1", "key": "M032", "source": "Video-MME", "video": "TPS22HRRY1k", "kind": "Attribute Perception", "relation": "", "target": "D"}
+{"id": "M032-031-2", "key": "M032", "source": "Video-MME", "video": "TPS22HRRY1k", "kind": "Information Synopsis", "relation": "", "target": "B"}
+{"id": "M032-031-3", "key": "M032", "source": "Video-MME", "video": "TPS22HRRY1k", "kind": "Information Synopsis", "relation": "", "target": "A"}
+{"id": "M017-032-1", "key": "M017", "source": "Video-MME", "video": "X30VlGh3HwQ", "kind": "Temporal Perception", "relation": "", "target": "B"}
+{"id": "M017-032-2", "key": "M017", "source": "Video-MME", "video": "X30VlGh3HwQ", "kind": "Object Reasoning", "relation": "", "target": "B"}
+{"id": "M017-032-3", "key": "M017", "source": "Video-MME", "video": "X30VlGh3HwQ", "kind": "Counting Problem", "relation": "", "target": "A"}
+{"id": "M013-033-1", "key": "M013", "source": "Video-MME", "video": "zKyWRRJQbkM", "kind": "Object Recognition", "relation": "", "target": "C"}
+{"id": "M013-033-2", "key": "M013", "source": "Video-MME", "video": "zKyWRRJQbkM", "kind": "Object Reasoning", "relation": "", "target": "D"}
+{"id": "M013-033-3", "key": "M013", "source": "Video-MME", "video": "zKyWRRJQbkM", "kind": "Object Recognition", "relation": "", "target": "C"}
+{"id": "M010-034-1", "key": "M010", "source": "Video-MME", "video": "blSnLEZe-sI", "kind": "Information Synopsis", "relation": "", "target": "D"}
+{"id": "M010-034-2", "key": "M010", "source": "Video-MME", "video": "blSnLEZe-sI", "kind": "Information Synopsis", "relation": "", "target": "A"}
+{"id": "M010-034-3", "key": "M010", "source": "Video-MME", "video": "blSnLEZe-sI", "kind": "Object Reasoning", "relation": "", "target": "B"}
+{"id": "N014-8", "key": "N014", "source": "NExT-QA", "video": "2574374895", "kind": "TN", "relation": "after", "target": "C"}
+{"id": "N030-5", "key": "N030", "source": "NExT-QA", "video": "3430723284", "kind": "CH", "relation": "", "target": "D"}
+{"id": "N042-0", "key": "N042", "source": "NExT-QA", "video": "4078892037", "kind": "CH", "relation": "", "target": "C"}
+{"id": "N049-7", "key": "N049", "source": "NExT-QA", "video": "4522565412", "kind": "CH", "relation": "", "target": "C"}
+{"id": "N039-6", "key": "N039", "source": "NExT-QA", "video": "3747186945", "kind": "TN", "relation": "after", "target": "E"}
+{"id": "N045-8", "key": "N045", "source": "NExT-QA", "video": "4188739935", "kind": "TN", "relation": "after", "target": "E"}
+{"id": "N050-3", "key": "N050", "source": "NExT-QA", "video": "4544425606", "kind": "CH", "relation": "", "target": "A"}
+{"id": "N080-6", "key": "N080", "source": "NExT-QA", "video": "6885309190", "kind": "CH", "relation": "", "target": "B"}
+{"id": "N084-8", "key": "N084", "source": "NExT-QA", "video": "7064920441", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N043-4", "key": "N043", "source": "NExT-QA", "video": "4129080039", "kind": "CH", "relation": "", "target": "B"}
+{"id": "N083-5", "key": "N083", "source": "NExT-QA", "video": "7004238086", "kind": "CH", "relation": "", "target": "E"}
+{"id": "N052-4", "key": "N052", "source": "NExT-QA", "video": "4625256813", "kind": "TN", "relation": "after", "target": "C"}
+{"id": "N017-6", "key": "N017", "source": "NExT-QA", "video": "3086276600", "kind": "CH", "relation": "", "target": "E"}
+{"id": "N085-5", "key": "N085", "source": "NExT-QA", "video": "7618872538", "kind": "CH", "relation": "", "target": "A"}
+{"id": "N035-10", "key": "N035", "source": "NExT-QA", "video": "3557601110", "kind": "TN", "relation": "after", "target": "B"}
+{"id": "N029-6", "key": "N029", "source": "NExT-QA", "video": "3426605205", "kind": "TN", "relation": "after", "target": "C"}
+{"id": "N068-3", "key": "N068", "source": "NExT-QA", "video": "5826069843", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N073-9", "key": "N073", "source": "NExT-QA", "video": "5965267539", "kind": "TN", "relation": "after", "target": "B"}
+{"id": "N086-2", "key": "N086", "source": "NExT-QA", "video": "7828681900", "kind": "CH", "relation": "", "target": "C"}
+{"id": "N066-6", "key": "N066", "source": "NExT-QA", "video": "5275599750", "kind": "TN", "relation": "after", "target": "E"}
+{"id": "N070-7", "key": "N070", "source": "NExT-QA", "video": "5880312109", "kind": "TN", "relation": "after", "target": "C"}
+{"id": "N041-3", "key": "N041", "source": "NExT-QA", "video": "4070768447", "kind": "CH", "relation": "", "target": "D"}
+{"id": "N022-4", "key": "N022", "source": "NExT-QA", "video": "3305288577", "kind": "TN", "relation": "after", "target": "E"}
+{"id": "N010-3", "key": "N010", "source": "NExT-QA", "video": "13503538465", "kind": "CH", "relation": "", "target": "D"}
+{"id": "N024-5", "key": "N024", "source": "NExT-QA", "video": "3343269521", "kind": "CH", "relation": "", "target": "A"}
+{"id": "N023-5", "key": "N023", "source": "NExT-QA", "video": "3332670362", "kind": "CH", "relation": "before", "target": "A"}
+{"id": "N026-2", "key": "N026", "source": "NExT-QA", "video": "3386797396", "kind": "CH", "relation": "", "target": "B"}
+{"id": "N033-4", "key": "N033", "source": "NExT-QA", "video": "3525178080", "kind": "CH", "relation": "", "target": "C"}
+{"id": "N072-0", "key": "N072", "source": "NExT-QA", "video": "5953341392", "kind": "CH", "relation": "", "target": "C"}
+{"id": "N046-3", "key": "N046", "source": "NExT-QA", "video": "4198999510", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N071-8", "key": "N071", "source": "NExT-QA", "video": "5890296039", "kind": "CH", "relation": "", "target": "A"}
+{"id": "N008-5", "key": "N008", "source": "NExT-QA", "video": "11794871936", "kind": "TN", "relation": "after", "target": "C"}
+{"id": "N077-5", "key": "N077", "source": "NExT-QA", "video": "6118838509", "kind": "TN", "relation": "after", "target": "E"}
+{"id": "N081-11", "key": "N081", "source": "NExT-QA", "video": "6936757706", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N025-5", "key": "N025", "source": "NExT-QA", "video": "3357799819", "kind": "CH", "relation": "", "target": "C"}
+{"id": "N018-3", "key": "N018", "source": "NExT-QA", "video": "3098102850", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N008-4", "key": "N008", "source": "NExT-QA", "video": "11794871936", "kind": "CH", "relation": "", "target": "A"}
+{"id": "N019-3", "key": "N019", "source": "NExT-QA", "video": "3180339331", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N056-8", "key": "N056", "source": "NExT-QA", "video": "4693467772", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N044-3", "key": "N044", "source": "NExT-QA", "video": "4178047134", "kind": "CH", "relation": "", "target": "E"}
+{"id": "N040-0", "key": "N040", "source": "NExT-QA", "video": "3747890905", "kind": "CH", "relation": "", "target": "D"}
+{"id": "N058-6", "key": "N058", "source": "NExT-QA", "video": "4827069441", "kind": "CH", "relation": "", "target": "D"}
+{"id": "N057-8", "key": "N057", "source": "NExT-QA", "video": "4825019426", "kind": "TN", "relation": "after", "target": "B"}
+{"id": "N003-6", "key": "N003", "source": "NExT-QA", "video": "10734790773", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N062-6", "key": "N062", "source": "NExT-QA", "video": "4924794333", "kind": "CH", "relation": "", "target": "B"}
+{"id": "N053-1", "key": "N053", "source": "NExT-QA", "video": "4641631235", "kind": "CH", "relation": "", "target": "C"}
+{"id": "N064-2", "key": "N064", "source": "NExT-QA", "video": "4979601057", "kind": "TN", "relation": "after", "target": "D"}
+{"id": "N075-8", "key": "N075", "source": "NExT-QA", "video": "6029706386", "kind": "TN", "relation": "after", "target": "B"}
+{"id": "N032-7", "key": "N032", "source": "NExT-QA", "video": "3501167063", "kind": "CH", "relation": "", "target": "B"}
+{"id": "N055-11", "key": "N055", "source": "NExT-QA", "video": "4675888059", "kind": "TN", "relation": "after", "target": "B"}
+{"id": "N029-4", "key": "N029", "source": "NExT-QA", "video": "3426605205", "kind": "CH", "relation": "", "target": "E"}
+{"id": "N060-5", "key": "N060", "source": "NExT-QA", "video": "4863455612", "kind": "TN", "relation": "after", "target": "B"}
+{"id": "N068-4", "key": "N068", "source": "NExT-QA", "video": "5826069843", "kind": "CH", "relation": "", "target": "D"}
+{"id": "N044-0", "key": "N044", "source": "NExT-QA", "video": "4178047134", "kind": "CH", "relation": "", "target": "C"}
+{"id": "N037-6", "key": "N037", "source": "NExT-QA", "video": "3701219945", "kind": "CH", "relation": "", "target": "B"}
+{"id": "N092-6", "key": "N092", "source": "NExT-QA", "video": "9072405003", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N064-4", "key": "N064", "source": "NExT-QA", "video": "4979601057", "kind": "TN", "relation": "after", "target": "D"}
+{"id": "N093-4", "key": "N093", "source": "NExT-QA", "video": "9289576155", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N045-3", "key": "N045", "source": "NExT-QA", "video": "4188739935", "kind": "CH", "relation": "before", "target": "B"}
+{"id": "N039-8", "key": "N039", "source": "NExT-QA", "video": "3747186945", "kind": "TN", "relation": "after", "target": "A"}
+{"id": "N045-7", "key": "N045", "source": "NExT-QA", "video": "4188739935", "kind": "TN", "relation": "after", "target": "D"}
+{"id": "N071-7", "key": "N071", "source": "NExT-QA", "video": "5890296039", "kind": "TN", "relation": "after", "target": "B"}
+{"id": "N036-2", "key": "N036", "source": "NExT-QA", "video": "3621121750", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N093-3", "key": "N093", "source": "NExT-QA", "video": "9289576155", "kind": "CW", "relation": "", "target": "D"}
+{"id": "N092-9", "key": "N092", "source": "NExT-QA", "video": "9072405003", "kind": "DO", "relation": "", "target": "A"}
+{"id": "N006-9", "key": "N006", "source": "NExT-QA", "video": "11342887364", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N005-3", "key": "N005", "source": "NExT-QA", "video": "11169386614", "kind": "CW", "relation": "", "target": "C"}
+{"id": "N058-7", "key": "N058", "source": "NExT-QA", "video": "4827069441", "kind": "CW", "relation": "", "target": "A"}
+{"id": "N027-0", "key": "N027", "source": "NExT-QA", "video": "3425409935", "kind": "CW", "relation": "", "target": "C"}
+{"id": "N078-0", "key": "N078", "source": "NExT-QA", "video": "6579160577", "kind": "CW", "relation": "", "target": "C"}
+{"id": "N076-8", "key": "N076", "source": "NExT-QA", "video": "6097011028", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N054-8", "key": "N054", "source": "NExT-QA", "video": "4651795201", "kind": "CW", "relation": "", "target": "A"}
+{"id": "N061-5", "key": "N061", "source": "NExT-QA", "video": "4890173699", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N079-2", "key": "N079", "source": "NExT-QA", "video": "6801869574", "kind": "CW", "relation": "", "target": "D"}
+{"id": "N015-3", "key": "N015", "source": "NExT-QA", "video": "2579825280", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N007-5", "key": "N007", "source": "NExT-QA", "video": "11589691386", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N090-0", "key": "N090", "source": "NExT-QA", "video": "8886103892", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N021-4", "key": "N021", "source": "NExT-QA", "video": "3255908815", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N059-2", "key": "N059", "source": "NExT-QA", "video": "4839003204", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N020-2", "key": "N020", "source": "NExT-QA", "video": "3205604574", "kind": "CW", "relation": "", "target": "C"}
+{"id": "N051-3", "key": "N051", "source": "NExT-QA", "video": "4622742353", "kind": "CW", "relation": "", "target": "C"}
+{"id": "N001-3", "key": "N001", "source": "NExT-QA", "video": "10495085476", "kind": "CW", "relation": "", "target": "A"}
+{"id": "N067-1", "key": "N067", "source": "NExT-QA", "video": "5338232189", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N011-2", "key": "N011", "source": "NExT-QA", "video": "2400084970", "kind": "CW", "relation": "", "target": "A"}
+{"id": "N038-0", "key": "N038", "source": "NExT-QA", "video": "3739319683", "kind": "CW", "relation": "after", "target": "D"}
+{"id": "N074-2", "key": "N074", "source": "NExT-QA", "video": "6000221920", "kind": "CW", "relation": "", "target": "D"}
+{"id": "N069-1", "key": "N069", "source": "NExT-QA", "video": "5832442216", "kind": "CW", "relation": "", "target": "D"}
+{"id": "N063-2", "key": "N063", "source": "NExT-QA", "video": "4967866673", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N037-3", "key": "N037", "source": "NExT-QA", "video": "3701219945", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N048-0", "key": "N048", "source": "NExT-QA", "video": "4489511133", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N089-3", "key": "N089", "source": "NExT-QA", "video": "8696216243", "kind": "CW", "relation": "", "target": "D"}
+{"id": "N034-1", "key": "N034", "source": "NExT-QA", "video": "3529392983", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N055-5", "key": "N055", "source": "NExT-QA", "video": "4675888059", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N065-4", "key": "N065", "source": "NExT-QA", "video": "5207564483", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N028-1", "key": "N028", "source": "NExT-QA", "video": "3425596660", "kind": "CW", "relation": "", "target": "D"}
+{"id": "N002-0", "key": "N002", "source": "NExT-QA", "video": "10728284944", "kind": "CW", "relation": "", "target": "D"}
+{"id": "N087-1", "key": "N087", "source": "NExT-QA", "video": "8148337178", "kind": "CW", "relation": "", "target": "A"}
+{"id": "N009-2", "key": "N009", "source": "NExT-QA", "video": "11848898333", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N091-3", "key": "N091", "source": "NExT-QA", "video": "9048165540", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N047-6", "key": "N047", "source": "NExT-QA", "video": "4311927018", "kind": "CW", "relation": "", "target": "A"}
+{"id": "N004-2", "key": "N004", "source": "NExT-QA", "video": "10985344225", "kind": "CW", "relation": "after", "target": "E"}
+{"id": "N082-3", "key": "N082", "source": "NExT-QA", "video": "6994417868", "kind": "DO", "relation": "", "target": "A"}
+{"id": "N031-7", "key": "N031", "source": "NExT-QA", "video": "3492285627", "kind": "CW", "relation": "", "target": "D"}
+{"id": "N088-7", "key": "N088", "source": "NExT-QA", "video": "8575896129", "kind": "CW", "relation": "after", "target": "C"}
+{"id": "N060-0", "key": "N060", "source": "NExT-QA", "video": "4863455612", "kind": "CW", "relation": "", "target": "B"}
+{"id": "N058-8", "key": "N058", "source": "NExT-QA", "video": "4827069441", "kind": "DO", "relation": "", "target": "B"}
+{"id": "N031-6", "key": "N031", "source": "NExT-QA", "video": "3492285627", "kind": "CW", "relation": "", "target": "C"}
+{"id": "N009-1", "key": "N009", "source": "NExT-QA", "video": "11848898333", "kind": "CW", "relation": "", "target": "D"}
+{"id": "N043-5", "key": "N043", "source": "NExT-QA", "video": "4129080039", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N057-6", "key": "N057", "source": "NExT-QA", "video": "4825019426", "kind": "DO", "relation": "", "target": "A"}
+{"id": "N031-0", "key": "N031", "source": "NExT-QA", "video": "3492285627", "kind": "CW", "relation": "", "target": "C"}
+{"id": "N069-7", "key": "N069", "source": "NExT-QA", "video": "5832442216", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N089-5", "key": "N089", "source": "NExT-QA", "video": "8696216243", "kind": "DO", "relation": "", "target": "C"}
+{"id": "N038-1", "key": "N038", "source": "NExT-QA", "video": "3739319683", "kind": "CW", "relation": "", "target": "A"}
+{"id": "N001-6", "key": "N001", "source": "NExT-QA", "video": "10495085476", "kind": "CW", "relation": "", "target": "A"}
+{"id": "N008-3", "key": "N008", "source": "NExT-QA", "video": "11794871936", "kind": "CW", "relation": "", "target": "E"}
+{"id": "N082-5", "key": "N082", "source": "NExT-QA", "video": "6994417868", "kind": "DO", "relation": "", "target": "C"}

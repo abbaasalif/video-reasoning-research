@@ -1,0 +1,18 @@
+{
+  "dev0": {
+    "source": "videos/synthetic/dice/0001_pt1.mp4",
+    "name": "dice-0001"
+  },
+  "dev1": {
+    "source": "videos/synthetic/tilt_v2/0001_pt1.mp4",
+    "name": "tilt_v2-0001"
+  },
+  "dev2": {
+    "source": "videos/self_recorded/shell_game/0002_pt1.mp4",
+    "name": "shell_game-0002"
+  },
+  "dev3": {
+    "source": "videos/synthetic/shell_game_rotate/0001_pt1.mp4",
+    "name": "shell_game_rotate-0001"
+  }
+}

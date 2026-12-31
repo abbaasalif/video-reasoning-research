@@ -1,0 +1,609 @@
+comparison,study,scope,order,measure,count,denominator,percent,source
+C001,E01,gpt,1,video,12,32,37.5000,outputs/Replication/predictions.csv
+C001,E01,gpt,2,opencv,29,32,90.6250,outputs/Replication/predictions.csv
+C002,E01,qwen,1,video,15,32,46.8750,outputs/Replication/predictions.csv
+C002,E01,qwen,2,opencv,29,32,90.6250,outputs/Replication/predictions.csv
+C003,E01,qwen3,1,video,13,32,40.6250,outputs/Replication/predictions.csv
+C003,E01,qwen3,2,opencv,18,32,56.2500,outputs/Replication/predictions.csv
+C004,E02,claude-sonnet-4-6,1,video,12,32,37.5000,outputs/API-rerun/predictions.csv
+C004,E02,claude-sonnet-4-6,2,opencv,21,32,65.6250,outputs/API-rerun/predictions.csv
+C004,E02,claude-sonnet-4-6,3,api_equal,29,32,90.6250,outputs/API-rerun/predictions.csv
+C005,E02,gemini-3.5-flash-lite,1,video,11,32,34.3750,outputs/API-rerun/predictions.csv
+C005,E02,gemini-3.5-flash-lite,2,opencv,30,32,93.7500,outputs/API-rerun/predictions.csv
+C005,E02,gemini-3.5-flash-lite,3,api_equal,32,32,100.0000,outputs/API-rerun/predictions.csv
+C006,E03,claude,1,frames,8,48,16.6667,outputs/Hard/predictions.csv
+C006,E03,claude,2,guided,34,48,70.8333,outputs/Hard/predictions.csv
+C007,E03,qwen3,1,frames,8,48,16.6667,outputs/Hard/predictions.csv
+C007,E03,qwen3,2,guided,8,48,16.6667,outputs/Hard/predictions.csv
+C008,E03,All four variants,1,Muse,4,8,50.0000,outputs/Hard/control/predictions.csv
+C008,E03,All four variants,2,GPT,0,8,0.0000,outputs/Hard/control/predictions.csv
+C009,E04,gpt,1,raw,8,50,16.0000,outputs/Integration/predictions.csv
+C009,E04,gpt,2,local,38,50,76.0000,outputs/Integration/predictions.csv
+C009,E04,gpt,3,reverse,34,50,68.0000,outputs/Integration/predictions.csv
+C010,E04,qwen25,1,raw,24,50,48.0000,outputs/Integration/predictions.csv
+C010,E04,qwen25,2,local,38,50,76.0000,outputs/Integration/predictions.csv
+C010,E04,qwen25,3,reverse,37,50,74.0000,outputs/Integration/predictions.csv
+C011,E05,Original QA,1,direct,739,1533,48.2061,outputs/EventMemory/decisions.csv
+C011,E05,Original QA,2,memory,605,1533,39.4651,outputs/EventMemory/decisions.csv
+C012,E06,Before and after,1,direct,122,280,43.5714,outputs/Adaptive/decisions.csv
+C012,E06,Before and after,2,uniform,128,280,45.7143,outputs/Adaptive/decisions.csv
+C012,E06,Before and after,3,adaptive,125,280,44.6429,outputs/Adaptive/decisions.csv
+C012,E06,Before and after,4,guide,89,280,31.7857,outputs/Adaptive/decisions.csv
+C012,E06,Before and after,5,retry_uniform,137,280,48.9286,outputs/Adaptive/decisions.csv
+C012,E06,Before and after,6,retry_adaptive,137,280,48.9286,outputs/Adaptive/decisions.csv
+C013,E07,Balanced subset,1,global32,518,864,59.9537,outputs/Actor/decisions.csv
+C013,E07,Balanced subset,2,tracked,520,864,60.1852,outputs/Actor/decisions.csv
+C014,E08,Qwen4 replay,1,wide,36,104,34.6154,outputs/Pro/routed_decisions.csv
+C014,E08,Qwen4 replay,2,video,62,104,59.6154,outputs/Pro/routed_decisions.csv
+C014,E08,Qwen4 replay,3,wide_then_video,69,104,66.3462,outputs/Pro/routed_decisions.csv
+C015,E09,Moving gate,1,Direct,25,192,13.0208,outputs/Order/Challenge/decisions.csv
+C015,E09,Moving gate,2,Python,31,192,16.1458,outputs/Order/Challenge/decisions.csv
+C015,E09,Moving gate,3,guided,23,192,11.9792,outputs/Order/Challenge/decisions.csv
+C015,E09,Moving gate,4,tracking,34,192,17.7083,outputs/Order/Challenge/decisions.csv
+C016,E10,Original and authored,1,direct,442,832,53.1250,outputs/Execute/control_decisions.csv
+C016,E10,Original and authored,2,hybrid,497,832,59.7356,outputs/Execute/control_decisions.csv
+C016,E10,Original and authored,3,forced,539,832,64.7837,outputs/Execute/control_decisions.csv
+C017,E11,Search and retries,1,direct,441,832,53.0048,outputs/Intervals/search_decisions.csv
+C017,E11,Search and retries,2,semantic,447,832,53.7260,outputs/Intervals/search_decisions.csv
+C017,E11,Search and retries,3,retry_focus,490,832,58.8942,outputs/Intervals/search_decisions.csv
+C017,E11,Search and retries,4,retry_semantic,494,832,59.3750,outputs/Intervals/search_decisions.csv
+C018,E11,Both visibility questions,1,direct,44,256,17.1875,outputs/Intervals/gap_scores.csv
+C018,E11,Both visibility questions,2,hint,72,256,28.1250,outputs/Intervals/gap_scores.csv
+C018,E11,Both visibility questions,3,guard,82,256,32.0312,outputs/Intervals/gap_scores.csv
+C019,E12,Qwen3-VL,1,image,58,256,22.6562,outputs/Timeline/main_decisions.csv
+C019,E12,Qwen3-VL,2,ordered,65,256,25.3906,outputs/Timeline/main_decisions.csv
+C019,E12,Qwen3-VL,3,shuffled,67,256,26.1719,outputs/Timeline/main_decisions.csv
+C019,E12,Qwen3-VL,4,lookup,198,256,77.3438,outputs/Timeline/main_decisions.csv
+C020,E12,Sonnet 4.6,1,chronological,107,128,83.5938,outputs/Timeline/policy.csv
+C020,E12,Sonnet 4.6,2,aligned,128,128,100.0000,outputs/Timeline/policy.csv
+C021,E13,neon,1,primary,480,480,100.0000,outputs/Depth/decisions.csv
+C022,E13,sonnet,1,primary,479,480,99.7917,outputs/Depth/decisions.csv
+C023,E13,astra follow-up,1,live,16,24,66.6667,outputs/Depth/stress_scores.csv
+C023,E13,astra follow-up,2,blocks,24,24,100.0000,outputs/Depth/stress_scores.csv
+C024,E13,claude follow-up,1,live,2,24,8.3333,outputs/Depth/stress_scores.csv
+C024,E13,claude follow-up,2,blocks,22,24,91.6667,outputs/Depth/stress_scores.csv
+C025,E14,dice,1,dense code,46,48,95.8333,outputs/VSTAT/predictions.csv
+C026,E14,tilt_v2,1,dense code,48,48,100.0000,outputs/VSTAT/predictions.csv
+C027,E14,shell_game_rotate,1,dense code,24,48,50.0000,outputs/VSTAT/predictions.csv
+C028,E14,shell_game,1,dense code,1,8,12.5000,outputs/VSTAT/predictions.csv
+C029,E14,Six hosted,1,direct,71,144,49.3056,outputs/VSTAT/predictions.csv
+C029,E14,Six hosted,2,matched,83,144,57.6389,outputs/VSTAT/predictions.csv
+C029,E14,Six hosted,3,dense,80,144,55.5556,outputs/VSTAT/predictions.csv
+C030,E15,Code on 56 games,1,original,25,56,44.6429,outputs/Shell/tracking.csv
+C030,E15,Code on 56 games,2,greedy,21,56,37.5000,outputs/Shell/tracking.csv
+C030,E15,Code on 56 games,3,forward,35,56,62.5000,outputs/Shell/tracking.csv
+C030,E15,Code on 56 games,4,backward,37,56,66.0714,outputs/Shell/tracking.csv
+C030,E15,Code on 56 games,5,verified,39,56,69.6429,outputs/Shell/tracking.csv
+C031,E15,Reader panel,1,frames,50,144,34.7222,outputs/Shell/predictions.csv
+C031,E15,Reader panel,2,old swaps,41,144,28.4722,outputs/Shell/predictions.csv
+C031,E15,Reader panel,3,new swaps,68,144,47.2222,outputs/Shell/predictions.csv
+C031,E15,Reader panel,4,maps,78,144,54.1667,outputs/Shell/predictions.csv
+C032,E16,Flashes captured,1,1 FPS,29,144,20.1389,outputs/Workbench/evaluation_v2/test.json
+C032,E16,Flashes captured,2,uniform,18,144,12.5000,outputs/Workbench/evaluation_v2/test.json
+C032,E16,Flashes captured,3,adaptive,59,144,40.9722,outputs/Workbench/evaluation_v2/test.json
+C032,E16,Flashes captured,4,learned,87,144,60.4167,outputs/Workbench/evaluation_v2/test.json
+C032,E16,Flashes captured,5,search,64,144,44.4444,outputs/Workbench/evaluation_v2/test.json
+C033,E17,Shell QA,1,direct,52,144,36.1111,outputs/Compare/trials.csv
+C033,E17,Shell QA,2,tools,52,144,36.1111,outputs/Compare/trials.csv
+C033,E17,Shell QA,3,memory,50,144,34.7222,outputs/Compare/trials.csv
+C033,E17,Shell QA,4,evolve,55,144,38.1944,outputs/Compare/trials.csv
+C034,E18,Shell QA,1,direct,46,144,31.9444,outputs/Identity/trials.csv
+C034,E18,Shell QA,2,tools,58,144,40.2778,outputs/Identity/trials.csv
+C034,E18,Shell QA,3,memory,78,144,54.1667,outputs/Identity/trials.csv
+C034,E18,Shell QA,4,evolve,79,144,54.8611,outputs/Identity/trials.csv
+C034,E18,Shell QA,5,hidden,64,144,44.4444,outputs/Identity/trials.csv
+C035,E18,"ARC-SORT, panel",1,ID returned,3,12,25.0000,outputs/Identity/tracking.csv
+C035,E18,"ARC-SORT, panel",2,correct,3,12,25.0000,outputs/Identity/tracking.csv
+C036,E18,"ARC-SORT, extra",1,ID returned,10,46,21.7391,outputs/Identity/supplemental.csv
+C036,E18,"ARC-SORT, extra",2,correct,7,46,15.2174,outputs/Identity/supplemental.csv
+C037,E19,Six VSTAT families,1,12,127,288,44.0972,outputs/General/trials.csv
+C037,E19,Six VSTAT families,2,adaptive,131,288,45.4861,outputs/General/trials.csv
+C037,E19,Six VSTAT families,3,36,148,288,51.3889,outputs/General/trials.csv
+C037,E19,Six VSTAT families,4,Python,127,288,44.0972,outputs/General/trials.csv
+C037,E19,Six VSTAT families,5,tools,136,288,47.2222,outputs/General/trials.csv
+C037,E19,Six VSTAT families,6,memory,144,288,50.0000,outputs/General/trials.csv
+C037,E19,Six VSTAT families,7,evolved,137,288,47.5694,outputs/General/trials.csv
+C038,E19,Program audit,1,executed,209,288,72.5694,outputs/General/trials.csv
+C038,E19,Program audit,2,fixed,33,288,11.4583,outputs/General/trials.csv
+C038,E19,Program audit,3,lost,33,288,11.4583,outputs/General/trials.csv
+C039,E21,Marble races,1,direct,135,288,46.8750,outputs/Physics/trials.csv
+C039,E21,Marble races,2,adaptive,135,288,46.8750,outputs/Physics/trials.csv
+C039,E21,Marble races,3,dense,136,288,47.2222,outputs/Physics/trials.csv
+C039,E21,Marble races,4,memory,135,288,46.8750,outputs/Physics/trials.csv
+C039,E21,Marble races,5,event,141,288,48.9583,outputs/Physics/trials.csv
+C039,E21,Marble races,6,timeline,198,288,68.7500,outputs/Physics/trials.csv
+C040,E22,Six hosted,1,direct,97,144,67.3611,outputs/Transfer/race_diagnostic.csv
+C040,E22,Six hosted,2,motion,130,144,90.2778,outputs/Transfer/race_diagnostic.csv
+C040,E22,Six hosted,3,student,132,144,91.6667,outputs/Transfer/race_diagnostic.csv
+C040,E22,Six hosted,4,oracle,132,144,91.6667,outputs/Transfer/race_diagnostic.csv
+C041,E23,All readers,1,uniform,124,288,43.0556,outputs/Transfer/trials.csv
+C041,E23,All readers,2,raw,142,288,49.3056,outputs/Transfer/trials.csv
+C041,E23,All readers,3,learned,128,288,44.4444,outputs/Transfer/trials.csv
+C042,E23,hosted repeat,1,changed answer,42,137,30.6569,outputs/Transfer/stability.csv
+C043,E23,open repeat,1,changed answer,0,144,0.0000,outputs/Transfer/stability.csv
+C044,E24,All readers,1,uniform,85,288,29.5139,outputs/Continuity/trials.csv
+C044,E24,All readers,2,raw,89,288,30.9028,outputs/Continuity/trials.csv
+C044,E24,All readers,3,initial,91,288,31.5972,outputs/Continuity/trials.csv
+C044,E24,All readers,4,learned,103,288,35.7639,outputs/Continuity/trials.csv
+C045,E25,All readers,1,uniform,223,432,51.6204,outputs/Chronicle/trials.csv
+C045,E25,All readers,2,raw,235,432,54.3981,outputs/Chronicle/trials.csv
+C045,E25,All readers,3,previous,234,432,54.1667,outputs/Chronicle/trials.csv
+C045,E25,All readers,4,reset,227,432,52.5463,outputs/Chronicle/trials.csv
+C045,E25,All readers,5,persistent,224,432,51.8519,outputs/Chronicle/trials.csv
+C046,E25,Preserved links,1,reset,443,9069,4.8848,outputs/Chronicle/tracking_summary.csv
+C046,E25,Preserved links,2,persistent,131,9069,1.4445,outputs/Chronicle/tracking_summary.csv
+C047,E26,All readers,1,uniform,287,576,49.8264,outputs/Pulse/trials.csv
+C047,E26,All readers,2,raw,296,576,51.3889,outputs/Pulse/trials.csv
+C047,E26,All readers,3,previous,280,576,48.6111,outputs/Pulse/trials.csv
+C047,E26,All readers,4,motion,293,576,50.8681,outputs/Pulse/trials.csv
+C047,E26,All readers,5,dino,292,576,50.6944,outputs/Pulse/trials.csv
+C047,E26,All readers,6,burst,278,576,48.2639,outputs/Pulse/trials.csv
+C048,E26,Preserved links,1,previous,132,12453,1.0600,outputs/Pulse/tracking_summary.csv
+C048,E26,Preserved links,2,motion,2200,12453,17.6664,outputs/Pulse/tracking_summary.csv
+C048,E26,Preserved links,3,dino,2193,12453,17.6102,outputs/Pulse/tracking_summary.csv
+C049,E27,16-frame answers,1,uniform,382,640,59.6875,outputs/Inquiry/trials.csv
+C049,E27,16-frame answers,2,blind,388,640,60.6250,outputs/Inquiry/trials.csv
+C049,E27,16-frame answers,3,even,387,640,60.4688,outputs/Inquiry/trials.csv
+C049,E27,16-frame answers,4,active,387,640,60.4688,outputs/Inquiry/trials.csv
+C049,E27,16-frame answers,5,swap,384,640,60.0000,outputs/Inquiry/trials.csv
+C050,E28,16-frame answers,1,uniform,489,768,63.6719,outputs/Resolve-complete/Resolve/trials.csv
+C050,E28,16-frame answers,2,coverage,481,768,62.6302,outputs/Resolve-complete/Resolve/trials.csv
+C050,E28,16-frame answers,3,blind,480,768,62.5000,outputs/Resolve-complete/Resolve/trials.csv
+C050,E28,16-frame answers,4,active,487,768,63.4115,outputs/Resolve-complete/Resolve/trials.csv
+C050,E28,16-frame answers,5,shuffled,490,768,63.8021,outputs/Resolve-complete/Resolve/trials.csv
+C050,E28,16-frame answers,6,swap,478,768,62.2396,outputs/Resolve-complete/Resolve/trials.csv
+C051,E28,Overview,1,initial,503,768,65.4948,outputs/Resolve-complete/Resolve/trials.csv
+C052,E29,16-frame answers,1,uniform,706,1152,61.2847,outputs/Branch/trials.csv
+C052,E29,16-frame answers,2,simulation,703,1152,61.0243,outputs/Branch/trials.csv
+C052,E29,16-frame answers,3,shuffle,697,1152,60.5035,outputs/Branch/trials.csv
+C052,E29,16-frame answers,4,timeline,764,1152,66.3194,outputs/Branch/trials.csv
+C053,E30,16-frame answers,1,uniform,805,1536,52.4089,outputs/Tempo/trials.csv
+C053,E30,16-frame answers,2,simulation,800,1536,52.0833,outputs/Tempo/trials.csv
+C053,E30,16-frame answers,3,raw,812,1536,52.8646,outputs/Tempo/trials.csv
+C053,E30,16-frame answers,4,permuted,796,1536,51.8229,outputs/Tempo/trials.csv
+C053,E30,16-frame answers,5,adapter,801,1536,52.1484,outputs/Tempo/trials.csv
+C053,E30,16-frame answers,6,guided,806,1536,52.4740,outputs/Tempo/trials.csv
+C053,E30,16-frame answers,7,adaptguide,791,1536,51.4974,outputs/Tempo/trials.csv
+C054,E31,Choice order,1,changed meaning,89,128,69.5312,outputs/Reader/rotated_answers.csv
+C055,E31,"Original, tuned by selector",1,uniform,59,128,46.0938,outputs/Reader/items.csv
+C055,E31,"Original, tuned by selector",2,tuned,63,128,49.2188,outputs/Reader/items.csv
+C055,E31,"Original, tuned by selector",3,simulation,62,128,48.4375,outputs/Reader/items.csv
+C055,E31,"Original, tuned by selector",4,tuned,65,128,50.7812,outputs/Reader/items.csv
+C055,E31,"Original, tuned by selector",5,Tempo,60,128,46.8750,outputs/Reader/items.csv
+C055,E31,"Original, tuned by selector",6,tuned,64,128,50.0000,outputs/Reader/items.csv
+C056,E31,Both event questions,1,original,2,13,15.3846,outputs/Reader/items.csv
+C056,E31,Both event questions,2,tuned,1,13,7.6923,outputs/Reader/items.csv
+C057,E32,"Original, tuned by selector",1,uniform,62,128,48.4375,outputs/Vision/items.csv
+C057,E32,"Original, tuned by selector",2,tuned,60,128,46.8750,outputs/Vision/items.csv
+C057,E32,"Original, tuned by selector",3,simulation,64,128,50.0000,outputs/Vision/items.csv
+C057,E32,"Original, tuned by selector",4,tuned,63,128,49.2188,outputs/Vision/items.csv
+C057,E32,"Original, tuned by selector",5,Tempo,66,128,51.5625,outputs/Vision/items.csv
+C057,E32,"Original, tuned by selector",6,tuned,62,128,48.4375,outputs/Vision/items.csv
+C058,E32,Both event questions,1,original,1,14,7.1429,outputs/Vision/items.csv
+C058,E32,Both event questions,2,tuned,1,14,7.1429,outputs/Vision/items.csv
+C059,E33,Screened,1,original,391,575,68.0000,outputs/Joint/answers.csv
+C059,E33,Screened,2,joint,387,575,67.3043,outputs/Joint/answers.csv
+C059,E33,Screened,3,static,386,575,67.1304,outputs/Joint/answers.csv
+C060,E33,All sources,1,original,643,946,67.9704,outputs/Joint/answers.csv
+C060,E33,All sources,2,joint,642,946,67.8647,outputs/Joint/answers.csv
+C060,E33,All sources,3,static,642,946,67.8647,outputs/Joint/answers.csv
+C061,E33,Both directions,1,original,14,80,17.5000,outputs/Joint/pairs.csv
+C061,E33,Both directions,2,joint,14,80,17.5000,outputs/Joint/pairs.csv
+C061,E33,Both directions,3,static,15,80,18.7500,outputs/Joint/pairs.csv
+C062,E34,Direction,1,original,138,268,51.4925,outputs/Tracks/trials.csv
+C062,E34,Direction,2,visual,140,268,52.2388,outputs/Tracks/trials.csv
+C062,E34,Direction,3,images + numbers,186,268,69.4030,outputs/Tracks/trials.csv
+C062,E34,Direction,4,numbers,182,268,67.9104,outputs/Tracks/trials.csv
+C063,E34,Both direction,1,original,7,134,5.2239,outputs/Tracks/trials.csv
+C063,E34,Both direction,2,visual,8,134,5.9701,outputs/Tracks/trials.csv
+C063,E34,Both direction,3,images + numbers,79,134,58.9552,outputs/Tracks/trials.csv
+C063,E34,Both direction,4,numbers,70,134,52.2388,outputs/Tracks/trials.csv
+C064,E34,Both direction x,1,original,7,110,6.3636,outputs/Tracks/trials.csv
+C064,E34,Both direction x,2,visual,8,110,7.2727,outputs/Tracks/trials.csv
+C064,E34,Both direction x,3,images + numbers,79,110,71.8182,outputs/Tracks/trials.csv
+C064,E34,Both direction x,4,numbers,70,110,63.6364,outputs/Tracks/trials.csv
+C065,E34,Both direction y,1,original,0,24,0.0000,outputs/Tracks/trials.csv
+C065,E34,Both direction y,2,visual,0,24,0.0000,outputs/Tracks/trials.csv
+C065,E34,Both direction y,3,images + numbers,0,24,0.0000,outputs/Tracks/trials.csv
+C065,E34,Both direction y,4,numbers,0,24,0.0000,outputs/Tracks/trials.csv
+C066,E34,Both endpoint,1,original,0,134,0.0000,outputs/Tracks/trials.csv
+C066,E34,Both endpoint,2,visual,0,134,0.0000,outputs/Tracks/trials.csv
+C066,E34,Both endpoint,3,images + numbers,0,134,0.0000,outputs/Tracks/trials.csv
+C066,E34,Both endpoint,4,numbers,0,134,0.0000,outputs/Tracks/trials.csv
+C067,E34,Object checks,1,sign,101,134,75.3731,outputs/Tracks/tracking.csv
+C067,E34,Object checks,2,both masks,22,134,16.4179,outputs/Tracks/tracking.csv
+C067,E34,Object checks,3,still,19,134,14.1791,outputs/Tracks/tracking.csv
+C067,E34,Object checks,4,optical flow,13,134,9.7015,outputs/Tracks/tracking.csv
+C068,E34,Direction sign,1,own,70,98,71.4286,outputs/Tracks/neighbors.csv
+C068,E34,Direction sign,2,neighbor,68,98,69.3878,outputs/Tracks/neighbors.csv
+C069,E35,main motion controls,1,grid,317,320,99.0625,outputs/Motion/controls.csv
+C069,E35,main motion controls,2,scene,209,320,65.3125,outputs/Motion/controls.csv
+C070,E35,main endpoint controls,1,still,35,160,21.8750,outputs/Motion/point_controls.csv
+C070,E35,main endpoint controls,2,centroid,137,160,85.6250,outputs/Motion/point_controls.csv
+C070,E35,main endpoint controls,3,shifted dot,127,160,79.3750,outputs/Motion/point_controls.csv
+C071,E35,opposite motion controls,1,grid,128,128,100.0000,outputs/Motion/controls.csv
+C071,E35,opposite motion controls,2,scene,59,128,46.0938,outputs/Motion/controls.csv
+C072,E35,opposite endpoint controls,1,still,44,128,34.3750,outputs/Motion/point_controls.csv
+C072,E35,opposite endpoint controls,2,centroid,113,128,88.2812,outputs/Motion/point_controls.csv
+C072,E35,opposite endpoint controls,3,shifted dot,102,128,79.6875,outputs/Motion/point_controls.csv
+C073,E35,main all four,1,images,2,640,0.3125,outputs/Motion/trials.csv
+C073,E35,main all four,2,estimate,131,640,20.4688,outputs/Motion/trials.csv
+C073,E35,main all four,3,guided,157,640,24.5312,outputs/Motion/trials.csv
+C073,E35,main all four,4,exact,160,640,25.0000,outputs/Motion/trials.csv
+C073,E35,main all four,5,wrong,0,640,0.0000,outputs/Motion/trials.csv
+C073,E35,main all four,6,estimate text,86,640,13.4375,outputs/Motion/trials.csv
+C073,E35,main all four,7,exact text,129,640,20.1562,outputs/Motion/trials.csv
+C073,E35,main all four,8,explicit estimate,137,640,21.4062,outputs/Motion/trials.csv
+C073,E35,main all four,9,explicit exact,163,640,25.4688,outputs/Motion/trials.csv
+C074,E35,Strict paired changes,1,fixes,29,640,4.5312,outputs/Motion/trials.csv
+C074,E35,Strict paired changes,2,losses,0,640,0.0000,outputs/Motion/trials.csv
+C075,E35,main x direction all four,1,images,1,160,0.6250,outputs/Motion/trials.csv
+C075,E35,main x direction all four,2,estimate,131,160,81.8750,outputs/Motion/trials.csv
+C075,E35,main x direction all four,3,guided,157,160,98.1250,outputs/Motion/trials.csv
+C075,E35,main x direction all four,4,exact,160,160,100.0000,outputs/Motion/trials.csv
+C075,E35,main x direction all four,5,wrong,0,160,0.0000,outputs/Motion/trials.csv
+C075,E35,main x direction all four,6,estimate text,86,160,53.7500,outputs/Motion/trials.csv
+C075,E35,main x direction all four,7,exact text,129,160,80.6250,outputs/Motion/trials.csv
+C075,E35,main x direction all four,8,explicit estimate,131,160,81.8750,outputs/Motion/trials.csv
+C075,E35,main x direction all four,9,explicit exact,160,160,100.0000,outputs/Motion/trials.csv
+C076,E35,main y direction all four,1,images,1,160,0.6250,outputs/Motion/trials.csv
+C076,E35,main y direction all four,2,estimate,0,160,0.0000,outputs/Motion/trials.csv
+C076,E35,main y direction all four,3,guided,0,160,0.0000,outputs/Motion/trials.csv
+C076,E35,main y direction all four,4,exact,0,160,0.0000,outputs/Motion/trials.csv
+C076,E35,main y direction all four,5,wrong,0,160,0.0000,outputs/Motion/trials.csv
+C076,E35,main y direction all four,6,estimate text,0,160,0.0000,outputs/Motion/trials.csv
+C076,E35,main y direction all four,7,exact text,0,160,0.0000,outputs/Motion/trials.csv
+C076,E35,main y direction all four,8,explicit estimate,6,160,3.7500,outputs/Motion/trials.csv
+C076,E35,main y direction all four,9,explicit exact,3,160,1.8750,outputs/Motion/trials.csv
+C077,E35,main x endpoint all four,1,images,0,160,0.0000,outputs/Motion/trials.csv
+C077,E35,main x endpoint all four,2,estimate,0,160,0.0000,outputs/Motion/trials.csv
+C077,E35,main x endpoint all four,3,guided,0,160,0.0000,outputs/Motion/trials.csv
+C077,E35,main x endpoint all four,4,exact,0,160,0.0000,outputs/Motion/trials.csv
+C077,E35,main x endpoint all four,5,wrong,0,160,0.0000,outputs/Motion/trials.csv
+C077,E35,main x endpoint all four,6,estimate text,0,160,0.0000,outputs/Motion/trials.csv
+C077,E35,main x endpoint all four,7,exact text,0,160,0.0000,outputs/Motion/trials.csv
+C077,E35,main x endpoint all four,8,explicit estimate,0,160,0.0000,outputs/Motion/trials.csv
+C077,E35,main x endpoint all four,9,explicit exact,0,160,0.0000,outputs/Motion/trials.csv
+C078,E35,main y endpoint all four,1,images,0,160,0.0000,outputs/Motion/trials.csv
+C078,E35,main y endpoint all four,2,estimate,0,160,0.0000,outputs/Motion/trials.csv
+C078,E35,main y endpoint all four,3,guided,0,160,0.0000,outputs/Motion/trials.csv
+C078,E35,main y endpoint all four,4,exact,0,160,0.0000,outputs/Motion/trials.csv
+C078,E35,main y endpoint all four,5,wrong,0,160,0.0000,outputs/Motion/trials.csv
+C078,E35,main y endpoint all four,6,estimate text,0,160,0.0000,outputs/Motion/trials.csv
+C078,E35,main y endpoint all four,7,exact text,0,160,0.0000,outputs/Motion/trials.csv
+C078,E35,main y endpoint all four,8,explicit estimate,0,160,0.0000,outputs/Motion/trials.csv
+C078,E35,main y endpoint all four,9,explicit exact,0,160,0.0000,outputs/Motion/trials.csv
+C079,E35,opposite all four,1,images,0,256,0.0000,outputs/Motion/trials.csv
+C079,E35,opposite all four,2,estimate,65,256,25.3906,outputs/Motion/trials.csv
+C079,E35,opposite all four,3,guided,99,256,38.6719,outputs/Motion/trials.csv
+C079,E35,opposite all four,4,exact,102,256,39.8438,outputs/Motion/trials.csv
+C079,E35,opposite all four,5,wrong,0,256,0.0000,outputs/Motion/trials.csv
+C079,E35,opposite all four,6,estimate text,44,256,17.1875,outputs/Motion/trials.csv
+C079,E35,opposite all four,7,exact text,81,256,31.6406,outputs/Motion/trials.csv
+C079,E35,opposite all four,8,explicit estimate,69,256,26.9531,outputs/Motion/trials.csv
+C079,E35,opposite all four,9,explicit exact,102,256,39.8438,outputs/Motion/trials.csv
+C080,E35,Main individual choices,1,images,1277,2560,49.8828,outputs/Motion/trials.csv
+C080,E35,Main individual choices,2,estimate,1487,2560,58.0859,outputs/Motion/trials.csv
+C080,E35,Main individual choices,3,guided,1589,2560,62.0703,outputs/Motion/trials.csv
+C080,E35,Main individual choices,4,exact,1600,2560,62.5000,outputs/Motion/trials.csv
+C080,E35,Main individual choices,5,wrong,961,2560,37.5391,outputs/Motion/trials.csv
+C080,E35,Main individual choices,6,estimate text,1439,2560,56.2109,outputs/Motion/trials.csv
+C080,E35,Main individual choices,7,exact text,1537,2560,60.0391,outputs/Motion/trials.csv
+C080,E35,Main individual choices,8,explicit estimate,1522,2560,59.4531,outputs/Motion/trials.csv
+C080,E35,Main individual choices,9,explicit exact,1659,2560,64.8047,outputs/Motion/trials.csv
+C081,E35,Exact improves score margin over negated,1,left-right,160,160,100.0000,outputs/Motion/trials.csv
+C081,E35,Exact improves score margin over negated,2,up-down,157,160,98.1250,outputs/Motion/trials.csv
+C081,E35,Exact improves score margin over negated,3,rightmost,160,160,100.0000,outputs/Motion/trials.csv
+C081,E35,Exact improves score margin over negated,4,lowest,11,160,6.8750,outputs/Motion/trials.csv
+C082,E35,Positive mean correct margin with exact,1,left-right,160,160,100.0000,outputs/Motion/trials.csv
+C082,E35,Positive mean correct margin with exact,2,up-down,151,160,94.3750,outputs/Motion/trials.csv
+C082,E35,Positive mean correct margin with exact,3,rightmost,155,160,96.8750,outputs/Motion/trials.csv
+C082,E35,Positive mean correct margin with exact,4,lowest,49,160,30.6250,outputs/Motion/trials.csv
+C083,E35,"Both objects, all four, direction",1,images,0,64,0.0000,outputs/Motion/trials.csv
+C083,E35,"Both objects, all four, direction",2,estimate,19,64,29.6875,outputs/Motion/trials.csv
+C083,E35,"Both objects, all four, direction",3,guided,48,64,75.0000,outputs/Motion/trials.csv
+C083,E35,"Both objects, all four, direction",4,exact,51,64,79.6875,outputs/Motion/trials.csv
+C083,E35,"Both objects, all four, direction",5,wrong,0,64,0.0000,outputs/Motion/trials.csv
+C083,E35,"Both objects, all four, direction",6,estimate text,6,64,9.3750,outputs/Motion/trials.csv
+C083,E35,"Both objects, all four, direction",7,exact text,33,64,51.5625,outputs/Motion/trials.csv
+C083,E35,"Both objects, all four, direction",8,explicit estimate,20,64,31.2500,outputs/Motion/trials.csv
+C083,E35,"Both objects, all four, direction",9,explicit exact,51,64,79.6875,outputs/Motion/trials.csv
+C084,E35,"Both objects, all four, endpoint",1,images,0,64,0.0000,outputs/Motion/trials.csv
+C084,E35,"Both objects, all four, endpoint",2,estimate,0,64,0.0000,outputs/Motion/trials.csv
+C084,E35,"Both objects, all four, endpoint",3,guided,0,64,0.0000,outputs/Motion/trials.csv
+C084,E35,"Both objects, all four, endpoint",4,exact,0,64,0.0000,outputs/Motion/trials.csv
+C084,E35,"Both objects, all four, endpoint",5,wrong,0,64,0.0000,outputs/Motion/trials.csv
+C084,E35,"Both objects, all four, endpoint",6,estimate text,0,64,0.0000,outputs/Motion/trials.csv
+C084,E35,"Both objects, all four, endpoint",7,exact text,0,64,0.0000,outputs/Motion/trials.csv
+C084,E35,"Both objects, all four, endpoint",8,explicit estimate,0,64,0.0000,outputs/Motion/trials.csv
+C084,E35,"Both objects, all four, endpoint",9,explicit exact,0,64,0.0000,outputs/Motion/trials.csv
+C085,E35,main direction,1,head,247,320,77.1875,outputs/Motion/motion.csv
+C085,E35,main direction,2,path,264,320,82.5000,outputs/Motion/motion.csv
+C085,E35,main direction,3,guided head,311,320,97.1875,outputs/Motion/motion.csv
+C085,E35,main direction,4,guided path,319,320,99.6875,outputs/Motion/motion.csv
+C085,E35,main direction,5,grid,317,320,99.0625,outputs/Motion/motion.csv
+C085,E35,main direction,6,flow,60,320,18.7500,outputs/Motion/motion.csv
+C085,E35,main direction,7,scene,209,320,65.3125,outputs/Motion/motion.csv
+C086,E35,main both endpoint masks,1,still,35,160,21.8750,outputs/Motion/tracking.csv
+C086,E35,main both endpoint masks,2,scene,49,160,30.6250,outputs/Motion/tracking.csv
+C086,E35,main both endpoint masks,3,flow,26,160,16.2500,outputs/Motion/tracking.csv
+C086,E35,main both endpoint masks,4,learned,47,160,29.3750,outputs/Motion/tracking.csv
+C086,E35,main both endpoint masks,5,guided,88,160,55.0000,outputs/Motion/tracking.csv
+C087,E35,opposite direction,1,head,82,128,64.0625,outputs/Motion/motion.csv
+C087,E35,opposite direction,2,path,81,128,63.2812,outputs/Motion/motion.csv
+C087,E35,opposite direction,3,guided head,123,128,96.0938,outputs/Motion/motion.csv
+C087,E35,opposite direction,4,guided path,128,128,100.0000,outputs/Motion/motion.csv
+C087,E35,opposite direction,5,grid,128,128,100.0000,outputs/Motion/motion.csv
+C087,E35,opposite direction,6,flow,28,128,21.8750,outputs/Motion/motion.csv
+C087,E35,opposite direction,7,scene,59,128,46.0938,outputs/Motion/motion.csv
+C088,E35,opposite both endpoint masks,1,still,44,128,34.3750,outputs/Motion/tracking.csv
+C088,E35,opposite both endpoint masks,2,scene,46,128,35.9375,outputs/Motion/tracking.csv
+C088,E35,opposite both endpoint masks,3,flow,29,128,22.6562,outputs/Motion/tracking.csv
+C088,E35,opposite both endpoint masks,4,learned,36,128,28.1250,outputs/Motion/tracking.csv
+C088,E35,opposite both endpoint masks,5,guided,78,128,60.9375,outputs/Motion/tracking.csv
+C089,E35,Both objects in a scene,1,estimate,23,64,35.9375,outputs/Motion/motion.csv
+C089,E35,Both objects in a scene,2,guided,59,64,92.1875,outputs/Motion/motion.csv
+C089,E35,Both objects in a scene,3,grid,64,64,100.0000,outputs/Motion/motion.csv
+C089,E35,Both objects in a scene,4,scene,0,64,0.0000,outputs/Motion/motion.csv
+C090,E36,"Input check, eligible motion",1,right,80,160,50.0000,outputs/Axes/sources.csv
+C090,E36,"Input check, eligible motion",2,down,80,160,50.0000,outputs/Axes/sources.csv
+C090,E36,"Input check, eligible motion",3,larger horizontal,80,160,50.0000,outputs/Axes/sources.csv
+C090,E36,"Input check, eligible motion",4,signs agree,80,160,50.0000,outputs/Axes/sources.csv
+C091,E36,Both axes,1,axis alone,159,160,99.3750,outputs/Axes/both_axes.csv
+C091,E36,Both axes,2,axis with pair,158,160,98.7500,outputs/Axes/both_axes.csv
+C091,E36,Both axes,3,lookup xy,160,160,100.0000,outputs/Axes/both_axes.csv
+C091,E36,Both axes,4,lookup yx,160,160,100.0000,outputs/Axes/both_axes.csv
+C091,E36,Both axes,5,sign xy,154,160,96.2500,outputs/Axes/both_axes.csv
+C091,E36,Both axes,6,sign single,160,160,100.0000,outputs/Axes/both_axes.csv
+C092,E36,Horizontal direction,1,images,0,160,0.0000,outputs/Axes/results.csv
+C092,E36,Horizontal direction,2,xy,160,160,100.0000,outputs/Axes/results.csv
+C092,E36,Horizontal direction,3,yx,133,160,83.1250,outputs/Axes/results.csv
+C092,E36,Horizontal direction,4,one,160,160,100.0000,outputs/Axes/results.csv
+C092,E36,Horizontal direction,5,polarity,4,160,2.5000,outputs/Axes/results.csv
+C092,E36,Horizontal direction,6,word,160,160,100.0000,outputs/Axes/results.csv
+C092,E36,Horizontal direction,7,positions,0,160,0.0000,outputs/Axes/results.csv
+C093,E36,Vertical direction,1,images,0,160,0.0000,outputs/Axes/results.csv
+C093,E36,Vertical direction,2,xy,0,160,0.0000,outputs/Axes/results.csv
+C093,E36,Vertical direction,3,yx,0,160,0.0000,outputs/Axes/results.csv
+C093,E36,Vertical direction,4,one,0,160,0.0000,outputs/Axes/results.csv
+C093,E36,Vertical direction,5,polarity,0,160,0.0000,outputs/Axes/results.csv
+C093,E36,Vertical direction,6,word,59,160,36.8750,outputs/Axes/results.csv
+C093,E36,Vertical direction,7,positions,0,160,0.0000,outputs/Axes/results.csv
+C094,E36,Vertical sign,1,xy,154,160,96.2500,outputs/Axes/results.csv
+C094,E36,Vertical sign,2,yx,156,160,97.5000,outputs/Axes/results.csv
+C094,E36,Vertical sign,3,one,160,160,100.0000,outputs/Axes/results.csv
+C094,E36,Vertical sign,4,no legend,160,160,100.0000,outputs/Axes/results.csv
+C094,E36,Vertical sign,5,text only one,160,160,100.0000,outputs/Axes/results.csv
+C095,E36,Horizontal endpoint,1,xy,0,160,0.0000,outputs/Axes/results.csv
+C095,E36,Horizontal endpoint,2,one,0,160,0.0000,outputs/Axes/results.csv
+C095,E36,Horizontal endpoint,3,word,0,160,0.0000,outputs/Axes/results.csv
+C095,E36,Horizontal endpoint,4,opposite,125,160,78.1250,outputs/Axes/results.csv
+C095,E36,Horizontal endpoint,5,renamed,0,160,0.0000,outputs/Axes/results.csv
+C095,E36,Horizontal endpoint,6,positions,0,160,0.0000,outputs/Axes/results.csv
+C096,E36,Vertical endpoint,1,xy,0,160,0.0000,outputs/Axes/results.csv
+C096,E36,Vertical endpoint,2,one,0,160,0.0000,outputs/Axes/results.csv
+C096,E36,Vertical endpoint,3,word,0,160,0.0000,outputs/Axes/results.csv
+C096,E36,Vertical endpoint,4,opposite,3,160,1.8750,outputs/Axes/results.csv
+C096,E36,Vertical endpoint,5,renamed,0,160,0.0000,outputs/Axes/results.csv
+C096,E36,Vertical endpoint,6,positions,0,160,0.0000,outputs/Axes/results.csv
+C097,E36,Exact pair choices,1,down,640,640,100.0000,outputs/Axes/answer_words.csv
+C097,E36,Exact pair choices,2,last on x,640,640,100.0000,outputs/Axes/answer_words.csv
+C097,E36,Exact pair choices,3,last on y,638,640,99.6875,outputs/Axes/answer_words.csv
+C098,E36,Primary gains,1,A,6,160,3.7500,outputs/Axes/primary.json
+C098,E36,Primary gains,2,B,0,160,0.0000,outputs/Axes/primary.json
+C098,E36,Primary gains,3,C,160,160,100.0000,outputs/Axes/primary.json
+C098,E36,Primary gains,4,D,59,160,36.8750,outputs/Axes/primary.json
+C099,E36,Primary losses,1,A,0,160,0.0000,outputs/Axes/primary.json
+C099,E36,Primary losses,2,B,0,160,0.0000,outputs/Axes/primary.json
+C099,E36,Primary losses,3,C,0,160,0.0000,outputs/Axes/primary.json
+C099,E36,Primary losses,4,D,0,160,0.0000,outputs/Axes/primary.json
+C100,E37,"Opposite pairs, all",1,ID,401,1728,23.2060,outputs/Relations/results.csv
+C100,E37,"Opposite pairs, all",2,row,156,1728,9.0278,outputs/Relations/results.csv
+C100,E37,"Opposite pairs, all",3,letter,161,1728,9.3171,outputs/Relations/results.csv
+C100,E37,"Opposite pairs, all",4,named ID,869,1728,50.2894,outputs/Relations/results.csv
+C100,E37,"Opposite pairs, all",5,named row,669,1728,38.7153,outputs/Relations/results.csv
+C100,E37,"Opposite pairs, all",6,named letter,260,1728,15.0463,outputs/Relations/results.csv
+C100,E37,"Opposite pairs, all",7,operation given,496,1728,28.7037,outputs/Relations/results.csv
+C100,E37,"Opposite pairs, all",8,executed,183,1728,10.5903,outputs/Relations/results.csv
+C101,E37,"Opposite pairs, start",1,ID,248,576,43.0556,outputs/Relations/results.csv
+C101,E37,"Opposite pairs, start",2,row,98,576,17.0139,outputs/Relations/results.csv
+C101,E37,"Opposite pairs, start",3,letter,83,576,14.4097,outputs/Relations/results.csv
+C101,E37,"Opposite pairs, start",4,named ID,327,576,56.7708,outputs/Relations/results.csv
+C101,E37,"Opposite pairs, start",5,named row,153,576,26.5625,outputs/Relations/results.csv
+C101,E37,"Opposite pairs, start",6,named letter,98,576,17.0139,outputs/Relations/results.csv
+C101,E37,"Opposite pairs, start",7,operation given,239,576,41.4931,outputs/Relations/results.csv
+C101,E37,"Opposite pairs, start",8,executed,7,576,1.2153,outputs/Relations/results.csv
+C102,E37,"Opposite pairs, length",1,ID,82,576,14.2361,outputs/Relations/results.csv
+C102,E37,"Opposite pairs, length",2,row,33,576,5.7292,outputs/Relations/results.csv
+C102,E37,"Opposite pairs, length",3,letter,44,576,7.6389,outputs/Relations/results.csv
+C102,E37,"Opposite pairs, length",4,named ID,229,576,39.7569,outputs/Relations/results.csv
+C102,E37,"Opposite pairs, length",5,named row,224,576,38.8889,outputs/Relations/results.csv
+C102,E37,"Opposite pairs, length",6,named letter,71,576,12.3264,outputs/Relations/results.csv
+C102,E37,"Opposite pairs, length",7,operation given,130,576,22.5694,outputs/Relations/results.csv
+C102,E37,"Opposite pairs, length",8,executed,68,576,11.8056,outputs/Relations/results.csv
+C103,E37,"Opposite pairs, count",1,ID,71,576,12.3264,outputs/Relations/results.csv
+C103,E37,"Opposite pairs, count",2,row,25,576,4.3403,outputs/Relations/results.csv
+C103,E37,"Opposite pairs, count",3,letter,34,576,5.9028,outputs/Relations/results.csv
+C103,E37,"Opposite pairs, count",4,named ID,313,576,54.3403,outputs/Relations/results.csv
+C103,E37,"Opposite pairs, count",5,named row,292,576,50.6944,outputs/Relations/results.csv
+C103,E37,"Opposite pairs, count",6,named letter,91,576,15.7986,outputs/Relations/results.csv
+C103,E37,"Opposite pairs, count",7,operation given,127,576,22.0486,outputs/Relations/results.csv
+C103,E37,"Opposite pairs, count",8,executed,108,576,18.7500,outputs/Relations/results.csv
+C104,E37,"Opposite pairs, components",1,field,1035,1728,59.8958,outputs/Relations/results.csv
+C104,E37,"Opposite pairs, components",2,operator,1678,1728,97.1065,outputs/Relations/results.csv
+C104,E37,"Opposite pairs, components",3,inputs,193,1728,11.1690,outputs/Relations/results.csv
+C104,E37,"Opposite pairs, components",4,ordered inputs,172,1728,9.9537,outputs/Relations/results.csv
+C104,E37,"Opposite pairs, components",5,exact program,161,1728,9.3171,outputs/Relations/results.csv
+C104,E37,"Opposite pairs, components",6,three formats,21,1728,1.2153,outputs/Relations/results.csv
+C104,E37,"Opposite pairs, components",7,three named,90,1728,5.2083,outputs/Relations/results.csv
+C105,E37,Primary pairs fixed,1,A,67,1728,3.8773,outputs/Relations/primary.json
+C105,E37,Primary pairs fixed,2,B,114,1728,6.5972,outputs/Relations/primary.json
+C105,E37,Primary pairs fixed,3,C,484,1728,28.0093,outputs/Relations/primary.json
+C105,E37,Primary pairs fixed,4,D,183,1728,10.5903,outputs/Relations/primary.json
+C105,E37,Primary pairs fixed,5,E,148,1728,8.5648,outputs/Relations/primary.json
+C106,E37,Primary pairs lost,1,A,312,1728,18.0556,outputs/Relations/primary.json
+C106,E37,Primary pairs lost,2,B,354,1728,20.4861,outputs/Relations/primary.json
+C106,E37,Primary pairs lost,3,C,16,1728,0.9259,outputs/Relations/primary.json
+C106,E37,Primary pairs lost,4,D,88,1728,5.0926,outputs/Relations/primary.json
+C106,E37,Primary pairs lost,5,E,366,1728,21.1806,outputs/Relations/primary.json
+C107,E37,Original IDs,1,id,217,864,25.1157,outputs/Relations/pairs.csv
+C107,E37,Original IDs,2,text-id,117,864,13.5417,outputs/Relations/pairs.csv
+C107,E37,Original IDs,3,visual-id,145,864,16.7824,outputs/Relations/pairs.csv
+C107,E37,Original IDs,4,given-id,449,864,51.9676,outputs/Relations/pairs.csv
+C107,E37,Original IDs,5,follow-wrong,356,864,41.2037,outputs/Relations/pairs.csv
+C108,E37,Equal count,1,id,0,288,0.0000,outputs/Relations/pairs.csv
+C108,E37,Equal count,2,row,13,288,4.5139,outputs/Relations/pairs.csv
+C108,E37,Equal count,3,letter,0,288,0.0000,outputs/Relations/pairs.csv
+C108,E37,Equal count,4,given-id,0,288,0.0000,outputs/Relations/pairs.csv
+C108,E37,Equal count,5,recipe,0,288,0.0000,outputs/Relations/pairs.csv
+C108,E37,Equal count,6,program,58,288,20.1389,outputs/Relations/pairs.csv
+C109,E37,"Exploratory subset, start",1,direct ID,207,480,43.1250,outputs/Relations/binding_choices.csv
+C109,E37,"Exploratory subset, start",2,original program,7,480,1.4583,outputs/Relations/binding_choices.csv
+C109,E37,"Exploratory subset, start",3,distinct IDs,208,480,43.3333,outputs/Relations/binding_choices.csv
+C109,E37,"Exploratory subset, start",4,exact with distinct IDs,4,480,0.8333,outputs/Relations/binding_choices.csv
+C110,E37,"Exploratory subset, length",1,direct ID,69,480,14.3750,outputs/Relations/binding_choices.csv
+C110,E37,"Exploratory subset, length",2,original program,56,480,11.6667,outputs/Relations/binding_choices.csv
+C110,E37,"Exploratory subset, length",3,distinct IDs,399,480,83.1250,outputs/Relations/binding_choices.csv
+C110,E37,"Exploratory subset, length",4,exact with distinct IDs,336,480,70.0000,outputs/Relations/binding_choices.csv
+C111,E37,"Exploratory subset, count",1,direct ID,59,480,12.2917,outputs/Relations/binding_choices.csv
+C111,E37,"Exploratory subset, count",2,original program,92,480,19.1667,outputs/Relations/binding_choices.csv
+C111,E37,"Exploratory subset, count",3,distinct IDs,434,480,90.4167,outputs/Relations/binding_choices.csv
+C111,E37,"Exploratory subset, count",4,exact with distinct IDs,427,480,88.9583,outputs/Relations/binding_choices.csv
+C112,E37,Exploratory start order,1,duration agrees,178,240,74.1667,outputs/Relations/binding_breakdown.csv
+C112,E37,Exploratory start order,2,duration conflicts,30,240,12.5000,outputs/Relations/binding_breakdown.csv
+C113,E38,"letters, all, exact program",1,separate,2529,8192,30.8716,outputs/Operators/primary.csv
+C113,E38,"letters, all, exact program",2,joint,1868,8192,22.8027,outputs/Operators/primary.csv
+C113,E38,"letters, all, exact program",3,fixes,1072,8192,13.0859,outputs/Operators/primary.csv
+C113,E38,"letters, all, exact program",4,losses,1733,8192,21.1548,outputs/Operators/primary.csv
+C114,E38,"letters, all, executed answer",1,separate,3421,8192,41.7603,outputs/Operators/primary.csv
+C114,E38,"letters, all, executed answer",2,joint,2981,8192,36.3892,outputs/Operators/primary.csv
+C114,E38,"letters, all, executed answer",3,fixes,1402,8192,17.1143,outputs/Operators/primary.csv
+C114,E38,"letters, all, executed answer",4,losses,1842,8192,22.4854,outputs/Operators/primary.csv
+C115,E38,"letters, start, exact program",1,separate,526,2048,25.6836,outputs/Operators/primary.csv
+C115,E38,"letters, start, exact program",2,joint,254,2048,12.4023,outputs/Operators/primary.csv
+C115,E38,"letters, start, exact program",3,fixes,163,2048,7.9590,outputs/Operators/primary.csv
+C115,E38,"letters, start, exact program",4,losses,435,2048,21.2402,outputs/Operators/primary.csv
+C116,E38,"letters, start, executed answer",1,separate,836,2048,40.8203,outputs/Operators/primary.csv
+C116,E38,"letters, start, executed answer",2,joint,560,2048,27.3438,outputs/Operators/primary.csv
+C116,E38,"letters, start, executed answer",3,fixes,241,2048,11.7676,outputs/Operators/primary.csv
+C116,E38,"letters, start, executed answer",4,losses,517,2048,25.2441,outputs/Operators/primary.csv
+C117,E38,"quantity first, all, exact program",1,separate,669,4096,16.3330,outputs/Operators/primary.csv
+C117,E38,"quantity first, all, exact program",2,joint,543,4096,13.2568,outputs/Operators/primary.csv
+C117,E38,"quantity first, all, exact program",3,fixes,189,4096,4.6143,outputs/Operators/primary.csv
+C117,E38,"quantity first, all, exact program",4,losses,315,4096,7.6904,outputs/Operators/primary.csv
+C118,E38,"quantity first, all, executed answer",1,separate,1622,4096,39.5996,outputs/Operators/primary.csv
+C118,E38,"quantity first, all, executed answer",2,joint,754,4096,18.4082,outputs/Operators/primary.csv
+C118,E38,"quantity first, all, executed answer",3,fixes,268,4096,6.5430,outputs/Operators/primary.csv
+C118,E38,"quantity first, all, executed answer",4,losses,1136,4096,27.7344,outputs/Operators/primary.csv
+C119,E38,"quantity first, start, exact program",1,separate,148,1024,14.4531,outputs/Operators/primary.csv
+C119,E38,"quantity first, start, exact program",2,joint,0,1024,0.0000,outputs/Operators/primary.csv
+C119,E38,"quantity first, start, exact program",3,fixes,0,1024,0.0000,outputs/Operators/primary.csv
+C119,E38,"quantity first, start, exact program",4,losses,148,1024,14.4531,outputs/Operators/primary.csv
+C120,E38,"quantity first, start, executed answer",1,separate,500,1024,48.8281,outputs/Operators/primary.csv
+C120,E38,"quantity first, start, executed answer",2,joint,57,1024,5.5664,outputs/Operators/primary.csv
+C120,E38,"quantity first, start, executed answer",3,fixes,18,1024,1.7578,outputs/Operators/primary.csv
+C120,E38,"quantity first, start, executed answer",4,losses,461,1024,45.0195,outputs/Operators/primary.csv
+C121,E38,"comparison first, all, exact program",1,separate,669,4096,16.3330,outputs/Operators/primary.csv
+C121,E38,"comparison first, all, exact program",2,joint,865,4096,21.1182,outputs/Operators/primary.csv
+C121,E38,"comparison first, all, exact program",3,fixes,520,4096,12.6953,outputs/Operators/primary.csv
+C121,E38,"comparison first, all, exact program",4,losses,324,4096,7.9102,outputs/Operators/primary.csv
+C122,E38,"comparison first, all, executed answer",1,separate,1622,4096,39.5996,outputs/Operators/primary.csv
+C122,E38,"comparison first, all, executed answer",2,joint,1452,4096,35.4492,outputs/Operators/primary.csv
+C122,E38,"comparison first, all, executed answer",3,fixes,756,4096,18.4570,outputs/Operators/primary.csv
+C122,E38,"comparison first, all, executed answer",4,losses,926,4096,22.6074,outputs/Operators/primary.csv
+C123,E38,"comparison first, start, exact program",1,separate,148,1024,14.4531,outputs/Operators/primary.csv
+C123,E38,"comparison first, start, exact program",2,joint,72,1024,7.0312,outputs/Operators/primary.csv
+C123,E38,"comparison first, start, exact program",3,fixes,72,1024,7.0312,outputs/Operators/primary.csv
+C123,E38,"comparison first, start, exact program",4,losses,148,1024,14.4531,outputs/Operators/primary.csv
+C124,E38,"comparison first, start, executed answer",1,separate,500,1024,48.8281,outputs/Operators/primary.csv
+C124,E38,"comparison first, start, executed answer",2,joint,292,1024,28.5156,outputs/Operators/primary.csv
+C124,E38,"comparison first, start, executed answer",3,fixes,142,1024,13.8672,outputs/Operators/primary.csv
+C124,E38,"comparison first, start, executed answer",4,losses,350,1024,34.1797,outputs/Operators/primary.csv
+C125,E38,"Start, exact words",1,plain,148,1024,14.4531,outputs/Operators/results.csv
+C125,E38,"Start, exact words",2,q_first,0,1024,0.0000,outputs/Operators/results.csv
+C125,E38,"Start, exact words",3,o_first,72,1024,7.0312,outputs/Operators/results.csv
+C125,E38,"Start, exact words",4,q_tree,0,1024,0.0000,outputs/Operators/results.csv
+C125,E38,"Start, exact words",5,o_tree,70,1024,6.8359,outputs/Operators/results.csv
+C126,E38,"Start, final IDs",1,plain,500,1024,48.8281,outputs/Operators/results.csv
+C126,E38,"Start, final IDs",2,q_first,57,1024,5.5664,outputs/Operators/results.csv
+C126,E38,"Start, final IDs",3,o_first,292,1024,28.5156,outputs/Operators/results.csv
+C126,E38,"Start, final IDs",4,q_tree,47,1024,4.5898,outputs/Operators/results.csv
+C126,E38,"Start, final IDs",5,o_tree,290,1024,28.3203,outputs/Operators/results.csv
+C126,E38,"Start, final IDs",6,direct,252,1024,24.6094,outputs/Operators/results.csv
+C127,E38,Full letter menu,1,joint,1868,8192,22.8027,outputs/Operators/results.csv
+C127,E38,Full letter menu,2,marginal,2083,8192,25.4272,outputs/Operators/results.csv
+C127,E38,Full letter menu,3,separate,2529,8192,30.8716,outputs/Operators/results.csv
+C128,E38,"Operation supplied, exact",1,separate,1628,4096,39.7461,outputs/Operators/results.csv
+C128,E38,"Operation supplied, exact",2,joint,429,4096,10.4736,outputs/Operators/results.csv
+C128,E38,"Operation supplied, exact",3,marginal,745,4096,18.1885,outputs/Operators/results.csv
+C129,E38,"Operation supplied, answers",1,separate,2546,4096,62.1582,outputs/Operators/results.csv
+C129,E38,"Operation supplied, answers",2,joint,1191,4096,29.0771,outputs/Operators/results.csv
+C129,E38,"Operation supplied, answers",3,marginal,1521,4096,37.1338,outputs/Operators/results.csv
+C130,E38,"Short log only, exact",1,separate,374,2048,18.2617,outputs/Operators/results.csv
+C130,E38,"Short log only, exact",2,joint,119,2048,5.8105,outputs/Operators/results.csv
+C130,E38,"Short log only, exact",3,plain,1459,2048,71.2402,outputs/Operators/results.csv
+C131,E38,"Exploratory, independent operator then conditioned quantity",1,exact,379,1024,37.0117,outputs/Operators/word_paths.csv
+C131,E38,"Exploratory, independent operator then conditioned quantity",2,answers,628,1024,61.3281,outputs/Operators/word_paths.csv
+C132,E38,"Start, allowed top letters without ties",1,separate,615,1556,39.5244,outputs/Operators/letter_subsets.csv
+C132,E38,"Start, allowed top letters without ties",2,joint,402,1556,25.8355,outputs/Operators/letter_subsets.csv
+C133,E38,"Short, later start",1,start,0,512,0.0000,outputs/Operators/polarity.csv
+C133,E38,"Short, later start",2,end,512,512,100.0000,outputs/Operators/polarity.csv
+C133,E38,"Short, later start",3,length,0,512,0.0000,outputs/Operators/polarity.csv
+C133,E38,"Short, later start",4,count,0,512,0.0000,outputs/Operators/polarity.csv
+C133,E38,"Short, later start",5,correct ID,256,512,50.0000,outputs/Operators/polarity.csv
+C134,E39,"qwen, start rules",1,separate,0,960,0.0000,outputs/Fluency/primary.csv
+C134,E39,"qwen, start rules",2,prefix,0,960,0.0000,outputs/Fluency/primary.csv
+C134,E39,"qwen, start rules",3,fixes,0,960,0.0000,outputs/Fluency/primary.csv
+C134,E39,"qwen, start rules",4,losses,0,960,0.0000,outputs/Fluency/primary.csv
+C135,E39,"qwen, start IDs",1,separate,171,960,17.8125,outputs/Fluency/primary.csv
+C135,E39,"qwen, start IDs",2,prefix,193,960,20.1042,outputs/Fluency/primary.csv
+C135,E39,"qwen, start IDs",3,fixes,126,960,13.1250,outputs/Fluency/primary.csv
+C135,E39,"qwen, start IDs",4,losses,104,960,10.8333,outputs/Fluency/primary.csv
+C136,E39,"smol, start rules",1,separate,0,960,0.0000,outputs/Fluency/primary.csv
+C136,E39,"smol, start rules",2,prefix,0,960,0.0000,outputs/Fluency/primary.csv
+C136,E39,"smol, start rules",3,fixes,0,960,0.0000,outputs/Fluency/primary.csv
+C136,E39,"smol, start rules",4,losses,0,960,0.0000,outputs/Fluency/primary.csv
+C137,E39,"smol, start IDs",1,separate,92,960,9.5833,outputs/Fluency/primary.csv
+C137,E39,"smol, start IDs",2,prefix,0,960,0.0000,outputs/Fluency/primary.csv
+C137,E39,"smol, start IDs",3,fixes,0,960,0.0000,outputs/Fluency/primary.csv
+C137,E39,"smol, start IDs",4,losses,92,960,9.5833,outputs/Fluency/primary.csv
+C138,E39,"qwen, Every start ID",1,separate,0,160,0.0000,outputs/Fluency/scores.csv
+C138,E39,"qwen, Every start ID",2,prefix,0,160,0.0000,outputs/Fluency/scores.csv
+C138,E39,"qwen, Every start ID",3,joint,0,160,0.0000,outputs/Fluency/scores.csv
+C138,E39,"qwen, Every start ID",4,reminder,0,160,0.0000,outputs/Fluency/scores.csv
+C138,E39,"qwen, Every start ID",5,direct,11,160,6.8750,outputs/Fluency/scores.csv
+C139,E39,"qwen, All four, ID pairs",1,separate,1403,3840,36.5365,outputs/Fluency/scores.csv
+C139,E39,"qwen, All four, ID pairs",2,prefix,1103,3840,28.7240,outputs/Fluency/scores.csv
+C139,E39,"qwen, All four, ID pairs",3,joint,512,3840,13.3333,outputs/Fluency/scores.csv
+C139,E39,"qwen, All four, ID pairs",4,reminder,1419,3840,36.9531,outputs/Fluency/scores.csv
+C139,E39,"qwen, All four, ID pairs",5,direct,1121,3840,29.1927,outputs/Fluency/scores.csv
+C140,E39,"qwen, start ID pairs, direct",1,names,13,960,1.3542,outputs/Fluency/scores.csv
+C140,E39,"qwen, start ID pairs, direct",2,unrelated,111,960,11.5625,outputs/Fluency/scores.csv
+C140,E39,"qwen, start ID pairs, direct",3,matching,133,960,13.8542,outputs/Fluency/scores.csv
+C140,E39,"qwen, start ID pairs, direct",4,matching with log,307,960,31.9792,outputs/Fluency/scores.csv
+C141,E39,"qwen, question last, start pairs",1,separate rules,5,960,0.5208,outputs/Fluency/robust/scores.csv
+C141,E39,"qwen, question last, start pairs",2,prefix rules,4,960,0.4167,outputs/Fluency/robust/scores.csv
+C141,E39,"qwen, question last, start pairs",3,separate IDs,108,960,11.2500,outputs/Fluency/robust/scores.csv
+C141,E39,"qwen, question last, start pairs",4,prefix IDs,81,960,8.4375,outputs/Fluency/robust/scores.csv
+C142,E39,"Qwen, identical E38 prompts, start IDs",1,restricted separate,310,640,48.4375,outputs/Fluency/scores.csv
+C142,E39,"Qwen, identical E38 prompts, start IDs",2,restricted prefix,354,640,55.3125,outputs/Fluency/scores.csv
+C142,E39,"Qwen, identical E38 prompts, start IDs",3,full separate,287,640,44.8438,outputs/Fluency/scores.csv
+C142,E39,"Qwen, identical E38 prompts, start IDs",4,full prefix,0,640,0.0000,outputs/Fluency/scores.csv
+C143,E39,"smol, Every start ID",1,separate,0,160,0.0000,outputs/Fluency/scores.csv
+C143,E39,"smol, Every start ID",2,prefix,0,160,0.0000,outputs/Fluency/scores.csv
+C143,E39,"smol, Every start ID",3,joint,0,160,0.0000,outputs/Fluency/scores.csv
+C143,E39,"smol, Every start ID",4,reminder,0,160,0.0000,outputs/Fluency/scores.csv
+C143,E39,"smol, Every start ID",5,direct,0,160,0.0000,outputs/Fluency/scores.csv
+C144,E39,"smol, All four, ID pairs",1,separate,411,3840,10.7031,outputs/Fluency/scores.csv
+C144,E39,"smol, All four, ID pairs",2,prefix,0,3840,0.0000,outputs/Fluency/scores.csv
+C144,E39,"smol, All four, ID pairs",3,joint,0,3840,0.0000,outputs/Fluency/scores.csv
+C144,E39,"smol, All four, ID pairs",4,reminder,554,3840,14.4271,outputs/Fluency/scores.csv
+C144,E39,"smol, All four, ID pairs",5,direct,474,3840,12.3438,outputs/Fluency/scores.csv
+C145,E39,"smol, start ID pairs, direct",1,names,18,960,1.8750,outputs/Fluency/scores.csv
+C145,E39,"smol, start ID pairs, direct",2,unrelated,83,960,8.6458,outputs/Fluency/scores.csv
+C145,E39,"smol, start ID pairs, direct",3,matching,73,960,7.6042,outputs/Fluency/scores.csv
+C145,E39,"smol, start ID pairs, direct",4,matching with log,170,960,17.7083,outputs/Fluency/scores.csv
+C146,E39,"smol, question last, start pairs",1,separate rules,0,960,0.0000,outputs/Fluency/robust/scores.csv
+C146,E39,"smol, question last, start pairs",2,prefix rules,0,960,0.0000,outputs/Fluency/robust/scores.csv
+C146,E39,"smol, question last, start pairs",3,separate IDs,60,960,6.2500,outputs/Fluency/robust/scores.csv
+C146,E39,"smol, question last, start pairs",4,prefix IDs,129,960,13.4375,outputs/Fluency/robust/scores.csv

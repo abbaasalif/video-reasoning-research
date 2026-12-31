@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E35 · Inside a motion answer</title>
+<style>
+:root{--ink:#172e3f;--sub:#486174;--line:#d4dfe2;--a:#00685f;--bg:#f2f6f6;--teal:#cdeee5;--bad:#9d382d;--peach:#fae4dc}
+*{box-sizing:border-box}
+body{color:var(--ink);margin:0;background:var(--bg);font:15px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1190px;margin:auto;padding:22px 32px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:18px;flex-wrap:wrap}
+header nav{display:flex;gap:16px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,35px);font-weight:680;letter-spacing:-.04em;line-height:1.18}
+h2{font-size:21px;letter-spacing:-.025em;line-height:1.32}h3{font-size:16px;font-weight:650}
+.small{font-size:13px;color:var(--sub)}a{color:var(--a);text-decoration-thickness:1px;text-underline-offset:3px}
+.kicker{text-transform:uppercase;font-weight:700;font-size:11px;letter-spacing:1.5px;color:var(--a);margin-bottom:6px}
+.summary{background:#173847;color:#fff;display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:24px;border-radius:12px;padding:17px 23px;align-items:center}
+.summary small{color:#c7dee3;display:block;font-size:13px}
+.summary strong{font-size:28px;font-weight:600}.summary p{color:#d7eaea;font-size:14px}.summary b{display:block;font-size:16px;margin:0 0 4px}
+.controls{display:flex;gap:10px;align-items:flex-end;margin:18px 0;flex-wrap:wrap}
+label{display:block;font-size:13px;font-weight:600;color:var(--sub)}
+select,button{font-family:inherit;font-size:14px;color:var(--ink);background:white;border:1px solid #acbcc2;border-radius:6px;min-height:38px;padding:6px 11px;max-width:100%;cursor:pointer}
+select{width:100%;margin-top:4px}
+select:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #2b8794;outline-offset:2px}
+button:hover{background:#d8eeea}
+button:disabled{opacity:.45}
+#choose{flex:1 1 275px;min-width:0}#selectFilter{flex:1 1 300px;min-width:0}
+#position{min-width:77px;line-height:38px;text-align:center}
+.panel{background:#fff;border-radius:12px;padding:18px 20px;border:1px solid var(--line)}
+.titleRow,.key,.scrub,.indicator{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.titleRow{justify-content:space-between;align-items:flex-start;margin-bottom:15px}
+.titleRow .small{margin:4px 0 0}
+.key{font-size:13px;color:var(--sub);gap:10px 18px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key i{background:#006b57;border-radius:6px;width:14px;height:12px;display:inline-block}
+.key .dot{border:3px solid #a30099;background:#fff;width:10px;height:10px}
+.key .cross{background:#005981;border-radius:0;clip-path:polygon(35% 0%,65% 0%,65% 35%,100% 35%,100% 65%,65% 65%,65% 100%,35% 100%,35% 65%,0% 65%,0% 35%,35% 35%)}
+.key .point{background:#ffb200;border:1px solid #5d4010;border-radius:50%;height:11px;width:11px}
+.key .outline{border:2px solid #00845d;background:transparent}
+.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:3px 6px;flex-wrap:wrap;padding:6px 1px;font-size:13px}
+figure{margin:0}
+svg{display:block;width:100%;height:auto;border-radius:6px;background:#111}
+svg .mask{fill:#51ffbe;fill-opacity:.07;stroke:#69ffbb;stroke-width:1;stroke-linejoin:round}
+path{vector-effect:non-scaling-stroke}
+.scrub{margin-top:9px;padding-top:10px;border-top:1px solid var(--line)}
+.scrub input{accent-color:var(--a);cursor:pointer}.scrub label{font-weight:400}
+#time{flex:1 1 150px}#timeLabel{min-width:110px}
+.columns{display:grid;grid-template-columns:minmax(238px,0.84fr) minmax(400px,1.72fr);gap:14px;margin-top:14px}
+.columns>section{min-width:0}
+table{border-spacing:0;width:100%;font-size:14px;text-align:left;border-collapse:collapse}
+th,td{padding:8px 7px;border-bottom:1px solid #e4ebec}th{font-weight:600}thead th{font-size:12px;color:var(--sub);vertical-align:bottom}tr:last-child td,tr:last-child th{border-bottom:none}
+td:not(:first-child),th:not(:first-child){text-align:center}
+.result{border-radius:4px;display:inline-block;white-space:nowrap;padding:2px 5px;min-width:53px}
+.ok{color:#00584f;background:var(--teal)}.bad{color:#913022;background:var(--peach)}
+.ref{background:#edf3f5}.ref td{font-weight:600}
+.oktext{color:var(--a);font-weight:600}.badtext{color:var(--bad);font-weight:600}
+.help{font-size:13px;color:var(--sub);margin:7px 0 10px}.foot{font-size:13px;color:var(--sub);margin-top:14px}
+.scroll{overflow-x:auto}#why{font-size:14px;background:#f0f5f6;padding:11px;border-radius:6px;margin:12px 0}
+#question{font-weight:500;font-size:14px;color:var(--sub);margin-top:5px}
+#position,button{white-space:nowrap}
+#pair{color:var(--a);border-color:#78a8a2}
+.actions{display:flex;gap:7px;flex-wrap:wrap}.actions button{font-size:13px;min-height:32px;padding:5px 9px}
+#shift{margin:13px 0 0;padding:12px;background:#edf4f4;color:#234451;border-radius:8px;font-size:14px}
+#shift h3{margin-bottom:4px}#shift p+p{margin-top:5px}
+.measurements{max-width:100%;overflow-x:auto}.measurements table{min-width:247px}
+@media(max-width:880px){main{padding:16px}.columns{grid-template-columns:1fr}.summary{gap:12px;grid-template-columns:1fr 1fr}.summary>div:first-child{grid-column:1/-1}.panel{padding:15px}}
+@media(max-width:590px){main{padding:15px 10px}header{padding:0 5px}.controls{gap:6px}.frames{grid-template-columns:1fr 1fr;gap:6px}.frames figure:nth-child(2){grid-column:1/-1;grid-row:2}.key{gap:4px 12px;font-size:12px}.panel{padding:12px}td,th{padding:6px 4px;font-size:13px}.summary{padding:15px}.scrub{gap:6px}.summary strong{font-size:22px}#time{min-width:0}article{min-width:0}.titleRow{gap:6px}#position{min-width:65px}.scroll table{min-width:515px}.small{font-size:12px}}
+button.result{font-size:13px;min-height:29px;border:1px solid transparent}
+button.result:hover,button.result[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+#promptCase{border:1px solid #d4dfe2;border-radius:9px;background:#f7fafa;padding:11px 14px;margin-top:15px}
+#promptCase summary{color:var(--a);font-weight:600;cursor:pointer}
+#userWords{white-space:pre-line;font-size:14px;margin:10px 0;color:var(--ink)}
+</style>
+</head>
+<body><main>
+<header><div><div class="kicker">E35 &nbsp; / &nbsp; Qwen3-VL 2B &nbsp; / &nbsp; Case review</div><h1>Inside a motion answer</h1></div>
+<nav><a href="Findings.html">Findings</a><a href="protocol.html">Protocol</a><a href="results.csv">Scores</a><a href="trials.csv">Trials</a></nav></header>
+<section class="summary" id="top"></section>
+<div class="controls">
+<label id="selectFilter">Show cases<select id="filter"></select></label>
+<label id="choose">Target and question<select id="case"></select></label>
+<button id="back" aria-label="Previous case">Previous</button><span class="small" id="position" aria-live="polite"></span><button id="next">Next</button>
+</div>
+<article class="panel">
+<div class="titleRow"><div><h2 id="heading"></h2><p id="info" class="small"></p><p id="question"></p></div>
+<div class="actions"><button id="axis">Change axis</button><button id="form">Change question</button>
+<button id="pair" hidden>Switch marked object</button></div></div>
+<div class="key"><span><i class="dot"></i>Middle marker</span><span><i class="outline"></i>Annotated target</span><span><i class="cross"></i>Visible center</span><span><i class="point"></i>Tracked point</span></div>
+<div id="frames" class="frames"></div>
+<div class="scrub"><label id="timeLabel" for="time">Middle view</label><input type="range" min="1" max="15" value="8" step="1" id="time" aria-label="Inspect a frame">
+<button id="reset">Frame 8</button><label><input type="checkbox" checked id="overlay"> Show measurements</label></div>
+<p class="foot">Only the magenta dot appears in the images given to Qwen. The masks, center crosses and tracked points are added here for inspection. The two endpoints stay fixed as you scrub the middle view.</p>
+</article>
+<div class="columns">
+<section class="panel"><h2 id="axisLabel">Measured motion</h2><p class="help" id="convention"></p>
+<div class="measurements"><table><thead><tr><th>Source</th><th>Change</th><th>Sign</th></tr></thead><tbody id="numbers"></tbody></table></div>
+<div id="why"></div>
+<p class="foot">The estimate comes from the trained output layer. The two path rows subtract their endpoints directly. The guided layer gets the correct object's patch distribution. The grid calculation uses the same distribution without the learned layer.</p>
+</section>
+<section class="panel"><h2>How Qwen answered</h2><p class="help" id="orders"></p>
+<div class="scroll"><table><thead><tr><th rowspan="2">Evidence</th><th colspan="2">Original options</th><th colspan="2">Swapped options</th><th rowspan="2">All four</th></tr>
+<tr><th>Forward</th><th>Reverse</th><th>Forward</th><th>Reverse</th></tr></thead><tbody id="answers"></tbody></table></div>
+<p class="foot">✓ Correct &nbsp; × Incorrect &nbsp; * Equal A and B scores, resolved to A. “Exact” uses the annotated visible center. “Wrong” negates both exact components. The explicit prompt defines positive and negative signs. Text arms have no images.</p>
+<details id="promptCase"><summary>Choose an answer to see the prompt and scores</summary>
+<p id="which" class="foot"></p><p id="userWords"></p><p id="scores" class="small"></p>
+</details>
+<div id="shift"><h3>Did the numbers move the scores?</h3><p id="effect"></p><p class="small">This exploratory check compares the exact and negated vectors on the same images. It averages the correct option’s score minus the other score across the four presentations. The answers above are unchanged.</p></div>
+</section>
+</div>
+<p class="foot">An object can change shape or leave the point behind. Missing its mask shows poor spatial support, without proving a switch of identity. The rows are paired diagnostics on selected videos. They cannot be added up as separate causes.</p>
+</main>
+<script>
+const D=@@DATA@@;
+const $=id=>document.getElementById(id);
+const arms={image:'Images only',estimate:'Estimated',guided:'Mask-guided',exact:'Exact',wrong:'Wrong',text_estimate:'Text · estimated',text_exact:'Text · exact',explicit_estimate:'Explicit · estimated',explicit_exact:'Explicit · exact'};
+const names={reference:'Exact',estimate:'Estimate',trajectory:'Learned path',guided:'Mask-guided',guided_path:'Guided path',grid:'Grid calculation',lk:'OpenCV flow',scene:'Scene motion'};
+const filters={all:'All cases',main:'Main panel',opposite:'Opposing targets',drift:'Point missed an endpoint',other:'Point on another object',miss:'Estimated sign is wrong',guided:'Guidance repairs the sign',head:'Grid is right, guided sign is wrong',fix:'Exact vector fixes the answer',loss:'Exact vector loses a correct answer',interpret:'At least one error with exact evidence',text:'At least one error with exact text alone',override:'Wrong vector overturns a correct answer',clarify:'Explicit signs fix the answer',clarify_loss:'Explicit signs lose a correct answer'};
+const p=D.primary;
+const pct=v=>(100*v/p.n).toFixed(1)+'%';
+$('top').innerHTML='<div><b>Same frames, different evidence</b><p>Across '+p.recordings+' main videos, a case passes only when both playback directions and both option orders are correct.</p></div>'+
+  [['Estimated motion',p.before],['Exact motion',p.after]].map(e=>'<div><small>'+e[0]+'</small><strong>'+pct(e[1])+'</strong><small>'+e[1]+' of '+p.n+' cases</small></div>').join('');
+const casesFor=f=>D.cases.filter(c=>f==='all'||c.flags.includes(f));
+Object.entries(filters).forEach(([f,k])=>{let n=casesFor(f).length;if(n)$('filter').add(new Option(k+' ('+n+')',f))});
+function label(c){return c.id+' · '+(c.axis==='x'?'Horizontal':'Vertical')+' · '+(c.form==='direction'?'Direction':'First or last')}
+let subset=[],current;
+function setList(key){
+  subset=casesFor($('filter').value);
+  $('case').replaceChildren(...subset.map(c=>new Option(label(c),c.key)));
+  const i=subset.findIndex(c=>c.key===key);
+  select(i<0?0:i);
+}
+function select(i){
+  i=(i+subset.length)%subset.length;
+  current=subset[i];$('case').value=current.key;
+  $('position').textContent=(i+1)+' of '+subset.length;
+  $('time').value=8;
+  history.replaceState(null,'','#'+current.key);
+  show();
+}
+function pic(key,t){
+  const obj=D.objects[key], xy=obj.xy[t], g=obj.reference[t], inside=obj.inside[t], other=obj.other[t];
+  const x=-(t%5)*192, y=-Math.floor(t/5)*128;
+  const status=inside?'Inside target':other?'Another object':'Outside target';
+  let svg='<svg role="img" aria-label="Frame '+(t+1)+', '+status+'" viewBox="0 0 192 128"><image x="'+x+'" y="'+y+'" width="960" height="384" href="images/'+key+'.jpg"/>';
+  if($('overlay').checked){
+    svg+='<path class="mask" d="'+obj.visible[t]+'"/>'
+      +'<g transform="translate('+g[0]+','+g[1]+')"><path d="M-4 0H4M0 -4V4" stroke="#082639" stroke-width="5"/><path d="M-4 0H4M0 -4V4" stroke="#80eaff" stroke-width="2.8"/></g>'
+      +'<circle cx="'+xy[0]+'" cy="'+xy[1]+'" r="2.7" stroke="#392c00" stroke-width="1.2" fill="#ffbe28"/>';
+  }
+  return '<figure>'+svg+'</svg><figcaption><b>Frame '+(t+1)+'</b><span class="'+(inside?'oktext':'badtext')+'">'+status+'</span></figcaption></figure>';
+}
+function frames(){
+  const t=Number($('time').value)-1;
+  $('timeLabel').textContent='Inspect frame '+(t+1);
+  $('frames').innerHTML=[0,t,14].map(j=>pic(current.id,j)).join('');
+}
+function inspect(a,i,open){
+  const [template,number,A,B,choice]=current.evidence[a][i];
+  $('which').textContent=arms[a]+' · '+(a.startsWith('text_')?'No images':'15 images')+' · '+(i%2?'Reverse':'Forward')+' · '+(i>1?'Swapped':'Original')+' options';
+  $('userWords').textContent=D.templates[template].replace('~~VECTOR~~',number);
+  $('scores').textContent='Qwen selected '+choice+' · Next-token logits A '+A+' and B '+B+'. Higher wins. Ties go to A.';
+  document.querySelectorAll('#answers button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.arm===a&&+b.dataset.index===i)));
+  if(open)$('promptCase').open=true;
+}
+function show(){
+  const c=current,obj=D.objects[c.id],x=c.axis==='x',dir=c.form==='direction';
+  const pair=obj.panel==='opposite';
+  $('heading').textContent=label(c);
+  $('info').textContent=(pair?'Opposing targets':'Main panel')+' · Source '+obj.source+' · Object '+obj.target+' · Sampled frames '+obj.frames[0]+' to '+obj.frames[14];
+  $('question').textContent=dir?'Which way does the visible center move along the '+(x?'horizontal':'vertical')+' axis?':'Is the center '+(x?'farthest right':'lowest')+' in the first or the last frame?';
+  $('pair').hidden=!pair;
+  $('axis').hidden=pair;
+  $('axis').textContent=x?'Ask about vertical':'Ask about horizontal';
+  $('form').textContent=dir?'Ask first or last':'Ask direction';
+  frames();
+  $('axisLabel').textContent=(x?'Horizontal':'Vertical')+' motion';
+  $('convention').textContent='Forward playback in pixels. Positive means '+(x?'right':'down')+'.';
+  const V=c.vector;
+  $('numbers').innerHTML=Object.entries(names).map(([k,title])=>{
+    const v=V[k],sign=v===null?'Missing':v>0?(x?'Right':'Down'):v<0?(x?'Left':'Up'):'Zero';
+    return '<tr class="'+(k==='reference'?'ref':'')+'"><th>'+title+'</th><td>'+(v===null?'—':(v>0?'+':'')+v.toFixed(3))+'</td><td class="'+(v*V.reference>0?'oktext':'badtext')+'">'+sign+'</td></tr>';
+  }).join('');
+  $('why').textContent='The predicted point is inside the target on '+obj.hits+' of 14 unmarked frames. '+(obj.both?'It hits both endpoints.':'It misses at least one endpoint.')+' '+(c.flags.includes('miss')?'The free estimate has the wrong sign.':'The free estimate has the right sign.')+' '+(c.flags.includes('interpret')?'At least one answer fails with the exact value.':'Qwen solves all four versions with the exact value.');
+  $('orders').textContent='Original options are A. '+c.orders[0]+' and B. '+c.orders[1]+'. The table shows their meaning after each swap.';
+  $('answers').innerHTML='<tr class="ref"><th>Correct answer</th>'+c.truth.map(a=>'<td>'+a+'</td>').join('')+'<td>—</td></tr>'+D.arms.map(a=>{
+    let count=0;
+    let row=c.answers[a].map((v,i)=>{
+      const pass=v===c.truth[i];count+=Number(pass);
+      return '<td><button class="result '+(pass?'ok':'bad')+'" data-arm="'+a+'" data-index="'+i+'" title="Inspect the prompt and logits">'+(pass?'✓ ':'× ')+v.replace(' frame','')+(c.tie[a][i]?'*':'')+'</button></td>';
+    }).join('');
+    return '<tr><th>'+arms[a]+'</th>'+row+'<td class="'+(count===4?'oktext':'badtext')+'">'+count+'/4</td></tr>';
+  }).join('');
+  document.querySelectorAll('#answers button').forEach(b=>b.onclick=()=>inspect(b.dataset.arm,+b.dataset.index,true));
+  function gap(arm){
+    return c.evidence[arm].reduce((s,point,i)=>{
+      const first=c.orders[Number(i>1)];
+      return s+(point[2]-point[3])*(first===c.truth[i]?1:-1)/4;
+    },0);
+  }
+  const actual=gap('exact'),wrong=gap('wrong'),delta=actual-wrong;
+  const signed=v=>(v>0?'+':'')+v.toFixed(2);
+  $('effect').textContent='With the wrong vector the average score difference was '+signed(wrong)+'. With the exact vector it was '+signed(actual)+'. '+(delta?'The difference moved '+Math.abs(delta).toFixed(2)+' logit units '+(delta>0?'toward':'away from')+' the correct answer.':'The average did not change.');
+  inspect('estimate',0,false);
+}
+$('time').oninput=frames;$('reset').onclick=()=>{$('time').value=8;frames()};$('overlay').onchange=frames;
+$('filter').onchange=()=>setList();$('case').onchange=()=>select($('case').selectedIndex);
+$('back').onclick=()=>select($('case').selectedIndex-1);$('next').onclick=()=>select($('case').selectedIndex+1);
+$('pair').onclick=()=>{const alt=current.key.replace(/([ab])-/,(m,a)=>(a==='a'?'b':'a')+'-');$('filter').value='opposite';setList(alt)};
+function sameTarget(axis,form){
+  const key=current.id+'-'+axis+'-'+form;
+  if(!subset.some(c=>c.key===key))$('filter').value=D.objects[current.id].panel==='main'?'main':'opposite';
+  setList(key);
+}
+$('axis').onclick=()=>sameTarget(current.axis==='x'?'y':'x',current.form);
+$('form').onclick=()=>sameTarget(current.axis,current.form==='direction'?'endpoint':'direction');
+function go(){let key=location.hash.slice(1);$('filter').value='all';setList(key)}
+window.addEventListener('hashchange',go);go();
+</script></body></html>

@@ -1,0 +1,17 @@
+{
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+ "device": "NVIDIA L4",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "seed": 541217,
+ "steps": 600,
+ "batch": 8,
+ "train": 160,
+ "validation": 36,
+ "frozen": true,
+ "params": 1087361,
+ "seconds": 8.561850547790527,
+ "weights": "c9a4ce1aaf8fe233fe8889a0fd05ba7da77607be431e7a6e7418179e89cc8673",
+ "code": "9a29f3542db1ea7828bd1468193aa82ebf521bc4164c190b30443910bba48612"
+}

@@ -1,0 +1,6 @@
+method,clips,frames,captured,total,mean_worst_gap,mean_loss
+fps1,24,240,38,144,24.0,30.31
+uniform,24,240,25,144,27.0,29.47
+adaptive,24,240,67,144,47.96,28.99
+learned,24,240,30,144,40.0,28.9
+evolve,24,240,47,144,42.96,28.36

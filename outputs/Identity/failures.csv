@@ -1,0 +1,396 @@
+model,clip,scene,prior_demo,arm,truth,letter,prediction,correct,previous,change,choices,requested,fallback,blocked,duplicate,invalid,seen,gap,guidance,tracker,agreement,conflict,diagnosis
+gpt,shell_game-0001,real,1,direct,Center,C,Right,0,Center,-1,,,0,0,0,0,12,130,,Center,0,1,wrong direct answer
+gpt,shell_game-0001,real,1,hidden,Center,C,Right,0,,,DA,D D,1,1,0,0,38,211,base,Center,0,1,departed from correct track
+gpt,shell_game-0006,real,0,direct,Right,C,Center,0,Right,-1,,,0,0,0,0,12,138,,Left,0,1,wrong direct answer
+gpt,shell_game-0006,real,0,evolve,Right,B,Left,0,Center,0,EA,E E,1,1,0,0,38,185,base,Left,1,1,agreed with wrong track
+gpt,shell_game-0007,real,0,tools,Left,B,Center,0,Center,0,BF,B F,0,0,0,0,35,131,,Left,0,1,wrong with path
+gpt,shell_game-0007,real,0,memory,Left,A,Right,0,Right,0,DA,D D,1,1,0,0,38,207,,Left,0,1,departed from correct track
+gpt,shell_game-0007,real,0,evolve,Left,B,Center,0,Right,0,DA,D D,1,1,0,0,38,189,base,Left,0,1,departed from correct track
+gpt,shell_game-0007,real,0,hidden,Left,A,Right,0,,,DA,D D,1,1,0,0,38,189,base,Left,0,1,departed from correct track
+gpt,shell_game-0008,real,0,direct,Center,C,Left,0,Center,-1,,,0,0,0,0,12,147,,Right,0,0,wrong direct answer
+gpt,shell_game-0008,real,0,memory,Center,A,Right,0,Right,0,EA,E E,1,1,0,0,38,269,,Right,1,0,agreed with wrong track
+gpt,shell_game-0008,real,0,evolve,Center,A,Right,0,Center,-1,ED,E D,0,0,0,0,40,202,base,Right,1,0,agreed with wrong track
+gpt,shell_game-0008,real,0,hidden,Center,A,Right,0,,,ED,E D,0,0,0,0,40,202,base,Right,1,0,agreed with wrong track
+gpt,shell_game-0009,real,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,144,,Right,1,0,wrong direct answer
+gpt,shell_game-0009,real,0,tools,Left,C,Center,0,Center,0,CE,C E,0,0,0,0,35,138,,Right,0,0,wrong with path
+gpt,shell_game-0009,real,0,memory,Left,A,Right,0,Left,-1,DE,D E,0,0,0,0,40,263,,Right,1,0,agreed with wrong track
+gpt,shell_game-0009,real,0,evolve,Left,A,Right,0,Center,0,DE,D E,0,0,0,0,39,198,base,Right,1,0,agreed with wrong track
+gpt,shell_game-0009,real,0,hidden,Left,C,Center,0,,,DE,D E,0,0,0,0,39,198,base,Right,0,0,other wrong endpoint
+gpt,shell_game-0010,real,0,direct,Right,C,Left,0,Right,-1,,,0,0,0,0,12,134,,Left,1,1,wrong direct answer
+gpt,shell_game-0010,real,0,memory,Right,C,Left,0,Center,0,DA,D D,1,1,0,0,38,244,,Left,1,1,agreed with wrong track
+gpt,shell_game-0010,real,0,evolve,Right,C,Left,0,Right,-1,DE,D E,0,0,0,0,40,244,base,Left,1,1,agreed with wrong track
+gpt,shell_game_rotate-0045,rotation,0,tools,Right,B,Left,0,Right,-1,CF,C F,0,0,0,0,23,43,,Right,0,0,wrong with path
+gpt,shell_game_rotate-0046,rotation,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,44,,Right,0,0,wrong direct answer
+gpt,shell_game_rotate-0046,rotation,0,hidden,Right,B,Center,0,,,EA,E E,1,1,0,0,37,80,base,Right,0,0,departed from correct track
+gpt,shell_game_rotate-0047,rotation,1,direct,Right,A,Left,0,Center,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+gpt,shell_game_rotate-0047,rotation,1,tools,Right,B,Center,0,Center,0,BA,B A,0,0,0,0,28,39,,Right,0,0,wrong with path
+gpt,shell_game_rotate-0047,rotation,1,hidden,Right,A,Left,0,,,FE,F E,0,0,0,0,39,54,base,Right,0,0,departed from correct track
+gpt,shell_game_rotate-0048,rotation,0,tools,Left,A,Center,0,Center,0,CE,C E,0,0,0,0,29,42,,Left,0,0,wrong with path
+gpt,shell_game_rotate-0048,rotation,0,hidden,Left,A,Center,0,,,DA,D D,1,1,0,0,37,58,base,Left,0,0,departed from correct track
+gpt,shell_game_rotate-0049,rotation,0,direct,Left,B,Center,0,Center,0,,,0,0,0,0,12,44,,Left,0,0,wrong direct answer
+gpt,shell_game_rotate-0049,rotation,0,tools,Left,B,Center,0,Center,0,CD,C B,1,1,0,0,24,44,,Left,0,0,wrong with path
+gpt,shell_game_rotate-0049,rotation,0,memory,Left,A,Right,0,Center,0,DA,D D,1,1,0,0,34,80,,Left,0,0,departed from correct track
+gpt,shell_game_rotate-0049,rotation,0,evolve,Left,B,Center,0,Right,0,DA,D D,1,1,0,0,34,61,base,Left,0,0,departed from correct track
+gpt,shell_game_rotate-0049,rotation,0,hidden,Left,B,Center,0,,,DA,D D,1,1,0,0,34,61,base,Left,0,0,departed from correct track
+gpt,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+gpt,shell_game_rotate-0050,rotation,0,tools,Right,B,Center,0,Center,0,BF,B F,0,0,0,0,29,40,,Right,0,0,wrong with path
+astra,shell_game-0001,real,1,tools,Center,C,Right,0,Center,-1,AB,A B,0,0,0,0,33,123,,Center,0,1,wrong with path
+astra,shell_game-0006,real,0,tools,Right,B,Left,0,Center,0,BC,B C,0,0,0,0,23,132,,Left,1,1,wrong with path
+astra,shell_game-0006,real,0,evolve,Right,B,Left,0,Left,0,EB,E B,0,0,0,0,38,131,base,Left,1,1,agreed with wrong track
+astra,shell_game-0006,real,0,hidden,Right,B,Left,0,,,EB,E B,0,0,0,0,38,131,base,Left,1,1,agreed with wrong track
+astra,shell_game-0007,real,0,direct,Left,B,Center,0,Center,0,,,0,0,0,0,12,137,,Left,0,1,wrong direct answer
+astra,shell_game-0007,real,0,tools,Left,A,Right,0,Center,0,BC,B C,0,0,0,0,23,131,,Left,0,1,wrong with path
+astra,shell_game-0007,real,0,hidden,Left,A,Right,0,,,DB,D B,0,0,0,0,38,131,base,Left,0,1,departed from correct track
+astra,shell_game-0008,real,0,tools,Center,C,Left,0,Center,-1,BC,B C,0,0,0,0,23,141,,Right,0,0,wrong with path
+astra,shell_game-0008,real,0,memory,Center,A,Right,0,Center,-1,EB,E B,0,0,0,0,38,140,,Right,1,0,agreed with wrong track
+astra,shell_game-0008,real,0,evolve,Center,C,Left,0,Center,-1,EB,E B,0,0,0,0,38,141,base,Right,0,0,other wrong endpoint
+astra,shell_game-0008,real,0,hidden,Center,A,Right,0,,,EB,E B,0,0,0,0,38,141,base,Right,1,0,agreed with wrong track
+astra,shell_game-0009,real,0,direct,Left,C,Center,0,Left,-1,,,0,0,0,0,12,144,,Right,0,0,wrong direct answer
+astra,shell_game-0009,real,0,tools,Left,A,Right,0,Right,0,BC,B C,0,0,0,0,23,138,,Right,1,0,wrong with path
+astra,shell_game-0009,real,0,memory,Left,A,Right,0,Left,-1,DB,D B,0,0,0,0,38,138,,Right,1,0,agreed with wrong track
+astra,shell_game-0009,real,0,evolve,Left,A,Right,0,Left,-1,DB,D B,0,0,0,0,37,137,base,Right,1,0,agreed with wrong track
+astra,shell_game-0009,real,0,hidden,Left,A,Right,0,,,DB,D B,0,0,0,0,37,137,base,Right,1,0,agreed with wrong track
+astra,shell_game-0010,real,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,134,,Left,0,1,wrong direct answer
+astra,shell_game-0010,real,0,tools,Right,B,Center,0,Center,0,BC,B C,0,0,0,0,23,127,,Left,0,1,wrong with path
+astra,shell_game-0010,real,0,memory,Right,C,Left,0,Center,0,DB,D B,0,0,0,0,38,127,,Left,1,1,agreed with wrong track
+astra,shell_game-0010,real,0,evolve,Right,C,Left,0,Center,0,DB,D B,0,0,0,0,38,127,base,Left,1,1,agreed with wrong track
+astra,shell_game-0010,real,0,hidden,Right,C,Left,0,,,DB,D B,0,0,0,0,38,127,base,Left,1,1,agreed with wrong track
+astra,shell_game_rotate-0045,rotation,0,direct,Right,C,Center,0,Center,0,,,0,0,0,0,12,43,,Right,0,0,wrong direct answer
+astra,shell_game_rotate-0046,rotation,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,44,,Right,0,0,wrong direct answer
+astra,shell_game_rotate-0047,rotation,1,direct,Right,A,Left,0,Center,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+astra,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,44,,Left,0,0,wrong direct answer
+astra,shell_game_rotate-0050,rotation,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+claude,shell_game-0001,real,1,direct,Center,C,Right,0,Right,0,,,0,0,0,0,12,130,,Center,0,1,wrong direct answer
+claude,shell_game-0001,real,1,tools,Center,C,Right,0,Right,0,AB,A B,0,0,0,0,33,123,,Center,0,1,wrong with path
+claude,shell_game-0001,real,1,memory,Center,C,Right,0,Right,0,DE,D E,0,0,0,0,40,237,,Center,0,1,departed from correct track
+claude,shell_game-0001,real,1,evolve,Center,C,Right,0,Right,0,DA,D D,1,1,0,0,38,211,base,Center,0,1,departed from correct track
+claude,shell_game-0001,real,1,hidden,Center,C,Right,0,,,DA,D D,1,1,0,0,38,211,base,Center,0,1,departed from correct track
+claude,shell_game-0006,real,0,memory,Right,B,Left,0,Right,-1,EA,E E,1,1,0,0,38,185,,Left,1,1,agreed with wrong track
+claude,shell_game-0006,real,0,evolve,Right,B,Left,0,Right,-1,EA,E E,1,1,0,0,38,185,base,Left,1,1,agreed with wrong track
+claude,shell_game-0007,real,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,137,,Left,0,1,wrong direct answer
+claude,shell_game-0007,real,0,tools,Left,A,Right,0,Right,0,AB,A B,0,0,0,0,33,131,,Left,0,1,wrong with path
+claude,shell_game-0008,real,0,direct,Center,A,Right,0,Right,0,,,0,0,0,0,12,147,,Right,1,0,wrong direct answer
+claude,shell_game-0008,real,0,tools,Center,C,Left,0,Right,0,AB,A B,0,0,0,0,33,141,,Right,0,0,wrong with path
+claude,shell_game-0008,real,0,memory,Center,A,Right,0,Left,0,EA,E E,1,1,0,0,38,269,,Right,1,0,agreed with wrong track
+claude,shell_game-0008,real,0,evolve,Center,A,Right,0,Left,0,EA,E E,1,1,0,0,38,202,base,Right,1,0,agreed with wrong track
+claude,shell_game-0008,real,0,hidden,Center,C,Left,0,,,EA,E E,1,1,0,0,38,202,base,Right,0,0,other wrong endpoint
+claude,shell_game-0009,real,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,144,,Right,1,0,wrong direct answer
+claude,shell_game-0009,real,0,tools,Left,A,Right,0,Right,0,AB,A B,0,0,0,0,33,138,,Right,1,0,wrong with path
+claude,shell_game-0009,real,0,memory,Left,A,Right,0,Right,0,FD,F D,0,0,0,0,40,263,,Right,1,0,agreed with wrong track
+claude,shell_game-0009,real,0,evolve,Left,A,Right,0,Right,0,FD,F D,0,0,0,0,39,198,base,Right,1,0,agreed with wrong track
+claude,shell_game-0009,real,0,hidden,Left,A,Right,0,,,FD,F D,0,0,0,0,39,198,base,Right,1,0,agreed with wrong track
+claude,shell_game-0010,real,0,tools,Right,C,Left,0,Right,-1,AB,A B,0,0,0,0,33,127,,Left,1,1,wrong with path
+claude,shell_game-0010,real,0,memory,Right,C,Left,0,Left,0,FD,F D,0,0,0,0,40,244,,Left,1,1,agreed with wrong track
+claude,shell_game-0010,real,0,evolve,Right,C,Left,0,Left,0,FD,F D,0,0,0,0,40,244,base,Left,1,1,agreed with wrong track
+claude,shell_game-0010,real,0,hidden,Right,C,Left,0,,,FD,F D,0,0,0,0,40,244,base,Left,1,1,agreed with wrong track
+claude,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,Right,0,,,0,0,0,0,12,43,,Left,0,0,wrong direct answer
+claude,shell_game_rotate-0048,rotation,0,tools,Left,A,Center,0,Right,0,BA,B A,0,0,0,0,28,42,,Left,0,0,wrong with path
+claude,shell_game_rotate-0048,rotation,0,hidden,Left,C,Right,0,,,FD,F D,0,0,0,0,37,58,base,Left,0,0,departed from correct track
+claude,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,44,,Left,0,0,wrong direct answer
+sonnet,shell_game-0001,real,1,tools,Center,C,Right,0,Center,-1,AB,A B,0,0,0,0,33,123,,Center,0,1,wrong with path
+sonnet,shell_game-0006,real,0,direct,Right,B,Left,0,Left,0,,,0,0,0,0,12,138,,Left,1,1,wrong direct answer
+sonnet,shell_game-0006,real,0,memory,Right,B,Left,0,Center,0,ED,E D,0,0,0,0,40,185,,Left,1,1,agreed with wrong track
+sonnet,shell_game-0006,real,0,evolve,Right,B,Left,0,Center,0,ED,E D,0,0,0,0,40,185,base,Left,1,1,agreed with wrong track
+sonnet,shell_game-0006,real,0,hidden,Right,B,Left,0,,,ED,E D,0,0,0,0,40,185,base,Left,1,1,agreed with wrong track
+sonnet,shell_game-0007,real,0,direct,Left,B,Center,0,Center,0,,,0,0,0,0,12,137,,Left,0,1,wrong direct answer
+sonnet,shell_game-0007,real,0,tools,Left,B,Center,0,Center,0,BC,B C,0,0,0,0,23,131,,Left,0,1,wrong with path
+sonnet,shell_game-0008,real,0,direct,Center,A,Right,0,Right,0,,,0,0,0,0,12,147,,Right,1,0,wrong direct answer
+sonnet,shell_game-0008,real,0,tools,Center,C,Left,0,Center,-1,AB,A B,0,0,0,0,33,141,,Right,0,0,wrong with path
+sonnet,shell_game-0008,real,0,memory,Center,A,Right,0,Left,0,EF,E F,0,0,0,0,40,269,,Right,1,0,agreed with wrong track
+sonnet,shell_game-0008,real,0,evolve,Center,C,Left,0,Center,-1,EF,E F,0,0,0,0,40,202,base,Right,0,0,other wrong endpoint
+sonnet,shell_game-0008,real,0,hidden,Center,A,Right,0,,,EF,E F,0,0,0,0,40,202,base,Right,1,0,agreed with wrong track
+sonnet,shell_game-0009,real,0,direct,Left,C,Center,0,Right,0,,,0,0,0,0,12,144,,Right,0,0,wrong direct answer
+sonnet,shell_game-0009,real,0,tools,Left,A,Right,0,Center,0,CE,C E,0,0,0,0,35,138,,Right,1,0,wrong with path
+sonnet,shell_game-0009,real,0,memory,Left,A,Right,0,Left,-1,DE,D E,0,0,0,0,40,263,,Right,1,0,agreed with wrong track
+sonnet,shell_game-0009,real,0,evolve,Left,A,Right,0,Right,0,DE,D E,0,0,0,0,39,198,base,Right,1,0,agreed with wrong track
+sonnet,shell_game-0009,real,0,hidden,Left,A,Right,0,,,DE,D E,0,0,0,0,39,198,base,Right,1,0,agreed with wrong track
+sonnet,shell_game-0010,real,0,direct,Right,B,Center,0,Right,-1,,,0,0,0,0,12,134,,Left,0,1,wrong direct answer
+sonnet,shell_game-0010,real,0,tools,Right,B,Center,0,Center,0,BC,B C,0,0,0,0,23,127,,Left,0,1,wrong with path
+sonnet,shell_game-0010,real,0,memory,Right,C,Left,0,Left,0,DE,D E,0,0,0,0,40,244,,Left,1,1,agreed with wrong track
+sonnet,shell_game-0010,real,0,evolve,Right,C,Left,0,Left,0,DE,D E,0,0,0,0,40,244,base,Left,1,1,agreed with wrong track
+sonnet,shell_game-0010,real,0,hidden,Right,C,Left,0,,,DE,D E,0,0,0,0,40,244,base,Left,1,1,agreed with wrong track
+sonnet,shell_game_rotate-0045,rotation,0,direct,Right,C,Center,0,Center,0,,,0,0,0,0,12,43,,Right,0,0,wrong direct answer
+sonnet,shell_game_rotate-0046,rotation,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,44,,Right,0,0,wrong direct answer
+sonnet,shell_game_rotate-0046,rotation,0,tools,Right,B,Center,0,Left,0,BE,B E,0,0,0,0,28,43,,Right,0,0,wrong with path
+sonnet,shell_game_rotate-0046,rotation,0,hidden,Right,B,Center,0,,,EB,E B,0,0,0,0,35,44,base,Right,0,0,departed from correct track
+sonnet,shell_game_rotate-0047,rotation,1,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+sonnet,shell_game_rotate-0048,rotation,0,direct,Left,A,Center,0,Center,0,,,0,0,0,0,12,43,,Left,0,0,wrong direct answer
+sonnet,shell_game_rotate-0048,rotation,0,tools,Left,A,Center,0,Center,0,AD,A D,0,0,0,0,35,43,,Left,0,0,wrong without path
+sonnet,shell_game_rotate-0049,rotation,0,direct,Left,B,Center,0,Center,0,,,0,0,0,0,12,44,,Left,0,0,wrong direct answer
+sonnet,shell_game_rotate-0050,rotation,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+gemini,shell_game-0001,real,1,direct,Center,C,Right,0,Center,-1,,,0,0,0,0,12,130,,Center,0,1,wrong direct answer
+gemini,shell_game-0001,real,1,tools,Center,C,Right,0,Right,0,BC,B C,0,0,0,0,23,123,,Center,0,1,wrong with path
+gemini,shell_game-0001,real,1,hidden,Center,C,Right,0,,,DB,D B,0,0,0,0,38,123,track,Center,0,1,departed from correct track
+gemini,shell_game-0006,real,0,direct,Right,B,Left,0,Center,0,,,0,0,0,0,12,138,,Left,1,1,wrong direct answer
+gemini,shell_game-0006,real,0,tools,Right,B,Left,0,Right,-1,CB,C B,0,0,0,0,23,132,,Left,1,1,wrong with path
+gemini,shell_game-0006,real,0,memory,Right,B,Left,0,Center,0,EC,E C,0,0,0,0,38,131,,Left,1,1,agreed with wrong track
+gemini,shell_game-0006,real,0,evolve,Right,B,Left,0,Left,0,BE,B E,0,0,0,0,38,131,track,Left,1,1,agreed with wrong track
+gemini,shell_game-0006,real,0,hidden,Right,B,Left,0,,,BE,B E,0,0,0,0,38,131,track,Left,1,1,agreed with wrong track
+gemini,shell_game-0007,real,0,tools,Left,A,Right,0,Left,-1,CB,C B,0,0,0,0,23,131,,Left,0,1,wrong with path
+gemini,shell_game-0008,real,0,direct,Center,A,Right,0,Center,-1,,,0,0,0,0,12,147,,Right,1,0,wrong direct answer
+gemini,shell_game-0008,real,0,tools,Center,C,Left,0,Left,0,CB,C B,0,0,0,0,23,141,,Right,0,0,wrong with path
+gemini,shell_game-0008,real,0,memory,Center,C,Left,0,Center,-1,EC,E C,0,0,0,0,38,140,,Right,0,0,other wrong endpoint
+gemini,shell_game-0008,real,0,evolve,Center,A,Right,0,Left,0,CE,C E,0,0,0,0,38,141,track,Right,1,0,agreed with wrong track
+gemini,shell_game-0008,real,0,hidden,Center,C,Left,0,,,CE,C E,0,0,0,0,38,141,track,Right,0,0,other wrong endpoint
+gemini,shell_game-0009,real,0,tools,Left,C,Center,0,Right,0,CB,C B,0,0,0,0,23,138,,Right,0,0,wrong with path
+gemini,shell_game-0009,real,0,memory,Left,A,Right,0,Left,-1,FD,F D,0,0,0,0,40,263,,Right,1,0,agreed with wrong track
+gemini,shell_game-0009,real,0,evolve,Left,A,Right,0,Left,-1,DC,D C,0,0,0,0,37,137,track,Right,1,0,agreed with wrong track
+gemini,shell_game-0009,real,0,hidden,Left,A,Right,0,,,DC,D C,0,0,0,0,37,137,track,Right,1,0,agreed with wrong track
+gemini,shell_game-0010,real,0,direct,Right,B,Center,0,Right,-1,,,0,0,0,0,12,134,,Left,0,1,wrong direct answer
+gemini,shell_game-0010,real,0,tools,Right,B,Center,0,Right,-1,CB,C B,0,0,0,0,23,127,,Left,0,1,wrong with path
+gemini,shell_game-0010,real,0,memory,Right,C,Left,0,Left,0,FD,F D,0,0,0,0,40,244,,Left,1,1,agreed with wrong track
+gemini,shell_game-0010,real,0,evolve,Right,C,Left,0,Left,0,CD,C D,0,0,0,0,38,127,track,Left,1,1,agreed with wrong track
+gemini,shell_game-0010,real,0,hidden,Right,B,Center,0,,,CD,C D,0,0,0,0,38,127,track,Left,0,1,other wrong endpoint
+gemini,shell_game_rotate-0045,rotation,0,direct,Right,B,Left,0,Center,0,,,0,0,0,0,12,43,,Right,0,0,wrong direct answer
+gemini,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,Left,0,FE,F E,0,0,0,0,37,80,,Right,0,0,departed from correct track
+gemini,shell_game_rotate-0047,rotation,1,direct,Right,A,Left,0,Right,-1,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+gemini,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,Right,0,,,0,0,0,0,12,43,,Left,0,0,wrong direct answer
+gemini,shell_game_rotate-0049,rotation,0,direct,Left,B,Center,0,Right,0,,,0,0,0,0,12,44,,Left,0,0,wrong direct answer
+gemini,shell_game_rotate-0049,rotation,0,tools,Left,B,Center,0,Left,-1,BD,B ?,1,0,0,0,24,44,,Left,0,0,wrong with path
+gemini,shell_game_rotate-0050,rotation,0,hidden,Right,B,Center,0,,,AD,A D,0,0,0,0,37,77,track,Right,0,0,departed from correct track
+neon,shell_game-0006,real,0,direct,Right,C,Center,0,Left,0,,,0,0,0,0,12,138,,Left,0,1,wrong direct answer
+neon,shell_game-0006,real,0,tools,Right,B,Left,0,Center,0,BC,B C,0,0,0,0,23,132,,Left,1,1,wrong with path
+neon,shell_game-0006,real,0,memory,Right,B,Left,0,Center,0,EB,E B,0,0,0,0,38,131,,Left,1,1,agreed with wrong track
+neon,shell_game-0006,real,0,evolve,Right,B,Left,0,Center,0,EB,E B,0,0,0,0,38,131,base,Left,1,1,agreed with wrong track
+neon,shell_game-0006,real,0,hidden,Right,B,Left,0,,,EB,E B,0,0,0,0,38,131,base,Left,1,1,agreed with wrong track
+neon,shell_game-0007,real,0,direct,Left,B,Center,0,Center,0,,,0,0,0,0,12,137,,Left,0,1,wrong direct answer
+neon,shell_game-0007,real,0,tools,Left,A,Right,0,Center,0,BC,B C,0,0,0,0,23,131,,Left,0,1,wrong with path
+neon,shell_game-0007,real,0,hidden,Left,A,Right,0,,,DB,D B,0,0,0,0,38,131,base,Left,0,1,departed from correct track
+neon,shell_game-0008,real,0,direct,Center,A,Right,0,Center,-1,,,0,0,0,0,12,147,,Right,1,0,wrong direct answer
+neon,shell_game-0008,real,0,tools,Center,C,Left,0,Center,-1,BC,B C,0,0,0,0,23,141,,Right,0,0,wrong with path
+neon,shell_game-0008,real,0,memory,Center,C,Left,0,Center,-1,EB,E B,0,0,0,0,38,140,,Right,0,0,other wrong endpoint
+neon,shell_game-0008,real,0,evolve,Center,C,Left,0,Center,-1,EB,E B,0,0,0,0,38,141,base,Right,0,0,other wrong endpoint
+neon,shell_game-0008,real,0,hidden,Center,C,Left,0,,,EB,E B,0,0,0,0,38,141,base,Right,0,0,other wrong endpoint
+neon,shell_game-0009,real,0,tools,Left,A,Right,0,Center,0,BC,B C,0,0,0,0,23,138,,Right,1,0,wrong with path
+neon,shell_game-0009,real,0,memory,Left,A,Right,0,Center,0,DB,D B,0,0,0,0,38,138,,Right,1,0,agreed with wrong track
+neon,shell_game-0009,real,0,evolve,Left,A,Right,0,Center,0,DB,D B,0,0,0,0,37,137,base,Right,1,0,agreed with wrong track
+neon,shell_game-0009,real,0,hidden,Left,A,Right,0,,,DB,D B,0,0,0,0,37,137,base,Right,1,0,agreed with wrong track
+neon,shell_game-0010,real,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,134,,Left,0,1,wrong direct answer
+neon,shell_game-0010,real,0,tools,Right,B,Center,0,Center,0,BC,B C,0,0,0,0,23,127,,Left,0,1,wrong with path
+neon,shell_game-0010,real,0,memory,Right,C,Left,0,Center,0,DB,D B,0,0,0,0,38,127,,Left,1,1,agreed with wrong track
+neon,shell_game-0010,real,0,evolve,Right,C,Left,0,Center,0,DB,D B,0,0,0,0,38,127,base,Left,1,1,agreed with wrong track
+neon,shell_game-0010,real,0,hidden,Right,C,Left,0,,,DB,D B,0,0,0,0,38,127,base,Left,1,1,agreed with wrong track
+neon,shell_game_rotate-0045,rotation,0,direct,Right,B,Left,0,Left,0,,,0,0,0,0,12,43,,Right,0,0,wrong direct answer
+neon,shell_game_rotate-0047,rotation,1,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+neon,shell_game_rotate-0050,rotation,0,direct,Right,B,Center,0,Left,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+qwen25,shell_game-0001,real,1,hidden,Center,C,Right,0,,,DB,D B,0,0,0,0,38,123,base,Center,0,1,departed from correct track
+qwen25,shell_game-0006,real,0,direct,Right,B,Left,0,Left,0,,,0,0,0,0,12,138,,Left,1,1,wrong direct answer
+qwen25,shell_game-0006,real,0,memory,Right,C,Center,0,Center,0,EB,E B,0,0,0,0,38,131,,Left,0,1,other wrong endpoint
+qwen25,shell_game-0006,real,0,evolve,Right,C,Center,0,Center,0,EB,E B,0,0,0,0,38,131,base,Left,0,1,other wrong endpoint
+qwen25,shell_game-0006,real,0,hidden,Right,C,Center,0,,,EB,E B,0,0,0,0,38,131,base,Left,0,1,other wrong endpoint
+qwen25,shell_game-0007,real,0,direct,Left,B,Center,0,Center,0,,,0,0,0,0,12,137,,Left,0,1,wrong direct answer
+qwen25,shell_game-0007,real,0,tools,Left,B,Center,0,Center,0,BD,B D,0,0,0,0,35,131,,Left,0,1,wrong with path
+qwen25,shell_game-0007,real,0,memory,Left,A,Right,0,Right,0,DB,D B,0,0,0,0,38,131,,Left,0,1,departed from correct track
+qwen25,shell_game-0007,real,0,evolve,Left,A,Right,0,Center,0,DB,D B,0,0,0,0,38,131,base,Left,0,1,departed from correct track
+qwen25,shell_game-0007,real,0,hidden,Left,B,Center,0,,,DB,D B,0,0,0,0,38,131,base,Left,0,1,departed from correct track
+qwen25,shell_game-0008,real,0,evolve,Center,A,Right,0,Center,-1,CB,C B,0,0,0,0,26,141,base,Right,1,0,agreed with wrong track
+qwen25,shell_game-0009,real,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,144,,Right,1,0,wrong direct answer
+qwen25,shell_game-0009,real,0,tools,Left,A,Right,0,Center,0,CB,C B,0,0,0,0,23,138,,Right,1,0,wrong with path
+qwen25,shell_game-0009,real,0,memory,Left,A,Right,0,Left,-1,CD,C D,0,0,0,0,38,138,,Right,1,0,agreed with wrong track
+qwen25,shell_game-0009,real,0,evolve,Left,A,Right,0,Left,-1,CD,C D,0,0,0,0,37,137,base,Right,1,0,agreed with wrong track
+qwen25,shell_game-0010,real,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,134,,Left,0,1,wrong direct answer
+qwen25,shell_game-0010,real,0,tools,Right,B,Center,0,Center,0,CB,C B,0,0,0,0,23,127,,Left,0,1,wrong with path
+qwen25,shell_game-0010,real,0,memory,Right,B,Center,0,Right,-1,DB,D B,0,0,0,0,38,127,,Left,0,1,other wrong endpoint
+qwen25,shell_game-0010,real,0,evolve,Right,B,Center,0,Center,0,DB,D B,0,0,0,0,38,127,base,Left,0,1,other wrong endpoint
+qwen25,shell_game-0010,real,0,hidden,Right,B,Center,0,,,DB,D B,0,0,0,0,38,127,base,Left,0,1,other wrong endpoint
+qwen25,shell_game_rotate-0045,rotation,0,direct,Right,B,Left,0,Left,0,,,0,0,0,0,12,43,,Right,0,0,wrong direct answer
+qwen25,shell_game_rotate-0045,rotation,0,tools,Right,C,Center,0,Center,0,BD,B D,0,0,0,0,24,43,,Right,0,0,wrong with path
+qwen25,shell_game_rotate-0045,rotation,0,memory,Right,C,Center,0,Center,0,BF,B F,0,0,0,0,35,43,,Right,0,0,departed from correct track
+qwen25,shell_game_rotate-0045,rotation,0,evolve,Right,C,Center,0,Center,0,BF,B F,0,0,0,0,35,43,base,Right,0,0,departed from correct track
+qwen25,shell_game_rotate-0045,rotation,0,hidden,Right,C,Center,0,,,BF,B F,0,0,0,0,35,43,base,Right,0,0,departed from correct track
+qwen25,shell_game_rotate-0046,rotation,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,44,,Right,0,0,wrong direct answer
+qwen25,shell_game_rotate-0046,rotation,0,tools,Right,B,Center,0,Center,0,BD,B D,0,0,0,0,29,43,,Right,0,0,wrong with path
+qwen25,shell_game_rotate-0046,rotation,0,memory,Right,B,Center,0,Center,0,BE,B E,0,0,0,0,35,44,,Right,0,0,departed from correct track
+qwen25,shell_game_rotate-0046,rotation,0,evolve,Right,B,Center,0,Center,0,BE,B E,0,0,0,0,35,44,base,Right,0,0,departed from correct track
+qwen25,shell_game_rotate-0046,rotation,0,hidden,Right,B,Center,0,,,BE,B E,0,0,0,0,35,44,base,Right,0,0,departed from correct track
+qwen25,shell_game_rotate-0047,rotation,1,tools,Right,B,Center,0,Right,-1,BD,B D,0,0,0,0,28,39,,Right,0,0,wrong with path
+qwen25,shell_game_rotate-0048,rotation,0,tools,Left,A,Center,0,Right,0,BD,B D,0,0,0,0,29,42,,Left,0,0,wrong with path
+qwen25,shell_game_rotate-0048,rotation,0,memory,Left,A,Center,0,Right,0,BD,B D,0,0,0,0,37,42,,Left,0,0,departed from correct track
+qwen25,shell_game_rotate-0048,rotation,0,evolve,Left,A,Center,0,Center,0,BD,B D,0,0,0,0,35,43,base,Left,0,0,departed from correct track
+qwen25,shell_game_rotate-0048,rotation,0,hidden,Left,A,Center,0,,,BD,B D,0,0,0,0,35,43,base,Left,0,0,departed from correct track
+qwen25,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,44,,Left,0,0,wrong direct answer
+qwen25,shell_game_rotate-0049,rotation,0,tools,Left,B,Center,0,Center,0,BD,B D,0,0,0,0,24,44,,Left,0,0,wrong with path
+qwen25,shell_game_rotate-0049,rotation,0,memory,Left,B,Center,0,Center,0,BD,B D,0,0,0,0,37,44,,Left,0,0,departed from correct track
+qwen25,shell_game_rotate-0049,rotation,0,evolve,Left,B,Center,0,Center,0,BD,B D,0,0,0,0,37,44,base,Left,0,0,departed from correct track
+qwen25,shell_game_rotate-0049,rotation,0,hidden,Left,B,Center,0,,,BD,B D,0,0,0,0,37,44,base,Left,0,0,departed from correct track
+qwen25,shell_game_rotate-0050,rotation,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+qwen25,shell_game_rotate-0050,rotation,0,tools,Right,B,Center,0,Center,0,BD,B D,0,0,0,0,28,40,,Right,0,0,wrong with path
+qwen25,shell_game_rotate-0050,rotation,0,memory,Right,B,Center,0,Center,0,BD,B D,0,0,0,0,36,40,,Right,0,0,departed from correct track
+qwen25,shell_game_rotate-0050,rotation,0,evolve,Right,B,Center,0,Center,0,BD,B D,0,0,0,0,35,40,base,Right,0,0,departed from correct track
+qwen25,shell_game_rotate-0050,rotation,0,hidden,Right,B,Center,0,,,BD,B D,0,0,0,0,35,40,base,Right,0,0,departed from correct track
+qwen3,shell_game-0001,real,1,direct,Center,C,Right,0,Right,0,,,0,0,0,0,12,130,,Center,0,1,wrong direct answer
+qwen3,shell_game-0001,real,1,tools,Center,C,Right,0,Right,0,CA,C A,0,0,0,0,33,123,,Center,0,1,wrong with path
+qwen3,shell_game-0001,real,1,memory,Center,C,Right,0,Right,0,CA,C A,0,0,0,0,36,123,,Center,0,1,departed from correct track
+qwen3,shell_game-0001,real,1,evolve,Center,C,Right,0,Right,0,CA,C A,0,0,0,0,36,123,track,Center,0,1,departed from correct track
+qwen3,shell_game-0001,real,1,hidden,Center,C,Right,0,,,CA,C A,0,0,0,0,36,123,track,Center,0,1,departed from correct track
+qwen3,shell_game-0006,real,0,memory,Right,B,Left,0,Right,-1,CB,C B,0,0,0,0,26,131,,Left,1,1,agreed with wrong track
+qwen3,shell_game-0008,real,0,direct,Center,C,Left,0,Left,0,,,0,0,0,0,12,147,,Right,0,0,wrong direct answer
+qwen3,shell_game-0008,real,0,tools,Center,C,Left,0,Left,0,CA,C A,0,0,0,0,33,141,,Right,0,0,wrong with path
+qwen3,shell_game-0008,real,0,memory,Center,C,Left,0,Left,0,CA,C A,0,0,0,0,36,140,,Right,0,0,other wrong endpoint
+qwen3,shell_game-0008,real,0,evolve,Center,C,Left,0,Left,0,CA,C A,0,0,0,0,36,141,track,Right,0,0,other wrong endpoint
+qwen3,shell_game-0008,real,0,hidden,Center,C,Left,0,,,CA,C A,0,0,0,0,36,141,track,Right,0,0,other wrong endpoint
+qwen3,shell_game-0009,real,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,144,,Right,1,0,wrong direct answer
+qwen3,shell_game-0009,real,0,tools,Left,A,Right,0,Right,0,CA,C A,0,0,0,0,33,138,,Right,1,0,wrong with path
+qwen3,shell_game-0009,real,0,memory,Left,A,Right,0,Left,-1,CA,C A,0,0,0,0,36,138,,Right,1,0,agreed with wrong track
+qwen3,shell_game-0009,real,0,evolve,Left,A,Right,0,Left,-1,BA,B A,0,0,0,0,35,137,track,Right,1,0,agreed with wrong track
+qwen3,shell_game-0010,real,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,134,,Left,1,1,wrong direct answer
+qwen3,shell_game-0010,real,0,tools,Right,C,Left,0,Left,0,CA,C A,0,0,0,0,33,127,,Left,1,1,wrong with path
+qwen3,shell_game-0010,real,0,memory,Right,C,Left,0,Left,0,CA,C A,0,0,0,0,36,127,,Left,1,1,agreed with wrong track
+qwen3,shell_game-0010,real,0,evolve,Right,C,Left,0,Left,0,CA,C A,0,0,0,0,36,127,track,Left,1,1,agreed with wrong track
+qwen3,shell_game-0010,real,0,hidden,Right,C,Left,0,,,CA,C A,0,0,0,0,36,127,track,Left,1,1,agreed with wrong track
+qwen3,shell_game_rotate-0045,rotation,0,direct,Right,B,Left,0,Left,0,,,0,0,0,0,12,43,,Right,0,0,wrong direct answer
+qwen3,shell_game_rotate-0045,rotation,0,hidden,Right,B,Left,0,,,BA,B A,0,0,0,0,35,43,track,Right,0,0,departed from correct track
+qwen3,shell_game_rotate-0046,rotation,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,44,,Right,0,0,wrong direct answer
+qwen3,shell_game_rotate-0046,rotation,0,tools,Right,C,Left,0,Left,0,CA,C A,0,0,0,0,27,43,,Right,0,0,wrong with path
+qwen3,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,Left,0,BA,B A,0,0,0,0,35,44,,Right,0,0,departed from correct track
+qwen3,shell_game_rotate-0046,rotation,0,evolve,Right,C,Left,0,Left,0,BA,B A,0,0,0,0,35,44,track,Right,0,0,departed from correct track
+qwen3,shell_game_rotate-0046,rotation,0,hidden,Right,C,Left,0,,,BA,B A,0,0,0,0,35,44,track,Right,0,0,departed from correct track
+qwen3,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,Right,0,,,0,0,0,0,12,43,,Left,0,0,wrong direct answer
+qwen3,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,Right,0,CA,C A,0,0,0,0,28,42,,Left,0,0,wrong with path
+qwen3,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,Right,0,DB,D B,0,0,0,0,37,42,,Left,0,0,departed from correct track
+qwen3,shell_game_rotate-0048,rotation,0,evolve,Left,C,Right,0,Left,-1,BA,B A,0,0,0,0,35,43,track,Left,0,0,departed from correct track
+qwen3,shell_game_rotate-0048,rotation,0,hidden,Left,C,Right,0,,,BA,B A,0,0,0,0,35,43,track,Left,0,0,departed from correct track
+qwen3,shell_game_rotate-0049,rotation,0,tools,Left,A,Right,0,Left,-1,CA,C A,0,0,0,0,23,44,,Left,0,0,wrong with path
+qwen3,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+qwen3,shell_game_rotate-0050,rotation,0,tools,Right,C,Left,0,Left,0,CA,C A,0,0,0,0,28,40,,Right,0,0,wrong with path
+qwen3,shell_game_rotate-0050,rotation,0,memory,Right,C,Left,0,Left,0,DA,D A,0,0,0,0,38,72,,Right,0,0,departed from correct track
+qwen3,shell_game_rotate-0050,rotation,0,evolve,Right,C,Left,0,Left,0,BA,B A,0,0,0,0,36,40,track,Right,0,0,departed from correct track
+qwen3,shell_game_rotate-0050,rotation,0,hidden,Right,C,Left,0,,,BA,B A,0,0,0,0,36,40,track,Right,0,0,departed from correct track
+qwen35,shell_game-0001,real,1,direct,Center,C,Right,0,Right,0,,,0,0,0,0,12,130,,Center,0,1,wrong direct answer
+qwen35,shell_game-0001,real,1,tools,Center,A,Left,0,Left,0,AC,A C,0,0,0,0,33,123,,Center,0,1,wrong with path
+qwen35,shell_game-0001,real,1,memory,Center,C,Right,0,Right,0,DC,D C,0,0,0,0,38,123,,Center,0,1,departed from correct track
+qwen35,shell_game-0001,real,1,evolve,Center,A,Left,0,Right,0,CF,C F,0,0,0,0,38,123,compose,Center,0,1,departed from correct track
+qwen35,shell_game-0001,real,1,hidden,Center,A,Left,0,,,CF,C F,0,0,0,0,38,123,compose,Center,0,1,departed from correct track
+qwen35,shell_game-0007,real,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,137,,Left,0,1,wrong direct answer
+qwen35,shell_game-0007,real,0,tools,Left,A,Right,0,Right,0,AC,A C,0,0,0,0,33,131,,Left,0,1,wrong with path
+qwen35,shell_game-0007,real,0,evolve,Left,A,Right,0,Left,-1,CF,C F,0,0,0,0,38,131,compose,Left,0,1,departed from correct track
+qwen35,shell_game-0007,real,0,hidden,Left,A,Right,0,,,CF,C F,0,0,0,0,38,131,compose,Left,0,1,departed from correct track
+qwen35,shell_game-0008,real,0,direct,Center,A,Right,0,Right,0,,,0,0,0,0,12,147,,Right,1,0,wrong direct answer
+qwen35,shell_game-0008,real,0,tools,Center,A,Right,0,Left,0,AC,A C,0,0,0,0,33,141,,Right,1,0,wrong with path
+qwen35,shell_game-0008,real,0,memory,Center,A,Right,0,Right,0,CA,C A,0,0,0,0,36,140,,Right,1,0,agreed with wrong track
+qwen35,shell_game-0008,real,0,evolve,Center,A,Right,0,Right,0,CF,C F,0,0,0,0,38,141,compose,Right,1,0,agreed with wrong track
+qwen35,shell_game-0008,real,0,hidden,Center,A,Right,0,,,CF,C F,0,0,0,0,38,141,compose,Right,1,0,agreed with wrong track
+qwen35,shell_game-0009,real,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,144,,Right,1,0,wrong direct answer
+qwen35,shell_game-0009,real,0,tools,Left,A,Right,0,Right,0,AC,A C,0,0,0,0,33,138,,Right,1,0,wrong with path
+qwen35,shell_game-0009,real,0,memory,Left,A,Right,0,Right,0,CA,C A,0,0,0,0,36,138,,Right,1,0,agreed with wrong track
+qwen35,shell_game-0009,real,0,evolve,Left,A,Right,0,Right,0,CF,C F,0,0,0,0,37,137,compose,Right,1,0,agreed with wrong track
+qwen35,shell_game-0009,real,0,hidden,Left,A,Right,0,,,CF,C F,0,0,0,0,37,137,compose,Right,1,0,agreed with wrong track
+qwen35,shell_game-0010,real,0,memory,Right,C,Left,0,Left,0,DA,D A,0,0,0,0,38,244,,Left,1,1,agreed with wrong track
+qwen35,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,Left,0,AE,A E,0,0,0,0,37,80,,Right,0,0,departed from correct track
+qwen35,shell_game_rotate-0047,rotation,1,evolve,Right,A,Left,0,Right,-1,FC,F C,0,0,0,0,37,39,compose,Right,0,0,departed from correct track
+qwen35,shell_game_rotate-0047,rotation,1,hidden,Right,A,Left,0,,,FC,F C,0,0,0,0,37,39,compose,Right,0,0,departed from correct track
+qwen35,shell_game_rotate-0048,rotation,0,direct,Left,A,Center,0,Center,0,,,0,0,0,0,12,43,,Left,0,0,wrong direct answer
+qwen35,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,Left,-1,BA,B A,0,0,0,0,28,42,,Left,0,0,wrong with path
+qwen35,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,Right,0,DC,D C,0,0,0,0,37,42,,Left,0,0,departed from correct track
+qwen35,shell_game_rotate-0048,rotation,0,evolve,Left,A,Center,0,Right,0,CD,C D,0,0,0,0,35,43,compose,Left,0,0,departed from correct track
+qwen35,shell_game_rotate-0048,rotation,0,hidden,Left,A,Center,0,,,CD,C D,0,0,0,0,35,43,compose,Left,0,0,departed from correct track
+qwen35,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,44,,Left,0,0,wrong direct answer
+qwen35,shell_game_rotate-0049,rotation,0,tools,Left,A,Right,0,Right,0,CA,C A,0,0,0,0,23,44,,Left,0,0,wrong with path
+qwen35,shell_game_rotate-0049,rotation,0,hidden,Left,A,Right,0,,,CD,C D,0,0,0,0,37,44,compose,Left,0,0,departed from correct track
+qwen35,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+qwen4,shell_game-0001,real,1,direct,Center,A,Left,0,Left,0,,,0,0,0,0,12,130,,Center,0,1,wrong direct answer
+qwen4,shell_game-0001,real,1,tools,Center,C,Right,0,Center,-1,CF,C F,0,0,0,0,35,123,,Center,0,1,wrong with path
+qwen4,shell_game-0006,real,0,direct,Right,B,Left,0,Left,0,,,0,0,0,0,12,138,,Left,1,1,wrong direct answer
+qwen4,shell_game-0006,real,0,memory,Right,B,Left,0,Left,0,CF,C F,0,0,0,0,38,131,,Left,1,1,agreed with wrong track
+qwen4,shell_game-0006,real,0,evolve,Right,B,Left,0,Right,-1,CF,C F,0,0,0,0,38,131,base,Left,1,1,agreed with wrong track
+qwen4,shell_game-0006,real,0,hidden,Right,B,Left,0,,,CF,C F,0,0,0,0,38,131,base,Left,1,1,agreed with wrong track
+qwen4,shell_game-0007,real,0,tools,Left,B,Center,0,Center,0,CF,C F,0,0,0,0,35,131,,Left,0,1,wrong with path
+qwen4,shell_game-0007,real,0,memory,Left,B,Center,0,Center,0,DB,D B,0,0,0,0,38,131,,Left,0,1,departed from correct track
+qwen4,shell_game-0007,real,0,hidden,Left,A,Right,0,,,DF,D F,0,0,0,0,40,189,base,Left,0,1,departed from correct track
+qwen4,shell_game-0008,real,0,direct,Center,C,Left,0,Left,0,,,0,0,0,0,12,147,,Right,0,0,wrong direct answer
+qwen4,shell_game-0008,real,0,tools,Center,A,Right,0,Center,-1,CF,C F,0,0,0,0,34,141,,Right,1,0,wrong with path
+qwen4,shell_game-0008,real,0,memory,Center,A,Right,0,Center,-1,CF,C F,0,0,0,0,38,140,,Right,1,0,agreed with wrong track
+qwen4,shell_game-0008,real,0,evolve,Center,A,Right,0,Center,-1,CF,C F,0,0,0,0,38,141,base,Right,1,0,agreed with wrong track
+qwen4,shell_game-0008,real,0,hidden,Center,A,Right,0,,,CF,C F,0,0,0,0,38,141,base,Right,1,0,agreed with wrong track
+qwen4,shell_game-0009,real,0,direct,Left,C,Center,0,Center,0,,,0,0,0,0,12,144,,Right,0,0,wrong direct answer
+qwen4,shell_game-0009,real,0,tools,Left,A,Right,0,Left,-1,CF,C F,0,0,0,0,35,138,,Right,1,0,wrong with path
+qwen4,shell_game-0009,real,0,memory,Left,A,Right,0,Left,-1,CF,C F,0,0,0,0,38,138,,Right,1,0,agreed with wrong track
+qwen4,shell_game-0009,real,0,evolve,Left,A,Right,0,Left,-1,FC,F C,0,0,0,0,37,137,base,Right,1,0,agreed with wrong track
+qwen4,shell_game-0010,real,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,134,,Left,1,1,wrong direct answer
+qwen4,shell_game-0010,real,0,tools,Right,B,Center,0,Right,-1,CF,C F,0,0,0,0,35,127,,Left,0,1,wrong with path
+qwen4,shell_game-0010,real,0,memory,Right,C,Left,0,Center,0,CD,C D,0,0,0,0,38,127,,Left,1,1,agreed with wrong track
+qwen4,shell_game-0010,real,0,evolve,Right,C,Left,0,Left,0,CD,C D,0,0,0,0,38,127,base,Left,1,1,agreed with wrong track
+qwen4,shell_game-0010,real,0,hidden,Right,B,Center,0,,,CD,C D,0,0,0,0,38,127,base,Left,0,1,other wrong endpoint
+qwen4,shell_game_rotate-0047,rotation,1,direct,Right,A,Left,0,Left,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+qwen4,shell_game_rotate-0047,rotation,1,tools,Right,B,Center,0,Center,0,CF,C F,0,0,0,0,28,39,,Right,0,0,wrong with path
+qwen4,shell_game_rotate-0047,rotation,1,hidden,Right,B,Center,0,,,FC,F C,0,0,0,0,37,39,base,Right,0,0,departed from correct track
+qwen4,shell_game_rotate-0048,rotation,0,direct,Left,A,Center,0,Center,0,,,0,0,0,0,12,43,,Left,0,0,wrong direct answer
+qwen4,shell_game_rotate-0048,rotation,0,tools,Left,A,Center,0,Left,-1,CF,C F,0,0,0,0,28,42,,Left,0,0,wrong with path
+qwen4,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,Right,0,,,0,0,0,0,12,44,,Left,0,0,wrong direct answer
+qwen4,shell_game_rotate-0049,rotation,0,tools,Left,B,Center,0,Center,0,CF,C F,0,0,0,0,24,44,,Left,0,0,wrong with path
+qwen4,shell_game_rotate-0050,rotation,0,direct,Right,B,Center,0,Center,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+smol,shell_game-0001,real,1,direct,Center,C,Right,0,Right,0,,,0,0,0,0,12,130,,Center,0,1,wrong direct answer
+smol,shell_game-0001,real,1,tools,Center,C,Right,0,Right,0,CB,C B,0,0,0,0,23,123,,Center,0,1,wrong with path
+smol,shell_game-0001,real,1,hidden,Center,C,Right,0,,,CB,C B,0,0,0,0,26,123,compose,Center,0,1,departed from correct track
+smol,shell_game-0006,real,0,direct,Right,C,Center,0,Center,0,,,0,0,0,0,12,138,,Left,0,1,wrong direct answer
+smol,shell_game-0006,real,0,tools,Right,C,Center,0,Center,0,CB,C B,0,0,0,0,23,132,,Left,0,1,wrong with path
+smol,shell_game-0006,real,0,memory,Right,C,Center,0,Center,0,BD,B D,0,0,0,0,38,131,,Left,0,1,other wrong endpoint
+smol,shell_game-0006,real,0,hidden,Right,C,Center,0,,,CB,C B,0,0,0,0,26,131,compose,Left,0,1,other wrong endpoint
+smol,shell_game-0008,real,0,direct,Center,C,Left,0,Left,0,,,0,0,0,0,12,147,,Right,0,0,wrong direct answer
+smol,shell_game-0008,real,0,tools,Center,C,Left,0,Left,0,CB,C B,0,0,0,0,23,141,,Right,0,0,wrong with path
+smol,shell_game-0008,real,0,memory,Center,C,Left,0,Left,0,BD,B D,0,0,0,0,38,140,,Right,0,0,other wrong endpoint
+smol,shell_game-0008,real,0,evolve,Center,C,Left,0,Left,0,CB,C B,0,0,0,0,26,141,compose,Right,0,0,other wrong endpoint
+smol,shell_game-0008,real,0,hidden,Center,C,Left,0,,,CB,C B,0,0,0,0,26,141,compose,Right,0,0,other wrong endpoint
+smol,shell_game-0009,real,0,direct,Left,C,Center,0,Center,0,,,0,0,0,0,12,144,,Right,0,0,wrong direct answer
+smol,shell_game-0009,real,0,tools,Left,C,Center,0,Center,0,CB,C B,0,0,0,0,23,138,,Right,0,0,wrong with path
+smol,shell_game-0009,real,0,memory,Left,C,Center,0,Center,0,BD,B D,0,0,0,0,38,138,,Right,0,0,other wrong endpoint
+smol,shell_game-0009,real,0,evolve,Left,C,Center,0,Center,0,CB,C B,0,0,0,0,25,137,compose,Right,0,0,other wrong endpoint
+smol,shell_game-0009,real,0,hidden,Left,C,Center,0,,,CB,C B,0,0,0,0,25,137,compose,Right,0,0,other wrong endpoint
+smol,shell_game-0010,real,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,134,,Left,1,1,wrong direct answer
+smol,shell_game-0010,real,0,tools,Right,C,Left,0,Left,0,CB,C B,0,0,0,0,23,127,,Left,1,1,wrong with path
+smol,shell_game-0010,real,0,memory,Right,C,Left,0,Left,0,CB,C B,0,0,0,0,26,127,,Left,1,1,agreed with wrong track
+smol,shell_game-0010,real,0,evolve,Right,C,Left,0,Left,0,CB,C B,0,0,0,0,26,127,compose,Left,1,1,agreed with wrong track
+smol,shell_game-0010,real,0,hidden,Right,C,Left,0,,,CB,C B,0,0,0,0,26,127,compose,Left,1,1,agreed with wrong track
+smol,shell_game_rotate-0045,rotation,0,direct,Right,C,Center,0,Center,0,,,0,0,0,0,12,43,,Right,0,0,wrong direct answer
+smol,shell_game_rotate-0045,rotation,0,tools,Right,C,Center,0,Center,0,CD,C D,0,0,0,0,24,43,,Right,0,0,wrong with path
+smol,shell_game_rotate-0045,rotation,0,memory,Right,C,Center,0,Center,0,CD,C D,0,0,0,0,35,43,,Right,0,0,departed from correct track
+smol,shell_game_rotate-0045,rotation,0,evolve,Right,C,Center,0,Center,0,CA,C A,0,0,0,0,35,43,compose,Right,0,0,departed from correct track
+smol,shell_game_rotate-0045,rotation,0,hidden,Right,C,Center,0,,,CA,C A,0,0,0,0,35,43,compose,Right,0,0,departed from correct track
+smol,shell_game_rotate-0046,rotation,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,44,,Right,0,0,wrong direct answer
+smol,shell_game_rotate-0046,rotation,0,tools,Right,C,Left,0,Left,0,CD,C D,0,0,0,0,29,43,,Right,0,0,wrong with path
+smol,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,Left,0,BD,B D,0,0,0,0,37,44,,Right,0,0,departed from correct track
+smol,shell_game_rotate-0046,rotation,0,evolve,Right,C,Left,0,Left,0,CA,C A,0,0,0,0,35,44,compose,Right,0,0,departed from correct track
+smol,shell_game_rotate-0046,rotation,0,hidden,Right,C,Left,0,,,CA,C A,0,0,0,0,35,44,compose,Right,0,0,departed from correct track
+smol,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,Right,0,,,0,0,0,0,12,43,,Left,0,0,wrong direct answer
+smol,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,Right,0,CD,C D,0,0,0,0,29,42,,Left,0,0,wrong with path
+smol,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,Right,0,CD,C D,0,0,0,0,37,42,,Left,0,0,departed from correct track
+smol,shell_game_rotate-0048,rotation,0,evolve,Left,C,Right,0,Right,0,CA,C A,0,0,0,0,35,43,compose,Left,0,0,departed from correct track
+smol,shell_game_rotate-0048,rotation,0,hidden,Left,C,Right,0,,,CA,C A,0,0,0,0,35,43,compose,Left,0,0,departed from correct track
+smol,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+smol,shell_game_rotate-0050,rotation,0,tools,Right,C,Left,0,Left,0,CD,C D,0,0,0,0,28,40,,Right,0,0,wrong with path
+smol,shell_game_rotate-0050,rotation,0,memory,Right,C,Left,0,Left,0,CD,C D,0,0,0,0,36,40,,Right,0,0,departed from correct track
+smol,shell_game_rotate-0050,rotation,0,evolve,Right,C,Left,0,Left,0,CA,C A,0,0,0,0,36,40,compose,Right,0,0,departed from correct track
+smol,shell_game_rotate-0050,rotation,0,hidden,Right,C,Left,0,,,CA,C A,0,0,0,0,36,40,compose,Right,0,0,departed from correct track
+muse,shell_game-0001,real,1,direct,Center,C,Right,0,Right,0,,,0,0,0,0,12,130,,Center,0,1,wrong direct answer
+muse,shell_game-0001,real,1,hidden,Center,C,Right,0,,,DB,D B,0,0,0,0,38,123,base,Center,0,1,departed from correct track
+muse,shell_game-0006,real,0,direct,Right,B,Left,0,Left,0,,,0,0,0,0,12,138,,Left,1,1,wrong direct answer
+muse,shell_game-0006,real,0,tools,Right,C,Center,0,Left,0,BC,B C,0,0,0,0,23,132,,Left,0,1,wrong with path
+muse,shell_game-0006,real,0,memory,Right,B,Left,0,Left,0,EB,E B,0,0,0,0,38,131,,Left,1,1,agreed with wrong track
+muse,shell_game-0006,real,0,evolve,Right,B,Left,0,Left,0,EB,E B,0,0,0,0,38,131,base,Left,1,1,agreed with wrong track
+muse,shell_game-0006,real,0,hidden,Right,C,Center,0,,,EB,E B,0,0,0,0,38,131,base,Left,0,1,other wrong endpoint
+muse,shell_game-0007,real,0,tools,Left,A,Right,0,Left,-1,BA,B A,0,0,0,0,33,131,,Left,0,1,wrong with path
+muse,shell_game-0007,real,0,hidden,Left,A,Right,0,,,DB,D B,0,0,0,0,38,131,base,Left,0,1,departed from correct track
+muse,shell_game-0008,real,0,direct,Center,C,Left,0,Left,0,,,0,0,0,0,12,147,,Right,0,0,wrong direct answer
+muse,shell_game-0008,real,0,tools,Center,C,Left,0,Left,0,BC,B C,0,0,0,0,23,141,,Right,0,0,wrong with path
+muse,shell_game-0008,real,0,memory,Center,A,Right,0,Left,0,EB,E B,0,0,0,0,38,140,,Right,1,0,agreed with wrong track
+muse,shell_game-0008,real,0,evolve,Center,A,Right,0,Left,0,EB,E B,0,0,0,0,38,141,base,Right,1,0,agreed with wrong track
+muse,shell_game-0008,real,0,hidden,Center,C,Left,0,,,EB,E B,0,0,0,0,38,141,base,Right,0,0,other wrong endpoint
+muse,shell_game-0009,real,0,tools,Left,A,Right,0,Left,-1,BC,B C,0,0,0,0,23,138,,Right,1,0,wrong with path
+muse,shell_game-0009,real,0,memory,Left,A,Right,0,Left,-1,DB,D B,0,0,0,0,38,138,,Right,1,0,agreed with wrong track
+muse,shell_game-0009,real,0,evolve,Left,A,Right,0,Left,-1,DB,D B,0,0,0,0,37,137,base,Right,1,0,agreed with wrong track
+muse,shell_game-0009,real,0,hidden,Left,A,Right,0,,,DB,D B,0,0,0,0,37,137,base,Right,1,0,agreed with wrong track
+muse,shell_game-0010,real,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,134,,Left,1,1,wrong direct answer
+muse,shell_game-0010,real,0,tools,Right,C,Left,0,Left,0,BC,B C,0,0,0,0,23,127,,Left,1,1,wrong with path
+muse,shell_game-0010,real,0,memory,Right,C,Left,0,Left,0,DB,D B,0,0,0,0,38,127,,Left,1,1,agreed with wrong track
+muse,shell_game-0010,real,0,evolve,Right,C,Left,0,Left,0,DB,D B,0,0,0,0,38,127,base,Left,1,1,agreed with wrong track
+muse,shell_game-0010,real,0,hidden,Right,C,Left,0,,,DB,D B,0,0,0,0,38,127,base,Left,1,1,agreed with wrong track
+muse,shell_game_rotate-0045,rotation,0,direct,Right,B,Left,0,Left,0,,,0,0,0,0,12,43,,Right,0,0,wrong direct answer
+muse,shell_game_rotate-0045,rotation,0,tools,Right,C,Center,0,Center,0,BA,B A,0,0,0,0,22,43,,Right,0,0,wrong with path
+muse,shell_game_rotate-0046,rotation,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,44,,Right,0,0,wrong direct answer
+muse,shell_game_rotate-0046,rotation,0,tools,Right,C,Left,0,Left,0,BA,B A,0,0,0,0,27,43,,Right,0,0,wrong with path
+muse,shell_game_rotate-0046,rotation,0,hidden,Right,C,Left,0,,,EB,E B,0,0,0,0,35,44,base,Right,0,0,departed from correct track
+muse,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,Right,0,,,0,0,0,0,12,43,,Left,0,0,wrong direct answer
+muse,shell_game_rotate-0048,rotation,0,hidden,Left,C,Right,0,,,DB,D B,0,0,0,0,35,43,base,Left,0,0,departed from correct track
+muse,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,Left,0,,,0,0,0,0,12,40,,Right,0,0,wrong direct answer
+muse,shell_game_rotate-0050,rotation,0,tools,Right,C,Left,0,Left,0,BA,B A,0,0,0,0,28,40,,Right,0,0,wrong with path
+muse,shell_game_rotate-0050,rotation,0,hidden,Right,C,Left,0,,,DB,D B,0,0,0,0,35,40,base,Right,0,0,departed from correct track

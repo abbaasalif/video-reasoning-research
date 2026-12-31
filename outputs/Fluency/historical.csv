@@ -1,0 +1,17 @@
+tie,method,endpoint,strict,e38_mean_pct,e39_weights_pct
+first,independent,answer_ok,0,48.828125,50.078125
+first,independent,answer_ok,1,25.390625,26.953125
+first,independent,exact,0,14.453125,15.859375
+first,independent,exact,1,0.0,0.0
+first,second_only,answer_ok,0,61.328125,62.734375
+first,second_only,answer_ok,1,20.3125,21.5625
+first,second_only,exact,0,37.01171875,39.12109375
+first,second_only,exact,1,5.859375,6.796875
+last,independent,answer_ok,0,45.3125,46.09375
+last,independent,answer_ok,1,23.828125,22.890625
+last,independent,exact,0,10.7421875,11.3671875
+last,independent,exact,1,0.0,0.0
+last,second_only,answer_ok,0,57.12890625,58.61328125
+last,second_only,answer_ok,1,17.96875,18.59375
+last,second_only,exact,0,32.421875,33.828125
+last,second_only,exact,1,5.46875,6.09375

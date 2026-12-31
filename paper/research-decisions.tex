@@ -1,0 +1,305 @@
+\newpart{turn}{From simulation to real video}
+\leaf{transfer}{09 \quad / \quad LEARNING WHAT TO KEEP}{What should a good memory remember?}
+\intro{If you can save only twelve pictures, a natural choice is to save the ones that make it easiest to reconstruct the rest. We tested whether doing that also helps answer a question.}
+
+\sub{A lesson without answer keys}
+A computer can hide a picture and then check how closely a prediction matches the hidden original. That is one example of \textbf{self-supervision}. The video provides the check. No person has to label a winner. There is still a human decision about what the computer should practice.
+
+In \studyref{E23} the learner predicted how much detail a reader would miss if it saw one image in place of another. It practiced on 24 simulated videos. At test time a program used the estimates to choose twelve images. We also tried the same program using differences in pixel values directly. The simpler choice won, 142 correct to 128 out of 288.
+
+\sub{What if the learner practices motion instead?}
+In \studyref{E24} we taught a small network to follow a patch, match it across a gap, predict missing detail and recognize when an earlier view would help. We added 24 simulated clips and tested on 24 different videos from six activities. Twelve readers each answered one question per video.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+\headcell{Source of the test video} & \headcell{Even} & \headcell{Pixels} & \headcell{Untrained} & \headcell{Trained}\\\midrule
+All 24 videos, 288 answers & 85 & 89 & 91 & \ind{103}\\\bottomrule
+\end{tabularx}\par}
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+\headcell{Where did the gain come from?} & \headcell{Pixels} & \headcell{Trained} & \headcell{Change}\\\midrule
+16 computer-made clips, 192 answers &64&78&\ind{+14}\\
+8 camera recordings, 96 answers &25&25&0\\\bottomrule
+\end{tabularx}\par}
+\captiontext{Each entry is a number of correct answers. The untrained network used its initial random weights with the same selection procedure.}
+
+\caveat{One split changed the interpretation.}{The real recordings had seven fixes and seven losses. Activities differed between the two groups, so this test cannot say whether the gap came from appearance, activity or both.}
+\pageend{\src{Continuity/subgroups.csv}{E24 breakdown}\quad \jump{recipes}{Training recipes}. We moved to a larger source of real recordings for the next comparison.}
+
+\leaf{tracks}{10 \quad / \quad IDENTITY OVER TIME}{Why a better tracker can miss a launch}
+\intro{Tracking asks whether two sightings show the same object. Answering a question about a launch also requires seeing the instant when the object leaves the hand.}
+
+\sub{Failure one. The memory expired}
+On 36 new recordings from the Perception Test, we linked nearby sightings and compared them with a longer memory of position and appearance. The longer memory kept only 131 of 640 identities when both ends had detections, against 443 for short links. A check using the true boxes revealed a simple problem. Many new tracks expired after 0.6 seconds. The next observation often arrived later.
+
+\sub{Failure two. One or both sightings were missing}
+In \studyref{E26} we changed how boxes were found and matched. We also added DINOv3, a model that describes what small image regions look like. We tested 48 more real recordings, with 12,453 annotated connections between sightings.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrr@{}}\toprule
+\headcell{Connection test} & \headcell{Links} & \headcell{Share of all links}\\\midrule
+Both ends detected with the new boxes &2,752&22.10\%\\
+Of those, correctly linked using DINOv3 &2,193&17.61\%\\
+Either end missing with the new boxes &9,701&77.90\%\\\bottomrule
+\end{tabularx}\par}
+\captiontext{Across all links, the old tracker kept 1.06\% and the new one with only motion and color kept 17.67\%. We cannot credit the large jump to DINOv3.}
+
+\sub{Failure three. Good close views left a long gap}
+We spent six of twelve pictures on two bursts of three. The other six preserved a broad view. This increased the number of actions seen twice from 59 to 69 but reduced the number seen at all from 205 to 159 out of 325. In recording r19, nine pictures arrived before the first of four launches. None showed any launch.
+
+Across 576 decisions, the DINOv3 selection got 292 answers right. Adding bursts gave 278. Simple pixel change gave 296. The reader saw pictures and times. It could not inspect the tracker's internal records.
+\pageend{\studyref{E25} and \studyref{E26}\enspace\textperiodcentered\enspace \src{Pulse/tracking_summary.csv}{Track counts}. Our next change let the question influence which gaps to revisit.}
+
+\leaf{interactive}{11 \quad / \quad CHOOSING A VIEW}{A close-up can arrive too late}
+\intro{Was the device ever connected to electricity? The three choices were never, connected by the person during the video, or already connected at the start.}
+
+In v09x, a person plugged the device in during the recording. A close-up at the end can rule out the first choice. It cannot separate the other two.
+
+\sub{What the reader did in this case}
+{\tbl\begin{tabularx}{\linewidth}{@{}P{88pt}Y@{}}\toprule
+\headcell{Turn} &\headcell{What the reader could inspect}\\\midrule
+First look & Eight pictures already showed an empty socket at 0 and 5 seconds and a connection by 14.99. Qwen4 chose already connected.\\
+First request & Four more pictures showed roughly seconds 20 to 25. The plug was already connected.\\
+Second request & Four close views in the upper left came after the change. It kept the wrong answer.\\
+Fixed comparison & The spread-out set included the hand near the socket at 12.16 seconds. The reader answered correctly.\\\bottomrule
+\end{tabularx}\par}
+\captiontext{A real example from \studyref{E28}. The extra views missed the change. The reader also failed to use early evidence that was already present. We cannot tell why.}
+
+\sub{Four ways to decide which pictures matter}
+\textbf{E27. Coverage.} Look for a view that makes nearby unseen pictures easier to reconstruct. A quiet background may be very predictable.
+
+\textbf{E28. Timing.} Imagine seven ways the same movement could unfold sooner or later. Look where these versions differ.
+
+\textbf{E29. Alternative histories.} Use a physics engine to change which object moves, its path or the order of movements. Learn which extra observation would distinguish two histories under a chosen level of visual noise.
+
+\textbf{E30. Learn from recorded movement too.} Learn to reconstruct missing image descriptions and predict earlier and later ones using both simulations and past real videos. Choose pictures using those descriptions.
+
+\take{Who chose?}{In E27 and E28 the reader helped direct the search. The main E29 and E30 selectors worked without the question. Reader-guided versions were measured separately.}
+\pageend{\studyref{E27}--\studyref{E30}\quad \jump{recipes}{How we trained each selector}. Two readers were incomplete in E27. The final version of E28 includes all twelve.}
+
+\leaf{sixteen}{12 \quad / \quad AN EQUAL PICTURE BUDGET}{Did the new views help overall?}
+\intro{Across four sets of real recordings, a large number of individual answers changed. The total correct barely moved.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}\toprule
+\headcell{Selection rule} &\headcell{Answers}&\headcell{Even}&\headcell{New}&\headcell{Fixed}&\headcell{Lost}\\\midrule
+\studyref{E27} Coverage &640&382&387&34&29\\
+\studyref{E28} Timing &768&489&487&49&51\\
+\studyref{E29} Alternative histories &1,152&706&703&57&60\\
+\studyref{E30} Mixed training &1,536&805&801&65&69\\\bottomrule
+\end{tabularx}\par}
+\captiontext{Every row compares a reader on the same question with sixteen different time indices per method. The two methods can choose different images. ``Even'' is the fixed spread-out comparison. E27 includes ten readers. The other rows include twelve.}
+
+\sub{How to read the first row}
+There were 32 recordings, two questions on each and ten readers. That makes 640 decisions in each condition. Changing the selection fixed 34 errors but broke 29 correct answers. The net gain was five, or 0.78 percentage points. Resampling whole recordings gave a 95\% interval from a loss of 1.88 points to a gain of 3.44. This sample leaves room for both directions.
+
+\sub{Could the other readers conceal a benefit?}
+We repeated the arithmetic using only the same ten readers in every row. The changes were $+0.78$, $+0.47$, $-0.63$ and $-0.94$ points in study order. The largest gain was still below one point. This extra check used existing results. It produced no new independent evidence.
+
+\sub{Why the same number of pictures is only one control}
+A planning request can cost extra model calls. A search may inspect many more times internally. The final readers can process a still image differently. We held the final number of distinct pictures fixed, without equating cost or the information inside each picture.
+
+\caveat{What this rules out.}{These four choices did not deliver a consistent large gain under this budget. A better decision rule, a different budget or a question that depends on a very short event could give a different result.}
+\pageend{\jump{byreader}{See each reader on page \pageref{byreader}} and \repo{research/VALIDATION.md}{the matched analysis}. E30 originally compared with E29, scoring 801 versus 800. Here every row uses spread-out views as the reference.}
+
+\newpart{inside}{Changing the reader}
+\leaf{reader}{13 \quad / \quad SAME IMAGES, DIFFERENT TRAINING}{Would the model itself need to change?}
+\intro{We could alter the input of every reader. With an open model we could also change the calculations inside it. We used the small Qwen3-VL 2B model so we could run careful comparisons on the same pictures.}
+
+\sub{First we trained it to choose a letter}
+We took three pictures from a recording and asked which of three candidates belonged in a gap, nearby or next. Times gave us 943 practice questions. The model learned a small adjustment to its language layers. It saw a letter as the target, even though it never saw any published video question or answer during training.
+
+With E30 pictures the trained reader scored slightly higher in all three arrangements of the choices. Yet it changed its answer on 89 of 128 questions. Only 27 answers were correct in all orders, up from 26. On 13 of the same 64 recordings we also asked a before and after pair. Pairs solved fell from two to one.
+
+\sub{Then we removed the letters}
+In \studyref{E32} the model had to make pictures that went together more alike in its internal representation. We changed the last visual attention output and the connection from vision to language. On 216 practice-style checks it still chose the right picture 142 times. Its internal error score improved because it could give more weight to the right picture without moving it into first place.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+\headcell{Original to trained, out of 128} & \headcell{Even} & \headcell{E29 views} & \headcell{E30 views}\\\midrule
+\studyref{E31} Language update &59 to 63 &62 to 65 &60 to 64\\
+\studyref{E32} Vision and connection &62 to 60 &64 to 63 &66 to 62\\\bottomrule
+\end{tabularx}\par}
+\captiontext{Each row used a different set of 64 new recordings, with two questions each. Read a change within a cell. A difference between rows is confounded by the new material.}
+
+\take{What remained untested?}{Both exercises could exploit static similarity. We next let a new component exchange information directly between positions in different pictures.}
+\pageend{Read \studyref{E31} and \studyref{E32} for the training checks and \jump{trainqwen}{the technical recipe} for exactly which parts could change.}
+
+\leaf{rewind}{14 \quad / \quad REVERSING THE FILM}{If you play it backward, does the answer flip?}
+\intro{For a video of something moving from left to right, the correct direction changes when playback reverses. A reader that always says ``right'' will still earn half the single answers.}
+
+In \studyref{E33}, a new component read all sixteen pictures together. It practiced filling gaps and identifying swaps in older Perception Test recordings. We kept Qwen's existing weights fixed. To test a change of video source we then used TempCompass, which includes questions about motion and order.
+
+\sub{A comfortable average concealed a problem}
+On 575 published questions from 118 likely live-action recordings, original Qwen got 391 correct. The new component got 387. A control allowing the component to see only repeated copies of each frame got 386.
+
+We also found 80 paired cases across 27 videos where the right choice changed with playback. Both versions of Qwen produced the same totals below.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrr@{}}\toprule
+\headcell{What happened to the pair} &\headcell{Pairs} &\headcell{Correct singles}\\\midrule
+Correct both ways&14&28\\
+Repeated the same answer&64&64\\
+Switched the answers the wrong way&2&0\\\midrule
+Total &80&92 of 160\\\bottomrule
+\end{tabularx}\par}
+\captiontext{The 64 repeated answers account for most of the correct singles. The table counts pairs, with several pairs possible per recording.}
+
+\sub{We then made direction the lesson}
+In \studyref{E34} we trained on object motion and tested the result on DAVIS clips. Each object had a marker in the middle picture. Of 268 ordinary direction questions, the original got 138 right and the internal update 140. Showing estimated movement as signed numbers with the pictures gave 186.
+
+\caveat{Look at both axes.}{With the numbers, 79 of 110 horizontal targets passed in both directions. None of the 24 vertical ones did. No method passed both versions of the equivalent first-versus-last question on any of 134 targets.}
+\pageend{\src{Joint/pairs.csv}{Reversal pairs}\quad \src{Tracks/tracking.csv}{Object checks}. The estimate could be wrong because the tracker had lost the object. The next comparison removed that uncertainty.}
+
+\leaf{owl}{15 \quad / \quad A MEASUREMENT WE CAN CHECK}{The owl moved up. Qwen read ``negative.''}
+\intro{Was it looking at the wrong object, measuring the wrong movement or misunderstanding a perfectly good number? We tested each possibility with the same pictures.}
+
+\sub{First replace the estimate with a checked measurement}
+In \studyref{E35} we used human-drawn outlines to locate the visible center of an object at the start and end. We subtracted the first coordinates from the last. This measures change on the screen. A moving camera or a change in what is visible can also move that center.
+
+For 160 recordings we asked four questions each. Each had to survive both playbacks and both choice orders. With estimates Qwen passed 131 of 640 cases. With the measured change it passed 160. All 29 fixes were horizontal direction questions. Better tracking was useful, but most failures survived.
+
+\sub{Then test individual decisions on a new set}
+In \studyref{E36}, the owl in A002 moved 22.603 pixels left and 15.528 up. In an image the vertical coordinate starts at the top and grows downward. Going up therefore gives a negative change.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yll@{}}\toprule
+\headcell{Separate requests for the owl} &\headcell{Correct} &\headcell{Qwen}\\\midrule
+Read the sign of $-15.528$ & Negative & \ind{Negative}\\
+Map that vertical change to a direction & Up & \bad{Down}\\
+Given ``up,'' when was the owl lower? & First picture & \bad{Last picture}\\\bottomrule
+\end{tabularx}\par}
+\captiontext{Each request starts again. These are observed answers to separate questions. They do not reveal the model's private reasoning.}
+
+Across 160 fresh recordings the reader selected the requested numbers on both axes in all cases. It also read every vertical sign correctly when given just the relevant value. Yet it chose down on all 640 presentations of that direction question, including 320 that required up.
+
+\take{What did changing the words do?}{When the direction was supplied outright, one copying format passed 59 of 160 vertical cases. A different wording passed 154. A score can reflect how the reader is asked to express an answer.}
+\pageend{\studyref{E35} gives the opposing-object control. \studyref{E36} gives the balanced design and the resumed run. These measurements were on Qwen3-VL 2B only.}
+
+\newpart{meaning}{Choosing and expressing a rule}
+\leaf{codes}{16 \quad / \quad CHANGING THE REPLY}{Three names for the same event}
+\intro{If the right answer is in the second row and is called Z, a reader should be able to say either ``row 2'' or ``Z.'' Could a reporting problem be hiding a correct decision?}
+
+In \studyref{E37} we gave Qwen a table with first starts, active frames and counts. Each of 144 new recordings had a repeated action, two single actions and fifteen selected pictures. We assigned random IDs to the actions and changed which row and choice letter named the answer.
+
+\sub{An example from recording R001}
+Putting something into something began at frame 62. Closing something began at frame 436. Which began earlier? We asked for one kind of reply at a time.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yllr@{}}\toprule
+\headcell{Requested reply} &\headcell{Correct}&\headcell{Qwen}&\headcell{Pairs passed overall}\\\midrule
+Event ID & Z & \bad{M} &401 of 1,728\\
+Row number & 2 & \ind{2} &156 of 1,728\\
+Option letter & B & \bad{A} &161 of 1,728\\\bottomrule
+\end{tabularx}\par}
+\captiontext{The middle columns refer to one earlier question. The last column counts pairs across all three quantities, two playbacks and two ID assignments. In this example the event ID scores tied and our tie rule selected M.}
+
+\sub{Can a program separate the two steps?}
+We asked for the input IDs, the quantity and the comparison in four requests. Code then calculated the winner. It solved only 183 pairs. On 2,527 of 3,456 questions Qwen selected the same ID twice. Comparing an action with itself cannot tell us which of two actions came first.
+
+After inspecting the first 12 recordings, we defined another check, excluded the first 24 and tested the remaining 120. Requiring different IDs raised correct pairs from 155 to 1,041 of 1,440. Only 767 had both intended rules. Just four of 480 start pairs had both rules.
+
+\caveat{Removing one error exposed another.}{A constraint made the program run on distinct inputs. The reader could still compare durations when asked about starts. We next supplied the correct input IDs outright.}
+\pageend{\studyref{E37} separates this extra check from the original test. Supplying the winning event name, a different control, already gives away the answer.}
+
+\leaf{operator}{17 \quad / \quad HOLDING THE EVENTS FIXED}{The last to start can be the first to finish}
+\intro{With the two correct actions already selected, only two decisions remain. Which column matters? Should we take its smaller or its larger value?}
+
+\sub{Try O001 before reading on}
+Action N is putting something into something. It occurs twice, in frames 52--180 and 406--457. Action J is pretending to pour. It occurs once, in frames 197--327. Which action type started later?
+
+\intervalbar{N}{44.1659}{109.5655}{\hspace{344.8341pt}\textcolor{Sky}{\rule{44.1659pt}{10pt}}}{Sky}
+\intervalbar{J}{167.321}{111.2642}{}{Sea}
+{\capfont\hspace{21pt}\makebox[389pt][s]{Frame 0\hfill First 458 of 856 frames\hfill Frame 457}\par}
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+\headcell{ID} & \headcell{First start} & \headcell{Final finish} & \headcell{Active frames} & \headcell{Occurrences}\\\midrule
+N&52&\bad{457}&181&2\\
+J&\ind{197}&327&131&1\\\bottomrule
+\end{tabularx}\par}
+\textbf{J started later.} The first start is 197 versus 52. The last finish would give N. With the short wording, 256 recordings played both ways gave 512 pairs. Qwen chose the larger finish on every later question and the smaller start on every earlier one. It passed all 256 pairs where start and finish agreed and none where they differed.
+
+\sub{Did asking for both choices at once help?}
+Two wordings gave 1,024 pairs. We tried two assignments of letters to rules, giving 2,048. A single letter for the whole rule passed 560. Asking separately passed 836. With a small menu of words, separate choices passed 500 of 1,024. Starting with the quantity gave 57 and starting with the comparison gave 292.
+
+\take{An idea worth testing again.}{When we combined the independent comparison with the quantity chosen after that comparison, the pair score rose from 500 to 628. Exact rules rose from 148 to 379. This was an exploratory reuse of choices, so we tested it on new recordings.}
+\pageend{\studyref{E38}\quad \src{Operators/word_diagnostic.md}{Original combination analysis}. The program counts both endpoints of each interval. It excludes the gap between N's two appearances.}
+
+\leaf{fluency}{18 \quad / \quad TESTING THE IDEA AGAIN}{What if the reader can answer in English?}
+\intro{Choosing the best allowed next word and writing a full response are different tasks. We tested both on the same new recordings.}
+
+\sub{Two ways to ask for a rule}
+\textbf{Separate.} Ask the reader whether to take the smaller or larger value. In a fresh request ask for the column, without showing the first answer.
+
+\textbf{Prefix.} Keep the first decision. Begin the second reply with the reader's own choice, such as ``Use the larger''. Let it finish the rule. A wrong first choice stays wrong. The program never supplies the correct comparison here.
+
+We set aside 16 recordings to choose response styles, then used 160 others for the test. Both methods got the same event facts and selected pictures. Each test recording produced three ways to ask the question in each of two playback directions. Within each version both earlier and later must pass. This gives $160\times3\times2=960$ start pairs.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+\headcell{English replies} &\headcell{Separate}&\headcell{Prefix}&\headcell{Fixed / lost}\\\midrule
+Qwen3-VL 2B, correct IDs &171&193&126 / 104\\
+SmolVLM2 2.2B, correct IDs &92&0&0 / 92\\
+Qwen, both rules correct &0&0&0 / 0\\
+SmolVLM2, both rules correct &0&0&0 / 0\\\bottomrule
+\end{tabularx}\par}
+\captiontext{Each entry before the last column is a count out of 960. A rule must name the intended quantity and comparison. Unusable replies fail. The model could generate up to twenty text units called tokens per reply.}
+
+Qwen got the earlier rule right 926 times with separate choices and the later rule right zero times. It could copy a supplied rule on 2,557 of 2,560 separate control requests. SmolVLM2 produced only eleven usable individual prefix answers to 1,920 start questions. No two formed a complete pair.
+
+\caveat{Two different failures.}{For Qwen, 857 pairs were readable in both formats and none had both rules correct. SmolVLM2's prefix result mainly measures an interface it could barely use.}
+\pageend{See \studyref{E39}, the \jump{actual}{exact questions}, \jump{reply}{scoring rules} and the \src{Fluency/primary.csv}{primary scores}. A ``token'' can be a whole word, part of a word or punctuation.}
+
+\leaf{stress}{19 \quad / \quad CHANGING ONE READING OF THE RESULT}{How a gain of 22 pairs can mislead}
+\intro{The prefix method moved Qwen from 171 to 193 correct start pairs. We tried to find out how much of that change survived a different wording, score or reply format.}
+
+\sub{First change the score}
+The difference was 2.29 percentage points. The 95\% interval from resampling recordings ran from $-0.31$ to $+5.10$ points. Weighting each of eight groups equally gave 2.20 points. Correct single answers fell from 1,097 to 1,073 of 1,920. Across all four quantities, ID pairs fell from 1,403 to 1,103 of 3,840.
+
+\sub{Then separate the wordings}
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+\headcell{Qwen, IDs for both starts} &\headcell{Pairs} &\headcell{Separate} &\headcell{Prefix}\\\midrule
+Two older wordings, English replies &640&171&129\\
+``Gets under way'' wording, English replies &320&0&64\\\midrule
+All three wordings, English replies &960&171&193\\\bottomrule
+\end{tabularx}\par}
+\captiontext{All rows use the main E39 English instructions. Each of the 64 new-wording successes used at least one wrong rule.}
+
+\sub{Replay the old restrictions}
+We now restored the whole E38 prompt, including its reply instructions. Restricting the vocabulary raised exact pairs from 91 to 192 of 640 and ID pairs from 310 to 354. Recordings passing every version fell from 46 to 18 of 160. With the same old prompts and unrestricted replies we got 287 correct ID pairs separately and zero readable prefix pairs.
+
+\sub{Move the question to the end}
+In a second format Qwen moved from five to four exact start pairs of 960, and from 108 to 81 ID pairs. Listing acceptable phrases for SmolVLM2 yielded 121 then 274 readable pairs and 60 then 129 correct IDs. The same 60 were right on the 121 readable both ways. Asking for both parts at once gave SmolVLM2 74 exact pairs and 187 ID pairs, but it still missed the copying requirement.
+
+\pageend{\src{Fluency/formats.csv}{Same wordings}\quad \src{Fluency/robust/comparisons.csv}{Question last}\quad \src{Fluency/robust/splits.csv}{Readable subset}. Several instructions changed at once. See also \jump{direct}{what happened when we replaced the pictures}.}
+
+\newpart{decide}{Decisions and next steps}
+\leaf{conclusion}{20 \quad / \quad ANSWERING THE ORIGINAL QUESTION}{When does a harness help?}
+\intro{It helped most when we knew what information was missing and could write a direct check for recovering it. We have weaker evidence that a general-purpose system can discover what matters in a new video.}
+
+\sub{Keep the parts whose output we can inspect}
+Combine complementary masks when the image stays still. Preserve a time-stamped record of what the model saw. Expose the requested operation and its inputs when a calculation matters. Save failures, including occasions when a tool prints nothing, an event is missed or an answer cannot be read.
+
+\sub{Keep simple comparisons}
+On the real-video selection tests, sixteen spread-out images remained competitive. On the last English rule tests, keeping the decisions separate was easier to interpret. These are useful reference conditions. We have no evidence that either is optimal for every use.
+
+\sub{Separate the failures before buying more training}
+We saw a tracker lose objects. We saw accurate measurements fail to help when the reader mapped a sign to the wrong direction. We saw a constrained answer format improve a pair score and reduce success across wordings. These failures call for different interventions.
+
+A model update is plausible where a reader states the wrong rule even with exact information. The four small Qwen training studies did not show that a larger change to the model's design is necessary. They did show why an improvement on a training exercise cannot settle that question.
+
+\caveat{Limits on the claim.}{The last motion and event tests focus mainly on one small reader and one additional reader for the English comparison. Most use selected images, some chosen using known event times. They cannot establish that today's larger video models share these errors at the same rate.}
+
+\sub{What would count as real progress?}
+A new method should help on recordings and activities held aside before development, keep its advantage when the question is reworded or reversed, and improve the intended operation where we can measure it. Every lost answer and rejected reply belongs in that result.
+
+\pageend{\jump{next}{Proposed decision tests}\quad \jump{data}{Study design}\quad \jump{studylist}{The record of all 39 studies}. No new model was trained or evaluated to prepare this report.}
+
+\leaf{next}{21 \quad / \quad PROPOSALS ONLY}{Three tests that could change our decision}
+\intro{These are proposed experiments. The report contains no results for them. The first can use saved replies. The other two require fresh material for a performance claim.}
+
+\sub{1. Read what the model actually said}
+Give two independent people the full replies without the question, expected rule, method, model or score. Have them mark the comparison, quantity, ambiguity and whether the reply was cut short. Measure how often they agree and how often our automatic scoring rejected an understandable answer.
+
+If the reader often states the right rule in an unexpected format, repair the reporting interface and test it on new recordings. If the meaning is clear but wrong, change one relevant timestamp in a table so that the winner switches. Change an irrelevant timestamp in a second version. The rule should stay the same in both. Test the table alone and with its images before training a model on new relation examples.
+
+\sub{2. Test object identity under camera motion}
+Keep the recording fixed and move the marker between two objects moving in opposite directions. Verify where each one reappears after it disappears. Include look-alikes and cases where the return is genuinely ambiguous. Compare estimated tracks with a stationary point, the camera movement, the other object and the true locations. Report missing tracks and identity switches alongside the final direction answers.
+
+If the tracker cannot beat those controls, work on identity before evaluating more readers. If tracking improves and the answers do not, return to the first test.
+
+\sub{3. Establish whether better pictures could help}
+Ask independent reviewers who have never seen the predictions to choose the smallest set of decisive moments. Compare reviewer selection, automatic retrieval, even spacing twice and intentionally irrelevant pictures. Use the same picture budget and no added event descriptions. Repeating even spacing measures ordinary answer variability.
+
+\take{When to train another sampler.}{First show that the reviewers' pictures reliably improve answers and that automatic retrieval misses those moments. Otherwise the next bottleneck may lie after selection.}
+\pageend{The detailed proposals and exclusion rules are preserved in \repo{research/NOTES.md}{the research notes}. A blind review of this manuscript checks communication. It does not substitute for the proposed labeling study.}

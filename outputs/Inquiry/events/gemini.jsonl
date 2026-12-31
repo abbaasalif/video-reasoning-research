@@ -1,0 +1,17 @@
+{"utc": "2026-12-28T01:44:38.125522+00:00", "tag": "v23y  active", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 1}
+{"utc": "2026-12-28T01:44:48.196981+00:00", "tag": "v24x  uniform", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 1}
+{"utc": "2026-12-28T01:45:00.375355+00:00", "tag": "v23x  swap", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 1}
+{"utc": "2026-12-28T01:45:12.575721+00:00", "tag": "v25x  uniform", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 1}
+{"utc": "2026-12-28T01:45:24.249558+00:00", "tag": "v24y  even", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 1}
+{"utc": "2026-12-28T01:45:34.322066+00:00", "tag": "v24x  active", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 1}
+{"utc": "2026-12-28T01:45:44.399277+00:00", "tag": "v24y  even", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 2}
+{"utc": "2026-12-28T01:45:54.460793+00:00", "tag": "v25x  active", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 1}
+{"utc": "2026-12-28T01:46:05.062108+00:00", "tag": "v25x  even", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 1}
+{"utc": "2026-12-28T01:46:15.134208+00:00", "tag": "v25y  blind", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 1}
+{"utc": "2026-12-28T01:46:25.745725+00:00", "tag": "v25x  even", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 2}
+{"utc": "2026-12-28T01:46:35.811443+00:00", "tag": "v25x  even", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 3}
+{"utc": "2026-12-28T01:46:45.870693+00:00", "tag": "v24x  active", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 2}
+{"utc": "2026-12-28T01:46:55.959997+00:00", "tag": "v24x  active", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 3}
+{"utc": "2026-12-28T01:47:06.030786+00:00", "tag": "v24y  even", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 3}
+{"utc": "2026-12-28T01:47:16.088563+00:00", "tag": "v24x  active", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 4}
+{"utc": "2026-12-28T01:47:32.174512+00:00", "tag": "v24x  active", "status": 429, "reason": "RESOURCE_EXHAUSTED", "attempt": 5}

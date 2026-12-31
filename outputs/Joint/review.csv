@@ -1,0 +1,582 @@
+outcome,id,video,task,question,truth,original,joint,static
+gain,q0043,1089810425,action,What are the people participating in?,dancing,knitting,dancing,knitting
+gain,q0160,1084153195,speed,Which word describes the pace of the video?,moderate speed,rapid speed,moderate speed,rapid speed
+gain,q0222,1064645467,speed,What is the speed of the video?,normal speed,slow motion,normal speed,normal speed
+gain,q0226,1064645467,speed,What is the video playback rate?,normal speed,decelerated speed,normal speed,decelerated speed
+gain,q0631,1021488277,direction,What is happening in the video? ,A person picks up the pineapple,A person pushes forward the pineapple,A person picks up the pineapple,A person pushes forward the pineapple
+gain,q0660,1034049020,order,What happens later to the woman?,turning back,painting a wall,turning back,painting a wall
+loss,q0056,1077507593,speed,What is the speed of the video?,slow motion,slow motion,time-lapse,time-lapse
+loss,q0345,23391142,speed,In what kind of speed is the video shown?,slow motion,slow motion,normal,normal
+loss,q0400,1085910917,order,What is the second event that happened?,turning back,turning back,drinking a glass of water,drinking a glass of water
+loss,q0661,1047368344,direction,What is the girl doing?,jumping into water,jumping into water,jumping out of water,jumping out of water
+loss,q0766,3405120819,order,In what order does the chef perform the actions?,shaping dough and then smiling at the camera,shaping dough and then smiling at the camera,shaping dough and then cutting dough,shaping dough and then smiling at the camera
+loss,q0776,3401191309,action,Which activity is the athletic man engaged in?,taking off prosthetic running blade,taking off prosthetic running blade,putting on prosthetic running blade,taking off prosthetic running blade
+loss,q0777,3401191309,action,What action is the athletic man performing?,taking off prosthetic running blade,taking off prosthetic running blade,putting on prosthetic running blade,putting on prosthetic running blade
+loss,q0822,1104663381,direction,What is the rotational direction of the pizza dough?,anti-clockwise,anti-clockwise,clockwise,anti-clockwise
+loss,q0870,1072971926,action,Which of the following actions is the man engaged in?,opening the pizza box,opening the pizza box,closing the pizza box,closing the pizza box
+loss,q0910,1022115337,order,What is the order of events?,dancing and then sending an air kiss,dancing and then sending an air kiss,dancing at the same time as sending an air kiss,dancing and then sending an air kiss
+joint only gain,q0043,1089810425,action,What are the people participating in?,dancing,knitting,dancing,knitting
+joint only gain,q0160,1084153195,speed,Which word describes the pace of the video?,moderate speed,rapid speed,moderate speed,rapid speed
+joint only gain,q0226,1064645467,speed,What is the video playback rate?,normal speed,decelerated speed,normal speed,decelerated speed
+joint only gain,q0631,1021488277,direction,What is happening in the video? ,A person picks up the pineapple,A person pushes forward the pineapple,A person picks up the pineapple,A person pushes forward the pineapple
+joint only gain,q0660,1034049020,order,What happens later to the woman?,turning back,painting a wall,turning back,painting a wall
+joint only loss,q0766,3405120819,order,In what order does the chef perform the actions?,shaping dough and then smiling at the camera,shaping dough and then smiling at the camera,shaping dough and then cutting dough,shaping dough and then smiling at the camera
+joint only loss,q0776,3401191309,action,Which activity is the athletic man engaged in?,taking off prosthetic running blade,taking off prosthetic running blade,putting on prosthetic running blade,taking off prosthetic running blade
+joint only loss,q0822,1104663381,direction,What is the rotational direction of the pizza dough?,anti-clockwise,anti-clockwise,clockwise,anti-clockwise
+joint only loss,q0910,1022115337,order,What is the order of events?,dancing and then sending an air kiss,dancing and then sending an air kiss,dancing at the same time as sending an air kiss,dancing and then sending an air kiss
+same miss,q0018,1098982673,speed,What is the speed of the video?,normal speed,fast forward,fast forward,fast forward
+same miss,q0019,1098982673,speed,How fast is the video playing?,1x speed,2x speed,2x speed,2x speed
+same miss,q0020,1098982673,speed,Which speed setting does the video appear to be at?,real-time speed,accelerated speed,accelerated speed,accelerated speed
+same miss,q0022,1098982673,speed,What is the tempo of the video?,moderate tempo,brisk tempo,brisk tempo,brisk tempo
+same miss,q0028,1111657885,speed,What is the tempo of the video?,slow motion,normal speed,normal speed,normal speed
+same miss,q0029,1111657885,speed,How is the entire video presented?,slow motion,fast forward,fast forward,fast forward
+same miss,q0030,1111657885,speed,In which speed mode is the video playing?,slow motion,accelerated,accelerated,accelerated
+same miss,q0031,1111657885,direction,Which direction are the people skating?,towards the camera,away from the camera,away from the camera,away from the camera
+same miss,q0032,1111657885,direction,In what direction are the people moving?,towards the camera,from right to left in relation to the camera,from right to left in relation to the camera,from right to left in relation to the camera
+same miss,q0033,1111657885,direction,How would you describe the movement of the people?,gliding towards the camera,gliding parallel the camera,gliding parallel the camera,gliding parallel the camera
+same miss,q0044,1089810425,speed,What is the speed of the video?,normal speed,slow motion,slow motion,slow motion
+same miss,q0045,1089810425,speed,What is the tempo of the entire video?,regular,fast,fast,fast
+same miss,q0046,1089810425,speed,What is the rate of the video?,moderate speed,high speed,high speed,high speed
+same miss,q0048,1089810425,direction,What is the movement of the camera in the video?,panning from right to left,zooming out,zooming out,zooming out
+same miss,q0050,1089810425,direction,In what direction is the camera moving?,leftward,rightward,rightward,rightward
+same miss,q0057,1077507593,speed,What is the rate at which the events are happening in the video?,slow,fast,fast,fast
+same miss,q0058,1077507593,speed,What is the tempo of the video?,slow tempo,rapid tempo,rapid tempo,rapid tempo
+same miss,q0059,1077507593,speed,How would you describe the pace of the video?,slow-paced,quick-paced,quick-paced,quick-paced
+same miss,q0060,1077507593,order,Which event happens first to the skillet?,Smoking,Burning in fire,Burning in fire,Burning in fire
+same miss,q0063,1077507593,order,In what order do the events occur with the skillet?,"Burning in fire, followed by smoking","Smoking, followed by burning in fire","Smoking, followed by burning in fire","Smoking, followed by burning in fire"
+same miss,q0069,1107116885,speed,What is the pace of the video?,normal speed,slow motion,slow motion,slow motion
+same miss,q0070,1107116885,speed,How fast is the video playing?,at an average speed,in slow motion,in slow motion,in slow motion
+same miss,q0071,1107116885,speed,Which speed setting is applied to the entire video?,normal speed,slow motion,slow motion,slow motion
+same miss,q0072,1107116885,speed,At what rate is the video playing?,normally,rapidly,rapidly,rapidly
+same miss,q0109,1100329207,action,What is the sheep doing?,running,eating grass,eating grass,eating grass
+same miss,q0113,1100329207,action,What is the activity showcased in the video involving the sheep?,running,playing a musical instrument,playing a musical instrument,playing a musical instrument
+same miss,q0114,1100329207,direction,What is the direction of the camera view?,moving forward,moving right,moving right,moving right
+same miss,q0115,1100329207,direction,In which direction is the video panning?,forward,backward,backward,backward
+same miss,q0116,1100329207,direction,What is the direction of the camera movement?,moving forward,moving backward,moving backward,moving backward
+same miss,q0142,1034736653,direction,In which direction are the woman athletes running?,from left to right,from right to left,from right to left,from right to left
+same miss,q0143,1034736653,direction,From which side are the woman athletes entering the screen?,left,right,right,right
+same miss,q0144,1034736653,direction,Which way are the woman athletes heading?,from left to right,from right to left,from right to left,from right to left
+same miss,q0155,1084153195,action,What is the action of the dolphins in the video? ,Swimming,Jumping,Jumping,Jumping
+same miss,q0156,1084153195,direction,What is the movement of the dolphins?,swimming towards the shore,swimming away from the shore,swimming away from the shore,swimming away from the shore
+same miss,q0158,1084153195,direction,"If you observe the dolphins, what direction would you notice them heading?",towards the shore,away from the shore,away from the shore,away from the shore
+same miss,q0159,1084153195,speed,What is the rate of movement in the video?,normal speed,slow speed,slow speed,slow speed
+same miss,q0161,1084153195,speed,What term best describes the velocity of the video?,average speed,high speed,high speed,high speed
+same miss,q0162,1084153195,speed,What type of motion does the video exhibit?,standard speed,swift speed,swift speed,swift speed
+same miss,q0164,1084153195,order,What is the sequence of events involving dolphins?,"swimming towards the shore, then getting fed with fish","getting fed with fish, then swimming towards the shore","getting fed with fish, then swimming towards the shore","getting fed with fish, then swimming towards the shore"
+same miss,q0165,1084153195,order,What is the first event that happens to the dolphins?,Swimming towards the shore,None of the above,None of the above,None of the above
+same miss,q0166,1084153195,order,What is the last event in order that happens to the dolphins?,Getting fed with fish,None of the above,None of the above,None of the above
+same miss,q0174,1054717541,speed,In what way is the video playing?,slowly,consistently,consistently,consistently
+same miss,q0188,1059462749,direction,In which direction is the person moving?,downwards,upwards,upwards,upwards
+same miss,q0189,1059462749,direction,What word describes the movement of the person?,descending,climbing up,climbing up,climbing up
+same miss,q0191,1059462749,speed,What is the speed of the video?,normal speed,slow motion,slow motion,slow motion
+same miss,q0192,1059462749,speed,How fast is the video playing?,normally,quickly,quickly,quickly
+same miss,q0193,1059462749,speed,What is the pace of the video?,regular,accelerated,accelerated,accelerated
+same miss,q0194,1059462749,speed,At what rate is the video played?,moderate speed,fast speed,fast speed,fast speed
+same miss,q0195,1059462749,speed,In what tempo is the video running?,normal speed,low speed,low speed,low speed
+same miss,q0202,1077590324,speed,What is the velocity of the video playback?,normal speed,high speed,high speed,high speed
+same miss,q0203,1077590324,speed,In what fashion is the video being played?,average speed,slow motion,slow motion,slow motion
+same miss,q0204,1077590324,order,What is the order of the events performed by the woman?,Putting clothes into the washing machine and then standing up to operate the washing machine,Putting clothes into the washing machine and then sitting down to operate the washing machine,Putting clothes into the washing machine and then sitting down to operate the washing machine,Putting clothes into the washing machine and then sitting down to operate the washing machine
+same miss,q0205,1077590324,order,What is the sequence of actions taken by the woman?,Putting clothes into the washing machine and then turning it on,Turning off the washing machine and then putting clothes into it,Turning off the washing machine and then putting clothes into it,Turning off the washing machine and then putting clothes into it
+same miss,q0206,1077590324,order,What is the proper sequence of the woman's actions?,Closing the door of the washing machine and then standing in front of it,Standing in front of the washing machine and then closing the door,Standing in front of the washing machine and then closing the door,Standing in front of the washing machine and then closing the door
+same miss,q0212,1040541401,speed,What is the speed of the video?,normal speed,super slow motion,super slow motion,super slow motion
+same miss,q0213,1040541401,speed,How fast is the video playing?,normal speed,extremely fast,extremely fast,extremely fast
+same miss,q0214,1040541401,speed,In what pace is the video running?,medium speed,10 times slow speed,10 times slow speed,10 times slow speed
+same miss,q0223,1064645467,speed,How fast is the video playing?,normal speed,slow speed,slow speed,slow speed
+same miss,q0224,1064645467,speed,In what pace is the entire video played?,normally,rapidly,rapidly,rapidly
+same miss,q0225,1064645467,speed,Which option describes the speed of the video accurately?,normal speed,fastest speed,fastest speed,fastest speed
+same miss,q0227,1064645467,order,What is the order of events for the man?,taking off his jacket and then jumping up to grab the bar,jumping up to grab the bar and then taking off his jacket,jumping up to grab the bar and then taking off his jacket,jumping up to grab the bar and then taking off his jacket
+same miss,q0231,1088279109,direction,In which direction is the elevator moving?,up,down,down,down
+same miss,q0233,1088279109,direction,Which way is the elevator going?,up,down,down,down
+same miss,q0234,1088279109,speed,What is the speed of the video?,normal speed,time-lapse,time-lapse,time-lapse
+same miss,q0235,1088279109,speed,In which mode is the video being played?,normal speed,fast forward,fast forward,fast forward
+same miss,q0236,1088279109,speed,What is the tempo of the video?,normal speed,slow tempo,slow tempo,slow tempo
+same miss,q0248,1105233293,speed,How would you describe the pace of the video?,normal speed,slow-motion,slow-motion,slow-motion
+same miss,q0249,1105233293,speed,What is the tempo of the video playback?,normal speed,fast-forward,fast-forward,fast-forward
+same miss,q0250,1105233293,speed,Which option best characterizes the speed of the entire video?,normal speed,quickened pace,quickened pace,quickened pace
+same miss,q0251,1105233293,speed,What is the velocity at which the video is playing?,normal speed,slow motion,slow motion,slow motion
+same miss,q0252,1105233293,speed,How would you describe the rate at which the video is progressing?,normal speed,expedited speed,expedited speed,expedited speed
+same miss,q0261,1077146132,order,What is the first event in the sequence?,Getting out of bed,Opening the curtains,Opening the curtains,Opening the curtains
+same miss,q0275,1096612823,direction,How is the video changing?,zooming in,zooming out,zooming out,zooming out
+same miss,q0276,1075484900,direction,Which way is the child facing in relation to the man?,Turning away from the man,Turning towards the man,Turning towards the man,Turning towards the man
+same miss,q0277,1075484900,direction,In what direction is the child moving in relation to the man?,Turning away from the man,Turning towards the man,Turning towards the man,Turning towards the man
+same miss,q0278,1075484900,direction,What is the orientation of the child with respect to the man?,Turning away from the man,Turning towards the man,Turning towards the man,Turning towards the man
+same miss,q0306,1059632327,direction,What is the direction of the tennis ball?,bouncing up and down,bouncing left to right,bouncing left to right,bouncing left to right
+same miss,q0308,1059632327,direction,In which direction does the tennis ball travel?,bouncing up and down,shooting straight ahead,shooting straight ahead,shooting straight ahead
+same miss,q0321,1082419672,direction,What is the direction of movement in the video?,flying backwards,flying forwards,flying forwards,flying forwards
+same miss,q0322,1082419672,direction,What is the trajectory of the movement?,straight line,arc-shaped,arc-shaped,arc-shaped
+same miss,q0323,1082419672,direction,In what direction is the entire video moving relative to the ship?,backward,forward,forward,forward
+same miss,q0330,1081684532,direction,What is the direction of the asteroids in the video?,flying towards the camera,flying to the right,flying to the right,flying to the right
+same miss,q0331,1081684532,direction,Which direction are the asteroids moving?,towards the camera,away from the camera,away from the camera,away from the camera
+same miss,q0332,1081684532,direction,Which way are the asteroids going?,towards the camera,away from the camera,away from the camera,away from the camera
+same miss,q0363,1069717165,order,How does the woman arrange her head movements?,"shaking her head, followed by nodding her head","nodding her head, followed by shaking her head","nodding her head, followed by shaking her head","nodding her head, followed by shaking her head"
+same miss,q0365,1069717165,order,Which actions did the woman take and in what order?,shaking her head and then shaking it again,nodding her head and then shaking her head,nodding her head and then shaking her head,nodding her head and then shaking her head
+same miss,q0367,1041584314,order,When does the man start to smile?,After showing a serious expression,Before showing a serious expression,Before showing a serious expression,Before showing a serious expression
+same miss,q0369,1067427023,speed,What is the speed of the video?,time-lapse,slow motion,slow motion,slow motion
+same miss,q0370,1067427023,speed,How fast is the video playing?,time-lapse,slow motion,slow motion,slow motion
+same miss,q0372,1067427023,attribute_change,Which term best describes the transformation happening to the snow particles?,melting,scattering,scattering,scattering
+same miss,q0378,1106668103,direction,What is the direction of movement in the video?,moving forward,moving backward,moving backward,moving backward
+same miss,q0379,1106668103,direction,In what way is the primary motion depicted in the video?,moving forward,turning rightward,turning rightward,turning rightward
+same miss,q0405,1058907236,order,What is the first event in the sequence?,Picking up a nut,Cannot be determined from the given information,Cannot be determined from the given information,Cannot be determined from the given information
+same miss,q0406,1058907236,order,What is the second event in the sequence?,Turning back,Picking up a nut,Picking up a nut,Picking up a nut
+same miss,q0417,1067268406,speed,What is the speed of the car?,faster than the camera,slower than the camera,slower than the camera,slower than the camera
+same miss,q0419,1067268406,speed,Does the car move at a different speed compared to the camera?,"Yes, it moves faster.","No, they move at the same speed.","No, they move at the same speed.","No, they move at the same speed."
+same miss,q0435,1086820415,direction,What is the direction of motion of the large wave?,moving vertically towards the bottom of the screen,moving horizontally towards the right side of the screen,moving horizontally towards the right side of the screen,moving horizontally towards the right side of the screen
+same miss,q0437,1086820415,direction,How does the large wave travel across the screen?,moving vertically towards the bottom,moving vertically towards the top,moving vertically towards the top,moving vertically towards the top
+same miss,q0446,1073831006,direction,What is the direction of the zebras' movement?,from left to right,from right to left,from right to left,from right to left
+same miss,q0447,1073831006,direction,In what direction are the zebras moving?,from left to right relative to the camera,from right to left relative to the camera,from right to left relative to the camera,from right to left relative to the camera
+same miss,q0449,1073831006,speed,What is the speed of the zebras in the video?,slow motion,fast motion,fast motion,fast motion
+same miss,q0453,1069338034,action,Which action is observed in the video?,eating and drinking,swimming and drinking,swimming and drinking,swimming and drinking
+same miss,q0454,1069338034,action,What activity are the elephants engaged in?,eating and drinking,swimming and resting,swimming and resting,swimming and resting
+same miss,q0457,1076880707,action,Which action can be seen in the video?,scratching against a tree,eating under the tree,eating under the tree,eating under the tree
+same miss,q0496,3411806181,speed,What is the speed of the video?,slow motion,normal speed,normal speed,normal speed
+same miss,q0497,3411806181,speed,What is the pace at which the video is playing?,slow motion,fast forward,fast forward,fast forward
+same miss,q0498,3411806181,speed,At what rate is the video being played?,slow motion,normal speed,normal speed,normal speed
+same miss,q0505,1096238125,speed,How is the man lifting the kettlebell compared to the woman?,At roughly the same speed as the woman,Faster,Faster,Faster
+same miss,q0507,1096238125,speed,What is the speed of the man relative to the woman while lifting the kettlebell?,same speed,much faster,much faster,much faster
+same miss,q0511,1103088481,order,What is the correct order of events in the video?,Placing a green vegetables into the trolley and then placing a black vegetables into the trolley,"Placing a red vegetables into the trolley, followed by placing a green vegetables into the trolley","Placing a red vegetables into the trolley, followed by placing a green vegetables into the trolley","Placing a red vegetables into the trolley, followed by placing a green vegetables into the trolley"
+same miss,q0513,1103088481,order,Which action comes second in the video?,Placing a black vegetables into the trolley,Removing a green vegetables from the trolley,Removing a green vegetables from the trolley,Removing a green vegetables from the trolley
+same miss,q0529,1073914229,direction,What direction are the trains moving?,towards each other,in the same direction,in the same direction,in the same direction
+same miss,q0530,1073914229,direction,In what manner are the trains traveling?,towards each other,in the same direction,in the same direction,in the same direction
+same miss,q0531,1073914229,direction,What is the trajectory of the trains?,moving towards each other,proceeding in the same way,proceeding in the same way,proceeding in the same way
+same miss,q0534,1099360359,speed,"According to the video, which train has a higher speed?",The train further away from the screen,The train closer to the screen,The train closer to the screen,The train closer to the screen
+same miss,q0611,1017768724,direction,In which direction is the person heading?,horizontally,forward,forward,forward
+same miss,q0612,1017768724,direction,How is the person moving?,moving rightwards,moving leftwards,moving leftwards,moving leftwards
+same miss,q0618,1106280325,order,Which event appears second in the video?,A body of water is shown,A girl is shown reading a book,A girl is shown reading a book,A girl is shown reading a book
+same miss,q0619,1100117263,direction,What is the direction of the little lion's motion?,downward,upward,upward,upward
+same miss,q0620,1100117263,direction,What is the little lion doing?,falling from the back of an adult lion,jumping onto the back of an adult lion,jumping onto the back of an adult lion,jumping onto the back of an adult lion
+same miss,q0621,1100117263,direction,In what direction is the little lion going?,falling down,climbing up,climbing up,climbing up
+same miss,q0625,15695290,order,What is the order of events in the video?,"A house is drawn, then a family of people is drawn","A family of people is drawn, then a house is drawn","A family of people is drawn, then a house is drawn","A family of people is drawn, then a house is drawn"
+same miss,q0627,15695290,order,What is the chronological order of the events in the video?,"The house is drawn first, then the family of people is drawn","The family of people is drawn first, then the house is drawn","The family of people is drawn first, then the house is drawn","The family of people is drawn first, then the house is drawn"
+same miss,q0628,1091090295,order,In what order do the events occur in the video?,"A bird flying onto the back of a hippo, then a hippo pokes its head out of water","A hippo pokes its head out of water, then a bird flying onto the back of a hippo","A hippo pokes its head out of water, then a bird flying onto the back of a hippo","A hippo pokes its head out of water, then a bird flying onto the back of a hippo"
+same miss,q0629,1091090295,order,What event happens first in the video?,A bird flying onto the back of a hippo,A hippo pokes its head out of water,A hippo pokes its head out of water,A hippo pokes its head out of water
+same miss,q0630,1091090295,order,What event happens second in the video?,A hippo pokes its head out of water,A bird flying onto the back of a hippo,A bird flying onto the back of a hippo,A bird flying onto the back of a hippo
+same miss,q0633,1021488277,direction,What can be observed in the video?,The pineapple is lifted by an individual.,The pineapple is rotated by a person.,The pineapple is rotated by a person.,The pineapple is rotated by a person.
+same miss,q0643,1100397435,action,What is the person doing in the video?,starts the robot vacuum cleaner,turning off the robot vacuum cleaner,turning off the robot vacuum cleaner,turning off the robot vacuum cleaner
+same miss,q0647,1100397435,direction,What is the movement pattern of the robot vacuum cleaner?,straight line to the right side of the screen,straight line to the left side of the screen,straight line to the left side of the screen,straight line to the left side of the screen
+same miss,q0649,1100397435,order,What is the order of events in the video?,A person enters the screen and then the robot vacuum cleaner starts moving,The robot vacuum cleaner starts moving and then a person enters the screen,The robot vacuum cleaner starts moving and then a person enters the screen,The robot vacuum cleaner starts moving and then a person enters the screen
+same miss,q0650,1100397435,order,What happens first in the video?,A person enters the screen,The robot vacuum cleaner starts moving,The robot vacuum cleaner starts moving,The robot vacuum cleaner starts moving
+same miss,q0662,1047368344,direction,How is the girl moving?,towards the water,away from the water,away from the water,away from the water
+same miss,q0663,1047368344,direction,In which direction is the girl moving?,towards the water,away from the water,away from the water,away from the water
+same miss,q0664,1047368344,order,What is the order of events for the girl?,taking off clothes and then jumping into water,jumping into water and then taking off clothes,jumping into water and then taking off clothes,jumping into water and then taking off clothes
+same miss,q0665,1047368344,order,Which event comes first for the girl?,taking off clothes,jumping into water,jumping into water,jumping into water
+same miss,q0671,1100074677,order,In what sequence did the person perform the actions?,standing the paper note up and then writing something on the paper note,writing something on the paper note and then tearing it apart,writing something on the paper note and then tearing it apart,writing something on the paper note and then tearing it apart
+same miss,q0672,1100074677,order,How did the person arrange the actions in order?,standing the paper note up and then writing something on it,writing something on the paper note and then throwing it away,writing something on the paper note and then throwing it away,writing something on the paper note and then throwing it away
+same miss,q0685,1086423566,order,What is the order of events in the video?,Food is added into the bowl and then the bowl rotates,The bowl rotates and then food is added into the bowl,The bowl rotates and then food is added into the bowl,The bowl rotates and then food is added into the bowl
+same miss,q0686,1086423566,order,In what sequence do the events occur in the video?,Food is added into the bowl and then the bowl rotates,The bowl rotates and then food is added into the bowl,The bowl rotates and then food is added into the bowl,The bowl rotates and then food is added into the bowl
+same miss,q0687,1086423566,order,What is the correct order of actions in the video?,Food is piled up inside the bowl and then the bowl rotates,The bowl rotates and then food is added into the bowl,The bowl rotates and then food is added into the bowl,The bowl rotates and then food is added into the bowl
+same miss,q0737,1086286649,direction,Towards which direction are the armored vehicles approaching?,The left side of screen,The right side of screen,The right side of screen,The right side of screen
+same miss,q0741,1086286649,speed,"In terms of speed, how would you describe the movement of the armored vehicles?",Slowly,Quickly,Quickly,Quickly
+same miss,q0754,3406661033,order,What is the order of events in the video?,The man propels himself forward in wheelchair and then hands the document to colleagues.,The man hands the document to colleagues and then propels himself forward in wheelchair.,The man hands the document to colleagues and then propels himself forward in wheelchair.,The man hands the document to colleagues and then propels himself forward in wheelchair.
+same miss,q0755,3406661033,order,In which order did the man perform the actions?,He propelled himself forward in wheelchair and then handed the document to colleagues.,He handed the document to colleagues and then propelled himself forward in wheelchair.,He handed the document to colleagues and then propelled himself forward in wheelchair.,He handed the document to colleagues and then propelled himself forward in wheelchair.
+same miss,q0772,3405088753,order,In what order do the events occur involving the salesman?,packing up the bread for the woman and then saying something to the woman,saying something to the woman and then packing up the bread for the woman,saying something to the woman and then packing up the bread for the woman,saying something to the woman and then packing up the bread for the woman
+same miss,q0773,3405088753,order,What is the first event in the video involving the salesman?,packing up the bread for the woman,saying something to the woman,saying something to the woman,saying something to the woman
+same miss,q0774,3405088753,order,What is the last event in the video involving the salesman?,saying something to the woman,packing up the bread for the woman,packing up the bread for the woman,packing up the bread for the woman
+same miss,q0799,8307961,order,What is the correct order of actions performed by the man?,Chatting with a woman while walking and then showing something on his tablet to a woman,Walking and simultaneously showing something on his tablet to a woman,Walking and simultaneously showing something on his tablet to a woman,Walking and simultaneously showing something on his tablet to a woman
+same miss,q0800,8307961,order,In what sequence do the events occur in the video?,Chatting with a woman while walking and then showing something on his tablet to a woman,Showing something on his tablet to a woman and then chatting with a woman while walking,Showing something on his tablet to a woman and then chatting with a woman while walking,Showing something on his tablet to a woman and then chatting with a woman while walking
+same miss,q0801,8307961,order,What is happening first in the video?,Chatting with a woman while walking,Showing something on his tablet to a woman,Showing something on his tablet to a woman,Showing something on his tablet to a woman
+same miss,q0814,26631100,order,What is the order of events in the video?,"Three hands are holding the clay pot, then two hands are holding the clay pot","Two hands are holding the clay pot, then three hands are holding the clay pot","Two hands are holding the clay pot, then three hands are holding the clay pot","Two hands are holding the clay pot, then three hands are holding the clay pot"
+same miss,q0815,26631100,order,What happens first in the video?,Three hands are holding the clay pot,Two hands are holding the clay pot,Two hands are holding the clay pot,Two hands are holding the clay pot
+same miss,q0816,26631100,order,What happens last in the video?,Two hands are holding the clay pot,Three hands are holding the clay pot,Three hands are holding the clay pot,Three hands are holding the clay pot
+same miss,q0829,1103623921,speed,What is the speed that the video is palying?,normal speed,fast-forward,fast-forward,fast-forward
+same miss,q0831,1103623921,speed,What playback rate is the video currently at?,Normal pace,Fast-forwarded,Fast-forwarded,Fast-forwarded
+same miss,q0833,1093338031,action,Which action is the man trying to perform?,punch a computer screen,click a computer screen,click a computer screen,click a computer screen
+same miss,q0834,1093338031,action,What is the man's activity in the video?,Attempting to punch a computer screen,Attempting to click a computer screen,Attempting to click a computer screen,Attempting to click a computer screen
+same miss,q0842,1106087175,action,What activity is the man engaged in?,drawing on a white sneaker,tying shoelaces on a white sneaker,tying shoelaces on a white sneaker,tying shoelaces on a white sneaker
+same miss,q0843,1106087175,action,Which action can be observed in the video?,drawing on a white sneaker,tying shoelaces on a white sneaker,tying shoelaces on a white sneaker,tying shoelaces on a white sneaker
+same miss,q0847,1083624811,action,What is the woman doing in the exercise?,performing alternating leg lift plank,performing side plank variations,performing side plank variations,performing side plank variations
+same miss,q0849,1083624811,action,What activity is the woman engaged in?,performing alternating leg lift plank,performing side plank variations,performing side plank variations,performing side plank variations
+same miss,q0851,1014976360,order,Which event does the man do first?,looking at his phone,taking off his glasses,taking off his glasses,taking off his glasses
+same miss,q0852,1014976360,order,Which event does the man do second?,taking off his glasses,looking at his phone,looking at his phone,looking at his phone
+same miss,q0855,18416608,order,What is the second action that the woman does?,operating her tablet,sampling water in a bottle,sampling water in a bottle,sampling water in a bottle
+same miss,q0861,1066238617,action,Which action is the woman performing?,practising her punches,writing,writing,writing
+same miss,q0862,1072000366,action,What are the girls doing to each other?,elbowing each other,shaking hands,shaking hands,shaking hands
+same miss,q0863,1072000366,action,Which action are the girls engaged in?,elbowing each other,shaking hands,shaking hands,shaking hands
+same miss,q0864,1072000366,action,What activity are the girls involved in?,elbowing each other,shaking hands,shaking hands,shaking hands
+same miss,q0911,1022115337,order,Which event occurs first?,dancing,sending an air kiss,sending an air kiss,sending an air kiss
+same miss,q0931,1089810969,action,How does the little girl interact with the woman?,she runs towards her and hugs her,she walks towards her and hug her,she walks towards her and hug her,she walks towards her and hug her
+same miss,q0932,1089810969,action,What action does the little girl perform?,she runs towards a woman and hugs her,she walks towards a woman and hugs her,she walks towards a woman and hugs her,she walks towards a woman and hugs her
+same miss,q0933,1089810969,action,Which of the following actions is the little girl performing?,she runs towards a woman and hugs her,she walks towards a woman and hugs her,she walks towards a woman and hugs her,she walks towards a woman and hugs her
+same miss,q0943,27537016,order,What is the sequence of events involving the man?,showing off his car key then pulling back inside the car,pulling back inside the car then showing off his car key,pulling back inside the car then showing off his car key,pulling back inside the car then showing off his car key
+same miss,q0944,27537016,order,What is the correct order of actions performed by the man?,"showing off his car key, pulling back inside the car","pulling back inside the car, showing off his car key","pulling back inside the car, showing off his car key","pulling back inside the car, showing off his car key"
+same miss,q0945,27537016,order,In what order did the man do the activities?,"showing off his car key, pulling back inside the car","pulling back inside the car, showing off his car key","pulling back inside the car, showing off his car key","pulling back inside the car, showing off his car key"
+correct,q0015,1098982673,action,What is the woman doing?,Dancing and singing,Dancing and singing,Dancing and singing,Dancing and singing
+correct,q0016,1098982673,action,What can be observed about the woman?,She is dancing and singing,She is dancing and singing,She is dancing and singing,She is dancing and singing
+correct,q0017,1098982673,action,"In the video, what actions is the woman involved in?",Dancing and singing,Dancing and singing,Dancing and singing,Dancing and singing
+correct,q0021,1098982673,speed,In what pace is the video running?,standard pace,standard pace,standard pace,standard pace
+correct,q0023,1111657885,action,What are the people doing?,ice skating,ice skating,ice skating,ice skating
+correct,q0024,1111657885,action,What sport are the people engaged in?,ice skating,ice skating,ice skating,ice skating
+correct,q0025,1111657885,action,What activity can be observed in the video?,ice skating,ice skating,ice skating,ice skating
+correct,q0026,1111657885,action,Which action are the people performing?,ice skating,ice skating,ice skating,ice skating
+correct,q0027,1111657885,action,What is the action being performed by the individuals?,ice skating,ice skating,ice skating,ice skating
+correct,q0034,1073873933,action,What is happening in the video?,fighting,fighting,fighting,fighting
+correct,q0035,1073873933,action,What activity is the monkey engaged in?,fighting,fighting,fighting,fighting
+correct,q0036,1073873933,action,What is the main action of the monkey?,fighting,fighting,fighting,fighting
+correct,q0037,1073873933,action,Which action is depicted by the monkey?,fighting,fighting,fighting,fighting
+correct,q0038,1073873933,action,What activity is the monkey participating in?,fighting,fighting,fighting,fighting
+correct,q0039,1089810425,action,What are the people doing?,dancing,dancing,dancing,dancing
+correct,q0040,1089810425,action,What activity are the people engaged in?,dancing,dancing,dancing,dancing
+correct,q0041,1089810425,action,Which action are the people performing?,dancing,dancing,dancing,dancing
+correct,q0042,1089810425,action,What is the activity of the people?,dancing,dancing,dancing,dancing
+correct,q0047,1089810425,direction,What is the direction of the panning in the video?,right to left,right to left,right to left,right to left
+correct,q0049,1089810425,direction,Which way is the video shifting?,horizontal,horizontal,horizontal,horizontal
+correct,q0051,1077507593,action,What are the people doing in the video?,cooking,cooking,cooking,cooking
+correct,q0052,1077507593,action,Which activity can be seen in the video?,cooking,cooking,cooking,cooking
+correct,q0053,1077507593,action,What is the action being performed by the individuals?,cooking,cooking,cooking,cooking
+correct,q0054,1077507593,action,What can you observe the people doing in the footage?,cooking,cooking,cooking,cooking
+correct,q0055,1077507593,action,Which verb best describes the action of the people?,cooking,cooking,cooking,cooking
+correct,q0061,1077507593,order,What is the sequence of events for the skillet?,"Smoking, and then burning in fire","Smoking, and then burning in fire","Smoking, and then burning in fire","Smoking, and then burning in fire"
+correct,q0062,1077507593,order,When does the skillet smoke?,Before burning in fire,Before burning in fire,Before burning in fire,Before burning in fire
+correct,q0064,1107116885,action,What activity is the man engaged in?,shooting an arrow,shooting an arrow,shooting an arrow,shooting an arrow
+correct,q0065,1107116885,action,Which sport is the man participating in?,archery,archery,archery,archery
+correct,q0066,1107116885,action,What action is being performed by the man?,shooting an arrow,shooting an arrow,shooting an arrow,shooting an arrow
+correct,q0067,1107116885,action,What is the man doing with the bow?,shooting an arrow,shooting an arrow,shooting an arrow,shooting an arrow
+correct,q0068,1107116885,action,"In the given footage, what is the man involved in?",shooting an arrow,shooting an arrow,shooting an arrow,shooting an arrow
+correct,q0073,1107116885,speed,What is the tempo of the video?,regular,regular,regular,regular
+correct,q0110,1100329207,action,Which of the following actions is the sheep engaged in?,running,running,running,running
+correct,q0111,1100329207,action,"In the video, what action can be seen performed by the sheep?",running,running,running,running
+correct,q0112,1100329207,action,"From the given information, which action is being exhibited by the sheep?",running,running,running,running
+correct,q0117,1100329207,speed,What is the speed of the video?,normal speed,normal speed,normal speed,normal speed
+correct,q0118,1100329207,speed,Which option describes the rate at which the video is playing?,normal speed,normal speed,normal speed,normal speed
+correct,q0119,1100329207,speed,What is the tempo of the video?,regular pace,regular pace,regular pace,regular pace
+correct,q0133,1034736653,action,What are the woman athletes doing?,running,running,running,running
+correct,q0134,1034736653,action,What is the primary action of the woman athletes?,running,running,running,running
+correct,q0135,1034736653,action,What activity are the woman athletes engaged in?,running,running,running,running
+correct,q0136,1034736653,action,What sport are the woman athletes participating in?,running,running,running,running
+correct,q0137,1034736653,action,Which action are the woman athletes performing?,running,running,running,running
+correct,q0138,1034736653,speed,What is the speed of the woman closest to the camera?,The fastest speed,The fastest speed,The fastest speed,The fastest speed
+correct,q0139,1034736653,speed,"Compared to the other people in the video, how fast is the woman closest to the camera moving?",Faster,Faster,Faster,Faster
+correct,q0140,1034736653,speed,"Among the individuals in the video, who is moving at the highest speed?",Woman closest to the camera,Woman closest to the camera,Woman closest to the camera,Woman closest to the camera
+correct,q0141,1034736653,speed,"In terms of speed, how does the woman closest to the camera rank?",Fastest,Fastest,Fastest,Fastest
+correct,q0153,1084153195,action,What are the dolphins doing in the water? ,Swimming,Swimming,Swimming,Swimming
+correct,q0154,1084153195,action,Which activity can be observed in the dolphins? ,Swimming,Swimming,Swimming,Swimming
+correct,q0157,1084153195,direction,In which direction are the dolphins swimming?,towards the shore,towards the shore,towards the shore,towards the shore
+correct,q0163,1084153195,speed,What is the tempo of the video?,regular speed,regular speed,regular speed,regular speed
+correct,q0167,1054717541,action,What is the person doing?,kneading dough,kneading dough,kneading dough,kneading dough
+correct,q0168,1054717541,action,Which action is the person performing?,kneading dough,kneading dough,kneading dough,kneading dough
+correct,q0169,1054717541,action,"In the video, what is the person engaged in?",kneading dough,kneading dough,kneading dough,kneading dough
+correct,q0170,1054717541,action,What activity is the person involved in?,kneading dough,kneading dough,kneading dough,kneading dough
+correct,q0171,1054717541,action,What action is demonstrated by the person?,kneading dough,kneading dough,kneading dough,kneading dough
+correct,q0172,1054717541,speed,How is the video playing?,in slow motion,in slow motion,in slow motion,in slow motion
+correct,q0173,1054717541,speed,What is the tempo of the video playback?,slow,slow,slow,slow
+correct,q0175,1054717541,speed,What is the relative speed of the video compared to real-time?,slower,slower,slower,slower
+correct,q0184,1059462749,action,Which action is being performed by the person?,climbing down a ladder,climbing down a ladder,climbing down a ladder,climbing down a ladder
+correct,q0185,1059462749,action,What activity is taking place with the person?,climbing down a ladder,climbing down a ladder,climbing down a ladder,climbing down a ladder
+correct,q0186,1059462749,action,What is the main action of the person in the video?,climbing down a ladder,climbing down a ladder,climbing down a ladder,climbing down a ladder
+correct,q0187,1059462749,action,Which of the following actions is being demonstrated by the person?,climbing down a ladder,climbing down a ladder,climbing down a ladder,climbing down a ladder
+correct,q0190,1059462749,direction,"From a higher point to a lower point, the person is:",descending,descending,descending,descending
+correct,q0196,1077590324,action,What is the woman doing in the video?,doing laundry,doing laundry,doing laundry,doing laundry
+correct,q0197,1077590324,action,What activity is the woman engaged in?,doing laundry,doing laundry,doing laundry,doing laundry
+correct,q0198,1077590324,action,Which action is the woman performing?,doing laundry,doing laundry,doing laundry,doing laundry
+correct,q0199,1077590324,action,What task is the woman involved in?,doing laundry,doing laundry,doing laundry,doing laundry
+correct,q0200,1077590324,action,Which action is depicted in the video?,doing laundry,doing laundry,doing laundry,doing laundry
+correct,q0201,1077590324,speed,What is the speed of the entire video?,normal speed,normal speed,normal speed,normal speed
+correct,q0207,1040541401,action,What are the children doing?,doing chemical experiments,doing chemical experiments,doing chemical experiments,doing chemical experiments
+correct,q0208,1040541401,action,What activities are the children engaged in?,doing chemical experiments,doing chemical experiments,doing chemical experiments,doing chemical experiments
+correct,q0209,1040541401,action,Which action are the children involved in?,doing chemical experiments,doing chemical experiments,doing chemical experiments,doing chemical experiments
+correct,q0210,1040541401,action,What is the main action performed by the children?,doing chemical experiments,doing chemical experiments,doing chemical experiments,doing chemical experiments
+correct,q0211,1040541401,action,In which activity are the children participating?,doing chemical experiments,doing chemical experiments,doing chemical experiments,doing chemical experiments
+correct,q0218,1064645467,action,What is the man doing?,exercising,exercising,exercising,exercising
+correct,q0219,1064645467,action,Which activity is the man engaged in?,doing exercise,doing exercise,doing exercise,doing exercise
+correct,q0220,1064645467,action,"In the video, what is the man involved in?",exercising intensively,exercising intensively,exercising intensively,exercising intensively
+correct,q0221,1064645467,action,What activity is the man participating in?,exercising,exercising,exercising,exercising
+correct,q0228,1064645467,order,When does the man jump up to grab the bar?,after taking off his jacket,after taking off his jacket,after taking off his jacket,after taking off his jacket
+correct,q0229,1064645467,order,How does the man perform the actions?,he takes off his jacket and then jumps up to grab the bar with his hands,he takes off his jacket and then jumps up to grab the bar with his hands,he takes off his jacket and then jumps up to grab the bar with his hands,he takes off his jacket and then jumps up to grab the bar with his hands
+correct,q0232,1088279109,direction,What is the direction of the elevator's movement?,ascending,ascending,ascending,ascending
+correct,q0243,1105233293,action,What are the people doing in the video?,playing basketball,playing basketball,playing basketball,playing basketball
+correct,q0244,1105233293,action,What activity are the people engaged in?,playing basketball,playing basketball,playing basketball,playing basketball
+correct,q0245,1105233293,action,Which sport are the people participating in?,playing basketball,playing basketball,playing basketball,playing basketball
+correct,q0246,1105233293,action,What is the action of the people in the footage?,playing basketball,playing basketball,playing basketball,playing basketball
+correct,q0247,1105233293,action,"In the video, what are the people actively involved in?",playing basketball,playing basketball,playing basketball,playing basketball
+correct,q0253,1105233293,order,What is the order of events in the video?,Passing the ball to each other and then shooting the basketball,Passing the ball to each other and then shooting the basketball,Passing the ball to each other and then shooting the basketball,Passing the ball to each other and then shooting the basketball
+correct,q0254,1105233293,order,What is the sequence of actions performed by the players?,Passing the ball to each other and then shooting the basketball,Passing the ball to each other and then shooting the basketball,Passing the ball to each other and then shooting the basketball,Passing the ball to each other and then shooting the basketball
+correct,q0255,1105233293,order,Arrange the events involving the players in the correct order.,"passing the ball to each other, shooting the basketball","passing the ball to each other, shooting the basketball","passing the ball to each other, shooting the basketball","passing the ball to each other, shooting the basketball"
+correct,q0256,1077146132,action,What is the woman doing in the video?,waking up,waking up,waking up,waking up
+correct,q0257,1077146132,action,What action is the woman performing?,waking up,waking up,waking up,waking up
+correct,q0258,1077146132,action,Which of the following actions is the woman engaged in?,waking up,waking up,waking up,waking up
+correct,q0259,1077146132,action,"In the video, what is the woman's activity?",waking up,waking up,waking up,waking up
+correct,q0260,1077146132,action,What action is depicted in the video?,waking up,waking up,waking up,waking up
+correct,q0262,1077146132,order,Which event occurs after getting out of bed?,Opening the curtains,Opening the curtains,Opening the curtains,Opening the curtains
+correct,q0263,1077146132,order,What is the last event to occur?,Opening the curtains,Opening the curtains,Opening the curtains,Opening the curtains
+correct,q0264,1077146132,attribute_change,What is happening to the video?,turning brighter,turning brighter,turning brighter,turning brighter
+correct,q0265,1077146132,attribute_change,How does the video change in terms of brightness?,increasing,increasing,increasing,increasing
+correct,q0266,1077146132,attribute_change,What is occurring with the video's attribute?,getting brighter,getting brighter,getting brighter,getting brighter
+correct,q0270,1096612823,action,"In the video, what can be observed about the car's movement?",driving on the road,driving on the road,driving on the road,driving on the road
+correct,q0271,1096612823,action,What is happening to the car?,driving on the road,driving on the road,driving on the road,driving on the road
+correct,q0272,1096612823,action,What is the car doing in the scene?,driving on the road,driving on the road,driving on the road,driving on the road
+correct,q0273,1096612823,direction,What is happening to the video?,zooming in,zooming in,zooming in,zooming in
+correct,q0274,1096612823,direction,What is the direction of the video?,zooming in,zooming in,zooming in,zooming in
+correct,q0307,1059632327,direction,Which direction does the tennis ball move in?,bouncing up and down,bouncing up and down,bouncing up and down,bouncing up and down
+correct,q0333,23391142,action,What are the people doing in the video?,playing badminton,playing badminton,playing badminton,playing badminton
+correct,q0334,23391142,action,What activity are the people engaged in?,playing badminton,playing badminton,playing badminton,playing badminton
+correct,q0335,23391142,action,Which of the following activities are the people participating in?,playing badminton,playing badminton,playing badminton,playing badminton
+correct,q0336,23391142,action,What action can be seen in the video?,playing badminton,playing badminton,playing badminton,playing badminton
+correct,q0337,23391142,action,What is happening in the video?,playing badminton,playing badminton,playing badminton,playing badminton
+correct,q0338,23391142,direction,What direction is the video panning?,To the right,To the right,To the right,To the right
+correct,q0339,23391142,direction,What is the movement of the video?,Panning to the right,Panning to the right,Panning to the right,Panning to the right
+correct,q0340,23391142,direction,Which way is the scene shifting?,Panning to the right,Panning to the right,Panning to the right,Panning to the right
+correct,q0341,23391142,speed,What is the speed of the video?,slow motion,slow motion,slow motion,slow motion
+correct,q0342,23391142,speed,How fast is the video playing?,slowly,slowly,slowly,slowly
+correct,q0343,23391142,speed,Which speed mode is applied to the video?,slow motion,slow motion,slow motion,slow motion
+correct,q0344,23391142,speed,What is the video playback rate?,slow,slow,slow,slow
+correct,q0346,1078368947,action,What is the woman doing in the bathroom?,reading a book while taking a bath,reading a book while taking a bath,reading a book while taking a bath,reading a book while taking a bath
+correct,q0347,1078368947,action,What activity is the woman engaged in?,reading a book while taking a bath,reading a book while taking a bath,reading a book while taking a bath,reading a book while taking a bath
+correct,q0348,1078368947,action,Which of the following actions is the woman involved in?,reading a book while taking a bath,reading a book while taking a bath,reading a book while taking a bath,reading a book while taking a bath
+correct,q0364,1069717165,order,What does the woman do after shaking her heads?,nodding her head,nodding her head,nodding her head,nodding her head
+correct,q0366,1041584314,order,In what order does the man's expression change?,"Showing a serious expression, then smiling","Showing a serious expression, then smiling","Showing a serious expression, then smiling","Showing a serious expression, then smiling"
+correct,q0368,1041584314,order,How did the man's facial expressions change over time?,from serious to smiling,from serious to smiling,from serious to smiling,from serious to smiling
+correct,q0371,1067427023,speed,In what manner is the video progressing?,sped up,sped up,sped up,sped up
+correct,q0373,1067427023,attribute_change,What change is occurring to the snow particles?,decreasing in size,decreasing in size,decreasing in size,decreasing in size
+correct,q0374,1067427023,attribute_change,"In the given scenario, what is the primary attribute change experienced by the snow particles?",melting,melting,melting,melting
+correct,q0380,1106668103,direction,How would you describe the primary trajectory in the video?,moving forward,moving forward,moving forward,moving forward
+correct,q0390,1057163434,direction,What is the chef doing with the bread?,putting it on top of the burger,putting it on top of the burger,putting it on top of the burger,putting it on top of the burger
+correct,q0391,1057163434,direction,Which direction is the chef moving the bread?,putting it on top of the burger,putting it on top of the burger,putting it on top of the burger,putting it on top of the burger
+correct,q0392,1057163434,direction,Which action is the chef performing with the bread?,putting it on top of the burger,putting it on top of the burger,putting it on top of the burger,putting it on top of the burger
+correct,q0393,1085910917,action,What is the woman doing in the video?,drinking,drinking,drinking,drinking
+correct,q0394,1085910917,action,What activity is the woman engaged in?,drinking,drinking,drinking,drinking
+correct,q0395,1085910917,action,"In the video, what is the action performed by the woman?",drinking,drinking,drinking,drinking
+correct,q0396,1085910917,action,What behavior is exhibited by the woman?,drinking,drinking,drinking,drinking
+correct,q0397,1085910917,action,Which of the following actions is being carried out by the woman?,drinking,drinking,drinking,drinking
+correct,q0398,1085910917,order,In what sequence do the events occur in the video?,drinking a glass of water and then turning back,drinking a glass of water and then turning back,drinking a glass of water and then turning back,drinking a glass of water and then turning back
+correct,q0399,1085910917,order,What is the first event that happened?,drinking a glass of water,drinking a glass of water,drinking a glass of water,drinking a glass of water
+correct,q0401,1058907236,action,What is the squirrel doing in the park?,Foraging,Foraging,Foraging,Foraging
+correct,q0402,1058907236,action,What action is the squirrel performing?,Foraging for nuts,Foraging for nuts,Foraging for nuts,Foraging for nuts
+correct,q0403,1058907236,action,What is the main activity of the squirrel?,Foraging for nuts,Foraging for nuts,Foraging for nuts,Foraging for nuts
+correct,q0404,1058907236,order,What is the correct order of the events?,Picking up a nut followed by turning back,Picking up a nut followed by turning back,Picking up a nut followed by turning back,Picking up a nut followed by turning back
+correct,q0407,1058907236,order,Which event happens before the other?,Picking up a nut,Picking up a nut,Picking up a nut,Picking up a nut
+correct,q0418,1067268406,speed,How does the car's speed compare to the camera's speed?,It is faster.,It is faster.,It is faster.,It is faster.
+correct,q0436,1086820415,direction,Which direction does the large wave move in the video?,vertically towards the bottom of the screen,vertically towards the bottom of the screen,vertically towards the bottom of the screen,vertically towards the bottom of the screen
+correct,q0438,1081513610,action,What is the man doing in the video?,discussing,discussing,discussing,discussing
+correct,q0439,1081513610,action,What action is the man performing?,discussing,discussing,discussing,discussing
+correct,q0440,1081513610,action,Which activity is the man engaged in?,discussing,discussing,discussing,discussing
+correct,q0441,1081513610,action,What is the man occupied with?,discussing,discussing,discussing,discussing
+correct,q0442,1081513610,action,What does the man participate in?,discussing,discussing,discussing,discussing
+correct,q0443,1073831006,action,What are the zebras doing in the video?,running,running,running,running
+correct,q0444,1073831006,action,Which of the following actions are the zebras performing?,running,running,running,running
+correct,q0445,1073831006,action,"In the video, what can we see the zebras doing?",running,running,running,running
+correct,q0448,1073831006,direction,Which direction are the zebras heading?,rightward,rightward,rightward,rightward
+correct,q0450,1073831006,speed,How fast is the video playing?,slow motion,slow motion,slow motion,slow motion
+correct,q0451,1073831006,speed,Which option describes the rate at which the video is playing?,slow motion,slow motion,slow motion,slow motion
+correct,q0452,1069338034,action,What are the elephants doing in the video?,eating and drinking,eating and drinking,eating and drinking,eating and drinking
+correct,q0455,1076880707,action,What is the bear doing near the tree?,scratching against a tree,scratching against a tree,scratching against a tree,scratching against a tree
+correct,q0456,1076880707,action,What activity is the bear engaged in?,scratching against a tree,scratching against a tree,scratching against a tree,scratching against a tree
+correct,q0478,1104673225,action,What is the woman doing in the video?,eating salad,eating salad,eating salad,eating salad
+correct,q0479,1104673225,action,What activity is the woman engaged in?,eating salad,eating salad,eating salad,eating salad
+correct,q0480,1104673225,action,Which action is the woman involved in?,eating salad,eating salad,eating salad,eating salad
+correct,q0490,3411806181,action,What is the person doing in the video?,recharging an electric vehicle,recharging an electric vehicle,recharging an electric vehicle,recharging an electric vehicle
+correct,q0491,3411806181,action,What activity is the person engaged in?,recharging an EV,recharging an EV,recharging an EV,recharging an EV
+correct,q0492,3411806181,action,Which of the following actions is the person involved in?,recharging an electric vehicle,recharging an electric vehicle,recharging an electric vehicle,recharging an electric vehicle
+correct,q0493,3411806181,direction,Which direction is the person moving the charging gun?,Towards the car,Towards the car,Towards the car,Towards the car
+correct,q0494,3411806181,direction,What action is the person performing on the charging gun?,plugging it into the car,plugging it into the car,plugging it into the car,plugging it into the car
+correct,q0495,3411806181,direction,Towards which side is the person moving the charging gun?,the car,the car,the car,the car
+correct,q0502,1096238125,action,What are the man and woman doing in the video?,lifting weights,lifting weights,lifting weights,lifting weights
+correct,q0503,1096238125,action,How would you describe the action performed by the man and woman?,lifting kettlebell,lifting kettlebell,lifting kettlebell,lifting kettlebell
+correct,q0504,1096238125,action,Which activity are the man and woman engaged in?,lifting kettlebell,lifting kettlebell,lifting kettlebell,lifting kettlebell
+correct,q0506,1096238125,speed,"In terms of speed, how does the man compare to the woman while lifting the kettlebell?",Approximately the same,Approximately the same,Approximately the same,Approximately the same
+correct,q0508,1103088481,action,What is the person doing in the market?,buying vegetables,buying vegetables,buying vegetables,buying vegetables
+correct,q0509,1103088481,action,What activity is the person engaged in at the grocery store?,buying vegetables,buying vegetables,buying vegetables,buying vegetables
+correct,q0510,1103088481,action,What is the individual doing in the video?,buying vegetables,buying vegetables,buying vegetables,buying vegetables
+correct,q0512,1103088481,order,In what sequence are the vegetables being placed in the trolley?,"First, a green vegetables and then a black vegetables","First, a green vegetables and then a black vegetables","First, a green vegetables and then a black vegetables","First, a green vegetables and then a black vegetables"
+correct,q0532,1099360359,speed,Which train drives faster?,The train further away from the screen,The train further away from the screen,The train further away from the screen,The train further away from the screen
+correct,q0533,1099360359,speed,What is the relative speed between the two trains?,The train further away from the screen drives faster,The train further away from the screen drives faster,The train further away from the screen drives faster,The train further away from the screen drives faster
+correct,q0535,1098970151,action,What is the cat doing in the video?,licking its paw,licking its paw,licking its paw,licking its paw
+correct,q0536,1098970151,action,Which body part of the cat is it licking?,paws,paws,paws,paws
+correct,q0537,1098970151,action,What is the cat doing with its paw?,licking its paw,licking its paw,licking its paw,licking its paw
+correct,q0580,1107034223,action,What is the bear doing in the river?,catching fishes,catching fishes,catching fishes,catching fishes
+correct,q0581,1107034223,action,Which activity is the bear engaged in?,fishing,fishing,fishing,fishing
+correct,q0582,1107034223,action,What is the main action of the bear?,catching fishes,catching fishes,catching fishes,catching fishes
+correct,q0583,1107034223,order,What is the order of events involving the bear?,Catching a fish and then turning back,Catching a fish and then turning back,Catching a fish and then turning back,Catching a fish and then turning back
+correct,q0584,1107034223,order,What was the sequential arrangement of events for the bear?,Catching a fish and then turning back,Catching a fish and then turning back,Catching a fish and then turning back,Catching a fish and then turning back
+correct,q0585,1107034223,order,Which event happens first about the bear?,Catching a fish,Catching a fish,Catching a fish,Catching a fish
+correct,q0589,1094782389,action,What action is the dog performing in the video?,Giving a high five to a woman,Giving a high five to a woman,Giving a high five to a woman,Giving a high five to a woman
+correct,q0590,1094782389,action,What activity is the dog engaged in?,Giving a high five to a woman,Giving a high five to a woman,Giving a high five to a woman,Giving a high five to a woman
+correct,q0591,1094782389,action,Which action did the dog execute?,Giving a high five to the woman,Giving a high five to the woman,Giving a high five to the woman,Giving a high five to the woman
+correct,q0595,1043487715,action,What are the children doing in the video?,diving into water,diving into water,diving into water,diving into water
+correct,q0596,1043487715,action,Which activity can be seen in the video involving the children?,diving into water,diving into water,diving into water,diving into water
+correct,q0597,1043487715,action,What is the primary action performed by the children?,diving into water,diving into water,diving into water,diving into water
+correct,q0598,1043487715,order,What is the order of events in the video involving the children?,diving into water and then making gestures to the camera,diving into water and then making gestures to the camera,diving into water and then making gestures to the camera,diving into water and then making gestures to the camera
+correct,q0599,1043487715,order,What are the children doing first in the video?,diving into water,diving into water,diving into water,diving into water
+correct,q0600,1043487715,order,Which event happens secondly in the video featuring the children?,making gestures to the camera,making gestures to the camera,making gestures to the camera,making gestures to the camera
+correct,q0610,1017768724,direction,What is the direction of the person's movement?,moving rightwards,moving rightwards,moving rightwards,moving rightwards
+correct,q0613,1106280325,action,What is the woman doing?,reading book,reading book,reading book,reading book
+correct,q0614,1106280325,action,What activity is the woman engaged in?,reading book,reading book,reading book,reading book
+correct,q0615,1106280325,action,What can be seen in the video?,woman reading book on the grass,woman reading book on the grass,woman reading book on the grass,woman reading book on the grass
+correct,q0616,1106280325,order,What is the order of events in the video?,"A girl is shown reading a book, then a body of water is shown","A girl is shown reading a book, then a body of water is shown","A girl is shown reading a book, then a body of water is shown","A girl is shown reading a book, then a body of water is shown"
+correct,q0617,1106280325,order,What happens first in the video?,A girl is shown reading a book,A girl is shown reading a book,A girl is shown reading a book,A girl is shown reading a book
+correct,q0622,15695290,action,What is the person doing?,drawing a picture,drawing a picture,drawing a picture,drawing a picture
+correct,q0623,15695290,action,What activity is the person engaged in?,drawing a picture,drawing a picture,drawing a picture,drawing a picture
+correct,q0624,15695290,action,What is the main task of the person?,drawing a picture,drawing a picture,drawing a picture,drawing a picture
+correct,q0626,15695290,order,Which event occurs before the other in the video?,The house being drawn occurs before the family of people being drawn,The house being drawn occurs before the family of people being drawn,The house being drawn occurs before the family of people being drawn,The house being drawn occurs before the family of people being drawn
+correct,q0632,1021488277,direction,What action is taking place in the video?,The pineapple is being picked up by a person.,The pineapple is being picked up by a person.,The pineapple is being picked up by a person.,The pineapple is being picked up by a person.
+correct,q0634,1106899445,action,What action is the person performing with the toothbrush?,squeezing out toothpaste on the toothbrush,squeezing out toothpaste on the toothbrush,squeezing out toothpaste on the toothbrush,squeezing out toothpaste on the toothbrush
+correct,q0635,1106899445,action,What is the main action of the person in the video?,squeezing out toothpaste on a toothbrush,squeezing out toothpaste on a toothbrush,squeezing out toothpaste on a toothbrush,squeezing out toothpaste on a toothbrush
+correct,q0636,1106899445,action,What happens in the video?,toothpaste being squeezed on a toothbrush,toothpaste being squeezed on a toothbrush,toothpaste being squeezed on a toothbrush,toothpaste being squeezed on a toothbrush
+correct,q0644,1100397435,action,What action does the person perform?,starts the robot vacuum cleaner,starts the robot vacuum cleaner,starts the robot vacuum cleaner,starts the robot vacuum cleaner
+correct,q0645,1100397435,action,What activity does the person engage in?,starts the robot vacuum cleaner,starts the robot vacuum cleaner,starts the robot vacuum cleaner,starts the robot vacuum cleaner
+correct,q0646,1100397435,direction,What direction is the robot vacuum cleaner moving in the video?,to the right side of the screen,to the right side of the screen,to the right side of the screen,to the right side of the screen
+correct,q0648,1100397435,direction,Where is the robot vacuum cleaner heading?,to the right side of the screen,to the right side of the screen,to the right side of the screen,to the right side of the screen
+correct,q0651,1100397435,order,What happens second in the video?,The robot vacuum cleaner starts moving,The robot vacuum cleaner starts moving,The robot vacuum cleaner starts moving,The robot vacuum cleaner starts moving
+correct,q0652,1108534143,direction,What is the puppy doing in the video?,walking out of a wigwam,walking out of a wigwam,walking out of a wigwam,walking out of a wigwam
+correct,q0653,1108534143,direction,In which direction is the puppy moving?,walking out of a wigwam,walking out of a wigwam,walking out of a wigwam,walking out of a wigwam
+correct,q0654,1108534143,direction,What action is the puppy taking?,walking out of a wigwam,walking out of a wigwam,walking out of a wigwam,walking out of a wigwam
+correct,q0655,1034049020,action,What is the woman doing in the video?,painting a wall while walking,painting a wall while walking,painting a wall while walking,painting a wall while walking
+correct,q0656,1034049020,action,What activity is taking place in the video?,a girl painting a wall while walking,a girl painting a wall while walking,a girl painting a wall while walking,a girl painting a wall while walking
+correct,q0657,1034049020,action,Which of the following actions is the woman performing?,painting a wall while walking,painting a wall while walking,painting a wall while walking,painting a wall while walking
+correct,q0658,1034049020,order,What is the order of events?,"Painting a wall while walking, then turning back","Painting a wall while walking, then turning back","Painting a wall while walking, then turning back","Painting a wall while walking, then turning back"
+correct,q0659,1034049020,order,In which order are the events occurring?,"Painting a wall while walking, then turning back","Painting a wall while walking, then turning back","Painting a wall while walking, then turning back","Painting a wall while walking, then turning back"
+correct,q0666,1047368344,order,What is the sequence of actions performed by the girl?,"taking off clothes, putting on clothes, jumping into water","taking off clothes, putting on clothes, jumping into water","taking off clothes, putting on clothes, jumping into water","taking off clothes, putting on clothes, jumping into water"
+correct,q0670,1100074677,order,What is the order of the events performed by the person?,writing something on the paper note and then standing the paper note up,writing something on the paper note and then standing the paper note up,writing something on the paper note and then standing the paper note up,writing something on the paper note and then standing the paper note up
+correct,q0718,1054494542,attribute_change,What is happening to the background?,changing from pink to blue,changing from pink to blue,changing from pink to blue,changing from pink to blue
+correct,q0719,1054494542,attribute_change,How is the background transforming?,turning blue,turning blue,turning blue,turning blue
+correct,q0720,1054494542,attribute_change,What is the main change occurring in the background?,changing from pink to blue,changing from pink to blue,changing from pink to blue,changing from pink to blue
+correct,q0733,1086286649,action,What are the armored vehicles doing in the video?,Driving,Driving,Driving,Driving
+correct,q0734,1086286649,action,How are the armored vehicles moving?,Driving,Driving,Driving,Driving
+correct,q0735,1086286649,action,What is the main action performed by the armored vehicles?,Driving,Driving,Driving,Driving
+correct,q0736,1086286649,direction,Which way are the armored vehicles moving from the camera's point of view?,Right to left,Right to left,Right to left,Right to left
+correct,q0738,1086286649,direction,How are the armored vehicles proceeding?,From right to left,From right to left,From right to left,From right to left
+correct,q0739,1086286649,speed,How are the armored vehicles moving?,Slowly,Slowly,Slowly,Slowly
+correct,q0740,1086286649,speed,What is the pace of the armored vehicles?,Slow,Slow,Slow,Slow
+correct,q0751,3406661033,action,What is the man doing in the video?,propelling himself forward in wheelchair,propelling himself forward in wheelchair,propelling himself forward in wheelchair,swimming
+correct,q0752,3406661033,action,Which action is the man performing?,propelling himself forward in wheelchair,propelling himself forward in wheelchair,propelling himself forward in wheelchair,propelling himself forward in wheelchair
+correct,q0753,3406661033,action,How is the man moving?,propelling himself forward in wheelchair,propelling himself forward in wheelchair,propelling himself forward in wheelchair,propelling himself forward in wheelchair
+correct,q0756,3406661033,order,Which action did the man perform first?,Propelling himself forward in wheelchair,Propelling himself forward in wheelchair,Propelling himself forward in wheelchair,Propelling himself forward in wheelchair
+correct,q0763,3405120819,action,What is the chef doing?,shaping dough,shaping dough,shaping dough,shaping dough
+correct,q0764,3405120819,action,What action is the chef performing?,shaping dough,shaping dough,shaping dough,shaping dough
+correct,q0765,3405120819,action,Which activity is the chef engaging in?,shaping dough,shaping dough,shaping dough,shaping dough
+correct,q0767,3405120819,order,What is the chef doing first in the video?,shaping dough,shaping dough,shaping dough,shaping dough
+correct,q0768,3405120819,order,What is happening in the second part of the video?,the chef is smiling at the camera,the chef is smiling at the camera,the chef is smiling at the camera,the chef is smiling at the camera
+correct,q0769,3405088753,action,What is the woman doing in the video?,buying bread,buying bread,buying bread,buying bread
+correct,q0770,3405088753,action,What action is the woman performing in the video?,buying bread,buying bread,buying bread,buying bread
+correct,q0771,3405088753,action,What activity is the woman engaged in?,buying bread,buying bread,buying bread,buying bread
+correct,q0775,3401191309,action,What is the athletic man doing in the video?,taking off prosthetic running blade,taking off prosthetic running blade,taking off prosthetic running blade,taking off prosthetic running blade
+correct,q0778,21218935,action,What is the woman doing?,exercising,exercising,exercising,exercising
+correct,q0779,21218935,action,Which activity is the woman engaged in?,exercising,exercising,exercising,exercising
+correct,q0780,21218935,action,"In the video, what action is the woman performing?",exercising,exercising,exercising,exercising
+correct,q0781,21218935,order,What is the order of events for the woman?,doing push ups and then smiling at the camera,doing push ups and then smiling at the camera,doing push ups and then smiling at the camera,doing push ups and then smiling at the camera
+correct,q0782,21218935,order,In which order does the woman perform the actions?,doing push ups and then smiling at the camera,doing push ups and then smiling at the camera,doing push ups and then smiling at the camera,doing push ups and then smiling at the camera
+correct,q0783,21218935,order,What is the arrangement of events for the woman?,doing push ups and then smiling at the camera,doing push ups and then smiling at the camera,doing push ups and then smiling at the camera,doing push ups and then smiling at the camera
+correct,q0784,5395244,action,What is the woman doing near the creek?,walking across the pebble creek,walking across the pebble creek,walking across the pebble creek,walking across the pebble creek
+correct,q0785,5395244,action,How is the woman interacting with the creek?,walking across it,walking across it,walking across it,walking across it
+correct,q0786,5395244,action,What activity is the woman engaged in at the moment?,walking across the pebble creek,walking across the pebble creek,walking across the pebble creek,walking across the pebble creek
+correct,q0787,1037628617,action,What is the person doing?,clicking button and rolling wheel on a mouse,clicking button and rolling wheel on a mouse,clicking button and rolling wheel on a mouse,clicking button and rolling wheel on a mouse
+correct,q0788,1037628617,action,What is the person's action in the video?,clicking button and rolling wheel on a mouse,clicking button and rolling wheel on a mouse,clicking button and rolling wheel on a mouse,clicking button and rolling wheel on a mouse
+correct,q0789,1037628617,action,"In the video, what is the person engaged in?",clicking button and rolling wheel on a mouse,clicking button and rolling wheel on a mouse,clicking button and rolling wheel on a mouse,clicking button and rolling wheel on a mouse
+correct,q0790,1066801717,action,What is the woman doing in the video?,arranging bouquet of daffodils,arranging bouquet of daffodils,arranging bouquet of daffodils,arranging bouquet of daffodils
+correct,q0791,1066801717,action,Which action is being performed by the woman?,arranging bouquet of daffodils,arranging bouquet of daffodils,arranging bouquet of daffodils,arranging bouquet of daffodils
+correct,q0792,1066801717,action,What activity can be seen in the video involving the woman?,arranging bouquet of daffodils,arranging bouquet of daffodils,arranging bouquet of daffodils,arranging bouquet of daffodils
+correct,q0793,1088428381,action,What is the woman doing in the video?,opening a gift box,opening a gift box,opening a gift box,opening a gift box
+correct,q0794,1088428381,action,What action is the woman performing?,opening a gift box,opening a gift box,opening a gift box,opening a gift box
+correct,q0795,1088428381,action,"In the video, what action can be observed from the woman?",opening a gift box,opening a gift box,opening a gift box,opening a gift box
+correct,q0796,1069593640,action,What is the woman doing in the video?,putting a towel on her neck,putting a towel on her neck,putting a towel on her neck,putting a towel on her neck
+correct,q0797,1069593640,action,What action is being performed by the woman?,putting a towel on her neck,putting a towel on her neck,putting a towel on her neck,putting a towel on her neck
+correct,q0798,1069593640,action,Which of the following actions is shown in the video?,putting a towel on her neck,putting a towel on her neck,putting a towel on her neck,putting a towel on her neck
+correct,q0802,15439453,action,What activities are being performed simultaneously in the video?,Tango dancing and playing saxophone,Tango dancing and playing saxophone,Tango dancing and playing saxophone,Tango dancing and playing saxophone
+correct,q0803,15439453,action,Which two actions are depicted in the video?,Tango dancing and playing saxophone,Tango dancing and playing saxophone,Tango dancing and playing saxophone,Tango dancing and playing saxophone
+correct,q0804,15439453,action,Who is playing saxophone in the video?,A girl,A girl,A girl,A girl
+correct,q0805,1107947873,action,What is the doctor doing in the scenario?,giving medicine to a patient,giving medicine to a patient,giving medicine to a patient,giving medicine to a patient
+correct,q0806,1107947873,action,What is the primary role of the doctor in the scene?,giving medicine to a patient,giving medicine to a patient,giving medicine to a patient,giving medicine to a patient
+correct,q0807,1107947873,action,Which activity can be seen in the video involving the doctor?,giving medicine to a patient,giving medicine to a patient,giving medicine to a patient,giving medicine to a patient
+correct,q0808,1081194848,action,What is the researcher doing in the video?,teaching children how to dissect a frog,teaching children how to dissect a frog,teaching children how to dissect a frog,teaching children how to dissect a frog
+correct,q0809,1081194848,action,What activity are the people engaged in?,dissect a frog,dissect a frog,dissect a frog,dissect a frog
+correct,q0810,1081194848,action,What task is the researcher performing with the children?,dissect a frog,dissect a frog,dissect a frog,dissect a frog
+correct,q0811,1091526823,action,What is happening to the hand in the video?,turning over pages of a book,turning over pages of a book,turning over pages of a book,turning over pages of a book
+correct,q0812,1091526823,action,What action is the hand performing?,turning over pages of a book,turning over pages of a book,turning over pages of a book,turning over pages of a book
+correct,q0813,1091526823,action,What is the hand doing?,turning over pages of a book,turning over pages of a book,turning over pages of a book,turning over pages of a book
+correct,q0817,1104663381,action,What is the man doing in the video?,stretching a pizza dough,stretching a pizza dough,stretching a pizza dough,stretching a pizza dough
+correct,q0818,1104663381,action,What activity is the man engaged in while being filmed?,stretching a pizza dough,stretching a pizza dough,stretching a pizza dough,stretching a pizza dough
+correct,q0819,1104663381,action,What is the man's action depicted in the video?,stretching a pizza dough,stretching a pizza dough,stretching a pizza dough,stretching a pizza dough
+correct,q0820,1104663381,direction,What is the direction in which the pizza dough is rotating?,counter-clockwise,counter-clockwise,counter-clockwise,counter-clockwise
+correct,q0821,1104663381,direction,In what direction is the pizza dough moving?,rotating counter-clockwise,rotating counter-clockwise,rotating counter-clockwise,rotating counter-clockwise
+correct,q0823,22100041,action,What is the woman doing in the video?,doing an invitation gesture,doing an invitation gesture,doing an invitation gesture,doing an invitation gesture
+correct,q0824,22100041,action,Which action is the woman performing?,doing an invitation gesture,doing an invitation gesture,doing an invitation gesture,doing an invitation gesture
+correct,q0825,22100041,action,"When captured on video, what action is the woman engaged in?",doing an invitation gesture,doing an invitation gesture,doing an invitation gesture,doing an invitation gesture
+correct,q0826,1103623921,action,What is the man doing in the video?,playing pool,playing pool,playing pool,playing pool
+correct,q0827,1103623921,action,What activity is the man engaged in?,playing pool,playing pool,playing pool,playing pool
+correct,q0828,1103623921,action,Which action is the man performing?,playing pool,playing pool,playing pool,playing pool
+correct,q0835,1064310466,action,What is the man doing?,peeling cocoa seeds,peeling cocoa seeds,peeling cocoa seeds,peeling cocoa seeds
+correct,q0836,1064310466,action,Which activity is the man involved in?,peeling cocoa seeds,peeling cocoa seeds,peeling cocoa seeds,peeling cocoa seeds
+correct,q0837,1064310466,action,What action is the man performing?,peeling cocoa seeds,peeling cocoa seeds,peeling cocoa seeds,peeling cocoa seeds
+correct,q0841,1106087175,action,What is the man doing in the video?,drawing on a white sneaker,drawing on a white sneaker,drawing on a white sneaker,drawing on a white sneaker
+correct,q0844,13324343,order,What is the order of events in the video?,Man tying his shoelaces and then gliding on the skateboard,Man tying his shoelaces and then gliding on the skateboard,Man tying his shoelaces and then gliding on the skateboard,Man tying his shoelaces and then gliding on the skateboard
+correct,q0845,13324343,order,In which sequence does the man perform the actions?,tying his shoelaces and then gliding on the skateboard,tying his shoelaces and then gliding on the skateboard,tying his shoelaces and then gliding on the skateboard,tying his shoelaces and then gliding on the skateboard
+correct,q0846,13324343,order,What is the correct order of actions by the man?,tying his shoelaces and then gliding on the skateboard,tying his shoelaces and then gliding on the skateboard,tying his shoelaces and then gliding on the skateboard,tying his shoelaces and then gliding on the skateboard
+correct,q0848,1083624811,action,Which action is the woman carrying out?,performing alternating leg lift plank,performing alternating leg lift plank,performing alternating leg lift plank,performing alternating leg lift plank
+correct,q0850,1014976360,order,What is the order of events for the man?,looking at his phone and then taking off his glasses,looking at his phone and then taking off his glasses,looking at his phone and then taking off his glasses,looking at his phone and then taking off his glasses
+correct,q0853,18416608,order,In which order does the woman perform the actions?,"sampling water in a bottle first, then operating her tablet","sampling water in a bottle first, then operating her tablet","sampling water in a bottle first, then operating her tablet","sampling water in a bottle first, then operating her tablet"
+correct,q0854,18416608,order,What is the first action that the woman does?,sampling water in a bottle,sampling water in a bottle,sampling water in a bottle,sampling water in a bottle
+correct,q0856,1061351290,order,What is the order of events in the video involving the woman?,touching her pregnant belly and then measuring her belly with a measuring tape,touching her pregnant belly and then measuring her belly with a measuring tape,touching her pregnant belly and then measuring her belly with a measuring tape,touching her pregnant belly and then measuring her belly with a measuring tape
+correct,q0857,1061351290,order,What sequence of actions does the woman follow in the video?,touching her pregnant belly and then measuring her belly with a measuring tape,touching her pregnant belly and then measuring her belly with a measuring tape,touching her pregnant belly and then measuring her belly with a measuring tape,touching her pregnant belly and then measuring her belly with a measuring tape
+correct,q0858,1061351290,order,In what order does the woman perform the actions in the video?,touching her pregnant belly and then measuring her belly with a measuring tape,touching her pregnant belly and then measuring her belly with a measuring tape,touching her pregnant belly and then measuring her belly with a measuring tape,touching her pregnant belly and then measuring her belly with a measuring tape
+correct,q0859,1066238617,action,What is the woman doing?,practising her punches,practising her punches,practising her punches,practising her punches
+correct,q0860,1066238617,action,What activity is the woman engaged in?,practising her punches,practising her punches,practising her punches,practising her punches
+correct,q0865,1065272113,action,What is the doctor doing to the woman?,giving her an injection,giving her an injection,giving her an injection,giving her an injection
+correct,q0866,1065272113,action,What action is the doctor performing on the woman?,giving an injection,giving an injection,giving an injection,giving an injection
+correct,q0867,1065272113,action,Which of the following actions is the doctor engaged in?,giving an injection,giving an injection,giving an injection,giving an injection
+correct,q0868,1072971926,action,What is the man doing with the pizza box?,opening the pizza box,opening the pizza box,opening the pizza box,opening the pizza box
+correct,q0869,1072971926,action,What action is being performed by the man?,opening the pizza box,opening the pizza box,opening the pizza box,opening the pizza box
+correct,q0871,3399348431,action,What is the person doing with the sauce?,squeezing it into a bowl of vegetables,squeezing it into a bowl of vegetables,squeezing it into a bowl of vegetables,squeezing it into a bowl of vegetables
+correct,q0872,3399348431,action,What is the video showing?,squeezing the sauce into a bowl of vegetables,squeezing the sauce into a bowl of vegetables,squeezing the sauce into a bowl of vegetables,squeezing the sauce into a bowl of vegetables
+correct,q0873,3399348431,action,What action is being performed with the sauce?,squeezing it into a bowl of vegetables,squeezing it into a bowl of vegetables,squeezing it into a bowl of vegetables,squeezing it into a bowl of vegetables
+correct,q0874,1025137214,action,What is the man doing?,smoking cigarette,smoking cigarette,smoking cigarette,smoking cigarette
+correct,q0875,1025137214,action,What action is the man engaged in?,smoking cigarette,smoking cigarette,smoking cigarette,smoking cigarette
+correct,q0876,1025137214,action,Which activity is the man involved in?,smoking cigarette,smoking cigarette,smoking cigarette,smoking cigarette
+correct,q0877,1033101626,action,What is the man doing?,playing instrument,playing instrument,playing instrument,playing instrument
+correct,q0878,1033101626,action,What activity is the man engaged in?,playing instrument,playing instrument,playing instrument,playing instrument
+correct,q0879,1033101626,action,Which action is the man performing?,playing instrument,playing instrument,playing instrument,playing instrument
+correct,q0880,9537677,action,What activity is the woman engaged in?,playing tablet,playing tablet,playing tablet,playing tablet
+correct,q0881,9537677,action,What is the woman's action in the video?,playing tablet,playing tablet,playing tablet,playing tablet
+correct,q0882,9537677,action,What is the main focus of the woman's attention?,playing tablet,playing tablet,playing tablet,playing tablet
+correct,q0883,1077388994,action,What action is the woman performing?,patting the baby,patting the baby,patting the baby,patting the baby
+correct,q0884,1077388994,action,What activity is the woman engaged in?,patting the baby,patting the baby,patting the baby,patting the baby
+correct,q0885,1077388994,action,Which of the following is the woman doing?,patting the baby,patting the baby,patting the baby,patting the baby
+correct,q0886,1037531786,action,What are the two men doing in the video?,boxing,boxing,boxing,boxing
+correct,q0887,1037531786,action,Which physical activity are the two men engaged in?,boxing,boxing,boxing,boxing
+correct,q0888,1037531786,action,What sport are the two men participating in?,boxing,boxing,boxing,boxing
+correct,q0889,1077275024,action,What is the girl doing in the video?,Clapping hands for a man playing ukulele,Clapping hands for a man playing ukulele,Clapping hands for a man playing ukulele,Clapping hands for a man playing ukulele
+correct,q0890,1077275024,action,What activity is the girl engaged in?,Clapping hands for a man playing ukulele,Clapping hands for a man playing ukulele,Clapping hands for a man playing ukulele,Clapping hands for a man playing ukulele
+correct,q0891,1077275024,action,What action is the girl performing?,Clapping hands for a man playing ukulele,Clapping hands for a man playing ukulele,Clapping hands for a man playing ukulele,Clapping hands for a man playing ukulele
+correct,q0892,1107180099,action,What are the women doing?,dancing,dancing,dancing,dancing
+correct,q0893,1107180099,action,Which activity are the women engaged in?,dancing,dancing,dancing,dancing
+correct,q0894,1107180099,action,What is the primary action of the group of women?,dancing,dancing,dancing,dancing
+correct,q0895,1049434159,action,What are the parents and daughter doing together?,playing video games,playing video games,playing video games,playing video games
+correct,q0896,1049434159,action,What activity are the parents and daughter engaged in?,playing video games,playing video games,playing video games,playing video games
+correct,q0897,1049434159,action,Which of the following actions are the parents and daughter involved in?,playing video games,playing video games,playing video games,playing video games
+correct,q0898,3402234027,action,What is the cat doing in the video?,eating food,eating food,eating food,eating food
+correct,q0899,3402234027,action,Which activity is the cat engaged in?,eating food,eating food,eating food,eating food
+correct,q0900,3402234027,action,What action is the cat performing?,eating food on the ground,eating food on the ground,eating food on the ground,eating food on the ground
+correct,q0901,1056491306,action,What are the passengers doing on the subway?,taking a seat on subway,taking a seat on subway,taking a seat on subway,taking a seat on subway
+correct,q0902,1056491306,action,What activity are the passengers engaged in while on the subway train?,taking a seat,taking a seat,taking a seat,taking a seat
+correct,q0903,1056491306,action,Which action are the passengers performing inside the subway?,taking a seat on subway,taking a seat on subway,taking a seat on subway,taking a seat on subway
+correct,q0904,1012085909,action,What are the people doing in the video?,pushing bikes up a hill,pushing bikes up a hill,pushing bikes up a hill,pushing bikes up a hill
+correct,q0905,1012085909,action,How are the people moving?,pushing bikes,pushing bikes,pushing bikes,pushing bikes
+correct,q0906,1012085909,action,What is the main activity of the people?,pushing bikes,pushing bikes,pushing bikes,pushing bikes
+correct,q0907,1079406734,action,What is the man doing to the car in the video?,washing the car,washing the car,washing the car,washing the car
+correct,q0908,1079406734,action,Which of the following actions is being performed by the man?,washing the car,washing the car,washing the car,washing the car
+correct,q0909,1079406734,action,"In the video, what activity is the man engaged in?",washing the car,washing the car,washing the car,washing the car
+correct,q0912,1022115337,order,Which event occurs second?,sending an air kiss,sending an air kiss,sending an air kiss,sending an air kiss
+correct,q0913,1071214909,action,What is the person doing on the wood surface?,drawing a cutting line,drawing a cutting line,drawing a cutting line,drawing a cutting line
+correct,q0914,1071214909,action,What is the action performed by the person?,drawing a cuttting line on a wood surface,drawing a cuttting line on a wood surface,drawing a cuttting line on a wood surface,drawing a cuttting line on a wood surface
+correct,q0915,1071214909,action,What is the video about?,drawing a cuttting line on a wood surface,drawing a cuttting line on a wood surface,drawing a cuttting line on a wood surface,drawing a cuttting line on a wood surface
+correct,q0916,1092065543,action,What is the man doing?,shopping,shopping,shopping,shopping
+correct,q0917,1092065543,action,Which activity is the man engaged in?,shopping,shopping,shopping,shopping
+correct,q0918,1092065543,action,"In the video, what can we see the man doing?",shopping,shopping,shopping,shopping
+correct,q0919,1017063703,action,What is the person doing in the video?,decorating cakes,decorating cakes,decorating cakes,decorating cakes
+correct,q0920,1017063703,action,What action is demonstrated in the video?,decorating cakes,decorating cakes,decorating cakes,decorating cakes
+correct,q0921,1017063703,action,What task is being performed in the footage?,decorating cakes,decorating cakes,decorating cakes,decorating cakes
+correct,q0922,1055022287,action,What is the man doing in the video?,cleaning a swimming pool,cleaning a swimming pool,cleaning a swimming pool,cleaning a swimming pool
+correct,q0923,1055022287,action,Which activity is being performed by the man in the video?,cleaning a swimming pool,cleaning a swimming pool,cleaning a swimming pool,cleaning a swimming pool
+correct,q0924,1055022287,action,What action is the man undertaking?,cleaning a swimming pool,cleaning a swimming pool,cleaning a swimming pool,cleaning a swimming pool
+correct,q0925,1094259081,action,What is the woman doing in the video?,playing VR shooting game,playing VR shooting game,playing VR shooting game,playing VR shooting game
+correct,q0926,1094259081,action,What action is the woman engaged in?,playing VR shooting game,playing VR shooting game,playing VR shooting game,playing VR shooting game
+correct,q0927,1094259081,action,Which activity is the woman participating in?,playing VR shooting game,playing VR shooting game,playing VR shooting game,playing VR shooting game
+correct,q0928,1022260408,action,What is the squirrel doing in the video?,eating food,eating food,eating food,eating food
+correct,q0929,1022260408,action,What activity is the squirrel engaged in?,eating food,eating food,eating food,eating food
+correct,q0930,1022260408,action,Which of the following actions is the squirrel performing?,eating food,eating food,eating food,eating food
+correct,q0934,6165731,action,What is the scientist doing in the experiment?,looking confused and frustrated about the experiment,looking confused and frustrated about the experiment,looking confused and frustrated about the experiment,looking confused and frustrated about the experiment
+correct,q0935,6165731,action,How does the scientist feel about the experiment?,confused and frustrated,confused and frustrated,confused and frustrated,confused and frustrated
+correct,q0936,6165731,action,What is the emotional state of the scientist during the experiment?,confused and frustrated,confused and frustrated,confused and frustrated,confused and frustrated
+correct,q0937,1111469465,action,What is the man doing in the video?,raising his arm to look at the watch looking anxious,raising his arm to look at the watch looking anxious,raising his arm to look at the watch looking anxious,raising his arm to look at the watch looking anxious
+correct,q0938,1111469465,action,What action is being performed by the man?,raising his arm to look at the watch looking anxious,raising his arm to look at the watch looking anxious,raising his arm to look at the watch looking anxious,raising his arm to look at the watch looking anxious
+correct,q0939,1111469465,action,"In the video, what is the man's action?",raising his arm to look at the watch looking anxious,raising his arm to look at the watch looking anxious,raising his arm to look at the watch looking anxious,raising his arm to look at the watch looking anxious
+correct,q0940,1050000214,action,What action is the little child performing?,Water jumping,Water jumping,Water jumping,Water jumping
+correct,q0941,1050000214,action,What is the little child doing in the video?,Water jumping,Water jumping,Water jumping,Water jumping
+correct,q0942,1050000214,action,Which action is the little child engaged in?,Water jumping,Water jumping,Water jumping,Water jumping

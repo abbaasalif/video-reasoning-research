@@ -1,0 +1,193 @@
+﻿model,arm,id,frames,matched,original_answer,original_prediction,original_correct,answer,prediction,correct,both_correct,tool,via,outcome
+claude,frames,C01-0,8,T01-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+claude,frames,C01-1,8,T01-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+claude,frames,C02-0,8,T02-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+claude,frames,C02-1,8,T02-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+claude,frames,C03-0,8,T03-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+claude,frames,C03-1,8,T03-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+claude,frames,C04-0,8,T04-0,RED,BLUE,0,BLUE,RED,0,0,direct,direct,wrong first event
+claude,frames,C04-1,8,T04-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+claude,frames,C05-0,16,T05-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+claude,frames,C05-1,16,T05-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+claude,frames,C06-0,16,T06-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+claude,frames,C06-1,16,T06-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+claude,frames,C07-0,16,T07-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+claude,frames,C07-1,16,T07-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+claude,frames,C08-0,16,T08-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+claude,frames,C08-1,16,T08-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+gemini,frames,C01-0,8,T01-0,RED,BLUE,0,BLUE,RED,0,0,direct,direct,wrong first event
+gemini,frames,C01-1,8,T01-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+gemini,frames,C02-0,8,T02-0,BLUE,RED,0,RED,BLUE,0,0,direct,direct,wrong first event
+gemini,frames,C02-1,8,T02-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+gemini,frames,C03-0,8,T03-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+gemini,frames,C03-1,8,T03-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+gemini,frames,C04-0,8,T04-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+gemini,frames,C04-1,8,T04-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+gemini,frames,C05-0,16,T05-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+gemini,frames,C05-1,16,T05-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+gemini,frames,C06-0,16,T06-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+gemini,frames,C06-1,16,T06-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+gemini,frames,C07-0,16,T07-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+gemini,frames,C07-1,16,T07-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+gemini,frames,C08-0,16,T08-0,RED,BLUE,0,BLUE,RED,0,0,direct,direct,wrong first event
+gemini,frames,C08-1,16,T08-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+gemini,video,C01-0,8,T01-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+gemini,video,C01-1,8,T01-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+gemini,video,C02-0,8,T02-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+gemini,video,C02-1,8,T02-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+gemini,video,C03-0,8,T03-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+gemini,video,C03-1,8,T03-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+gemini,video,C04-0,8,T04-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+gemini,video,C04-1,8,T04-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+gemini,video,C05-0,16,T05-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+gemini,video,C05-1,16,T05-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+gemini,video,C06-0,16,T06-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+gemini,video,C06-1,16,T06-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+gemini,video,C07-0,16,T07-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+gemini,video,C07-1,16,T07-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+gemini,video,C08-0,16,T08-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+gemini,video,C08-1,16,T08-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+gpt,frames,C01-0,8,T01-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+gpt,frames,C01-1,8,T01-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+gpt,frames,C02-0,8,T02-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+gpt,frames,C02-1,8,T02-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+gpt,frames,C03-0,8,T03-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+gpt,frames,C03-1,8,T03-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+gpt,frames,C04-0,8,T04-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+gpt,frames,C04-1,8,T04-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+gpt,frames,C05-0,16,T05-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+gpt,frames,C05-1,16,T05-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+gpt,frames,C06-0,16,T06-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+gpt,frames,C06-1,16,T06-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+gpt,frames,C07-0,16,T07-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+gpt,frames,C07-1,16,T07-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+gpt,frames,C08-0,16,T08-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+gpt,frames,C08-1,16,T08-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+muse,frames,C01-0,8,T01-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+muse,frames,C01-1,8,T01-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+muse,frames,C02-0,8,T02-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+muse,frames,C02-1,8,T02-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+muse,frames,C03-0,8,T03-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+muse,frames,C03-1,8,T03-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+muse,frames,C04-0,8,T04-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+muse,frames,C04-1,8,T04-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+muse,frames,C05-0,16,T05-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+muse,frames,C05-1,16,T05-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+muse,frames,C06-0,16,T06-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+muse,frames,C06-1,16,T06-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+muse,frames,C07-0,16,T07-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+muse,frames,C07-1,16,T07-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+muse,frames,C08-0,16,T08-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+muse,frames,C08-1,16,T08-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+muse,video,C01-0,8,T01-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+muse,video,C01-1,8,T01-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+muse,video,C02-0,8,T02-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+muse,video,C02-1,8,T02-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+muse,video,C03-0,8,T03-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+muse,video,C03-1,8,T03-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+muse,video,C04-0,8,T04-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+muse,video,C04-1,8,T04-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+muse,video,C05-0,16,T05-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+muse,video,C05-1,16,T05-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+muse,video,C06-0,16,T06-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+muse,video,C06-1,16,T06-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+muse,video,C07-0,16,T07-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+muse,video,C07-1,16,T07-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+muse,video,C08-0,16,T08-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+muse,video,C08-1,16,T08-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+qwen25,frames,C01-0,8,T01-0,RED,BLUE,0,BLUE,RED,0,0,direct,direct,wrong first event
+qwen25,frames,C01-1,8,T01-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+qwen25,frames,C02-0,8,T02-0,BLUE,RED,0,RED,BLUE,0,0,direct,direct,wrong first event
+qwen25,frames,C02-1,8,T02-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen25,frames,C03-0,8,T03-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+qwen25,frames,C03-1,8,T03-1,RED,BLUE,0,BLUE,RED,0,0,direct,direct,wrong first event
+qwen25,frames,C04-0,8,T04-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen25,frames,C04-1,8,T04-1,BLUE,RED,0,RED,BLUE,0,0,direct,direct,wrong first event
+qwen25,frames,C05-0,16,T05-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen25,frames,C05-1,16,T05-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+qwen25,frames,C06-0,16,T06-0,BLUE,RED,0,RED,BLUE,0,0,direct,direct,wrong first event
+qwen25,frames,C06-1,16,T06-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen25,frames,C07-0,16,T07-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+qwen25,frames,C07-1,16,T07-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen25,frames,C08-0,16,T08-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen25,frames,C08-1,16,T08-1,BLUE,RED,0,RED,BLUE,0,0,direct,direct,wrong first event
+qwen25,video,C01-0,8,T01-0,RED,BLUE,0,BLUE,RED,0,0,direct,direct,wrong first event
+qwen25,video,C01-1,8,T01-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+qwen25,video,C02-0,8,T02-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen25,video,C02-1,8,T02-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen25,video,C03-0,8,T03-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+qwen25,video,C03-1,8,T03-1,RED,BLUE,0,BLUE,RED,0,0,direct,direct,wrong first event
+qwen25,video,C04-0,8,T04-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen25,video,C04-1,8,T04-1,BLUE,RED,0,RED,BLUE,0,0,direct,direct,wrong first event
+qwen25,video,C05-0,16,T05-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+qwen25,video,C05-1,16,T05-1,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+qwen25,video,C06-0,16,T06-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen25,video,C06-1,16,T06-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen25,video,C07-0,16,T07-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+qwen25,video,C07-1,16,T07-1,RED,BLUE,0,BLUE,RED,0,0,direct,direct,wrong first event
+qwen25,video,C08-0,16,T08-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen25,video,C08-1,16,T08-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,frames,C01-0,8,T01-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+qwen3,frames,C01-1,8,T01-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+qwen3,frames,C02-0,8,T02-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,frames,C02-1,8,T02-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen3,frames,C03-0,8,T03-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+qwen3,frames,C03-1,8,T03-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+qwen3,frames,C04-0,8,T04-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen3,frames,C04-1,8,T04-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,frames,C05-0,16,T05-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+qwen3,frames,C05-1,16,T05-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+qwen3,frames,C06-0,16,T06-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,frames,C06-1,16,T06-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen3,frames,C07-0,16,T07-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+qwen3,frames,C07-1,16,T07-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+qwen3,frames,C08-0,16,T08-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+qwen3,frames,C08-1,16,T08-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,video,C01-0,8,T01-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen3,video,C01-1,8,T01-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,video,C02-0,8,T02-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,video,C02-1,8,T02-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen3,video,C03-0,8,T03-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,video,C03-1,8,T03-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen3,video,C04-0,8,T04-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen3,video,C04-1,8,T04-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,video,C05-0,16,T05-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen3,video,C05-1,16,T05-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,video,C06-0,16,T06-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,video,C06-1,16,T06-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen3,video,C07-0,16,T07-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+qwen3,video,C07-1,16,T07-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen3,video,C08-0,16,T08-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+qwen3,video,C08-1,16,T08-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+smol,frames,C01-0,8,T01-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,frames,C01-1,8,T01-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,frames,C02-0,8,T02-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,frames,C02-1,8,T02-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+smol,frames,C03-0,8,T03-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,frames,C03-1,8,T03-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,frames,C04-0,8,T04-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,frames,C04-1,8,T04-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,frames,C05-0,16,T05-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,frames,C05-1,16,T05-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,frames,C06-0,16,T06-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,frames,C06-1,16,T06-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,frames,C07-0,16,T07-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,frames,C07-1,16,T07-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,frames,C08-0,16,T08-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,frames,C08-1,16,T08-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,video,C01-0,8,T01-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,video,C01-1,8,T01-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,video,C02-0,8,T02-0,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+smol,video,C02-1,8,T02-1,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+smol,video,C03-0,8,T03-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,video,C03-1,8,T03-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,video,C04-0,8,T04-0,RED,RED,1,BLUE,RED,0,0,direct,direct,wrong first event
+smol,video,C04-1,8,T04-1,BLUE,RED,0,RED,RED,1,0,direct,direct,correct
+smol,video,C05-0,16,T05-0,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,video,C05-1,16,T05-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,video,C06-0,16,T06-0,BLUE,BLUE,1,RED,RED,1,1,direct,direct,correct
+smol,video,C06-1,16,T06-1,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+smol,video,C07-0,16,T07-0,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event
+smol,video,C07-1,16,T07-1,RED,BLUE,0,BLUE,BLUE,1,0,direct,direct,correct
+smol,video,C08-0,16,T08-0,RED,RED,1,BLUE,BLUE,1,1,direct,direct,correct
+smol,video,C08-1,16,T08-1,BLUE,BLUE,1,RED,BLUE,0,0,direct,direct,wrong first event

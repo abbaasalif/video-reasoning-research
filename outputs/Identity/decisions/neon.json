@@ -1,0 +1,80 @@
+{
+  "probes": [
+    {
+      "trial": "base",
+      "hint": "",
+      "evidence": [
+        {
+          "id": "shell_game_rotate-0001",
+          "first": "F",
+          "second": "B",
+          "value": 0.6464
+        },
+        {
+          "id": "shell_game-0002",
+          "first": "D",
+          "second": "B",
+          "value": 0.8366
+        }
+      ],
+      "score": 0.7415
+    },
+    {
+      "trial": "track",
+      "hint": "Verify the reveal, then prefer a continuous identity path. Do not switch to a nearby cup when they cross.",
+      "evidence": [
+        {
+          "id": "shell_game_rotate-0001",
+          "first": "F",
+          "second": "B",
+          "value": 0.6464
+        },
+        {
+          "id": "shell_game-0002",
+          "first": "D",
+          "second": "B",
+          "value": 0.8366
+        }
+      ],
+      "score": 0.7415
+    },
+    {
+      "trial": "compose",
+      "hint": "Seek independent evidence. Compare the reverse path with the forward path. If they disagree, check a high-risk interval and use the corrected path as a provisional estimate.",
+      "evidence": [
+        {
+          "id": "shell_game_rotate-0001",
+          "first": "F",
+          "second": "B",
+          "value": 0.6464
+        },
+        {
+          "id": "shell_game-0002",
+          "first": "D",
+          "second": "B",
+          "value": 0.8366
+        }
+      ],
+      "score": 0.7415
+    }
+  ],
+  "selected": {
+    "trial": "base",
+    "hint": "",
+    "evidence": [
+      {
+        "id": "shell_game_rotate-0001",
+        "first": "F",
+        "second": "B",
+        "value": 0.6464
+      },
+      {
+        "id": "shell_game-0002",
+        "first": "D",
+        "second": "B",
+        "value": 0.8366
+      }
+    ],
+    "score": 0.7415
+  }
+}

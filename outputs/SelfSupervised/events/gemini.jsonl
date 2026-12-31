@@ -1,0 +1,6 @@
+{"utc": "2026-12-27T18:35:26.739288+00:00", "tag": "h04  direct", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:35:27.292589+00:00", "tag": "h09  direct", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:11.558755+00:00", "tag": "h06  oracle", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:12.078582+00:00", "tag": "h08  oracle", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:12.635386+00:00", "tag": "h07  oracle", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:14.238367+00:00", "tag": "h04  oracle", "status": 0, "reason": "ReadTimeout", "attempt": 1}

@@ -1,0 +1,13 @@
+﻿tag,arm,primary,forced,both_orders,most_frequent,freq
+qwen25,Y,0,2,0,BY,24
+qwen25,D,0,2,0,RY,23
+qwen25,E,0,2,0,RY,24
+qwen25,G,0,2,0,RY,24
+qwen3,Y,0,2,0,RY,24
+qwen3,D,0,2,0,RY,24
+qwen3,E,0,2,0,RY,24
+qwen3,G,0,2,0,RY,24
+qwen35,Y,0,2,0,RY,24
+qwen35,D,0,2,0,RY,19
+qwen35,E,0,1,0,RY,16
+qwen35,G,0,2,0,RY,24

@@ -1,0 +1,96 @@
+{
+ "probes": [
+  {
+   "name": "base",
+   "hint": "",
+   "events": [
+    {
+     "id": "dev0",
+     "ops": [
+      "I",
+      "F"
+     ],
+     "score": 0.76413
+    },
+    {
+     "id": "dev1",
+     "ops": [
+      "I",
+      "F"
+     ],
+     "score": 0.66613
+    }
+   ],
+   "score": 0.71513
+  },
+  {
+   "name": "explore",
+   "hint": "Identify what must remain consistent. Seek complementary spatial and temporal evidence across the clip.",
+   "events": [
+    {
+     "id": "dev0",
+     "ops": [
+      "I",
+      "D"
+     ],
+     "score": 0.76413
+    },
+    {
+     "id": "dev1",
+     "ops": [
+      "I",
+      "F"
+     ],
+     "score": 0.66613
+    }
+   ],
+   "score": 0.71513
+  },
+  {
+   "name": "compose",
+   "hint": "Check a competing explanation. Use a different view to test the least certain observation. Restore context if a view is misleading.",
+   "events": [
+    {
+     "id": "dev0",
+     "ops": [
+      "I",
+      "F"
+     ],
+     "score": 0.76413
+    },
+    {
+     "id": "dev1",
+     "ops": [
+      "I",
+      "F"
+     ],
+     "score": 0.66613
+    }
+   ],
+   "score": 0.71513
+  }
+ ],
+ "winner": {
+  "name": "base",
+  "hint": "",
+  "events": [
+   {
+    "id": "dev0",
+    "ops": [
+     "I",
+     "F"
+    ],
+    "score": 0.76413
+   },
+   {
+    "id": "dev1",
+    "ops": [
+     "I",
+     "F"
+    ],
+    "score": 0.66613
+   }
+  ],
+  "score": 0.71513
+ }
+}

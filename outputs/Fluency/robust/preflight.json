@@ -1,0 +1,37 @@
+{
+ "locked_at_utc": "2026-12-30T20:06:37.497241+00:00",
+ "passed": true,
+ "test_generations": 102400,
+ "chosen": {
+  "qwen": "last",
+  "smol": "list"
+ },
+ "prompt_sha256": {
+  "qwen": "d04f6f3cf0ccb4adf871bd6e7c341b0cccd124ec93cbc2ab46e670486717786c",
+  "smol": "55f3357c16fd6b4852b1aee9116ab11ff06c13b8e32fcc146d9f31fd35803a25"
+ },
+ "hashes": {
+  "calibrate.py": "492624fac581552ea5a637ecb0f81e550f1ec079d1968f7daf0b2499497cfaed",
+  "dev.json": "09cd0037ecabdba4df399cc20bb654aca8f8eb5dc6193377d64e4299a7d14bb9",
+  "dev_calls.csv": "1d2c414c18d7a7fe821d2fef58b0e57f0f64058d55eb0ace855ea6118b1ac018",
+  "dev_receipt.json": "1cf32818bb28ab6b44d40cf9fe70a26f45c0d36c0f79e6fbeb47fc9f64894c4e",
+  "dev_scores.csv": "7e0fe675ea225e26e9ec53bb52c9f9d8359b06dbd419adacfaba519967307bcd",
+  "dev_trials.csv": "fa7faaf22452a50a545a7a4087ca4696b230c726c555038b2c7136f93bee1286",
+  "development.json": "5bd4fd87eb6f2ca9c5b32a6800ff48757e349a25208ae9e09ed44ec8547c5c51",
+  "engine.py": "e76da55e28a9c1e81eea35936d953d252a1c939da963f6c4040ca15562d7095e",
+  "extra.py": "0c8239514d3198db0d1d5ccead24e5bd3b68cb99a8cfac1b0fcbca62fb31a615",
+  "launch.py": "b00d8b82d8cc54cfdbe71cab6ab916fb07664f4289df79fd0b6ccae9f492dcfc",
+  "legacy.py": "760f698b5604d5eb5ba8a3d2a2cbd8d527a28fa846733f4abd6dce7272bc4fcf",
+  "lock.py": "65c2bab57ebf9ccf2ef73ccb94a648abee7d80eae5b9b1097cb9b2a08be7ed3c",
+  "policies.py": "42b8798470f78cf8d2da06a70776a969a18b149c8ed6d700bcbb90858e2e5839",
+  "protocol.md": "caab1568e5eb15ccc626dac5c31c1ef9db9ed928012e24f36f25ca6a008d86ad",
+  "questions.py": "50d7dbd181b1701023e34be6e66650982e86a55147b1d610f0114a084e7b68bb",
+  "reader.py": "d7419ba5a3476ef91d4c55ccd5b62d47e96f0f049b19b550780662160d2af463",
+  "receive.py": "03a3ea6e7e587eab56a7248feed7c99ee6f813e2b4373db81300f9aa6d603f32",
+  "responses.py": "db4692ba71f648421ec5cb0a793f71a0079789124f176c0de6a52c0a19cdfb3e",
+  "selection.json": "46b75de996b110e98f6fe1652aaa4ef4fd032bff1353dd3003f469b652f269ed",
+  "ship.py": "164debeef370c5b37032c887e90e0f8796329bdd963bf53fb38afb9e5a8c6621",
+  "test.json": "b029feeec15552757341f215a1f56a71b5b779c538cbc0b692331e2e47506c9b",
+  "transfer.py": "f4cbc5634e2f41a048d2648b5f60a0abd83182f70fc63c8077b0679d527efe3e"
+ }
+}

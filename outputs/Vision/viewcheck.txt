@@ -1,0 +1,33 @@
+# The following independent check uses images only. Remove the printed timestamps completely.
+    import numpy as np
+    with torch.no_grad(),open('motion.jsonl','w') as f:
+        uniform={r['id'][:-1]:r['hashes'] for r in rows if r['arm']=='uniform'}
+        assert len(uniform)==64
+        for clip,hs in sorted(uniform.items()):
+            images=[]
+            for h in hs:
+                im=Image.open(h+'.jpg').convert('RGB')
+                assert im.size==(832,310)
+                for top in [0,155]:
+                    for left in range(0,832,208):
+                        images.append(im.crop((left,top,left+208,top+126)).resize((192,128),Image.Resampling.BILINEAR))
+            data=proc.image_processor(images=images,return_tensors='pt',do_resize=False)
+            z={}
+            for k,w in [('original',original),('tuned',learned)]:
+                swap(w)
+                z[k]=vision(data['pixel_values'].to('cuda',dtype=dtype),grid_thw=data['image_grid_thw'].to('cuda'),return_dict=True).pooler_output.reshape(16,24,-1)
+            rgb=torch.tensor(np.stack([np.asarray(i) for i in images]),device='cuda',dtype=torch.float32).flatten(1)
+            for stride,centers in [(1,[4,8,11]),(2,[6,9])]:
+                for i in centers:
+                    candidates=[i-2*stride,i+2*stride,i+(3 if (i+stride)%2 else -3)*stride]
+                    rng.shuffle(candidates)
+                    for sign in [1,-1]:
+                        ix=[i-sign*stride,i,i+sign*stride]+candidates
+                        row=dict(clip=clip,stride=stride,center=i,sign=sign,frames=ix,task='direction')
+                        for k in z:
+                            s,y=rank_views(z[k][ix].unsqueeze(0),[row])
+                            row[k]=int(s.argmax());row['target']=int(y.item());row[k+'_scores']=s[0].tolist()
+                        x=rgb[ix];q=x[2]+.5*(x[2]-x[1])
+                        row['pixels']=int((x[3:]-q).square().mean(1).argmin())
+                        print(json.dumps(row),file=f)
+    pack('test.zip',['predictions.jsonl','timelines.jsonl','rotations.jsonl','components.jsonl','other_video.jsonl','motion.jsonl'])

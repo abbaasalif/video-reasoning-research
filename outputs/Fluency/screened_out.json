@@ -1,0 +1,174 @@
+{
+ "id": "F112",
+ "prior": "E28 v23",
+ "excluded": {
+  "source": "video_10156",
+  "cell": "early_first_long",
+  "rank": "01f1883160d903a744e272ec4e846762421f4d8480d9a05876a67419bc3f70cc",
+  "pairs": 5,
+  "bytes": 4043398,
+  "a": "Putting something into something",
+  "b": "Taking something out of something",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_10156",
+   "frame_rate": 30.29433822631836,
+   "num_frames": 676,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 1074176,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "events": [
+   {
+    "id": 0,
+    "label_id": 46,
+    "label": "Putting something into something",
+    "parent_objects": [
+     10,
+     11
+    ],
+    "timestamps": [
+     1782511,
+     5281515
+    ],
+    "frame_ids": [
+     54,
+     160
+    ]
+   },
+   {
+    "id": 1,
+    "label_id": 46,
+    "label": "Putting something into something",
+    "parent_objects": [
+     9,
+     11
+    ],
+    "timestamps": [
+     5710638,
+     7559168
+    ],
+    "frame_ids": [
+     173,
+     229
+    ]
+   },
+   {
+    "id": 2,
+    "label_id": 46,
+    "label": "Putting something into something",
+    "parent_objects": [
+     15,
+     11
+    ],
+    "timestamps": [
+     7889263,
+     10133907
+    ],
+    "frame_ids": [
+     239,
+     307
+    ]
+   },
+   {
+    "id": 3,
+    "label_id": 53,
+    "label": "Taking something out of something",
+    "parent_objects": [
+     15,
+     11
+    ],
+    "timestamps": [
+     11850399,
+     13071750
+    ],
+    "frame_ids": [
+     359,
+     396
+    ]
+   },
+   {
+    "id": 4,
+    "label_id": 53,
+    "label": "Taking something out of something",
+    "parent_objects": [
+     9,
+     11
+    ],
+    "timestamps": [
+     13533882,
+     14623195
+    ],
+    "frame_ids": [
+     410,
+     443
+    ]
+   },
+   {
+    "id": 5,
+    "label_id": 6,
+    "label": "Closing something",
+    "parent_objects": [
+     11
+    ],
+    "timestamps": [
+     15943573,
+     18749378
+    ],
+    "frame_ids": [
+     483,
+     568
+    ]
+   },
+   {
+    "id": 6,
+    "label_id": 22,
+    "label": "Moving object(s) around",
+    "parent_objects": [
+     11
+    ],
+    "timestamps": [
+     18782388,
+     19970729
+    ],
+    "frame_ids": [
+     569,
+     605
+    ]
+   }
+  ],
+  "member": [
+   64666655367,
+   4013480,
+   4043398,
+   12,
+   3884304805
+  ]
+ },
+ "first_screen": {
+  "id": "F112",
+  "previous": "2237",
+  "exact_prior": "False",
+  "previous_nearest": "movie-7a94100f3784e8196b246cb596e1e5160fdf8ad84754717cd2c1229910052692",
+  "previous_distance": "0.0",
+  "panel_nearest": "F008",
+  "panel_distance": "0.38025"
+ },
+ "first_digests": {
+  "directory.json": "38daace4ac00e2b82414064d172b0fc14591a4bb87cf55728fc078ca24dc2118",
+  "cut_frame_mapping_valid.json": "3cd9ae2d56f28ba70fa80ccca04aca6481ebab1bf1099f3aabe92afad89a67f7",
+  "valid_annotations.zip": "eeefeb43955b1850b5e521ad774fe66675baac0a2a06617bd83ffbe43aaf03d7",
+  "all_valid.json": "05445b4a14a0d893017ffa2bf8ba530eb8874f27c6031ea45642818878a861e9",
+  "prior.csv": "1dc2924ac10aa46fe1bb1b00a90e3dae8902b249f9ab51dd03e7414728310ca8",
+  "selected.json": "036e6de1ff5eee07b9bfc024d1d5a8a16f1519e200b0feeef83f091250cca326",
+  "eligible.csv": "ca6004433c13ee7c6b1939d0e2488fad5f11616e0b2236c10832d5e2283fb05e"
+ },
+ "replacement": "video_1684",
+ "new_digest": "c218a3e7ed852ca708ede81cacf69f161e509f05a597e480501e3ad2c5d3e8f0",
+ "used_for_inference": false
+}

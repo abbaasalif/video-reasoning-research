@@ -1,0 +1,13 @@
+scope,unit,baseline,comparison,recordings,n,before,after,fixed,lost,net,delta_pp,low_pp,high_pp,p_signflip,videos_better,videos_worse,videos_tied
+main without dot_outside,strict,estimate,exact,153,612,125,153,28,0,28,4.5752,3.1046,6.2092,7.4505806e-09,28,0,125
+main without dot_outside,strict,image,estimate,153,612,1,125,125,1,124,20.2614,18.6275,21.732,9.40395481e-38,124,0,29
+main without dot_outside,strict,estimate,guided,153,612,125,150,27,2,25,4.085,2.6144,5.719,1.62422657e-06,27,2,124
+opposite without dot_outside,strict,estimate,exact,62,248,63,100,37,0,37,14.9194,11.2903,18.9516,4.65661287e-10,32,0,30
+opposite without dot_outside,strict,image,estimate,62,248,0,63,63,0,63,25.4032,20.5645,30.2419,5.68434189e-14,45,0,17
+opposite without dot_outside,strict,estimate,guided,62,248,63,97,34,0,34,13.7097,9.6774,17.7419,3.7252903e-09,29,0,33
+main without dot_and_edge_outside,strict,estimate,exact,148,592,120,148,28,0,28,4.7297,3.2095,6.4189,7.4505806e-09,28,0,120
+main without dot_and_edge_outside,strict,image,estimate,148,592,1,120,120,1,119,20.1014,18.4122,21.6216,3.00926554e-36,119,0,29
+main without dot_and_edge_outside,strict,estimate,guided,148,592,120,145,27,2,25,4.223,2.5338,5.9122,1.62422657e-06,27,2,119
+opposite without dot_and_edge_outside,strict,estimate,exact,62,248,63,100,37,0,37,14.9194,11.2903,18.9516,4.65661287e-10,32,0,30
+opposite without dot_and_edge_outside,strict,image,estimate,62,248,0,63,63,0,63,25.4032,20.5645,30.2419,5.68434189e-14,45,0,17
+opposite without dot_and_edge_outside,strict,estimate,guided,62,248,63,97,34,0,34,13.7097,9.6774,17.7419,3.7252903e-09,29,0,33

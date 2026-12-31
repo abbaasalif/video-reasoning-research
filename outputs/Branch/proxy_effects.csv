@@ -1,0 +1,11 @@
+﻿dataset,ref,delta,low,high,n
+paired,uniform,2.8682,1.5969,4.221,16
+paired,novelty,2.2162,1.4343,3.1287,16
+paired,shuffle,2.7272,1.7807,3.747,16
+paired,legacy,0.9568,0.2623,1.7031,16
+paired,real,1.1486,0.4218,1.925,16
+edited,uniform,2.6974,1.8113,3.6242,48
+edited,novelty,5.1962,4.2138,6.1638,48
+edited,shuffle,3.4555,2.7441,4.2173,48
+edited,legacy,-2.2051,-2.8591,-1.5912,48
+edited,real,-3.6006,-4.275,-2.9534,48

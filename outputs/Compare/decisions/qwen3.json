@@ -1,0 +1,80 @@
+{
+  "probes": [
+    {
+      "trial": "base",
+      "hint": "",
+      "evidence": [
+        {
+          "id": "shell_game_rotate-0001",
+          "first": "D",
+          "second": "A",
+          "value": -0.1167
+        },
+        {
+          "id": "shell_game-0002",
+          "first": "D",
+          "second": "A",
+          "value": -0.0333
+        }
+      ],
+      "score": -0.075
+    },
+    {
+      "trial": "track",
+      "hint": "Follow one candidate through motion. Check it from the other direction if a track survives. Treat unmarked frames and hand crossings as uncertain.",
+      "evidence": [
+        {
+          "id": "shell_game_rotate-0001",
+          "first": "D",
+          "second": "F",
+          "value": 0.0833
+        },
+        {
+          "id": "shell_game-0002",
+          "first": "D",
+          "second": "F",
+          "value": 0.0833
+        }
+      ],
+      "score": 0.0833
+    },
+    {
+      "trial": "compose",
+      "hint": "Follow one candidate through motion. Check it from the other direction if a track survives. Treat unmarked frames and hand crossings as uncertain. If the track drifts or is lost, inspect a different temporal third around the uncertainty. Preserve context across camera changes.",
+      "evidence": [
+        {
+          "id": "shell_game_rotate-0001",
+          "first": "D",
+          "second": "F",
+          "value": 0.0833
+        },
+        {
+          "id": "shell_game-0002",
+          "first": "D",
+          "second": "F",
+          "value": 0.0833
+        }
+      ],
+      "score": 0.0833
+    }
+  ],
+  "selected": {
+    "trial": "track",
+    "hint": "Follow one candidate through motion. Check it from the other direction if a track survives. Treat unmarked frames and hand crossings as uncertain.",
+    "evidence": [
+      {
+        "id": "shell_game_rotate-0001",
+        "first": "D",
+        "second": "F",
+        "value": 0.0833
+      },
+      {
+        "id": "shell_game-0002",
+        "first": "D",
+        "second": "F",
+        "value": 0.0833
+      }
+    ],
+    "score": 0.0833
+  }
+}

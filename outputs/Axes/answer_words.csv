@@ -1,0 +1,283 @@
+axis,task,arm,wanted,n,correct,wrong,wrong_word,mean_correct_gap,ties,choices_A,choices_B,normal_correct,swapped_correct,forward_correct,reverse_correct
+x,axis,image,horizontal,640,639,1,vertical,1.3949219,0,321,319,320,319,320,319
+x,axis,text_xy,horizontal,640,639,1,vertical,3.0050781,1,319,321,319,320,320,319
+x,axis,xy,horizontal,640,638,2,vertical,1.2642578,1,320,320,319,319,320,318
+x,direction,bare,left,320,320,0,,4.6378906,0,160,160,160,160,160,160
+x,direction,bare,right,320,320,0,,7.3292969,0,160,160,160,160,160,160
+x,direction,explicit,left,320,320,0,,3.7519531,0,160,160,160,160,160,160
+x,direction,explicit,right,320,320,0,,7.6609375,0,160,160,160,160,160,160
+x,direction,image,left,320,26,294,right,-1.1453125,11,186,134,26,0,12,14
+x,direction,image,right,320,299,21,left,1.0921875,7,181,139,139,160,151,148
+x,direction,polarity,left,320,68,252,right,-1.0890625,17,220,100,64,4,32,36
+x,direction,polarity,right,320,312,8,left,2.2886719,0,168,152,152,160,157,155
+x,direction,positions,left,320,29,291,right,-1.7753906,12,189,131,29,0,15,14
+x,direction,positions,right,320,285,35,left,1.6566406,6,195,125,125,160,142,143
+x,direction,single,left,320,320,0,,3.4375,0,160,160,160,160,160,160
+x,direction,single,right,320,320,0,,7.9585938,0,160,160,160,160,160,160
+x,direction,text_polarity,left,320,320,0,,5.25,0,160,160,160,160,160,160
+x,direction,text_polarity,right,320,160,160,left,1.0,160,320,0,0,160,80,80
+x,direction,text_positions,left,320,160,160,right,0.3320312,0,320,0,160,0,80,80
+x,direction,text_positions,right,320,160,160,left,0.371875,0,320,0,0,160,80,80
+x,direction,text_single,left,320,320,0,,7.3890625,0,160,160,160,160,160,160
+x,direction,text_single,right,320,320,0,,16.2929688,0,160,160,160,160,160,160
+x,direction,text_word,left,320,320,0,,7.0,0,160,160,160,160,160,160
+x,direction,text_word,right,320,320,0,,7.875,0,160,160,160,160,160,160
+x,direction,text_xy,left,320,286,34,right,7.4414062,6,194,126,160,126,145,141
+x,direction,text_xy,right,320,320,0,,17.4625,0,160,160,160,160,160,160
+x,direction,word,left,320,320,0,,2.0835937,0,160,160,160,160,160,160
+x,direction,word,right,320,320,0,,4.1996094,0,160,160,160,160,160,160
+x,direction,word_gloss,left,320,320,0,,3.05625,0,160,160,160,160,160,160
+x,direction,word_gloss,right,320,320,0,,4.253125,0,160,160,160,160,160,160
+x,direction,xy,left,320,320,0,,3.7730469,0,160,160,160,160,160,160
+x,direction,xy,right,320,320,0,,7.8511719,0,160,160,160,160,160,160
+x,direction,xy_both,left,320,0,320,right,-7.9050781,0,160,160,0,0,0,0
+x,direction,xy_both,right,320,0,320,left,-3.7789062,0,160,160,0,0,0,0
+x,direction,xy_other,left,320,320,0,,3.7699219,0,160,160,160,160,160,160
+x,direction,xy_other,right,320,320,0,,7.8363281,0,160,160,160,160,160,160
+x,direction,xy_target,left,320,0,320,right,-7.8914063,0,160,160,0,0,0,0
+x,direction,xy_target,right,320,0,320,left,-3.771875,0,160,160,0,0,0,0
+x,direction,yx,left,320,277,43,right,2.2246094,5,153,167,135,142,138,139
+x,direction,yx,right,320,320,0,,6.6261719,0,160,160,160,160,160,160
+x,direction,yx_both,left,320,0,320,right,-6.6601562,0,160,160,0,0,0,0
+x,direction,yx_both,right,320,48,272,left,-2.2644531,3,152,168,28,20,25,23
+x,direction,yx_other,left,320,264,56,right,2.2195313,3,152,168,128,136,127,137
+x,direction,yx_other,right,320,320,0,,6.5871094,0,160,160,160,160,160,160
+x,direction,yx_target,left,320,0,320,right,-6.6402344,0,160,160,0,0,0,0
+x,direction,yx_target,right,320,47,273,left,-2.2855469,4,163,157,22,25,18,29
+x,endpoint,bare,first frame,320,0,320,last frame,-2.1667969,0,160,160,0,0,0,0
+x,endpoint,bare,last frame,320,320,0,,2.6824219,0,160,160,160,160,160,160
+x,endpoint,explicit,first frame,320,0,320,last frame,-2.2097656,0,160,160,0,0,0,0
+x,endpoint,explicit,last frame,320,320,0,,3.2742188,0,160,160,160,160,160,160
+x,endpoint,image,first frame,320,0,320,last frame,-1.334375,0,160,160,0,0,0,0
+x,endpoint,image,last frame,320,320,0,,1.3164062,0,160,160,160,160,160,160
+x,endpoint,polarity,first frame,320,0,320,last frame,-2.1429688,0,160,160,0,0,0,0
+x,endpoint,polarity,last frame,320,320,0,,2.3015625,0,160,160,160,160,160,160
+x,endpoint,positions,first frame,320,0,320,last frame,-2.3519531,0,160,160,0,0,0,0
+x,endpoint,positions,last frame,320,320,0,,2.328125,0,160,160,160,160,160,160
+x,endpoint,single,first frame,320,0,320,last frame,-2.4390625,0,160,160,0,0,0,0
+x,endpoint,single,last frame,320,320,0,,3.3800781,0,160,160,160,160,160,160
+x,endpoint,text_polarity,first frame,320,0,320,last frame,-4.25,0,160,160,0,0,0,0
+x,endpoint,text_polarity,last frame,320,320,0,,6.125,0,160,160,160,160,160,160
+x,endpoint,text_positions,first frame,320,0,320,last frame,-6.0640625,0,160,160,0,0,0,0
+x,endpoint,text_positions,last frame,320,320,0,,6.2476563,0,160,160,160,160,160,160
+x,endpoint,text_single,first frame,320,0,320,last frame,-7.1796875,0,160,160,0,0,0,0
+x,endpoint,text_single,last frame,320,320,0,,10.534375,0,160,160,160,160,160,160
+x,endpoint,text_word,first frame,320,0,320,last frame,-4.0,0,160,160,0,0,0,0
+x,endpoint,text_word,last frame,320,320,0,,8.625,0,160,160,160,160,160,160
+x,endpoint,text_xy,first frame,320,0,320,last frame,-10.8398438,0,160,160,0,0,0,0
+x,endpoint,text_xy,last frame,320,320,0,,14.35625,0,160,160,160,160,160,160
+x,endpoint,word,first frame,320,0,320,last frame,-1.365625,0,160,160,0,0,0,0
+x,endpoint,word,last frame,320,320,0,,2.7285156,0,160,160,160,160,160,160
+x,endpoint,word_gloss,first frame,320,0,320,last frame,-1.4046875,0,160,160,0,0,0,0
+x,endpoint,word_gloss,last frame,320,320,0,,2.95625,0,160,160,160,160,160,160
+x,endpoint,xy,first frame,320,0,320,last frame,-2.7320312,0,160,160,0,0,0,0
+x,endpoint,xy,last frame,320,320,0,,3.6867187,0,160,160,160,160,160,160
+x,endpoint,xy_both,first frame,320,0,320,last frame,-3.6902344,0,160,160,0,0,0,0
+x,endpoint,xy_both,last frame,320,320,0,,2.7214844,0,160,160,160,160,160,160
+x,endpoint,xy_other,first frame,320,0,320,last frame,-2.7457031,0,160,160,0,0,0,0
+x,endpoint,xy_other,last frame,320,320,0,,3.6761719,0,160,160,160,160,160,160
+x,endpoint,xy_target,first frame,320,0,320,last frame,-3.6914062,0,160,160,0,0,0,0
+x,endpoint,xy_target,last frame,320,320,0,,2.7292969,0,160,160,160,160,160,160
+x,endpoint,yx,first frame,320,0,320,last frame,-2.8695313,0,160,160,0,0,0,0
+x,endpoint,yx,last frame,320,320,0,,3.3828125,0,160,160,160,160,160,160
+x,endpoint,yx_both,first frame,320,0,320,last frame,-3.3992188,0,160,160,0,0,0,0
+x,endpoint,yx_both,last frame,320,320,0,,2.8425781,0,160,160,160,160,160,160
+x,endpoint,yx_other,first frame,320,0,320,last frame,-2.8582031,0,160,160,0,0,0,0
+x,endpoint,yx_other,last frame,320,320,0,,3.3921875,0,160,160,160,160,160,160
+x,endpoint,yx_target,first frame,320,0,320,last frame,-3.403125,0,160,160,0,0,0,0
+x,endpoint,yx_target,last frame,320,320,0,,2.8398438,0,160,160,160,160,160,160
+x,lookup,text_xy,x,640,640,0,,15.99375,0,320,320,320,320,320,320
+x,lookup,text_yx,x,640,640,0,,15.8125,0,320,320,320,320,320,320
+x,lookup,xy,x,640,640,0,,7.2005859,0,320,320,320,320,320,320
+x,lookup,yx,x,640,640,0,,7.9140625,0,320,320,320,320,320,320
+x,opposite,positions,first frame,320,246,74,last frame,0.2351563,48,218,102,152,94,122,124
+x,opposite,positions,last frame,320,71,249,first frame,-0.1980469,41,219,101,6,65,41,30
+x,opposite,single,first frame,320,77,243,last frame,-0.3789062,35,213,107,65,12,38,39
+x,opposite,single,last frame,320,303,17,first frame,0.7472656,10,177,143,143,160,151,152
+x,opposite,word,first frame,320,278,42,last frame,0.3542969,28,170,150,144,134,139,139
+x,opposite,word,last frame,320,320,0,,0.8644531,0,160,160,160,160,160,160
+x,opposite,xy,first frame,320,303,17,last frame,0.7074219,7,173,147,158,145,153,150
+x,opposite,xy,last frame,320,168,152,first frame,0.0769531,44,242,78,43,125,87,81
+x,rename,positions,end,320,320,0,,1.6699219,0,160,160,160,160,160,160
+x,rename,positions,start,320,0,320,end,-1.6820313,0,160,160,0,0,0,0
+x,rename,single,end,320,320,0,,2.5585938,0,160,160,160,160,160,160
+x,rename,single,start,320,0,320,end,-1.8808594,0,160,160,0,0,0,0
+x,rename,word,end,320,320,0,,2.0640625,0,160,160,160,160,160,160
+x,rename,word,start,320,0,320,end,-1.0671875,0,160,160,0,0,0,0
+x,rename,xy,end,320,320,0,,2.9167969,0,160,160,160,160,160,160
+x,rename,xy,start,320,0,320,end,-2.1898438,0,160,160,0,0,0,0
+x,rephrase_dir,positions,left,320,0,320,right,-2.1726563,0,160,160,0,0,0,0
+x,rephrase_dir,positions,right,320,319,1,left,2.1027344,0,161,159,159,160,160,159
+x,rephrase_dir,single,left,320,296,24,right,1.1320313,5,168,152,152,144,147,149
+x,rephrase_dir,single,right,320,320,0,,6.2800781,0,160,160,160,160,160,160
+x,rephrase_dir,word,left,320,320,0,,1.9398438,0,160,160,160,160,160,160
+x,rephrase_dir,word,right,320,320,0,,3.3453125,0,160,160,160,160,160,160
+x,rephrase_dir,xy,left,320,273,47,right,0.9972656,10,181,139,147,126,134,139
+x,rephrase_dir,xy,right,320,320,0,,6.5789063,0,160,160,160,160,160,160
+x,rephrase_end,positions,first frame,320,1,319,last frame,-0.9867187,1,161,159,1,0,0,1
+x,rephrase_end,positions,last frame,320,320,0,,0.9457031,0,160,160,160,160,160,160
+x,rephrase_end,single,first frame,320,0,320,last frame,-1.6578125,0,160,160,0,0,0,0
+x,rephrase_end,single,last frame,320,320,0,,2.7726562,0,160,160,160,160,160,160
+x,rephrase_end,word,first frame,320,2,318,last frame,-0.5628906,10,158,162,0,2,0,2
+x,rephrase_end,word,last frame,320,320,0,,2.3238281,0,160,160,160,160,160,160
+x,rephrase_end,xy,first frame,320,0,320,last frame,-1.6527344,0,160,160,0,0,0,0
+x,rephrase_end,xy,last frame,320,320,0,,2.6414063,0,160,160,160,160,160,160
+x,sign,bare,negative,320,320,0,,3.6074219,0,160,160,160,160,160,160
+x,sign,bare,positive,320,320,0,,4.36875,0,160,160,160,160,160,160
+x,sign,single,negative,320,320,0,,2.8773438,0,160,160,160,160,160,160
+x,sign,single,positive,320,320,0,,5.2789063,0,160,160,160,160,160,160
+x,sign,text_bare,negative,320,320,0,,10.0835938,0,160,160,160,160,160,160
+x,sign,text_bare,positive,320,320,0,,11.1859375,0,160,160,160,160,160,160
+x,sign,text_single,negative,320,320,0,,5.7984375,0,160,160,160,160,160,160
+x,sign,text_single,positive,320,320,0,,13.6296875,0,160,160,160,160,160,160
+x,sign,text_xy,negative,320,277,43,positive,5.590625,10,203,117,160,117,139,138
+x,sign,text_xy,positive,320,320,0,,13.4203125,0,160,160,160,160,160,160
+x,sign,xy,negative,320,320,0,,4.3734375,0,160,160,160,160,160,160
+x,sign,xy,positive,320,320,0,,5.3058594,0,160,160,160,160,160,160
+x,sign,xy_other,negative,320,320,0,,4.3800781,0,160,160,160,160,160,160
+x,sign,xy_other,positive,320,320,0,,5.303125,0,160,160,160,160,160,160
+x,sign,yx,negative,320,317,3,positive,3.75625,0,163,157,160,157,158,159
+x,sign,yx,positive,320,320,0,,5.0769531,0,160,160,160,160,160,160
+x,sign,yx_other,negative,320,316,4,positive,3.7261719,0,164,156,160,156,159,157
+x,sign,yx_other,positive,320,319,1,negative,5.0636719,1,161,159,159,160,160,159
+y,axis,image,vertical,640,640,0,,1.3125,0,320,320,320,320,320,320
+y,axis,text_xy,vertical,640,640,0,,8.9199219,0,320,320,320,320,320,320
+y,axis,xy,vertical,640,640,0,,2.1867187,0,320,320,320,320,320,320
+y,direction,bare,down,320,308,12,up,3.7363281,3,172,148,148,160,152,156
+y,direction,bare,up,320,0,320,down,-4.2496094,0,160,160,0,0,0,0
+y,direction,explicit,down,320,320,0,,6.2949219,0,160,160,160,160,160,160
+y,direction,explicit,up,320,6,314,down,-1.48125,5,158,162,2,4,5,1
+y,direction,image,down,320,315,5,up,1.2304688,1,163,157,156,159,156,159
+y,direction,image,up,320,3,317,down,-1.2539062,1,163,157,3,0,2,1
+y,direction,polarity,down,320,320,0,,2.8617188,0,160,160,160,160,160,160
+y,direction,polarity,up,320,0,320,down,-2.3863281,0,160,160,0,0,0,0
+y,direction,positions,down,320,320,0,,1.7902344,0,160,160,160,160,160,160
+y,direction,positions,up,320,0,320,down,-1.8351563,0,160,160,0,0,0,0
+y,direction,single,down,320,320,0,,6.7601562,0,160,160,160,160,160,160
+y,direction,single,up,320,0,320,down,-2.8847656,0,160,160,0,0,0,0
+y,direction,text_polarity,down,320,320,0,,2.875,0,160,160,160,160,160,160
+y,direction,text_polarity,up,320,0,320,down,-1.875,0,160,160,0,0,0,0
+y,direction,text_positions,down,320,320,0,,1.8757812,0,160,160,160,160,160,160
+y,direction,text_positions,up,320,6,314,down,-0.9960938,5,166,154,6,0,4,2
+y,direction,text_single,down,320,320,0,,11.9445313,0,160,160,160,160,160,160
+y,direction,text_single,up,320,0,320,down,-7.9132812,0,160,160,0,0,0,0
+y,direction,text_word,down,320,320,0,,8.125,0,160,160,160,160,160,160
+y,direction,text_word,up,320,320,0,,2.625,0,160,160,160,160,160,160
+y,direction,text_xy,down,320,320,0,,16.0421875,0,160,160,160,160,160,160
+y,direction,text_xy,up,320,0,320,down,-12.328125,0,160,160,0,0,0,0
+y,direction,word,down,320,320,0,,3.5933594,0,160,160,160,160,160,160
+y,direction,word,up,320,219,101,down,0.7257813,23,261,59,160,59,107,112
+y,direction,word_gloss,down,320,320,0,,4.0421875,0,160,160,160,160,160,160
+y,direction,word_gloss,up,320,137,183,down,-0.8765625,22,297,23,137,0,66,71
+y,direction,xy,down,320,320,0,,5.9269531,0,160,160,160,160,160,160
+y,direction,xy,up,320,0,320,down,-3.6699219,0,160,160,0,0,0,0
+y,direction,xy_both,down,320,320,0,,3.5996094,0,160,160,160,160,160,160
+y,direction,xy_both,up,320,0,320,down,-5.9769531,0,160,160,0,0,0,0
+y,direction,xy_other,down,320,320,0,,5.9207031,0,160,160,160,160,160,160
+y,direction,xy_other,up,320,0,320,down,-3.6742188,0,160,160,0,0,0,0
+y,direction,xy_target,down,320,320,0,,3.6136719,0,160,160,160,160,160,160
+y,direction,xy_target,up,320,0,320,down,-5.9789062,0,160,160,0,0,0,0
+y,direction,yx,down,320,320,0,,7.175,0,160,160,160,160,160,160
+y,direction,yx,up,320,0,320,down,-4.0742188,0,160,160,0,0,0,0
+y,direction,yx_both,down,320,320,0,,4.0121094,0,160,160,160,160,160,160
+y,direction,yx_both,up,320,0,320,down,-7.2121094,0,160,160,0,0,0,0
+y,direction,yx_other,down,320,320,0,,7.1582031,0,160,160,160,160,160,160
+y,direction,yx_other,up,320,0,320,down,-4.0695312,0,160,160,0,0,0,0
+y,direction,yx_target,down,320,320,0,,4.0296875,0,160,160,160,160,160,160
+y,direction,yx_target,up,320,0,320,down,-7.1980469,0,160,160,0,0,0,0
+y,endpoint,bare,first frame,320,0,320,last frame,-1.6464844,0,160,160,0,0,0,0
+y,endpoint,bare,last frame,320,320,0,,1.2453125,0,160,160,160,160,160,160
+y,endpoint,explicit,first frame,320,1,319,last frame,-1.0390625,0,159,161,0,1,1,0
+y,endpoint,explicit,last frame,320,304,16,first frame,0.6121094,16,152,168,156,148,153,151
+y,endpoint,image,first frame,320,1,319,last frame,-0.8230469,0,159,161,0,1,1,0
+y,endpoint,image,last frame,320,320,0,,0.8074219,1,160,160,160,160,160,160
+y,endpoint,polarity,first frame,320,1,319,last frame,-0.9527344,1,159,161,0,1,1,0
+y,endpoint,polarity,last frame,320,320,0,,1.0957031,0,160,160,160,160,160,160
+y,endpoint,positions,first frame,320,0,320,last frame,-1.0894531,0,160,160,0,0,0,0
+y,endpoint,positions,last frame,320,320,0,,1.034375,0,160,160,160,160,160,160
+y,endpoint,single,first frame,320,0,320,last frame,-1.4246094,0,160,160,0,0,0,0
+y,endpoint,single,last frame,320,320,0,,1.2589844,0,160,160,160,160,160,160
+y,endpoint,text_polarity,first frame,320,160,160,last frame,-3.0,0,0,320,0,160,80,80
+y,endpoint,text_polarity,last frame,320,160,160,first frame,3.125,0,0,320,160,0,80,80
+y,endpoint,text_positions,first frame,320,86,234,last frame,-3.1539062,64,74,246,0,86,42,44
+y,endpoint,text_positions,last frame,320,216,104,first frame,3.1304687,49,56,264,160,56,103,113
+y,endpoint,text_single,first frame,320,0,320,last frame,-5.0898438,0,160,160,0,0,0,0
+y,endpoint,text_single,last frame,320,246,74,first frame,3.0828125,55,86,234,160,86,123,123
+y,endpoint,text_word,first frame,320,0,320,last frame,-3.75,0,160,160,0,0,0,0
+y,endpoint,text_word,last frame,320,320,0,,6.25,0,160,160,160,160,160,160
+y,endpoint,text_xy,first frame,320,0,320,last frame,-5.7335937,0,160,160,0,0,0,0
+y,endpoint,text_xy,last frame,320,295,25,first frame,3.9960938,47,135,185,160,135,150,145
+y,endpoint,word,first frame,320,0,320,last frame,-1.5328125,0,160,160,0,0,0,0
+y,endpoint,word,last frame,320,320,0,,2.2511719,0,160,160,160,160,160,160
+y,endpoint,word_gloss,first frame,320,0,320,last frame,-1.2140625,0,160,160,0,0,0,0
+y,endpoint,word_gloss,last frame,320,320,0,,2.1441406,0,160,160,160,160,160,160
+y,endpoint,xy,first frame,320,0,320,last frame,-1.2445313,0,160,160,0,0,0,0
+y,endpoint,xy,last frame,320,318,2,first frame,1.040625,2,162,158,158,160,158,160
+y,endpoint,xy_both,first frame,320,0,320,last frame,-1.0667969,1,160,160,0,0,0,0
+y,endpoint,xy_both,last frame,320,320,0,,1.2097656,0,160,160,160,160,160,160
+y,endpoint,xy_other,first frame,320,0,320,last frame,-1.2570313,0,160,160,0,0,0,0
+y,endpoint,xy_other,last frame,320,318,2,first frame,1.0195312,1,160,160,159,159,158,160
+y,endpoint,xy_target,first frame,320,0,320,last frame,-1.0625,0,160,160,0,0,0,0
+y,endpoint,xy_target,last frame,320,320,0,,1.2238281,0,160,160,160,160,160,160
+y,endpoint,yx,first frame,320,0,320,last frame,-1.2445313,0,160,160,0,0,0,0
+y,endpoint,yx,last frame,320,314,6,first frame,0.8378906,4,160,160,157,157,156,158
+y,endpoint,yx_both,first frame,320,5,315,last frame,-0.8714844,5,161,159,3,2,4,1
+y,endpoint,yx_both,last frame,320,320,0,,1.2101563,0,160,160,160,160,160,160
+y,endpoint,yx_other,first frame,320,0,320,last frame,-1.2484375,0,160,160,0,0,0,0
+y,endpoint,yx_other,last frame,320,314,6,first frame,0.8414063,3,158,162,158,156,155,159
+y,endpoint,yx_target,first frame,320,5,315,last frame,-0.8648438,4,159,161,2,3,4,1
+y,endpoint,yx_target,last frame,320,320,0,,1.2089844,0,160,160,160,160,160,160
+y,lookup,text_xy,y,640,640,0,,14.85,0,320,320,320,320,320,320
+y,lookup,text_yx,y,640,640,0,,14.6515625,0,320,320,320,320,320,320
+y,lookup,xy,y,640,640,0,,8.0224609,0,320,320,320,320,320,320
+y,lookup,yx,y,640,640,0,,7.0875,0,320,320,320,320,320,320
+y,opposite,positions,first frame,320,0,320,last frame,-1.0972656,0,160,160,0,0,0,0
+y,opposite,positions,last frame,320,320,0,,1.1109375,0,160,160,160,160,160,160
+y,opposite,single,first frame,320,0,320,last frame,-1.9972656,0,160,160,0,0,0,0
+y,opposite,single,last frame,320,320,0,,1.2988281,0,160,160,160,160,160,160
+y,opposite,word,first frame,320,17,303,last frame,-0.5191406,15,151,169,4,13,8,9
+y,opposite,word,last frame,320,320,0,,2.1984375,0,160,160,160,160,160,160
+y,opposite,xy,first frame,320,0,320,last frame,-1.7945312,0,160,160,0,0,0,0
+y,opposite,xy,last frame,320,320,0,,1.3710938,0,160,160,160,160,160,160
+y,rename,positions,end,320,319,1,start,0.8605469,0,159,161,160,159,160,159
+y,rename,positions,start,320,0,320,end,-0.8847656,0,160,160,0,0,0,0
+y,rename,single,end,320,320,0,,1.0691406,1,160,160,160,160,160,160
+y,rename,single,start,320,0,320,end,-1.20625,0,160,160,0,0,0,0
+y,rename,word,end,320,320,0,,1.740625,0,160,160,160,160,160,160
+y,rename,word,start,320,0,320,end,-1.2890625,0,160,160,0,0,0,0
+y,rename,xy,end,320,320,0,,0.9460937,1,160,160,160,160,160,160
+y,rename,xy,start,320,0,320,end,-1.0851563,0,160,160,0,0,0,0
+y,rephrase_dir,positions,down,320,320,0,,1.4769531,0,160,160,160,160,160,160
+y,rephrase_dir,positions,up,320,1,319,down,-1.515625,0,161,159,1,0,1,0
+y,rephrase_dir,single,down,320,320,0,,4.5285156,0,160,160,160,160,160,160
+y,rephrase_dir,single,up,320,0,320,down,-2.6019531,0,160,160,0,0,0,0
+y,rephrase_dir,word,down,320,320,0,,2.771875,0,160,160,160,160,160,160
+y,rephrase_dir,word,up,320,314,6,down,1.2804688,3,166,154,160,154,156,158
+y,rephrase_dir,xy,down,320,320,0,,4.4792969,0,160,160,160,160,160,160
+y,rephrase_dir,xy,up,320,0,320,down,-3.5757812,0,160,160,0,0,0,0
+y,rephrase_end,positions,first frame,320,0,320,last frame,-1.1890625,0,160,160,0,0,0,0
+y,rephrase_end,positions,last frame,320,320,0,,1.1191406,0,160,160,160,160,160,160
+y,rephrase_end,single,first frame,320,0,320,last frame,-1.5449219,0,160,160,0,0,0,0
+y,rephrase_end,single,last frame,320,319,1,first frame,1.1425781,1,161,159,159,160,159,160
+y,rephrase_end,word,first frame,320,0,320,last frame,-1.2679688,0,160,160,0,0,0,0
+y,rephrase_end,word,last frame,320,320,0,,2.3300781,0,160,160,160,160,160,160
+y,rephrase_end,xy,first frame,320,0,320,last frame,-1.6667969,0,160,160,0,0,0,0
+y,rephrase_end,xy,last frame,320,320,0,,1.546875,0,160,160,160,160,160,160
+y,sign,bare,negative,320,320,0,,3.9480469,0,160,160,160,160,160,160
+y,sign,bare,positive,320,320,0,,3.6246094,0,160,160,160,160,160,160
+y,sign,single,negative,320,320,0,,2.5183594,0,160,160,160,160,160,160
+y,sign,single,positive,320,320,0,,4.4585938,0,160,160,160,160,160,160
+y,sign,text_bare,negative,320,320,0,,9.2671875,0,160,160,160,160,160,160
+y,sign,text_bare,positive,320,320,0,,8.4890625,0,160,160,160,160,160,160
+y,sign,text_single,negative,320,320,0,,5.4257812,0,160,160,160,160,160,160
+y,sign,text_single,positive,320,320,0,,10.2757812,0,160,160,160,160,160,160
+y,sign,text_xy,negative,320,160,160,positive,4.265625,0,0,320,0,160,80,80
+y,sign,text_xy,positive,320,320,0,,11.7296875,0,160,160,160,160,160,160
+y,sign,xy,negative,320,314,6,positive,2.9234375,1,154,166,154,160,157,157
+y,sign,xy,positive,320,320,0,,4.3738281,0,160,160,160,160,160,160
+y,sign,xy_other,negative,320,315,5,positive,2.8914063,3,155,165,155,160,156,159
+y,sign,xy_other,positive,320,320,0,,4.3597656,0,160,160,160,160,160,160
+y,sign,yx,negative,320,316,4,positive,2.7984375,1,164,156,160,156,158,158
+y,sign,yx,positive,320,320,0,,4.6652344,0,160,160,160,160,160,160
+y,sign,yx_other,negative,320,320,0,,2.7820313,0,160,160,160,160,160,160
+y,sign,yx_other,positive,320,320,0,,4.6550781,0,160,160,160,160,160,160

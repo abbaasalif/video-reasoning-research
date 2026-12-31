@@ -1,0 +1,7 @@
+mode,boxes,detections,matches,links,covered,same,gaps,recovered
+persistent,13032,19071,1355,9069,640,131,0,0
+reset,13032,19071,1355,9069,640,443,0,0
+boxes_persistent,13032,13032,13031,9069,9067,409,0,0
+dense_nearest,13032,19071,1355,9069,640,405,0,0
+dense_clockless,13032,19071,1355,9069,640,141,0,0
+dense_uncorrected,13032,19071,1355,9069,640,132,0,0

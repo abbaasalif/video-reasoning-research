@@ -1,0 +1,325 @@
+scope,arm,positive_ground_truth,responses,correct,positive_answers,ties
+main,image,1,1280,1236,1236,16
+main,image,0,1280,41,1239,10
+main,estimate,1,1280,1225,1225,0
+main,estimate,0,1280,262,1018,0
+main,guided,1,1280,1275,1275,0
+main,guided,0,1280,314,966,0
+main,exact,1,1280,1280,1280,0
+main,exact,0,1280,320,960,0
+main,wrong,1,1280,960,960,0
+main,wrong,0,1280,1,1279,0
+main,text_estimate,1,1280,1203,1203,33
+main,text_estimate,0,1280,236,1044,13
+main,text_exact,1,1280,1248,1248,40
+main,text_exact,0,1280,289,991,8
+main,explicit_estimate,1,1280,1199,1199,10
+main,explicit_estimate,0,1280,323,957,9
+main,explicit_exact,1,1280,1279,1279,3
+main,explicit_exact,0,1280,380,900,8
+main x,image,1,640,601,601,12
+main x,image,0,640,36,604,9
+main x,estimate,1,640,585,585,0
+main x,estimate,0,640,262,378,0
+main x,guided,1,640,635,635,0
+main x,guided,0,640,314,326,0
+main x,exact,1,640,640,640,0
+main x,exact,0,640,320,320,0
+main x,wrong,1,640,320,320,0
+main x,wrong,0,640,0,640,0
+main x,text_estimate,1,640,594,594,0
+main x,text_estimate,0,640,218,422,1
+main x,text_exact,1,640,640,640,0
+main x,text_exact,0,640,289,351,8
+main x,explicit_estimate,1,640,583,583,0
+main x,explicit_estimate,0,640,262,378,0
+main x,explicit_exact,1,640,640,640,0
+main x,explicit_exact,0,640,320,320,0
+main x direction,image,1,320,281,281,12
+main x direction,image,0,320,36,284,9
+main x direction,estimate,1,320,265,265,0
+main x direction,estimate,0,320,262,58,0
+main x direction,guided,1,320,315,315,0
+main x direction,guided,0,320,314,6,0
+main x direction,exact,1,320,320,320,0
+main x direction,exact,0,320,320,0,0
+main x direction,wrong,1,320,0,0,0
+main x direction,wrong,0,320,0,320,0
+main x direction,text_estimate,1,320,274,274,0
+main x direction,text_estimate,0,320,218,102,1
+main x direction,text_exact,1,320,320,320,0
+main x direction,text_exact,0,320,289,31,8
+main x direction,explicit_estimate,1,320,263,263,0
+main x direction,explicit_estimate,0,320,262,58,0
+main x direction,explicit_exact,1,320,320,320,0
+main x direction,explicit_exact,0,320,320,0,0
+main x endpoint,image,1,320,320,320,0
+main x endpoint,image,0,320,0,320,0
+main x endpoint,estimate,1,320,320,320,0
+main x endpoint,estimate,0,320,0,320,0
+main x endpoint,guided,1,320,320,320,0
+main x endpoint,guided,0,320,0,320,0
+main x endpoint,exact,1,320,320,320,0
+main x endpoint,exact,0,320,0,320,0
+main x endpoint,wrong,1,320,320,320,0
+main x endpoint,wrong,0,320,0,320,0
+main x endpoint,text_estimate,1,320,320,320,0
+main x endpoint,text_estimate,0,320,0,320,0
+main x endpoint,text_exact,1,320,320,320,0
+main x endpoint,text_exact,0,320,0,320,0
+main x endpoint,explicit_estimate,1,320,320,320,0
+main x endpoint,explicit_estimate,0,320,0,320,0
+main x endpoint,explicit_exact,1,320,320,320,0
+main x endpoint,explicit_exact,0,320,0,320,0
+main y,image,1,640,635,635,4
+main y,image,0,640,5,635,1
+main y,estimate,1,640,640,640,0
+main y,estimate,0,640,0,640,0
+main y,guided,1,640,640,640,0
+main y,guided,0,640,0,640,0
+main y,exact,1,640,640,640,0
+main y,exact,0,640,0,640,0
+main y,wrong,1,640,640,640,0
+main y,wrong,0,640,1,639,0
+main y,text_estimate,1,640,609,609,33
+main y,text_estimate,0,640,18,622,12
+main y,text_exact,1,640,608,608,40
+main y,text_exact,0,640,0,640,0
+main y,explicit_estimate,1,640,616,616,10
+main y,explicit_estimate,0,640,61,579,9
+main y,explicit_exact,1,640,639,639,3
+main y,explicit_exact,0,640,60,580,8
+main y direction,image,1,320,315,315,3
+main y direction,image,0,320,4,316,1
+main y direction,estimate,1,320,320,320,0
+main y direction,estimate,0,320,0,320,0
+main y direction,guided,1,320,320,320,0
+main y direction,guided,0,320,0,320,0
+main y direction,exact,1,320,320,320,0
+main y direction,exact,0,320,0,320,0
+main y direction,wrong,1,320,320,320,0
+main y direction,wrong,0,320,0,320,0
+main y direction,text_estimate,1,320,320,320,0
+main y direction,text_estimate,0,320,0,320,0
+main y direction,text_exact,1,320,320,320,0
+main y direction,text_exact,0,320,0,320,0
+main y direction,explicit_estimate,1,320,302,302,4
+main y direction,explicit_estimate,0,320,58,262,6
+main y direction,explicit_exact,1,320,320,320,0
+main y direction,explicit_exact,0,320,59,261,8
+main y endpoint,image,1,320,320,320,1
+main y endpoint,image,0,320,1,319,0
+main y endpoint,estimate,1,320,320,320,0
+main y endpoint,estimate,0,320,0,320,0
+main y endpoint,guided,1,320,320,320,0
+main y endpoint,guided,0,320,0,320,0
+main y endpoint,exact,1,320,320,320,0
+main y endpoint,exact,0,320,0,320,0
+main y endpoint,wrong,1,320,320,320,0
+main y endpoint,wrong,0,320,1,319,0
+main y endpoint,text_estimate,1,320,289,289,33
+main y endpoint,text_estimate,0,320,18,302,12
+main y endpoint,text_exact,1,320,288,288,40
+main y endpoint,text_exact,0,320,0,320,0
+main y endpoint,explicit_estimate,1,320,314,314,6
+main y endpoint,explicit_estimate,0,320,3,317,3
+main y endpoint,explicit_exact,1,320,319,319,3
+main y endpoint,explicit_exact,0,320,1,319,0
+main direction,image,1,640,596,596,15
+main direction,image,0,640,40,600,10
+main direction,estimate,1,640,585,585,0
+main direction,estimate,0,640,262,378,0
+main direction,guided,1,640,635,635,0
+main direction,guided,0,640,314,326,0
+main direction,exact,1,640,640,640,0
+main direction,exact,0,640,320,320,0
+main direction,wrong,1,640,320,320,0
+main direction,wrong,0,640,0,640,0
+main direction,text_estimate,1,640,594,594,0
+main direction,text_estimate,0,640,218,422,1
+main direction,text_exact,1,640,640,640,0
+main direction,text_exact,0,640,289,351,8
+main direction,explicit_estimate,1,640,565,565,4
+main direction,explicit_estimate,0,640,320,320,6
+main direction,explicit_exact,1,640,640,640,0
+main direction,explicit_exact,0,640,379,261,8
+main endpoint,image,1,640,640,640,1
+main endpoint,image,0,640,1,639,0
+main endpoint,estimate,1,640,640,640,0
+main endpoint,estimate,0,640,0,640,0
+main endpoint,guided,1,640,640,640,0
+main endpoint,guided,0,640,0,640,0
+main endpoint,exact,1,640,640,640,0
+main endpoint,exact,0,640,0,640,0
+main endpoint,wrong,1,640,640,640,0
+main endpoint,wrong,0,640,1,639,0
+main endpoint,text_estimate,1,640,609,609,33
+main endpoint,text_estimate,0,640,18,622,12
+main endpoint,text_exact,1,640,608,608,40
+main endpoint,text_exact,0,640,0,640,0
+main endpoint,explicit_estimate,1,640,634,634,6
+main endpoint,explicit_estimate,0,640,3,637,3
+main endpoint,explicit_exact,1,640,639,639,3
+main endpoint,explicit_exact,0,640,1,639,0
+opposite,image,1,512,492,492,7
+opposite,image,0,512,16,496,3
+opposite,estimate,1,512,442,442,0
+opposite,estimate,0,512,132,380,0
+opposite,guided,1,512,506,506,0
+opposite,guided,0,512,198,314,0
+opposite,exact,1,512,512,512,0
+opposite,exact,0,512,204,308,0
+opposite,wrong,1,512,308,308,0
+opposite,wrong,0,512,0,512,0
+opposite,text_estimate,1,512,449,449,3
+opposite,text_estimate,0,512,113,399,4
+opposite,text_exact,1,512,511,511,9
+opposite,text_exact,0,512,183,329,3
+opposite,explicit_estimate,1,512,433,433,1
+opposite,explicit_estimate,0,512,144,368,1
+opposite,explicit_exact,1,512,512,512,1
+opposite,explicit_exact,0,512,214,298,1
+opposite x,image,1,408,389,389,7
+opposite x,image,0,408,15,393,3
+opposite x,estimate,1,408,338,338,0
+opposite x,estimate,0,408,132,276,0
+opposite x,guided,1,408,402,402,0
+opposite x,guided,0,408,198,210,0
+opposite x,exact,1,408,408,408,0
+opposite x,exact,0,408,204,204,0
+opposite x,wrong,1,408,204,204,0
+opposite x,wrong,0,408,0,408,0
+opposite x,text_estimate,1,408,347,347,0
+opposite x,text_estimate,0,408,111,297,1
+opposite x,text_exact,1,408,408,408,0
+opposite x,text_exact,0,408,183,225,3
+opposite x,explicit_estimate,1,408,338,338,0
+opposite x,explicit_estimate,0,408,133,275,0
+opposite x,explicit_exact,1,408,408,408,0
+opposite x,explicit_exact,0,408,204,204,0
+opposite x direction,image,1,204,185,185,7
+opposite x direction,image,0,204,15,189,3
+opposite x direction,estimate,1,204,134,134,0
+opposite x direction,estimate,0,204,132,72,0
+opposite x direction,guided,1,204,198,198,0
+opposite x direction,guided,0,204,198,6,0
+opposite x direction,exact,1,204,204,204,0
+opposite x direction,exact,0,204,204,0,0
+opposite x direction,wrong,1,204,0,0,0
+opposite x direction,wrong,0,204,0,204,0
+opposite x direction,text_estimate,1,204,143,143,0
+opposite x direction,text_estimate,0,204,111,93,1
+opposite x direction,text_exact,1,204,204,204,0
+opposite x direction,text_exact,0,204,183,21,3
+opposite x direction,explicit_estimate,1,204,134,134,0
+opposite x direction,explicit_estimate,0,204,133,71,0
+opposite x direction,explicit_exact,1,204,204,204,0
+opposite x direction,explicit_exact,0,204,204,0,0
+opposite x endpoint,image,1,204,204,204,0
+opposite x endpoint,image,0,204,0,204,0
+opposite x endpoint,estimate,1,204,204,204,0
+opposite x endpoint,estimate,0,204,0,204,0
+opposite x endpoint,guided,1,204,204,204,0
+opposite x endpoint,guided,0,204,0,204,0
+opposite x endpoint,exact,1,204,204,204,0
+opposite x endpoint,exact,0,204,0,204,0
+opposite x endpoint,wrong,1,204,204,204,0
+opposite x endpoint,wrong,0,204,0,204,0
+opposite x endpoint,text_estimate,1,204,204,204,0
+opposite x endpoint,text_estimate,0,204,0,204,0
+opposite x endpoint,text_exact,1,204,204,204,0
+opposite x endpoint,text_exact,0,204,0,204,0
+opposite x endpoint,explicit_estimate,1,204,204,204,0
+opposite x endpoint,explicit_estimate,0,204,0,204,0
+opposite x endpoint,explicit_exact,1,204,204,204,0
+opposite x endpoint,explicit_exact,0,204,0,204,0
+opposite y,image,1,104,103,103,0
+opposite y,image,0,104,1,103,0
+opposite y,estimate,1,104,104,104,0
+opposite y,estimate,0,104,0,104,0
+opposite y,guided,1,104,104,104,0
+opposite y,guided,0,104,0,104,0
+opposite y,exact,1,104,104,104,0
+opposite y,exact,0,104,0,104,0
+opposite y,wrong,1,104,104,104,0
+opposite y,wrong,0,104,0,104,0
+opposite y,text_estimate,1,104,102,102,3
+opposite y,text_estimate,0,104,2,102,3
+opposite y,text_exact,1,104,103,103,9
+opposite y,text_exact,0,104,0,104,0
+opposite y,explicit_estimate,1,104,95,95,1
+opposite y,explicit_estimate,0,104,11,93,1
+opposite y,explicit_exact,1,104,104,104,1
+opposite y,explicit_exact,0,104,10,94,1
+opposite y direction,image,1,52,51,51,0
+opposite y direction,image,0,52,1,51,0
+opposite y direction,estimate,1,52,52,52,0
+opposite y direction,estimate,0,52,0,52,0
+opposite y direction,guided,1,52,52,52,0
+opposite y direction,guided,0,52,0,52,0
+opposite y direction,exact,1,52,52,52,0
+opposite y direction,exact,0,52,0,52,0
+opposite y direction,wrong,1,52,52,52,0
+opposite y direction,wrong,0,52,0,52,0
+opposite y direction,text_estimate,1,52,52,52,0
+opposite y direction,text_estimate,0,52,0,52,0
+opposite y direction,text_exact,1,52,52,52,0
+opposite y direction,text_exact,0,52,0,52,0
+opposite y direction,explicit_estimate,1,52,44,44,0
+opposite y direction,explicit_estimate,0,52,11,41,0
+opposite y direction,explicit_exact,1,52,52,52,0
+opposite y direction,explicit_exact,0,52,10,42,1
+opposite y endpoint,image,1,52,52,52,0
+opposite y endpoint,image,0,52,0,52,0
+opposite y endpoint,estimate,1,52,52,52,0
+opposite y endpoint,estimate,0,52,0,52,0
+opposite y endpoint,guided,1,52,52,52,0
+opposite y endpoint,guided,0,52,0,52,0
+opposite y endpoint,exact,1,52,52,52,0
+opposite y endpoint,exact,0,52,0,52,0
+opposite y endpoint,wrong,1,52,52,52,0
+opposite y endpoint,wrong,0,52,0,52,0
+opposite y endpoint,text_estimate,1,52,50,50,3
+opposite y endpoint,text_estimate,0,52,2,50,3
+opposite y endpoint,text_exact,1,52,51,51,9
+opposite y endpoint,text_exact,0,52,0,52,0
+opposite y endpoint,explicit_estimate,1,52,51,51,1
+opposite y endpoint,explicit_estimate,0,52,0,52,1
+opposite y endpoint,explicit_exact,1,52,52,52,1
+opposite y endpoint,explicit_exact,0,52,0,52,0
+opposite direction,image,1,256,236,236,7
+opposite direction,image,0,256,16,240,3
+opposite direction,estimate,1,256,186,186,0
+opposite direction,estimate,0,256,132,124,0
+opposite direction,guided,1,256,250,250,0
+opposite direction,guided,0,256,198,58,0
+opposite direction,exact,1,256,256,256,0
+opposite direction,exact,0,256,204,52,0
+opposite direction,wrong,1,256,52,52,0
+opposite direction,wrong,0,256,0,256,0
+opposite direction,text_estimate,1,256,195,195,0
+opposite direction,text_estimate,0,256,111,145,1
+opposite direction,text_exact,1,256,256,256,0
+opposite direction,text_exact,0,256,183,73,3
+opposite direction,explicit_estimate,1,256,178,178,0
+opposite direction,explicit_estimate,0,256,144,112,0
+opposite direction,explicit_exact,1,256,256,256,0
+opposite direction,explicit_exact,0,256,214,42,1
+opposite endpoint,image,1,256,256,256,0
+opposite endpoint,image,0,256,0,256,0
+opposite endpoint,estimate,1,256,256,256,0
+opposite endpoint,estimate,0,256,0,256,0
+opposite endpoint,guided,1,256,256,256,0
+opposite endpoint,guided,0,256,0,256,0
+opposite endpoint,exact,1,256,256,256,0
+opposite endpoint,exact,0,256,0,256,0
+opposite endpoint,wrong,1,256,256,256,0
+opposite endpoint,wrong,0,256,0,256,0
+opposite endpoint,text_estimate,1,256,254,254,3
+opposite endpoint,text_estimate,0,256,2,254,3
+opposite endpoint,text_exact,1,256,255,255,9
+opposite endpoint,text_exact,0,256,0,256,0
+opposite endpoint,explicit_estimate,1,256,255,255,1
+opposite endpoint,explicit_estimate,0,256,0,256,1
+opposite endpoint,explicit_exact,1,256,256,256,1
+opposite endpoint,explicit_exact,0,256,0,256,0

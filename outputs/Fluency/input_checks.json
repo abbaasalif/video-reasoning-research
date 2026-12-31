@@ -1,0 +1,83 @@
+{
+ "controls": {
+  "primary_qwen": {
+   "log_triples": 46080,
+   "no_log_triples": 7680,
+   "identical_names": 3840,
+   "same_generation": 3840
+  },
+  "primary_smol": {
+   "log_triples": 46080,
+   "no_log_triples": 7680,
+   "identical_names": 3840,
+   "same_generation": 3840
+  },
+  "extra_qwen": {
+   "reordered": 51200
+  }
+ },
+ "locks_utc": {
+  "primary": "2026-12-30T19:49:00.797+00:00",
+  "extra": "2026-12-30T20:01:23.294+00:00",
+  "test": "2026-12-30T20:06:52.921+00:00"
+ },
+ "selection": {
+  "recordings": 176,
+  "prior": 788,
+  "cells": {
+   "late_first_short": 36,
+   "early_last_short": 36,
+   "early_first_long": 36,
+   "late_first_long": 4,
+   "late_last_long": 36,
+   "early_last_long": 4,
+   "late_last_short": 4,
+   "early_first_short": 4
+  },
+  "intervals": 709,
+  "endpoint_checks": 1418,
+  "sampled_views": 2640,
+  "count_discrepancies": {
+   "F029": [
+    1058,
+    1057
+   ],
+   "F052": [
+    1051,
+    1050
+   ],
+   "F081": [
+    611,
+    610
+   ],
+   "F108": [
+    856,
+    855
+   ],
+   "F138": [
+    895,
+    897
+   ]
+  },
+  "max_annotation_error": 0.0478102551575148,
+  "max_decode_error": 1.4994000025581045e-05,
+  "conflicts": {
+   "forward_start_end": 80,
+   "forward_start_length": 80,
+   "forward_end_count": 80,
+   "forward_length_count": 80,
+   "reverse_start_end": 80,
+   "reverse_start_length": 80,
+   "reverse_end_count": 80,
+   "reverse_length_count": 80,
+   "forward_start_count": 80,
+   "forward_end_length": 80,
+   "reverse_start_count": 80,
+   "reverse_end_length": 80
+  },
+  "balanced_order_pairs": 96,
+  "balanced_order_triples": 8,
+  "test": 160,
+  "dev": 16
+ }
+}

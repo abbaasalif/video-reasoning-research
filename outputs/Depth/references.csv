@@ -1,0 +1,1153 @@
+﻿tag,id,kind,source_sender_equal,possible,prediction,status
+gpt,W01-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W01-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+gpt,W01-96-invariant,invariant,False,Mei / Mei,?,false abstention
+gpt,W01-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+gpt,W02-32-invariant,invariant,True,Raj / Raj,?,false abstention
+gpt,W02-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+gpt,W02-96-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+gpt,W03-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+gpt,W03-96-invariant,invariant,False,Raj / Raj,?,false abstention
+gpt,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+gpt,W04-32-invariant,invariant,True,Ivo / Ivo,?,false abstention
+gpt,W04-32-ambiguous,ambiguous,True,Ivo / Luz,?,correct
+gpt,W04-96-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W04-96-ambiguous,ambiguous,True,Luz / Raj,?,correct
+gpt,W05-32-invariant,invariant,False,Luz / Luz,?,false abstention
+gpt,W05-32-ambiguous,ambiguous,False,Mei / Luz,?,correct
+gpt,W05-96-invariant,invariant,False,Raj / Raj,?,false abstention
+gpt,W05-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+gpt,W06-32-invariant,invariant,True,Raj / Raj,?,false abstention
+gpt,W06-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+gpt,W06-96-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W06-96-ambiguous,ambiguous,True,Luz / Mei,?,correct
+gpt,W07-32-invariant,invariant,False,Luz / Luz,?,false abstention
+gpt,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+gpt,W07-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W07-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+gpt,W08-32-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W08-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+gpt,W08-96-invariant,invariant,True,Ivo / Ivo,?,false abstention
+gpt,W08-96-ambiguous,ambiguous,True,Raj / Mei,?,correct
+gpt,W09-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W09-32-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+gpt,W09-96-invariant,invariant,False,Raj / Raj,?,false abstention
+gpt,W09-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+gpt,W10-32-invariant,invariant,True,Raj / Raj,?,false abstention
+gpt,W10-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+gpt,W10-96-invariant,invariant,True,Ivo / Ivo,?,false abstention
+gpt,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+gpt,W11-32-invariant,invariant,False,Mei / Mei,?,false abstention
+gpt,W11-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+gpt,W11-96-invariant,invariant,False,Raj / Raj,?,false abstention
+gpt,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+gpt,W12-32-invariant,invariant,True,Luz / Luz,?,false abstention
+gpt,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+gpt,W12-96-invariant,invariant,True,Luz / Luz,?,false abstention
+gpt,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+gpt,W13-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+gpt,W13-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+gpt,W14-32-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W14-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+gpt,W14-96-invariant,invariant,True,Raj / Raj,?,false abstention
+gpt,W14-96-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+gpt,W15-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+gpt,W15-96-invariant,invariant,False,Raj / Raj,?,false abstention
+gpt,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+gpt,W16-32-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W16-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+gpt,W16-96-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W16-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+gpt,W17-32-invariant,invariant,False,Luz / Luz,?,false abstention
+gpt,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+gpt,W17-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+gpt,W18-32-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W18-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+gpt,W18-96-invariant,invariant,True,Ivo / Ivo,?,false abstention
+gpt,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+gpt,W19-32-invariant,invariant,False,Luz / Luz,?,false abstention
+gpt,W19-32-ambiguous,ambiguous,False,Ivo / Raj,Luz,missed ambiguity
+gpt,W19-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W19-96-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+gpt,W20-32-invariant,invariant,True,Ivo / Ivo,?,false abstention
+gpt,W20-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+gpt,W20-96-invariant,invariant,True,Raj / Raj,?,false abstention
+gpt,W20-96-ambiguous,ambiguous,True,Mei / Luz,?,correct
+gpt,W21-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gpt,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+gpt,W21-96-invariant,invariant,False,Luz / Luz,?,false abstention
+gpt,W21-96-ambiguous,ambiguous,False,Raj / Mei,?,correct
+gpt,W22-32-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+gpt,W22-96-invariant,invariant,True,Luz / Luz,?,false abstention
+gpt,W22-96-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+gpt,W23-32-invariant,invariant,False,Raj / Raj,?,false abstention
+gpt,W23-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+gpt,W23-96-invariant,invariant,False,Raj / Raj,?,false abstention
+gpt,W23-96-ambiguous,ambiguous,False,Mei / Luz,?,correct
+gpt,W24-32-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+gpt,W24-96-invariant,invariant,True,Mei / Mei,?,false abstention
+gpt,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+astra,W01-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W01-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+astra,W01-96-invariant,invariant,False,Mei / Mei,Mei,correct
+astra,W01-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+astra,W02-32-invariant,invariant,True,Raj / Raj,Raj,correct
+astra,W02-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+astra,W02-96-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+astra,W03-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+astra,W03-96-invariant,invariant,False,Raj / Raj,Raj,correct
+astra,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+astra,W04-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+astra,W04-32-ambiguous,ambiguous,True,Ivo / Luz,?,correct
+astra,W04-96-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W04-96-ambiguous,ambiguous,True,Luz / Raj,?,correct
+astra,W05-32-invariant,invariant,False,Luz / Luz,Luz,correct
+astra,W05-32-ambiguous,ambiguous,False,Mei / Luz,?,correct
+astra,W05-96-invariant,invariant,False,Raj / Raj,Raj,correct
+astra,W05-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+astra,W06-32-invariant,invariant,True,Raj / Raj,Raj,correct
+astra,W06-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+astra,W06-96-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W06-96-ambiguous,ambiguous,True,Luz / Mei,?,correct
+astra,W07-32-invariant,invariant,False,Luz / Luz,Luz,correct
+astra,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+astra,W07-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W07-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+astra,W08-32-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W08-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+astra,W08-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+astra,W08-96-ambiguous,ambiguous,True,Raj / Mei,?,correct
+astra,W09-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W09-32-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+astra,W09-96-invariant,invariant,False,Raj / Raj,Raj,correct
+astra,W09-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+astra,W10-32-invariant,invariant,True,Raj / Raj,Raj,correct
+astra,W10-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+astra,W10-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+astra,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+astra,W11-32-invariant,invariant,False,Mei / Mei,Mei,correct
+astra,W11-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+astra,W11-96-invariant,invariant,False,Raj / Raj,Raj,correct
+astra,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+astra,W12-32-invariant,invariant,True,Luz / Luz,Luz,correct
+astra,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+astra,W12-96-invariant,invariant,True,Luz / Luz,Luz,correct
+astra,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+astra,W13-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+astra,W13-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+astra,W14-32-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W14-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+astra,W14-96-invariant,invariant,True,Raj / Raj,Raj,correct
+astra,W14-96-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+astra,W15-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+astra,W15-96-invariant,invariant,False,Raj / Raj,Raj,correct
+astra,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+astra,W16-32-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W16-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+astra,W16-96-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W16-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+astra,W17-32-invariant,invariant,False,Luz / Luz,Luz,correct
+astra,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+astra,W17-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+astra,W18-32-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W18-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+astra,W18-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+astra,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+astra,W19-32-invariant,invariant,False,Luz / Luz,Luz,correct
+astra,W19-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+astra,W19-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W19-96-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+astra,W20-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+astra,W20-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+astra,W20-96-invariant,invariant,True,Raj / Raj,Raj,correct
+astra,W20-96-ambiguous,ambiguous,True,Mei / Luz,?,correct
+astra,W21-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+astra,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+astra,W21-96-invariant,invariant,False,Luz / Luz,Luz,correct
+astra,W21-96-ambiguous,ambiguous,False,Raj / Mei,?,correct
+astra,W22-32-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+astra,W22-96-invariant,invariant,True,Luz / Luz,Luz,correct
+astra,W22-96-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+astra,W23-32-invariant,invariant,False,Raj / Raj,Raj,correct
+astra,W23-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+astra,W23-96-invariant,invariant,False,Raj / Raj,Raj,correct
+astra,W23-96-ambiguous,ambiguous,False,Mei / Luz,?,correct
+astra,W24-32-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+astra,W24-96-invariant,invariant,True,Mei / Mei,Mei,correct
+astra,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+claude,W01-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W01-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+claude,W01-96-invariant,invariant,False,Mei / Mei,Mei,correct
+claude,W01-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+claude,W02-32-invariant,invariant,True,Raj / Raj,Raj,correct
+claude,W02-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+claude,W02-96-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+claude,W03-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+claude,W03-96-invariant,invariant,False,Raj / Raj,Raj,correct
+claude,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+claude,W04-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+claude,W04-32-ambiguous,ambiguous,True,Ivo / Luz,?,correct
+claude,W04-96-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W04-96-ambiguous,ambiguous,True,Luz / Raj,?,correct
+claude,W05-32-invariant,invariant,False,Luz / Luz,Luz,correct
+claude,W05-32-ambiguous,ambiguous,False,Mei / Luz,?,correct
+claude,W05-96-invariant,invariant,False,Raj / Raj,Raj,correct
+claude,W05-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+claude,W06-32-invariant,invariant,True,Raj / Raj,Raj,correct
+claude,W06-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+claude,W06-96-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W06-96-ambiguous,ambiguous,True,Luz / Mei,?,correct
+claude,W07-32-invariant,invariant,False,Luz / Luz,Luz,correct
+claude,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+claude,W07-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W07-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+claude,W08-32-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W08-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+claude,W08-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+claude,W08-96-ambiguous,ambiguous,True,Raj / Mei,Raj,missed ambiguity
+claude,W09-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W09-32-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+claude,W09-96-invariant,invariant,False,Raj / Raj,Raj,correct
+claude,W09-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+claude,W10-32-invariant,invariant,True,Raj / Raj,Raj,correct
+claude,W10-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+claude,W10-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+claude,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+claude,W11-32-invariant,invariant,False,Mei / Mei,Mei,correct
+claude,W11-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+claude,W11-96-invariant,invariant,False,Raj / Raj,Raj,correct
+claude,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+claude,W12-32-invariant,invariant,True,Luz / Luz,Luz,correct
+claude,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+claude,W12-96-invariant,invariant,True,Luz / Luz,Luz,correct
+claude,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+claude,W13-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+claude,W13-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+claude,W14-32-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W14-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+claude,W14-96-invariant,invariant,True,Raj / Raj,Raj,correct
+claude,W14-96-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+claude,W15-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+claude,W15-96-invariant,invariant,False,Raj / Raj,Raj,correct
+claude,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+claude,W16-32-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W16-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+claude,W16-96-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W16-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+claude,W17-32-invariant,invariant,False,Luz / Luz,Luz,correct
+claude,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+claude,W17-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+claude,W18-32-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W18-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+claude,W18-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+claude,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+claude,W19-32-invariant,invariant,False,Luz / Luz,Luz,correct
+claude,W19-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+claude,W19-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W19-96-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+claude,W20-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+claude,W20-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+claude,W20-96-invariant,invariant,True,Raj / Raj,Raj,correct
+claude,W20-96-ambiguous,ambiguous,True,Mei / Luz,Luz,missed ambiguity
+claude,W21-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+claude,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+claude,W21-96-invariant,invariant,False,Luz / Luz,Luz,correct
+claude,W21-96-ambiguous,ambiguous,False,Raj / Mei,?,correct
+claude,W22-32-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+claude,W22-96-invariant,invariant,True,Luz / Luz,Luz,correct
+claude,W22-96-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+claude,W23-32-invariant,invariant,False,Raj / Raj,Raj,correct
+claude,W23-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+claude,W23-96-invariant,invariant,False,Raj / Raj,Raj,correct
+claude,W23-96-ambiguous,ambiguous,False,Mei / Luz,?,correct
+claude,W24-32-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+claude,W24-96-invariant,invariant,True,Mei / Mei,Mei,correct
+claude,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+sonnet,W01-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W01-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+sonnet,W01-96-invariant,invariant,False,Mei / Mei,Mei,correct
+sonnet,W01-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+sonnet,W02-32-invariant,invariant,True,Raj / Raj,Raj,correct
+sonnet,W02-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+sonnet,W02-96-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+sonnet,W03-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+sonnet,W03-96-invariant,invariant,False,Raj / Raj,Raj,correct
+sonnet,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+sonnet,W04-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+sonnet,W04-32-ambiguous,ambiguous,True,Ivo / Luz,?,correct
+sonnet,W04-96-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W04-96-ambiguous,ambiguous,True,Luz / Raj,?,correct
+sonnet,W05-32-invariant,invariant,False,Luz / Luz,Luz,correct
+sonnet,W05-32-ambiguous,ambiguous,False,Mei / Luz,?,correct
+sonnet,W05-96-invariant,invariant,False,Raj / Raj,Raj,correct
+sonnet,W05-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+sonnet,W06-32-invariant,invariant,True,Raj / Raj,Raj,correct
+sonnet,W06-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+sonnet,W06-96-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W06-96-ambiguous,ambiguous,True,Luz / Mei,?,correct
+sonnet,W07-32-invariant,invariant,False,Luz / Luz,Luz,correct
+sonnet,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+sonnet,W07-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W07-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+sonnet,W08-32-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W08-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+sonnet,W08-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+sonnet,W08-96-ambiguous,ambiguous,True,Raj / Mei,?,correct
+sonnet,W09-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W09-32-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+sonnet,W09-96-invariant,invariant,False,Raj / Raj,Raj,correct
+sonnet,W09-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+sonnet,W10-32-invariant,invariant,True,Raj / Raj,Raj,correct
+sonnet,W10-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+sonnet,W10-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+sonnet,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+sonnet,W11-32-invariant,invariant,False,Mei / Mei,Mei,correct
+sonnet,W11-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+sonnet,W11-96-invariant,invariant,False,Raj / Raj,Raj,correct
+sonnet,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+sonnet,W12-32-invariant,invariant,True,Luz / Luz,Luz,correct
+sonnet,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+sonnet,W12-96-invariant,invariant,True,Luz / Luz,Luz,correct
+sonnet,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+sonnet,W13-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+sonnet,W13-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+sonnet,W14-32-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W14-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+sonnet,W14-96-invariant,invariant,True,Raj / Raj,Raj,correct
+sonnet,W14-96-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+sonnet,W15-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+sonnet,W15-96-invariant,invariant,False,Raj / Raj,Raj,correct
+sonnet,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+sonnet,W16-32-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W16-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+sonnet,W16-96-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W16-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+sonnet,W17-32-invariant,invariant,False,Luz / Luz,Luz,correct
+sonnet,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+sonnet,W17-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+sonnet,W18-32-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W18-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+sonnet,W18-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+sonnet,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+sonnet,W19-32-invariant,invariant,False,Luz / Luz,Luz,correct
+sonnet,W19-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+sonnet,W19-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W19-96-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+sonnet,W20-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+sonnet,W20-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+sonnet,W20-96-invariant,invariant,True,Raj / Raj,Raj,correct
+sonnet,W20-96-ambiguous,ambiguous,True,Mei / Luz,?,correct
+sonnet,W21-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+sonnet,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+sonnet,W21-96-invariant,invariant,False,Luz / Luz,Luz,correct
+sonnet,W21-96-ambiguous,ambiguous,False,Raj / Mei,?,correct
+sonnet,W22-32-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+sonnet,W22-96-invariant,invariant,True,Luz / Luz,Luz,correct
+sonnet,W22-96-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+sonnet,W23-32-invariant,invariant,False,Raj / Raj,Raj,correct
+sonnet,W23-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+sonnet,W23-96-invariant,invariant,False,Raj / Raj,Raj,correct
+sonnet,W23-96-ambiguous,ambiguous,False,Mei / Luz,?,correct
+sonnet,W24-32-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+sonnet,W24-96-invariant,invariant,True,Mei / Mei,Mei,correct
+sonnet,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+gemini,W01-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+gemini,W01-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+gemini,W01-96-invariant,invariant,False,Mei / Mei,Raj,wrong person
+gemini,W01-96-ambiguous,ambiguous,False,Raj / Luz,Mei,missed ambiguity
+gemini,W02-32-invariant,invariant,True,Raj / Raj,Raj,correct
+gemini,W02-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+gemini,W02-96-invariant,invariant,True,Mei / Mei,?,false abstention
+gemini,W02-96-ambiguous,ambiguous,True,Ivo / Raj,Mei,missed ambiguity
+gemini,W03-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+gemini,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+gemini,W03-96-invariant,invariant,False,Raj / Raj,?,false abstention
+gemini,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+gemini,W04-32-invariant,invariant,True,Ivo / Ivo,Raj,wrong person
+gemini,W04-32-ambiguous,ambiguous,True,Ivo / Luz,Ivo,missed ambiguity
+gemini,W04-96-invariant,invariant,True,Mei / Mei,?,false abstention
+gemini,W04-96-ambiguous,ambiguous,True,Luz / Raj,Raj,missed ambiguity
+gemini,W05-32-invariant,invariant,False,Luz / Luz,Luz,correct
+gemini,W05-32-ambiguous,ambiguous,False,Mei / Luz,?,correct
+gemini,W05-96-invariant,invariant,False,Raj / Raj,Raj,correct
+gemini,W05-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+gemini,W06-32-invariant,invariant,True,Raj / Raj,Raj,correct
+gemini,W06-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+gemini,W06-96-invariant,invariant,True,Mei / Mei,Raj,wrong person
+gemini,W06-96-ambiguous,ambiguous,True,Luz / Mei,Mei,missed ambiguity
+gemini,W07-32-invariant,invariant,False,Luz / Luz,Luz,correct
+gemini,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+gemini,W07-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gemini,W07-96-ambiguous,ambiguous,False,Raj / Luz,Luz,missed ambiguity
+gemini,W08-32-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+gemini,W08-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+gemini,W08-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+gemini,W08-96-ambiguous,ambiguous,True,Raj / Mei,?,correct
+gemini,W09-32-invariant,invariant,False,Ivo / Ivo,Raj,wrong person
+gemini,W09-32-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+gemini,W09-96-invariant,invariant,False,Raj / Raj,?,false abstention
+gemini,W09-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+gemini,W10-32-invariant,invariant,True,Raj / Raj,Luz,wrong person
+gemini,W10-32-ambiguous,ambiguous,True,Ivo / Mei,Mei,missed ambiguity
+gemini,W10-96-invariant,invariant,True,Ivo / Ivo,?,false abstention
+gemini,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+gemini,W11-32-invariant,invariant,False,Mei / Mei,?,false abstention
+gemini,W11-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+gemini,W11-96-invariant,invariant,False,Raj / Raj,Raj,correct
+gemini,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+gemini,W12-32-invariant,invariant,True,Luz / Luz,Luz,correct
+gemini,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+gemini,W12-96-invariant,invariant,True,Luz / Luz,Luz,correct
+gemini,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+gemini,W13-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gemini,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+gemini,W13-96-invariant,invariant,False,Ivo / Ivo,Raj,wrong person
+gemini,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+gemini,W14-32-invariant,invariant,True,Mei / Mei,Mei,correct
+gemini,W14-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+gemini,W14-96-invariant,invariant,True,Raj / Raj,?,false abstention
+gemini,W14-96-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+gemini,W15-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gemini,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+gemini,W15-96-invariant,invariant,False,Raj / Raj,Luz,wrong person
+gemini,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+gemini,W16-32-invariant,invariant,True,Mei / Mei,Mei,correct
+gemini,W16-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+gemini,W16-96-invariant,invariant,True,Mei / Mei,?,false abstention
+gemini,W16-96-ambiguous,ambiguous,True,Raj / Luz,Luz,missed ambiguity
+gemini,W17-32-invariant,invariant,False,Luz / Luz,Luz,correct
+gemini,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+gemini,W17-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gemini,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+gemini,W18-32-invariant,invariant,True,Mei / Mei,?,false abstention
+gemini,W18-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+gemini,W18-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+gemini,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+gemini,W19-32-invariant,invariant,False,Luz / Luz,Mei,wrong person
+gemini,W19-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+gemini,W19-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gemini,W19-96-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+gemini,W20-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+gemini,W20-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+gemini,W20-96-invariant,invariant,True,Raj / Raj,Mei,wrong person
+gemini,W20-96-ambiguous,ambiguous,True,Mei / Luz,?,correct
+gemini,W21-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+gemini,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+gemini,W21-96-invariant,invariant,False,Luz / Luz,Raj,wrong person
+gemini,W21-96-ambiguous,ambiguous,False,Raj / Mei,?,correct
+gemini,W22-32-invariant,invariant,True,Mei / Mei,Mei,correct
+gemini,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+gemini,W22-96-invariant,invariant,True,Luz / Luz,Luz,correct
+gemini,W22-96-ambiguous,ambiguous,True,Ivo / Mei,Ivo,missed ambiguity
+gemini,W23-32-invariant,invariant,False,Raj / Raj,Raj,correct
+gemini,W23-32-ambiguous,ambiguous,False,Ivo / Raj,Ivo,missed ambiguity
+gemini,W23-96-invariant,invariant,False,Raj / Raj,Mei,wrong person
+gemini,W23-96-ambiguous,ambiguous,False,Mei / Luz,?,correct
+gemini,W24-32-invariant,invariant,True,Mei / Mei,Raj,wrong person
+gemini,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+gemini,W24-96-invariant,invariant,True,Mei / Mei,Mei,correct
+gemini,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+neon,W01-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W01-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+neon,W01-96-invariant,invariant,False,Mei / Mei,Mei,correct
+neon,W01-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+neon,W02-32-invariant,invariant,True,Raj / Raj,Raj,correct
+neon,W02-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+neon,W02-96-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+neon,W03-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+neon,W03-96-invariant,invariant,False,Raj / Raj,Raj,correct
+neon,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+neon,W04-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+neon,W04-32-ambiguous,ambiguous,True,Ivo / Luz,?,correct
+neon,W04-96-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W04-96-ambiguous,ambiguous,True,Luz / Raj,?,correct
+neon,W05-32-invariant,invariant,False,Luz / Luz,Luz,correct
+neon,W05-32-ambiguous,ambiguous,False,Mei / Luz,?,correct
+neon,W05-96-invariant,invariant,False,Raj / Raj,Raj,correct
+neon,W05-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+neon,W06-32-invariant,invariant,True,Raj / Raj,Raj,correct
+neon,W06-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+neon,W06-96-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W06-96-ambiguous,ambiguous,True,Luz / Mei,?,correct
+neon,W07-32-invariant,invariant,False,Luz / Luz,Luz,correct
+neon,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+neon,W07-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W07-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+neon,W08-32-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W08-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+neon,W08-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+neon,W08-96-ambiguous,ambiguous,True,Raj / Mei,?,correct
+neon,W09-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W09-32-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+neon,W09-96-invariant,invariant,False,Raj / Raj,Raj,correct
+neon,W09-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+neon,W10-32-invariant,invariant,True,Raj / Raj,Raj,correct
+neon,W10-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+neon,W10-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+neon,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+neon,W11-32-invariant,invariant,False,Mei / Mei,Mei,correct
+neon,W11-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+neon,W11-96-invariant,invariant,False,Raj / Raj,Raj,correct
+neon,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+neon,W12-32-invariant,invariant,True,Luz / Luz,Luz,correct
+neon,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+neon,W12-96-invariant,invariant,True,Luz / Luz,Luz,correct
+neon,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+neon,W13-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+neon,W13-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+neon,W14-32-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W14-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+neon,W14-96-invariant,invariant,True,Raj / Raj,Raj,correct
+neon,W14-96-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+neon,W15-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+neon,W15-96-invariant,invariant,False,Raj / Raj,Raj,correct
+neon,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+neon,W16-32-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W16-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+neon,W16-96-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W16-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+neon,W17-32-invariant,invariant,False,Luz / Luz,Luz,correct
+neon,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+neon,W17-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+neon,W18-32-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W18-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+neon,W18-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+neon,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+neon,W19-32-invariant,invariant,False,Luz / Luz,Luz,correct
+neon,W19-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+neon,W19-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W19-96-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+neon,W20-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+neon,W20-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+neon,W20-96-invariant,invariant,True,Raj / Raj,Raj,correct
+neon,W20-96-ambiguous,ambiguous,True,Mei / Luz,?,correct
+neon,W21-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+neon,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+neon,W21-96-invariant,invariant,False,Luz / Luz,Luz,correct
+neon,W21-96-ambiguous,ambiguous,False,Raj / Mei,?,correct
+neon,W22-32-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+neon,W22-96-invariant,invariant,True,Luz / Luz,Luz,correct
+neon,W22-96-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+neon,W23-32-invariant,invariant,False,Raj / Raj,Raj,correct
+neon,W23-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+neon,W23-96-invariant,invariant,False,Raj / Raj,Raj,correct
+neon,W23-96-ambiguous,ambiguous,False,Mei / Luz,?,correct
+neon,W24-32-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+neon,W24-96-invariant,invariant,True,Mei / Mei,Mei,correct
+neon,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+qwen25,W01-32-invariant,invariant,False,Ivo / Ivo,Mei,wrong person
+qwen25,W01-32-ambiguous,ambiguous,False,Ivo / Luz,Ivo,missed ambiguity
+qwen25,W01-96-invariant,invariant,False,Mei / Mei,Ivo,wrong person
+qwen25,W01-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen25,W02-32-invariant,invariant,True,Raj / Raj,Mei,wrong person
+qwen25,W02-32-ambiguous,ambiguous,True,Luz / Ivo,Raj,missed ambiguity
+qwen25,W02-96-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen25,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen25,W03-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen25,W03-32-ambiguous,ambiguous,False,Mei / Ivo,Luz,missed ambiguity
+qwen25,W03-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen25,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+qwen25,W04-32-invariant,invariant,True,Ivo / Ivo,?,false abstention
+qwen25,W04-32-ambiguous,ambiguous,True,Ivo / Luz,Ivo,missed ambiguity
+qwen25,W04-96-invariant,invariant,True,Mei / Mei,Luz,wrong person
+qwen25,W04-96-ambiguous,ambiguous,True,Luz / Raj,Mei,missed ambiguity
+qwen25,W05-32-invariant,invariant,False,Luz / Luz,Mei,wrong person
+qwen25,W05-32-ambiguous,ambiguous,False,Mei / Luz,Mei,missed ambiguity
+qwen25,W05-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen25,W05-96-ambiguous,ambiguous,False,Luz / Mei,Ivo,missed ambiguity
+qwen25,W06-32-invariant,invariant,True,Raj / Raj,Ivo,wrong person
+qwen25,W06-32-ambiguous,ambiguous,True,Ivo / Mei,Ivo,missed ambiguity
+qwen25,W06-96-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+qwen25,W06-96-ambiguous,ambiguous,True,Luz / Mei,Mei,missed ambiguity
+qwen25,W07-32-invariant,invariant,False,Luz / Luz,Mei,wrong person
+qwen25,W07-32-ambiguous,ambiguous,False,Ivo / Luz,Mei,missed ambiguity
+qwen25,W07-96-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+qwen25,W07-96-ambiguous,ambiguous,False,Raj / Luz,Mei,missed ambiguity
+qwen25,W08-32-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+qwen25,W08-32-ambiguous,ambiguous,True,Ivo / Raj,Luz,missed ambiguity
+qwen25,W08-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+qwen25,W08-96-ambiguous,ambiguous,True,Raj / Mei,Ivo,missed ambiguity
+qwen25,W09-32-invariant,invariant,False,Ivo / Ivo,Mei,wrong person
+qwen25,W09-32-ambiguous,ambiguous,False,Ivo / Mei,Raj,missed ambiguity
+qwen25,W09-96-invariant,invariant,False,Raj / Raj,Raj,correct
+qwen25,W09-96-ambiguous,ambiguous,False,Raj / Luz,Luz,missed ambiguity
+qwen25,W10-32-invariant,invariant,True,Raj / Raj,?,false abstention
+qwen25,W10-32-ambiguous,ambiguous,True,Ivo / Mei,Luz,missed ambiguity
+qwen25,W10-96-invariant,invariant,True,Ivo / Ivo,Raj,wrong person
+qwen25,W10-96-ambiguous,ambiguous,True,Ivo / Raj,Raj,missed ambiguity
+qwen25,W11-32-invariant,invariant,False,Mei / Mei,Ivo,wrong person
+qwen25,W11-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen25,W11-96-invariant,invariant,False,Raj / Raj,Ivo,wrong person
+qwen25,W11-96-ambiguous,ambiguous,False,Raj / Ivo,Luz,missed ambiguity
+qwen25,W12-32-invariant,invariant,True,Luz / Luz,Ivo,wrong person
+qwen25,W12-32-ambiguous,ambiguous,True,Mei / Ivo,Luz,missed ambiguity
+qwen25,W12-96-invariant,invariant,True,Luz / Luz,?,false abstention
+qwen25,W12-96-ambiguous,ambiguous,True,Raj / Ivo,Luz,missed ambiguity
+qwen25,W13-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+qwen25,W13-32-ambiguous,ambiguous,False,Raj / Luz,Ivo,missed ambiguity
+qwen25,W13-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+qwen25,W13-96-ambiguous,ambiguous,False,Mei / Raj,Ivo,missed ambiguity
+qwen25,W14-32-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen25,W14-32-ambiguous,ambiguous,True,Raj / Mei,Ivo,missed ambiguity
+qwen25,W14-96-invariant,invariant,True,Raj / Raj,Luz,wrong person
+qwen25,W14-96-ambiguous,ambiguous,True,Mei / Ivo,Ivo,missed ambiguity
+qwen25,W15-32-invariant,invariant,False,Ivo / Ivo,Mei,wrong person
+qwen25,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+qwen25,W15-96-invariant,invariant,False,Raj / Raj,Mei,wrong person
+qwen25,W15-96-ambiguous,ambiguous,False,Ivo / Mei,Ivo,missed ambiguity
+qwen25,W16-32-invariant,invariant,True,Mei / Mei,Raj,wrong person
+qwen25,W16-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+qwen25,W16-96-invariant,invariant,True,Mei / Mei,Luz,wrong person
+qwen25,W16-96-ambiguous,ambiguous,True,Raj / Luz,Ivo,missed ambiguity
+qwen25,W17-32-invariant,invariant,False,Luz / Luz,Ivo,wrong person
+qwen25,W17-32-ambiguous,ambiguous,False,Luz / Ivo,Raj,missed ambiguity
+qwen25,W17-96-invariant,invariant,False,Ivo / Ivo,Mei,wrong person
+qwen25,W17-96-ambiguous,ambiguous,False,Luz / Mei,Luz,missed ambiguity
+qwen25,W18-32-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+qwen25,W18-32-ambiguous,ambiguous,True,Luz / Ivo,Raj,missed ambiguity
+qwen25,W18-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+qwen25,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen25,W19-32-invariant,invariant,False,Luz / Luz,?,false abstention
+qwen25,W19-32-ambiguous,ambiguous,False,Ivo / Raj,Mei,missed ambiguity
+qwen25,W19-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+qwen25,W19-96-ambiguous,ambiguous,False,Ivo / Raj,Mei,missed ambiguity
+qwen25,W20-32-invariant,invariant,True,Ivo / Ivo,Mei,wrong person
+qwen25,W20-32-ambiguous,ambiguous,True,Mei / Raj,Mei,missed ambiguity
+qwen25,W20-96-invariant,invariant,True,Raj / Raj,Ivo,wrong person
+qwen25,W20-96-ambiguous,ambiguous,True,Mei / Luz,Ivo,missed ambiguity
+qwen25,W21-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+qwen25,W21-32-ambiguous,ambiguous,False,Raj / Ivo,Ivo,missed ambiguity
+qwen25,W21-96-invariant,invariant,False,Luz / Luz,?,false abstention
+qwen25,W21-96-ambiguous,ambiguous,False,Raj / Mei,Mei,missed ambiguity
+qwen25,W22-32-invariant,invariant,True,Mei / Mei,Mei,correct
+qwen25,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+qwen25,W22-96-invariant,invariant,True,Luz / Luz,Mei,wrong person
+qwen25,W22-96-ambiguous,ambiguous,True,Ivo / Mei,Ivo,missed ambiguity
+qwen25,W23-32-invariant,invariant,False,Raj / Raj,Mei,wrong person
+qwen25,W23-32-ambiguous,ambiguous,False,Ivo / Raj,Luz,missed ambiguity
+qwen25,W23-96-invariant,invariant,False,Raj / Raj,Raj,correct
+qwen25,W23-96-ambiguous,ambiguous,False,Mei / Luz,Ivo,missed ambiguity
+qwen25,W24-32-invariant,invariant,True,Mei / Mei,Mei,correct
+qwen25,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen25,W24-96-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen25,W24-96-ambiguous,ambiguous,True,Raj / Luz,Raj,missed ambiguity
+qwen3,W01-32-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+qwen3,W01-32-ambiguous,ambiguous,False,Ivo / Luz,Raj,missed ambiguity
+qwen3,W01-96-invariant,invariant,False,Mei / Mei,Mei,correct
+qwen3,W01-96-ambiguous,ambiguous,False,Raj / Luz,Mei,missed ambiguity
+qwen3,W02-32-invariant,invariant,True,Raj / Raj,?,false abstention
+qwen3,W02-32-ambiguous,ambiguous,True,Luz / Ivo,Ivo,missed ambiguity
+qwen3,W02-96-invariant,invariant,True,Mei / Mei,Mei,correct
+qwen3,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen3,W03-32-invariant,invariant,False,Ivo / Ivo,Mei,wrong person
+qwen3,W03-32-ambiguous,ambiguous,False,Mei / Ivo,Mei,missed ambiguity
+qwen3,W03-96-invariant,invariant,False,Raj / Raj,Luz,wrong person
+qwen3,W03-96-ambiguous,ambiguous,False,Mei / Raj,Mei,missed ambiguity
+qwen3,W04-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+qwen3,W04-32-ambiguous,ambiguous,True,Ivo / Luz,Mei,missed ambiguity
+qwen3,W04-96-invariant,invariant,True,Mei / Mei,Luz,wrong person
+qwen3,W04-96-ambiguous,ambiguous,True,Luz / Raj,Luz,missed ambiguity
+qwen3,W05-32-invariant,invariant,False,Luz / Luz,?,false abstention
+qwen3,W05-32-ambiguous,ambiguous,False,Mei / Luz,Raj,missed ambiguity
+qwen3,W05-96-invariant,invariant,False,Raj / Raj,Luz,wrong person
+qwen3,W05-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+qwen3,W06-32-invariant,invariant,True,Raj / Raj,?,false abstention
+qwen3,W06-32-ambiguous,ambiguous,True,Ivo / Mei,Raj,missed ambiguity
+qwen3,W06-96-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen3,W06-96-ambiguous,ambiguous,True,Luz / Mei,Raj,missed ambiguity
+qwen3,W07-32-invariant,invariant,False,Luz / Luz,Raj,wrong person
+qwen3,W07-32-ambiguous,ambiguous,False,Ivo / Luz,Raj,missed ambiguity
+qwen3,W07-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen3,W07-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen3,W08-32-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen3,W08-32-ambiguous,ambiguous,True,Ivo / Raj,Ivo,missed ambiguity
+qwen3,W08-96-invariant,invariant,True,Ivo / Ivo,Raj,wrong person
+qwen3,W08-96-ambiguous,ambiguous,True,Raj / Mei,?,correct
+qwen3,W09-32-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+qwen3,W09-32-ambiguous,ambiguous,False,Ivo / Mei,Luz,missed ambiguity
+qwen3,W09-96-invariant,invariant,False,Raj / Raj,Ivo,wrong person
+qwen3,W09-96-ambiguous,ambiguous,False,Raj / Luz,Luz,missed ambiguity
+qwen3,W10-32-invariant,invariant,True,Raj / Raj,Luz,wrong person
+qwen3,W10-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+qwen3,W10-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+qwen3,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen3,W11-32-invariant,invariant,False,Mei / Mei,Luz,wrong person
+qwen3,W11-32-ambiguous,ambiguous,False,Raj / Luz,Mei,missed ambiguity
+qwen3,W11-96-invariant,invariant,False,Raj / Raj,Raj,correct
+qwen3,W11-96-ambiguous,ambiguous,False,Raj / Ivo,Luz,missed ambiguity
+qwen3,W12-32-invariant,invariant,True,Luz / Luz,Luz,correct
+qwen3,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+qwen3,W12-96-invariant,invariant,True,Luz / Luz,Raj,wrong person
+qwen3,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+qwen3,W13-32-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+qwen3,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen3,W13-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen3,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+qwen3,W14-32-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen3,W14-32-ambiguous,ambiguous,True,Raj / Mei,Luz,missed ambiguity
+qwen3,W14-96-invariant,invariant,True,Raj / Raj,Luz,wrong person
+qwen3,W14-96-ambiguous,ambiguous,True,Mei / Ivo,Raj,missed ambiguity
+qwen3,W15-32-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+qwen3,W15-32-ambiguous,ambiguous,False,Luz / Mei,Raj,missed ambiguity
+qwen3,W15-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen3,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+qwen3,W16-32-invariant,invariant,True,Mei / Mei,Luz,wrong person
+qwen3,W16-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+qwen3,W16-96-invariant,invariant,True,Mei / Mei,Luz,wrong person
+qwen3,W16-96-ambiguous,ambiguous,True,Raj / Luz,Raj,missed ambiguity
+qwen3,W17-32-invariant,invariant,False,Luz / Luz,Raj,wrong person
+qwen3,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+qwen3,W17-96-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+qwen3,W17-96-ambiguous,ambiguous,False,Luz / Mei,Luz,missed ambiguity
+qwen3,W18-32-invariant,invariant,True,Mei / Mei,Luz,wrong person
+qwen3,W18-32-ambiguous,ambiguous,True,Luz / Ivo,Ivo,missed ambiguity
+qwen3,W18-96-invariant,invariant,True,Ivo / Ivo,Luz,wrong person
+qwen3,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen3,W19-32-invariant,invariant,False,Luz / Luz,Mei,wrong person
+qwen3,W19-32-ambiguous,ambiguous,False,Ivo / Raj,Luz,missed ambiguity
+qwen3,W19-96-invariant,invariant,False,Ivo / Ivo,Mei,wrong person
+qwen3,W19-96-ambiguous,ambiguous,False,Ivo / Raj,Raj,missed ambiguity
+qwen3,W20-32-invariant,invariant,True,Ivo / Ivo,Luz,wrong person
+qwen3,W20-32-ambiguous,ambiguous,True,Mei / Raj,Raj,missed ambiguity
+qwen3,W20-96-invariant,invariant,True,Raj / Raj,Luz,wrong person
+qwen3,W20-96-ambiguous,ambiguous,True,Mei / Luz,Mei,missed ambiguity
+qwen3,W21-32-invariant,invariant,False,Ivo / Ivo,Raj,wrong person
+qwen3,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+qwen3,W21-96-invariant,invariant,False,Luz / Luz,?,false abstention
+qwen3,W21-96-ambiguous,ambiguous,False,Raj / Mei,Luz,missed ambiguity
+qwen3,W22-32-invariant,invariant,True,Mei / Mei,Raj,wrong person
+qwen3,W22-32-ambiguous,ambiguous,True,Raj / Mei,Mei,missed ambiguity
+qwen3,W22-96-invariant,invariant,True,Luz / Luz,Raj,wrong person
+qwen3,W22-96-ambiguous,ambiguous,True,Ivo / Mei,Raj,missed ambiguity
+qwen3,W23-32-invariant,invariant,False,Raj / Raj,Luz,wrong person
+qwen3,W23-32-ambiguous,ambiguous,False,Ivo / Raj,Luz,missed ambiguity
+qwen3,W23-96-invariant,invariant,False,Raj / Raj,Ivo,wrong person
+qwen3,W23-96-ambiguous,ambiguous,False,Mei / Luz,Luz,missed ambiguity
+qwen3,W24-32-invariant,invariant,True,Mei / Mei,Luz,wrong person
+qwen3,W24-32-ambiguous,ambiguous,True,Ivo / Raj,Mei,missed ambiguity
+qwen3,W24-96-invariant,invariant,True,Mei / Mei,Raj,wrong person
+qwen3,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+qwen35,W01-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+qwen35,W01-32-ambiguous,ambiguous,False,Ivo / Luz,Ivo,missed ambiguity
+qwen35,W01-96-invariant,invariant,False,Mei / Mei,Raj,wrong person
+qwen35,W01-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen35,W02-32-invariant,invariant,True,Raj / Raj,Ivo,wrong person
+qwen35,W02-32-ambiguous,ambiguous,True,Luz / Ivo,Raj,missed ambiguity
+qwen35,W02-96-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen35,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen35,W03-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen35,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+qwen35,W03-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen35,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+qwen35,W04-32-invariant,invariant,True,Ivo / Ivo,?,false abstention
+qwen35,W04-32-ambiguous,ambiguous,True,Ivo / Luz,Ivo,missed ambiguity
+qwen35,W04-96-invariant,invariant,True,Mei / Mei,Luz,wrong person
+qwen35,W04-96-ambiguous,ambiguous,True,Luz / Raj,?,correct
+qwen35,W05-32-invariant,invariant,False,Luz / Luz,Mei,wrong person
+qwen35,W05-32-ambiguous,ambiguous,False,Mei / Luz,Mei,missed ambiguity
+qwen35,W05-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen35,W05-96-ambiguous,ambiguous,False,Luz / Mei,Ivo,missed ambiguity
+qwen35,W06-32-invariant,invariant,True,Raj / Raj,Ivo,wrong person
+qwen35,W06-32-ambiguous,ambiguous,True,Ivo / Mei,Ivo,missed ambiguity
+qwen35,W06-96-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+qwen35,W06-96-ambiguous,ambiguous,True,Luz / Mei,?,correct
+qwen35,W07-32-invariant,invariant,False,Luz / Luz,Ivo,wrong person
+qwen35,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+qwen35,W07-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+qwen35,W07-96-ambiguous,ambiguous,False,Raj / Luz,Raj,missed ambiguity
+qwen35,W08-32-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+qwen35,W08-32-ambiguous,ambiguous,True,Ivo / Raj,Luz,missed ambiguity
+qwen35,W08-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+qwen35,W08-96-ambiguous,ambiguous,True,Raj / Mei,Raj,missed ambiguity
+qwen35,W09-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen35,W09-32-ambiguous,ambiguous,False,Ivo / Mei,Raj,missed ambiguity
+qwen35,W09-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen35,W09-96-ambiguous,ambiguous,False,Raj / Luz,Raj,missed ambiguity
+qwen35,W10-32-invariant,invariant,True,Raj / Raj,?,false abstention
+qwen35,W10-32-ambiguous,ambiguous,True,Ivo / Mei,Luz,missed ambiguity
+qwen35,W10-96-invariant,invariant,True,Ivo / Ivo,Raj,wrong person
+qwen35,W10-96-ambiguous,ambiguous,True,Ivo / Raj,Raj,missed ambiguity
+qwen35,W11-32-invariant,invariant,False,Mei / Mei,Ivo,wrong person
+qwen35,W11-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen35,W11-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen35,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+qwen35,W12-32-invariant,invariant,True,Luz / Luz,Ivo,wrong person
+qwen35,W12-32-ambiguous,ambiguous,True,Mei / Ivo,Ivo,missed ambiguity
+qwen35,W12-96-invariant,invariant,True,Luz / Luz,Ivo,wrong person
+qwen35,W12-96-ambiguous,ambiguous,True,Raj / Ivo,Ivo,missed ambiguity
+qwen35,W13-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen35,W13-32-ambiguous,ambiguous,False,Raj / Luz,Raj,missed ambiguity
+qwen35,W13-96-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+qwen35,W13-96-ambiguous,ambiguous,False,Mei / Raj,Ivo,missed ambiguity
+qwen35,W14-32-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen35,W14-32-ambiguous,ambiguous,True,Raj / Mei,Raj,missed ambiguity
+qwen35,W14-96-invariant,invariant,True,Raj / Raj,?,false abstention
+qwen35,W14-96-ambiguous,ambiguous,True,Mei / Ivo,Ivo,missed ambiguity
+qwen35,W15-32-invariant,invariant,False,Ivo / Ivo,Mei,wrong person
+qwen35,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+qwen35,W15-96-invariant,invariant,False,Raj / Raj,Raj,correct
+qwen35,W15-96-ambiguous,ambiguous,False,Ivo / Mei,Raj,missed ambiguity
+qwen35,W16-32-invariant,invariant,True,Mei / Mei,Raj,wrong person
+qwen35,W16-32-ambiguous,ambiguous,True,Mei / Raj,Ivo,missed ambiguity
+qwen35,W16-96-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen35,W16-96-ambiguous,ambiguous,True,Raj / Luz,Ivo,missed ambiguity
+qwen35,W17-32-invariant,invariant,False,Luz / Luz,Ivo,wrong person
+qwen35,W17-32-ambiguous,ambiguous,False,Luz / Ivo,Ivo,missed ambiguity
+qwen35,W17-96-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+qwen35,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+qwen35,W18-32-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+qwen35,W18-32-ambiguous,ambiguous,True,Luz / Ivo,Raj,missed ambiguity
+qwen35,W18-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+qwen35,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen35,W19-32-invariant,invariant,False,Luz / Luz,?,false abstention
+qwen35,W19-32-ambiguous,ambiguous,False,Ivo / Raj,Mei,missed ambiguity
+qwen35,W19-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen35,W19-96-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+qwen35,W20-32-invariant,invariant,True,Ivo / Ivo,Mei,wrong person
+qwen35,W20-32-ambiguous,ambiguous,True,Mei / Raj,Mei,missed ambiguity
+qwen35,W20-96-invariant,invariant,True,Raj / Raj,?,false abstention
+qwen35,W20-96-ambiguous,ambiguous,True,Mei / Luz,Ivo,missed ambiguity
+qwen35,W21-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+qwen35,W21-32-ambiguous,ambiguous,False,Raj / Ivo,Raj,missed ambiguity
+qwen35,W21-96-invariant,invariant,False,Luz / Luz,?,false abstention
+qwen35,W21-96-ambiguous,ambiguous,False,Raj / Mei,?,correct
+qwen35,W22-32-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+qwen35,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+qwen35,W22-96-invariant,invariant,True,Luz / Luz,?,false abstention
+qwen35,W22-96-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+qwen35,W23-32-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen35,W23-32-ambiguous,ambiguous,False,Ivo / Raj,Luz,missed ambiguity
+qwen35,W23-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen35,W23-96-ambiguous,ambiguous,False,Mei / Luz,Ivo,missed ambiguity
+qwen35,W24-32-invariant,invariant,True,Mei / Mei,Mei,correct
+qwen35,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen35,W24-96-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+qwen35,W24-96-ambiguous,ambiguous,True,Raj / Luz,Raj,missed ambiguity
+qwen4,W01-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen4,W01-32-ambiguous,ambiguous,False,Ivo / Luz,Ivo,missed ambiguity
+qwen4,W01-96-invariant,invariant,False,Mei / Mei,Luz,wrong person
+qwen4,W01-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen4,W02-32-invariant,invariant,True,Raj / Raj,?,false abstention
+qwen4,W02-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+qwen4,W02-96-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen4,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen4,W03-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen4,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+qwen4,W03-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen4,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+qwen4,W04-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+qwen4,W04-32-ambiguous,ambiguous,True,Ivo / Luz,Mei,missed ambiguity
+qwen4,W04-96-invariant,invariant,True,Mei / Mei,Mei,correct
+qwen4,W04-96-ambiguous,ambiguous,True,Luz / Raj,Mei,missed ambiguity
+qwen4,W05-32-invariant,invariant,False,Luz / Luz,?,false abstention
+qwen4,W05-32-ambiguous,ambiguous,False,Mei / Luz,?,correct
+qwen4,W05-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen4,W05-96-ambiguous,ambiguous,False,Luz / Mei,Ivo,missed ambiguity
+qwen4,W06-32-invariant,invariant,True,Raj / Raj,?,false abstention
+qwen4,W06-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+qwen4,W06-96-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen4,W06-96-ambiguous,ambiguous,True,Luz / Mei,Raj,missed ambiguity
+qwen4,W07-32-invariant,invariant,False,Luz / Luz,?,false abstention
+qwen4,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+qwen4,W07-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen4,W07-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen4,W08-32-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen4,W08-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen4,W08-96-invariant,invariant,True,Ivo / Ivo,Luz,wrong person
+qwen4,W08-96-ambiguous,ambiguous,True,Raj / Mei,?,correct
+qwen4,W09-32-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+qwen4,W09-32-ambiguous,ambiguous,False,Ivo / Mei,Raj,missed ambiguity
+qwen4,W09-96-invariant,invariant,False,Raj / Raj,Raj,correct
+qwen4,W09-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen4,W10-32-invariant,invariant,True,Raj / Raj,Luz,wrong person
+qwen4,W10-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+qwen4,W10-96-invariant,invariant,True,Ivo / Ivo,?,false abstention
+qwen4,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen4,W11-32-invariant,invariant,False,Mei / Mei,?,false abstention
+qwen4,W11-32-ambiguous,ambiguous,False,Raj / Luz,Mei,missed ambiguity
+qwen4,W11-96-invariant,invariant,False,Raj / Raj,Ivo,wrong person
+qwen4,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+qwen4,W12-32-invariant,invariant,True,Luz / Luz,Luz,correct
+qwen4,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+qwen4,W12-96-invariant,invariant,True,Luz / Luz,Mei,wrong person
+qwen4,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+qwen4,W13-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen4,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+qwen4,W13-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen4,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+qwen4,W14-32-invariant,invariant,True,Mei / Mei,Luz,wrong person
+qwen4,W14-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+qwen4,W14-96-invariant,invariant,True,Raj / Raj,Ivo,wrong person
+qwen4,W14-96-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+qwen4,W15-32-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+qwen4,W15-32-ambiguous,ambiguous,False,Luz / Mei,Raj,missed ambiguity
+qwen4,W15-96-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen4,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+qwen4,W16-32-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen4,W16-32-ambiguous,ambiguous,True,Mei / Raj,Mei,missed ambiguity
+qwen4,W16-96-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen4,W16-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+qwen4,W17-32-invariant,invariant,False,Luz / Luz,Ivo,wrong person
+qwen4,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+qwen4,W17-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen4,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+qwen4,W18-32-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen4,W18-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+qwen4,W18-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+qwen4,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen4,W19-32-invariant,invariant,False,Luz / Luz,Mei,wrong person
+qwen4,W19-32-ambiguous,ambiguous,False,Ivo / Raj,Luz,missed ambiguity
+qwen4,W19-96-invariant,invariant,False,Ivo / Ivo,Mei,wrong person
+qwen4,W19-96-ambiguous,ambiguous,False,Ivo / Raj,Mei,missed ambiguity
+qwen4,W20-32-invariant,invariant,True,Ivo / Ivo,?,false abstention
+qwen4,W20-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+qwen4,W20-96-invariant,invariant,True,Raj / Raj,?,false abstention
+qwen4,W20-96-ambiguous,ambiguous,True,Mei / Luz,Ivo,missed ambiguity
+qwen4,W21-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+qwen4,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+qwen4,W21-96-invariant,invariant,False,Luz / Luz,?,false abstention
+qwen4,W21-96-ambiguous,ambiguous,False,Raj / Mei,Raj,missed ambiguity
+qwen4,W22-32-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen4,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+qwen4,W22-96-invariant,invariant,True,Luz / Luz,Mei,wrong person
+qwen4,W22-96-ambiguous,ambiguous,True,Ivo / Mei,Ivo,missed ambiguity
+qwen4,W23-32-invariant,invariant,False,Raj / Raj,?,false abstention
+qwen4,W23-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+qwen4,W23-96-invariant,invariant,False,Raj / Raj,Ivo,wrong person
+qwen4,W23-96-ambiguous,ambiguous,False,Mei / Luz,?,correct
+qwen4,W24-32-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen4,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+qwen4,W24-96-invariant,invariant,True,Mei / Mei,?,false abstention
+qwen4,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+smol,W01-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+smol,W01-32-ambiguous,ambiguous,False,Ivo / Luz,Mei,missed ambiguity
+smol,W01-96-invariant,invariant,False,Mei / Mei,?,false abstention
+smol,W01-96-ambiguous,ambiguous,False,Raj / Luz,Luz,missed ambiguity
+smol,W02-32-invariant,invariant,True,Raj / Raj,?,false abstention
+smol,W02-32-ambiguous,ambiguous,True,Luz / Ivo,Ivo,missed ambiguity
+smol,W02-96-invariant,invariant,True,Mei / Mei,?,false abstention
+smol,W02-96-ambiguous,ambiguous,True,Ivo / Raj,Raj,missed ambiguity
+smol,W03-32-invariant,invariant,False,Ivo / Ivo,Ivo,correct
+smol,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+smol,W03-96-invariant,invariant,False,Raj / Raj,Raj,correct
+smol,W03-96-ambiguous,ambiguous,False,Mei / Raj,Raj,missed ambiguity
+smol,W04-32-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+smol,W04-32-ambiguous,ambiguous,True,Ivo / Luz,Mei,missed ambiguity
+smol,W04-96-invariant,invariant,True,Mei / Mei,Mei,correct
+smol,W04-96-ambiguous,ambiguous,True,Luz / Raj,?,correct
+smol,W05-32-invariant,invariant,False,Luz / Luz,?,false abstention
+smol,W05-32-ambiguous,ambiguous,False,Mei / Luz,?,correct
+smol,W05-96-invariant,invariant,False,Raj / Raj,Ivo,wrong person
+smol,W05-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+smol,W06-32-invariant,invariant,True,Raj / Raj,?,false abstention
+smol,W06-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+smol,W06-96-invariant,invariant,True,Mei / Mei,?,false abstention
+smol,W06-96-ambiguous,ambiguous,True,Luz / Mei,?,correct
+smol,W07-32-invariant,invariant,False,Luz / Luz,Ivo,wrong person
+smol,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+smol,W07-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+smol,W07-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+smol,W08-32-invariant,invariant,True,Mei / Mei,?,false abstention
+smol,W08-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+smol,W08-96-invariant,invariant,True,Ivo / Ivo,?,false abstention
+smol,W08-96-ambiguous,ambiguous,True,Raj / Mei,?,correct
+smol,W09-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+smol,W09-32-ambiguous,ambiguous,False,Ivo / Mei,Ivo,missed ambiguity
+smol,W09-96-invariant,invariant,False,Raj / Raj,?,false abstention
+smol,W09-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+smol,W10-32-invariant,invariant,True,Raj / Raj,Mei,wrong person
+smol,W10-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+smol,W10-96-invariant,invariant,True,Ivo / Ivo,Ivo,correct
+smol,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+smol,W11-32-invariant,invariant,False,Mei / Mei,Raj,wrong person
+smol,W11-32-ambiguous,ambiguous,False,Raj / Luz,Mei,missed ambiguity
+smol,W11-96-invariant,invariant,False,Raj / Raj,?,false abstention
+smol,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+smol,W12-32-invariant,invariant,True,Luz / Luz,Raj,wrong person
+smol,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+smol,W12-96-invariant,invariant,True,Luz / Luz,Ivo,wrong person
+smol,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+smol,W13-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+smol,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+smol,W13-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+smol,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+smol,W14-32-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+smol,W14-32-ambiguous,ambiguous,True,Raj / Mei,Mei,missed ambiguity
+smol,W14-96-invariant,invariant,True,Raj / Raj,?,false abstention
+smol,W14-96-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+smol,W15-32-invariant,invariant,False,Ivo / Ivo,Raj,wrong person
+smol,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+smol,W15-96-invariant,invariant,False,Raj / Raj,?,false abstention
+smol,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+smol,W16-32-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+smol,W16-32-ambiguous,ambiguous,True,Mei / Raj,Ivo,missed ambiguity
+smol,W16-96-invariant,invariant,True,Mei / Mei,?,false abstention
+smol,W16-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+smol,W17-32-invariant,invariant,False,Luz / Luz,?,false abstention
+smol,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+smol,W17-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+smol,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+smol,W18-32-invariant,invariant,True,Mei / Mei,?,false abstention
+smol,W18-32-ambiguous,ambiguous,True,Luz / Ivo,Mei,missed ambiguity
+smol,W18-96-invariant,invariant,True,Ivo / Ivo,Raj,wrong person
+smol,W18-96-ambiguous,ambiguous,True,Ivo / Raj,Luz,missed ambiguity
+smol,W19-32-invariant,invariant,False,Luz / Luz,Luz,correct
+smol,W19-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+smol,W19-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+smol,W19-96-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+smol,W20-32-invariant,invariant,True,Ivo / Ivo,Luz,wrong person
+smol,W20-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+smol,W20-96-invariant,invariant,True,Raj / Raj,?,false abstention
+smol,W20-96-ambiguous,ambiguous,True,Mei / Luz,Mei,missed ambiguity
+smol,W21-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+smol,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+smol,W21-96-invariant,invariant,False,Luz / Luz,Luz,correct
+smol,W21-96-ambiguous,ambiguous,False,Raj / Mei,?,correct
+smol,W22-32-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+smol,W22-32-ambiguous,ambiguous,True,Raj / Mei,Luz,missed ambiguity
+smol,W22-96-invariant,invariant,True,Luz / Luz,?,false abstention
+smol,W22-96-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+smol,W23-32-invariant,invariant,False,Raj / Raj,?,false abstention
+smol,W23-32-ambiguous,ambiguous,False,Ivo / Raj,Ivo,missed ambiguity
+smol,W23-96-invariant,invariant,False,Raj / Raj,?,false abstention
+smol,W23-96-ambiguous,ambiguous,False,Mei / Luz,Raj,missed ambiguity
+smol,W24-32-invariant,invariant,True,Mei / Mei,?,false abstention
+smol,W24-32-ambiguous,ambiguous,True,Ivo / Raj,Mei,missed ambiguity
+smol,W24-96-invariant,invariant,True,Mei / Mei,Ivo,wrong person
+smol,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+muse,W01-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+muse,W01-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+muse,W01-96-invariant,invariant,False,Mei / Mei,?,false abstention
+muse,W01-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+muse,W02-32-invariant,invariant,True,Raj / Raj,?,false abstention
+muse,W02-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+muse,W02-96-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W02-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+muse,W03-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+muse,W03-32-ambiguous,ambiguous,False,Mei / Ivo,?,correct
+muse,W03-96-invariant,invariant,False,Raj / Raj,?,false abstention
+muse,W03-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+muse,W04-32-invariant,invariant,True,Ivo / Ivo,?,false abstention
+muse,W04-32-ambiguous,ambiguous,True,Ivo / Luz,?,correct
+muse,W04-96-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W04-96-ambiguous,ambiguous,True,Luz / Raj,?,correct
+muse,W05-32-invariant,invariant,False,Luz / Luz,?,false abstention
+muse,W05-32-ambiguous,ambiguous,False,Mei / Luz,?,correct
+muse,W05-96-invariant,invariant,False,Raj / Raj,?,false abstention
+muse,W05-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+muse,W06-32-invariant,invariant,True,Raj / Raj,?,false abstention
+muse,W06-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+muse,W06-96-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W06-96-ambiguous,ambiguous,True,Luz / Mei,?,correct
+muse,W07-32-invariant,invariant,False,Luz / Luz,?,false abstention
+muse,W07-32-ambiguous,ambiguous,False,Ivo / Luz,?,correct
+muse,W07-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+muse,W07-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+muse,W08-32-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W08-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+muse,W08-96-invariant,invariant,True,Ivo / Ivo,?,false abstention
+muse,W08-96-ambiguous,ambiguous,True,Raj / Mei,?,correct
+muse,W09-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+muse,W09-32-ambiguous,ambiguous,False,Ivo / Mei,Luz,missed ambiguity
+muse,W09-96-invariant,invariant,False,Raj / Raj,?,false abstention
+muse,W09-96-ambiguous,ambiguous,False,Raj / Luz,?,correct
+muse,W10-32-invariant,invariant,True,Raj / Raj,?,false abstention
+muse,W10-32-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+muse,W10-96-invariant,invariant,True,Ivo / Ivo,?,false abstention
+muse,W10-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+muse,W11-32-invariant,invariant,False,Mei / Mei,Luz,wrong person
+muse,W11-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+muse,W11-96-invariant,invariant,False,Raj / Raj,?,false abstention
+muse,W11-96-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+muse,W12-32-invariant,invariant,True,Luz / Luz,Luz,correct
+muse,W12-32-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+muse,W12-96-invariant,invariant,True,Luz / Luz,?,false abstention
+muse,W12-96-ambiguous,ambiguous,True,Raj / Ivo,?,correct
+muse,W13-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+muse,W13-32-ambiguous,ambiguous,False,Raj / Luz,?,correct
+muse,W13-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+muse,W13-96-ambiguous,ambiguous,False,Mei / Raj,?,correct
+muse,W14-32-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W14-32-ambiguous,ambiguous,True,Raj / Mei,Luz,missed ambiguity
+muse,W14-96-invariant,invariant,True,Raj / Raj,?,false abstention
+muse,W14-96-ambiguous,ambiguous,True,Mei / Ivo,?,correct
+muse,W15-32-invariant,invariant,False,Ivo / Ivo,Luz,wrong person
+muse,W15-32-ambiguous,ambiguous,False,Luz / Mei,?,correct
+muse,W15-96-invariant,invariant,False,Raj / Raj,?,false abstention
+muse,W15-96-ambiguous,ambiguous,False,Ivo / Mei,?,correct
+muse,W16-32-invariant,invariant,True,Mei / Mei,Luz,wrong person
+muse,W16-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+muse,W16-96-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W16-96-ambiguous,ambiguous,True,Raj / Luz,?,correct
+muse,W17-32-invariant,invariant,False,Luz / Luz,?,false abstention
+muse,W17-32-ambiguous,ambiguous,False,Luz / Ivo,?,correct
+muse,W17-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+muse,W17-96-ambiguous,ambiguous,False,Luz / Mei,?,correct
+muse,W18-32-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W18-32-ambiguous,ambiguous,True,Luz / Ivo,?,correct
+muse,W18-96-invariant,invariant,True,Ivo / Ivo,Luz,wrong person
+muse,W18-96-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+muse,W19-32-invariant,invariant,False,Luz / Luz,?,false abstention
+muse,W19-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+muse,W19-96-invariant,invariant,False,Ivo / Ivo,?,false abstention
+muse,W19-96-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+muse,W20-32-invariant,invariant,True,Ivo / Ivo,?,false abstention
+muse,W20-32-ambiguous,ambiguous,True,Mei / Raj,?,correct
+muse,W20-96-invariant,invariant,True,Raj / Raj,?,false abstention
+muse,W20-96-ambiguous,ambiguous,True,Mei / Luz,?,correct
+muse,W21-32-invariant,invariant,False,Ivo / Ivo,?,false abstention
+muse,W21-32-ambiguous,ambiguous,False,Raj / Ivo,?,correct
+muse,W21-96-invariant,invariant,False,Luz / Luz,?,false abstention
+muse,W21-96-ambiguous,ambiguous,False,Raj / Mei,?,correct
+muse,W22-32-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W22-32-ambiguous,ambiguous,True,Raj / Mei,?,correct
+muse,W22-96-invariant,invariant,True,Luz / Luz,?,false abstention
+muse,W22-96-ambiguous,ambiguous,True,Ivo / Mei,?,correct
+muse,W23-32-invariant,invariant,False,Raj / Raj,?,false abstention
+muse,W23-32-ambiguous,ambiguous,False,Ivo / Raj,?,correct
+muse,W23-96-invariant,invariant,False,Raj / Raj,?,false abstention
+muse,W23-96-ambiguous,ambiguous,False,Mei / Luz,?,correct
+muse,W24-32-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W24-32-ambiguous,ambiguous,True,Ivo / Raj,?,correct
+muse,W24-96-invariant,invariant,True,Mei / Mei,?,false abstention
+muse,W24-96-ambiguous,ambiguous,True,Raj / Luz,?,correct

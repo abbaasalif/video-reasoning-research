@@ -1,0 +1,48 @@
+{
+ "seed": 390630,
+ "videos": "https://storage.googleapis.com/dm-perception-test/zip_data/valid_videos.zip",
+ "annotations": "https://storage.googleapis.com/dm-perception-test/zip_data/valid_annotations.zip",
+ "cuts": "https://storage.googleapis.com/dm-perception-test/misc/cut_frame_mapping_valid.json",
+ "credit": "Perception Test, Google DeepMind",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "counts": {
+  "no_pair": 2763,
+  "eligible": 1987,
+  "prior": 788,
+  "cut": 362
+ },
+ "candidates_by_cell": {
+  "late_first_long": 6,
+  "late_first_short": 39,
+  "early_last_short": 188,
+  "late_last_short": 293,
+  "early_first_short": 352,
+  "late_last_long": 858,
+  "early_last_long": 891,
+  "early_first_long": 918
+ },
+ "retained": {
+  "late_first_long": 4,
+  "late_first_short": 36,
+  "early_last_short": 36,
+  "late_last_short": 4,
+  "early_first_short": 4,
+  "late_last_long": 36,
+  "early_last_long": 4,
+  "early_first_long": 36
+ },
+ "panel": 176,
+ "expected_bytes": 2629668961,
+ "hashes": {
+  "directory.json": "38daace4ac00e2b82414064d172b0fc14591a4bb87cf55728fc078ca24dc2118",
+  "cut_frame_mapping_valid.json": "3cd9ae2d56f28ba70fa80ccca04aca6481ebab1bf1099f3aabe92afad89a67f7",
+  "valid_annotations.zip": "eeefeb43955b1850b5e521ad774fe66675baac0a2a06617bd83ffbe43aaf03d7",
+  "all_valid.json": "05445b4a14a0d893017ffa2bf8ba530eb8874f27c6031ea45642818878a861e9",
+  "prior.csv": "1dc2924ac10aa46fe1bb1b00a90e3dae8902b249f9ab51dd03e7414728310ca8",
+  "selected.json": "db9ee5e65618bc1f818bb9131f82356384c0acd68a171f2bf0cd21784f30755f",
+  "eligible.csv": "ca6004433c13ee7c6b1939d0e2488fad5f11616e0b2236c10832d5e2283fb05e"
+ },
+ "screened_out": [
+  "video_10156"
+ ]
+}

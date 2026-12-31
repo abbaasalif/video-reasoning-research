@@ -1,0 +1,209 @@
+\newpart{journey}{How the question changed}
+\leaf{recovery}{01 \quad / \quad THE STARTING POINT}{What if no picture shows the answer?}
+\intro{Try to read the word below using only the four little pictures. Each appears for half a second in our first test.}
+\newcommand{\mosaicpic}[1]{\includegraphics[width=.235\linewidth]{figures/mosaic-#1.png}}
+\noindent\mosaicpic{0}\hfill\mosaicpic{1}\hfill\mosaicpic{2}\hfill\mosaicpic{3}\par
+\captiontext{Case M01. Black covers the three quarters missing from each picture. Nothing moved.}
+\sub{Every piece is present somewhere}
+\noindent\begin{minipage}[c]{.295\linewidth}
+\includegraphics[width=\linewidth]{figures/mosaic-opencv.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{.665\linewidth}
+The intact word is \textbf{SUNLIGHT}. A short program kept the brightest contribution at each location, separately for red, green and blue. Since the hidden parts were black and each pixel appeared once, this recovered the original exactly.
+
+OpenCV, an image processing library, did the calculation. The reader then read the word.
+\end{minipage}\par
+
+\sub{Why this was our first experiment}
+Page 24 of \href{https://arxiv.org/pdf/2602.11244\#page=24}{the REVEAL paper} asks whether a video model can combine visual information shown at different times. Its Sequential Mosaic Test inspired our own 32 puzzles. We used words, invented strings and scenes with red circles and blue squares. Splitting a circle across two views makes counting fragments risky.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+\headcell{Reader in E01} & \headcell{Four views} & \headcell{One restored view} & \headcell{Change}\\\midrule
+GPT-5.4 mini & 12/32 & 29/32 & +17\\
+Qwen2.5-VL 3B & 15/32 & 29/32 & +14\\
+Qwen3-VL 2B & 13/32 & 18/32 & +5\\\bottomrule
+\end{tabularx}\par}
+\captiontext{Each row compares one reader with itself. GPT received ordered images. The Qwen four-view route used video input. All counts are correct answers on the same 32 puzzles.}
+
+\sub{What this establishes}
+Rearrange the four pictures and the same word returns. The race on the cover behaves differently. Reversing playback changes who crosses first, yet combining all the pictures produces an identical image.
+\pageend{\studyref{E01} and \studyref{E02} cover the mosaic tests. \studyref{E03} explains the matched races.}
+
+\leaf{modes}{02 \quad / \quad THE ROLE OF TOOLS}{Who actually solves the problem?}
+\intro{Suppose the question is which disk crossed first. The model could watch, choose an operation, write the operation itself or decide from times we measured for it. These test different abilities.}
+{\tbl\begin{tabularx}{\linewidth}{@{}P{97pt}YY@{}}
+\toprule
+\headcell{Condition}&\headcell{What the reader does}&\headcell{What our software does}\\\midrule
+Direct & Chooses an answer from the question and supplied images. & Samples and formats the images. No analysis tool is offered.\\
+Tools only & Requests an available operation and uses its output. & Performs the operation. A color counter already knows what to count.\\
+Model-written code & Proposes instructions in Python, a programming language. & Runs a limited set of allowed operations. Passes the output or error back.\\
+Visual memory & Asks for a time or region. Can use earlier observations. & Stores an image with its time, retrieves it and records changes.\\
+Program execution & Specifies events or a comparison. & Applies a written rule to those inputs. A bad input can yield a confidently wrong answer.\\
+Training & Answers with changed internal parameters. & Shows examples and adjusts numerical weights in a specified component.\\
+\bottomrule\end{tabularx}\par}
+
+\sub{Giving a counter is different from teaching programming}
+In E01, GPT got all 32 puzzles right when it could call registered functions. Those included a counter designed for the shapes. In E02, Gemini got 32 with a text menu as well as with registered functions. Claude scored 21 with the text menu and 29 with registered functions. None of these numbers measures independent programming skill.
+
+\sub{What happened when the reader had to write code?}
+In E09, disks crossed a moving gate. For the middle of three flashes, the reader had to skip the closest crossing on each side and name the next one out. Only 81 of 384 requested programs printed anything. A syntax error, a forbidden operation or a short output budget could all prevent an answer. The reader could also ignore a correct result.
+
+\caveat{Count the failures}{The eight complete readers scored 25 of 192 directly, 31 with Python and 34 with our tracker. A rule we wrote for this exact gate solved 20 of 24 trials. It saw one copy of each trial. The model total includes eight readers.}
+\pageend{Follow \studyref{E09} for the failure counts and \studyref{E19} for the transfer test. \jump{toolchain}{The methods section} describes how memory and edits worked.}
+
+\leaf{real}{03 \quad / \quad REAL QUESTIONS}{What does ``before'' ask us to find?}
+\intro{``What happened before the door opened?'' requires a reference event, a time direction and a way to tell which earlier action matters. ``What caused the door to open?'' can require a different answer.}
+In the shared recordings, moving black strips hid part of the scene. We filled missing rows or columns with nearby visible ones. We then laid out still pictures in reading order, from left to right and top to bottom. A sheet of pictures let different readers see the same moments without depending on a provider's video sampler.
+
+\sub{Why restoring a picture was only the first step}
+For 50 NExT-QA questions, GPT-5.4 mini went from 8 correct on masked inputs to 38 on restored ones. Reversing the restored pictures still gave 34 agreements with the original keys. Only 11 questions belonged to the explicit time-order category. We did not relabel the reversed stories. This check warns us that recognizing the scene can be enough for some answers.
+
+\sub{A paired question makes the direction matter}
+One project-authored example uses video M004. The ordering below comes from our sampled views. The marked positions are examples of what happened, not the exact times each event began.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}P{112pt}YP{105pt}@{}}
+\toprule
+\headcell{Earlier view}&\headcell{Reference view}&\headcell{Later view}\\\midrule
+Red disc behind white writing & Moon surrounded by dark clouds & Bird on a bare branch\\
+\bottomrule\end{tabularx}\par}
+
+Ask what appeared before the moon and the red disc is the intended answer. Ask what appeared after and it is the bird. Holding the choices fixed lets us see when the reader gives the same response twice. Repeating one choice gets at most one right. The other three choices miss both.
+
+\sub{Two scoring questions to ask first}
+A score of 80 out of 100 can mean that one reader got 80 different questions right or that ten readers answered ten questions each. In the second case they shared the same material. We report both the number of recordings and the number of decisions. We also ask how often a method \textbf{fixed} a wrong answer and how often it \textbf{lost} a previously correct one.
+\pageend{\studyref{E04} for strip recovery \enspace\textperiodcentered\enspace \studyref{E07} for authored pairs \enspace\textperiodcentered\enspace \src{Actor/annotations.psv}{M004 source description}.}
+
+\leaf{moreanswers}{04 \quad / \quad MEMORY AND RETRIES}{More correct answers can mean fewer skips}
+\intro{A video reader can choose an answer, decline, or produce a reply we cannot read. If a second attempt helps, which of those three behaviors changed?}
+
+\sub{First we added notes}
+GPT-5.4 mini wrote one observation for each of sixteen pictures without seeing the question. With the same pictures, seven readers scored 739 correct out of 1,533 without notes and 605 with them. Declines rose from 405 to 695. We tried searching the notes, asking for more pictures near an action, keeping the actor in the search and checking that actor's motion. Those changes did not consistently beat wider views.
+
+\sub{Then we let one model switch to video}
+The E08 test replayed two formats for Qwen4 on 104 real questions. Sheets showed the clip as pictures. Video used a file built from 32 restored pictures. The table divides the same questions by the answer each policy would return.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+\headcell{Policy} & \headcell{Correct}&\headcell{Wrong}&\headcell{Skipped}&\headcell{Calls}\\\midrule
+Sheets only & 36 & 6 & 62 & 104\\
+Video only & 62 & 15 & 27 & 104\\
+Sheets, then video on skips & \ind{69} & 14 & 21 & 166\\
+Video, then sheets on skips & 66 & 17 & 21 & 131\\
+\bottomrule\end{tabularx}\par}
+
+The 62 extra video calls after sheets led to 33 correct answers, 8 wrong answers and 21 more skips. That explains every additional correct answer in the sheet-first policy. On the 36 questions attempted in both formats, sheets scored 32 and video 29. Those 36 are a subset chosen by the model's behavior. They may be easier.
+
+\sub{A cheaper explanation for a larger change}
+In E10 an event comparison and retry policy raised the score from 442 to 497 out of 832. Of the 59 fixes, 56 were previously unanswered. A best guess after a skip on the original pictures reached 539. Each question had a valid answer. In a setting where missing evidence is common, a forced guess can be harmful.
+
+\take{What we kept}{Report skips separately. Compare a new search against another look at the same evidence. Give a reader somewhere to say ``I cannot tell'' when the answer really is hidden.}
+\pageend{See \studyref{E05}--\studyref{E11}. The 104 questions in E07, E08, E10 and E11 form one development set. These are repeated tests on related material.}
+
+\leaf{lists}{05 \quad / \quad EVIDENCE AND RULES}{A correct list removes one source of error}
+\intro{Consider a flash between crossings. The next two tasks have the same answer. Only one requires us to decide which time to look up.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}lYYYYY@{}}
+\toprule
+\headcell{Example time}&4&7&9&12&14\\\midrule
+What happened&Blue&Red&\textbf{Flash}&Green&Yellow\\
+\bottomrule\end{tabularx}\par}
+\captiontext{A teaching example. Each color indicates one crossing. These numbers are illustrative.}
+\textbf{Lookup.} Which color crossed at time 7? Read the row under 7. It is red.
+
+\textbf{Before.} Which crossed immediately before the flash? Find the flash at 9, keep crossing times less than 9 and take the largest. That is 7, so the answer is red.
+
+\textbf{After.} Keep times greater than 9 and take the smallest. That is 12, so the answer is green. ``Second after'' would give yellow. For ``between'' we need two boundaries. For ``after blue's second crossing'' we must first find the right occurrence of blue.
+
+\sub{What happened when each event time was correct?}
+E12 used 32 generated schedules in both directions, with four questions in each. The same answer was available from a picture sheet, an ordered or shuffled event list, or a direct lookup. The lookup deliberately gave the target time.
+
+{\tbl\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+\headcell{Correct out of 256}&\headcell{Pictures}&\headcell{Ordered}&\headcell{Shuffled}&\headcell{Lookup}\\\midrule
+GPT-5.4 mini&64&104&78&252\\
+Qwen3-VL 2B&58&65&67&198\\
+Claude Sonnet 4.6&127&248&254&256\\
+Gemini 4 Neon&256&256&256&256\\
+\bottomrule\end{tabularx}\par}
+
+For 151 of GPT-5.4 mini's 152 ordered-list misses, it answered the matching lookup correctly. Basic access to a row was usually possible. Picking the right row was another matter. In contrast, three of the larger readers reached 256 with either list order. We cannot generalize one model's difficulty to every model.
+
+\sub{A harder written test}
+E13 added signals with overlapping times and keys that changed hands. On 24 long lists, Sonnet 4.6 scored 2 unaided at first and 6 after retrying seven cutoffs. With four correct subtotals per key it scored 22. That help assumes a correct log and a known calculation.
+\pageend{Full results \enspace \studyref{E12}\quad \studyref{E13}\quad \src{Timeline/main_scores.csv}{All twelve readers}.}
+
+\leaf{cups}{06 \quad / \quad THE SHELL GAME}{What makes two cups the same cup?}
+\intro{A cup can move from left to right. After a swap, ``the cup on the left'' can name an entirely different object. A useful memory has to distinguish a position from an identity.}
+The \href{https://arxiv.org/abs/2606.03920}{VSTAT study} motivated a test of changing visual states. We started with rules for a die, a tilting board and two types of cup games. Our code got 46 of 48 die clips and all 48 tilt clips right. Filmed cups were much harder. Hands hid the rims, similar surfaces confused the detector and two tracks could attach to one cup.
+
+\sub{A swap list a reader can check}
+{\tbl\begin{tabularx}{\linewidth}{@{}Yccc@{}}
+\toprule
+\headcell{Illustration} &\headcell{Left}&\headcell{Center}&\headcell{Right}\\\midrule
+Start. Follow B. & A & \ind{B} & C\\
+Swap the left and center positions & \ind{B} & A & C\\
+Swap the center and right positions & \ind{B} & C & A\\
+\bottomrule\end{tabularx}\par}
+\captiontext{A teaching example. B ends on the left. If the first swap is missing from the list, a flawless replay puts B on the right.}
+
+\sub{What we fixed in the tracker}
+We kept eight possible joint assignments for the three cups at a time. We ran the tracker forward and backward. Clear moments let us check how well the paths agreed. On 56 games the original tracker found the correct final position 25 times. Combining the forward and backward paths reached 39. Just three of eight filmed games were correct.
+
+\sub{What the reader still had to do}
+On twelve games with twelve readers, sixty frames gave 50 correct out of 144. Supplying the old swap list gave 41. Supplying the new list gave 68. Combining those same swaps into four shorter maps gave 78. The maps reduced the number of updates the reader had to perform.
+
+\caveat{The baseline matters}{Six of the twelve answers were on the right. Always answering right would score 72 of 144. The readers shared twelve games. That small, uneven panel cannot tell us what will work across video tasks.}
+\pageend{The detector and state updates are described in \studyref{E14}, \studyref{E15} and \studyref{E18}. The next test removed the cup-specific rules.}
+
+\leaf{toolchain}{07 \quad / \quad THE VISUAL WORKSPACE}{What could a reader remember and edit?}
+\intro{A written summary can leave out a small detail. So we built memory that could bring back the actual picture, its time and the region that had been inspected.}
+
+{\tbl\begin{tabularx}{\linewidth}{@{}P{89pt}Y@{}}
+\toprule
+\headcell{Operation}&\headcell{What it does}\\\midrule
+Sample & Choose a small set of source times to give a broad view of the clip.\\
+Inspect & Return a crop, nearby frames, changed pixels or an estimate of how patches moved.\\
+Remember & Store the result with its time and region so a later request can find it.\\
+Recall or edit & Bring the observation back, replace it with a different view and retain a history of the change.\\
+Replay & Recreate the stored operation to check which evidence the reader received.\\
+\bottomrule\end{tabularx}\par}
+
+These features did not all run on every question. E17 restricted the reader to two choices before answering. E19 allowed two visual records to be replaced with neighboring frames. Later frame-selection comparisons often used the automatic selection alone. An available button is different from an operation a reader actually used.
+
+\sub{What we meant by a self-evolving harness}
+Inspired by \href{https://github.com/google-research/harness2}{Google Research's Harness Squared}, we tested a limited menu of sampling weights and instructions on practice material. Model weights stayed fixed. In E17 twelve readers answered on twelve familiar cup games. Correct answers rose from 52 to 55 of 144. Changing how we read a practice response also moved the score by three.
+
+\sub{Removing the specialist}
+E18 added checks for starting cups, lost tracks and conflicting paths. It gained 33 answers over direct, 32 on rotating tables. In E19 we removed all cup-specific operations and tested six unfamiliar activities. The general memory scored 144 of 288. The practice-selected version scored 137. Sending 36 evenly spaced pictures in one call scored 148.
+
+\take{Why this mattered}{A method that costs four calls needs a fair comparison against what a reader can do with a larger set of pictures. We started controlling the number of final pictures and reporting any extra search.}
+\pageend{See \studyref{E16}--\studyref{E19} for the sampling policy, calls and edits. The phrase ``self-evolving'' refers to this bounded search.}
+
+\leaf{sim}{08 \quad / \quad PHYSICS AS A CHECK}{An eight-millimeter change flips the answer}
+\intro{We wanted answers we could verify without relying on another reader. A simulated race let us change one starting position and measure exactly what happened next.}
+\noindent\begin{minipage}[c]{.49\linewidth}
+\includegraphics[width=\linewidth]{figures/race.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{.47\linewidth}
+\raggedright\textbf{Marbles on a tilted board}\\[4pt]
+MuJoCo calculated how the marbles moved and collided. Mitsuba made the pictures. We measured when the center of each marble crossed the white line and the checkered finish. We ran the physics twice at different time steps to check the answer.
+\end{minipage}\par
+\captiontext{An original preview from E21. The two specific outcomes below come from races r05 and r17.}
+
+\sub{Which marble finished immediately before yellow?}
+{\tbl\begin{tabularx}{\linewidth}{@{}lYll@{}}
+\toprule
+\headcell{Race}&\headcell{What changed at the finish}&\headcell{Answer}&\headcell{Qwen4, 12 even views}\\\midrule
+r05 & White, red, blue, yellow & Blue & \bad{Red}\\
+r17 & Yellow passed blue. Red came just before yellow. & Red & \ind{Red}\\
+\bottomrule\end{tabularx}\par}
+
+Blue began only eight millimeters away from its position in the other race. With visual memory Qwen4 answered blue twice. Both visual methods scored one of two. With the true event log the reader got both right. This is why we test pairs.
+
+\sub{What perfect timing could and could not do}
+Across twelve readers on 24 races, twelve even pictures gave 135 correct out of 288. Selecting twelve pictures at the actual crossings raised that to 141. A table of measured times reached 198. The table gave the reader much more than a well-timed picture. It already identified the marbles and measured their crossing times.
+
+\sub{Could a camera supply that table?}
+On 24 new races and six hosted readers, a background-change detector plus hand-written rules reached 130 of 144. Replacing the detector with a learned one reached 132. Direct pictures scored 97. Most of the gain was already there before learning. A detector for colored marbles cannot supply a general action timeline.
+\pageend{\studyref{E20} records the unused animation. \studyref{E21} and \studyref{E22} report the physics and detection tests. \src{Physics/cases.md}{Inspect the race evidence}.}

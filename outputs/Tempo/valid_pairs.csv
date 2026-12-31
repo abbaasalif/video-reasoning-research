@@ -1,0 +1,6 @@
+﻿test,reference,n,fixes,losses,delta
+adapter,simulation,1533,75,74,+0.07
+adapter,uniform,1533,65,69,-0.26
+adapter,raw,1533,71,82,-0.72
+adapter,permuted,1533,81,76,+0.33
+adaptguide,guided,1533,69,85,-1.04

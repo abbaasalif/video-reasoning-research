@@ -1,0 +1,14 @@
+﻿model,n,all_visual_fail,all_fail,timeline_only,oracle_visual,wrong_even_with_timeline,plan_valid
+all,1152,259,224,35,859,329,1056
+gpt,96,16,15,1,78,31,96
+astra,96,7,4,3,88,8,96
+claude,96,22,19,3,71,27,0
+sonnet,96,13,10,3,82,19,96
+gemini,96,10,8,2,85,18,96
+neon,96,6,4,2,90,7,96
+qwen25,96,34,30,4,61,34,96
+qwen3,96,25,23,2,60,38,96
+qwen35,96,29,27,2,62,35,96
+qwen4,96,23,17,6,69,29,96
+smol,96,38,35,3,53,43,96
+muse,96,36,32,4,60,40,96

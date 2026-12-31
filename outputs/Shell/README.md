@@ -1,0 +1,30 @@
+# Reproducing the shell-game study
+
+Open [Study.html · local archive](../../evidence/LOCAL.md) with JavaScript enabled. It reads videos from the adjacent VSTAT folder. Keep that directory alongside Shell when extracting the zip. See [Findings.md](Findings.md) for interpretation and limitations.
+
+## What is included
+
+* `tracking.csv` contains predictions for all 60 games. The development flag excludes four clips from scoring. The panel flag identifies the twelve model questions. `verified` is the bidirectional algorithm's estimate and does not certify accuracy. `gold` is the official answer. The exploratory follow-up column records the separate camera or frame-rate experiment.
+* `requests.jsonl` contains the 48 inputs per model. `cache/` contains 36 SHA-256-addressed sheets. They are byte-identical to those in the earlier study. The prompts include the original options in their original order. The runner sends only the prompt and images, plus a decoding constraint for the open checkpoints.
+* `runs/` and `retries/` preserve each response, model version, settings or token usage where available. `predictions.csv` is the joined trial file. `model_summary.csv` splits each arm by scene type. `failures.csv` labels each wrong answer according to whether the model followed or contradicted the log. `progress.jsonl` and `hardware.json` record the remote run. No credentials are included.
+* `measure/`, `rim/` and the adjacent VSTAT real measurements are detector proposals. `paths/` contains the frozen estimate. The first coordinate is screen x. Real positions refer to bases in 384×216 space, synthetic positions to centers in 160×160 space. Source frame = (trajectory index + offset) × stride. A swap record [i, 0] denotes a left-center crossing at trajectory index i and [i, 1] denotes center-right. Cumulative rank changes include camera motion. Starting identities 0, 1 and 2 are ordered left to right. The end list contains the identities in final screen order.
+* Each segment stores start, end, permutation disagreement, selected direction (0 forward or 1 reverse), and the two trajectory costs. `hypotheses` records terminal permutations of eight beams per direction. Duplicate permutations can have different histories. `disagree` counts frames where nearest matching of the forward and aligned backward tracks changes their identity correspondence. It is a diagnostic proxy. No independent per-frame annotations exist here.
+* `zoommeasure/` and `zoom/` are the camera experiment. `base/` and `fullrate/` are the real-footage experiment. `audit/` contains inspection montages from the frozen run. Yellow identifies the estimated target. Blue identifies other cup tracks.
+
+## Offline replay
+
+Use Python with NumPy, opencv-python and requests. The local study used NumPy 2.0.1 and OpenCV 4.13.0. Run these commands from the Shell directory.
+
+1. `python verify.py` checks the permutations, reconstructs all text-log answers, hashes the images and checks model coverage and exact prompts. `python build.py` regenerates tables, the HTML viewer and CSV files from saved runs. `node test.js` exercises clip selection, model tables, navigation and the coordinate renderer with a simulated player. This last check does not test each browser's video decoder.
+2. To reconstruct detections, use a fresh copy without generated measure, rim, paths, base, zoommeasure, zoom and fullrate directories or ablation.jsonl. Run `python detect.py`, `python rim.py`, `python tracker.py`, `python ablate.py`, `python zoom.py`, `python base.py` and `python fullrate.py` in that order. Real processing reuses saved VSTAT bottom-rim proposals. The package includes these proposals. The automated study does not use development answers or reference positions to select tracks. For independent replay, treat the released answer keys as scoring data only.
+3. Run `python jobs.py` to prepare prompts and the GPU input archive. This references the saved direct and old-log requests in the adjacent VSTAT folder. Use `python score.py` for the quick diagnostic and then `python build.py` for the complete report. The narrative reflects this frozen run and must be updated after new experiments.
+
+## Fresh metered inference
+
+Use an isolated copy with empty runs, retries and events directories. The runners resume by clip and condition. Keep prompts fixed to compare outputs. The API runner reads OPENAI_API_KEY, ANTHROPIC_API_KEY and GEMINI_API_KEY from the environment. For each of gpt, astra, claude, sonnet, gemini and neon, execute `python hosted.py TAG 0`. Retry empty token cutoffs once via `python retry.py TAG 0`. These calls incur charges. The scoring code uses the replacement in retries when present and maps the terminal letter or explicit position name to the original options.
+
+For the six open checkpoints, put the generated archive at `/content/shell-input.zip` on a fresh supported Colab GPU, then run `boot.py` in /content. This installs required packages, downloads weights from the pinned revisions in open_vl.py and prepare_gguf.py, and runs sequential inference. The Qwen4 engine uses verified llama.cpp binaries and loopback-only local inference. Download `/content/sync.zip` into ../../work/shell and run `python sync.py` to validate and import complete output files. No need to re-run any paid step to inspect results.
+
+## Data and credit
+
+Derived from [VSTAT](https://huggingface.co/datasets/nyu-visionx/vstat), Sihyun Yu and colleagues, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We subset and renamed the mp4 files, sampled and combined frames, and created overlays, proposals, trajectories, prompts and predictions. The four development clips were synthetic 0001–0002 and real 0002–0003. All other official rotating and real shell clips are in the evaluation. The existing panel comprises the authors' agent-test item per task plus the last five remaining IDs per task. This reuses a known panel with prior exposure to its images and labels. Neither the panel nor the follow-ups are a blinded validation set. No YouTube clips are included.

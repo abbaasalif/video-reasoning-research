@@ -1,0 +1,7 @@
+reader,method,n,valid,exact,passes
+qwen,conditional,2560,2558,2558,1
+qwen,joint,2560,2560,2560,1
+qwen,independent,2560,2558,2551,1
+smol,conditional,2560,1161,894,0
+smol,joint,2560,1500,1310,0
+smol,independent,2560,929,174,0

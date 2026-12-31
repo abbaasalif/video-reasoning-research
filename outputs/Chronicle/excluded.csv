@@ -1,0 +1,91 @@
+group,omitted,n,uniform,raw,previous,reset,persistent,delta_pp
+all,action counting,360,189,200,198,196,192,-1.67
+all,change detection,360,177,187,184,179,176,-2.22
+all,collision,360,189,199,200,190,192,-2.22
+all,event recall,360,191,198,200,197,191,-2.5
+all,object permanence,360,186,199,193,188,184,-2.5
+all,sequencing,360,183,192,195,185,185,-2.78
+hosted,action counting,180,105,112,110,111,108,-1.11
+hosted,change detection,180,101,109,104,103,102,-1.11
+hosted,collision,180,101,110,108,102,104,-2.22
+hosted,event recall,180,113,120,119,118,117,-1.11
+hosted,object permanence,180,99,113,105,103,102,-1.67
+hosted,sequencing,180,101,111,109,103,107,-1.11
+open,action counting,180,84,88,88,85,84,-2.22
+open,change detection,180,76,78,80,76,74,-3.33
+open,collision,180,88,89,92,88,88,-2.22
+open,event recall,180,78,78,81,79,74,-3.89
+open,object permanence,180,87,86,88,85,82,-3.33
+open,sequencing,180,82,81,86,82,78,-4.44
+gpt,action counting,30,13,16,12,17,17,16.67
+gpt,change detection,30,11,14,9,13,16,23.33
+gpt,collision,30,15,17,13,14,17,13.33
+gpt,event recall,30,14,16,15,16,18,10.0
+gpt,object permanence,30,13,16,12,15,18,20.0
+gpt,sequencing,30,14,16,14,15,19,16.67
+astra,action counting,30,21,23,21,23,21,0.0
+astra,change detection,30,20,22,20,21,21,3.33
+astra,collision,30,19,22,19,21,20,3.33
+astra,event recall,30,25,26,24,25,24,0.0
+astra,object permanence,30,19,23,20,22,21,3.33
+astra,sequencing,30,21,24,21,23,23,6.67
+claude,action counting,30,11,11,15,13,12,-10.0
+claude,change detection,30,12,11,15,14,13,-6.67
+claude,collision,30,11,12,17,14,13,-13.33
+claude,event recall,30,12,13,16,15,13,-10.0
+claude,object permanence,30,11,12,14,12,12,-6.67
+claude,sequencing,30,8,11,13,12,12,-3.33
+sonnet,action counting,30,18,18,17,19,15,-6.67
+sonnet,change detection,30,19,19,17,18,14,-10.0
+sonnet,collision,30,15,16,15,16,13,-6.67
+sonnet,event recall,30,20,21,18,21,17,-3.33
+sonnet,object permanence,30,16,18,16,18,12,-13.33
+sonnet,sequencing,30,17,18,17,18,14,-10.0
+gemini,action counting,30,18,19,19,15,19,0.0
+gemini,change detection,30,15,18,17,13,16,-3.33
+gemini,collision,30,18,19,19,14,20,3.33
+gemini,event recall,30,16,17,19,14,20,3.33
+gemini,object permanence,30,16,19,17,12,17,0.0
+gemini,sequencing,30,17,18,19,12,18,-3.33
+neon,action counting,30,24,25,26,24,24,-6.67
+neon,change detection,30,24,25,26,24,22,-13.33
+neon,collision,30,23,24,25,23,21,-13.33
+neon,event recall,30,26,27,27,27,25,-6.67
+neon,object permanence,30,24,25,26,24,22,-13.33
+neon,sequencing,30,24,24,25,23,21,-13.33
+qwen25,action counting,30,14,15,15,14,14,-3.33
+qwen25,change detection,30,13,13,14,13,12,-6.67
+qwen25,collision,30,16,16,17,16,15,-6.67
+qwen25,event recall,30,13,13,14,13,12,-6.67
+qwen25,object permanence,30,16,16,16,16,15,-3.33
+qwen25,sequencing,30,13,12,14,13,12,-6.67
+qwen3,action counting,30,12,15,14,14,15,3.33
+qwen3,change detection,30,10,13,12,11,12,0.0
+qwen3,collision,30,13,16,15,14,15,0.0
+qwen3,event recall,30,10,12,12,11,11,-3.33
+qwen3,object permanence,30,13,14,13,12,13,0.0
+qwen3,sequencing,30,12,15,14,13,14,0.0
+qwen35,action counting,30,14,13,14,14,14,0.0
+qwen35,change detection,30,12,11,11,11,11,0.0
+qwen35,collision,30,16,14,15,15,15,0.0
+qwen35,event recall,30,13,11,12,12,12,0.0
+qwen35,object permanence,30,15,13,14,14,14,0.0
+qwen35,sequencing,30,15,13,14,14,14,0.0
+qwen4,action counting,30,15,15,15,14,14,-3.33
+qwen4,change detection,30,15,15,16,15,15,-3.33
+qwen4,collision,30,15,16,16,15,15,-3.33
+qwen4,event recall,30,16,15,16,16,14,-6.67
+qwen4,object permanence,30,16,16,17,16,15,-6.67
+qwen4,sequencing,30,13,13,15,14,12,-10.0
+smol,action counting,30,14,14,15,15,14,-3.33
+smol,change detection,30,14,13,15,15,14,-3.33
+smol,collision,30,13,12,14,14,14,0.0
+smol,event recall,30,13,13,14,14,13,-3.33
+smol,object permanence,30,12,11,13,13,12,-3.33
+smol,sequencing,30,14,12,14,14,13,-3.33
+muse,action counting,30,15,16,15,14,13,-6.67
+muse,change detection,30,12,13,12,11,10,-6.67
+muse,collision,30,15,15,15,14,14,-3.33
+muse,event recall,30,13,14,13,13,12,-3.33
+muse,object permanence,30,15,16,15,14,13,-6.67
+muse,sequencing,30,15,16,15,14,13,-6.67

@@ -1,0 +1,6 @@
+subset,n,original,original_wrong_video,original_changed_video,tuned,tuned_wrong_video,tuned_changed_video
+All,128,66,53,37,62,51,40
+Distinct options,127,66,53,37,62,51,40
+Camera motion prompt,15,12,10,2,12,10,2
+Excluding camera motion prompt,113,54,43,35,50,41,38
+Sequencing,20,6,7,6,5,7,7

@@ -1,0 +1,16 @@
+mode,group,links,same_sample,covered,retained,conditional,overall
+previous,low,8755,27,496,103,20.77,1.18
+previous,moderate,2423,9,123,23,18.7,0.95
+previous,high,1275,7,43,6,13.95,0.47
+previous,person,643,2,17,1,5.88,0.16
+previous,other,11810,41,645,131,20.31,1.11
+motion,low,8755,46,2202,1852,84.11,21.15
+motion,moderate,2423,45,437,291,66.59,12.01
+motion,high,1275,30,113,57,50.44,4.47
+motion,person,643,9,417,266,63.79,41.37
+motion,other,11810,112,2335,1934,82.83,16.38
+dino,low,8755,46,2202,1847,83.88,21.1
+dino,moderate,2423,45,437,293,67.05,12.09
+dino,high,1275,30,113,53,46.9,4.16
+dino,person,643,9,417,268,64.27,41.68
+dino,other,11810,112,2335,1925,82.44,16.3

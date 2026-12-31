@@ -1,0 +1,17 @@
+﻿tag,origin,invalid_direct,direct_abstain,strict_attempted,direct_correct,strict_correct,hybrid_rescued,hybrid_corrected_wrong,hybrid_lost
+claude,authored,0,2,49,57,40,2,1,0
+claude,original,0,16,27,16,11,4,0,0
+muse,authored,0,2,2,43,2,1,1,0
+muse,original,0,4,0,22,0,1,0,0
+qwen25,authored,0,0,9,39,3,0,0,0
+qwen25,original,0,0,9,25,3,0,0,0
+qwen3,authored,0,33,16,19,4,0,0,0
+qwen3,original,0,3,13,19,5,0,0,0
+qwen35,authored,10,42,1,10,0,18,0,0
+qwen35,original,0,5,1,17,0,3,0,0
+qwen4,authored,3,23,30,33,25,15,1,2
+qwen4,original,0,6,7,24,5,4,0,0
+smol,authored,0,10,0,25,0,5,0,0
+smol,original,0,13,0,9,0,0,0,0
+sonnet,authored,0,4,54,57,49,1,0,2
+sonnet,original,0,6,29,27,15,2,0,0

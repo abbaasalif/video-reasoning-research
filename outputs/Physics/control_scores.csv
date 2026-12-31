@@ -1,0 +1,7 @@
+tag,arm,n,correct,invalid
+astra,endpoints,24,13,0
+astra,masked,24,9,0
+sonnet,endpoints,24,10,5
+sonnet,masked,24,0,24
+neon,endpoints,24,14,0
+neon,masked,24,6,0

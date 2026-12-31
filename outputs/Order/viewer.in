@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crossing order · Experiment viewer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#142f37;background:#f2f4ef}main{max-width:1220px;padding:clamp(14px,4vw,52px);margin:auto}
+h1{font:500 clamp(36px,5vw,60px)/1.16 Georgia,serif;letter-spacing:-1.8px;margin:12px 0 16px}h2{margin:0;font-size:21px}p{margin:.5rem 0 1rem}
+nav,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px}small,label,.sub{font-size:13px;color:#47636a;font-weight:600}section{margin:20px 0;background:white;border:1px solid #d6e0dc;padding:clamp(12px,2vw,24px);border-radius:14px}
+button,select{font:inherit;font-weight:600;color:inherit;border:1px solid #bfcecc;background:white;border-radius:6px;padding:7px 11px;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#153e43;color:white}select{max-width:100%}
+header small{letter-spacing:1.5px;color:#176758}.scroll{overflow-x:auto}table{border-collapse:collapse;white-space:nowrap;width:100%;font-variant-numeric:tabular-nums}
+td,th{text-align:center;font-size:14px;padding:8px 7px;border-bottom:1px solid #e2e9e6}th{font-size:12px;color:#486269}td:first-child,th:first-child{text-align:left}
+td:first-child{font-weight:600}td button{color:#173439;padding:4px;border:none;background:transparent;font-size:14px}tr.selected{outline:2px solid #147768;outline-offset:-2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:14px}.pictures{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+figure{margin:0}canvas{width:100%;display:block;background:#191921;border-radius:6px}figcaption{font-size:13px;text-align:center;margin-top:4px}
+input[type=range]{width:100%;accent-color:#137262}.good{color:#046753;font-weight:700}.bad{color:#a03622;font-weight:700}
+.output{padding:13px;background:#142f37;color:#eef7f5;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:8px;max-height:360px;overflow:auto;font:13px/1.6 Consolas,monospace}
+.box{background:#f2f6f5;padding:12px 14px;border-radius:6px;font-size:14px}#event{min-height:3em;color:#76451b}summary{cursor:pointer;font-weight:600;margin-top:15px}
+@media(max-width:810px){.grid{grid-template-columns:1fr}h1{font-size:38px}}
+</style></head><body><main>
+<header><small>VIDEO REASONING &nbsp; / &nbsp; CONTROLLED MOTION STUDY</small><h1>Which crossing came next?</h1><p>Four colored disks cross a gate. Answer both sides of a flash, then check whether the answer flips when the same frames run backward.</p></header>
+<nav><button id="fixed">Fixed gate</button><button id="moving">Moving gate</button><label for="metric">Score</label><select id="metric"><option value="hit">Both answers /24</option><option value="before">Before /24</option><option value="after">After /24</option><option value="both_orders">Both playback orders /12</option><option value="invalid">Invalid output /24</option></select></nav>
+<section><h2 id="task"></h2><p id="desc"></p>
+<div class="scroll"><table><thead id="head"></thead><tbody id="board"></tbody></table></div>
+<p class="sub">Select a model to inspect its replies. The common baseline is masked sheets. A dash means the format was unavailable. Darker cells indicate a higher count. Each set contains 12 independent scenes.</p></section>
+<section><h2>Inspect a trial</h2>
+<div class="controls"><select aria-label="Model" id="model"></select><select aria-label="Scene" id="scene"></select><select aria-label="Playback direction" id="dir"><option value="0">Forward</option><option value="1">Reverse</option></select><button id="prev">Previous</button><button id="next">Next</button></div>
+<div class="grid"><div>
+<div class="pictures"><figure><canvas width="160" height="144" id="clean"></canvas><figcaption>Original</figcaption></figure><figure><canvas width="160" height="144" id="mask"></canvas><figcaption>Masked</figcaption></figure></div>
+<input id="frame" type="range" min="0" max="19" step="1" value="0" aria-label="Frame number">
+<div class="controls"><button id="play">Play</button><button id="back">−1</button><button id="forward">+1</button><span id="frameLabel"></span></div>
+<div id="event"></div><div class="box" id="key"></div><p class="sub">Ground truth above is shown only to the reader. Models received either a clip, separate frames or sheets. Each clip plays at 2 fps.</p>
+<details open><summary>OpenCV event memory</summary><p id="memory"></p></details></div>
+<div><div class="scroll"><table><thead><tr><th>View</th><th>Reply</th><th>Flipped clip</th><th>Program</th></tr></thead><tbody id="trials"></tbody></table></div>
+<p class="sub">Select a row to see the recorded reply. A question mark is an abstention. Two dashes indicate an unparsed reply. Printed means the program produced text, even if its measurements were wrong.</p>
+<h2 id="chosen"></h2><pre id="raw" class="output"></pre><details id="code"><summary>Generated Python and tool feedback</summary><pre id="program" class="output"></pre></details></div></div></section>
+<footer class="sub">Generated clips and cached model outputs. All interaction happens offline. See Findings.md for uncertainty, limitations and completion status.</footer>
+</main><script>
+const db=@@DATA@@,$=id=>document.getElementById(id),order=['X','Y','C','D','E','F','G','A','B'],labels=['Clean','Masked','Frames','Python','Guided','Restore','Track','Video','Masked video'];
+let tier='moving',d,model,a='G',timer=null,g,o,imgs={},seq=0;
+function button(t,fn){let b=document.createElement('button');b.textContent=t;b.onclick=fn;return b}
+function bindTier(v){
+ tier=v;d=db[v];$('moving').setAttribute('aria-pressed',v=='moving');$('fixed').setAttribute('aria-pressed',v=='fixed');
+ $('task').textContent=v=='moving'?'Moving gate · second event on each side':'Fixed gate · closest event on each side';
+ $('desc').textContent=v=='moving'?'Ten crossings and three flashes. Skip the nearest crossing on each side of the middle flash.':'Six crossings and one flash. Find the last crossing before and the first one after.';
+ let m=$('model');m.replaceChildren();for(let k of Object.keys(db.names))if(d.summary.some(x=>x.model==k))m.add(new Option(db.names[k],k));if([...m.options].some(x=>x.value==model))m.value=model;
+ model=m.value;board();load();
+}
+function board(){
+ $('head').innerHTML='<tr><th>Model</th>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr>';
+ let b=$('board');b.replaceChildren();
+ for(let q of $('model').options){
+ let row=b.insertRow();if(q.value==model)row.className='selected';
+ row.insertCell().append(button(q.text,()=>{$('model').value=q.value;model=q.value;board();answers()}));
+ for(let k of order){let r=d.summary.find(x=>x.model==q.value&&x.arm==k),c=row.insertCell();c.textContent=r?r[$('metric').value]:'–';
+ let den=$('metric').value=='both_orders'?12:24;if(r)c.style.background='rgba('+($('metric').value=='invalid'?'209,87,46':'24,151,128')+','+(Number(c.textContent)/den*.45)+')'}
+ }
+}
+function answerCell(r,cell){cell.textContent=r.ans;cell.className=r.hit?'good':'bad'}
+function answers(){
+ let b=$('trials');b.replaceChildren();if(!d.results[model+a+g.id])a='G';
+ for(let k of order){let r=d.results[model+k+g.id];if(!r)continue;let row=b.insertRow();if(k==a)row.className='selected';
+ row.insertCell().append(button(db.arms[k],()=>{a=k;answers()}));answerCell(r,row.insertCell());answerCell(d.results[model+k+o.id],row.insertCell());row.insertCell().textContent=r.status||'–'}
+ let r=d.results[model+a+g.id];$('raw').textContent=r.response||'(empty reply)';$('chosen').textContent=db.arms[a];$('code').hidden=!r.program;$('program').textContent=r.program;
+}
+function paint(){let i=+$('frame').value,j=g.reverse?19-i:i;$('frameLabel').textContent='Frame '+i+' / 19';let hit=g.events.find(x=>x[0]==i);
+ $('event').textContent=hit?'Gate crossing · '+hit[1]:i===g.anchor?'Reference flash':tier=='moving'&&[2,17].includes(i)?'Other flash':'';
+ for(let k of ['clean','mask'])if(imgs[k]?.naturalWidth)$(k).getContext('2d').drawImage(imgs[k],j%5*160,Math.floor(j/5)*144,160,144,0,0,160,144);
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='Play'}
+function load(){stop();let s=+$('scene').value,rev=+$('dir').value;
+ [g,o]=[rev,1-rev].map(v=>d.keys.find(x=>x.scene==s&&Number(x.reverse)==v));let id=++seq;imgs={};
+ for(let k of ['clean','mask']){let img=imgs[k]=new Image();img.onload=()=>{if(id==seq)paint()};img.src='data:image/png;base64,'+d.views[s][k]}
+ $('frame').value=g.anchor;$('key').textContent=g.id+' · '+g.pattern+' · '+(100*g.actual_mask).toFixed(1)+'% hidden. Key '+g.target+' · flipped key '+o.target+'. Crossings by frame '+g.events.map(x=>x.join(' ')).join(', ')+'.';
+ $('memory').textContent=d.tracker.find(x=>x.id==g.id).memo;paint();answers();
+}
+for(let i=1;i<=12;i++)$('scene').add(new Option('Scene '+i,i));
+$('moving').onclick=()=>bindTier('moving');$('fixed').onclick=()=>bindTier('fixed');$('model').onchange=()=>{model=$('model').value;board();answers()};
+$('metric').onchange=board;$('scene').onchange=$('dir').onchange=load;$('frame').oninput=()=>{stop();paint()};
+function step(v){$('frame').value=(+$('frame').value+20+v)%20;paint()}
+$('play').onclick=()=>{if(timer)stop();else{$('play').textContent='Pause';timer=setInterval(()=>step(1),500)}};
+for(let [id,v] of [['back',-1],['forward',1]])$(id).onclick=()=>{stop();step(v)};
+for(let [id,v] of [['prev',-1],['next',1]])$(id).onclick=()=>{$('scene').value=((+$('scene').value-1+v+12)%12)+1;load()};
+bindTier('moving')
+</script></body></html>

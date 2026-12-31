@@ -1,0 +1,37 @@
+{
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+ "gpu": "NVIDIA L4",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "python": "3.13.18",
+ "pillow": "13.0.0",
+ "choice_ids": [
+  [
+   32
+  ],
+  [
+   33
+  ]
+ ],
+ "hashes": {
+  "questions.py": "73b445086c7cc42b10d0f4f5576baede2e4c512a89bf18037a4dbc529a3bc025",
+  "reader.py": "931f6fb7500f053dc46b78b9d13a54c5e813d0f8ce4d3adc89b603b3c3762287",
+  "inputs.json": "8d391592e17fd4b3b0ff596ef745207d88f79c57a938b34d83c7c7378a461dcd",
+  "protocol.md": "90c133ac69fd7a788762ba5837ac0b1fb38f319de1d1e9ea60c3f77b109975c4"
+ },
+ "frozen": true,
+ "training": false,
+ "start_unix": 1798531702.7314453,
+ "batch": 4,
+ "cache": false,
+ "dtype": "torch.bfloat16",
+ "attention": "sdpa",
+ "expected": 94720,
+ "resumed": 96,
+ "videos": 160,
+ "decisions": 94720,
+ "complete": true,
+ "elapsed_seconds": 3220.77317070961,
+ "peak_allocated_gb": 4.553888768
+}

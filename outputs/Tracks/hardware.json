@@ -1,0 +1,18 @@
+{
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "gpu": "NVIDIA L4",
+ "seed": 61543,
+ "params": 944739,
+ "steps": 800,
+ "seconds": 28.383671283721924,
+ "frozen": true,
+ "hashes": {
+  "tracks.safetensors": "17d679e9b940b6bba12a23f7ee783fb7f4ad0155d11e247ac5beaf987fbfa6bd",
+  "probes.safetensors": "8470543872d2a858ee245e03c4e045dfde0dc62fbe3f8e0fe889b6e05286b86d",
+  "paths.npz": "becb2bce2af787f637f667fff09bdf9b384374380e2dbde4a62b32f2540a9a2a",
+  "tracks.py": "2cbd905117ef5ef50105794af15fa38c66596b529c769b6cb65395040b077696"
+ }
+}

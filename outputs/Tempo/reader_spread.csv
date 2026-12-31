@@ -1,0 +1,129 @@
+﻿id,key,all_seven_correct,all_seven_wrong,polarized,gains,losses,readers_always_right,readers_always_wrong,simulation_correct,simulation_hits,simulation_short_hits,adapter_correct,adapter_hits,adapter_short_hits
+v00x,C,5,5,1,1,0,sonnet neon qwen35 qwen4 muse,gpt astra claude qwen25 smol,5,8,3,6,8,3
+v00y,C,3,2,1,3,0,neon smol muse,qwen35 qwen4,5,8,3,8,8,3
+v01x,C,6,3,1,1,1,astra claude sonnet neon qwen3 qwen4,gpt smol muse,8,4,3,8,3,2
+v01y,C,11,0,0,1,0,astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 smol muse,,11,4,3,12,3,2
+v02x,C,5,2,1,1,1,claude qwen25 qwen3 qwen35 qwen4,sonnet smol,7,4,4,7,3,3
+v02y,C,0,8,0,2,0,,claude gemini neon qwen25 qwen3 qwen35 smol muse,0,4,4,2,3,3
+v03x,B,3,5,1,2,0,gpt gemini qwen4,qwen25 qwen3 qwen35 smol muse,5,9,0,7,9,0
+v03y,A,4,6,1,0,0,astra claude sonnet neon,gpt qwen3 qwen35 qwen4 smol muse,6,9,0,6,9,0
+v04x,A,6,4,1,1,0,gpt astra claude sonnet gemini muse,qwen25 qwen3 qwen35 smol,7,5,0,8,6,1
+v04y,C,2,5,1,1,1,neon qwen4,qwen25 qwen3 qwen35 smol muse,4,5,0,4,6,1
+v05x,C,4,5,1,0,0,astra sonnet gemini neon,claude qwen25 qwen35 qwen4 muse,5,6,1,5,6,1
+v05y,C,4,4,1,1,0,astra claude sonnet neon,gpt qwen3 qwen4 muse,7,6,1,8,6,1
+v06x,A,10,1,1,0,1,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen4 muse,smol,11,3,0,10,3,0
+v06y,B,8,2,1,2,0,astra claude neon qwen3 qwen35 qwen4 smol muse,sonnet gemini,8,3,0,10,3,0
+v07x,A,0,10,0,0,0,,gpt astra claude gemini neon qwen25 qwen3 qwen35 qwen4 smol,0,5,5,0,4,4
+v07y,A,4,5,1,0,0,astra sonnet qwen4 muse,claude qwen25 qwen3 qwen35 smol,5,5,5,5,4,4
+v08x,A,1,6,1,3,0,qwen25,claude qwen3 qwen35 qwen4 smol muse,1,6,0,4,7,0
+v08y,A,3,3,1,1,1,sonnet gemini qwen25,qwen4 smol muse,6,6,0,6,7,0
+v09x,B,3,3,1,1,0,claude qwen25 muse,neon qwen3 qwen35,7,5,2,8,5,1
+v09y,B,1,7,1,2,0,neon,claude sonnet qwen25 qwen3 qwen35 smol muse,1,5,2,3,5,1
+v10x,C,12,0,0,0,0,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 smol muse,,12,3,2,12,4,3
+v10y,A,5,5,1,0,0,astra claude sonnet neon qwen4,gemini qwen25 qwen3 qwen35 muse,7,3,2,7,4,3
+v11x,B,2,8,1,0,2,neon qwen4,gpt claude sonnet gemini qwen25 qwen3 smol muse,4,8,2,2,7,1
+v11y,C,6,5,1,0,0,gpt astra claude sonnet neon qwen25,gemini qwen3 qwen35 smol muse,6,8,2,6,7,1
+v12x,B,9,1,1,0,1,gpt astra sonnet neon qwen25 qwen35 qwen4 smol muse,qwen3,11,6,0,10,6,0
+v12y,B,5,2,1,2,2,astra sonnet neon smol muse,qwen25 qwen35,7,6,0,7,6,0
+v13x,B,5,2,1,1,1,gpt claude neon qwen3 qwen4,qwen25 smol,9,4,0,9,4,0
+v13y,A,5,6,1,1,0,gpt astra sonnet neon smol,claude qwen25 qwen3 qwen35 qwen4 muse,5,4,0,6,4,0
+v14x,B,3,5,1,0,0,qwen3 smol muse,astra sonnet neon qwen25 qwen4,5,8,4,5,9,4
+v14y,C,8,1,1,0,0,astra claude sonnet neon qwen25 qwen3 qwen4 smol,muse,10,8,4,10,9,4
+v15x,B,4,2,1,0,1,qwen25 qwen3 qwen4 muse,gemini neon,7,4,0,6,4,0
+v15y,C,5,5,1,0,0,astra sonnet neon qwen35 smol,gpt claude qwen25 qwen3 muse,6,4,0,6,4,0
+v16x,C,3,7,1,0,2,astra neon smol,gpt claude gemini qwen25 qwen3 qwen35 muse,5,6,1,3,5,0
+v16y,C,2,6,1,0,1,neon qwen3,gpt claude qwen25 qwen35 smol muse,5,6,1,4,5,0
+v17x,A,8,2,1,1,0,gpt astra claude sonnet gemini neon qwen35 muse,qwen3 qwen4,9,7,0,10,8,0
+v17y,B,3,4,1,0,1,gpt neon qwen3,sonnet qwen25 qwen35 smol,6,7,0,5,8,0
+v18x,A,6,2,1,0,2,astra sonnet neon qwen25 qwen3 qwen35,qwen4 smol,10,5,0,8,5,0
+v18y,C,4,6,1,0,0,astra claude sonnet neon,qwen25 qwen3 qwen35 qwen4 smol muse,4,5,0,4,5,0
+v19x,C,10,1,1,1,0,astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 muse,smol,10,4,0,11,4,0
+v19y,B,1,1,1,1,2,qwen4,smol,7,4,0,6,4,0
+v20x,C,1,10,1,0,0,neon,gpt astra claude gemini qwen25 qwen3 qwen35 qwen4 smol muse,2,9,0,2,10,0
+v20y,A,3,5,1,0,2,astra sonnet neon,claude qwen3 qwen4 smol muse,5,9,0,3,10,0
+v21x,A,10,1,1,0,0,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen35 muse,qwen4,10,8,0,10,8,0
+v21y,A,0,8,0,0,1,,claude sonnet gemini qwen3 qwen35 qwen4 smol muse,3,8,0,2,8,0
+v22x,C,3,3,1,1,1,neon qwen3 muse,sonnet qwen35 smol,5,4,0,5,4,0
+v22y,C,8,1,1,0,0,astra claude neon qwen25 qwen3 qwen35 smol muse,sonnet,10,4,0,10,4,0
+v23x,A,5,5,1,0,1,gpt astra sonnet neon muse,qwen25 qwen3 qwen35 qwen4 smol,6,4,0,5,5,0
+v23y,C,8,1,1,0,0,gpt astra claude neon qwen25 qwen35 qwen4 muse,smol,10,4,0,10,5,0
+v24x,C,4,5,1,0,1,astra sonnet gemini neon,qwen25 qwen3 qwen35 smol muse,5,8,1,4,9,1
+v24y,A,6,5,1,0,0,astra claude sonnet gemini neon qwen35,qwen25 qwen3 qwen4 smol muse,7,8,1,7,9,1
+v25x,B,1,10,1,0,0,smol,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen35 muse,1,12,2,1,12,2
+v25y,C,5,2,1,2,2,astra claude sonnet neon muse,qwen35 smol,7,12,2,7,12,2
+v26x,B,10,0,0,0,0,gpt astra claude sonnet gemini neon qwen3 qwen35 qwen4 muse,,10,10,1,10,13,3
+v26y,C,4,2,1,2,2,astra sonnet gemini neon,qwen25 qwen35,7,10,1,7,13,3
+v27x,B,4,3,1,1,0,astra sonnet neon muse,qwen25 qwen3 smol,7,4,2,8,3,1
+v27y,A,3,7,1,0,2,astra sonnet neon,claude qwen25 qwen3 qwen35 qwen4 smol muse,5,4,2,3,3,1
+v28x,C,6,5,1,0,1,astra sonnet gemini neon qwen4 smol,gpt claude qwen25 qwen3 muse,7,3,0,6,3,0
+v28y,A,3,5,1,0,1,astra sonnet neon,claude qwen3 qwen35 smol muse,6,3,0,5,3,0
+v29x,A,1,6,1,0,2,neon,claude qwen25 qwen3 qwen35 smol muse,3,8,0,1,9,0
+v29y,B,7,1,1,0,0,claude sonnet neon qwen25 qwen3 qwen35 muse,smol,10,8,0,10,9,0
+v30x,C,1,7,1,1,0,qwen25,gpt astra claude gemini qwen4 smol muse,2,5,0,3,6,0
+v30y,A,10,0,0,1,0,gpt astra claude sonnet gemini neon qwen25 qwen35 smol muse,,11,5,0,12,6,0
+v31x,A,3,6,1,0,2,astra neon smol,claude gemini qwen25 qwen35 qwen4 muse,6,7,1,4,9,1
+v31y,B,5,3,1,0,0,astra neon qwen25 qwen3 smol,claude qwen35 qwen4,7,7,1,7,9,1
+v32x,A,0,6,0,0,0,,claude qwen3 qwen35 qwen4 smol muse,3,3,0,3,5,0
+v32y,A,1,11,1,0,0,smol,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 muse,1,3,0,1,5,0
+v33x,A,4,6,1,1,1,astra claude sonnet neon,qwen25 qwen3 qwen35 qwen4 smol muse,5,3,0,5,3,0
+v33y,A,3,5,1,1,2,astra neon qwen25,qwen3 qwen35 qwen4 smol muse,5,3,0,4,3,0
+v34x,B,8,2,1,0,1,astra claude sonnet gemini neon qwen35 qwen4 muse,qwen3 smol,10,3,0,9,3,0
+v34y,B,3,7,1,0,0,astra sonnet neon,gpt claude qwen25 qwen3 qwen35 smol muse,5,3,0,5,3,0
+v35x,A,4,6,1,1,0,astra claude sonnet neon,gpt qwen3 qwen35 qwen4 smol muse,4,3,1,5,3,1
+v35y,A,5,3,1,0,0,astra claude neon qwen35 muse,qwen25 qwen3 smol,8,3,1,8,3,1
+v36x,A,2,6,1,0,1,astra neon,claude qwen3 qwen35 qwen4 smol muse,4,9,4,3,7,4
+v36y,B,5,0,0,0,1,gpt astra claude neon smol,,10,9,4,9,7,4
+v37x,B,7,4,1,0,1,astra sonnet gemini neon qwen25 qwen4 muse,gpt claude qwen3 smol,8,4,0,7,4,0
+v37y,B,5,2,1,1,0,claude sonnet qwen25 qwen3 qwen4,astra muse,6,4,0,7,4,0
+v38x,B,11,0,0,0,0,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 muse,,12,5,0,12,6,0
+v38y,A,3,5,1,0,0,astra sonnet neon,claude qwen25 qwen3 qwen35 smol,5,5,0,5,6,0
+v39x,A,4,8,1,0,0,astra sonnet gemini neon,gpt claude qwen25 qwen3 qwen35 qwen4 smol muse,4,3,0,4,3,0
+v39y,C,8,2,1,0,0,astra claude sonnet neon qwen35 qwen4 smol muse,qwen25 qwen3,9,3,0,9,3,0
+v40x,A,5,5,1,0,0,astra claude sonnet gemini neon,qwen3 qwen35 qwen4 smol muse,7,6,0,7,6,0
+v40y,A,6,3,1,0,1,astra claude sonnet gemini neon qwen25,qwen35 smol muse,9,6,0,8,6,0
+v41x,C,4,5,1,0,0,astra sonnet gemini neon,qwen25 qwen3 qwen4 smol muse,5,4,0,5,7,2
+v41y,A,3,8,1,0,0,astra sonnet neon,claude gemini qwen25 qwen3 qwen35 qwen4 smol muse,3,4,0,3,7,2
+v42x,A,2,6,1,0,2,neon qwen35,claude qwen25 qwen3 qwen4 smol muse,6,4,0,4,5,0
+v42y,B,2,8,1,0,2,astra neon,gpt claude gemini qwen25 qwen3 qwen35 smol muse,4,4,0,2,5,0
+v43x,B,7,1,1,1,1,astra sonnet neon qwen3 qwen35 qwen4 muse,qwen25,10,2,0,10,2,0
+v43y,A,2,8,1,1,1,astra neon,gpt claude qwen25 qwen3 qwen35 qwen4 smol muse,3,2,0,3,2,0
+v44x,B,4,5,1,1,2,astra gemini neon smol,claude qwen3 qwen35 qwen4 muse,6,2,0,5,2,0
+v44y,A,1,7,1,2,0,qwen3,claude gemini neon qwen25 qwen35 smol muse,2,2,0,4,2,0
+v45x,A,2,6,1,1,0,astra sonnet,gemini qwen3 qwen35 qwen4 smol muse,2,3,1,3,2,0
+v45y,A,5,7,1,0,0,gpt astra sonnet gemini neon,claude qwen25 qwen3 qwen35 qwen4 smol muse,5,3,1,5,2,0
+v46x,C,2,4,1,2,0,gemini smol,claude qwen3 qwen35 muse,5,7,5,7,8,6
+v46y,B,5,1,1,2,0,astra sonnet neon smol muse,qwen3,7,7,5,9,8,6
+v47x,C,3,8,1,0,0,astra gemini neon,gpt claude qwen25 qwen3 qwen35 qwen4 smol muse,4,6,2,4,7,3
+v47y,B,11,1,1,0,0,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 muse,smol,11,6,2,11,7,3
+v48x,A,6,6,1,0,0,gpt astra claude neon qwen3 smol,sonnet gemini qwen25 qwen35 qwen4 muse,6,4,0,6,4,0
+v48y,A,0,6,0,3,2,,gemini qwen25 qwen3 qwen4 smol muse,2,4,0,3,4,0
+v49x,A,1,9,1,0,0,neon,astra claude gemini qwen25 qwen3 qwen35 qwen4 smol muse,1,8,0,1,8,1
+v49y,C,12,0,0,0,0,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 smol muse,,12,8,0,12,8,1
+v50x,C,5,5,1,0,0,astra claude sonnet gemini neon,gpt qwen25 qwen35 smol muse,5,4,0,5,4,0
+v50y,C,11,0,0,1,0,astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 smol muse,,11,4,0,12,4,0
+v51x,B,0,4,0,0,1,,gpt claude smol muse,7,4,0,6,6,0
+v51y,C,3,3,1,2,1,claude qwen3 smol,gpt qwen25 muse,7,4,0,8,6,0
+v52x,C,2,6,1,0,0,qwen35 qwen4,gpt sonnet qwen25 qwen3 smol muse,4,8,0,4,9,0
+v52y,B,0,9,0,0,0,,claude sonnet gemini neon qwen25 qwen3 qwen4 smol muse,2,8,0,2,9,0
+v53x,A,2,6,1,0,0,claude qwen25,sonnet qwen3 qwen35 qwen4 smol muse,3,5,0,3,6,0
+v53y,B,6,3,1,2,0,astra claude sonnet qwen25 qwen3 muse,qwen35 qwen4 smol,7,5,0,9,6,0
+v54x,C,7,0,0,0,1,claude neon qwen25 qwen35 qwen4 smol muse,,10,8,3,9,6,1
+v54y,C,12,0,0,0,0,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 smol muse,,12,8,3,12,6,1
+v55x,C,7,0,0,0,4,astra sonnet neon qwen25 qwen3 smol muse,,11,7,0,7,7,0
+v55y,A,2,6,1,0,0,astra sonnet,claude qwen25 qwen3 qwen35 smol muse,5,7,0,5,7,0
+v56x,A,4,1,1,2,2,claude sonnet qwen25 smol,gemini,9,4,0,9,6,0
+v56y,B,5,3,1,1,0,sonnet neon qwen3 qwen4 smol,qwen25 qwen35 muse,6,4,0,7,6,0
+v57x,C,4,3,1,2,0,astra neon qwen25 qwen35,gpt claude qwen3,5,2,0,7,2,0
+v57y,B,7,3,1,1,0,astra sonnet neon qwen25 qwen3 qwen4 muse,claude qwen35 smol,7,2,0,8,2,0
+v58x,A,2,4,1,3,0,sonnet qwen35,qwen25 qwen3 qwen4 smol,4,11,5,7,11,4
+v58y,B,8,1,1,0,0,astra claude sonnet gemini neon qwen3 qwen35 qwen4,smol,10,11,5,10,11,4
+v59x,B,5,7,1,0,0,astra sonnet gemini neon smol,gpt claude qwen25 qwen3 qwen35 qwen4 muse,5,2,0,5,2,0
+v59y,B,7,1,1,1,2,astra claude gemini neon qwen35 smol muse,sonnet,9,2,0,8,2,0
+v60x,C,5,6,1,0,0,astra sonnet neon qwen35 smol,gpt claude qwen25 qwen3 qwen4 muse,5,3,0,5,3,0
+v60y,A,3,5,1,1,1,qwen25 qwen3 smol,gemini neon qwen35 qwen4 muse,6,3,0,6,3,0
+v61x,C,3,6,1,0,2,qwen25 qwen4 smol,gpt claude gemini qwen3 qwen35 muse,5,3,0,3,3,0
+v61y,C,1,6,1,1,3,qwen3,sonnet gemini neon qwen25 qwen35 qwen4,4,3,0,2,3,0
+v62x,B,2,7,1,1,1,neon qwen35,claude sonnet gemini qwen25 qwen3 smol muse,3,4,0,3,4,0
+v62y,A,5,6,1,0,0,astra sonnet gemini neon smol,claude qwen25 qwen3 qwen35 qwen4 muse,6,4,0,6,4,0
+v63x,B,6,3,1,2,0,astra sonnet neon qwen25 qwen35 qwen4,qwen3 smol muse,6,3,0,8,3,0
+v63y,B,11,1,1,0,0,gpt astra claude sonnet gemini neon qwen25 qwen3 qwen35 qwen4 muse,smol,11,3,0,11,3,0

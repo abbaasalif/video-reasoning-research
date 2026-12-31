@@ -1,0 +1,51 @@
+{
+ "tracking": {
+  "scope": "main",
+  "subset": "all",
+  "axes": 320,
+  "videos": 160,
+  "both_inside": 94,
+  "all_inside": 68,
+  "other_any": 96,
+  "estimate_ok": 247,
+  "guided_ok": 311,
+  "trajectory_ok": 264,
+  "grid_ok": 317,
+  "guided_path_ok": 319,
+  "sign_fixed": 67,
+  "sign_lost": 3,
+  "grid_right_guided_wrong": 8,
+  "path_right_head_wrong": 25,
+  "guided_path_right_head_wrong": 9
+ },
+ "estimate_sign_1": {
+  "scope": "main",
+  "sign_correct": "1",
+  "cases": 494,
+  "responses": 1976,
+  "estimate_answer_correct": 1250,
+  "estimate_always_follows": 131,
+  "estimate_strict": 131,
+  "exact_strict": 132,
+  "exact_text_strict": 110,
+  "exact_explicit_strict": 133,
+  "estimate_explicit_strict": 137,
+  "recovered": 1,
+  "regressed": 0
+ },
+ "estimate_sign_0": {
+  "scope": "main",
+  "sign_correct": "0",
+  "cases": 146,
+  "responses": 584,
+  "estimate_answer_correct": 237,
+  "estimate_always_follows": 27,
+  "estimate_strict": 0,
+  "exact_strict": 28,
+  "exact_text_strict": 19,
+  "exact_explicit_strict": 30,
+  "estimate_explicit_strict": 0,
+  "recovered": 28,
+  "regressed": 0
+ }
+}

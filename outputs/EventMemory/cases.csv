@@ -1,0 +1,2101 @@
+﻿model,id,key,source,video,kind,relation,target,direct,memory,focus,reverse,memory_delta,focus_delta,matched_pivot,neighbors,question,options
+gpt,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,D,D,D,C,0,0,7,"[3, 4, 5, 6]",What kind of communication is listed before Semaphore?,"A. Telephone.
+B. Homing pigeon.
+C. Telegraph.
+D. Pony express.
+E. cannot answer"
+claude,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,D,D,D,C,0,0,7,"[3, 4, 5, 6]",What kind of communication is listed before Semaphore?,"A. Telephone.
+B. Homing pigeon.
+C. Telegraph.
+D. Pony express.
+E. cannot answer"
+gemini,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,D,D,D,D,0,0,7,"[3, 4, 5, 6]",What kind of communication is listed before Semaphore?,"A. Telephone.
+B. Homing pigeon.
+C. Telegraph.
+D. Pony express.
+E. cannot answer"
+qwen25,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,B,B,B,D,0,0,7,"[3, 4, 5, 6]",What kind of communication is listed before Semaphore?,"A. Telephone.
+B. Homing pigeon.
+C. Telegraph.
+D. Pony express.
+E. cannot answer"
+qwen3,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,D,D,D,D,0,0,7,"[3, 4, 5, 6]",What kind of communication is listed before Semaphore?,"A. Telephone.
+B. Homing pigeon.
+C. Telegraph.
+D. Pony express.
+E. cannot answer"
+smol,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,C,B,B,C,0,0,7,"[3, 4, 5, 6]",What kind of communication is listed before Semaphore?,"A. Telephone.
+B. Homing pigeon.
+C. Telegraph.
+D. Pony express.
+E. cannot answer"
+muse,M001-007-2,M001,Video-MME,0ay2Qy3wBe8,Temporal Reasoning,before,D,D,B,B,B,-1,-1,7,"[3, 4, 5, 6]",What kind of communication is listed before Semaphore?,"A. Telephone.
+B. Homing pigeon.
+C. Telegraph.
+D. Pony express.
+E. cannot answer"
+gpt,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,C,B,A,D,-1,-1,8,"[9, 10, 11, 12]",What did the student do after eating the banana in the video?,"A. He ate a banana in exhibition again in 2019.
+B. He throwed the skin of banana.
+C. He reattached the skin of banana using the same tape.
+D. The action of eating a banana was considered art.
+E. cannot answer"
+claude,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,C,C,C,C,0,0,8,"[9, 10, 11, 12]",What did the student do after eating the banana in the video?,"A. He ate a banana in exhibition again in 2019.
+B. He throwed the skin of banana.
+C. He reattached the skin of banana using the same tape.
+D. The action of eating a banana was considered art.
+E. cannot answer"
+gemini,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,C,C,C,C,0,0,8,"[9, 10, 11, 12]",What did the student do after eating the banana in the video?,"A. He ate a banana in exhibition again in 2019.
+B. He throwed the skin of banana.
+C. He reattached the skin of banana using the same tape.
+D. The action of eating a banana was considered art.
+E. cannot answer"
+qwen25,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,C,D,D,D,-1,-1,8,"[9, 10, 11, 12]",What did the student do after eating the banana in the video?,"A. He ate a banana in exhibition again in 2019.
+B. He throwed the skin of banana.
+C. He reattached the skin of banana using the same tape.
+D. The action of eating a banana was considered art.
+E. cannot answer"
+qwen3,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,C,C,C,C,0,0,8,"[9, 10, 11, 12]",What did the student do after eating the banana in the video?,"A. He ate a banana in exhibition again in 2019.
+B. He throwed the skin of banana.
+C. He reattached the skin of banana using the same tape.
+D. The action of eating a banana was considered art.
+E. cannot answer"
+smol,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,E,E,E,E,0,0,8,"[9, 10, 11, 12]",What did the student do after eating the banana in the video?,"A. He ate a banana in exhibition again in 2019.
+B. He throwed the skin of banana.
+C. He reattached the skin of banana using the same tape.
+D. The action of eating a banana was considered art.
+E. cannot answer"
+muse,M034-012-2,M034,Video-MME,qvwfWyU9Gfc,Temporal Reasoning,after,C,C,E,E,E,-1,-1,8,"[9, 10, 11, 12]",What did the student do after eating the banana in the video?,"A. He ate a banana in exhibition again in 2019.
+B. He throwed the skin of banana.
+C. He reattached the skin of banana using the same tape.
+D. The action of eating a banana was considered art.
+E. cannot answer"
+gpt,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,B,A,A,B,1,1,11,"[12, 13, 14, 15]",What was the next step taken by the operator after filling the bottle with oil?,"A. Applied glue to cork.
+B. Added blue food dye.
+C. Added 1/3 water.
+D. Put the cork on the bottle.
+E. cannot answer"
+claude,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,A,A,A,B,0,0,11,"[12, 13, 14, 15]",What was the next step taken by the operator after filling the bottle with oil?,"A. Applied glue to cork.
+B. Added blue food dye.
+C. Added 1/3 water.
+D. Put the cork on the bottle.
+E. cannot answer"
+gemini,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,A,A,A,A,0,0,11,"[12, 13, 14, 15]",What was the next step taken by the operator after filling the bottle with oil?,"A. Applied glue to cork.
+B. Added blue food dye.
+C. Added 1/3 water.
+D. Put the cork on the bottle.
+E. cannot answer"
+qwen25,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,B,A,A,B,1,1,11,"[12, 13, 14, 15]",What was the next step taken by the operator after filling the bottle with oil?,"A. Applied glue to cork.
+B. Added blue food dye.
+C. Added 1/3 water.
+D. Put the cork on the bottle.
+E. cannot answer"
+qwen3,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,A,A,A,B,0,0,11,"[12, 13, 14, 15]",What was the next step taken by the operator after filling the bottle with oil?,"A. Applied glue to cork.
+B. Added blue food dye.
+C. Added 1/3 water.
+D. Put the cork on the bottle.
+E. cannot answer"
+smol,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,A,A,A,A,0,0,11,"[12, 13, 14, 15]",What was the next step taken by the operator after filling the bottle with oil?,"A. Applied glue to cork.
+B. Added blue food dye.
+C. Added 1/3 water.
+D. Put the cork on the bottle.
+E. cannot answer"
+muse,M024-013-3,M024,Video-MME,5wLv3pCqZ9o,Action Recognition,after,A,B,A,A,B,1,1,11,"[12, 13, 14, 15]",What was the next step taken by the operator after filling the bottle with oil?,"A. Applied glue to cork.
+B. Added blue food dye.
+C. Added 1/3 water.
+D. Put the cork on the bottle.
+E. cannot answer"
+gpt,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,B,E,B,B,0,0,,[],What does Susan White-Oakes often do before polishing the whole body?,"A. She sculptures the legs.
+B. She attaches the copper scales to the body.
+C. She decides what size the head should be.
+D. She shapes the claws.
+E. cannot answer"
+claude,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,B,E,E,E,0,0,,[],What does Susan White-Oakes often do before polishing the whole body?,"A. She sculptures the legs.
+B. She attaches the copper scales to the body.
+C. She decides what size the head should be.
+D. She shapes the claws.
+E. cannot answer"
+gemini,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,B,B,E,B,0,0,,[],What does Susan White-Oakes often do before polishing the whole body?,"A. She sculptures the legs.
+B. She attaches the copper scales to the body.
+C. She decides what size the head should be.
+D. She shapes the claws.
+E. cannot answer"
+qwen25,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,B,B,B,B,0,0,,[],What does Susan White-Oakes often do before polishing the whole body?,"A. She sculptures the legs.
+B. She attaches the copper scales to the body.
+C. She decides what size the head should be.
+D. She shapes the claws.
+E. cannot answer"
+qwen3,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,B,E,E,E,0,0,,[],What does Susan White-Oakes often do before polishing the whole body?,"A. She sculptures the legs.
+B. She attaches the copper scales to the body.
+C. She decides what size the head should be.
+D. She shapes the claws.
+E. cannot answer"
+smol,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,B,E,E,E,0,0,,[],What does Susan White-Oakes often do before polishing the whole body?,"A. She sculptures the legs.
+B. She attaches the copper scales to the body.
+C. She decides what size the head should be.
+D. She shapes the claws.
+E. cannot answer"
+muse,M008-014-3,M008,Video-MME,uqILuTcux_o,Temporal Reasoning,before,C,B,E,E,E,0,0,,[],What does Susan White-Oakes often do before polishing the whole body?,"A. She sculptures the legs.
+B. She attaches the copper scales to the body.
+C. She decides what size the head should be.
+D. She shapes the claws.
+E. cannot answer"
+gpt,N014-8,N014,NExT-QA,2574374895,TN,after,C,E,F,F,F,0,0,,[],what did the baby do after throwing the green cup away while on the floor near the end,"A. clap proudly
+B. the lady sitting down
+C. lay on floor
+D. just picked it up
+E. crawl
+F. cannot answer"
+claude,N014-8,N014,NExT-QA,2574374895,TN,after,C,C,F,F,F,-1,-1,,[],what did the baby do after throwing the green cup away while on the floor near the end,"A. clap proudly
+B. the lady sitting down
+C. lay on floor
+D. just picked it up
+E. crawl
+F. cannot answer"
+gemini,N014-8,N014,NExT-QA,2574374895,TN,after,C,C,C,C,F,0,0,,[],what did the baby do after throwing the green cup away while on the floor near the end,"A. clap proudly
+B. the lady sitting down
+C. lay on floor
+D. just picked it up
+E. crawl
+F. cannot answer"
+qwen25,N014-8,N014,NExT-QA,2574374895,TN,after,C,C,C,C,F,0,0,,[],what did the baby do after throwing the green cup away while on the floor near the end,"A. clap proudly
+B. the lady sitting down
+C. lay on floor
+D. just picked it up
+E. crawl
+F. cannot answer"
+qwen3,N014-8,N014,NExT-QA,2574374895,TN,after,C,C,C,F,F,0,-1,,[],what did the baby do after throwing the green cup away while on the floor near the end,"A. clap proudly
+B. the lady sitting down
+C. lay on floor
+D. just picked it up
+E. crawl
+F. cannot answer"
+smol,N014-8,N014,NExT-QA,2574374895,TN,after,C,F,F,F,F,0,0,,[],what did the baby do after throwing the green cup away while on the floor near the end,"A. clap proudly
+B. the lady sitting down
+C. lay on floor
+D. just picked it up
+E. crawl
+F. cannot answer"
+muse,N014-8,N014,NExT-QA,2574374895,TN,after,C,F,F,F,F,0,0,,[],what did the baby do after throwing the green cup away while on the floor near the end,"A. clap proudly
+B. the lady sitting down
+C. lay on floor
+D. just picked it up
+E. crawl
+F. cannot answer"
+gpt,N039-6,N039,NExT-QA,3747186945,TN,after,E,E,F,E,E,-1,0,7,"[8, 9, 10, 11]",how did the girl in braids feel after she finally found the item under the sofa at the end of the video,"A. turned behind
+B. put finger in her mouth
+C. touch ball
+D. put the box aside
+E. happy and excited
+F. cannot answer"
+claude,N039-6,N039,NExT-QA,3747186945,TN,after,E,F,F,F,F,0,0,7,"[8, 9, 10, 11]",how did the girl in braids feel after she finally found the item under the sofa at the end of the video,"A. turned behind
+B. put finger in her mouth
+C. touch ball
+D. put the box aside
+E. happy and excited
+F. cannot answer"
+gemini,N039-6,N039,NExT-QA,3747186945,TN,after,E,F,F,F,F,0,0,7,"[8, 9, 10, 11]",how did the girl in braids feel after she finally found the item under the sofa at the end of the video,"A. turned behind
+B. put finger in her mouth
+C. touch ball
+D. put the box aside
+E. happy and excited
+F. cannot answer"
+qwen25,N039-6,N039,NExT-QA,3747186945,TN,after,E,E,E,E,E,0,0,7,"[8, 9, 10, 11]",how did the girl in braids feel after she finally found the item under the sofa at the end of the video,"A. turned behind
+B. put finger in her mouth
+C. touch ball
+D. put the box aside
+E. happy and excited
+F. cannot answer"
+qwen3,N039-6,N039,NExT-QA,3747186945,TN,after,E,E,E,F,E,0,-1,7,"[8, 9, 10, 11]",how did the girl in braids feel after she finally found the item under the sofa at the end of the video,"A. turned behind
+B. put finger in her mouth
+C. touch ball
+D. put the box aside
+E. happy and excited
+F. cannot answer"
+smol,N039-6,N039,NExT-QA,3747186945,TN,after,E,E,E,E,E,0,0,7,"[8, 9, 10, 11]",how did the girl in braids feel after she finally found the item under the sofa at the end of the video,"A. turned behind
+B. put finger in her mouth
+C. touch ball
+D. put the box aside
+E. happy and excited
+F. cannot answer"
+muse,N039-6,N039,NExT-QA,3747186945,TN,after,E,E,F,F,F,-1,-1,7,"[8, 9, 10, 11]",how did the girl in braids feel after she finally found the item under the sofa at the end of the video,"A. turned behind
+B. put finger in her mouth
+C. touch ball
+D. put the box aside
+E. happy and excited
+F. cannot answer"
+gpt,N045-8,N045,NExT-QA,4188739935,TN,after,E,E,F,F,F,-1,-1,,[],what did the man do after he finished taking the boy s photo,"A. smile
+B. stretch out his arms
+C. play with toy
+D. pass photo to lady in white
+E. stand up
+F. cannot answer"
+claude,N045-8,N045,NExT-QA,4188739935,TN,after,E,F,F,F,F,0,0,,[],what did the man do after he finished taking the boy s photo,"A. smile
+B. stretch out his arms
+C. play with toy
+D. pass photo to lady in white
+E. stand up
+F. cannot answer"
+gemini,N045-8,N045,NExT-QA,4188739935,TN,after,E,F,F,F,F,0,0,,[],what did the man do after he finished taking the boy s photo,"A. smile
+B. stretch out his arms
+C. play with toy
+D. pass photo to lady in white
+E. stand up
+F. cannot answer"
+qwen25,N045-8,N045,NExT-QA,4188739935,TN,after,E,D,E,E,E,1,1,,[],what did the man do after he finished taking the boy s photo,"A. smile
+B. stretch out his arms
+C. play with toy
+D. pass photo to lady in white
+E. stand up
+F. cannot answer"
+qwen3,N045-8,N045,NExT-QA,4188739935,TN,after,E,D,F,F,F,0,0,,[],what did the man do after he finished taking the boy s photo,"A. smile
+B. stretch out his arms
+C. play with toy
+D. pass photo to lady in white
+E. stand up
+F. cannot answer"
+smol,N045-8,N045,NExT-QA,4188739935,TN,after,E,D,D,E,E,0,1,,[],what did the man do after he finished taking the boy s photo,"A. smile
+B. stretch out his arms
+C. play with toy
+D. pass photo to lady in white
+E. stand up
+F. cannot answer"
+muse,N045-8,N045,NExT-QA,4188739935,TN,after,E,F,F,F,F,0,0,,[],what did the man do after he finished taking the boy s photo,"A. smile
+B. stretch out his arms
+C. play with toy
+D. pass photo to lady in white
+E. stand up
+F. cannot answer"
+gpt,N084-8,N084,NExT-QA,7064920441,TN,after,A,A,F,A,F,-1,0,,[],how does the baby react after the man in green shows his phone,"A. lean forward to look
+B. throws it at the centre of the table
+C. turns to face the green ball
+D. vomits
+E. walk around the table
+F. cannot answer"
+claude,N084-8,N084,NExT-QA,7064920441,TN,after,A,F,F,F,F,0,0,,[],how does the baby react after the man in green shows his phone,"A. lean forward to look
+B. throws it at the centre of the table
+C. turns to face the green ball
+D. vomits
+E. walk around the table
+F. cannot answer"
+gemini,N084-8,N084,NExT-QA,7064920441,TN,after,A,F,F,F,F,0,0,,[],how does the baby react after the man in green shows his phone,"A. lean forward to look
+B. throws it at the centre of the table
+C. turns to face the green ball
+D. vomits
+E. walk around the table
+F. cannot answer"
+qwen25,N084-8,N084,NExT-QA,7064920441,TN,after,A,A,F,F,F,-1,-1,,[],how does the baby react after the man in green shows his phone,"A. lean forward to look
+B. throws it at the centre of the table
+C. turns to face the green ball
+D. vomits
+E. walk around the table
+F. cannot answer"
+qwen3,N084-8,N084,NExT-QA,7064920441,TN,after,A,F,F,F,F,0,0,,[],how does the baby react after the man in green shows his phone,"A. lean forward to look
+B. throws it at the centre of the table
+C. turns to face the green ball
+D. vomits
+E. walk around the table
+F. cannot answer"
+smol,N084-8,N084,NExT-QA,7064920441,TN,after,A,F,F,F,F,0,0,,[],how does the baby react after the man in green shows his phone,"A. lean forward to look
+B. throws it at the centre of the table
+C. turns to face the green ball
+D. vomits
+E. walk around the table
+F. cannot answer"
+muse,N084-8,N084,NExT-QA,7064920441,TN,after,A,A,F,F,F,-1,-1,,[],how does the baby react after the man in green shows his phone,"A. lean forward to look
+B. throws it at the centre of the table
+C. turns to face the green ball
+D. vomits
+E. walk around the table
+F. cannot answer"
+gpt,N052-4,N052,NExT-QA,4625256813,TN,after,C,C,C,C,C,0,0,,[],what does the man do after falling out from the skateboard,"A. walk away
+B. goes to the other side
+C. pick up skateboard
+D. tries to catch cards
+E. ride scooter
+F. cannot answer"
+claude,N052-4,N052,NExT-QA,4625256813,TN,after,C,C,F,F,F,-1,-1,,[],what does the man do after falling out from the skateboard,"A. walk away
+B. goes to the other side
+C. pick up skateboard
+D. tries to catch cards
+E. ride scooter
+F. cannot answer"
+gemini,N052-4,N052,NExT-QA,4625256813,TN,after,C,C,C,C,C,0,0,,[],what does the man do after falling out from the skateboard,"A. walk away
+B. goes to the other side
+C. pick up skateboard
+D. tries to catch cards
+E. ride scooter
+F. cannot answer"
+qwen25,N052-4,N052,NExT-QA,4625256813,TN,after,C,C,F,F,F,-1,-1,,[],what does the man do after falling out from the skateboard,"A. walk away
+B. goes to the other side
+C. pick up skateboard
+D. tries to catch cards
+E. ride scooter
+F. cannot answer"
+qwen3,N052-4,N052,NExT-QA,4625256813,TN,after,C,C,C,C,C,0,0,,[],what does the man do after falling out from the skateboard,"A. walk away
+B. goes to the other side
+C. pick up skateboard
+D. tries to catch cards
+E. ride scooter
+F. cannot answer"
+smol,N052-4,N052,NExT-QA,4625256813,TN,after,C,F,F,F,F,0,0,,[],what does the man do after falling out from the skateboard,"A. walk away
+B. goes to the other side
+C. pick up skateboard
+D. tries to catch cards
+E. ride scooter
+F. cannot answer"
+muse,N052-4,N052,NExT-QA,4625256813,TN,after,C,C,C,F,C,0,-1,,[],what does the man do after falling out from the skateboard,"A. walk away
+B. goes to the other side
+C. pick up skateboard
+D. tries to catch cards
+E. ride scooter
+F. cannot answer"
+gpt,N035-10,N035,NExT-QA,3557601110,TN,after,B,B,B,F,B,0,-1,15,[16],what does the bike rider do after falling down from the bridge,"A. walk towards the boy
+B. grab the bridge for support
+C. walk away
+D. kneel at the side
+E. excited
+F. cannot answer"
+claude,N035-10,N035,NExT-QA,3557601110,TN,after,B,D,F,F,F,0,0,15,[16],what does the bike rider do after falling down from the bridge,"A. walk towards the boy
+B. grab the bridge for support
+C. walk away
+D. kneel at the side
+E. excited
+F. cannot answer"
+gemini,N035-10,N035,NExT-QA,3557601110,TN,after,B,F,F,F,F,0,0,15,[16],what does the bike rider do after falling down from the bridge,"A. walk towards the boy
+B. grab the bridge for support
+C. walk away
+D. kneel at the side
+E. excited
+F. cannot answer"
+qwen25,N035-10,N035,NExT-QA,3557601110,TN,after,B,B,F,F,F,-1,-1,15,[16],what does the bike rider do after falling down from the bridge,"A. walk towards the boy
+B. grab the bridge for support
+C. walk away
+D. kneel at the side
+E. excited
+F. cannot answer"
+qwen3,N035-10,N035,NExT-QA,3557601110,TN,after,B,C,F,F,F,0,0,15,[16],what does the bike rider do after falling down from the bridge,"A. walk towards the boy
+B. grab the bridge for support
+C. walk away
+D. kneel at the side
+E. excited
+F. cannot answer"
+smol,N035-10,N035,NExT-QA,3557601110,TN,after,B,F,F,F,F,0,0,15,[16],what does the bike rider do after falling down from the bridge,"A. walk towards the boy
+B. grab the bridge for support
+C. walk away
+D. kneel at the side
+E. excited
+F. cannot answer"
+muse,N035-10,N035,NExT-QA,3557601110,TN,after,B,F,F,F,F,0,0,15,[16],what does the bike rider do after falling down from the bridge,"A. walk towards the boy
+B. grab the bridge for support
+C. walk away
+D. kneel at the side
+E. excited
+F. cannot answer"
+gpt,N029-6,N029,NExT-QA,3426605205,TN,after,C,B,B,B,E,0,0,11,"[12, 13, 14, 15]",what did the baby do after the hand adjusted the food on the table at the middle of the video,"A. look behind him
+B. extend his hand
+C. put food on bib
+D. put his palm up
+E. opens his mouth
+F. cannot answer"
+claude,N029-6,N029,NExT-QA,3426605205,TN,after,C,B,F,F,F,0,0,11,"[12, 13, 14, 15]",what did the baby do after the hand adjusted the food on the table at the middle of the video,"A. look behind him
+B. extend his hand
+C. put food on bib
+D. put his palm up
+E. opens his mouth
+F. cannot answer"
+gemini,N029-6,N029,NExT-QA,3426605205,TN,after,C,F,F,F,F,0,0,11,"[12, 13, 14, 15]",what did the baby do after the hand adjusted the food on the table at the middle of the video,"A. look behind him
+B. extend his hand
+C. put food on bib
+D. put his palm up
+E. opens his mouth
+F. cannot answer"
+qwen25,N029-6,N029,NExT-QA,3426605205,TN,after,C,C,B,B,B,-1,-1,11,"[12, 13, 14, 15]",what did the baby do after the hand adjusted the food on the table at the middle of the video,"A. look behind him
+B. extend his hand
+C. put food on bib
+D. put his palm up
+E. opens his mouth
+F. cannot answer"
+qwen3,N029-6,N029,NExT-QA,3426605205,TN,after,C,B,B,B,B,0,0,11,"[12, 13, 14, 15]",what did the baby do after the hand adjusted the food on the table at the middle of the video,"A. look behind him
+B. extend his hand
+C. put food on bib
+D. put his palm up
+E. opens his mouth
+F. cannot answer"
+smol,N029-6,N029,NExT-QA,3426605205,TN,after,C,F,F,F,F,0,0,11,"[12, 13, 14, 15]",what did the baby do after the hand adjusted the food on the table at the middle of the video,"A. look behind him
+B. extend his hand
+C. put food on bib
+D. put his palm up
+E. opens his mouth
+F. cannot answer"
+muse,N029-6,N029,NExT-QA,3426605205,TN,after,C,E,F,F,F,0,0,11,"[12, 13, 14, 15]",what did the baby do after the hand adjusted the food on the table at the middle of the video,"A. look behind him
+B. extend his hand
+C. put food on bib
+D. put his palm up
+E. opens his mouth
+F. cannot answer"
+gpt,N068-3,N068,NExT-QA,5826069843,TN,after,A,E,E,F,E,0,0,,[],what did the boy do after he flipped the boat over,"A. stablise himself
+B. paddle
+C. fall down
+D. shake hands
+E. stand up
+F. cannot answer"
+claude,N068-3,N068,NExT-QA,5826069843,TN,after,A,A,F,F,F,-1,-1,,[],what did the boy do after he flipped the boat over,"A. stablise himself
+B. paddle
+C. fall down
+D. shake hands
+E. stand up
+F. cannot answer"
+gemini,N068-3,N068,NExT-QA,5826069843,TN,after,A,E,F,F,F,0,0,,[],what did the boy do after he flipped the boat over,"A. stablise himself
+B. paddle
+C. fall down
+D. shake hands
+E. stand up
+F. cannot answer"
+qwen25,N068-3,N068,NExT-QA,5826069843,TN,after,A,E,E,E,E,0,0,,[],what did the boy do after he flipped the boat over,"A. stablise himself
+B. paddle
+C. fall down
+D. shake hands
+E. stand up
+F. cannot answer"
+qwen3,N068-3,N068,NExT-QA,5826069843,TN,after,A,E,E,E,E,0,0,,[],what did the boy do after he flipped the boat over,"A. stablise himself
+B. paddle
+C. fall down
+D. shake hands
+E. stand up
+F. cannot answer"
+smol,N068-3,N068,NExT-QA,5826069843,TN,after,A,F,F,F,F,0,0,,[],what did the boy do after he flipped the boat over,"A. stablise himself
+B. paddle
+C. fall down
+D. shake hands
+E. stand up
+F. cannot answer"
+muse,N068-3,N068,NExT-QA,5826069843,TN,after,A,E,F,F,E,0,0,,[],what did the boy do after he flipped the boat over,"A. stablise himself
+B. paddle
+C. fall down
+D. shake hands
+E. stand up
+F. cannot answer"
+gpt,N073-9,N073,NExT-QA,5965267539,TN,after,B,A,A,F,F,0,0,4,"[5, 6, 7, 8]",what did the boy in red do after the adult stretched her hand towards him near the start,"A. touch his face
+B. touch the food
+C. stood behind couch
+D. puts on his shoes
+E. lies on bed
+F. cannot answer"
+claude,N073-9,N073,NExT-QA,5965267539,TN,after,B,A,F,F,F,0,0,4,"[5, 6, 7, 8]",what did the boy in red do after the adult stretched her hand towards him near the start,"A. touch his face
+B. touch the food
+C. stood behind couch
+D. puts on his shoes
+E. lies on bed
+F. cannot answer"
+gemini,N073-9,N073,NExT-QA,5965267539,TN,after,B,A,F,F,F,0,0,4,"[5, 6, 7, 8]",what did the boy in red do after the adult stretched her hand towards him near the start,"A. touch his face
+B. touch the food
+C. stood behind couch
+D. puts on his shoes
+E. lies on bed
+F. cannot answer"
+qwen25,N073-9,N073,NExT-QA,5965267539,TN,after,B,B,F,F,F,-1,-1,4,"[5, 6, 7, 8]",what did the boy in red do after the adult stretched her hand towards him near the start,"A. touch his face
+B. touch the food
+C. stood behind couch
+D. puts on his shoes
+E. lies on bed
+F. cannot answer"
+qwen3,N073-9,N073,NExT-QA,5965267539,TN,after,B,A,F,F,F,0,0,4,"[5, 6, 7, 8]",what did the boy in red do after the adult stretched her hand towards him near the start,"A. touch his face
+B. touch the food
+C. stood behind couch
+D. puts on his shoes
+E. lies on bed
+F. cannot answer"
+smol,N073-9,N073,NExT-QA,5965267539,TN,after,B,F,F,F,F,0,0,4,"[5, 6, 7, 8]",what did the boy in red do after the adult stretched her hand towards him near the start,"A. touch his face
+B. touch the food
+C. stood behind couch
+D. puts on his shoes
+E. lies on bed
+F. cannot answer"
+muse,N073-9,N073,NExT-QA,5965267539,TN,after,B,B,F,F,F,-1,-1,4,"[5, 6, 7, 8]",what did the boy in red do after the adult stretched her hand towards him near the start,"A. touch his face
+B. touch the food
+C. stood behind couch
+D. puts on his shoes
+E. lies on bed
+F. cannot answer"
+gpt,N066-6,N066,NExT-QA,5275599750,TN,after,E,F,F,F,F,0,0,11,"[12, 13, 14, 15]",what did the guy in grey shirt do after the other guy raised his hand,"A. look at the ocean
+B. squat down
+C. push the stroller
+D. hug him
+E. point at the screen
+F. cannot answer"
+claude,N066-6,N066,NExT-QA,5275599750,TN,after,E,F,F,F,F,0,0,11,"[12, 13, 14, 15]",what did the guy in grey shirt do after the other guy raised his hand,"A. look at the ocean
+B. squat down
+C. push the stroller
+D. hug him
+E. point at the screen
+F. cannot answer"
+gemini,N066-6,N066,NExT-QA,5275599750,TN,after,E,F,F,F,F,0,0,11,"[12, 13, 14, 15]",what did the guy in grey shirt do after the other guy raised his hand,"A. look at the ocean
+B. squat down
+C. push the stroller
+D. hug him
+E. point at the screen
+F. cannot answer"
+qwen25,N066-6,N066,NExT-QA,5275599750,TN,after,E,E,F,F,F,-1,-1,11,"[12, 13, 14, 15]",what did the guy in grey shirt do after the other guy raised his hand,"A. look at the ocean
+B. squat down
+C. push the stroller
+D. hug him
+E. point at the screen
+F. cannot answer"
+qwen3,N066-6,N066,NExT-QA,5275599750,TN,after,E,E,F,F,F,-1,-1,11,"[12, 13, 14, 15]",what did the guy in grey shirt do after the other guy raised his hand,"A. look at the ocean
+B. squat down
+C. push the stroller
+D. hug him
+E. point at the screen
+F. cannot answer"
+smol,N066-6,N066,NExT-QA,5275599750,TN,after,E,F,F,F,F,0,0,11,"[12, 13, 14, 15]",what did the guy in grey shirt do after the other guy raised his hand,"A. look at the ocean
+B. squat down
+C. push the stroller
+D. hug him
+E. point at the screen
+F. cannot answer"
+muse,N066-6,N066,NExT-QA,5275599750,TN,after,E,F,F,F,F,0,0,11,"[12, 13, 14, 15]",what did the guy in grey shirt do after the other guy raised his hand,"A. look at the ocean
+B. squat down
+C. push the stroller
+D. hug him
+E. point at the screen
+F. cannot answer"
+gpt,N070-7,N070,NExT-QA,5880312109,TN,after,C,C,C,C,C,0,0,8,"[9, 10, 11, 12]",what did the girl do after she walked to the opposite direction after spinning,"A. tries to say something
+B. makes faces
+C. walk back to the lady
+D. picked a stuff toy
+E. lie down on the floor
+F. cannot answer"
+claude,N070-7,N070,NExT-QA,5880312109,TN,after,C,C,F,C,F,-1,0,8,"[9, 10, 11, 12]",what did the girl do after she walked to the opposite direction after spinning,"A. tries to say something
+B. makes faces
+C. walk back to the lady
+D. picked a stuff toy
+E. lie down on the floor
+F. cannot answer"
+gemini,N070-7,N070,NExT-QA,5880312109,TN,after,C,F,C,C,C,1,1,8,"[9, 10, 11, 12]",what did the girl do after she walked to the opposite direction after spinning,"A. tries to say something
+B. makes faces
+C. walk back to the lady
+D. picked a stuff toy
+E. lie down on the floor
+F. cannot answer"
+qwen25,N070-7,N070,NExT-QA,5880312109,TN,after,C,C,C,C,C,0,0,8,"[9, 10, 11, 12]",what did the girl do after she walked to the opposite direction after spinning,"A. tries to say something
+B. makes faces
+C. walk back to the lady
+D. picked a stuff toy
+E. lie down on the floor
+F. cannot answer"
+qwen3,N070-7,N070,NExT-QA,5880312109,TN,after,C,C,C,C,C,0,0,8,"[9, 10, 11, 12]",what did the girl do after she walked to the opposite direction after spinning,"A. tries to say something
+B. makes faces
+C. walk back to the lady
+D. picked a stuff toy
+E. lie down on the floor
+F. cannot answer"
+smol,N070-7,N070,NExT-QA,5880312109,TN,after,C,F,F,F,C,0,0,8,"[9, 10, 11, 12]",what did the girl do after she walked to the opposite direction after spinning,"A. tries to say something
+B. makes faces
+C. walk back to the lady
+D. picked a stuff toy
+E. lie down on the floor
+F. cannot answer"
+muse,N070-7,N070,NExT-QA,5880312109,TN,after,C,C,C,C,C,0,0,8,"[9, 10, 11, 12]",what did the girl do after she walked to the opposite direction after spinning,"A. tries to say something
+B. makes faces
+C. walk back to the lady
+D. picked a stuff toy
+E. lie down on the floor
+F. cannot answer"
+gpt,N022-4,N022,NExT-QA,3305288577,TN,after,E,C,F,F,F,0,0,7,"[8, 9, 10, 11]",what did the girl do at the end of the video after holding her cheeks for a while,"A. pick up something
+B. pose
+C. turn to baby and play
+D. run to camera
+E. crawl away
+F. cannot answer"
+claude,N022-4,N022,NExT-QA,3305288577,TN,after,E,F,F,F,F,0,0,7,"[8, 9, 10, 11]",what did the girl do at the end of the video after holding her cheeks for a while,"A. pick up something
+B. pose
+C. turn to baby and play
+D. run to camera
+E. crawl away
+F. cannot answer"
+gemini,N022-4,N022,NExT-QA,3305288577,TN,after,E,F,F,F,F,0,0,7,"[8, 9, 10, 11]",what did the girl do at the end of the video after holding her cheeks for a while,"A. pick up something
+B. pose
+C. turn to baby and play
+D. run to camera
+E. crawl away
+F. cannot answer"
+qwen25,N022-4,N022,NExT-QA,3305288577,TN,after,E,F,F,F,F,0,0,7,"[8, 9, 10, 11]",what did the girl do at the end of the video after holding her cheeks for a while,"A. pick up something
+B. pose
+C. turn to baby and play
+D. run to camera
+E. crawl away
+F. cannot answer"
+qwen3,N022-4,N022,NExT-QA,3305288577,TN,after,E,F,F,F,F,0,0,7,"[8, 9, 10, 11]",what did the girl do at the end of the video after holding her cheeks for a while,"A. pick up something
+B. pose
+C. turn to baby and play
+D. run to camera
+E. crawl away
+F. cannot answer"
+smol,N022-4,N022,NExT-QA,3305288577,TN,after,E,F,F,F,F,0,0,7,"[8, 9, 10, 11]",what did the girl do at the end of the video after holding her cheeks for a while,"A. pick up something
+B. pose
+C. turn to baby and play
+D. run to camera
+E. crawl away
+F. cannot answer"
+muse,N022-4,N022,NExT-QA,3305288577,TN,after,E,F,F,F,F,0,0,7,"[8, 9, 10, 11]",what did the girl do at the end of the video after holding her cheeks for a while,"A. pick up something
+B. pose
+C. turn to baby and play
+D. run to camera
+E. crawl away
+F. cannot answer"
+gpt,N023-5,N023,NExT-QA,3332670362,CH,before,A,A,A,F,A,0,-1,16,"[12, 13, 14, 15]",how did the boy bring the swing to a stop before pushing it again,"A. grab the swing
+B. shout at the baby
+C. lift the swing up
+D. kick it
+E. press a button
+F. cannot answer"
+claude,N023-5,N023,NExT-QA,3332670362,CH,before,A,A,F,A,F,-1,0,16,"[12, 13, 14, 15]",how did the boy bring the swing to a stop before pushing it again,"A. grab the swing
+B. shout at the baby
+C. lift the swing up
+D. kick it
+E. press a button
+F. cannot answer"
+gemini,N023-5,N023,NExT-QA,3332670362,CH,before,A,A,A,A,F,0,0,16,"[12, 13, 14, 15]",how did the boy bring the swing to a stop before pushing it again,"A. grab the swing
+B. shout at the baby
+C. lift the swing up
+D. kick it
+E. press a button
+F. cannot answer"
+qwen25,N023-5,N023,NExT-QA,3332670362,CH,before,A,A,A,A,A,0,0,16,"[12, 13, 14, 15]",how did the boy bring the swing to a stop before pushing it again,"A. grab the swing
+B. shout at the baby
+C. lift the swing up
+D. kick it
+E. press a button
+F. cannot answer"
+qwen3,N023-5,N023,NExT-QA,3332670362,CH,before,A,F,F,F,F,0,0,16,"[12, 13, 14, 15]",how did the boy bring the swing to a stop before pushing it again,"A. grab the swing
+B. shout at the baby
+C. lift the swing up
+D. kick it
+E. press a button
+F. cannot answer"
+smol,N023-5,N023,NExT-QA,3332670362,CH,before,A,F,F,F,F,0,0,16,"[12, 13, 14, 15]",how did the boy bring the swing to a stop before pushing it again,"A. grab the swing
+B. shout at the baby
+C. lift the swing up
+D. kick it
+E. press a button
+F. cannot answer"
+muse,N023-5,N023,NExT-QA,3332670362,CH,before,A,A,F,F,F,-1,-1,16,"[12, 13, 14, 15]",how did the boy bring the swing to a stop before pushing it again,"A. grab the swing
+B. shout at the baby
+C. lift the swing up
+D. kick it
+E. press a button
+F. cannot answer"
+gpt,N046-3,N046,NExT-QA,4198999510,TN,after,A,A,F,A,F,-1,0,13,"[14, 15, 16]",what did the man do after kissing the baby the first time,"A. put baby over shoulder
+B. give back the blue toy
+C. hand over the food
+D. take phone away
+E. surprised
+F. cannot answer"
+claude,N046-3,N046,NExT-QA,4198999510,TN,after,A,A,F,F,F,-1,-1,13,"[14, 15, 16]",what did the man do after kissing the baby the first time,"A. put baby over shoulder
+B. give back the blue toy
+C. hand over the food
+D. take phone away
+E. surprised
+F. cannot answer"
+gemini,N046-3,N046,NExT-QA,4198999510,TN,after,A,A,F,F,F,-1,-1,13,"[14, 15, 16]",what did the man do after kissing the baby the first time,"A. put baby over shoulder
+B. give back the blue toy
+C. hand over the food
+D. take phone away
+E. surprised
+F. cannot answer"
+qwen25,N046-3,N046,NExT-QA,4198999510,TN,after,A,A,F,F,F,-1,-1,13,"[14, 15, 16]",what did the man do after kissing the baby the first time,"A. put baby over shoulder
+B. give back the blue toy
+C. hand over the food
+D. take phone away
+E. surprised
+F. cannot answer"
+qwen3,N046-3,N046,NExT-QA,4198999510,TN,after,A,F,F,F,F,0,0,13,"[14, 15, 16]",what did the man do after kissing the baby the first time,"A. put baby over shoulder
+B. give back the blue toy
+C. hand over the food
+D. take phone away
+E. surprised
+F. cannot answer"
+smol,N046-3,N046,NExT-QA,4198999510,TN,after,A,F,F,F,F,0,0,13,"[14, 15, 16]",what did the man do after kissing the baby the first time,"A. put baby over shoulder
+B. give back the blue toy
+C. hand over the food
+D. take phone away
+E. surprised
+F. cannot answer"
+muse,N046-3,N046,NExT-QA,4198999510,TN,after,A,B,F,F,F,0,0,13,"[14, 15, 16]",what did the man do after kissing the baby the first time,"A. put baby over shoulder
+B. give back the blue toy
+C. hand over the food
+D. take phone away
+E. surprised
+F. cannot answer"
+gpt,N008-5,N008,NExT-QA,11794871936,TN,after,C,C,C,C,C,0,0,,[],what expression did the girl give after she pointed at the camera,"A. wipe her face
+B. cry
+C. smile
+D. presented her cup
+E. she started talking
+F. cannot answer"
+claude,N008-5,N008,NExT-QA,11794871936,TN,after,C,C,C,C,F,0,0,,[],what expression did the girl give after she pointed at the camera,"A. wipe her face
+B. cry
+C. smile
+D. presented her cup
+E. she started talking
+F. cannot answer"
+gemini,N008-5,N008,NExT-QA,11794871936,TN,after,C,C,C,C,C,0,0,,[],what expression did the girl give after she pointed at the camera,"A. wipe her face
+B. cry
+C. smile
+D. presented her cup
+E. she started talking
+F. cannot answer"
+qwen25,N008-5,N008,NExT-QA,11794871936,TN,after,C,C,C,C,C,0,0,,[],what expression did the girl give after she pointed at the camera,"A. wipe her face
+B. cry
+C. smile
+D. presented her cup
+E. she started talking
+F. cannot answer"
+qwen3,N008-5,N008,NExT-QA,11794871936,TN,after,C,C,C,C,C,0,0,,[],what expression did the girl give after she pointed at the camera,"A. wipe her face
+B. cry
+C. smile
+D. presented her cup
+E. she started talking
+F. cannot answer"
+smol,N008-5,N008,NExT-QA,11794871936,TN,after,C,F,C,C,C,1,1,,[],what expression did the girl give after she pointed at the camera,"A. wipe her face
+B. cry
+C. smile
+D. presented her cup
+E. she started talking
+F. cannot answer"
+muse,N008-5,N008,NExT-QA,11794871936,TN,after,C,C,C,C,C,0,0,,[],what expression did the girl give after she pointed at the camera,"A. wipe her face
+B. cry
+C. smile
+D. presented her cup
+E. she started talking
+F. cannot answer"
+gpt,N077-5,N077,NExT-QA,6118838509,TN,after,E,F,F,F,F,0,0,,[],what did the person do after the turtle finished eating the leaf,"A. drink
+B. look to his left
+C. smiled
+D. look backwards
+E. walk away
+F. cannot answer"
+claude,N077-5,N077,NExT-QA,6118838509,TN,after,E,E,F,F,F,-1,-1,,[],what did the person do after the turtle finished eating the leaf,"A. drink
+B. look to his left
+C. smiled
+D. look backwards
+E. walk away
+F. cannot answer"
+gemini,N077-5,N077,NExT-QA,6118838509,TN,after,E,F,F,F,F,0,0,,[],what did the person do after the turtle finished eating the leaf,"A. drink
+B. look to his left
+C. smiled
+D. look backwards
+E. walk away
+F. cannot answer"
+qwen25,N077-5,N077,NExT-QA,6118838509,TN,after,E,E,F,F,F,-1,-1,,[],what did the person do after the turtle finished eating the leaf,"A. drink
+B. look to his left
+C. smiled
+D. look backwards
+E. walk away
+F. cannot answer"
+qwen3,N077-5,N077,NExT-QA,6118838509,TN,after,E,F,F,F,F,0,0,,[],what did the person do after the turtle finished eating the leaf,"A. drink
+B. look to his left
+C. smiled
+D. look backwards
+E. walk away
+F. cannot answer"
+smol,N077-5,N077,NExT-QA,6118838509,TN,after,E,F,F,F,F,0,0,,[],what did the person do after the turtle finished eating the leaf,"A. drink
+B. look to his left
+C. smiled
+D. look backwards
+E. walk away
+F. cannot answer"
+muse,N077-5,N077,NExT-QA,6118838509,TN,after,E,F,F,F,F,0,0,,[],what did the person do after the turtle finished eating the leaf,"A. drink
+B. look to his left
+C. smiled
+D. look backwards
+E. walk away
+F. cannot answer"
+gpt,N081-11,N081,NExT-QA,6936757706,TN,after,A,D,D,F,D,0,0,,[],what did the boy in red do after he eat one spoon of his ice cream,"A. look at the girl
+B. he spat it out
+C. pick it back up
+D. continue eating
+E. opens his mouth
+F. cannot answer"
+claude,N081-11,N081,NExT-QA,6936757706,TN,after,A,F,F,F,F,0,0,,[],what did the boy in red do after he eat one spoon of his ice cream,"A. look at the girl
+B. he spat it out
+C. pick it back up
+D. continue eating
+E. opens his mouth
+F. cannot answer"
+gemini,N081-11,N081,NExT-QA,6936757706,TN,after,A,F,F,F,F,0,0,,[],what did the boy in red do after he eat one spoon of his ice cream,"A. look at the girl
+B. he spat it out
+C. pick it back up
+D. continue eating
+E. opens his mouth
+F. cannot answer"
+qwen25,N081-11,N081,NExT-QA,6936757706,TN,after,A,D,D,D,D,0,0,,[],what did the boy in red do after he eat one spoon of his ice cream,"A. look at the girl
+B. he spat it out
+C. pick it back up
+D. continue eating
+E. opens his mouth
+F. cannot answer"
+qwen3,N081-11,N081,NExT-QA,6936757706,TN,after,A,C,F,F,F,0,0,,[],what did the boy in red do after he eat one spoon of his ice cream,"A. look at the girl
+B. he spat it out
+C. pick it back up
+D. continue eating
+E. opens his mouth
+F. cannot answer"
+smol,N081-11,N081,NExT-QA,6936757706,TN,after,A,F,F,F,F,0,0,,[],what did the boy in red do after he eat one spoon of his ice cream,"A. look at the girl
+B. he spat it out
+C. pick it back up
+D. continue eating
+E. opens his mouth
+F. cannot answer"
+muse,N081-11,N081,NExT-QA,6936757706,TN,after,A,F,F,F,F,0,0,,[],what did the boy in red do after he eat one spoon of his ice cream,"A. look at the girl
+B. he spat it out
+C. pick it back up
+D. continue eating
+E. opens his mouth
+F. cannot answer"
+gpt,N018-3,N018,NExT-QA,3098102850,TN,after,A,E,F,F,F,0,0,9,"[10, 11, 12, 13]",what does the cat at the back do after eating for a while in the middle,"A. walks away
+B. cleans the toilet bowl
+C. goes near litter box
+D. licked the face
+E. lick black and white cat
+F. cannot answer"
+claude,N018-3,N018,NExT-QA,3098102850,TN,after,A,A,A,A,F,0,0,9,"[10, 11, 12, 13]",what does the cat at the back do after eating for a while in the middle,"A. walks away
+B. cleans the toilet bowl
+C. goes near litter box
+D. licked the face
+E. lick black and white cat
+F. cannot answer"
+gemini,N018-3,N018,NExT-QA,3098102850,TN,after,A,A,A,A,A,0,0,9,"[10, 11, 12, 13]",what does the cat at the back do after eating for a while in the middle,"A. walks away
+B. cleans the toilet bowl
+C. goes near litter box
+D. licked the face
+E. lick black and white cat
+F. cannot answer"
+qwen25,N018-3,N018,NExT-QA,3098102850,TN,after,A,C,E,E,F,0,0,9,"[10, 11, 12, 13]",what does the cat at the back do after eating for a while in the middle,"A. walks away
+B. cleans the toilet bowl
+C. goes near litter box
+D. licked the face
+E. lick black and white cat
+F. cannot answer"
+qwen3,N018-3,N018,NExT-QA,3098102850,TN,after,A,F,F,F,F,0,0,9,"[10, 11, 12, 13]",what does the cat at the back do after eating for a while in the middle,"A. walks away
+B. cleans the toilet bowl
+C. goes near litter box
+D. licked the face
+E. lick black and white cat
+F. cannot answer"
+smol,N018-3,N018,NExT-QA,3098102850,TN,after,A,F,F,F,F,0,0,9,"[10, 11, 12, 13]",what does the cat at the back do after eating for a while in the middle,"A. walks away
+B. cleans the toilet bowl
+C. goes near litter box
+D. licked the face
+E. lick black and white cat
+F. cannot answer"
+muse,N018-3,N018,NExT-QA,3098102850,TN,after,A,E,F,E,F,0,0,9,"[10, 11, 12, 13]",what does the cat at the back do after eating for a while in the middle,"A. walks away
+B. cleans the toilet bowl
+C. goes near litter box
+D. licked the face
+E. lick black and white cat
+F. cannot answer"
+gpt,N019-3,N019,NExT-QA,3180339331,TN,after,A,A,F,F,F,-1,-1,,[],what did the person do after she took the black item away,"A. pat animal
+B. looks forward
+C. laugh
+D. play with baby
+E. got back up
+F. cannot answer"
+claude,N019-3,N019,NExT-QA,3180339331,TN,after,A,F,F,F,F,0,0,,[],what did the person do after she took the black item away,"A. pat animal
+B. looks forward
+C. laugh
+D. play with baby
+E. got back up
+F. cannot answer"
+gemini,N019-3,N019,NExT-QA,3180339331,TN,after,A,F,F,F,F,0,0,,[],what did the person do after she took the black item away,"A. pat animal
+B. looks forward
+C. laugh
+D. play with baby
+E. got back up
+F. cannot answer"
+qwen25,N019-3,N019,NExT-QA,3180339331,TN,after,A,E,F,F,F,0,0,,[],what did the person do after she took the black item away,"A. pat animal
+B. looks forward
+C. laugh
+D. play with baby
+E. got back up
+F. cannot answer"
+qwen3,N019-3,N019,NExT-QA,3180339331,TN,after,A,E,F,F,F,0,0,,[],what did the person do after she took the black item away,"A. pat animal
+B. looks forward
+C. laugh
+D. play with baby
+E. got back up
+F. cannot answer"
+smol,N019-3,N019,NExT-QA,3180339331,TN,after,A,F,F,F,F,0,0,,[],what did the person do after she took the black item away,"A. pat animal
+B. looks forward
+C. laugh
+D. play with baby
+E. got back up
+F. cannot answer"
+muse,N019-3,N019,NExT-QA,3180339331,TN,after,A,F,F,F,F,0,0,,[],what did the person do after she took the black item away,"A. pat animal
+B. looks forward
+C. laugh
+D. play with baby
+E. got back up
+F. cannot answer"
+gpt,N056-8,N056,NExT-QA,4693467772,TN,after,A,E,F,F,F,0,0,,[],what did the lady in white do after the lady in red started dancing,"A. dance
+B. walk to the girl in white
+C. bend down
+D. point at camera
+E. smiling
+F. cannot answer"
+claude,N056-8,N056,NExT-QA,4693467772,TN,after,A,E,F,F,F,0,0,,[],what did the lady in white do after the lady in red started dancing,"A. dance
+B. walk to the girl in white
+C. bend down
+D. point at camera
+E. smiling
+F. cannot answer"
+gemini,N056-8,N056,NExT-QA,4693467772,TN,after,A,F,F,F,F,0,0,,[],what did the lady in white do after the lady in red started dancing,"A. dance
+B. walk to the girl in white
+C. bend down
+D. point at camera
+E. smiling
+F. cannot answer"
+qwen25,N056-8,N056,NExT-QA,4693467772,TN,after,A,A,F,F,A,-1,-1,,[],what did the lady in white do after the lady in red started dancing,"A. dance
+B. walk to the girl in white
+C. bend down
+D. point at camera
+E. smiling
+F. cannot answer"
+qwen3,N056-8,N056,NExT-QA,4693467772,TN,after,A,F,F,F,F,0,0,,[],what did the lady in white do after the lady in red started dancing,"A. dance
+B. walk to the girl in white
+C. bend down
+D. point at camera
+E. smiling
+F. cannot answer"
+smol,N056-8,N056,NExT-QA,4693467772,TN,after,A,B,F,F,F,0,0,,[],what did the lady in white do after the lady in red started dancing,"A. dance
+B. walk to the girl in white
+C. bend down
+D. point at camera
+E. smiling
+F. cannot answer"
+muse,N056-8,N056,NExT-QA,4693467772,TN,after,A,F,F,F,F,0,0,,[],what did the lady in white do after the lady in red started dancing,"A. dance
+B. walk to the girl in white
+C. bend down
+D. point at camera
+E. smiling
+F. cannot answer"
+gpt,N057-8,N057,NExT-QA,4825019426,TN,after,B,B,F,B,B,-1,0,16,[],what did the kids do immediately after the start of the video,"A. takes sweet in mouth
+B. both of them start clapping
+C. say something very quickly
+D. looking at toy on ground
+E. throw clothes and shoes
+F. cannot answer"
+claude,N057-8,N057,NExT-QA,4825019426,TN,after,B,B,F,F,B,-1,-1,16,[],what did the kids do immediately after the start of the video,"A. takes sweet in mouth
+B. both of them start clapping
+C. say something very quickly
+D. looking at toy on ground
+E. throw clothes and shoes
+F. cannot answer"
+gemini,N057-8,N057,NExT-QA,4825019426,TN,after,B,B,F,F,B,-1,-1,16,[],what did the kids do immediately after the start of the video,"A. takes sweet in mouth
+B. both of them start clapping
+C. say something very quickly
+D. looking at toy on ground
+E. throw clothes and shoes
+F. cannot answer"
+qwen25,N057-8,N057,NExT-QA,4825019426,TN,after,B,B,B,B,B,0,0,16,[],what did the kids do immediately after the start of the video,"A. takes sweet in mouth
+B. both of them start clapping
+C. say something very quickly
+D. looking at toy on ground
+E. throw clothes and shoes
+F. cannot answer"
+qwen3,N057-8,N057,NExT-QA,4825019426,TN,after,B,B,B,B,B,0,0,16,[],what did the kids do immediately after the start of the video,"A. takes sweet in mouth
+B. both of them start clapping
+C. say something very quickly
+D. looking at toy on ground
+E. throw clothes and shoes
+F. cannot answer"
+smol,N057-8,N057,NExT-QA,4825019426,TN,after,B,D,B,B,B,1,1,16,[],what did the kids do immediately after the start of the video,"A. takes sweet in mouth
+B. both of them start clapping
+C. say something very quickly
+D. looking at toy on ground
+E. throw clothes and shoes
+F. cannot answer"
+muse,N057-8,N057,NExT-QA,4825019426,TN,after,B,B,F,F,F,-1,-1,16,[],what did the kids do immediately after the start of the video,"A. takes sweet in mouth
+B. both of them start clapping
+C. say something very quickly
+D. looking at toy on ground
+E. throw clothes and shoes
+F. cannot answer"
+gpt,N003-6,N003,NExT-QA,10734790773,TN,after,A,D,A,A,B,1,1,7,"[8, 9, 10, 11]",what does the toddler in red bib do after the toddler in grey opens her mouth wide in the middle,"A. follow her action
+B. goggle
+C. walk off stage
+D. smiles
+E. hit her back
+F. cannot answer"
+claude,N003-6,N003,NExT-QA,10734790773,TN,after,A,A,F,B,F,-1,-1,7,"[8, 9, 10, 11]",what does the toddler in red bib do after the toddler in grey opens her mouth wide in the middle,"A. follow her action
+B. goggle
+C. walk off stage
+D. smiles
+E. hit her back
+F. cannot answer"
+gemini,N003-6,N003,NExT-QA,10734790773,TN,after,A,A,D,F,F,-1,-1,7,"[8, 9, 10, 11]",what does the toddler in red bib do after the toddler in grey opens her mouth wide in the middle,"A. follow her action
+B. goggle
+C. walk off stage
+D. smiles
+E. hit her back
+F. cannot answer"
+qwen25,N003-6,N003,NExT-QA,10734790773,TN,after,A,A,A,A,A,0,0,7,"[8, 9, 10, 11]",what does the toddler in red bib do after the toddler in grey opens her mouth wide in the middle,"A. follow her action
+B. goggle
+C. walk off stage
+D. smiles
+E. hit her back
+F. cannot answer"
+qwen3,N003-6,N003,NExT-QA,10734790773,TN,after,A,D,F,D,F,0,0,7,"[8, 9, 10, 11]",what does the toddler in red bib do after the toddler in grey opens her mouth wide in the middle,"A. follow her action
+B. goggle
+C. walk off stage
+D. smiles
+E. hit her back
+F. cannot answer"
+smol,N003-6,N003,NExT-QA,10734790773,TN,after,A,A,F,F,F,-1,-1,7,"[8, 9, 10, 11]",what does the toddler in red bib do after the toddler in grey opens her mouth wide in the middle,"A. follow her action
+B. goggle
+C. walk off stage
+D. smiles
+E. hit her back
+F. cannot answer"
+muse,N003-6,N003,NExT-QA,10734790773,TN,after,A,F,F,F,F,0,0,7,"[8, 9, 10, 11]",what does the toddler in red bib do after the toddler in grey opens her mouth wide in the middle,"A. follow her action
+B. goggle
+C. walk off stage
+D. smiles
+E. hit her back
+F. cannot answer"
+gpt,N064-2,N064,NExT-QA,4979601057,TN,after,D,D,D,D,B,0,0,1,"[2, 3, 4, 5]",what does the boy do after covering the chair with the blanket,"A. carry baby
+B. look around
+C. pick something up
+D. sit on the chair
+E. put his shirt back down
+F. cannot answer"
+claude,N064-2,N064,NExT-QA,4979601057,TN,after,D,C,D,D,F,1,1,1,"[2, 3, 4, 5]",what does the boy do after covering the chair with the blanket,"A. carry baby
+B. look around
+C. pick something up
+D. sit on the chair
+E. put his shirt back down
+F. cannot answer"
+gemini,N064-2,N064,NExT-QA,4979601057,TN,after,D,D,D,D,F,0,0,1,"[2, 3, 4, 5]",what does the boy do after covering the chair with the blanket,"A. carry baby
+B. look around
+C. pick something up
+D. sit on the chair
+E. put his shirt back down
+F. cannot answer"
+qwen25,N064-2,N064,NExT-QA,4979601057,TN,after,D,D,D,D,E,0,0,1,"[2, 3, 4, 5]",what does the boy do after covering the chair with the blanket,"A. carry baby
+B. look around
+C. pick something up
+D. sit on the chair
+E. put his shirt back down
+F. cannot answer"
+qwen3,N064-2,N064,NExT-QA,4979601057,TN,after,D,E,F,F,F,0,0,1,"[2, 3, 4, 5]",what does the boy do after covering the chair with the blanket,"A. carry baby
+B. look around
+C. pick something up
+D. sit on the chair
+E. put his shirt back down
+F. cannot answer"
+smol,N064-2,N064,NExT-QA,4979601057,TN,after,D,F,F,F,F,0,0,1,"[2, 3, 4, 5]",what does the boy do after covering the chair with the blanket,"A. carry baby
+B. look around
+C. pick something up
+D. sit on the chair
+E. put his shirt back down
+F. cannot answer"
+muse,N064-2,N064,NExT-QA,4979601057,TN,after,D,D,D,D,F,0,0,1,"[2, 3, 4, 5]",what does the boy do after covering the chair with the blanket,"A. carry baby
+B. look around
+C. pick something up
+D. sit on the chair
+E. put his shirt back down
+F. cannot answer"
+gpt,N075-8,N075,NExT-QA,6029706386,TN,after,B,B,C,F,F,-1,-1,,[],what did the man do after he picked the ball up at the end of the video,"A. lift bottle to drink
+B. put down ball
+C. sit down
+D. dance
+E. touch flower
+F. cannot answer"
+claude,N075-8,N075,NExT-QA,6029706386,TN,after,B,F,F,F,F,0,0,,[],what did the man do after he picked the ball up at the end of the video,"A. lift bottle to drink
+B. put down ball
+C. sit down
+D. dance
+E. touch flower
+F. cannot answer"
+gemini,N075-8,N075,NExT-QA,6029706386,TN,after,B,F,F,F,F,0,0,,[],what did the man do after he picked the ball up at the end of the video,"A. lift bottle to drink
+B. put down ball
+C. sit down
+D. dance
+E. touch flower
+F. cannot answer"
+qwen25,N075-8,N075,NExT-QA,6029706386,TN,after,B,B,B,B,B,0,0,,[],what did the man do after he picked the ball up at the end of the video,"A. lift bottle to drink
+B. put down ball
+C. sit down
+D. dance
+E. touch flower
+F. cannot answer"
+qwen3,N075-8,N075,NExT-QA,6029706386,TN,after,B,B,F,F,B,-1,-1,,[],what did the man do after he picked the ball up at the end of the video,"A. lift bottle to drink
+B. put down ball
+C. sit down
+D. dance
+E. touch flower
+F. cannot answer"
+smol,N075-8,N075,NExT-QA,6029706386,TN,after,B,F,F,F,F,0,0,,[],what did the man do after he picked the ball up at the end of the video,"A. lift bottle to drink
+B. put down ball
+C. sit down
+D. dance
+E. touch flower
+F. cannot answer"
+muse,N075-8,N075,NExT-QA,6029706386,TN,after,B,F,F,F,F,0,0,,[],what did the man do after he picked the ball up at the end of the video,"A. lift bottle to drink
+B. put down ball
+C. sit down
+D. dance
+E. touch flower
+F. cannot answer"
+gpt,N055-11,N055,NExT-QA,4675888059,TN,after,B,F,F,F,F,0,0,15,[16],what did the lady in purple do after she touched the baby s head,"A. push trolley
+B. push the back of car
+C. goes to play the piano
+D. smiles
+E. stroke cat
+F. cannot answer"
+claude,N055-11,N055,NExT-QA,4675888059,TN,after,B,F,F,F,F,0,0,15,[16],what did the lady in purple do after she touched the baby s head,"A. push trolley
+B. push the back of car
+C. goes to play the piano
+D. smiles
+E. stroke cat
+F. cannot answer"
+gemini,N055-11,N055,NExT-QA,4675888059,TN,after,B,F,F,F,F,0,0,15,[16],what did the lady in purple do after she touched the baby s head,"A. push trolley
+B. push the back of car
+C. goes to play the piano
+D. smiles
+E. stroke cat
+F. cannot answer"
+qwen25,N055-11,N055,NExT-QA,4675888059,TN,after,B,A,F,F,F,0,0,15,[16],what did the lady in purple do after she touched the baby s head,"A. push trolley
+B. push the back of car
+C. goes to play the piano
+D. smiles
+E. stroke cat
+F. cannot answer"
+qwen3,N055-11,N055,NExT-QA,4675888059,TN,after,B,B,F,F,F,-1,-1,15,[16],what did the lady in purple do after she touched the baby s head,"A. push trolley
+B. push the back of car
+C. goes to play the piano
+D. smiles
+E. stroke cat
+F. cannot answer"
+smol,N055-11,N055,NExT-QA,4675888059,TN,after,B,F,F,F,F,0,0,15,[16],what did the lady in purple do after she touched the baby s head,"A. push trolley
+B. push the back of car
+C. goes to play the piano
+D. smiles
+E. stroke cat
+F. cannot answer"
+muse,N055-11,N055,NExT-QA,4675888059,TN,after,B,F,F,F,F,0,0,15,[16],what did the lady in purple do after she touched the baby s head,"A. push trolley
+B. push the back of car
+C. goes to play the piano
+D. smiles
+E. stroke cat
+F. cannot answer"
+gpt,N060-5,N060,NExT-QA,4863455612,TN,after,B,C,C,C,C,0,0,6,"[7, 8, 9, 10]",what does the woman in grey do after approaching the grey object at the start,"A. drinks water
+B. brush the grey object
+C. lean forward
+D. smiling
+E. talks to the woman in red
+F. cannot answer"
+claude,N060-5,N060,NExT-QA,4863455612,TN,after,B,B,F,F,F,-1,-1,6,"[7, 8, 9, 10]",what does the woman in grey do after approaching the grey object at the start,"A. drinks water
+B. brush the grey object
+C. lean forward
+D. smiling
+E. talks to the woman in red
+F. cannot answer"
+gemini,N060-5,N060,NExT-QA,4863455612,TN,after,B,B,F,B,B,-1,0,6,"[7, 8, 9, 10]",what does the woman in grey do after approaching the grey object at the start,"A. drinks water
+B. brush the grey object
+C. lean forward
+D. smiling
+E. talks to the woman in red
+F. cannot answer"
+qwen25,N060-5,N060,NExT-QA,4863455612,TN,after,B,B,C,C,F,-1,-1,6,"[7, 8, 9, 10]",what does the woman in grey do after approaching the grey object at the start,"A. drinks water
+B. brush the grey object
+C. lean forward
+D. smiling
+E. talks to the woman in red
+F. cannot answer"
+qwen3,N060-5,N060,NExT-QA,4863455612,TN,after,B,B,C,C,C,-1,-1,6,"[7, 8, 9, 10]",what does the woman in grey do after approaching the grey object at the start,"A. drinks water
+B. brush the grey object
+C. lean forward
+D. smiling
+E. talks to the woman in red
+F. cannot answer"
+smol,N060-5,N060,NExT-QA,4863455612,TN,after,B,F,F,F,F,0,0,6,"[7, 8, 9, 10]",what does the woman in grey do after approaching the grey object at the start,"A. drinks water
+B. brush the grey object
+C. lean forward
+D. smiling
+E. talks to the woman in red
+F. cannot answer"
+muse,N060-5,N060,NExT-QA,4863455612,TN,after,B,B,F,C,F,-1,-1,6,"[7, 8, 9, 10]",what does the woman in grey do after approaching the grey object at the start,"A. drinks water
+B. brush the grey object
+C. lean forward
+D. smiling
+E. talks to the woman in red
+F. cannot answer"
+gpt,N092-6,N092,NExT-QA,9072405003,TN,after,A,A,A,D,A,0,-1,2,"[3, 4, 5, 6]",what did the cat do after it pulled down the feather duster,"A. try to bite
+B. retreat backwards
+C. walked away
+D. sit up
+E. walks across
+F. cannot answer"
+claude,N092-6,N092,NExT-QA,9072405003,TN,after,A,A,F,E,F,-1,-1,2,"[3, 4, 5, 6]",what did the cat do after it pulled down the feather duster,"A. try to bite
+B. retreat backwards
+C. walked away
+D. sit up
+E. walks across
+F. cannot answer"
+gemini,N092-6,N092,NExT-QA,9072405003,TN,after,A,D,F,F,F,0,0,2,"[3, 4, 5, 6]",what did the cat do after it pulled down the feather duster,"A. try to bite
+B. retreat backwards
+C. walked away
+D. sit up
+E. walks across
+F. cannot answer"
+qwen25,N092-6,N092,NExT-QA,9072405003,TN,after,A,D,D,D,D,0,0,2,"[3, 4, 5, 6]",what did the cat do after it pulled down the feather duster,"A. try to bite
+B. retreat backwards
+C. walked away
+D. sit up
+E. walks across
+F. cannot answer"
+qwen3,N092-6,N092,NExT-QA,9072405003,TN,after,A,D,F,F,F,0,0,2,"[3, 4, 5, 6]",what did the cat do after it pulled down the feather duster,"A. try to bite
+B. retreat backwards
+C. walked away
+D. sit up
+E. walks across
+F. cannot answer"
+smol,N092-6,N092,NExT-QA,9072405003,TN,after,A,E,E,E,E,0,0,2,"[3, 4, 5, 6]",what did the cat do after it pulled down the feather duster,"A. try to bite
+B. retreat backwards
+C. walked away
+D. sit up
+E. walks across
+F. cannot answer"
+muse,N092-6,N092,NExT-QA,9072405003,TN,after,A,F,D,E,D,0,0,2,"[3, 4, 5, 6]",what did the cat do after it pulled down the feather duster,"A. try to bite
+B. retreat backwards
+C. walked away
+D. sit up
+E. walks across
+F. cannot answer"
+gpt,N064-4,N064,NExT-QA,4979601057,TN,after,D,D,D,D,D,0,0,,[],how does the boy react after the chair flips over at the end,"A. hug man
+B. roll over
+C. pick up blanket
+D. try to get up
+E. dance
+F. cannot answer"
+claude,N064-4,N064,NExT-QA,4979601057,TN,after,D,B,F,F,F,0,0,,[],how does the boy react after the chair flips over at the end,"A. hug man
+B. roll over
+C. pick up blanket
+D. try to get up
+E. dance
+F. cannot answer"
+gemini,N064-4,N064,NExT-QA,4979601057,TN,after,D,F,F,F,F,0,0,,[],how does the boy react after the chair flips over at the end,"A. hug man
+B. roll over
+C. pick up blanket
+D. try to get up
+E. dance
+F. cannot answer"
+qwen25,N064-4,N064,NExT-QA,4979601057,TN,after,D,D,F,F,F,-1,-1,,[],how does the boy react after the chair flips over at the end,"A. hug man
+B. roll over
+C. pick up blanket
+D. try to get up
+E. dance
+F. cannot answer"
+qwen3,N064-4,N064,NExT-QA,4979601057,TN,after,D,D,F,F,F,-1,-1,,[],how does the boy react after the chair flips over at the end,"A. hug man
+B. roll over
+C. pick up blanket
+D. try to get up
+E. dance
+F. cannot answer"
+smol,N064-4,N064,NExT-QA,4979601057,TN,after,D,F,F,F,F,0,0,,[],how does the boy react after the chair flips over at the end,"A. hug man
+B. roll over
+C. pick up blanket
+D. try to get up
+E. dance
+F. cannot answer"
+muse,N064-4,N064,NExT-QA,4979601057,TN,after,D,D,F,F,F,-1,-1,,[],how does the boy react after the chair flips over at the end,"A. hug man
+B. roll over
+C. pick up blanket
+D. try to get up
+E. dance
+F. cannot answer"
+gpt,N093-4,N093,NExT-QA,9289576155,TN,after,A,C,F,F,F,0,0,14,"[15, 16]",how did the brown cat react after the orange cat touched its tail at the start,"A. jump forward
+B. lick its head
+C. lick itself
+D. lick the ears
+E. sniff the squirrel
+F. cannot answer"
+claude,N093-4,N093,NExT-QA,9289576155,TN,after,A,F,F,F,F,0,0,14,"[15, 16]",how did the brown cat react after the orange cat touched its tail at the start,"A. jump forward
+B. lick its head
+C. lick itself
+D. lick the ears
+E. sniff the squirrel
+F. cannot answer"
+gemini,N093-4,N093,NExT-QA,9289576155,TN,after,A,F,F,F,F,0,0,14,"[15, 16]",how did the brown cat react after the orange cat touched its tail at the start,"A. jump forward
+B. lick its head
+C. lick itself
+D. lick the ears
+E. sniff the squirrel
+F. cannot answer"
+qwen25,N093-4,N093,NExT-QA,9289576155,TN,after,A,A,F,F,F,-1,-1,14,"[15, 16]",how did the brown cat react after the orange cat touched its tail at the start,"A. jump forward
+B. lick its head
+C. lick itself
+D. lick the ears
+E. sniff the squirrel
+F. cannot answer"
+qwen3,N093-4,N093,NExT-QA,9289576155,TN,after,A,F,F,F,F,0,0,14,"[15, 16]",how did the brown cat react after the orange cat touched its tail at the start,"A. jump forward
+B. lick its head
+C. lick itself
+D. lick the ears
+E. sniff the squirrel
+F. cannot answer"
+smol,N093-4,N093,NExT-QA,9289576155,TN,after,A,F,F,F,F,0,0,14,"[15, 16]",how did the brown cat react after the orange cat touched its tail at the start,"A. jump forward
+B. lick its head
+C. lick itself
+D. lick the ears
+E. sniff the squirrel
+F. cannot answer"
+muse,N093-4,N093,NExT-QA,9289576155,TN,after,A,F,F,F,F,0,0,14,"[15, 16]",how did the brown cat react after the orange cat touched its tail at the start,"A. jump forward
+B. lick its head
+C. lick itself
+D. lick the ears
+E. sniff the squirrel
+F. cannot answer"
+gpt,N045-3,N045,NExT-QA,4188739935,CH,before,B,D,D,F,F,0,0,10,"[6, 7, 8, 9]",how does the woman signal the direction to the boy before he starts riding again,"A. points all over paper
+B. she pushed his bike
+C. tucking out her tongue
+D. hold her hands
+E. wear watch on hand
+F. cannot answer"
+claude,N045-3,N045,NExT-QA,4188739935,CH,before,B,F,F,F,F,0,0,10,"[6, 7, 8, 9]",how does the woman signal the direction to the boy before he starts riding again,"A. points all over paper
+B. she pushed his bike
+C. tucking out her tongue
+D. hold her hands
+E. wear watch on hand
+F. cannot answer"
+gemini,N045-3,N045,NExT-QA,4188739935,CH,before,B,F,F,F,F,0,0,10,"[6, 7, 8, 9]",how does the woman signal the direction to the boy before he starts riding again,"A. points all over paper
+B. she pushed his bike
+C. tucking out her tongue
+D. hold her hands
+E. wear watch on hand
+F. cannot answer"
+qwen25,N045-3,N045,NExT-QA,4188739935,CH,before,B,B,F,F,F,-1,-1,10,"[6, 7, 8, 9]",how does the woman signal the direction to the boy before he starts riding again,"A. points all over paper
+B. she pushed his bike
+C. tucking out her tongue
+D. hold her hands
+E. wear watch on hand
+F. cannot answer"
+qwen3,N045-3,N045,NExT-QA,4188739935,CH,before,B,F,F,F,F,0,0,10,"[6, 7, 8, 9]",how does the woman signal the direction to the boy before he starts riding again,"A. points all over paper
+B. she pushed his bike
+C. tucking out her tongue
+D. hold her hands
+E. wear watch on hand
+F. cannot answer"
+smol,N045-3,N045,NExT-QA,4188739935,CH,before,B,F,C,C,C,0,0,10,"[6, 7, 8, 9]",how does the woman signal the direction to the boy before he starts riding again,"A. points all over paper
+B. she pushed his bike
+C. tucking out her tongue
+D. hold her hands
+E. wear watch on hand
+F. cannot answer"
+muse,N045-3,N045,NExT-QA,4188739935,CH,before,B,F,F,F,F,0,0,10,"[6, 7, 8, 9]",how does the woman signal the direction to the boy before he starts riding again,"A. points all over paper
+B. she pushed his bike
+C. tucking out her tongue
+D. hold her hands
+E. wear watch on hand
+F. cannot answer"
+gpt,N039-8,N039,NExT-QA,3747186945,TN,after,A,F,F,C,F,0,0,15,[16],what does the boy do after accidentally hitting the girl in spectacles in the middle of the video,"A. look down at feet
+B. show him the toy
+C. put his palm up
+D. rolled get back up
+E. adjust her tricycle
+F. cannot answer"
+claude,N039-8,N039,NExT-QA,3747186945,TN,after,A,F,F,F,F,0,0,15,[16],what does the boy do after accidentally hitting the girl in spectacles in the middle of the video,"A. look down at feet
+B. show him the toy
+C. put his palm up
+D. rolled get back up
+E. adjust her tricycle
+F. cannot answer"
+gemini,N039-8,N039,NExT-QA,3747186945,TN,after,A,F,F,C,F,0,0,15,[16],what does the boy do after accidentally hitting the girl in spectacles in the middle of the video,"A. look down at feet
+B. show him the toy
+C. put his palm up
+D. rolled get back up
+E. adjust her tricycle
+F. cannot answer"
+qwen25,N039-8,N039,NExT-QA,3747186945,TN,after,A,E,F,F,F,0,0,15,[16],what does the boy do after accidentally hitting the girl in spectacles in the middle of the video,"A. look down at feet
+B. show him the toy
+C. put his palm up
+D. rolled get back up
+E. adjust her tricycle
+F. cannot answer"
+qwen3,N039-8,N039,NExT-QA,3747186945,TN,after,A,F,F,F,F,0,0,15,[16],what does the boy do after accidentally hitting the girl in spectacles in the middle of the video,"A. look down at feet
+B. show him the toy
+C. put his palm up
+D. rolled get back up
+E. adjust her tricycle
+F. cannot answer"
+smol,N039-8,N039,NExT-QA,3747186945,TN,after,A,F,F,F,F,0,0,15,[16],what does the boy do after accidentally hitting the girl in spectacles in the middle of the video,"A. look down at feet
+B. show him the toy
+C. put his palm up
+D. rolled get back up
+E. adjust her tricycle
+F. cannot answer"
+muse,N039-8,N039,NExT-QA,3747186945,TN,after,A,F,F,F,F,0,0,15,[16],what does the boy do after accidentally hitting the girl in spectacles in the middle of the video,"A. look down at feet
+B. show him the toy
+C. put his palm up
+D. rolled get back up
+E. adjust her tricycle
+F. cannot answer"
+gpt,N045-7,N045,NExT-QA,4188739935,TN,after,D,D,F,F,F,-1,-1,,[],what did the woman do after the boy raised his hand at the start of the video,"A. looked at camera
+B. push green obstacle away
+C. touch his head
+D. bend down
+E. smile
+F. cannot answer"
+claude,N045-7,N045,NExT-QA,4188739935,TN,after,D,F,F,F,F,0,0,,[],what did the woman do after the boy raised his hand at the start of the video,"A. looked at camera
+B. push green obstacle away
+C. touch his head
+D. bend down
+E. smile
+F. cannot answer"
+gemini,N045-7,N045,NExT-QA,4188739935,TN,after,D,D,F,F,F,-1,-1,,[],what did the woman do after the boy raised his hand at the start of the video,"A. looked at camera
+B. push green obstacle away
+C. touch his head
+D. bend down
+E. smile
+F. cannot answer"
+qwen25,N045-7,N045,NExT-QA,4188739935,TN,after,D,D,F,F,F,-1,-1,,[],what did the woman do after the boy raised his hand at the start of the video,"A. looked at camera
+B. push green obstacle away
+C. touch his head
+D. bend down
+E. smile
+F. cannot answer"
+qwen3,N045-7,N045,NExT-QA,4188739935,TN,after,D,D,F,F,F,-1,-1,,[],what did the woman do after the boy raised his hand at the start of the video,"A. looked at camera
+B. push green obstacle away
+C. touch his head
+D. bend down
+E. smile
+F. cannot answer"
+smol,N045-7,N045,NExT-QA,4188739935,TN,after,D,F,F,F,F,0,0,,[],what did the woman do after the boy raised his hand at the start of the video,"A. looked at camera
+B. push green obstacle away
+C. touch his head
+D. bend down
+E. smile
+F. cannot answer"
+muse,N045-7,N045,NExT-QA,4188739935,TN,after,D,F,F,F,F,0,0,,[],what did the woman do after the boy raised his hand at the start of the video,"A. looked at camera
+B. push green obstacle away
+C. touch his head
+D. bend down
+E. smile
+F. cannot answer"
+gpt,N071-7,N071,NExT-QA,5890296039,TN,after,B,B,B,B,B,0,0,1,"[2, 3, 4, 5]",what does the lady in white dress do after singing for a while in the middle,"A. puts the guitar on the side
+B. adjusts her microphone
+C. raise and clap her hands
+D. wave her hands
+E. turn around
+F. cannot answer"
+claude,N071-7,N071,NExT-QA,5890296039,TN,after,B,C,D,D,D,0,0,1,"[2, 3, 4, 5]",what does the lady in white dress do after singing for a while in the middle,"A. puts the guitar on the side
+B. adjusts her microphone
+C. raise and clap her hands
+D. wave her hands
+E. turn around
+F. cannot answer"
+gemini,N071-7,N071,NExT-QA,5890296039,TN,after,B,C,C,F,C,0,0,1,"[2, 3, 4, 5]",what does the lady in white dress do after singing for a while in the middle,"A. puts the guitar on the side
+B. adjusts her microphone
+C. raise and clap her hands
+D. wave her hands
+E. turn around
+F. cannot answer"
+qwen25,N071-7,N071,NExT-QA,5890296039,TN,after,B,C,C,B,B,0,1,1,"[2, 3, 4, 5]",what does the lady in white dress do after singing for a while in the middle,"A. puts the guitar on the side
+B. adjusts her microphone
+C. raise and clap her hands
+D. wave her hands
+E. turn around
+F. cannot answer"
+qwen3,N071-7,N071,NExT-QA,5890296039,TN,after,B,C,B,B,B,1,1,1,"[2, 3, 4, 5]",what does the lady in white dress do after singing for a while in the middle,"A. puts the guitar on the side
+B. adjusts her microphone
+C. raise and clap her hands
+D. wave her hands
+E. turn around
+F. cannot answer"
+smol,N071-7,N071,NExT-QA,5890296039,TN,after,B,F,F,F,F,0,0,1,"[2, 3, 4, 5]",what does the lady in white dress do after singing for a while in the middle,"A. puts the guitar on the side
+B. adjusts her microphone
+C. raise and clap her hands
+D. wave her hands
+E. turn around
+F. cannot answer"
+muse,N071-7,N071,NExT-QA,5890296039,TN,after,B,C,F,F,F,0,0,1,"[2, 3, 4, 5]",what does the lady in white dress do after singing for a while in the middle,"A. puts the guitar on the side
+B. adjusts her microphone
+C. raise and clap her hands
+D. wave her hands
+E. turn around
+F. cannot answer"
+gpt,N038-0,N038,NExT-QA,3739319683,CW,after,D,D,D,D,D,0,0,9,"[10, 11, 12, 13]",why did the the woman with apron bend down after moving to the left of the stage,"A. performance ended
+B. throw down drinks
+C. distracting others
+D. pick up something
+E. to come down
+F. cannot answer"
+claude,N038-0,N038,NExT-QA,3739319683,CW,after,D,F,F,F,F,0,0,9,"[10, 11, 12, 13]",why did the the woman with apron bend down after moving to the left of the stage,"A. performance ended
+B. throw down drinks
+C. distracting others
+D. pick up something
+E. to come down
+F. cannot answer"
+gemini,N038-0,N038,NExT-QA,3739319683,CW,after,D,F,F,F,F,0,0,9,"[10, 11, 12, 13]",why did the the woman with apron bend down after moving to the left of the stage,"A. performance ended
+B. throw down drinks
+C. distracting others
+D. pick up something
+E. to come down
+F. cannot answer"
+qwen25,N038-0,N038,NExT-QA,3739319683,CW,after,D,D,D,D,D,0,0,9,"[10, 11, 12, 13]",why did the the woman with apron bend down after moving to the left of the stage,"A. performance ended
+B. throw down drinks
+C. distracting others
+D. pick up something
+E. to come down
+F. cannot answer"
+qwen3,N038-0,N038,NExT-QA,3739319683,CW,after,D,D,D,E,D,0,-1,9,"[10, 11, 12, 13]",why did the the woman with apron bend down after moving to the left of the stage,"A. performance ended
+B. throw down drinks
+C. distracting others
+D. pick up something
+E. to come down
+F. cannot answer"
+smol,N038-0,N038,NExT-QA,3739319683,CW,after,D,D,D,D,F,0,0,9,"[10, 11, 12, 13]",why did the the woman with apron bend down after moving to the left of the stage,"A. performance ended
+B. throw down drinks
+C. distracting others
+D. pick up something
+E. to come down
+F. cannot answer"
+muse,N038-0,N038,NExT-QA,3739319683,CW,after,D,D,F,F,F,-1,-1,9,"[10, 11, 12, 13]",why did the the woman with apron bend down after moving to the left of the stage,"A. performance ended
+B. throw down drinks
+C. distracting others
+D. pick up something
+E. to come down
+F. cannot answer"
+gpt,N004-2,N004,NExT-QA,10985344225,CW,after,E,E,E,E,E,0,0,,[],why does the person in the pink hat move his hand from his ear after the mechanism hits the bell the first time,"A. mechanism stop moving
+B. got earmuff
+C. leave the room
+D. man move his hand
+E. listen to the sound
+F. cannot answer"
+claude,N004-2,N004,NExT-QA,10985344225,CW,after,E,F,F,F,F,0,0,,[],why does the person in the pink hat move his hand from his ear after the mechanism hits the bell the first time,"A. mechanism stop moving
+B. got earmuff
+C. leave the room
+D. man move his hand
+E. listen to the sound
+F. cannot answer"
+gemini,N004-2,N004,NExT-QA,10985344225,CW,after,E,E,E,E,E,0,0,,[],why does the person in the pink hat move his hand from his ear after the mechanism hits the bell the first time,"A. mechanism stop moving
+B. got earmuff
+C. leave the room
+D. man move his hand
+E. listen to the sound
+F. cannot answer"
+qwen25,N004-2,N004,NExT-QA,10985344225,CW,after,E,E,E,E,E,0,0,,[],why does the person in the pink hat move his hand from his ear after the mechanism hits the bell the first time,"A. mechanism stop moving
+B. got earmuff
+C. leave the room
+D. man move his hand
+E. listen to the sound
+F. cannot answer"
+qwen3,N004-2,N004,NExT-QA,10985344225,CW,after,E,E,F,F,F,-1,-1,,[],why does the person in the pink hat move his hand from his ear after the mechanism hits the bell the first time,"A. mechanism stop moving
+B. got earmuff
+C. leave the room
+D. man move his hand
+E. listen to the sound
+F. cannot answer"
+smol,N004-2,N004,NExT-QA,10985344225,CW,after,E,D,D,D,D,0,0,,[],why does the person in the pink hat move his hand from his ear after the mechanism hits the bell the first time,"A. mechanism stop moving
+B. got earmuff
+C. leave the room
+D. man move his hand
+E. listen to the sound
+F. cannot answer"
+muse,N004-2,N004,NExT-QA,10985344225,CW,after,E,E,F,F,F,-1,-1,,[],why does the person in the pink hat move his hand from his ear after the mechanism hits the bell the first time,"A. mechanism stop moving
+B. got earmuff
+C. leave the room
+D. man move his hand
+E. listen to the sound
+F. cannot answer"
+gpt,N088-7,N088,NExT-QA,8575896129,CW,after,C,C,C,C,B,0,0,12,"[13, 14, 15, 16]",why does the lady bend down after putting the baby on the ground,"A. put bib around baby
+B. readjust their position
+C. to support baby
+D. want to play with water
+E. sit down
+F. cannot answer"
+claude,N088-7,N088,NExT-QA,8575896129,CW,after,C,C,C,C,C,0,0,12,"[13, 14, 15, 16]",why does the lady bend down after putting the baby on the ground,"A. put bib around baby
+B. readjust their position
+C. to support baby
+D. want to play with water
+E. sit down
+F. cannot answer"
+gemini,N088-7,N088,NExT-QA,8575896129,CW,after,C,C,C,C,C,0,0,12,"[13, 14, 15, 16]",why does the lady bend down after putting the baby on the ground,"A. put bib around baby
+B. readjust their position
+C. to support baby
+D. want to play with water
+E. sit down
+F. cannot answer"
+qwen25,N088-7,N088,NExT-QA,8575896129,CW,after,C,C,C,C,C,0,0,12,"[13, 14, 15, 16]",why does the lady bend down after putting the baby on the ground,"A. put bib around baby
+B. readjust their position
+C. to support baby
+D. want to play with water
+E. sit down
+F. cannot answer"
+qwen3,N088-7,N088,NExT-QA,8575896129,CW,after,C,C,C,C,C,0,0,12,"[13, 14, 15, 16]",why does the lady bend down after putting the baby on the ground,"A. put bib around baby
+B. readjust their position
+C. to support baby
+D. want to play with water
+E. sit down
+F. cannot answer"
+smol,N088-7,N088,NExT-QA,8575896129,CW,after,C,C,C,C,F,0,0,12,"[13, 14, 15, 16]",why does the lady bend down after putting the baby on the ground,"A. put bib around baby
+B. readjust their position
+C. to support baby
+D. want to play with water
+E. sit down
+F. cannot answer"
+muse,N088-7,N088,NExT-QA,8575896129,CW,after,C,C,C,C,F,0,0,12,"[13, 14, 15, 16]",why does the lady bend down after putting the baby on the ground,"A. put bib around baby
+B. readjust their position
+C. to support baby
+D. want to play with water
+E. sit down
+F. cannot answer"
+gpt,PM001-before,M001,Probes,M001,Pair,before,A,A,A,A,B,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+claude,PM001-before,M001,Probes,M001,Pair,before,A,A,A,A,?,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+gemini,PM001-before,M001,Probes,M001,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+qwen25,PM001-before,M001,Probes,M001,Pair,before,A,A,A,A,B,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+qwen3,PM001-before,M001,Probes,M001,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+smol,PM001-before,M001,Probes,M001,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+muse,PM001-before,M001,Probes,M001,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+gpt,PM001-after,M001,Probes,M001,Pair,after,B,B,B,B,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+claude,PM001-after,M001,Probes,M001,Pair,after,B,B,B,B,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+gemini,PM001-after,M001,Probes,M001,Pair,after,B,B,B,B,B,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+qwen25,PM001-after,M001,Probes,M001,Pair,after,B,A,B,B,A,1,1,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+qwen3,PM001-after,M001,Probes,M001,Pair,after,B,B,B,B,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+smol,PM001-after,M001,Probes,M001,Pair,after,B,A,A,A,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+muse,PM001-after,M001,Probes,M001,Pair,after,B,B,B,B,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a man holding signal flags?,"A. a rider on horseback
+B. a person using a desktop computer for email"
+gpt,PM002-before,M002,Probes,M002,Pair,before,B,B,B,A,B,0,-1,10,"[6, 7, 8, 9]",Which view occurs BEFORE the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+claude,PM002-before,M002,Probes,M002,Pair,before,B,?,B,B,?,1,1,10,"[6, 7, 8, 9]",Which view occurs BEFORE the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+gemini,PM002-before,M002,Probes,M002,Pair,before,B,A,B,B,A,1,1,10,"[6, 7, 8, 9]",Which view occurs BEFORE the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+qwen25,PM002-before,M002,Probes,M002,Pair,before,B,B,B,B,A,0,0,10,"[6, 7, 8, 9]",Which view occurs BEFORE the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+qwen3,PM002-before,M002,Probes,M002,Pair,before,B,B,A,B,B,-1,0,10,"[6, 7, 8, 9]",Which view occurs BEFORE the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+smol,PM002-before,M002,Probes,M002,Pair,before,B,A,A,B,A,0,1,10,"[6, 7, 8, 9]",Which view occurs BEFORE the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+muse,PM002-before,M002,Probes,M002,Pair,before,B,B,B,B,B,0,0,10,"[6, 7, 8, 9]",Which view occurs BEFORE the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+gpt,PM002-after,M002,Probes,M002,Pair,after,A,B,A,A,A,1,1,10,"[11, 12, 13, 14]",Which view occurs AFTER the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+claude,PM002-after,M002,Probes,M002,Pair,after,A,A,?,A,B,-1,0,10,"[11, 12, 13, 14]",Which view occurs AFTER the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+gemini,PM002-after,M002,Probes,M002,Pair,after,A,A,A,A,A,0,0,10,"[11, 12, 13, 14]",Which view occurs AFTER the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+qwen25,PM002-after,M002,Probes,M002,Pair,after,A,B,A,A,B,1,1,10,"[11, 12, 13, 14]",Which view occurs AFTER the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+qwen3,PM002-after,M002,Probes,M002,Pair,after,A,A,A,A,A,0,0,10,"[11, 12, 13, 14]",Which view occurs AFTER the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+smol,PM002-after,M002,Probes,M002,Pair,after,A,A,B,B,B,-1,-1,10,"[11, 12, 13, 14]",Which view occurs AFTER the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+muse,PM002-after,M002,Probes,M002,Pair,after,A,B,A,A,B,1,1,10,"[11, 12, 13, 14]",Which view occurs AFTER the view showing a red cross over a drink?,"A. a green map of the United States
+B. a large black snake silhouette"
+gpt,PM005-before,M005,Probes,M005,Pair,before,B,A,A,B,A,0,1,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+claude,PM005-before,M005,Probes,M005,Pair,before,B,B,?,B,?,-1,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+gemini,PM005-before,M005,Probes,M005,Pair,before,B,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+qwen25,PM005-before,M005,Probes,M005,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+qwen3,PM005-before,M005,Probes,M005,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+smol,PM005-before,M005,Probes,M005,Pair,before,B,A,B,A,B,1,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+muse,PM005-before,M005,Probes,M005,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+gpt,PM005-after,M005,Probes,M005,Pair,after,A,B,B,B,B,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+claude,PM005-after,M005,Probes,M005,Pair,after,A,B,?,?,?,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+gemini,PM005-after,M005,Probes,M005,Pair,after,A,A,B,A,A,-1,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+qwen25,PM005-after,M005,Probes,M005,Pair,after,A,A,A,A,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+qwen3,PM005-after,M005,Probes,M005,Pair,after,A,B,B,B,B,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+smol,PM005-after,M005,Probes,M005,Pair,after,A,B,B,B,B,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+muse,PM005-after,M005,Probes,M005,Pair,after,A,B,B,B,B,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a bowl of dark food sitting on the book?,"A. a row of long drawing tools lined up on a page
+B. a round tan baked item on an open book"
+gpt,PM006-before,M006,Probes,M006,Pair,before,A,A,A,A,B,0,0,12,"[8, 9, 10, 11]",Which view occurs BEFORE the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+claude,PM006-before,M006,Probes,M006,Pair,before,A,A,A,A,?,0,0,12,"[8, 9, 10, 11]",Which view occurs BEFORE the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+gemini,PM006-before,M006,Probes,M006,Pair,before,A,A,A,A,A,0,0,12,"[8, 9, 10, 11]",Which view occurs BEFORE the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+qwen25,PM006-before,M006,Probes,M006,Pair,before,A,A,A,A,A,0,0,12,"[8, 9, 10, 11]",Which view occurs BEFORE the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+qwen3,PM006-before,M006,Probes,M006,Pair,before,A,A,B,B,A,-1,-1,12,"[8, 9, 10, 11]",Which view occurs BEFORE the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+smol,PM006-before,M006,Probes,M006,Pair,before,A,A,A,A,A,0,0,12,"[8, 9, 10, 11]",Which view occurs BEFORE the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+muse,PM006-before,M006,Probes,M006,Pair,before,A,A,A,A,B,0,0,12,"[8, 9, 10, 11]",Which view occurs BEFORE the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+gpt,PM006-after,M006,Probes,M006,Pair,after,B,B,B,B,B,0,0,12,"[13, 14, 15, 16]",Which view occurs AFTER the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+claude,PM006-after,M006,Probes,M006,Pair,after,B,A,?,B,?,0,1,12,"[13, 14, 15, 16]",Which view occurs AFTER the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+gemini,PM006-after,M006,Probes,M006,Pair,after,B,A,B,A,A,1,0,12,"[13, 14, 15, 16]",Which view occurs AFTER the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+qwen25,PM006-after,M006,Probes,M006,Pair,after,B,B,B,A,B,0,-1,12,"[13, 14, 15, 16]",Which view occurs AFTER the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+qwen3,PM006-after,M006,Probes,M006,Pair,after,B,A,A,B,A,0,1,12,"[13, 14, 15, 16]",Which view occurs AFTER the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+smol,PM006-after,M006,Probes,M006,Pair,after,B,A,A,B,A,0,1,12,"[13, 14, 15, 16]",Which view occurs AFTER the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+muse,PM006-after,M006,Probes,M006,Pair,after,B,B,B,B,A,0,0,12,"[13, 14, 15, 16]",Which view occurs AFTER the view showing a vertical sign outside a building illuminated blue?,"A. a phone held up beside a picture of a girl and balloon
+B. a rooftop with lettering and flagpoles"
+gpt,PM008-before,M008,Probes,M008,Pair,before,A,A,A,A,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+claude,PM008-before,M008,Probes,M008,Pair,before,A,?,?,A,?,0,1,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+gemini,PM008-before,M008,Probes,M008,Pair,before,A,A,A,A,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+qwen25,PM008-before,M008,Probes,M008,Pair,before,A,A,A,A,B,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+qwen3,PM008-before,M008,Probes,M008,Pair,before,A,A,A,A,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+smol,PM008-before,M008,Probes,M008,Pair,before,A,A,A,A,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+muse,PM008-before,M008,Probes,M008,Pair,before,A,A,A,A,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+gpt,PM008-after,M008,Probes,M008,Pair,after,B,B,B,A,B,0,-1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+claude,PM008-after,M008,Probes,M008,Pair,after,B,?,?,B,?,0,1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+gemini,PM008-after,M008,Probes,M008,Pair,after,B,B,B,B,B,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+qwen25,PM008-after,M008,Probes,M008,Pair,after,B,A,B,B,B,1,1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+qwen3,PM008-after,M008,Probes,M008,Pair,after,B,B,A,A,B,-1,-1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+smol,PM008-after,M008,Probes,M008,Pair,after,B,A,B,B,A,1,1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+muse,PM008-after,M008,Probes,M008,Pair,after,B,B,B,B,B,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a close view of a rectangular wooden block held up in both hands?,"A. a black introductory panel with a portrait on its right
+B. an orange screen with a hashtag"
+gpt,PM009-before,M009,Probes,M009,Pair,before,B,B,B,B,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+claude,PM009-before,M009,Probes,M009,Pair,before,B,?,?,B,?,0,1,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+gemini,PM009-before,M009,Probes,M009,Pair,before,B,A,B,B,A,1,1,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+qwen25,PM009-before,M009,Probes,M009,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+qwen3,PM009-before,M009,Probes,M009,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+smol,PM009-before,M009,Probes,M009,Pair,before,B,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+muse,PM009-before,M009,Probes,M009,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+gpt,PM009-after,M009,Probes,M009,Pair,after,A,A,A,A,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+claude,PM009-after,M009,Probes,M009,Pair,after,A,?,?,A,?,0,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+gemini,PM009-after,M009,Probes,M009,Pair,after,A,A,B,A,A,-1,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+qwen25,PM009-after,M009,Probes,M009,Pair,after,A,B,A,A,A,1,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+qwen3,PM009-after,M009,Probes,M009,Pair,after,A,B,B,B,B,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+smol,PM009-after,M009,Probes,M009,Pair,after,A,A,A,A,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+muse,PM009-after,M009,Probes,M009,Pair,after,A,B,A,A,B,1,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a painting with lights reflected across blue water?,"A. a dark round cup-like object seen from above
+B. a painted portrait of a red-bearded man"
+gpt,PM010-before,M010,Probes,M010,Pair,before,B,B,B,B,B,0,0,8,"[4, 5, 6, 7]",Which view occurs BEFORE the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+claude,PM010-before,M010,Probes,M010,Pair,before,B,B,B,B,?,0,0,8,"[4, 5, 6, 7]",Which view occurs BEFORE the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+gemini,PM010-before,M010,Probes,M010,Pair,before,B,A,B,B,A,1,1,8,"[4, 5, 6, 7]",Which view occurs BEFORE the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+qwen25,PM010-before,M010,Probes,M010,Pair,before,B,B,B,B,B,0,0,8,"[4, 5, 6, 7]",Which view occurs BEFORE the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+qwen3,PM010-before,M010,Probes,M010,Pair,before,B,B,B,B,A,0,0,8,"[4, 5, 6, 7]",Which view occurs BEFORE the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+smol,PM010-before,M010,Probes,M010,Pair,before,B,A,A,B,A,0,1,8,"[4, 5, 6, 7]",Which view occurs BEFORE the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+muse,PM010-before,M010,Probes,M010,Pair,before,B,B,B,B,B,0,0,8,"[4, 5, 6, 7]",Which view occurs BEFORE the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+gpt,PM010-after,M010,Probes,M010,Pair,after,A,A,A,A,A,0,0,8,"[9, 10, 11, 12]",Which view occurs AFTER the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+claude,PM010-after,M010,Probes,M010,Pair,after,A,A,A,A,?,0,0,8,"[9, 10, 11, 12]",Which view occurs AFTER the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+gemini,PM010-after,M010,Probes,M010,Pair,after,A,A,A,A,A,0,0,8,"[9, 10, 11, 12]",Which view occurs AFTER the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+qwen25,PM010-after,M010,Probes,M010,Pair,after,A,A,A,A,A,0,0,8,"[9, 10, 11, 12]",Which view occurs AFTER the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+qwen3,PM010-after,M010,Probes,M010,Pair,after,A,A,A,A,A,0,0,8,"[9, 10, 11, 12]",Which view occurs AFTER the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+smol,PM010-after,M010,Probes,M010,Pair,after,A,A,A,B,A,0,-1,8,"[9, 10, 11, 12]",Which view occurs AFTER the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+muse,PM010-after,M010,Probes,M010,Pair,after,A,B,A,A,B,1,1,8,"[9, 10, 11, 12]",Which view occurs AFTER the view showing a gold certificate and a UK flag?,"A. the word ASSETS on purple
+B. a blue globe on a black line against yellow"
+gpt,PM011-before,M011,Probes,M011,Pair,before,A,A,A,A,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+claude,PM011-before,M011,Probes,M011,Pair,before,A,?,A,A,?,1,1,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+gemini,PM011-before,M011,Probes,M011,Pair,before,A,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+qwen25,PM011-before,M011,Probes,M011,Pair,before,A,A,A,A,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+qwen3,PM011-before,M011,Probes,M011,Pair,before,A,A,A,A,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+smol,PM011-before,M011,Probes,M011,Pair,before,A,A,B,A,A,-1,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+muse,PM011-before,M011,Probes,M011,Pair,before,A,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+gpt,PM011-after,M011,Probes,M011,Pair,after,B,A,A,A,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+claude,PM011-after,M011,Probes,M011,Pair,after,B,?,A,B,?,0,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+gemini,PM011-after,M011,Probes,M011,Pair,after,B,A,A,B,A,0,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+qwen25,PM011-after,M011,Probes,M011,Pair,after,B,A,B,B,B,1,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+qwen3,PM011-after,M011,Probes,M011,Pair,after,B,A,B,A,A,1,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+smol,PM011-after,M011,Probes,M011,Pair,after,B,A,B,B,B,1,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+muse,PM011-after,M011,Probes,M011,Pair,after,B,B,B,B,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a close view of an anatomical torso model showing internal organs?,"A. the back of a woman with a long ponytail by a door
+B. a purple and white university end card"
+gpt,PM012-before,M012,Probes,M012,Pair,before,B,B,B,A,B,0,-1,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+claude,PM012-before,M012,Probes,M012,Pair,before,B,?,B,B,?,1,1,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+gemini,PM012-before,M012,Probes,M012,Pair,before,B,A,A,A,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+qwen25,PM012-before,M012,Probes,M012,Pair,before,B,B,B,A,B,0,-1,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+qwen3,PM012-before,M012,Probes,M012,Pair,before,B,A,A,A,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+smol,PM012-before,M012,Probes,M012,Pair,before,B,B,B,B,B,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+muse,PM012-before,M012,Probes,M012,Pair,before,B,B,A,A,A,-1,-1,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+gpt,PM012-after,M012,Probes,M012,Pair,after,A,A,A,B,A,0,-1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+claude,PM012-after,M012,Probes,M012,Pair,after,A,A,A,A,?,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+gemini,PM012-after,M012,Probes,M012,Pair,after,A,A,A,B,A,0,-1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+qwen25,PM012-after,M012,Probes,M012,Pair,after,A,A,A,A,A,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+qwen3,PM012-after,M012,Probes,M012,Pair,after,A,A,A,A,B,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+smol,PM012-after,M012,Probes,M012,Pair,after,A,B,B,B,B,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+muse,PM012-after,M012,Probes,M012,Pair,after,A,A,A,A,A,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing a pair of hand X-rays?,"A. the multicolored Google logo
+B. a yellow shape with dark curved edges and dots"
+gpt,PM013-before,M013,Probes,M013,Pair,before,B,A,B,B,A,1,1,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+claude,PM013-before,M013,Probes,M013,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+gemini,PM013-before,M013,Probes,M013,Pair,before,B,A,B,A,A,1,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+qwen25,PM013-before,M013,Probes,M013,Pair,before,B,B,B,B,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+qwen3,PM013-before,M013,Probes,M013,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+smol,PM013-before,M013,Probes,M013,Pair,before,B,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+muse,PM013-before,M013,Probes,M013,Pair,before,B,B,B,A,B,0,-1,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+gpt,PM013-after,M013,Probes,M013,Pair,after,A,A,B,A,A,-1,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+claude,PM013-after,M013,Probes,M013,Pair,after,A,A,A,A,?,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+gemini,PM013-after,M013,Probes,M013,Pair,after,A,A,A,A,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+qwen25,PM013-after,M013,Probes,M013,Pair,after,A,A,A,A,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+qwen3,PM013-after,M013,Probes,M013,Pair,after,A,B,B,B,B,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+smol,PM013-after,M013,Probes,M013,Pair,after,A,A,A,A,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+muse,PM013-after,M013,Probes,M013,Pair,after,A,B,A,A,B,1,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a green map of the USA with dark states?,"A. a black and white picture in an ornate gold frame
+B. coins scattered across a brown surface"
+gpt,PM024-before,M024,Probes,M024,Pair,before,B,B,B,B,B,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+claude,PM024-before,M024,Probes,M024,Pair,before,B,A,B,B,B,1,1,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+gemini,PM024-before,M024,Probes,M024,Pair,before,B,B,B,B,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+qwen25,PM024-before,M024,Probes,M024,Pair,before,B,B,B,B,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+qwen3,PM024-before,M024,Probes,M024,Pair,before,B,B,B,B,A,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+smol,PM024-before,M024,Probes,M024,Pair,before,B,A,B,A,B,1,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+muse,PM024-before,M024,Probes,M024,Pair,before,B,B,B,B,B,0,0,9,"[5, 6, 7, 8]",Which view occurs BEFORE the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+gpt,PM024-after,M024,Probes,M024,Pair,after,A,B,B,A,B,0,1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+claude,PM024-after,M024,Probes,M024,Pair,after,A,A,A,A,?,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+gemini,PM024-after,M024,Probes,M024,Pair,after,A,A,A,A,A,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+qwen25,PM024-after,M024,Probes,M024,Pair,after,A,B,B,B,B,0,0,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+qwen3,PM024-after,M024,Probes,M024,Pair,after,A,B,A,A,B,1,1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+smol,PM024-after,M024,Probes,M024,Pair,after,A,A,B,B,B,-1,-1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+muse,PM024-after,M024,Probes,M024,Pair,after,A,B,A,A,B,1,1,9,"[10, 11, 12, 13]",Which view occurs AFTER the view showing the instructions mentioning a drop of food dye?,"A. a hand holding a small cork near a tube tip
+B. a tube of glue lying on a table beside the word Glue"
+gpt,PM034-before,M034,Probes,M034,Pair,before,A,A,A,A,B,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+claude,PM034-before,M034,Probes,M034,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+gemini,PM034-before,M034,Probes,M034,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+qwen25,PM034-before,M034,Probes,M034,Pair,before,A,A,A,A,B,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+qwen3,PM034-before,M034,Probes,M034,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+smol,PM034-before,M034,Probes,M034,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+muse,PM034-before,M034,Probes,M034,Pair,before,A,A,A,A,B,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+gpt,PM034-after,M034,Probes,M034,Pair,after,B,B,B,B,B,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+claude,PM034-after,M034,Probes,M034,Pair,after,B,?,B,B,?,1,1,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+gemini,PM034-after,M034,Probes,M034,Pair,after,B,A,B,A,A,1,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+qwen25,PM034-after,M034,Probes,M034,Pair,after,B,A,A,B,A,0,1,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+qwen3,PM034-after,M034,Probes,M034,Pair,after,B,B,B,B,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+smol,PM034-after,M034,Probes,M034,Pair,after,B,A,B,B,A,1,1,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+muse,PM034-after,M034,Probes,M034,Pair,after,B,B,B,B,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a standing man bringing a banana to his mouth?,"A. a banana attached to a wall by grey tape
+B. a solid red Guardian title screen"
+gpt,PN014-before,N014,Probes,N014,Pair,before,A,A,A,A,B,0,0,11,"[7, 8, 9, 10]",Which view occurs BEFORE the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+claude,PN014-before,N014,Probes,N014,Pair,before,A,B,A,A,A,1,1,11,"[7, 8, 9, 10]",Which view occurs BEFORE the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+gemini,PN014-before,N014,Probes,N014,Pair,before,A,A,A,A,A,0,0,11,"[7, 8, 9, 10]",Which view occurs BEFORE the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+qwen25,PN014-before,N014,Probes,N014,Pair,before,A,A,A,A,B,0,0,11,"[7, 8, 9, 10]",Which view occurs BEFORE the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+qwen3,PN014-before,N014,Probes,N014,Pair,before,A,A,A,A,A,0,0,11,"[7, 8, 9, 10]",Which view occurs BEFORE the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+smol,PN014-before,N014,Probes,N014,Pair,before,A,A,B,A,A,-1,0,11,"[7, 8, 9, 10]",Which view occurs BEFORE the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+muse,PN014-before,N014,Probes,N014,Pair,before,A,A,A,A,A,0,0,11,"[7, 8, 9, 10]",Which view occurs BEFORE the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+gpt,PN014-after,N014,Probes,N014,Pair,after,B,A,A,B,A,0,1,11,"[12, 13, 14, 15]",Which view occurs AFTER the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+claude,PN014-after,N014,Probes,N014,Pair,after,B,A,A,B,?,0,1,11,"[12, 13, 14, 15]",Which view occurs AFTER the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+gemini,PN014-after,N014,Probes,N014,Pair,after,B,A,B,A,A,1,0,11,"[12, 13, 14, 15]",Which view occurs AFTER the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+qwen25,PN014-after,N014,Probes,N014,Pair,after,B,A,B,B,A,1,1,11,"[12, 13, 14, 15]",Which view occurs AFTER the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+qwen3,PN014-after,N014,Probes,N014,Pair,after,B,A,A,B,A,0,1,11,"[12, 13, 14, 15]",Which view occurs AFTER the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+smol,PN014-after,N014,Probes,N014,Pair,after,B,A,B,B,A,1,1,11,"[12, 13, 14, 15]",Which view occurs AFTER the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+muse,PN014-after,N014,Probes,N014,Pair,after,B,B,A,A,A,-1,-1,11,"[12, 13, 14, 15]",Which view occurs AFTER the view showing a clear rear view of the seated child's head with a long black object to the left?,"A. a small green cup on the floor beside the bent-over child
+B. the child lying flat on the floor"
+gpt,PN035-before,N035,Probes,N035,Pair,before,A,A,A,A,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+claude,PN035-before,N035,Probes,N035,Pair,before,A,?,A,A,B,1,1,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+gemini,PN035-before,N035,Probes,N035,Pair,before,A,A,A,A,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+qwen25,PN035-before,N035,Probes,N035,Pair,before,A,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+qwen3,PN035-before,N035,Probes,N035,Pair,before,A,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+smol,PN035-before,N035,Probes,N035,Pair,before,A,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+muse,PN035-before,N035,Probes,N035,Pair,before,A,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+gpt,PN035-after,N035,Probes,N035,Pair,after,B,B,B,B,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+claude,PN035-after,N035,Probes,N035,Pair,after,B,B,B,B,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+gemini,PN035-after,N035,Probes,N035,Pair,after,B,B,B,B,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+qwen25,PN035-after,N035,Probes,N035,Pair,after,B,A,A,B,A,0,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+qwen3,PN035-after,N035,Probes,N035,Pair,after,B,B,A,A,A,-1,-1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+smol,PN035-after,N035,Probes,N035,Pair,after,B,A,A,B,A,0,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+muse,PN035-after,N035,Probes,N035,Pair,after,B,B,B,B,A,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a cyclist riding upright on the narrow path?,"A. a stretch of raised wooden path with no cyclist in sight
+B. a wheel sticking up over the side of the path"
+gpt,PN038-before,N038,Probes,N038,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+claude,PN038-before,N038,Probes,N038,Pair,before,A,A,A,?,A,0,-1,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+gemini,PN038-before,N038,Probes,N038,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+qwen25,PN038-before,N038,Probes,N038,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+qwen3,PN038-before,N038,Probes,N038,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+smol,PN038-before,N038,Probes,N038,Pair,before,A,A,A,A,A,0,0,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+muse,PN038-before,N038,Probes,N038,Pair,before,A,B,A,A,B,1,1,7,"[3, 4, 5, 6]",Which view occurs BEFORE the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+gpt,PN038-after,N038,Probes,N038,Pair,after,B,B,B,B,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+claude,PN038-after,N038,Probes,N038,Pair,after,B,A,B,B,A,1,1,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+gemini,PN038-after,N038,Probes,N038,Pair,after,B,B,B,B,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+qwen25,PN038-after,N038,Probes,N038,Pair,after,B,A,A,A,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+qwen3,PN038-after,N038,Probes,N038,Pair,after,B,B,B,B,B,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+smol,PN038-after,N038,Probes,N038,Pair,after,B,A,A,A,A,0,0,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+muse,PN038-after,N038,Probes,N038,Pair,after,B,B,B,A,B,0,-1,7,"[8, 9, 10, 11]",Which view occurs AFTER the view showing a person with a red and black backpack crossing in front of the audience?,"A. a pale shirted spectator centered in the foreground facing the stage with no backpack in sight
+B. a person in a bright orange head covering below the stairs"
+gpt,PN093-before,N093,Probes,N093,Pair,before,B,A,B,A,B,1,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+claude,PN093-before,N093,Probes,N093,Pair,before,B,B,B,B,?,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+gemini,PN093-before,N093,Probes,N093,Pair,before,B,A,A,A,A,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+qwen25,PN093-before,N093,Probes,N093,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+qwen3,PN093-before,N093,Probes,N093,Pair,before,B,B,B,B,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+smol,PN093-before,N093,Probes,N093,Pair,before,B,A,A,A,B,0,0,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+muse,PN093-before,N093,Probes,N093,Pair,before,B,B,B,A,A,0,-1,6,"[2, 3, 4, 5]",Which view occurs BEFORE the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+gpt,PN093-after,N093,Probes,N093,Pair,after,A,B,B,A,A,0,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+claude,PN093-after,N093,Probes,N093,Pair,after,A,A,B,A,?,-1,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+gemini,PN093-after,N093,Probes,N093,Pair,after,A,A,B,A,A,-1,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+qwen25,PN093-after,N093,Probes,N093,Pair,after,A,B,A,A,B,1,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+qwen3,PN093-after,N093,Probes,N093,Pair,after,A,B,B,B,B,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+smol,PN093-after,N093,Probes,N093,Pair,after,A,A,A,A,B,0,0,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"
+muse,PN093-after,N093,Probes,N093,Pair,after,A,B,A,A,A,1,1,6,"[7, 8, 9, 10]",Which view occurs AFTER the view showing a dark cat directly beside one large red cone with a turquoise object behind it?,"A. an orange cat stretched flat along the wall beside the darker cat
+B. a cat between two red cones behind white railings"

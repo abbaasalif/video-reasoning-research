@@ -1,0 +1,40 @@
+{"id": "M001-007-2", "key": "M001", "source": "Video-MME", "relation": "before", "kind": "Temporal Reasoning", "target": "D", "origin": "original", "suite": "balanced"}
+{"id": "M034-012-2", "key": "M034", "source": "Video-MME", "relation": "after", "kind": "Temporal Reasoning", "target": "C", "origin": "original", "suite": "balanced"}
+{"id": "M024-013-3", "key": "M024", "source": "Video-MME", "relation": "after", "kind": "Action Recognition", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "M008-014-3", "key": "M008", "source": "Video-MME", "relation": "before", "kind": "Temporal Reasoning", "target": "C", "origin": "original", "suite": "balanced"}
+{"id": "N014-8", "key": "N014", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "C", "origin": "original", "suite": "balanced"}
+{"id": "N039-6", "key": "N039", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "E", "origin": "original", "suite": "balanced"}
+{"id": "N045-8", "key": "N045", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "E", "origin": "original", "suite": "balanced"}
+{"id": "N084-8", "key": "N084", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N052-4", "key": "N052", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "C", "origin": "original", "suite": "balanced"}
+{"id": "N035-10", "key": "N035", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "B", "origin": "original", "suite": "balanced"}
+{"id": "N029-6", "key": "N029", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "C", "origin": "original", "suite": "balanced"}
+{"id": "N068-3", "key": "N068", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N073-9", "key": "N073", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "B", "origin": "original", "suite": "balanced"}
+{"id": "N066-6", "key": "N066", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "E", "origin": "original", "suite": "balanced"}
+{"id": "N070-7", "key": "N070", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "C", "origin": "original", "suite": "balanced"}
+{"id": "N022-4", "key": "N022", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "E", "origin": "original", "suite": "balanced"}
+{"id": "N023-5", "key": "N023", "source": "NExT-QA", "relation": "before", "kind": "CH", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N046-3", "key": "N046", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N008-5", "key": "N008", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "C", "origin": "original", "suite": "balanced"}
+{"id": "N077-5", "key": "N077", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "E", "origin": "original", "suite": "balanced"}
+{"id": "N081-11", "key": "N081", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N018-3", "key": "N018", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N019-3", "key": "N019", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N056-8", "key": "N056", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N057-8", "key": "N057", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "B", "origin": "original", "suite": "balanced"}
+{"id": "N003-6", "key": "N003", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N064-2", "key": "N064", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "D", "origin": "original", "suite": "balanced"}
+{"id": "N075-8", "key": "N075", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "B", "origin": "original", "suite": "balanced"}
+{"id": "N055-11", "key": "N055", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "B", "origin": "original", "suite": "balanced"}
+{"id": "N060-5", "key": "N060", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "B", "origin": "original", "suite": "balanced"}
+{"id": "N092-6", "key": "N092", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N064-4", "key": "N064", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "D", "origin": "original", "suite": "balanced"}
+{"id": "N093-4", "key": "N093", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N045-3", "key": "N045", "source": "NExT-QA", "relation": "before", "kind": "CH", "target": "B", "origin": "original", "suite": "balanced"}
+{"id": "N039-8", "key": "N039", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "A", "origin": "original", "suite": "balanced"}
+{"id": "N045-7", "key": "N045", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "D", "origin": "original", "suite": "balanced"}
+{"id": "N071-7", "key": "N071", "source": "NExT-QA", "relation": "after", "kind": "TN", "target": "B", "origin": "original", "suite": "balanced"}
+{"id": "N038-0", "key": "N038", "source": "NExT-QA", "relation": "after", "kind": "CW", "target": "D", "origin": "original", "suite": "balanced"}
+{"id": "N004-2", "key": "N004", "source": "NExT-QA", "relation": "after", "kind": "CW", "target": "E", "origin": "original", "suite": "balanced"}
+{"id": "N088-7", "key": "N088", "source": "NExT-QA", "relation": "after", "kind": "CW", "target": "C", "origin": "original", "suite": "balanced"}

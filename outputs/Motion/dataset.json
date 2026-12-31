@@ -1,0 +1,18 @@
+{
+ "videos": 3471,
+ "frames": {
+  "both": 94588
+ },
+ "metadata": {
+  "meta.json": {
+   "videos": 3471,
+   "objects": 6459
+  },
+  "meta_instance.json": {
+   "videos": 2238,
+   "objects": 3774
+  }
+ },
+ "at_least_15": 3350,
+ "archive_sha256": "5a81246005cfc2245bcd1f7e8fff41868963dfc3873e92bb810ea5f35a7cf8c0"
+}

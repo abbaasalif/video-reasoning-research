@@ -1,0 +1,52 @@
+{
+ "passed": true,
+ "expected": 94720,
+ "recordings": 160,
+ "counts": {
+  "images": 74240,
+  "text": 20480
+ },
+ "blocks": 23680,
+ "template_pairs_checked": 10240,
+ "question_conditions": {
+  "direction": 21,
+  "endpoint": 21,
+  "axis": 3,
+  "lookup": 4,
+  "sign": 9,
+  "rephrase_dir": 4,
+  "rephrase_end": 4,
+  "opposite": 4,
+  "rename": 4
+ },
+ "hashes": {
+  "protocol.md": "90c133ac69fd7a788762ba5837ac0b1fb38f319de1d1e9ea60c3f77b109975c4",
+  "questions.py": "73b445086c7cc42b10d0f4f5576baede2e4c512a89bf18037a4dbc529a3bc025",
+  "reader.py": "931f6fb7500f053dc46b78b9d13a54c5e813d0f8ce4d3adc89b603b3c3762287",
+  "inputs.json": "8d391592e17fd4b3b0ff596ef745207d88f79c57a938b34d83c7c7378a461dcd",
+  "labels.json": "a4195d135b04e0ce1a9031f85432dbe990d302e1d4904c14c6a9dfe232dd6200",
+  "sources.csv": "c0203f1011d948f5bd529bca629b17f8c5bd11d2f406ec3cd1dc2e149eae32c7",
+  "assets.json": "eae0db6bffd158b8990495edafd1e0f511858056210caabd06afb776587d6cf7",
+  "panel.py": "f2fe12da584a09bba9c600a915104ab341c2f8afeef222cb9701cb03cbd45349",
+  "material.py": "8ba0699da80f1eaa9552730ebd35dfdabaffa0449bc555c8ddcf4f8023eb720b",
+  "verify_panel.py": "901468a5ea013d424b043dddda389576de42cb91be72294dcbeda26b327f5552",
+  "preflight.py": "906dbfa7516676f17d15e415f18a68a2fac5e6552e5c19fdb6156c3e551cce5d",
+  "overlap.py": "e084159ed2867393faa8039551cb17a199bb02f068f7fc39b65331784fb88a63",
+  "panel_checks.json": "438ef20f712a278560ae663244bb68db0baa0cd13a14d103306ee584f146506a",
+  "screening.csv": "dec1e6acb92cecef98d55cfe4df5f6ed6357b514d66d3feac21effb7517e316f",
+  "candidates.csv": "e8c82fe8feafa8c6f6e8b7a65740a9fbc14c8c1632a4147e25878aa01373a16d",
+  "eligible.csv": "415f273e24450906556b93c95c560dfb1096cc4f6278c5264d4966123eb0b41a",
+  "review.json": "9410dbf1bdd31636f742bcab4b9cdebc757271592893082b6c6451d771f1c4ec",
+  "similarities.csv": "1272e83319c386207931094417412d5153885d3a7725790a5e75d723608a2dcc",
+  "selected.npz": "ab5ccaa312efff6d796017b84b91d29ed3bd19f713fee18fae9d03be0968f297",
+  "prior.npz": "1c26b47c5e8c83c394c02ead51ffd9022404f74e7f1897c161d3463d2b6af24c",
+  "../Motion/corpus.py": "7a5b67faf1c389e3bb419a7f065bb0d26df77c0c1615b9b034b950bd79884611",
+  "../Motion/prepare.py": "50a857008cc71a353a82f0378cb31e50846242748e7ab44af073bea4ddce36ed",
+  "../Motion/history.py": "b53c5d8d735540e481d055344b26a77b242d68121ec88b79627ac51597ac01d4",
+  "../Motion/prompts.py": "87477bbd96c12a2f14b4855e960ca7cdc28ed02d174d600dcd6c6931fa297329",
+  "../Motion/source.json": "529c5b447b0b6eb85af0881b8ee7afd92404e14df746cf984b48a7dbd3fb138e",
+  "../Motion/eligibility.csv": "8a8533339df09362505bab8ac83f53198f1ffd5bd0db6773245626aad306edb3",
+  "../Motion/review.csv": "1cef7f32d77c429c0fce50ef9d9dbc03c4de1c0c63ae703009025c86620eb610",
+  "../Motion/historical.npz": "9a2cf7db08bda8805a55ec0dc70d4700c9066be32073e03aa8255e6829633bdf"
+ }
+}

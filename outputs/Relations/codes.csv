@@ -1,0 +1,433 @@
+id,role,action,event,row,letter,first,length,count,spans
+R001,a,Putting something into something,Z,2,B,62,285,5,62-141 147-203 212-246 250-297 303-367
+R001,b,Closing something,M,3,C,436,102,1,436-537
+R001,c,Dropping something on top of something,S,1,A,372,41,1,372-412
+R002,a,Hitting something against/with something,L,2,A,213,92,3,213-237 240-246 250-309
+R002,b,Pretending to cut something (with a knife or scissors),F,1,B,54,149,1,54-202
+R002,c,Lifting something and placing it back down,G,3,C,523,80,1,523-602
+R003,a,Opening something,N,1,B,83,50,2,83-107 444-468
+R003,b,Hitting something against/with something,H,3,C,617,72,1,617-688
+R003,c,Closing something,K,2,A,143,14,1,143-156
+R004,a,Hitting something against/with something,Z,3,B,179,55,3,179-192 197-205 209-240
+R004,b,Plugging something into something,L,1,A,268,71,1,268-338
+R004,c,Browsing through something,J,2,C,509,131,1,509-639
+R005,a,Putting something into something,J,2,A,72,238,2,72-156 226-378
+R005,b,Opening something,L,3,C,0,62,1,0-61
+R005,c,Closing something,G,1,B,177,49,1,177-225
+R006,a,Putting something into something,T,1,B,134,412,3,134-287 353-507 544-646
+R006,b,Opening something,K,3,A,55,67,1,55-121
+R006,c,Closing something,S,2,C,508,35,1,508-542
+R007,a,Closing something,Q,1,A,131,113,2,131-152 438-528
+R007,b,Putting something on top of something,P,3,B,21,33,1,21-53
+R007,c,Opening something,N,2,C,54,21,1,54-74
+R008,a,Closing something,S,2,B,203,265,2,203-240 725-951
+R008,b,Opening something,F,1,A,127,43,1,127-169
+R008,c,Moving object(s) around,K,3,C,30,97,1,30-126
+R009,a,Taking something out of something,M,2,C,579,79,3,579-596 642-673 685-713
+R009,b,Showing something to the camera,F,3,B,426,144,1,426-569
+R009,c,Pretending to write or draw on a piece of paper,H,1,A,54,369,1,54-422
+R010,a,Turning something on,Z,3,A,543,76,4,543-567 639-647 654-662 817-849
+R010,b,Holding something in a state,K,1,C,859,94,1,859-952
+R010,c,Showing something to the camera,F,2,B,329,90,1,329-418
+R011,a,Tearing something into pieces,F,1,B,36,88,5,36-74 85-96 107-119 129-138 147-160
+R011,b,Mixing something with something,J,3,C,592,149,1,592-740
+R011,c,Pretending to pour from something into something,R,2,A,434,78,1,434-511
+R012,a,Putting something on top of something,Q,1,B,118,111,2,118-162 171-236
+R012,b,Turning something off,D,3,C,333,74,1,333-406
+R012,c,Turning something on,Z,2,A,32,82,1,32-113
+R013,a,Lifting something and placing it back down,D,2,A,364,199,2,364-525 600-636
+R013,b,Other,K,1,C,121,89,1,121-209
+R013,c,Rotating something,H,3,B,220,125,1,220-344
+R014,a,Rotating something,D,3,C,117,188,3,117-155 272-334 625-710
+R014,b,Turning something on,Q,2,A,52,33,1,52-84
+R014,c,Opening something,P,1,B,157,16,1,157-172
+R015,a,Putting something on top of something,F,1,A,485,31,2,485-494 537-557
+R015,b,Holding something in a state,T,3,B,271,53,1,271-323
+R015,c,Moving object(s) around,V,2,C,507,52,1,507-558
+R016,a,Tearing something into pieces,S,1,C,9,87,3,9-60 70-83 89-109
+R016,b,Mixing something with something,V,2,A,740,125,1,740-864
+R016,c,Shuffling objects,M,3,B,183,178,1,183-360
+R017,a,Moving object(s) around,Z,2,B,70,411,2,70-109 115-485
+R017,b,Putting something on top of something,M,3,A,2,48,1,2-49
+R017,c,Holding something in a state,S,1,C,116,19,1,116-134
+R018,a,Clapping hands,M,3,A,600,21,3,600-606 612-618 625-631
+R018,b,Mixing something with something,H,2,C,394,133,1,394-526
+R018,c,Holding something in a state,V,1,B,396,179,1,396-574
+R019,a,Opening something,V,2,B,60,139,3,60-98 264-316 578-624
+R019,b,Mixing something with something,K,3,C,641,281,1,641-921
+R019,c,Putting something into something,S,1,A,109,129,1,109-237
+R020,a,Rotating something,L,2,A,10,292,2,10-184 422-538
+R020,b,Plugging something into something,Q,1,C,553,88,1,553-640
+R020,c,Unplugging something from something,J,3,B,291,117,1,291-407
+R021,a,Putting something into something,H,3,B,378,188,2,378-480 490-574
+R021,b,Breaking something,N,2,A,92,210,1,92-301
+R021,c,Mixing something with something,Q,1,C,579,191,1,579-769
+R022,a,Hitting something against/with something,G,1,C,472,25,2,472-477 481-499
+R022,b,Breaking something,P,2,A,0,146,1,0-145
+R022,c,Mixing something with something,K,3,B,356,116,1,356-471
+R023,a,Tearing something into pieces,J,3,C,2,103,2,2-49 865-919
+R023,b,Mixing something with something,L,1,B,941,95,1,941-1035
+R023,c,Pouring something from something into something,Z,2,A,657,114,1,657-770
+R024,a,Holding something in a state,L,2,C,252,76,2,252-287 358-397
+R024,b,Mixing something with something,F,1,B,733,99,1,733-831
+R024,c,Pouring something from something into something,Q,3,A,509,123,1,509-631
+R025,a,Closing something,J,1,C,411,102,2,411-440 492-563
+R025,b,Juggling something,K,2,B,51,149,1,51-199
+R025,c,Clicking something,L,3,A,216,128,1,216-343
+R026,a,Putting something into something,V,1,C,118,86,2,118-159 279-322
+R026,b,Browsing through something,L,2,A,47,58,1,47-104
+R026,c,Opening something,T,3,B,187,80,1,187-266
+R027,a,Taking something out of something,Q,3,B,59,265,3,59-149 176-250 268-366
+R027,b,Putting something on top of something,V,1,C,384,412,1,384-795
+R027,c,Folding something,K,2,A,422,298,1,422-719
+R028,a,Mixing something with something,V,3,C,480,225,2,480-549 610-764
+R028,b,Opening something,H,1,B,10,76,1,10-85
+R028,c,Pouring something from something into something,S,2,A,294,155,1,294-448
+R029,a,Putting something on top of something,N,1,A,543,54,2,543-575 594-614
+R029,b,Showing something to the camera,H,3,B,337,117,1,337-453
+R029,c,Opening something,T,2,C,6,33,1,6-38
+R030,a,Putting something into something,G,3,A,108,243,2,108-293 381-437
+R030,b,Lifting something and placing it back down,Z,1,B,520,55,1,520-574
+R030,c,Closing something,P,2,C,438,82,1,438-519
+R031,a,Putting something on top of something,G,2,A,117,265,4,117-165 177-301 315-370 526-560
+R031,b,Opening something,Z,3,B,32,72,1,32-103
+R031,c,Turning something on,K,1,C,578,14,1,578-591
+R032,a,Tearing something into pieces,H,3,A,41,68,2,41-81 103-129
+R032,b,Mixing something with something,Q,1,B,580,151,1,580-730
+R032,c,Pretending to put something into something,V,2,C,399,96,1,399-494
+R033,a,Moving object(s) around,K,1,B,628,23,2,628-638 644-655
+R033,b,Writing or drawing something on a piece of paper,Q,2,A,256,119,1,256-374
+R033,c,Opening something,H,3,C,146,79,1,146-224
+R034,a,Putting something into something,V,3,C,100,116,2,100-140 180-254
+R034,b,Pretending to mix,Q,2,A,276,208,1,276-483
+R034,c,Hitting something against/with something,P,1,B,27,73,1,27-99
+R035,a,Closing something,H,3,B,244,43,3,244-261 298-311 372-382
+R035,b,Moving object(s) around,K,1,C,175,22,1,175-196
+R035,c,Pretending to put something into something,L,2,A,285,40,1,285-324
+R036,a,Putting something on top of something,S,3,C,0,94,2,0-26 317-383
+R036,b,Pouring something from something into something,L,1,A,630,24,1,630-653
+R036,c,Mixing something with something,Q,2,B,834,44,1,834-877
+R037,a,Putting something into something,Q,3,B,12,263,2,12-178 354-449
+R037,b,Mixing something with something,F,1,A,460,96,1,460-555
+R037,c,Pouring something from something into something,T,2,C,179,174,1,179-352
+R038,a,Dropping something on top of something,H,2,B,93,118,3,93-134 175-221 248-276
+R038,b,Trying to close something but something prevents that,M,1,A,431,291,1,431-721
+R038,c,Holding something in a state,V,3,C,74,284,1,74-357
+R039,a,Putting something on top of something,T,2,B,9,157,5,9-37 44-64 72-98 106-153 159-190
+R039,b,Lifting something and placing it back down,N,1,A,197,11,1,197-207
+R039,c,Moving object(s) around,L,3,C,211,61,1,211-271
+R040,a,Moving object(s) around,H,1,C,55,164,3,55-84 94-165 176-237
+R040,b,Shuffling objects,P,3,B,508,281,1,508-788
+R040,c,Putting something on top of something,J,2,A,26,29,1,26-54
+R041,a,Turning something on,M,1,A,88,45,2,88-108 516-539
+R041,b,Opening something,F,2,B,0,54,1,0-53
+R041,c,Pretending to unplug something from something,Z,3,C,363,21,1,363-383
+R042,a,Moving object(s) around,T,1,C,0,53,2,0-30 436-457
+R042,b,Mixing something with something,Q,3,B,465,579,1,465-1043
+R042,c,Putting something into something,N,2,A,173,189,1,173-361
+R043,a,Putting something into something,N,1,A,35,329,5,35-101 115-180 192-246 267-326 797-877
+R043,b,Mixing something with something,M,3,B,902,92,1,902-993
+R043,c,Pouring something from something into something,F,2,C,427,86,1,427-512
+R044,a,Moving object(s) around,F,3,C,238,76,5,238-254 296-312 363-375 402-415 482-496
+R044,b,Turning something on,G,1,B,88,31,1,88-118
+R044,c,Holding something in a state,L,2,A,79,591,1,79-669
+R045,a,Writing or drawing something on a piece of paper,N,1,A,275,331,2,275-459 591-736
+R045,b,Turning something on,K,2,C,196,59,1,196-254
+R045,c,Tearing something into pieces,T,3,B,738,57,1,738-794
+R046,a,Moving object(s) around,H,2,B,440,50,2,440-464 473-497
+R046,b,Lifting something and placing it back down,G,3,A,522,56,1,522-577
+R046,c,Turning something off,M,1,C,365,29,1,365-393
+R047,a,Putting something on top of something,D,1,A,528,94,3,528-562 602-627 666-698
+R047,b,Opening something,K,3,B,148,27,1,148-174
+R047,c,Showing something to the camera,N,2,C,351,136,1,351-486
+R048,a,Moving object(s) around,V,2,C,784,81,3,784-834 843-855 864-880
+R048,b,Putting something into something,Z,1,B,416,106,1,416-521
+R048,c,Breaking something,Q,3,A,125,245,1,125-369
+R049,a,Writing or drawing something on a piece of paper,N,3,B,0,340,3,0-130 148-240 263-378
+R049,b,Showing something to the camera,Z,2,C,431,83,1,431-513
+R049,c,Holding something in a state,D,1,A,13,368,1,13-380
+R050,a,Putting something into something,T,3,C,156,170,2,156-239 301-386
+R050,b,Mixing something with something,K,2,A,404,482,1,404-885
+R050,c,Clapping hands,V,1,B,246,37,1,246-282
+R051,a,Putting something into something,H,1,A,102,248,2,102-233 572-687
+R051,b,Moving object(s) around,R,3,B,702,77,1,702-778
+R051,c,Mixing something with something,J,2,C,778,271,1,778-1048
+R052,a,Turning something on,V,3,B,662,38,2,662-684 698-712
+R052,b,Unplugging something from something,P,2,C,326,50,1,326-375
+R052,c,Moving object(s) around,N,1,A,479,62,1,479-540
+R053,a,Putting something into something,J,2,C,339,129,2,339-411 459-514
+R053,b,Breaking something,N,1,B,236,70,1,236-305
+R053,c,Shuffling objects,D,3,A,14,212,1,14-225
+R054,a,Moving object(s) around,Q,3,B,259,72,2,259-301 316-344
+R054,b,Putting something on top of something,P,2,C,6,45,1,6-50
+R054,c,Lifting something and placing it back down,S,1,A,137,38,1,137-174
+R055,a,Putting something on top of something,P,1,A,445,224,3,445-559 577-634 642-692
+R055,b,Showing something to the camera,S,2,C,259,171,1,259-429
+R055,c,Pretending to write or draw on a piece of paper,V,3,B,0,244,1,0-243
+R056,a,Opening something,D,2,C,31,120,2,31-48 471-572
+R056,b,Closing something,S,3,B,588,84,1,588-671
+R056,c,Moving object(s) around,P,1,A,0,26,1,0-25
+R057,a,Closing something,N,1,A,427,82,2,427-493 803-817
+R057,b,Pretending to pour from something into something,J,3,C,310,108,1,310-417
+R057,c,Mixing something with something,H,2,B,830,221,1,830-1050
+R058,a,Turning something on,Z,3,B,455,97,2,455-524 554-580
+R058,b,Moving object(s) around,S,1,A,331,44,1,331-374
+R058,c,Covering something with something,P,2,C,118,58,1,118-175
+R059,a,Opening something,N,1,A,91,113,2,91-165 456-493
+R059,b,Lifting something and placing it back down,V,3,B,44,38,1,44-81
+R059,c,Pretending to pour from something into something,S,2,C,332,106,1,332-437
+R060,a,Moving object(s) around,P,2,C,663,49,2,663-687 700-723
+R060,b,Covering something with something,R,1,A,337,37,1,337-373
+R060,c,Rotating something,M,3,B,524,22,1,524-545
+R061,a,Putting something into something,S,1,A,187,243,3,187-257 274-332 349-461
+R061,b,Closing something,J,3,C,693,67,1,693-759
+R061,c,Opening something,M,2,B,138,49,1,138-186
+R062,a,Putting something on top of something,Z,3,C,564,89,3,564-593 619-648 683-711
+R062,b,Writing or drawing something on a piece of paper,D,1,A,115,246,1,115-360
+R062,c,Showing something to the camera,V,2,B,414,96,1,414-509
+R063,a,Turning something off,L,2,C,316,126,3,316-343 371-395 420-492
+R063,b,Rotating something,G,1,B,0,241,1,0-240
+R063,c,Holding something in a state,S,3,A,242,293,1,242-534
+R064,a,Putting something on top of something,N,3,B,493,109,4,493-533 572-586 610-628 634-667
+R064,b,Showing something to the camera,D,1,A,292,128,1,292-419
+R064,c,Opening something,L,2,C,0,38,1,0-37
+R065,a,Writing or drawing something on a piece of paper,P,2,B,145,257,4,145-225 231-250 263-281 286-422
+R065,b,Opening something,Q,1,A,51,72,1,51-122
+R065,c,Covering something with something,N,3,C,337,87,1,337-423
+R066,a,Ironing something,Z,1,A,320,229,4,320-370 440-509 518-583 666-707
+R066,b,Moving object(s) around,N,2,B,122,38,1,122-159
+R066,c,Unfolding something,D,3,C,36,84,1,36-119
+R067,a,Putting something into something,J,1,C,79,105,3,79-111 126-156 494-534
+R067,b,Shuffling objects,R,3,A,644,133,1,644-776
+R067,c,Holding something in a state,K,2,B,305,129,1,305-433
+R068,a,Browsing through something,L,1,C,13,395,2,13-167 246-485
+R068,b,Turning something on,G,2,A,550,115,1,550-664
+R068,c,Pretending to unplug something from something,R,3,B,188,20,1,188-207
+R069,a,Clapping hands,K,1,C,312,17,2,312-320 324-331
+R069,b,Breaking something,Q,3,A,75,68,1,75-142
+R069,c,Mixing something with something,R,2,B,433,162,1,433-594
+R070,a,Dropping something on top of something,S,3,C,387,14,2,387-393 484-490
+R070,b,Holding something in a state,F,1,A,214,161,1,214-374
+R070,c,Turning something on,K,2,B,75,21,1,75-95
+R071,a,Tearing something into pieces,G,3,A,6,77,2,6-37 76-120
+R071,b,Mixing something with something,K,1,C,698,218,1,698-915
+R071,c,Pretending to put something into something,Q,2,B,583,98,1,583-680
+R072,a,Taking something out of something,Z,2,C,42,207,4,42-104 112-163 172-224 230-268
+R072,b,Jingling something,R,1,B,319,101,1,319-419
+R072,c,Unfolding something,J,3,A,269,50,1,269-318
+R073,a,Launching something,K,3,C,146,105,3,146-198 232-256 290-316
+R073,b,Putting something on top of something,Q,2,B,351,41,1,351-391
+R073,c,Holding something in a state,M,1,A,108,242,1,108-349
+R074,a,Turning something on,H,3,B,714,104,2,714-776 970-1010
+R074,b,Unplugging something from something,J,1,A,342,47,1,342-388
+R074,c,Moving object(s) around,R,2,C,405,18,1,405-422
+R075,a,Turning something off,L,2,B,409,30,2,409-424 445-458
+R075,b,Covering something with something,R,3,C,176,96,1,176-271
+R075,c,Putting something on top of something,D,1,A,494,34,1,494-527
+R076,a,Putting something into something,K,1,A,162,139,2,162-233 344-410
+R076,b,Mixing something with something,R,3,B,422,171,1,422-592
+R076,c,Breaking something,F,2,C,40,120,1,40-159
+R077,a,Putting something on top of something,T,3,A,542,154,4,542-575 631-674 711-757 779-807
+R077,b,Showing something to the camera,N,1,C,304,166,1,304-469
+R077,c,Covering something with something,F,2,B,268,57,1,268-324
+R078,a,Putting something on top of something,J,2,A,57,347,4,57-171 240-282 293-340 353-493
+R078,b,Moving object(s) around,D,1,B,558,24,1,558-581
+R078,c,Taking something out of something,P,3,C,176,70,1,176-245
+R079,a,Dropping something on top of something,Z,2,B,265,87,3,265-291 353-386 458-483
+R079,b,Putting something on top of something,N,3,C,77,120,1,77-196
+R079,c,Moving object(s) around,H,1,A,426,14,1,426-439
+R080,a,Opening something,T,2,C,44,115,2,44-129 604-632
+R080,b,Covering something with something,S,1,B,882,33,1,882-914
+R080,c,Mixing something with something,H,3,A,739,116,1,739-854
+R081,a,Moving object(s) around,S,3,C,890,86,2,890-917 934-991
+R081,b,Hitting something against/with something,R,2,B,303,76,1,303-378
+R081,c,Pretending to unplug something from something,M,1,A,580,87,1,580-666
+R082,a,Putting something on top of something,K,3,B,520,131,4,520-561 575-594 624-644 729-776
+R082,b,Pretending to write or draw on a piece of paper,T,2,C,27,236,1,27-262
+R082,c,Showing something to the camera,V,1,A,275,144,1,275-418
+R083,a,Putting something into something,F,1,B,106,674,4,106-381 403-627 651-703 732-851
+R083,b,Opening something,P,2,C,8,74,1,8-81
+R083,c,Closing something,L,3,A,707,24,1,707-730
+R084,a,Putting something into something,Z,2,A,153,197,2,153-277 412-483
+R084,b,Mixing something with something,P,3,C,498,316,1,498-813
+R084,c,Moving object(s) around,S,1,B,349,34,1,349-382
+R085,a,Other,Q,1,A,57,51,2,57-66 179-219
+R085,b,Shuffling objects,N,2,C,418,188,1,418-605
+R085,c,Working on a computer,F,3,B,249,48,1,249-296
+R086,a,Putting something into something,P,1,C,41,149,2,41-113 170-245
+R086,b,Turning something off,S,2,A,273,37,1,273-309
+R086,c,Unplugging something from something,G,3,B,121,42,1,121-162
+R087,a,Taking something out of something,T,2,A,13,275,5,13-66 115-177 207-255 281-336 358-410
+R087,b,Folding something,K,1,B,418,488,1,418-905
+R087,c,Moving object(s) around,N,3,C,67,29,1,67-95
+R088,a,Putting something into something,J,1,C,192,258,2,192-304 525-669
+R088,b,Clapping hands,H,2,A,755,283,1,755-1037
+R088,c,Opening something,M,3,B,526,15,1,526-540
+R089,a,Putting something into something,V,3,B,142,215,2,142-180 195-370
+R089,b,Mixing something with something,T,2,A,384,388,1,384-771
+R089,c,Hitting something against/with something,Q,1,C,18,124,1,18-141
+R090,a,Putting something into something,M,2,B,119,147,2,119-192 401-473
+R090,b,Showing something to the camera,J,3,C,29,45,1,29-73
+R090,c,Mixing something with something,R,1,A,477,97,1,477-573
+R091,a,Tearing something into pieces,D,2,C,19,149,5,19-52 68-98 115-153 177-198 219-241
+R091,b,Moving object(s) around,F,3,A,253,59,1,253-311
+R091,c,Juggling something,V,1,B,456,172,1,456-627
+R092,a,Moving object(s) around,M,3,A,813,37,2,813-842 849-855
+R092,b,Pretending to write or draw on a piece of paper,Q,1,B,125,157,1,125-281
+R092,c,Showing something to the camera,F,2,C,468,108,1,468-575
+R093,a,Holding something in a state,N,3,A,497,82,2,497-524 543-596
+R093,b,Covering something with something,M,2,C,62,68,1,62-129
+R093,c,Showing something to the camera,P,1,B,312,132,1,312-443
+R094,a,Writing or drawing something on a piece of paper,D,3,B,110,310,4,110-202 233-278 304-363 372-482
+R094,b,Showing something to the camera,S,2,C,544,150,1,544-693
+R094,c,Moving object(s) around,G,1,A,830,14,1,830-843
+R095,a,Putting something into something,D,1,A,29,137,2,29-96 388-456
+R095,b,Hitting something against/with something,N,2,C,573,22,1,573-594
+R095,c,Holding something in a state,Q,3,B,287,30,1,287-316
+R096,a,Pretending to iron something,P,2,A,204,337,2,204-367 430-602
+R096,b,Unfolding something,S,3,B,58,132,1,58-189
+R096,c,Folding something,Z,1,C,367,64,1,367-430
+R097,a,Putting something into something,K,3,C,113,385,4,113-202 267-320 344-428 462-617
+R097,b,Closing something,T,2,A,665,49,1,665-713
+R097,c,Moving object(s) around,Q,1,B,0,85,1,0-84
+R098,a,Turning something on,Z,1,A,376,31,2,376-392 417-430
+R098,b,Tying something,S,3,C,186,159,1,186-344
+R098,c,Unplugging something from something,P,2,B,151,14,1,151-164
+R099,a,Putting something on top of something,Q,2,B,21,132,3,21-68 81-133 193-223
+R099,b,Trying to close something but something prevents that,V,1,A,257,165,1,257-421
+R099,c,Holding something in a state,L,3,C,52,27,1,52-78
+R100,a,Moving object(s) around,M,3,A,799,67,2,799-829 861-896
+R100,b,Turning something off,H,1,B,403,76,1,403-478
+R100,c,Turning something on,R,2,C,28,46,1,28-73
+R101,a,Putting something into something,V,3,A,62,122,3,62-107 197-221 486-536
+R101,b,Turning something on,M,2,B,556,81,1,556-636
+R101,c,Pretending to unplug something from something,J,1,C,267,75,1,267-341
+R102,a,Putting something into something,F,3,A,21,170,5,21-55 70-117 131-157 176-207 335-362
+R102,b,Trying to close something but something prevents that,H,2,B,388,206,1,388-593
+R102,c,Putting something on top of something,L,1,C,219,90,1,219-308
+R103,a,Putting something on top of something,S,1,A,226,141,3,226-288 304-331 344-393
+R103,b,Mixing something with something,V,2,C,690,130,1,690-819
+R103,c,Opening something,D,3,B,415,55,1,415-469
+R104,a,Putting something into something,V,3,B,152,316,4,152-264 297-375 378-468 615-647
+R104,b,Mixing something with something,K,1,A,664,102,1,664-765
+R104,c,Tearing something into pieces,M,2,C,39,100,1,39-138
+R105,a,Putting something into something,Z,1,B,57,173,3,57-68 186-258 266-353
+R105,b,Pretending to put something into something,L,3,A,419,45,1,419-463
+R105,c,Shuffling objects,M,2,C,108,61,1,108-168
+R106,a,Putting something into something,K,3,A,218,80,2,218-245 340-391
+R106,b,Mixing something with something,Q,1,C,632,158,1,632-789
+R106,c,Moving object(s) around,P,2,B,818,41,1,818-858
+R107,a,Putting something on top of something,F,3,A,108,161,5,108-142 177-207 237-261 297-318 332-379
+R107,b,Trying to close something but something prevents that,H,1,B,426,105,1,426-530
+R107,c,Holding something in a state,N,2,C,127,206,1,127-332
+R108,a,Putting something into something,Z,1,B,68,90,2,68-107 116-165
+R108,b,Putting something on top of something,H,2,C,178,51,1,178-228
+R108,c,Taking something out of something,T,3,A,235,20,1,235-254
+R109,a,Launching something,Q,1,A,94,81,3,94-123 172-195 244-270
+R109,b,Moving object(s) around,J,3,C,55,15,1,55-69
+R109,c,Putting something on top of something,F,2,B,6,34,1,6-39
+R110,a,Putting something on top of something,J,2,B,711,79,3,711-735 758-779 800-831
+R110,b,Holding something in a state,F,1,A,97,408,1,97-504
+R110,c,Showing something to the camera,T,3,C,545,166,1,545-710
+R111,a,Putting something into something,S,1,C,159,142,2,159-190 243-352
+R111,b,Hitting something against/with something,Q,3,B,104,38,1,104-141
+R111,c,Other,F,2,A,194,34,1,194-227
+R112,a,Pretending to put something into something,V,2,B,470,111,2,470-521 530-588
+R112,b,Closing something,T,1,A,751,301,1,751-1051
+R112,c,Opening something,Z,3,C,128,171,1,128-298
+R113,a,Launching something,K,1,B,397,88,2,397-430 467-520
+R113,b,Putting something on top of something,S,2,C,164,110,1,164-273
+R113,c,Holding something in a state,D,3,A,95,302,1,95-396
+R114,a,Moving object(s) around,T,2,A,674,42,2,674-685 782-811
+R114,b,Putting something on top of something,N,3,C,542,68,1,542-609
+R114,c,Trying to close something but something prevents that,L,1,B,639,97,1,639-735
+R115,a,Moving object(s) around,Q,1,B,35,115,2,35-49 495-594
+R115,b,Shuffling objects,V,2,C,603,284,1,603-886
+R115,c,Opening something,K,3,A,68,36,1,68-103
+R116,a,Turning something off,V,2,C,434,56,2,434-470 489-507
+R116,b,Unplugging something from something,D,3,B,326,87,1,326-412
+R116,c,Closing something,L,1,A,719,37,1,719-755
+R117,a,Writing or drawing something on a piece of paper,M,2,B,59,238,3,59-119 135-262 276-324
+R117,b,Showing something to the camera,H,3,A,369,110,1,369-478
+R117,c,Opening something,Q,1,C,4,23,1,4-26
+R118,a,Moving object(s) around,G,3,B,39,81,3,39-75 86-103 107-132
+R118,b,Turning something on,H,2,C,2,20,1,2-21
+R118,c,Turning something off,F,1,A,210,14,1,210-223
+R119,a,Mixing something with something,H,3,C,375,243,2,375-498 608-726
+R119,b,Opening something,T,1,B,44,45,1,44-88
+R119,c,Holding something in a state,J,2,A,201,198,1,201-398
+R120,a,Turning something on,R,1,B,299,53,2,299-311 606-645
+R120,b,Pouring something from something into something,Z,2,A,23,198,1,23-220
+R120,c,Mixing something with something,V,3,C,334,259,1,334-592
+R121,a,Putting something into something,K,1,C,449,236,2,449-531 565-717
+R121,b,Taking something out of something,V,2,A,332,15,1,332-346
+R121,c,Shuffling objects,H,3,B,50,260,1,50-309
+R122,a,Moving object(s) around,J,3,A,484,103,3,484-512 529-569 597-629
+R122,b,Clicking something,V,2,B,669,159,1,669-827
+R122,c,Showing something to the camera,F,1,C,284,169,1,284-452
+R123,a,Putting something on top of something,G,3,C,376,63,3,376-402 435-454 490-505
+R123,b,Showing something to the camera,Q,2,A,240,109,1,240-348
+R123,c,Covering something with something,F,1,B,204,36,1,204-239
+R124,a,Holding something in a state,G,1,C,633,34,2,633-659 670-676
+R124,b,Writing or drawing something on a piece of paper,S,3,A,118,239,1,118-356
+R124,c,Showing something to the camera,V,2,B,409,186,1,409-594
+R125,a,Covering something with something,R,1,C,81,248,2,81-214 224-337
+R125,b,Moving object(s) around,N,2,B,514,9,1,514-522
+R125,c,Pretending to cover something,F,3,A,368,59,1,368-426
+R126,a,Holding something in a state,N,2,B,167,333,2,167-255 632-875
+R126,b,Taking something out of something,J,1,C,86,49,1,86-134
+R126,c,Opening something,M,3,A,29,47,1,29-75
+R127,a,Putting something on top of something,L,2,A,64,226,4,64-113 201-241 316-399 473-523
+R127,b,Opening something,P,3,C,699,34,1,699-732
+R127,c,Trying to close something but something prevents that,K,1,B,538,146,1,538-683
+R128,a,Dropping something on top of something,D,2,A,16,68,2,16-50 518-550
+R128,b,Putting something into something,T,3,B,844,80,1,844-923
+R128,c,Launching something,G,1,C,257,28,1,257-284
+R129,a,Hitting something against/with something,N,3,C,39,46,3,39-64 70-77 85-96
+R129,b,Turning something on,L,2,A,0,25,1,0-24
+R129,c,Lifting something and placing it back down,S,1,B,214,44,1,214-257
+R130,a,Moving object(s) around,H,2,A,92,132,3,92-131 438-478 486-536
+R130,b,Mixing something with something,V,3,C,572,154,1,572-725
+R130,c,Turning something off,L,1,B,773,86,1,773-858
+R131,a,Pretending to put something into something,J,2,A,58,239,2,58-131 182-346
+R131,b,Pouring something from something into something,D,3,C,390,68,1,390-457
+R131,c,Mixing something with something,Q,1,B,465,77,1,465-541
+R132,a,Putting something into something,M,1,B,126,162,2,126-216 222-292
+R132,b,Rotating something,K,2,C,654,206,1,654-859
+R132,c,Mixing something with something,N,3,A,308,346,1,308-653
+R133,a,Moving object(s) around,M,2,C,223,107,2,223-317 363-374
+R133,b,Trying to close something but something prevents that,S,1,B,390,146,1,390-535
+R133,c,Holding something in a state,P,3,A,114,25,1,114-138
+R134,a,Putting something into something,S,2,C,90,157,2,90-158 320-407
+R134,b,Opening something,N,3,A,0,51,1,0-50
+R134,c,Taking something out of something,Z,1,B,69,17,1,69-85
+R135,a,Clapping hands,H,1,C,98,21,2,98-108 111-120
+R135,b,Pouring something from something into something,R,2,B,670,139,1,670-808
+R135,c,Mixing something with something,S,3,A,848,81,1,848-928
+R136,a,Rotating something,Q,2,C,84,162,2,84-223 363-384
+R136,b,Turning something off,R,1,A,559,19,1,559-577
+R136,c,Unplugging something from something,P,3,B,250,74,1,250-323
+R137,a,Putting something on top of something,D,2,A,226,79,3,226-257 279-302 317-339
+R137,b,Pretending to write or draw on a piece of paper,P,3,C,14,176,1,14-189
+R137,c,Holding something in a state,H,1,B,190,153,1,190-342
+R138,a,Moving object(s) around,Q,2,C,0,35,2,0-12 663-684
+R138,b,Shuffling objects,D,3,B,736,217,1,736-952
+R138,c,Pouring something from something into something,F,1,A,458,52,1,458-509
+R139,a,Writing or drawing something on a piece of paper,G,3,B,99,426,3,99-238 254-407 413-544
+R139,b,Showing something to the camera,Q,2,C,589,160,1,589-748
+R139,c,Opening something,S,1,A,0,44,1,0-43
+R140,a,Hitting something against/with something,D,1,B,239,312,2,239-478 671-742
+R140,b,Putting something into something,G,3,A,881,57,1,881-937
+R140,c,Turning something off,R,2,C,498,21,1,498-518
+R141,a,Putting something on top of something,D,2,C,797,72,2,797-838 899-928
+R141,b,Showing something to the camera,Z,1,B,524,166,1,524-689
+R141,c,Holding something in a state,K,3,A,511,214,1,511-724
+R142,a,Closing something,N,3,B,162,42,2,162-173 258-287
+R142,b,Holding something in a state,T,2,A,51,54,1,51-104
+R142,c,Putting something on top of something,Q,1,C,17,72,1,17-88
+R143,a,Putting something on top of something,F,2,B,478,218,3,478-622 651-698 737-761
+R143,b,Writing or drawing something on a piece of paper,Z,1,C,65,225,1,65-289
+R143,c,Showing something to the camera,K,3,A,299,139,1,299-437
+R144,a,Putting something on top of something,M,3,C,0,37,2,0-13 71-93
+R144,b,Moving object(s) around,F,2,A,104,175,1,104-278
+R144,c,Pushing something,H,1,B,116,27,1,116-142

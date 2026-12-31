@@ -1,0 +1,23 @@
+{
+ "videos": 160,
+ "raw_mask_checks": 2400,
+ "max_center_error_pixels": 0.0,
+ "min_axis_motion_pixels": 9.64641477004104,
+ "cells": {
+  "RDx": 20,
+  "LUx": 20,
+  "RUy": 20,
+  "LDy": 20,
+  "RUx": 20,
+  "RDy": 20,
+  "LDx": 20,
+  "LUy": 20
+ },
+ "prior_banks": 1677,
+ "previous_frame_hashes": 5130,
+ "min_fingerprint_distance": 0.3308641975308642,
+ "previous_reviewed_ids": 252,
+ "prior_id_overlap": 0,
+ "outline_inside": 160,
+ "archive": "5a81246005cfc2245bcd1f7e8fff41868963dfc3873e92bb810ea5f35a7cf8c0"
+}

@@ -1,0 +1,1706 @@
+﻿model,id,scene,arm,kind,frames,copies,answer,prediction,correct,strict,unparsed,capped,tool,via,reference_tool,requests,outcome,relaxed_prediction,relaxed
+claude,S01-08-1,S01,auto,code,8,1,YUVHSXMZ,NMZNFULA,0,0,0,0,GRID,function,FUSE,2,other operation GRID,NMZNFULA,0
+claude,S01-08-1,S01,frames,code,8,1,YUVHSXMZ,JVSNZYUA,0,0,0,0,direct,direct,FUSE,1,string mismatch,JVSNZYUA,0
+claude,S01-08-1,S01,grid,code,8,1,YUVHSXMZ,NMZNFULA,0,0,0,0,direct,direct,FUSE,1,string mismatch,NMZNFULA,0
+claude,S01-08-1,S01,required,code,8,1,YUVHSXMZ,NMZNFULA,0,0,0,0,GRID,function,FUSE,2,other operation GRID,NMZNFULA,0
+claude,S01-08-1,S01,single,code,8,1,YUVHSXMZ,DARKROOM,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,DARKROOM,0
+claude,S01-08-2,S01,frames,code,8,2,YUVHSXMZ,CIVILSZM,0,0,0,1,direct,direct,FUSE,1,output limit,CIVILSZM,0
+claude,S01-08-2,S01,grid,code,8,2,YUVHSXMZ,HYMNZVSM,0,0,0,0,direct,direct,FUSE,1,string mismatch,HYMNZVSM,0
+claude,S01-08-2,S01,menu,code,8,2,YUVHSXMZ,HYMNZVSM,0,0,0,0,GRID,text,FUSE,2,other operation GRID,HYMNZVSM,0
+claude,S01-08-2,S01,required,code,8,2,YUVHSXMZ,HYMNZVSM,0,0,0,0,GRID,function,FUSE,2,other operation GRID,HYMNZVSM,0
+claude,S01-08-2,S01,single,code,8,2,YUVHSXMZ,IBXMVFKQ,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,IBXMVFKQ,0
+claude,S01-16-1,S01,auto,code,16,1,YUVHSXMZ,NVZLAZNU,0,0,0,0,GRID,function,FUSE,2,other operation GRID,NVZLAZNU,0
+claude,S01-16-1,S01,frames,code,16,1,YUVHSXMZ,STARFALL,0,0,0,0,direct,direct,FUSE,1,string mismatch,STARFALL,0
+claude,S01-16-1,S01,grid,code,16,1,YUVHSXMZ,NVZLAZNU,0,0,0,0,direct,direct,FUSE,1,string mismatch,NVZLAZNU,0
+claude,S01-16-1,S01,menu,code,16,1,YUVHSXMZ,NVZLAZNU,0,0,0,0,GRID,text,FUSE,2,other operation GRID,NVZLAZNU,0
+claude,S01-16-1,S01,required,code,16,1,YUVHSXMZ,NVZLAZNU,0,0,0,0,GRID,function,FUSE,2,other operation GRID,NVZLAZNU,0
+claude,S01-16-1,S01,single,code,16,1,YUVHSXMZ,STARGATE,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,STARGATE,0
+claude,S01-16-2,S01,auto,code,16,2,YUVHSXMZ,STARDUST,0,0,0,0,GRID,function,FUSE,2,other operation GRID,STARDUST,0
+claude,S01-16-2,S01,frames,code,16,2,YUVHSXMZ,YULVSMTZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,YULVSMTZ,0
+claude,S01-16-2,S01,grid,code,16,2,YUVHSXMZ,STARDUST,0,0,0,0,direct,direct,FUSE,1,string mismatch,STARDUST,0
+claude,S01-16-2,S01,required,code,16,2,YUVHSXMZ,STARDUST,0,0,0,0,GRID,function,FUSE,2,other operation GRID,STARDUST,0
+claude,S01-16-2,S01,single,code,16,2,YUVHSXMZ,DARKROOM,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,DARKROOM,0
+claude,S02-08-1,S02,auto,code,8,1,AWTHGURY,FRAGMENT,0,0,0,0,GRID,function,FUSE,2,other operation GRID,FRAGMENT,0
+claude,S02-08-1,S02,frames,code,8,1,AWTHGURY,MULTIPLY,0,0,0,0,direct,direct,FUSE,1,string mismatch,MULTIPLY,0
+claude,S02-08-1,S02,grid,code,8,1,AWTHGURY,FRAGMENT,0,0,0,0,direct,direct,FUSE,1,string mismatch,FRAGMENT,0
+claude,S02-08-1,S02,required,code,8,1,AWTHGURY,FRAGMENT,0,0,0,0,GRID,function,FUSE,2,other operation GRID,FRAGMENT,0
+claude,S02-08-1,S02,single,code,8,1,AWTHGURY,MOONBEAM,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,MOONBEAM,0
+claude,S02-08-2,S02,auto,code,8,2,AWTHGURY,WATCHORD,0,0,0,0,GRID,function,FUSE,2,other operation GRID,WATCHORD,0
+claude,S02-08-2,S02,frames,code,8,2,AWTHGURY,MYTHCORP,0,0,0,0,direct,direct,FUSE,1,string mismatch,MYTHCORP,0
+claude,S02-08-2,S02,grid,code,8,2,AWTHGURY,WATCHORD,0,0,0,0,direct,direct,FUSE,1,string mismatch,WATCHORD,0
+claude,S02-08-2,S02,menu,code,8,2,AWTHGURY,WATCHORD,0,0,0,0,GRID,text,FUSE,2,other operation GRID,WATCHORD,0
+claude,S02-08-2,S02,required,code,8,2,AWTHGURY,WATCHORD,0,0,0,0,GRID,function,FUSE,2,other operation GRID,WATCHORD,0
+claude,S02-08-2,S02,single,code,8,2,AWTHGURY,AYTCBIRE,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,AYTCBIRE,0
+claude,S02-16-1,S02,auto,code,16,1,AWTHGURY,FLAGSHIP,0,0,0,0,GRID,function,FUSE,2,other operation GRID,FLAGSHIP,0
+claude,S02-16-1,S02,frames,code,16,1,AWTHGURY,MAVERICK,0,0,0,0,direct,direct,FUSE,1,string mismatch,MAVERICK,0
+claude,S02-16-1,S02,grid,code,16,1,AWTHGURY,FLAGSHIP,0,0,0,0,direct,direct,FUSE,1,string mismatch,FLAGSHIP,0
+claude,S02-16-1,S02,menu,code,16,1,AWTHGURY,FLAGSHIP,0,0,0,0,GRID,text,FUSE,2,other operation GRID,FLAGSHIP,0
+claude,S02-16-1,S02,required,code,16,1,AWTHGURY,FLAGSHIP,0,0,0,0,GRID,function,FUSE,2,other operation GRID,FLAGSHIP,0
+claude,S02-16-1,S02,single,code,16,1,AWTHGURY,RESOLVED,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,RESOLVED,0
+claude,S02-16-2,S02,auto,code,16,2,AWTHGURY,DOCUMENT,0,0,0,0,GRID,function,FUSE,2,other operation GRID,DOCUMENT,0
+claude,S02-16-2,S02,frames,code,16,2,AWTHGURY,MAVERICK,0,0,0,0,direct,direct,FUSE,1,string mismatch,MAVERICK,0
+claude,S02-16-2,S02,grid,code,16,2,AWTHGURY,DOCUMENT,0,0,0,0,direct,direct,FUSE,1,string mismatch,DOCUMENT,0
+claude,S02-16-2,S02,required,code,16,2,AWTHGURY,DOCUMENT,0,0,0,0,GRID,function,FUSE,2,other operation GRID,DOCUMENT,0
+claude,S02-16-2,S02,single,code,16,2,AWTHGURY,CHILDREN,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,CHILDREN,0
+claude,S03-08-1,S03,auto,code,8,1,RKVEHZYX,PKDLVZNI,0,0,0,0,GRID,function,FUSE,2,other operation GRID,PKDLVZNI,0
+claude,S03-08-1,S03,frames,code,8,1,RKVEHZYX,PKDVFZIL,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKDVFZIL,0
+claude,S03-08-1,S03,grid,code,8,1,RKVEHZYX,PKDLVZNI,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKDLVZNI,0
+claude,S03-08-1,S03,required,code,8,1,RKVEHZYX,PKDLVZNI,0,0,0,0,GRID,function,FUSE,2,other operation GRID,PKDLVZNI,0
+claude,S03-08-1,S03,single,code,8,1,RKVEHZYX,SPKYRZBN,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,SPKYRZBN,0
+claude,S03-08-2,S03,frames,code,8,2,RKVEHZYX,PKVENUZV,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKVENUZV,0
+claude,S03-08-2,S03,grid,code,8,2,RKVEHZYX,PKVEBUZY,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKVEBUZY,0
+claude,S03-08-2,S03,menu,code,8,2,RKVEHZYX,PKVEULZV,0,0,0,0,direct,direct,FUSE,1,direct answer with tools available,PKVEULZV,0
+claude,S03-08-2,S03,required,code,8,2,RKVEHZYX,PKVEBUZY,0,0,0,0,GRID,function,FUSE,2,other operation GRID,PKVEBUZY,0
+claude,S03-08-2,S03,single,code,8,2,RKVEHZYX,PKVEBIRL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,PKVEBIRL,0
+claude,S03-16-1,S03,auto,code,16,1,RKVEHZYX,FLAVOURS,0,0,0,0,GRID,function,FUSE,2,other operation GRID,FLAVOURS,0
+claude,S03-16-1,S03,frames,code,16,1,RKVEHZYX,KEYLIGHT,0,0,0,0,direct,direct,FUSE,1,string mismatch,KEYLIGHT,0
+claude,S03-16-1,S03,grid,code,16,1,RKVEHZYX,FLAVOURS,0,0,0,0,direct,direct,FUSE,1,string mismatch,FLAVOURS,0
+claude,S03-16-1,S03,menu,code,16,1,RKVEHZYX,FLAVOURS,0,0,0,0,GRID,text,FUSE,2,other operation GRID,FLAVOURS,0
+claude,S03-16-1,S03,required,code,16,1,RKVEHZYX,FLAVOURS,0,0,0,0,GRID,function,FUSE,2,other operation GRID,FLAVOURS,0
+claude,S03-16-1,S03,single,code,16,1,RKVEHZYX,BLACKOUT,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,BLACKOUT,0
+claude,S03-16-2,S03,auto,code,16,2,RKVEHZYX,KEYSTONE,0,0,0,0,GRID,function,FUSE,2,other operation GRID,KEYSTONE,0
+claude,S03-16-2,S03,frames,code,16,2,RKVEHZYX,NOVEMBER,0,0,0,0,direct,direct,FUSE,1,string mismatch,NOVEMBER,0
+claude,S03-16-2,S03,grid,code,16,2,RKVEHZYX,KEYSTONE,0,0,0,0,direct,direct,FUSE,1,string mismatch,KEYSTONE,0
+claude,S03-16-2,S03,single,code,16,2,RKVEHZYX,BQDVKPXR,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,BQDVKPXR,0
+claude,S04-08-1,S04,auto,code,8,1,TFEYWPND,PLANETAS,0,0,0,0,GRID,function,FUSE,2,other operation GRID,PLANETAS,0
+claude,S04-08-1,S04,frames,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,DIAMNLVA,0
+claude,S04-08-1,S04,grid,code,8,1,TFEYWPND,PLANETAS,0,0,0,0,direct,direct,FUSE,1,string mismatch,PLANETAS,0
+claude,S04-08-1,S04,menu,code,8,1,TFEYWPND,PLANETAS,0,0,0,0,GRID,text,FUSE,2,other operation GRID,PLANETAS,0
+claude,S04-08-1,S04,single,code,8,1,TFEYWPND,CARNIVAL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,CARNIVAL,0
+claude,S04-08-2,S04,auto,code,8,2,TFEYWPND,FIREWIND,0,0,0,0,GRID,function,FUSE,2,other operation GRID,FIREWIND,0
+claude,S04-08-2,S04,frames,code,8,2,TFEYWPND,TAILWIND,0,0,0,0,direct,direct,FUSE,1,string mismatch,TAILWIND,0
+claude,S04-08-2,S04,grid,code,8,2,TFEYWPND,FIREWIND,0,0,0,0,direct,direct,FUSE,1,string mismatch,FIREWIND,0
+claude,S04-08-2,S04,single,code,8,2,TFEYWPND,TIDALWNL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,TIDALWNL,0
+claude,S04-16-1,S04,auto,code,16,1,TFEYWPND,REVEALED,0,0,0,0,GRID,function,FUSE,2,other operation GRID,REVEALED,0
+claude,S04-16-1,S04,frames,code,16,1,TFEYWPND,CARNIVAL,0,0,0,0,direct,direct,FUSE,1,string mismatch,CARNIVAL,0
+claude,S04-16-1,S04,grid,code,16,1,TFEYWPND,REVEALED,0,0,0,0,direct,direct,FUSE,1,string mismatch,REVEALED,0
+claude,S04-16-1,S04,menu,code,16,1,TFEYWPND,REVEALED,0,0,0,0,GRID,text,FUSE,2,other operation GRID,REVEALED,0
+claude,S04-16-1,S04,single,code,16,1,TFEYWPND,CARNIVAL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,CARNIVAL,0
+claude,S04-16-2,S04,auto,code,16,2,TFEYWPND,BARNEYMA,0,0,0,0,GRID,function,FUSE,2,other operation GRID,BARNEYMA,0
+claude,S04-16-2,S04,frames,code,16,2,TFEYWPND,FEYNMANN,0,0,0,0,direct,direct,FUSE,1,string mismatch,FEYNMANN,0
+claude,S04-16-2,S04,grid,code,16,2,TFEYWPND,BARNEYMA,0,0,0,0,direct,direct,FUSE,1,string mismatch,BARNEYMA,0
+claude,S04-16-2,S04,required,code,16,2,TFEYWPND,BARNEYMA,0,0,0,0,GRID,function,FUSE,2,other operation GRID,BARNEYMA,0
+claude,S04-16-2,S04,single,code,16,2,TFEYWPND,MARININK,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,MARININK,0
+claude,S05-08-1,S05,auto,count,8,1,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-08-1,S05,frames,count,8,1,"5,4","4,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,6",0
+claude,S05-08-1,S05,fuse,count,8,1,"5,4","4,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,3",0
+claude,S05-08-1,S05,grid,count,8,1,"5,4","21,14",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"21,14",0
+claude,S05-08-1,S05,guided,count,8,1,"5,4","4,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-08-1,S05,menu,count,8,1,"5,4","6,7",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,7",0
+claude,S05-08-1,S05,native,count,8,1,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-08-1,S05,required,count,8,1,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-08-1,S05,single,count,8,1,"5,4","4,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,3",0
+claude,S05-08-2,S05,auto,count,8,2,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-08-2,S05,frames,count,8,2,"5,4","5,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,6",0
+claude,S05-08-2,S05,fuse,count,8,2,"5,4","4,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,3",0
+claude,S05-08-2,S05,grid,count,8,2,"5,4","9,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"9,6",0
+claude,S05-08-2,S05,guided,count,8,2,"5,4","4,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-08-2,S05,menu,count,8,2,"5,4","6,5",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,5",0
+claude,S05-08-2,S05,native,count,8,2,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-08-2,S05,required,count,8,2,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-08-2,S05,single,count,8,2,"5,4","4,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,5",0
+claude,S05-16-1,S05,auto,count,16,1,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-16-1,S05,frames,count,16,1,"5,4","5,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,8",0
+claude,S05-16-1,S05,fuse,count,16,1,"5,4","4,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,3",0
+claude,S05-16-1,S05,grid,count,16,1,"5,4","6,9",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"6,9",0
+claude,S05-16-1,S05,guided,count,16,1,"5,4","4,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-16-1,S05,menu,count,16,1,"5,4","6,5",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,5",0
+claude,S05-16-1,S05,native,count,16,1,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-16-1,S05,required,count,16,1,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-16-1,S05,single,count,16,1,"5,4","6,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"6,2",0
+claude,S05-16-2,S05,auto,count,16,2,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-16-2,S05,frames,count,16,2,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+claude,S05-16-2,S05,fuse,count,16,2,"5,4","4,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,3",0
+claude,S05-16-2,S05,grid,count,16,2,"5,4","17,21",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"17,21",0
+claude,S05-16-2,S05,guided,count,16,2,"5,4","4,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-16-2,S05,menu,count,16,2,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"4,4",0
+claude,S05-16-2,S05,native,count,16,2,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-16-2,S05,required,count,16,2,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S05-16-2,S05,single,count,16,2,"5,4","3,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,3",0
+claude,S06-08-1,S06,auto,count,8,1,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-08-1,S06,frames,count,8,1,"3,6","3,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,7",0
+claude,S06-08-1,S06,fuse,count,8,1,"3,6","3,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,5",0
+claude,S06-08-1,S06,grid,count,8,1,"3,6","6,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"6,10",0
+claude,S06-08-1,S06,guided,count,8,1,"3,6","3,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-08-1,S06,native,count,8,1,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-08-1,S06,required,count,8,1,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-08-1,S06,single,count,8,1,"3,6","2,7",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,7",0
+claude,S06-08-2,S06,auto,count,8,2,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-08-2,S06,frames,count,8,2,"3,6","4,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,6",0
+claude,S06-08-2,S06,fuse,count,8,2,"3,6","3,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,5",0
+claude,S06-08-2,S06,grid,count,8,2,"3,6","8,13",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"8,13",0
+claude,S06-08-2,S06,guided,count,8,2,"3,6","3,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-08-2,S06,menu,count,8,2,"3,6","3,7",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"3,7",0
+claude,S06-08-2,S06,native,count,8,2,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-08-2,S06,required,count,8,2,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-08-2,S06,single,count,8,2,"3,6","2,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,5",0
+claude,S06-16-1,S06,auto,count,16,1,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-16-1,S06,frames,count,16,1,"3,6","5,9",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,9",0
+claude,S06-16-1,S06,fuse,count,16,1,"3,6","3,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,5",0
+claude,S06-16-1,S06,grid,count,16,1,"3,6","9,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"9,7",0
+claude,S06-16-1,S06,guided,count,16,1,"3,6","3,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-16-1,S06,menu,count,16,1,"3,6","3,7",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"3,7",0
+claude,S06-16-1,S06,native,count,16,1,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-16-1,S06,required,count,16,1,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-16-1,S06,single,count,16,1,"3,6","1,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"1,4",0
+claude,S06-16-2,S06,auto,count,16,2,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-16-2,S06,frames,count,16,2,"3,6","3,9",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,9",0
+claude,S06-16-2,S06,fuse,count,16,2,"3,6","3,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,5",0
+claude,S06-16-2,S06,grid,count,16,2,"3,6","13,13",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"13,13",0
+claude,S06-16-2,S06,guided,count,16,2,"3,6","3,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-16-2,S06,menu,count,16,2,"3,6","4,9",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"4,9",0
+claude,S06-16-2,S06,native,count,16,2,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-16-2,S06,required,count,16,2,"3,6","3,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,5",0
+claude,S06-16-2,S06,single,count,16,2,"3,6","3,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,3",0
+claude,S07-08-1,S07,auto,count,8,1,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-08-1,S07,frames,count,8,1,"6,5","5,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,6",0
+claude,S07-08-1,S07,fuse,count,8,1,"6,5","4,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,3",0
+claude,S07-08-1,S07,grid,count,8,1,"6,5","21,17",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"21,17",0
+claude,S07-08-1,S07,guided,count,8,1,"6,5","4,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-08-1,S07,menu,count,8,1,"6,5","5,5",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"5,5",0
+claude,S07-08-1,S07,native,count,8,1,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-08-1,S07,required,count,8,1,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-08-1,S07,single,count,8,1,"6,5","3,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,5",0
+claude,S07-08-2,S07,auto,count,8,2,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-08-2,S07,frames,count,8,2,"6,5","7,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"7,6",0
+claude,S07-08-2,S07,fuse,count,8,2,"6,5","4,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,3",0
+claude,S07-08-2,S07,grid,count,8,2,"6,5","7,13",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"7,13",0
+claude,S07-08-2,S07,guided,count,8,2,"6,5","4,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-08-2,S07,menu,count,8,2,"6,5","6,6",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,6",0
+claude,S07-08-2,S07,native,count,8,2,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-08-2,S07,required,count,8,2,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-08-2,S07,single,count,8,2,"6,5","4,6",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,6",0
+claude,S07-16-1,S07,auto,count,16,1,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-16-1,S07,frames,count,16,1,"6,5","5,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,6",0
+claude,S07-16-1,S07,fuse,count,16,1,"6,5","4,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,3",0
+claude,S07-16-1,S07,grid,count,16,1,"6,5","21,19",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"21,19",0
+claude,S07-16-1,S07,guided,count,16,1,"6,5","4,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-16-1,S07,menu,count,16,1,"6,5","5,5",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"5,5",0
+claude,S07-16-1,S07,native,count,16,1,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-16-1,S07,required,count,16,1,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-16-1,S07,single,count,16,1,"6,5","2,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,4",0
+claude,S07-16-2,S07,auto,count,16,2,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-16-2,S07,frames,count,16,2,"6,5","5,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,6",0
+claude,S07-16-2,S07,fuse,count,16,2,"6,5","4,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,3",0
+claude,S07-16-2,S07,grid,count,16,2,"6,5","21,18",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"21,18",0
+claude,S07-16-2,S07,guided,count,16,2,"6,5","4,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-16-2,S07,menu,count,16,2,"6,5","6,6",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,6",0
+claude,S07-16-2,S07,native,count,16,2,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-16-2,S07,required,count,16,2,"6,5","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+claude,S07-16-2,S07,single,count,16,2,"6,5","4,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,3",0
+claude,S08-08-1,S08,frames,count,8,1,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+claude,S08-08-1,S08,grid,count,8,1,"4,3","7,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"7,4",0
+claude,S08-08-1,S08,menu,count,8,1,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"3,3",0
+claude,S08-08-1,S08,single,count,8,1,"4,3","2,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,2",0
+claude,S08-08-2,S08,frames,count,8,2,"4,3","5,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,4",0
+claude,S08-08-2,S08,grid,count,8,2,"4,3","10,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,6",0
+claude,S08-08-2,S08,menu,count,8,2,"4,3","6,3",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,3",0
+claude,S08-08-2,S08,single,count,8,2,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,3",0
+claude,S08-16-1,S08,frames,count,16,1,"4,3","6,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"6,4",0
+claude,S08-16-1,S08,grid,count,16,1,"4,3","10,11",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,11",0
+claude,S08-16-1,S08,menu,count,16,1,"4,3","5,3",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"5,3",0
+claude,S08-16-1,S08,single,count,16,1,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,2",0
+claude,S08-16-2,S08,frames,count,16,2,"4,3","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+claude,S08-16-2,S08,grid,count,16,2,"4,3","22,14",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"22,14",0
+claude,S08-16-2,S08,menu,count,16,2,"4,3","6,4",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,4",0
+claude,S08-16-2,S08,single,count,16,2,"4,3","1,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"1,2",0
+claude,T01-0,T01,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T01-0,T01,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+claude,T01-0,T01,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T01-0,T01,guided,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+claude,T01-0,T01,menu,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+claude,T01-0,T01,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+claude,T02-0,T02,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+claude,T02-0,T02,menu,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+claude,T02-0,T02,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+claude,T02-1,T02,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T03-1,T03,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T03-1,T03,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+claude,T03-1,T03,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T03-1,T03,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+claude,T04-0,T04,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T04-1,T04,frames,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+claude,T04-1,T04,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+claude,T04-1,T04,grid,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+claude,T04-1,T04,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+claude,T05-0,T05,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T05-0,T05,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+claude,T05-0,T05,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T05-0,T05,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+claude,T05-1,T05,auto,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+claude,T05-1,T05,native,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+claude,T05-1,T05,required,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+claude,T06-0,T06,auto,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+claude,T06-0,T06,native,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+claude,T06-0,T06,required,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+claude,T06-0,T06,single,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+claude,T06-1,T06,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+claude,T06-1,T06,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T07-1,T07,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T07-1,T07,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+claude,T07-1,T07,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+claude,T07-1,T07,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+claude,T07-1,T07,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+claude,T08-1,T08,auto,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+claude,T08-1,T08,frames,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+claude,T08-1,T08,fuse,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+claude,T08-1,T08,guided,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+claude,T08-1,T08,native,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+claude,T08-1,T08,required,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,S01-08-1,S01,frames,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S01-08-1,S01,grid,code,8,1,YUVHSXMZ,WXYZUVWX,0,0,0,0,direct,direct,FUSE,1,string mismatch,WXYZUVWX,0
+gemini,S01-08-1,S01,single,code,8,1,YUVHSXMZ,DEJAZELA,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,DEJAZELA,0
+gemini,S01-08-1,S01,video,code,8,1,YUVHSXMZ,UNIVERSE,0,0,0,0,direct,direct,FUSE,1,string mismatch,UNIVERSE,0
+gemini,S01-08-2,S01,frames,code,8,2,YUVHSXMZ,UVLRSWNZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,UVLRSWNZ,0
+gemini,S01-08-2,S01,grid,code,8,2,YUVHSXMZ,UVWSMZUV,0,0,0,0,direct,direct,FUSE,1,string mismatch,UVWSMZUV,0
+gemini,S01-08-2,S01,required,code,8,2,YUVHSXMZ,RTPZJMWQ,0,0,0,0,SUM,function,FUSE,2,other operation SUM,RTPZJMWQ,0
+gemini,S01-08-2,S01,single,code,8,2,YUVHSXMZ,HOXONVKY,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,HOXONVKY,0
+gemini,S01-08-2,S01,video,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S01-16-1,S01,auto,code,16,1,YUVHSXMZ,ZXYVUSTW,0,0,0,0,GRID,function,FUSE,2,other operation GRID,ZXYVUSTW,0
+gemini,S01-16-1,S01,frames,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S01-16-1,S01,grid,code,16,1,YUVHSXMZ,WJNXUNYQ,0,0,0,0,direct,direct,FUSE,1,string mismatch,WJNXUNYQ,0
+gemini,S01-16-1,S01,single,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S01-16-1,S01,video,code,16,1,YUVHSXMZ,NYVZLUKJ,0,0,0,0,direct,direct,FUSE,1,string mismatch,NYVZLUKJ,0
+gemini,S01-16-2,S01,auto,code,16,2,YUVHSXMZ,BLCKMASK,0,0,0,0,TRACK,function,FUSE,2,other operation TRACK,BLCKMASK,0
+gemini,S01-16-2,S01,frames,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S01-16-2,S01,grid,code,16,2,YUVHSXMZ,WSKRTVYZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,WSKRTVYZ,0
+gemini,S01-16-2,S01,single,code,16,2,YUVHSXMZ,NIVLUUUR,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,NIVLUUUR,0
+gemini,S01-16-2,S01,video,code,16,2,YUVHSXMZ,YURSMVIZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,YURSMVIZ,0
+gemini,S02-08-1,S02,auto,code,8,1,AWTHGURY,MCRWUVTQ,0,0,0,0,GRID,function,FUSE,2,other operation GRID,MCRWUVTQ,0
+gemini,S02-08-1,S02,frames,code,8,1,AWTHGURY,AUTOMATA,0,0,0,0,direct,direct,FUSE,1,string mismatch,AUTOMATA,0
+gemini,S02-08-1,S02,grid,code,8,1,AWTHGURY,WSTGZKYQ,0,0,0,0,direct,direct,FUSE,1,string mismatch,WSTGZKYQ,0
+gemini,S02-08-1,S02,single,code,8,1,AWTHGURY,AUTOBOTZ,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,AUTOBOTZ,0
+gemini,S02-08-1,S02,video,code,8,1,AWTHGURY,MQUVAMVN,0,0,0,0,direct,direct,FUSE,1,string mismatch,MQUVAMVN,0
+gemini,S02-08-2,S02,frames,code,8,2,AWTHGURY,WATCHOUT,0,0,0,0,direct,direct,FUSE,1,string mismatch,WATCHOUT,0
+gemini,S02-08-2,S02,grid,code,8,2,AWTHGURY,AWESOMEU,0,0,0,0,direct,direct,FUSE,1,string mismatch,AWESOMEU,0
+gemini,S02-08-2,S02,single,code,8,2,AWTHGURY,AWITCHER,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,AWITCHER,0
+gemini,S02-08-2,S02,video,code,8,2,AWTHGURY,AWITCHBY,0,0,0,0,direct,direct,FUSE,1,string mismatch,AWITCHBY,0
+gemini,S02-16-1,S02,frames,code,16,1,AWTHGURY,AUTOMATA,0,0,0,0,direct,direct,FUSE,1,string mismatch,AUTOMATA,0
+gemini,S02-16-1,S02,grid,code,16,1,AWTHGURY,JOULECOW,0,0,0,0,direct,direct,FUSE,1,string mismatch,JOULECOW,0
+gemini,S02-16-1,S02,single,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S02-16-1,S02,video,code,16,1,AWTHGURY,MAJESTIC,0,0,0,0,direct,direct,FUSE,1,string mismatch,MAJESTIC,0
+gemini,S02-16-2,S02,frames,code,16,2,AWTHGURY,FLUIDITY,0,0,0,0,direct,direct,FUSE,1,string mismatch,FLUIDITY,0
+gemini,S02-16-2,S02,grid,code,16,2,AWTHGURY,ZNQUZFTW,0,0,0,0,direct,direct,FUSE,1,string mismatch,ZNQUZFTW,0
+gemini,S02-16-2,S02,single,code,16,2,AWTHGURY,QUIDVIDV,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,QUIDVIDV,0
+gemini,S02-16-2,S02,video,code,16,2,AWTHGURY,FAVOURIT,0,0,0,0,direct,direct,FUSE,1,string mismatch,FAVOURIT,0
+gemini,S03-08-1,S03,auto,code,8,1,RKVEHZYX,PKYQMWFZ,0,0,0,0,GRID,function,FUSE,2,other operation GRID,PKYQMWFZ,0
+gemini,S03-08-1,S03,frames,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S03-08-1,S03,grid,code,8,1,RKVEHZYX,PKMYEZKZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKMYEZKZ,0
+gemini,S03-08-1,S03,single,code,8,1,RKVEHZYX,WPKVXUCC,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,WPKVXUCC,0
+gemini,S03-08-1,S03,video,code,8,1,RKVEHZYX,RKYNLBLZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,RKYNLBLZ,0
+gemini,S03-08-2,S03,frames,code,8,2,RKVEHZYX,PKYHZUXY,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKYHZUXY,0
+gemini,S03-08-2,S03,grid,code,8,2,RKVEHZYX,PKYVZNWX,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKYVZNWX,0
+gemini,S03-08-2,S03,single,code,8,2,RKVEHZYX,DPKYEWCV,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,DPKYEWCV,0
+gemini,S03-08-2,S03,video,code,8,2,RKVEHZYX,RKVZUTZK,0,0,0,0,direct,direct,FUSE,1,string mismatch,RKVZUTZK,0
+gemini,S03-16-1,S03,frames,code,16,1,RKVEHZYX,DUCKLING,0,0,0,0,direct,direct,FUSE,1,string mismatch,DUCKLING,0
+gemini,S03-16-1,S03,grid,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S03-16-1,S03,single,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S03-16-1,S03,video,code,16,1,RKVEHZYX,OUNTAINL,0,0,0,0,direct,direct,FUSE,1,string mismatch,OUNTAINL,0
+gemini,S03-16-2,S03,frames,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S03-16-2,S03,grid,code,16,2,RKVEHZYX,KHFNTKFV,0,0,0,0,direct,direct,FUSE,1,string mismatch,KHFNTKFV,0
+gemini,S03-16-2,S03,single,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S03-16-2,S03,video,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gemini,S04-08-1,S04,frames,code,8,1,TFEYWPND,PULWANDA,0,0,0,0,direct,direct,FUSE,1,string mismatch,PULWANDA,0
+gemini,S04-08-1,S04,grid,code,8,1,TFEYWPND,PEACEMAK,0,0,0,0,direct,direct,FUSE,1,string mismatch,PEACEMAK,0
+gemini,S04-08-1,S04,single,code,8,1,TFEYWPND,PLAYLAND,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,PLAYLAND,0
+gemini,S04-08-1,S04,video,code,8,1,TFEYWPND,PRIVATEL,0,0,0,0,direct,direct,FUSE,1,string mismatch,PRIVATEL,0
+gemini,S04-08-2,S04,frames,code,8,2,TFEYWPND,PLAYWIND,0,0,0,0,direct,direct,FUSE,1,string mismatch,PLAYWIND,0
+gemini,S04-08-2,S04,grid,code,8,2,TFEYWPND,WKWKJWKP,0,0,0,0,direct,direct,FUSE,1,string mismatch,WKWKJWKP,0
+gemini,S04-08-2,S04,single,code,8,2,TFEYWPND,TIMELINE,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,TIMELINE,0
+gemini,S04-08-2,S04,video,code,8,2,TFEYWPND,PLAYWIND,0,0,0,0,direct,direct,FUSE,1,string mismatch,PLAYWIND,0
+gemini,S04-16-1,S04,frames,code,16,1,TFEYWPND,RANDOMIX,0,0,0,0,direct,direct,FUSE,1,string mismatch,RANDOMIX,0
+gemini,S04-16-1,S04,grid,code,16,1,TFEYWPND,MINTLEAF,0,0,0,0,direct,direct,FUSE,1,string mismatch,MINTLEAF,0
+gemini,S04-16-1,S04,single,code,16,1,TFEYWPND,DEADLINE,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,DEADLINE,0
+gemini,S04-16-1,S04,video,code,16,1,TFEYWPND,GWMVHNLI,0,0,0,0,direct,direct,FUSE,1,string mismatch,GWMVHNLI,0
+gemini,S04-16-2,S04,frames,code,16,2,TFEYWPND,TOWINDIR,0,0,0,0,direct,direct,FUSE,1,string mismatch,TOWINDIR,0
+gemini,S04-16-2,S04,grid,code,16,2,TFEYWPND,GKYVWMND,0,0,0,0,direct,direct,FUSE,1,string mismatch,GKYVWMND,0
+gemini,S04-16-2,S04,single,code,16,2,TFEYWPND,SEAWORLD,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,SEAWORLD,0
+gemini,S04-16-2,S04,video,code,16,2,TFEYWPND,KEYBOARD,0,0,0,0,direct,direct,FUSE,1,string mismatch,KEYBOARD,0
+gemini,S05-08-1,S05,auto,count,8,1,"5,4","23,28",0,0,0,0,SUM,function,COMPONENTS,2,other operation SUM,"23,28",0
+gemini,S05-08-1,S05,frames,count,8,1,"5,4","11,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"11,10",0
+gemini,S05-08-1,S05,fuse,count,8,1,"5,4","5,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,3",0
+gemini,S05-08-1,S05,grid,count,8,1,"5,4","11,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"11,10",0
+gemini,S05-08-1,S05,menu,count,8,1,"5,4","5,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S05-08-1,S05,required,count,8,1,"5,4","24,28",0,0,0,0,SUM,function,COMPONENTS,2,other operation SUM,"24,28",0
+gemini,S05-08-1,S05,single,count,8,1,"5,4","4,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,3",0
+gemini,S05-08-1,S05,video,count,8,1,"5,4","5,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,6",0
+gemini,S05-08-2,S05,frames,count,8,2,"5,4","10,9",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,9",0
+gemini,S05-08-2,S05,fuse,count,8,2,"5,4","5,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,3",0
+gemini,S05-08-2,S05,grid,count,8,2,"5,4","23,17",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"23,17",0
+gemini,S05-08-2,S05,guided,count,8,2,"5,4","5,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S05-08-2,S05,menu,count,8,2,"5,4","5,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S05-08-2,S05,single,count,8,2,"5,4","7,6",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"7,6",0
+gemini,S05-16-1,S05,auto,count,16,1,"5,4","22,31",0,0,0,0,SUM,function,COMPONENTS,2,other operation SUM,"22,31",0
+gemini,S05-16-1,S05,frames,count,16,1,"5,4","14,14",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"14,14",0
+gemini,S05-16-1,S05,fuse,count,16,1,"5,4","5,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,3",0
+gemini,S05-16-1,S05,grid,count,16,1,"5,4","19,19",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"19,19",0
+gemini,S05-16-1,S05,guided,count,16,1,"5,4","5,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S05-16-1,S05,menu,count,16,1,"5,4","5,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S05-16-1,S05,native,count,16,1,"5,4","5,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S05-16-1,S05,required,count,16,1,"5,4","5,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S05-16-1,S05,single,count,16,1,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,4",0
+gemini,S05-16-1,S05,video,count,16,1,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+gemini,S05-16-2,S05,frames,count,16,2,"5,4","26,17",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"26,17",0
+gemini,S05-16-2,S05,fuse,count,16,2,"5,4","5,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,3",0
+gemini,S05-16-2,S05,grid,count,16,2,"5,4","17,16",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"17,16",0
+gemini,S05-16-2,S05,guided,count,16,2,"5,4","5,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S05-16-2,S05,menu,count,16,2,"5,4","5,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S05-16-2,S05,required,count,16,2,"5,4","39,52",0,0,0,0,SUM,function,COMPONENTS,2,other operation SUM,"39,52",0
+gemini,S05-16-2,S05,video,count,16,2,"5,4","5,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,7",0
+gemini,S06-08-1,S06,frames,count,8,1,"3,6","3,14",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,14",0
+gemini,S06-08-1,S06,grid,count,8,1,"3,6","6,20",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"6,20",0
+gemini,S06-08-1,S06,native,count,8,1,"3,6","4,7",0,0,0,0,COMPONENTS,function,COMPONENTS,2,wrong after COMPONENTS,"4,7",0
+gemini,S06-08-1,S06,single,count,8,1,"3,6","2,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,5",0
+gemini,S06-08-1,S06,video,count,8,1,"3,6","4,9",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,9",0
+gemini,S06-08-2,S06,frames,count,8,2,"3,6","3,13",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,13",0
+gemini,S06-08-2,S06,grid,count,8,2,"3,6","11,21",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"11,21",0
+gemini,S06-08-2,S06,single,count,8,2,"3,6","5,8",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"5,8",0
+gemini,S06-08-2,S06,video,count,8,2,"3,6","3,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,10",0
+gemini,S06-16-1,S06,frames,count,16,1,"3,6","2,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,5",0
+gemini,S06-16-1,S06,grid,count,16,1,"3,6","11,18",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"11,18",0
+gemini,S06-16-1,S06,single,count,16,1,"3,6","1,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"1,4",0
+gemini,S06-16-1,S06,video,count,16,1,"3,6","5,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,5",0
+gemini,S06-16-2,S06,frames,count,16,2,"3,6","4,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,6",0
+gemini,S06-16-2,S06,grid,count,16,2,"3,6","16,16",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"16,16",0
+gemini,S06-16-2,S06,single,count,16,2,"3,6","3,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,5",0
+gemini,S06-16-2,S06,video,count,16,2,"3,6","2,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,8",0
+gemini,S07-08-1,S07,auto,count,8,1,"6,5","28,34",0,0,0,0,SUM,function,COMPONENTS,2,other operation SUM,"28,34",0
+gemini,S07-08-1,S07,frames,count,8,1,"6,5","12,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,8",0
+gemini,S07-08-1,S07,fuse,count,8,1,"6,5","5,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,5",0
+gemini,S07-08-1,S07,grid,count,8,1,"6,5","15,16",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"15,16",0
+gemini,S07-08-1,S07,guided,count,8,1,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+gemini,S07-08-1,S07,menu,count,8,1,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+gemini,S07-08-1,S07,native,count,8,1,"6,5","5,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"5,5",0
+gemini,S07-08-1,S07,single,count,8,1,"6,5","2,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,4",0
+gemini,S07-08-1,S07,video,count,8,1,"6,5","4,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,5",0
+gemini,S07-08-2,S07,frames,count,8,2,"6,5","7,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"7,6",0
+gemini,S07-08-2,S07,fuse,count,8,2,"6,5","5,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,5",0
+gemini,S07-08-2,S07,grid,count,8,2,"6,5","15,16",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"15,16",0
+gemini,S07-08-2,S07,guided,count,8,2,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+gemini,S07-08-2,S07,menu,count,8,2,"6,5","5,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,4",0
+gemini,S07-08-2,S07,single,count,8,2,"6,5","6,7",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"6,7",0
+gemini,S07-08-2,S07,video,count,8,2,"6,5","8,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"8,7",0
+gemini,S07-16-1,S07,fuse,count,16,1,"6,5","5,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,4",0
+gemini,S07-16-1,S07,grid,count,16,1,"6,5","18,17",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"18,17",0
+gemini,S07-16-1,S07,menu,count,16,1,"6,5","6,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"6,4",0
+gemini,S07-16-1,S07,native,count,16,1,"6,5","5,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"5,5",0
+gemini,S07-16-1,S07,single,count,16,1,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+gemini,S07-16-1,S07,video,count,16,1,"6,5","12,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,6",0
+gemini,S07-16-2,S07,frames,count,16,2,"6,5","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+gemini,S07-16-2,S07,fuse,count,16,2,"6,5","5,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,5",0
+gemini,S07-16-2,S07,grid,count,16,2,"6,5","38,38",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"38,38",0
+gemini,S07-16-2,S07,guided,count,16,2,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+gemini,S07-16-2,S07,menu,count,16,2,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+gemini,S07-16-2,S07,native,count,16,2,"6,5","5,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"5,5",0
+gemini,S07-16-2,S07,required,count,16,2,"6,5","5,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"5,4",0
+gemini,S07-16-2,S07,single,count,16,2,"6,5","3,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,3",0
+gemini,S07-16-2,S07,video,count,16,2,"6,5","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+gemini,S08-08-1,S08,frames,count,8,1,"4,3","3,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,6",0
+gemini,S08-08-1,S08,grid,count,8,1,"4,3","16,14",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"16,14",0
+gemini,S08-08-1,S08,required,count,8,1,"4,3","18,11",0,0,0,0,SUM,function,COMPONENTS,2,other operation SUM,"18,11",0
+gemini,S08-08-1,S08,single,count,8,1,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,2",0
+gemini,S08-08-1,S08,video,count,8,1,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+gemini,S08-08-2,S08,frames,count,8,2,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+gemini,S08-08-2,S08,fuse,count,8,2,"4,3","5,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,3",0
+gemini,S08-08-2,S08,grid,count,8,2,"4,3","14,14",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"14,14",0
+gemini,S08-08-2,S08,single,count,8,2,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,4",0
+gemini,S08-08-2,S08,video,count,8,2,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+gemini,S08-16-1,S08,auto,count,16,1,"4,3","20,14",0,0,0,0,SUM,function,COMPONENTS,2,other operation SUM,"20,14",0
+gemini,S08-16-1,S08,frames,count,16,1,"4,3","5,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,6",0
+gemini,S08-16-1,S08,grid,count,16,1,"4,3","16,14",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"16,14",0
+gemini,S08-16-1,S08,single,count,16,1,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,2",0
+gemini,S08-16-1,S08,video,count,16,1,"4,3","5,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,4",0
+gemini,S08-16-2,S08,frames,count,16,2,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+gemini,S08-16-2,S08,grid,count,16,2,"4,3","14,14",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"14,14",0
+gemini,S08-16-2,S08,menu,count,16,2,"4,3","5,3",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,3",0
+gemini,S08-16-2,S08,single,count,16,2,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,3",0
+gemini,S08-16-2,S08,video,count,16,2,"4,3","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+gemini,T01-0,T01,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T01-0,T01,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gemini,T01-0,T01,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T01-0,T01,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gemini,T01-1,T01,auto,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T01-1,T01,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+gemini,T01-1,T01,guided,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T01-1,T01,menu,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T01-1,T01,native,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T01-1,T01,required,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T02-0,T02,auto,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T02-0,T02,frames,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gemini,T02-0,T02,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+gemini,T02-0,T02,guided,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T02-0,T02,menu,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T02-0,T02,native,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T02-0,T02,required,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T02-1,T02,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T03-0,T03,auto,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T03-0,T03,guided,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T03-0,T03,menu,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T03-0,T03,native,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T03-0,T03,required,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T03-1,T03,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T03-1,T03,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gemini,T03-1,T03,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T03-1,T03,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gemini,T04-0,T04,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gemini,T04-1,T04,auto,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T04-1,T04,frames,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gemini,T04-1,T04,guided,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T04-1,T04,menu,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T04-1,T04,native,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T04-1,T04,required,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T04-1,T04,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+gemini,T05-0,T05,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T05-0,T05,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gemini,T05-0,T05,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T05-0,T05,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gemini,T05-1,T05,auto,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T05-1,T05,guided,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T05-1,T05,menu,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T05-1,T05,native,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T05-1,T05,required,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T06-0,T06,auto,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T06-0,T06,frames,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gemini,T06-0,T06,guided,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T06-0,T06,menu,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T06-0,T06,native,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T06-0,T06,required,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T06-1,T06,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gemini,T06-1,T06,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T06-1,T06,video,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T07-0,T07,auto,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T07-0,T07,guided,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T07-0,T07,menu,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T07-0,T07,native,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T07-0,T07,required,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T07-1,T07,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T07-1,T07,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gemini,T07-1,T07,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T07-1,T07,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gemini,T08-0,T08,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T08-0,T08,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gemini,T08-1,T08,auto,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T08-1,T08,grid,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gemini,T08-1,T08,guided,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T08-1,T08,menu,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+gemini,T08-1,T08,native,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gemini,T08-1,T08,required,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,S01-08-1,S01,frames,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S01-08-1,S01,grid,code,8,1,YUVHSXMZ,HAZYJUMP,0,0,0,0,direct,direct,FUSE,1,string mismatch,HAZYJUMP,0
+gpt,S01-08-1,S01,menu,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S01-08-1,S01,required,code,8,1,YUVHSXMZ,SYNTAXYY,0,0,0,0,GRID,function,FUSE,2,other operation GRID,SYNTAXYY,0
+gpt,S01-08-1,S01,single,code,8,1,YUVHSXMZ,NINETEEN,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,NINETEEN,0
+gpt,S01-08-2,S01,frames,code,8,2,YUVHSXMZ,VIVISAMZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,VIVISAMZ,0
+gpt,S01-08-2,S01,grid,code,8,2,YUVHSXMZ,HAXISYVM,0,0,0,0,direct,direct,FUSE,1,string mismatch,HAXISYVM,0
+gpt,S01-08-2,S01,guided,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S01-08-2,S01,menu,code,8,2,YUVHSXMZ,UVMYSMIY,0,0,0,0,direct,direct,FUSE,1,direct answer with tools available,UVMYSMIY,0
+gpt,S01-08-2,S01,required,code,8,2,YUVHSXMZ,?,0,0,1,0,TRACK,function,FUSE,2,unparsed response,?,0
+gpt,S01-08-2,S01,single,code,8,2,YUVHSXMZ,HAXXHAXX,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,HAXXHAXX,0
+gpt,S01-16-1,S01,auto,code,16,1,YUVHSXMZ,UNREADAB,0,0,0,0,TRACK,function,FUSE,2,other operation TRACK,UNREADAB,0
+gpt,S01-16-1,S01,frames,code,16,1,YUVHSXMZ,JAVASCRI,0,0,0,0,direct,direct,FUSE,1,string mismatch,JAVASCRI,0
+gpt,S01-16-1,S01,grid,code,16,1,YUVHSXMZ,ZVSMZVSM,0,0,0,0,direct,direct,FUSE,1,string mismatch,ZVSMZVSM,0
+gpt,S01-16-1,S01,required,code,16,1,YUVHSXMZ,UNREADAB,0,0,0,0,TRACK,function,FUSE,2,other operation TRACK,UNREADAB,0
+gpt,S01-16-1,S01,single,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S01-16-2,S01,frames,code,16,2,YUVHSXMZ,VMSNZYUI,0,0,0,0,direct,direct,FUSE,1,string mismatch,VMSNZYUI,0
+gpt,S01-16-2,S01,grid,code,16,2,YUVHSXMZ,MNZSYVNZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,MNZSYVNZ,0
+gpt,S01-16-2,S01,guided,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S01-16-2,S01,required,code,16,2,YUVHSXMZ,MNZVJYRS,0,0,0,0,GRID,function,FUSE,2,other operation GRID,MNZVJYRS,0
+gpt,S01-16-2,S01,single,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S02-08-1,S02,auto,code,8,1,AWTHGURY,UNABLETO,0,0,0,0,TRACK,function,FUSE,2,other operation TRACK,UNABLETO,0
+gpt,S02-08-1,S02,frames,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S02-08-1,S02,grid,code,8,1,AWTHGURY,WHTWAVNR,0,0,0,0,direct,direct,FUSE,1,string mismatch,WHTWAVNR,0
+gpt,S02-08-1,S02,menu,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S02-08-1,S02,required,code,8,1,AWTHGURY,WITRAHNR,0,0,0,0,GRID,function,FUSE,2,other operation GRID,WITRAHNR,0
+gpt,S02-08-1,S02,single,code,8,1,AWTHGURY,APCUPDOG,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,APCUPDOG,0
+gpt,S02-08-2,S02,frames,code,8,2,AWTHGURY,WHITHYRN,0,0,0,0,direct,direct,FUSE,1,string mismatch,WHITHYRN,0
+gpt,S02-08-2,S02,grid,code,8,2,AWTHGURY,WATCHOUT,0,0,0,0,direct,direct,FUSE,1,string mismatch,WATCHOUT,0
+gpt,S02-08-2,S02,guided,code,8,2,AWTHGURY,WTHOURAY,0,0,0,0,direct,direct,FUSE,1,direct answer with tools available,WTHOURAY,0
+gpt,S02-08-2,S02,menu,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S02-08-2,S02,required,code,8,2,AWTHGURY,WHATSUPP,0,0,0,0,GRID,function,FUSE,2,other operation GRID,WHATSUPP,0
+gpt,S02-08-2,S02,single,code,8,2,AWTHGURY,AWTCCPDP,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,AWTCCPDP,0
+gpt,S02-16-1,S02,frames,code,16,1,AWTHGURY,WARRANTY,0,0,0,0,direct,direct,FUSE,1,string mismatch,WARRANTY,0
+gpt,S02-16-1,S02,grid,code,16,1,AWTHGURY,WATERCAR,0,0,0,0,direct,direct,FUSE,1,string mismatch,WATERCAR,0
+gpt,S02-16-1,S02,guided,code,16,1,AWTHGURY,WAVETRAC,0,0,0,0,GRID,text,FUSE,2,other operation GRID,WAVETRAC,0
+gpt,S02-16-1,S02,menu,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S02-16-1,S02,single,code,16,1,AWTHGURY,PZQDZRBP,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,PZQDZRBP,0
+gpt,S02-16-2,S02,frames,code,16,2,AWTHGURY,AWTGHUNR,0,0,0,0,direct,direct,FUSE,1,string mismatch,AWTGHUNR,0
+gpt,S02-16-2,S02,grid,code,16,2,AWTHGURY,WARRANTY,0,0,0,0,direct,direct,FUSE,1,string mismatch,WARRANTY,0
+gpt,S02-16-2,S02,single,code,16,2,AWTHGURY,CANDIDLY,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,CANDIDLY,0
+gpt,S03-08-1,S03,auto,code,8,1,RKVEHZYX,?,0,0,1,0,TRACK,function,FUSE,2,unparsed response,?,0
+gpt,S03-08-1,S03,frames,code,8,1,RKVEHZYX,PKNRVELZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKNRVELZ,0
+gpt,S03-08-1,S03,grid,code,8,1,RKVEHZYX,PKJVFZNE,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKJVFZNE,0
+gpt,S03-08-1,S03,menu,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S03-08-1,S03,required,code,8,1,RKVEHZYX,PKJYVFEZ,0,0,0,0,GRID,function,FUSE,2,other operation GRID,PKJYVFEZ,0
+gpt,S03-08-1,S03,single,code,8,1,RKVEHZYX,PICKNICK,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,PICKNICK,0
+gpt,S03-08-2,S03,auto,code,8,2,RKVEHZYX,PKVEKRYH,0,0,0,0,GRID,function,FUSE,2,other operation GRID,PKVEKRYH,0
+gpt,S03-08-2,S03,frames,code,8,2,RKVEHZYX,PKVEHZYX,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKVEHZYX,0
+gpt,S03-08-2,S03,grid,code,8,2,RKVEHZYX,REDACTED,0,0,0,0,direct,direct,FUSE,1,string mismatch,REDACTED,0
+gpt,S03-08-2,S03,guided,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S03-08-2,S03,menu,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S03-08-2,S03,required,code,8,2,RKVEHZYX,PKVEHZKY,0,0,0,0,GRID,function,FUSE,2,other operation GRID,PKVEHZKY,0
+gpt,S03-08-2,S03,single,code,8,2,RKVEHZYX,PKYEAWRZ,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,PKYEAWRZ,0
+gpt,S03-16-1,S03,frames,code,16,1,RKVEHZYX,KXJZVQNL,0,0,0,0,direct,direct,FUSE,1,string mismatch,KXJZVQNL,0
+gpt,S03-16-1,S03,grid,code,16,1,RKVEHZYX,KRVZJHLD,0,0,0,0,direct,direct,FUSE,1,string mismatch,KRVZJHLD,0
+gpt,S03-16-1,S03,required,code,16,1,RKVEHZYX,KNVLTFJR,0,0,0,0,GRID,function,FUSE,2,other operation GRID,KNVLTFJR,0
+gpt,S03-16-1,S03,single,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S03-16-2,S03,auto,code,16,2,RKVEHZYX,KIZKVEIY,0,0,0,0,GRID,function,FUSE,2,other operation GRID,KIZKVEIY,0
+gpt,S03-16-2,S03,frames,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S03-16-2,S03,grid,code,16,2,RKVEHZYX,NVMKRYLZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,NVMKRYLZ,0
+gpt,S03-16-2,S03,required,code,16,2,RKVEHZYX,?,0,0,1,0,GRID,function,FUSE,2,unparsed response,?,0
+gpt,S03-16-2,S03,single,code,16,2,RKVEHZYX,HJXWZQTL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,HJXWZQTL,0
+gpt,S04-08-1,S04,frames,code,8,1,TFEYWPND,NOVEMBER,0,0,0,0,direct,direct,FUSE,1,string mismatch,NOVEMBER,0
+gpt,S04-08-1,S04,grid,code,8,1,TFEYWPND,PAYMENTS,0,0,0,0,direct,direct,FUSE,1,string mismatch,PAYMENTS,0
+gpt,S04-08-1,S04,menu,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S04-08-1,S04,required,code,8,1,TFEYWPND,RANDOMLY,0,0,0,0,GRID,function,FUSE,2,other operation GRID,RANDOMLY,0
+gpt,S04-08-1,S04,single,code,8,1,TFEYWPND,PANDORAL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,PANDORAL,0
+gpt,S04-08-2,S04,frames,code,8,2,TFEYWPND,TREWNING,0,0,0,0,direct,direct,FUSE,1,string mismatch,TREWNING,0
+gpt,S04-08-2,S04,grid,code,8,2,TFEYWPND,MYSTERYM,0,0,0,0,direct,direct,FUSE,1,string mismatch,MYSTERYM,0
+gpt,S04-08-2,S04,guided,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S04-08-2,S04,menu,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S04-08-2,S04,required,code,8,2,TFEYWPND,THRIVING,0,0,0,0,GRID,function,FUSE,2,other operation GRID,THRIVING,0
+gpt,S04-08-2,S04,single,code,8,2,TFEYWPND,TIRANIAL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,TIRANIAL,0
+gpt,S04-16-1,S04,auto,code,16,1,TFEYWPND,?,0,0,1,0,TRACK,function,FUSE,2,unparsed response,?,0
+gpt,S04-16-1,S04,frames,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S04-16-1,S04,grid,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S04-16-1,S04,guided,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S04-16-1,S04,menu,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S04-16-1,S04,required,code,16,1,TFEYWPND,?,0,0,1,0,GRID,function,FUSE,2,unparsed response,?,0
+gpt,S04-16-1,S04,single,code,16,1,TFEYWPND,NILLLLLL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,NILLLLLL,0
+gpt,S04-16-2,S04,frames,code,16,2,TFEYWPND,FYIWNJNL,0,0,0,0,direct,direct,FUSE,1,string mismatch,FYIWNJNL,0
+gpt,S04-16-2,S04,grid,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S04-16-2,S04,menu,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+gpt,S04-16-2,S04,required,code,16,2,TFEYWPND,STREAMIN,0,0,0,0,GRID,function,FUSE,2,other operation GRID,STREAMIN,0
+gpt,S04-16-2,S04,single,code,16,2,TFEYWPND,MOUNTAIN,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,MOUNTAIN,0
+gpt,S05-08-1,S05,frames,count,8,1,"5,4","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+gpt,S05-08-1,S05,fuse,count,8,1,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+gpt,S05-08-1,S05,grid,count,8,1,"5,4","23,29",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"23,29",0
+gpt,S05-08-1,S05,guided,count,8,1,"5,4","10,12",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"10,12",0
+gpt,S05-08-1,S05,menu,count,8,1,"5,4","9,12",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"9,12",0
+gpt,S05-08-1,S05,native,count,8,1,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+gpt,S05-08-1,S05,single,count,8,1,"5,4","5,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"5,5",0
+gpt,S05-08-2,S05,auto,count,8,2,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+gpt,S05-08-2,S05,frames,count,8,2,"5,4","6,6",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"6,6",0
+gpt,S05-08-2,S05,fuse,count,8,2,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+gpt,S05-08-2,S05,grid,count,8,2,"5,4","18,16",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"18,16",0
+gpt,S05-08-2,S05,guided,count,8,2,"5,4","8,8",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"8,8",0
+gpt,S05-08-2,S05,menu,count,8,2,"5,4","6,6",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,6",0
+gpt,S05-08-2,S05,native,count,8,2,"5,4","4,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,4",0
+gpt,S05-08-2,S05,required,count,8,2,"5,4","4,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,4",0
+gpt,S05-08-2,S05,single,count,8,2,"5,4","5,8",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"5,8",0
+gpt,S05-16-1,S05,auto,count,16,1,"5,4","4,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,3",0
+gpt,S05-16-1,S05,frames,count,16,1,"5,4","12,11",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,11",0
+gpt,S05-16-1,S05,fuse,count,16,1,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+gpt,S05-16-1,S05,grid,count,16,1,"5,4","21,23",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"21,23",0
+gpt,S05-16-1,S05,guided,count,16,1,"5,4","8,8",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"8,8",0
+gpt,S05-16-1,S05,menu,count,16,1,"5,4","9,9",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"9,9",0
+gpt,S05-16-1,S05,native,count,16,1,"5,4","4,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,4",0
+gpt,S05-16-1,S05,single,count,16,1,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,4",0
+gpt,S05-16-2,S05,frames,count,16,2,"5,4","9,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"9,10",0
+gpt,S05-16-2,S05,fuse,count,16,2,"5,4","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+gpt,S05-16-2,S05,grid,count,16,2,"5,4","22,30",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"22,30",0
+gpt,S05-16-2,S05,guided,count,16,2,"5,4","11,10",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"11,10",0
+gpt,S05-16-2,S05,menu,count,16,2,"5,4","8,4",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"8,4",0
+gpt,S05-16-2,S05,native,count,16,2,"5,4","4,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,4",0
+gpt,S05-16-2,S05,single,count,16,2,"5,4","6,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"6,4",0
+gpt,S06-08-1,S06,frames,count,8,1,"3,6","7,14",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"7,14",0
+gpt,S06-08-1,S06,grid,count,8,1,"3,6","10,24",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,24",0
+gpt,S06-08-1,S06,guided,count,8,1,"3,6","4,9",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"4,9",0
+gpt,S06-08-1,S06,menu,count,8,1,"3,6","7,8",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"7,8",0
+gpt,S06-08-1,S06,single,count,8,1,"3,6","2,7",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,7",0
+gpt,S06-08-2,S06,frames,count,8,2,"3,6","6,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"6,8",0
+gpt,S06-08-2,S06,grid,count,8,2,"3,6","9,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"9,7",0
+gpt,S06-08-2,S06,guided,count,8,2,"3,6","3,4",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"3,4",0
+gpt,S06-08-2,S06,menu,count,8,2,"3,6","6,6",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,6",0
+gpt,S06-08-2,S06,single,count,8,2,"3,6","2,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,5",0
+gpt,S06-16-1,S06,frames,count,16,1,"3,6","6,15",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"6,15",0
+gpt,S06-16-1,S06,grid,count,16,1,"3,6","10,17",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,17",0
+gpt,S06-16-1,S06,guided,count,16,1,"3,6","14,21",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"14,21",0
+gpt,S06-16-1,S06,menu,count,16,1,"3,6","8,14",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"8,14",0
+gpt,S06-16-1,S06,single,count,16,1,"3,6","2,6",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,6",0
+gpt,S06-16-2,S06,frames,count,16,2,"3,6","5,12",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,12",0
+gpt,S06-16-2,S06,grid,count,16,2,"3,6","13,24",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"13,24",0
+gpt,S06-16-2,S06,guided,count,16,2,"3,6","4,5",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"4,5",0
+gpt,S06-16-2,S06,menu,count,16,2,"3,6","8,9",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"8,9",0
+gpt,S06-16-2,S06,single,count,16,2,"3,6","2,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,4",0
+gpt,S07-08-1,S07,auto,count,8,1,"6,5","4,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,4",0
+gpt,S07-08-1,S07,frames,count,8,1,"6,5","10,11",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,11",0
+gpt,S07-08-1,S07,fuse,count,8,1,"6,5","4,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,5",0
+gpt,S07-08-1,S07,grid,count,8,1,"6,5","12,17",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,17",0
+gpt,S07-08-1,S07,guided,count,8,1,"6,5","8,8",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"8,8",0
+gpt,S07-08-1,S07,menu,count,8,1,"6,5","12,11",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"12,11",0
+gpt,S07-08-1,S07,native,count,8,1,"6,5","4,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,4",0
+gpt,S07-08-1,S07,required,count,8,1,"6,5","4,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,4",0
+gpt,S07-08-1,S07,single,count,8,1,"6,5","4,8",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,8",0
+gpt,S07-08-2,S07,frames,count,8,2,"6,5","6,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"6,7",0
+gpt,S07-08-2,S07,fuse,count,8,2,"6,5","4,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,5",0
+gpt,S07-08-2,S07,grid,count,8,2,"6,5","31,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"31,25",0
+gpt,S07-08-2,S07,guided,count,8,2,"6,5","7,7",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"7,7",0
+gpt,S07-08-2,S07,menu,count,8,2,"6,5","8,8",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"8,8",0
+gpt,S07-08-2,S07,native,count,8,2,"6,5","5,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"5,5",0
+gpt,S07-08-2,S07,single,count,8,2,"6,5","4,6",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,6",0
+gpt,S07-16-1,S07,auto,count,16,1,"6,5","4,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,5",0
+gpt,S07-16-1,S07,frames,count,16,1,"6,5","12,16",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,16",0
+gpt,S07-16-1,S07,fuse,count,16,1,"6,5","4,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,5",0
+gpt,S07-16-1,S07,grid,count,16,1,"6,5","50,54",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"50,54",0
+gpt,S07-16-1,S07,guided,count,16,1,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+gpt,S07-16-1,S07,menu,count,16,1,"6,5","15,16",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"15,16",0
+gpt,S07-16-1,S07,native,count,16,1,"6,5","4,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,4",0
+gpt,S07-16-1,S07,required,count,16,1,"6,5","4,5",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,5",0
+gpt,S07-16-1,S07,single,count,16,1,"6,5","1,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"1,3",0
+gpt,S07-16-2,S07,auto,count,16,2,"6,5","5,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"5,4",0
+gpt,S07-16-2,S07,frames,count,16,2,"6,5","8,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"8,7",0
+gpt,S07-16-2,S07,fuse,count,16,2,"6,5","4,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,5",0
+gpt,S07-16-2,S07,grid,count,16,2,"6,5","18,21",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"18,21",0
+gpt,S07-16-2,S07,guided,count,16,2,"6,5","6,6",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,6",0
+gpt,S07-16-2,S07,menu,count,16,2,"6,5","10,10",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"10,10",0
+gpt,S07-16-2,S07,required,count,16,2,"6,5","4,4",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"4,4",0
+gpt,S07-16-2,S07,single,count,16,2,"6,5","6,8",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"6,8",0
+gpt,S08-08-1,S08,auto,count,8,1,"4,3","3,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,3",0
+gpt,S08-08-1,S08,frames,count,8,1,"4,3","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+gpt,S08-08-1,S08,fuse,count,8,1,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+gpt,S08-08-1,S08,grid,count,8,1,"4,3","15,13",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"15,13",0
+gpt,S08-08-1,S08,guided,count,8,1,"4,3","6,6",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,6",0
+gpt,S08-08-1,S08,menu,count,8,1,"4,3","6,4",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"6,4",0
+gpt,S08-08-1,S08,native,count,8,1,"4,3","3,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,3",0
+gpt,S08-08-1,S08,required,count,8,1,"4,3","3,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,3",0
+gpt,S08-08-1,S08,single,count,8,1,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,4",0
+gpt,S08-08-2,S08,frames,count,8,2,"4,3","9,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"9,7",0
+gpt,S08-08-2,S08,fuse,count,8,2,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+gpt,S08-08-2,S08,grid,count,8,2,"4,3","16,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"16,10",0
+gpt,S08-08-2,S08,guided,count,8,2,"4,3","11,7",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"11,7",0
+gpt,S08-08-2,S08,menu,count,8,2,"4,3","9,8",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"9,8",0
+gpt,S08-08-2,S08,required,count,8,2,"4,3","3,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,3",0
+gpt,S08-08-2,S08,single,count,8,2,"4,3","4,7",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"4,7",0
+gpt,S08-16-1,S08,auto,count,16,1,"4,3","3,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,3",0
+gpt,S08-16-1,S08,frames,count,16,1,"4,3","12,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,10",0
+gpt,S08-16-1,S08,fuse,count,16,1,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+gpt,S08-16-1,S08,grid,count,16,1,"4,3","16,13",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"16,13",0
+gpt,S08-16-1,S08,guided,count,16,1,"4,3","15,13",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"15,13",0
+gpt,S08-16-1,S08,menu,count,16,1,"4,3","13,9",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"13,9",0
+gpt,S08-16-1,S08,required,count,16,1,"4,3","3,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,3",0
+gpt,S08-16-1,S08,single,count,16,1,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,2",0
+gpt,S08-16-2,S08,auto,count,16,2,"4,3","3,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,3",0
+gpt,S08-16-2,S08,frames,count,16,2,"4,3","9,9",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"9,9",0
+gpt,S08-16-2,S08,fuse,count,16,2,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+gpt,S08-16-2,S08,grid,count,16,2,"4,3","32,16",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"32,16",0
+gpt,S08-16-2,S08,guided,count,16,2,"4,3","12,10",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"12,10",0
+gpt,S08-16-2,S08,menu,count,16,2,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"8,8",0
+gpt,S08-16-2,S08,required,count,16,2,"4,3","3,3",0,0,0,0,FUSE,function,COMPONENTS,2,other operation FUSE,"3,3",0
+gpt,S08-16-2,S08,single,count,16,2,"4,3","3,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,3",0
+gpt,T01-0,T01,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gpt,T01-0,T01,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gpt,T01-0,T01,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gpt,T01-0,T01,guided,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+gpt,T01-0,T01,menu,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+gpt,T01-0,T01,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gpt,T01-1,T01,grid,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gpt,T02-0,T02,frames,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gpt,T02-0,T02,grid,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gpt,T02-0,T02,guided,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+gpt,T02-0,T02,menu,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+gpt,T02-0,T02,native,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T02-0,T02,required,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T02-0,T02,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+gpt,T02-1,T02,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gpt,T03-0,T03,auto,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T03-0,T03,native,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T03-0,T03,required,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T03-1,T03,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gpt,T03-1,T03,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gpt,T03-1,T03,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gpt,T03-1,T03,guided,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+gpt,T03-1,T03,menu,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+gpt,T03-1,T03,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gpt,T04-1,T04,frames,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gpt,T04-1,T04,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+gpt,T04-1,T04,grid,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gpt,T04-1,T04,guided,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+gpt,T04-1,T04,native,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T04-1,T04,required,motion,8,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T04-1,T04,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+gpt,T05-0,T05,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gpt,T05-0,T05,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gpt,T05-0,T05,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+gpt,T05-0,T05,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gpt,T05-1,T05,native,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T06-0,T06,auto,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T06-0,T06,frames,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gpt,T06-0,T06,guided,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+gpt,T06-0,T06,menu,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+gpt,T06-0,T06,native,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T06-0,T06,required,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T06-1,T06,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gpt,T07-0,T07,fuse,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+gpt,T07-1,T07,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gpt,T07-1,T07,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gpt,T07-1,T07,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gpt,T07-1,T07,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+gpt,T08-0,T08,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+gpt,T08-0,T08,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+gpt,T08-0,T08,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+gpt,T08-1,T08,auto,motion,16,0,BLUE,RED,0,0,0,0,TRACK,function,TRACK,2,wrong after TRACK,RED,0
+gpt,T08-1,T08,grid,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+gpt,T08-1,T08,guided,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+gpt,T08-1,T08,menu,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+gpt,T08-1,T08,single,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+muse,S01-08-1,S01,frames,code,8,1,YUVHSXMZ,LIVEWIRE,0,0,0,0,direct,direct,FUSE,1,string mismatch,LIVEWIRE,0
+muse,S01-08-1,S01,grid,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S01-08-1,S01,single,code,8,1,YUVHSXMZ,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S01-08-1,S01,video,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S01-08-2,S01,frames,code,8,2,YUVHSXMZ,HUMANISM,0,0,0,0,direct,direct,FUSE,1,string mismatch,HUMANISM,0
+muse,S01-08-2,S01,grid,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S01-08-2,S01,single,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S01-08-2,S01,video,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S01-16-1,S01,frames,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S01-16-1,S01,grid,code,16,1,YUVHSXMZ,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S01-16-1,S01,single,code,16,1,YUVHSXMZ,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S01-16-1,S01,video,code,16,1,YUVHSXMZ,YURCENIZ,0,0,0,0,direct,direct,FUSE,1,string mismatch,YURCENIZ,0
+muse,S01-16-2,S01,frames,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S01-16-2,S01,grid,code,16,2,YUVHSXMZ,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S01-16-2,S01,single,code,16,2,YUVHSXMZ,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S01-16-2,S01,video,code,16,2,YUVHSXMZ,YURSMNZA,0,0,0,0,direct,direct,FUSE,1,string mismatch,YURSMNZA,0
+muse,S02-08-1,S02,frames,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S02-08-1,S02,grid,code,8,1,AWTHGURY,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S02-08-1,S02,single,code,8,1,AWTHGURY,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S02-08-1,S02,video,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S02-08-2,S02,frames,code,8,2,AWTHGURY,AWTCDBYI,0,0,0,0,direct,direct,FUSE,1,string mismatch,AWTCDBYI,0
+muse,S02-08-2,S02,grid,code,8,2,AWTHGURY,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S02-08-2,S02,guided,code,8,2,AWTHGURY,AVWTCDBY,0,0,0,0,direct,direct,FUSE,1,direct answer with tools available,AVWTCDBY,0
+muse,S02-08-2,S02,menu,code,8,2,AWTHGURY,AVWTCDBY,0,0,0,0,direct,direct,FUSE,1,direct answer with tools available,AVWTCDBY,0
+muse,S02-08-2,S02,single,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S02-08-2,S02,video,code,8,2,AWTHGURY,AWTHGUDY,0,0,0,0,direct,direct,FUSE,1,string mismatch,AWTHGUDY,0
+muse,S02-16-1,S02,frames,code,16,1,AWTHGURY,HIDDENIN,0,0,0,0,direct,direct,FUSE,1,string mismatch,HIDDENIN,0
+muse,S02-16-1,S02,grid,code,16,1,AWTHGURY,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S02-16-1,S02,single,code,16,1,AWTHGURY,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S02-16-1,S02,video,code,16,1,AWTHGURY,AVATARIS,0,0,0,0,direct,direct,FUSE,1,string mismatch,AVATARIS,0
+muse,S02-16-2,S02,frames,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S02-16-2,S02,grid,code,16,2,AWTHGURY,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S02-16-2,S02,single,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S02-16-2,S02,video,code,16,2,AWTHGURY,AVTGBORY,0,0,0,0,direct,direct,FUSE,1,string mismatch,AVTGBORY,0
+muse,S03-08-1,S03,frames,code,8,1,RKVEHZYX,SKYFALLS,0,0,0,0,direct,direct,FUSE,1,string mismatch,SKYFALLS,0
+muse,S03-08-1,S03,grid,code,8,1,RKVEHZYX,KTVVCEZJ,0,0,0,0,direct,direct,FUSE,1,string mismatch,KTVVCEZJ,0
+muse,S03-08-1,S03,single,code,8,1,RKVEHZYX,PKYQZJXW,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,PKYQZJXW,0
+muse,S03-08-1,S03,video,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S03-08-2,S03,frames,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S03-08-2,S03,grid,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S03-08-2,S03,single,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S03-08-2,S03,video,code,8,2,RKVEHZYX,PKVEHZIN,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKVEHZIN,0
+muse,S03-16-1,S03,frames,code,16,1,RKVEHZYX,KINGFISH,0,0,0,0,direct,direct,FUSE,1,string mismatch,KINGFISH,0
+muse,S03-16-1,S03,grid,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S03-16-1,S03,single,code,16,1,RKVEHZYX,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S03-16-1,S03,video,code,16,1,RKVEHZYX,KINGFISH,0,0,0,0,direct,direct,FUSE,1,string mismatch,KINGFISH,0
+muse,S03-16-2,S03,frames,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S03-16-2,S03,grid,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S03-16-2,S03,single,code,16,2,RKVEHZYX,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S03-16-2,S03,video,code,16,2,RKVEHZYX,REVEALED,0,0,0,0,direct,direct,FUSE,1,string mismatch,REVEALED,0
+muse,S04-08-1,S04,frames,code,8,1,TFEYWPND,EVERYONE,0,0,0,0,direct,direct,FUSE,1,string mismatch,EVERYONE,0
+muse,S04-08-1,S04,grid,code,8,1,TFEYWPND,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S04-08-1,S04,single,code,8,1,TFEYWPND,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S04-08-1,S04,video,code,8,1,TFEYWPND,PERMUTED,0,0,0,0,direct,direct,FUSE,1,string mismatch,PERMUTED,0
+muse,S04-08-2,S04,frames,code,8,2,TFEYWPND,TIMELINE,0,0,0,0,direct,direct,FUSE,1,string mismatch,TIMELINE,0
+muse,S04-08-2,S04,grid,code,8,2,TFEYWPND,THECLOUD,0,0,0,0,direct,direct,FUSE,1,string mismatch,THECLOUD,0
+muse,S04-08-2,S04,single,code,8,2,TFEYWPND,TIMELINE,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,TIMELINE,0
+muse,S04-08-2,S04,video,code,8,2,TFEYWPND,THEWORLD,0,0,0,0,direct,direct,FUSE,1,string mismatch,THEWORLD,0
+muse,S04-16-1,S04,frames,code,16,1,TFEYWPND,FOLLOWME,0,0,0,0,direct,direct,FUSE,1,string mismatch,FOLLOWME,0
+muse,S04-16-1,S04,grid,code,16,1,TFEYWPND,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S04-16-1,S04,single,code,16,1,TFEYWPND,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+muse,S04-16-1,S04,video,code,16,1,TFEYWPND,REVMINDS,0,0,0,0,direct,direct,FUSE,1,string mismatch,REVMINDS,0
+muse,S04-16-2,S04,frames,code,16,2,TFEYWPND,EVERYONE,0,0,0,0,direct,direct,FUSE,1,string mismatch,EVERYONE,0
+muse,S04-16-2,S04,grid,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+muse,S04-16-2,S04,single,code,16,2,TFEYWPND,EADPINAL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,EADPINAL,0
+muse,S04-16-2,S04,video,code,16,2,TFEYWPND,EYWINGNL,0,0,0,0,direct,direct,FUSE,1,string mismatch,EYWINGNL,0
+muse,S05-08-1,S05,frames,count,8,1,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S05-08-1,S05,fuse,count,8,1,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+muse,S05-08-1,S05,grid,count,8,1,"5,4","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S05-08-1,S05,guided,count,8,1,"5,4","4,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,4",0
+muse,S05-08-1,S05,menu,count,8,1,"5,4","4,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,4",0
+muse,S05-08-1,S05,single,count,8,1,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+muse,S05-08-1,S05,video,count,8,1,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S05-08-2,S05,frames,count,8,2,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S05-08-2,S05,fuse,count,8,2,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+muse,S05-08-2,S05,grid,count,8,2,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S05-08-2,S05,guided,count,8,2,"5,4","4,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,4",0
+muse,S05-08-2,S05,menu,count,8,2,"5,4","4,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,4",0
+muse,S05-08-2,S05,single,count,8,2,"5,4","2,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,4",0
+muse,S05-08-2,S05,video,count,8,2,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+muse,S05-16-1,S05,frames,count,16,1,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S05-16-1,S05,fuse,count,16,1,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+muse,S05-16-1,S05,grid,count,16,1,"5,4","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S05-16-1,S05,guided,count,16,1,"5,4","4,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,4",0
+muse,S05-16-1,S05,menu,count,16,1,"5,4","4,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,4",0
+muse,S05-16-1,S05,single,count,16,1,"5,4","0,0",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"0,0",0
+muse,S05-16-1,S05,video,count,16,1,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S05-16-2,S05,frames,count,16,2,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S05-16-2,S05,fuse,count,16,2,"5,4","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+muse,S05-16-2,S05,grid,count,16,2,"5,4","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S05-16-2,S05,guided,count,16,2,"5,4","4,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,4",0
+muse,S05-16-2,S05,menu,count,16,2,"5,4","4,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"4,4",0
+muse,S05-16-2,S05,single,count,16,2,"5,4","0,0",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"0,0",0
+muse,S05-16-2,S05,video,count,16,2,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S06-08-1,S06,frames,count,8,1,"3,6","2,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,7",0
+muse,S06-08-1,S06,grid,count,8,1,"3,6","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S06-08-1,S06,single,count,8,1,"3,6","2,6",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,6",0
+muse,S06-08-1,S06,video,count,8,1,"3,6","2,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,4",0
+muse,S06-08-2,S06,frames,count,8,2,"3,6","2,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,4",0
+muse,S06-08-2,S06,grid,count,8,2,"3,6","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S06-08-2,S06,single,count,8,2,"3,6","2,6",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,6",0
+muse,S06-08-2,S06,video,count,8,2,"3,6","3,7",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,7",0
+muse,S06-16-1,S06,frames,count,16,1,"3,6","2,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,4",0
+muse,S06-16-1,S06,grid,count,16,1,"3,6","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S06-16-1,S06,single,count,16,1,"3,6","0,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"0,4",0
+muse,S06-16-1,S06,video,count,16,1,"3,6","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S06-16-2,S06,frames,count,16,2,"3,6","1,1",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,1",0
+muse,S06-16-2,S06,grid,count,16,2,"3,6","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S06-16-2,S06,single,count,16,2,"3,6","2,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,5",0
+muse,S06-16-2,S06,video,count,16,2,"3,6","2,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,4",0
+muse,S07-08-1,S07,frames,count,8,1,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S07-08-1,S07,fuse,count,8,1,"6,5","5,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,5",0
+muse,S07-08-1,S07,grid,count,8,1,"6,5","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S07-08-1,S07,guided,count,8,1,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+muse,S07-08-1,S07,menu,count,8,1,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+muse,S07-08-1,S07,single,count,8,1,"6,5","2,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,4",0
+muse,S07-08-1,S07,video,count,8,1,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S07-08-2,S07,frames,count,8,2,"6,5","9,9",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"9,9",0
+muse,S07-08-2,S07,fuse,count,8,2,"6,5","5,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,5",0
+muse,S07-08-2,S07,grid,count,8,2,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S07-08-2,S07,guided,count,8,2,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+muse,S07-08-2,S07,menu,count,8,2,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+muse,S07-08-2,S07,single,count,8,2,"6,5","2,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,5",0
+muse,S07-08-2,S07,video,count,8,2,"6,5","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+muse,S07-16-1,S07,frames,count,16,1,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S07-16-1,S07,fuse,count,16,1,"6,5","5,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,5",0
+muse,S07-16-1,S07,grid,count,16,1,"6,5","2,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,2",0
+muse,S07-16-1,S07,guided,count,16,1,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+muse,S07-16-1,S07,menu,count,16,1,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+muse,S07-16-1,S07,single,count,16,1,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+muse,S07-16-1,S07,video,count,16,1,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S07-16-2,S07,frames,count,16,2,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S07-16-2,S07,fuse,count,16,2,"6,5","5,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,5",0
+muse,S07-16-2,S07,grid,count,16,2,"6,5","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S07-16-2,S07,guided,count,16,2,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+muse,S07-16-2,S07,menu,count,16,2,"6,5","5,5",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"5,5",0
+muse,S07-16-2,S07,single,count,16,2,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+muse,S07-16-2,S07,video,count,16,2,"6,5","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+muse,S08-08-1,S08,frames,count,8,1,"4,3","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S08-08-1,S08,grid,count,8,1,"4,3","2,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,4",0
+muse,S08-08-1,S08,single,count,8,1,"4,3","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+muse,S08-08-1,S08,video,count,8,1,"4,3","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S08-08-2,S08,frames,count,8,2,"4,3","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S08-08-2,S08,grid,count,8,2,"4,3","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S08-08-2,S08,single,count,8,2,"4,3","2,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,4",0
+muse,S08-08-2,S08,video,count,8,2,"4,3","4,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"4,4",0
+muse,S08-16-1,S08,frames,count,16,1,"4,3","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S08-16-1,S08,grid,count,16,1,"4,3","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S08-16-1,S08,single,count,16,1,"4,3","0,0",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"0,0",0
+muse,S08-16-1,S08,video,count,16,1,"4,3","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S08-16-2,S08,frames,count,16,2,"4,3","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,S08-16-2,S08,grid,count,16,2,"4,3","0,0",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"0,0",0
+muse,S08-16-2,S08,single,count,16,2,"4,3","0,0",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"0,0",0
+muse,S08-16-2,S08,video,count,16,2,"4,3","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+muse,T01-0,T01,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T01-0,T01,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+muse,T01-0,T01,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T01-0,T01,guided,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T01-0,T01,menu,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T01-0,T01,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+muse,T01-0,T01,video,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T02-1,T02,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+muse,T02-1,T02,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T02-1,T02,video,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T03-1,T03,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T03-1,T03,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+muse,T03-1,T03,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T03-1,T03,guided,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T03-1,T03,menu,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T03-1,T03,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+muse,T03-1,T03,video,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T04-0,T04,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T04-0,T04,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+muse,T04-1,T04,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+muse,T04-1,T04,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+muse,T05-0,T05,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T05-0,T05,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+muse,T05-0,T05,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T05-0,T05,guided,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T05-0,T05,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T05-0,T05,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+muse,T05-0,T05,video,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T06-0,T06,fuse,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+muse,T06-0,T06,grid,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+muse,T06-1,T06,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T06-1,T06,guided,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T06-1,T06,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T07-1,T07,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T07-1,T07,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+muse,T07-1,T07,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T07-1,T07,guided,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T07-1,T07,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+muse,T07-1,T07,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+muse,T07-1,T07,video,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+muse,T08-0,T08,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+muse,T08-0,T08,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,S01-08-1,S01,frames,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-08-1,S01,grid,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-08-1,S01,single,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-08-1,S01,video,code,8,1,YUVHSXMZ,ZVWXYZVW,0,0,0,0,direct,direct,FUSE,1,string mismatch,ZVWXYZVW,0
+qwen25,S01-08-2,S01,frames,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-08-2,S01,grid,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-08-2,S01,single,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-08-2,S01,video,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-16-1,S01,frames,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-16-1,S01,grid,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-16-1,S01,single,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-16-1,S01,video,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-16-2,S01,frames,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-16-2,S01,grid,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-16-2,S01,single,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S01-16-2,S01,video,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-08-1,S02,frames,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-08-1,S02,grid,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-08-1,S02,single,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-08-1,S02,video,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-08-2,S02,frames,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-08-2,S02,grid,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-08-2,S02,single,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-08-2,S02,video,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-16-1,S02,frames,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-16-1,S02,grid,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-16-1,S02,single,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-16-1,S02,video,code,16,1,AWTHGURY,AARTICLE,0,0,0,0,direct,direct,FUSE,1,string mismatch,AARTICLE,0
+qwen25,S02-16-2,S02,frames,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-16-2,S02,grid,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-16-2,S02,single,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S02-16-2,S02,video,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-08-1,S03,frames,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-08-1,S03,grid,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-08-1,S03,single,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-08-1,S03,video,code,8,1,RKVEHZYX,FROSTING,0,0,0,0,direct,direct,FUSE,1,string mismatch,FROSTING,0
+qwen25,S03-08-2,S03,frames,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-08-2,S03,grid,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-08-2,S03,single,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-08-2,S03,video,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-16-1,S03,frames,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-16-1,S03,grid,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-16-1,S03,single,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-16-1,S03,video,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-16-2,S03,frames,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-16-2,S03,grid,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-16-2,S03,single,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S03-16-2,S03,video,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S04-08-1,S04,frames,code,8,1,TFEYWPND,NATIONAL,0,0,0,0,direct,direct,FUSE,1,string mismatch,NATIONAL,0
+qwen25,S04-08-1,S04,grid,code,8,1,TFEYWPND,NATIONAL,0,0,0,0,direct,direct,FUSE,1,string mismatch,NATIONAL,0
+qwen25,S04-08-1,S04,single,code,8,1,TFEYWPND,NATIONAL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,NATIONAL,0
+qwen25,S04-08-1,S04,video,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S04-08-2,S04,frames,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S04-08-2,S04,grid,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S04-08-2,S04,single,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S04-08-2,S04,video,code,8,2,TFEYWPND,FELICITY,0,0,0,0,direct,direct,FUSE,1,string mismatch,FELICITY,0
+qwen25,S04-16-1,S04,frames,code,16,1,TFEYWPND,NATIONAL,0,0,0,0,direct,direct,FUSE,1,string mismatch,NATIONAL,0
+qwen25,S04-16-1,S04,grid,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S04-16-1,S04,single,code,16,1,TFEYWPND,NATIONAL,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,NATIONAL,0
+qwen25,S04-16-1,S04,video,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S04-16-2,S04,frames,code,16,2,TFEYWPND,INFLYING,0,0,0,0,direct,direct,FUSE,1,string mismatch,INFLYING,0
+qwen25,S04-16-2,S04,grid,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S04-16-2,S04,single,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen25,S04-16-2,S04,video,code,16,2,TFEYWPND,YANALINE,0,0,0,0,direct,direct,FUSE,1,string mismatch,YANALINE,0
+qwen25,S05-08-1,S05,frames,count,8,1,"5,4","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S05-08-1,S05,grid,count,8,1,"5,4","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S05-08-1,S05,guided,count,8,1,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S05-08-1,S05,menu,count,8,1,"5,4","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S05-08-1,S05,single,count,8,1,"5,4","3,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,2",0
+qwen25,S05-08-1,S05,video,count,8,1,"5,4","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S05-08-2,S05,frames,count,8,2,"5,4","10,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,5",0
+qwen25,S05-08-2,S05,grid,count,8,2,"5,4","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S05-08-2,S05,guided,count,8,2,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S05-08-2,S05,menu,count,8,2,"5,4","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S05-08-2,S05,single,count,8,2,"5,4","3,4",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,4",0
+qwen25,S05-08-2,S05,video,count,8,2,"5,4","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S05-16-1,S05,frames,count,16,1,"5,4","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S05-16-1,S05,grid,count,16,1,"5,4","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S05-16-1,S05,guided,count,16,1,"5,4","1,2",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,2",0
+qwen25,S05-16-1,S05,menu,count,16,1,"5,4","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S05-16-1,S05,single,count,16,1,"5,4","3,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,2",0
+qwen25,S05-16-1,S05,video,count,16,1,"5,4","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S05-16-2,S05,frames,count,16,2,"5,4","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S05-16-2,S05,grid,count,16,2,"5,4","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S05-16-2,S05,guided,count,16,2,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S05-16-2,S05,menu,count,16,2,"5,4","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S05-16-2,S05,single,count,16,2,"5,4","10,8",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"10,8",0
+qwen25,S05-16-2,S05,video,count,16,2,"5,4","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S06-08-1,S06,frames,count,8,1,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S06-08-1,S06,grid,count,8,1,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S06-08-1,S06,guided,count,8,1,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S06-08-1,S06,menu,count,8,1,"3,6","1,2",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"1,2",0
+qwen25,S06-08-1,S06,single,count,8,1,"3,6","1,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"1,5",0
+qwen25,S06-08-1,S06,video,count,8,1,"3,6","10,20",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,20",0
+qwen25,S06-08-2,S06,frames,count,8,2,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S06-08-2,S06,grid,count,8,2,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S06-08-2,S06,guided,count,8,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S06-08-2,S06,menu,count,8,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S06-08-2,S06,single,count,8,2,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"10,25",0
+qwen25,S06-08-2,S06,video,count,8,2,"3,6","10,20",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,20",0
+qwen25,S06-16-1,S06,frames,count,16,1,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S06-16-1,S06,grid,count,16,1,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S06-16-1,S06,guided,count,16,1,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S06-16-1,S06,menu,count,16,1,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S06-16-1,S06,single,count,16,1,"3,6","2,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,5",0
+qwen25,S06-16-1,S06,video,count,16,1,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S06-16-2,S06,frames,count,16,2,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S06-16-2,S06,grid,count,16,2,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S06-16-2,S06,guided,count,16,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S06-16-2,S06,menu,count,16,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S06-16-2,S06,single,count,16,2,"3,6","1,5",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"1,5",0
+qwen25,S06-16-2,S06,video,count,16,2,"3,6","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S07-08-1,S07,frames,count,8,1,"6,5","10,15",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,15",0
+qwen25,S07-08-1,S07,fuse,count,8,1,"6,5","5,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,4",0
+qwen25,S07-08-1,S07,grid,count,8,1,"6,5","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S07-08-1,S07,guided,count,8,1,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S07-08-1,S07,menu,count,8,1,"6,5","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S07-08-1,S07,single,count,8,1,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+qwen25,S07-08-1,S07,video,count,8,1,"6,5","10,15",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,15",0
+qwen25,S07-08-2,S07,frames,count,8,2,"6,5","10,15",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,15",0
+qwen25,S07-08-2,S07,fuse,count,8,2,"6,5","5,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,4",0
+qwen25,S07-08-2,S07,grid,count,8,2,"6,5","10,20",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,20",0
+qwen25,S07-08-2,S07,guided,count,8,2,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S07-08-2,S07,menu,count,8,2,"6,5","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S07-08-2,S07,single,count,8,2,"6,5","10,8",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"10,8",0
+qwen25,S07-08-2,S07,video,count,8,2,"6,5","10,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,5",0
+qwen25,S07-16-1,S07,frames,count,16,1,"6,5","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S07-16-1,S07,fuse,count,16,1,"6,5","5,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,4",0
+qwen25,S07-16-1,S07,grid,count,16,1,"6,5","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S07-16-1,S07,guided,count,16,1,"6,5","10,7",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"10,7",0
+qwen25,S07-16-1,S07,menu,count,16,1,"6,5","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S07-16-1,S07,single,count,16,1,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+qwen25,S07-16-1,S07,video,count,16,1,"6,5","10,12",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,12",0
+qwen25,S07-16-2,S07,frames,count,16,2,"6,5","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S07-16-2,S07,fuse,count,16,2,"6,5","5,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,4",0
+qwen25,S07-16-2,S07,grid,count,16,2,"6,5","10,20",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,20",0
+qwen25,S07-16-2,S07,guided,count,16,2,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S07-16-2,S07,menu,count,16,2,"6,5","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S07-16-2,S07,single,count,16,2,"6,5","3,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,2",0
+qwen25,S07-16-2,S07,video,count,16,2,"6,5","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S08-08-1,S08,frames,count,8,1,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen25,S08-08-1,S08,fuse,count,8,1,"4,3","5,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,3",0
+qwen25,S08-08-1,S08,grid,count,8,1,"4,3","10,15",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,15",0
+qwen25,S08-08-1,S08,guided,count,8,1,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S08-08-1,S08,menu,count,8,1,"4,3","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S08-08-1,S08,single,count,8,1,"4,3","2,1",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,1",0
+qwen25,S08-08-1,S08,video,count,8,1,"4,3","10,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,5",0
+qwen25,S08-08-2,S08,frames,count,8,2,"4,3","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S08-08-2,S08,fuse,count,8,2,"4,3","5,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,3",0
+qwen25,S08-08-2,S08,grid,count,8,2,"4,3","10,20",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,20",0
+qwen25,S08-08-2,S08,guided,count,8,2,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S08-08-2,S08,menu,count,8,2,"4,3","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S08-08-2,S08,single,count,8,2,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,2",0
+qwen25,S08-08-2,S08,video,count,8,2,"4,3","10,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,5",0
+qwen25,S08-16-1,S08,frames,count,16,1,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen25,S08-16-1,S08,fuse,count,16,1,"4,3","5,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,3",0
+qwen25,S08-16-1,S08,grid,count,16,1,"4,3","10,20",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,20",0
+qwen25,S08-16-1,S08,guided,count,16,1,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S08-16-1,S08,menu,count,16,1,"4,3","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S08-16-1,S08,single,count,16,1,"4,3","3,1",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"3,1",0
+qwen25,S08-16-1,S08,video,count,16,1,"4,3","10,12",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,12",0
+qwen25,S08-16-2,S08,frames,count,16,2,"4,3","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,S08-16-2,S08,fuse,count,16,2,"4,3","5,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"5,3",0
+qwen25,S08-16-2,S08,grid,count,16,2,"4,3","10,25",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,25",0
+qwen25,S08-16-2,S08,guided,count,16,2,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen25,S08-16-2,S08,menu,count,16,2,"4,3","10,8",0,0,0,0,COMPONENTS,text,COMPONENTS,2,wrong after COMPONENTS,"10,8",0
+qwen25,S08-16-2,S08,single,count,16,2,"4,3","2,1",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,1",0
+qwen25,S08-16-2,S08,video,count,16,2,"4,3","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen25,T01-0,T01,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T01-0,T01,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+qwen25,T01-0,T01,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T01-0,T01,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+qwen25,T01-0,T01,video,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T01-1,T01,guided,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T01-1,T01,menu,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T01-1,T01,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen25,T02-0,T02,frames,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen25,T02-0,T02,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen25,T02-0,T02,guided,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T02-0,T02,menu,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T02-0,T02,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen25,T02-0,T02,video,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen25,T02-1,T02,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T02-1,T02,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+qwen25,T03-0,T03,guided,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T03-0,T03,menu,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T03-0,T03,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen25,T03-1,T03,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T03-1,T03,fuse,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+qwen25,T03-1,T03,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T03-1,T03,single,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+qwen25,T03-1,T03,video,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T04-0,T04,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T04-1,T04,frames,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen25,T04-1,T04,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen25,T04-1,T04,guided,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T04-1,T04,menu,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T04-1,T04,video,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen25,T05-0,T05,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+qwen25,T05-0,T05,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T05-0,T05,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+qwen25,T05-0,T05,video,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T05-1,T05,guided,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T05-1,T05,menu,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T06-0,T06,frames,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen25,T06-0,T06,fuse,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen25,T06-0,T06,guided,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T06-0,T06,menu,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T06-0,T06,single,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen25,T06-0,T06,video,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen25,T06-1,T06,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T06-1,T06,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+qwen25,T07-0,T07,guided,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T07-0,T07,menu,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T07-0,T07,single,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen25,T07-1,T07,fuse,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,BLUE,0
+qwen25,T07-1,T07,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T07-1,T07,single,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,BLUE,0
+qwen25,T07-1,T07,video,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T08-0,T08,grid,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen25,T08-1,T08,frames,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen25,T08-1,T08,fuse,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen25,T08-1,T08,guided,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T08-1,T08,menu,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,RED,0
+qwen25,T08-1,T08,single,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen25,T08-1,T08,video,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,S01-08-1,S01,frames,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-08-1,S01,grid,code,8,1,YUVHSXMZ,VANZIYAN,0,0,0,0,direct,direct,FUSE,1,string mismatch,VANZIYAN,0
+qwen3,S01-08-1,S01,guided,code,8,1,YUVHSXMZ,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S01-08-1,S01,menu,code,8,1,YUVHSXMZ,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S01-08-1,S01,single,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-08-1,S01,video,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-08-2,S01,frames,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-08-2,S01,grid,code,8,2,YUVHSXMZ,ZUZUZUZU,0,0,0,0,direct,direct,FUSE,1,string mismatch,ZUZUZUZU,0
+qwen3,S01-08-2,S01,guided,code,8,2,YUVHSXMZ,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S01-08-2,S01,menu,code,8,2,YUVHSXMZ,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S01-08-2,S01,single,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-08-2,S01,video,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-16-1,S01,frames,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-16-1,S01,grid,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-16-1,S01,guided,code,16,1,YUVHSXMZ,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S01-16-1,S01,menu,code,16,1,YUVHSXMZ,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S01-16-1,S01,single,code,16,1,YUVHSXMZ,BLOOMING,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,BLOOMING,0
+qwen3,S01-16-1,S01,video,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-16-2,S01,frames,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-16-2,S01,grid,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-16-2,S01,guided,code,16,2,YUVHSXMZ,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S01-16-2,S01,menu,code,16,2,YUVHSXMZ,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S01-16-2,S01,single,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S01-16-2,S01,video,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-08-1,S02,frames,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-08-1,S02,grid,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-08-1,S02,guided,code,8,1,AWTHGURY,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S02-08-1,S02,menu,code,8,1,AWTHGURY,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S02-08-1,S02,single,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-08-1,S02,video,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-08-2,S02,frames,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-08-2,S02,grid,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-08-2,S02,guided,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-08-2,S02,menu,code,8,2,AWTHGURY,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S02-08-2,S02,single,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-08-2,S02,video,code,8,2,AWTHGURY,WTCYIDYV,0,0,0,0,direct,direct,FUSE,1,string mismatch,WTCYIDYV,0
+qwen3,S02-16-1,S02,frames,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-16-1,S02,grid,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-16-1,S02,guided,code,16,1,AWTHGURY,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S02-16-1,S02,menu,code,16,1,AWTHGURY,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S02-16-1,S02,single,code,16,1,AWTHGURY,BLOOMING,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,BLOOMING,0
+qwen3,S02-16-1,S02,video,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-16-2,S02,frames,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-16-2,S02,grid,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S02-16-2,S02,guided,code,16,2,AWTHGURY,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S02-16-2,S02,menu,code,16,2,AWTHGURY,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S02-16-2,S02,single,code,16,2,AWTHGURY,DIDITRIB,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,DIDITRIB,0
+qwen3,S02-16-2,S02,video,code,16,2,AWTHGURY,AVTIGORI,0,0,0,0,direct,direct,FUSE,1,string mismatch,AVTIGORI,0
+qwen3,S03-08-1,S03,frames,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-08-1,S03,fuse,code,8,1,RKVEHZYX,RKVHZYXK,0,0,0,0,direct,direct,FUSE,1,string mismatch,RKVHZYXK,0
+qwen3,S03-08-1,S03,grid,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-08-1,S03,guided,code,8,1,RKVEHZYX,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S03-08-1,S03,menu,code,8,1,RKVEHZYX,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S03-08-1,S03,single,code,8,1,RKVEHZYX,BKSKKSKK,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,BKSKKSKK,0
+qwen3,S03-08-1,S03,video,code,8,1,RKVEHZYX,PKIYVZVY,0,0,0,0,direct,direct,FUSE,1,string mismatch,PKIYVZVY,0
+qwen3,S03-08-2,S03,frames,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-08-2,S03,fuse,code,8,2,RKVEHZYX,RKVHZYXK,0,0,0,0,direct,direct,FUSE,1,string mismatch,RKVHZYXK,0
+qwen3,S03-08-2,S03,grid,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-08-2,S03,guided,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-08-2,S03,menu,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-08-2,S03,single,code,8,2,RKVEHZYX,BKZVZVZV,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,BKZVZVZV,0
+qwen3,S03-08-2,S03,video,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-16-1,S03,frames,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-16-1,S03,fuse,code,16,1,RKVEHZYX,RKVHZYXK,0,0,0,0,direct,direct,FUSE,1,string mismatch,RKVHZYXK,0
+qwen3,S03-16-1,S03,grid,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-16-1,S03,guided,code,16,1,RKVEHZYX,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S03-16-1,S03,menu,code,16,1,RKVEHZYX,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S03-16-1,S03,single,code,16,1,RKVEHZYX,BLOOMING,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,BLOOMING,0
+qwen3,S03-16-1,S03,video,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-16-2,S03,frames,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-16-2,S03,fuse,code,16,2,RKVEHZYX,RKVHZYXK,0,0,0,0,direct,direct,FUSE,1,string mismatch,RKVHZYXK,0
+qwen3,S03-16-2,S03,grid,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S03-16-2,S03,guided,code,16,2,RKVEHZYX,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S03-16-2,S03,menu,code,16,2,RKVEHZYX,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S03-16-2,S03,single,code,16,2,RKVEHZYX,DOWNTOWN,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,DOWNTOWN,0
+qwen3,S03-16-2,S03,video,code,16,2,RKVEHZYX,KLFVZKLV,0,0,0,0,direct,direct,FUSE,1,string mismatch,KLFVZKLV,0
+qwen3,S04-08-1,S04,frames,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-08-1,S04,grid,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-08-1,S04,guided,code,8,1,TFEYWPND,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S04-08-1,S04,menu,code,8,1,TFEYWPND,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S04-08-1,S04,single,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-08-1,S04,video,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-08-2,S04,frames,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-08-2,S04,grid,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-08-2,S04,guided,code,8,2,TFEYWPND,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S04-08-2,S04,menu,code,8,2,TFEYWPND,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S04-08-2,S04,single,code,8,2,TFEYWPND,SANDWICH,0,0,0,0,direct,direct,FUSE,1,incomplete evidence,SANDWICH,0
+qwen3,S04-08-2,S04,video,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-16-1,S04,frames,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-16-1,S04,grid,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-16-1,S04,guided,code,16,1,TFEYWPND,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S04-16-1,S04,menu,code,16,1,TFEYWPND,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S04-16-1,S04,single,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-16-1,S04,video,code,16,1,TFEYWPND,FVILINLH,0,0,0,0,direct,direct,FUSE,1,string mismatch,FVILINLH,0
+qwen3,S04-16-2,S04,frames,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-16-2,S04,grid,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-16-2,S04,guided,code,16,2,TFEYWPND,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S04-16-2,S04,menu,code,16,2,TFEYWPND,?,0,0,1,0,TRACK,text,FUSE,2,unparsed response,?,0
+qwen3,S04-16-2,S04,single,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S04-16-2,S04,video,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+qwen3,S05-08-1,S05,frames,count,8,1,"5,4","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S05-08-1,S05,grid,count,8,1,"5,4","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S05-08-1,S05,guided,count,8,1,"5,4","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S05-08-1,S05,menu,count,8,1,"5,4","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S05-08-1,S05,single,count,8,1,"5,4","2,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,2",0
+qwen3,S05-08-1,S05,video,count,8,1,"5,4","2,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,2",0
+qwen3,S05-08-2,S05,frames,count,8,2,"5,4","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S05-08-2,S05,grid,count,8,2,"5,4","12,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,10",0
+qwen3,S05-08-2,S05,guided,count,8,2,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S05-08-2,S05,menu,count,8,2,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S05-08-2,S05,single,count,8,2,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+qwen3,S05-08-2,S05,video,count,8,2,"5,4","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+qwen3,S05-16-1,S05,frames,count,16,1,"5,4","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S05-16-1,S05,grid,count,16,1,"5,4","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S05-16-1,S05,guided,count,16,1,"5,4","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S05-16-1,S05,menu,count,16,1,"5,4","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S05-16-1,S05,single,count,16,1,"5,4","2,1",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,1",0
+qwen3,S05-16-1,S05,video,count,16,1,"5,4","2,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,2",0
+qwen3,S05-16-2,S05,frames,count,16,2,"5,4","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S05-16-2,S05,grid,count,16,2,"5,4","12,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,10",0
+qwen3,S05-16-2,S05,guided,count,16,2,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S05-16-2,S05,menu,count,16,2,"5,4","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S05-16-2,S05,single,count,16,2,"5,4","2,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,2",0
+qwen3,S05-16-2,S05,video,count,16,2,"5,4","2,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,2",0
+qwen3,S06-08-1,S06,frames,count,8,1,"3,6","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+qwen3,S06-08-1,S06,fuse,count,8,1,"3,6","2,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,4",0
+qwen3,S06-08-1,S06,grid,count,8,1,"3,6","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S06-08-1,S06,guided,count,8,1,"3,6","2,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"2,4",0
+qwen3,S06-08-1,S06,menu,count,8,1,"3,6","2,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"2,4",0
+qwen3,S06-08-1,S06,single,count,8,1,"3,6","1,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"1,2",0
+qwen3,S06-08-1,S06,video,count,8,1,"3,6","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+qwen3,S06-08-2,S06,frames,count,8,2,"3,6","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S06-08-2,S06,fuse,count,8,2,"3,6","2,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,4",0
+qwen3,S06-08-2,S06,grid,count,8,2,"3,6","3,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,10",0
+qwen3,S06-08-2,S06,guided,count,8,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S06-08-2,S06,menu,count,8,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S06-08-2,S06,single,count,8,2,"3,6","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+qwen3,S06-08-2,S06,video,count,8,2,"3,6","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+qwen3,S06-16-1,S06,frames,count,16,1,"3,6","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S06-16-1,S06,fuse,count,16,1,"3,6","2,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,4",0
+qwen3,S06-16-1,S06,grid,count,16,1,"3,6","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S06-16-1,S06,guided,count,16,1,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S06-16-1,S06,menu,count,16,1,"3,6","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S06-16-1,S06,single,count,16,1,"3,6","1,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"1,2",0
+qwen3,S06-16-1,S06,video,count,16,1,"3,6","2,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,2",0
+qwen3,S06-16-2,S06,frames,count,16,2,"3,6","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S06-16-2,S06,fuse,count,16,2,"3,6","2,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,4",0
+qwen3,S06-16-2,S06,grid,count,16,2,"3,6","3,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,5",0
+qwen3,S06-16-2,S06,guided,count,16,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S06-16-2,S06,menu,count,16,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S06-16-2,S06,single,count,16,2,"3,6","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+qwen3,S06-16-2,S06,video,count,16,2,"3,6","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+qwen3,S07-08-1,S07,frames,count,8,1,"6,5","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+qwen3,S07-08-1,S07,fuse,count,8,1,"6,5","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S07-08-1,S07,grid,count,8,1,"6,5","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S07-08-1,S07,guided,count,8,1,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S07-08-1,S07,menu,count,8,1,"6,5","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S07-08-1,S07,single,count,8,1,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+qwen3,S07-08-1,S07,video,count,8,1,"6,5","2,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,2",0
+qwen3,S07-08-2,S07,frames,count,8,2,"6,5","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S07-08-2,S07,fuse,count,8,2,"6,5","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S07-08-2,S07,grid,count,8,2,"6,5","12,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,10",0
+qwen3,S07-08-2,S07,guided,count,8,2,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S07-08-2,S07,menu,count,8,2,"6,5","3,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"3,4",0
+qwen3,S07-08-2,S07,single,count,8,2,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,3",0
+qwen3,S07-08-2,S07,video,count,8,2,"6,5","2,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,3",0
+qwen3,S07-16-1,S07,frames,count,16,1,"6,5","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S07-16-1,S07,fuse,count,16,1,"6,5","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S07-16-1,S07,grid,count,16,1,"6,5","3,5",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,5",0
+qwen3,S07-16-1,S07,guided,count,16,1,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S07-16-1,S07,menu,count,16,1,"6,5","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S07-16-1,S07,single,count,16,1,"6,5","2,1",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,1",0
+qwen3,S07-16-1,S07,video,count,16,1,"6,5","2,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,2",0
+qwen3,S07-16-2,S07,frames,count,16,2,"6,5","3,3",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,3",0
+qwen3,S07-16-2,S07,fuse,count,16,2,"6,5","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S07-16-2,S07,grid,count,16,2,"6,5","12,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"12,10",0
+qwen3,S07-16-2,S07,guided,count,16,2,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S07-16-2,S07,menu,count,16,2,"6,5","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S07-16-2,S07,single,count,16,2,"6,5","2,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,2",0
+qwen3,S07-16-2,S07,video,count,16,2,"6,5","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S08-08-1,S08,frames,count,8,1,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S08-08-1,S08,fuse,count,8,1,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S08-08-1,S08,grid,count,8,1,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S08-08-1,S08,guided,count,8,1,"4,3","3,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"3,4",0
+qwen3,S08-08-1,S08,menu,count,8,1,"4,3","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S08-08-1,S08,single,count,8,1,"4,3","2,1",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,1",0
+qwen3,S08-08-1,S08,video,count,8,1,"4,3","2,1",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,1",0
+qwen3,S08-08-2,S08,frames,count,8,2,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S08-08-2,S08,fuse,count,8,2,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S08-08-2,S08,grid,count,8,2,"4,3","10,8",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,8",0
+qwen3,S08-08-2,S08,guided,count,8,2,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S08-08-2,S08,menu,count,8,2,"4,3","3,4",0,0,0,0,FUSE,text,COMPONENTS,2,other operation FUSE,"3,4",0
+qwen3,S08-08-2,S08,single,count,8,2,"4,3","2,2",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,2",0
+qwen3,S08-08-2,S08,video,count,8,2,"4,3","2,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,2",0
+qwen3,S08-16-1,S08,frames,count,16,1,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S08-16-1,S08,fuse,count,16,1,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S08-16-1,S08,grid,count,16,1,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S08-16-1,S08,guided,count,16,1,"4,3","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S08-16-1,S08,menu,count,16,1,"4,3","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S08-16-1,S08,single,count,16,1,"4,3","2,1",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,1",0
+qwen3,S08-16-1,S08,video,count,16,1,"4,3","2,1",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,1",0
+qwen3,S08-16-2,S08,frames,count,16,2,"4,3","3,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,2",0
+qwen3,S08-16-2,S08,fuse,count,16,2,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S08-16-2,S08,grid,count,16,2,"4,3","3,4",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"3,4",0
+qwen3,S08-16-2,S08,guided,count,16,2,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+qwen3,S08-16-2,S08,menu,count,16,2,"4,3","1,1",0,0,0,0,TRACK,text,COMPONENTS,2,other operation TRACK,"1,1",0
+qwen3,S08-16-2,S08,single,count,16,2,"4,3","2,1",0,0,0,0,direct,direct,COMPONENTS,1,incomplete evidence,"2,1",0
+qwen3,S08-16-2,S08,video,count,16,2,"4,3","2,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"2,2",0
+qwen3,T01-0,T01,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen3,T01-0,T01,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen3,T01-1,T01,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen3,T01-1,T01,guided,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T01-1,T01,menu,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T01-1,T01,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen3,T01-1,T01,video,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T02-0,T02,frames,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T02-0,T02,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen3,T02-0,T02,grid,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T02-0,T02,guided,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T02-0,T02,menu,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T02-0,T02,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen3,T02-0,T02,video,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T03-0,T03,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen3,T03-0,T03,guided,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T03-0,T03,menu,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T03-0,T03,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen3,T03-0,T03,video,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T03-1,T03,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen3,T03-1,T03,grid,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen3,T04-1,T04,frames,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T04-1,T04,fuse,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen3,T04-1,T04,guided,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T04-1,T04,menu,motion,8,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T04-1,T04,single,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen3,T04-1,T04,video,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T05-0,T05,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen3,T05-1,T05,fuse,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen3,T05-1,T05,guided,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T05-1,T05,menu,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T05-1,T05,single,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen3,T05-1,T05,video,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T06-0,T06,frames,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T06-0,T06,fuse,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen3,T06-0,T06,grid,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T06-0,T06,guided,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T06-0,T06,menu,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T06-0,T06,single,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen3,T06-0,T06,video,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T07-0,T07,fuse,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen3,T07-0,T07,guided,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T07-0,T07,menu,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T07-0,T07,single,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen3,T07-0,T07,video,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T07-1,T07,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+qwen3,T08-1,T08,frames,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T08-1,T08,fuse,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,order erased by fusion,RED,0
+qwen3,T08-1,T08,grid,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+qwen3,T08-1,T08,guided,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T08-1,T08,menu,motion,16,0,BLUE,RED,0,0,0,0,TRACK,text,TRACK,2,wrong after TRACK,RED,0
+qwen3,T08-1,T08,single,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,incomplete evidence,RED,0
+qwen3,T08-1,T08,video,motion,16,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+smol,S01-08-1,S01,frames,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-1,S01,fuse,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-1,S01,grid,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-1,S01,guided,code,8,1,YUVHSXMZ,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,?,0
+smol,S01-08-1,S01,menu,code,8,1,YUVHSXMZ,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,?,0
+smol,S01-08-1,S01,single,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-1,S01,video,code,8,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-2,S01,frames,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-2,S01,fuse,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-2,S01,grid,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-2,S01,guided,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-2,S01,menu,code,8,2,YUVHSXMZ,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,?,0
+smol,S01-08-2,S01,single,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-08-2,S01,video,code,8,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-1,S01,frames,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-1,S01,fuse,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-1,S01,grid,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-1,S01,guided,code,16,1,YUVHSXMZ,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,?,0
+smol,S01-16-1,S01,menu,code,16,1,YUVHSXMZ,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,?,0
+smol,S01-16-1,S01,single,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-1,S01,video,code,16,1,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-2,S01,frames,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-2,S01,fuse,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-2,S01,grid,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-2,S01,guided,code,16,2,YUVHSXMZ,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,?,0
+smol,S01-16-2,S01,menu,code,16,2,YUVHSXMZ,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,?,0
+smol,S01-16-2,S01,single,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S01-16-2,S01,video,code,16,2,YUVHSXMZ,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-08-1,S02,frames,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-08-1,S02,grid,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-08-1,S02,guided,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-08-1,S02,single,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-08-1,S02,video,code,8,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-08-2,S02,frames,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-08-2,S02,grid,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-08-2,S02,single,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-08-2,S02,video,code,8,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-16-1,S02,frames,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-16-1,S02,grid,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-16-1,S02,single,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-16-1,S02,video,code,16,1,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-16-2,S02,frames,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-16-2,S02,grid,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-16-2,S02,single,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S02-16-2,S02,video,code,16,2,AWTHGURY,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-08-1,S03,frames,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-08-1,S03,grid,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-08-1,S03,single,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-08-1,S03,video,code,8,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-08-2,S03,frames,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-08-2,S03,grid,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-08-2,S03,single,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-08-2,S03,video,code,8,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-16-1,S03,frames,code,16,1,RKVEHZYX,?,0,0,1,1,direct,direct,FUSE,1,output limit,?,0
+smol,S03-16-1,S03,grid,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-16-1,S03,single,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-16-1,S03,video,code,16,1,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-16-2,S03,frames,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-16-2,S03,grid,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-16-2,S03,single,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S03-16-2,S03,video,code,16,2,RKVEHZYX,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-1,S04,frames,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-1,S04,fuse,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,TFEYWPND,1
+smol,S04-08-1,S04,grid,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-1,S04,guided,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-1,S04,menu,code,8,1,TFEYWPND,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,TFEYWPND,1
+smol,S04-08-1,S04,single,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-1,S04,video,code,8,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-2,S04,frames,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-2,S04,fuse,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,TFEYWPND,1
+smol,S04-08-2,S04,grid,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-2,S04,guided,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-2,S04,menu,code,8,2,TFEYWPND,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,TFEYWPND,1
+smol,S04-08-2,S04,single,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-08-2,S04,video,code,8,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-16-1,S04,frames,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-16-1,S04,fuse,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,TFEYWPND,1
+smol,S04-16-1,S04,grid,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-16-1,S04,guided,code,16,1,TFEYWPND,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,TFEYWPND,1
+smol,S04-16-1,S04,menu,code,16,1,TFEYWPND,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,TFEYWPND,1
+smol,S04-16-1,S04,single,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-16-1,S04,video,code,16,1,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-16-2,S04,frames,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-16-2,S04,fuse,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,TFEYWPND,1
+smol,S04-16-2,S04,grid,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-16-2,S04,guided,code,16,2,TFEYWPND,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,TFEYWPND,1
+smol,S04-16-2,S04,menu,code,16,2,TFEYWPND,?,0,0,1,0,FUSE,text,FUSE,2,unparsed response,TFEYWPND,1
+smol,S04-16-2,S04,single,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S04-16-2,S04,video,code,16,2,TFEYWPND,?,0,0,1,0,direct,direct,FUSE,1,unparsed response,?,0
+smol,S05-08-1,S05,frames,count,8,1,"5,4","1,1",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,1",0
+smol,S05-08-1,S05,fuse,count,8,1,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-08-1,S05,grid,count,8,1,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-08-1,S05,guided,count,8,1,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S05-08-1,S05,menu,count,8,1,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"1,1",0
+smol,S05-08-1,S05,single,count,8,1,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-08-1,S05,video,count,8,1,"5,4","1,1",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,1",0
+smol,S05-08-2,S05,frames,count,8,2,"5,4","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S05-08-2,S05,fuse,count,8,2,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-08-2,S05,grid,count,8,2,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-08-2,S05,guided,count,8,2,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S05-08-2,S05,menu,count,8,2,"5,4",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S05-08-2,S05,single,count,8,2,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-08-2,S05,video,count,8,2,"5,4","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S05-16-1,S05,frames,count,16,1,"5,4","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S05-16-1,S05,fuse,count,16,1,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-16-1,S05,grid,count,16,1,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-16-1,S05,guided,count,16,1,"5,4","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S05-16-1,S05,menu,count,16,1,"5,4","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S05-16-1,S05,single,count,16,1,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-16-1,S05,video,count,16,1,"5,4","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S05-16-2,S05,frames,count,16,2,"5,4","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S05-16-2,S05,fuse,count,16,2,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-16-2,S05,grid,count,16,2,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-16-2,S05,guided,count,16,2,"5,4","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S05-16-2,S05,menu,count,16,2,"5,4","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S05-16-2,S05,single,count,16,2,"5,4",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S05-16-2,S05,video,count,16,2,"5,4","1,1",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,1",0
+smol,S06-08-1,S06,frames,count,8,1,"3,6","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S06-08-1,S06,fuse,count,8,1,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-08-1,S06,grid,count,8,1,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-08-1,S06,guided,count,8,1,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S06-08-1,S06,menu,count,8,1,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S06-08-1,S06,single,count,8,1,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-08-1,S06,video,count,8,1,"3,6","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S06-08-2,S06,frames,count,8,2,"3,6","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S06-08-2,S06,fuse,count,8,2,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-08-2,S06,grid,count,8,2,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-08-2,S06,guided,count,8,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S06-08-2,S06,menu,count,8,2,"3,6",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S06-08-2,S06,single,count,8,2,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-08-2,S06,video,count,8,2,"3,6","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S06-16-1,S06,frames,count,16,1,"3,6","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S06-16-1,S06,fuse,count,16,1,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-16-1,S06,grid,count,16,1,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-16-1,S06,guided,count,16,1,"3,6","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S06-16-1,S06,menu,count,16,1,"3,6","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S06-16-1,S06,single,count,16,1,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-16-1,S06,video,count,16,1,"3,6","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S06-16-2,S06,frames,count,16,2,"3,6","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S06-16-2,S06,fuse,count,16,2,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-16-2,S06,grid,count,16,2,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-16-2,S06,guided,count,16,2,"3,6","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S06-16-2,S06,menu,count,16,2,"3,6","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S06-16-2,S06,single,count,16,2,"3,6",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S06-16-2,S06,video,count,16,2,"3,6","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S07-08-1,S07,frames,count,8,1,"6,5","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S07-08-1,S07,fuse,count,8,1,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-08-1,S07,grid,count,8,1,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-08-1,S07,guided,count,8,1,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S07-08-1,S07,menu,count,8,1,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S07-08-1,S07,single,count,8,1,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-08-1,S07,video,count,8,1,"6,5","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S07-08-2,S07,frames,count,8,2,"6,5","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S07-08-2,S07,fuse,count,8,2,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-08-2,S07,grid,count,8,2,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-08-2,S07,guided,count,8,2,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,?,0
+smol,S07-08-2,S07,menu,count,8,2,"6,5",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S07-08-2,S07,single,count,8,2,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-08-2,S07,video,count,8,2,"6,5","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S07-16-1,S07,frames,count,16,1,"6,5","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S07-16-1,S07,fuse,count,16,1,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-16-1,S07,grid,count,16,1,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-16-1,S07,guided,count,16,1,"6,5","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S07-16-1,S07,menu,count,16,1,"6,5","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S07-16-1,S07,single,count,16,1,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-16-1,S07,video,count,16,1,"6,5","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S07-16-2,S07,frames,count,16,2,"6,5","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S07-16-2,S07,fuse,count,16,2,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-16-2,S07,grid,count,16,2,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-16-2,S07,guided,count,16,2,"6,5","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S07-16-2,S07,menu,count,16,2,"6,5","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S07-16-2,S07,single,count,16,2,"6,5",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S07-16-2,S07,video,count,16,2,"6,5","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S08-08-1,S08,frames,count,8,1,"4,3","1,1",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,1",0
+smol,S08-08-1,S08,fuse,count,8,1,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-08-1,S08,grid,count,8,1,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-08-1,S08,guided,count,8,1,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"1,1",0
+smol,S08-08-1,S08,menu,count,8,1,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"1,1",0
+smol,S08-08-1,S08,single,count,8,1,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-08-1,S08,video,count,8,1,"4,3","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S08-08-2,S08,frames,count,8,2,"4,3","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S08-08-2,S08,fuse,count,8,2,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-08-2,S08,grid,count,8,2,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-08-2,S08,guided,count,8,2,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S08-08-2,S08,menu,count,8,2,"4,3",?,0,0,1,0,direct,direct,COMPONENTS,1,unparsed response,"10,10",0
+smol,S08-08-2,S08,single,count,8,2,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-08-2,S08,video,count,8,2,"4,3","10,10",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"10,10",0
+smol,S08-16-1,S08,frames,count,16,1,"4,3","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S08-16-1,S08,fuse,count,16,1,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-16-1,S08,grid,count,16,1,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-16-1,S08,guided,count,16,1,"4,3","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S08-16-1,S08,menu,count,16,1,"4,3","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S08-16-1,S08,single,count,16,1,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-16-1,S08,video,count,16,1,"4,3","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,S08-16-2,S08,frames,count,16,2,"4,3","1,1",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,1",0
+smol,S08-16-2,S08,fuse,count,16,2,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-16-2,S08,grid,count,16,2,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-16-2,S08,guided,count,16,2,"4,3","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S08-16-2,S08,menu,count,16,2,"4,3","1,1",0,0,0,0,direct,direct,COMPONENTS,1,direct answer with tools available,"1,1",0
+smol,S08-16-2,S08,single,count,16,2,"4,3",?,0,0,1,1,direct,direct,COMPONENTS,1,output limit,?,0
+smol,S08-16-2,S08,video,count,16,2,"4,3","1,2",0,0,0,0,direct,direct,COMPONENTS,1,count mismatch,"1,2",0
+smol,T01-0,T01,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T01-0,T01,fuse,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T01-0,T01,grid,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,0
+smol,T01-0,T01,guided,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T01-0,T01,menu,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T01-0,T01,single,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T01-0,T01,video,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T01-1,T01,fuse,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T01-1,T01,grid,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,1
+smol,T01-1,T01,single,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T02-0,T02,fuse,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T02-0,T02,grid,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T02-0,T02,single,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T02-0,T02,video,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+smol,T02-1,T02,fuse,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T02-1,T02,grid,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T02-1,T02,guided,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T02-1,T02,menu,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T02-1,T02,single,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T03-0,T03,fuse,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T03-0,T03,grid,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T03-0,T03,single,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,1
+smol,T03-1,T03,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T03-1,T03,fuse,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T03-1,T03,grid,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T03-1,T03,guided,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T03-1,T03,menu,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T03-1,T03,single,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T03-1,T03,video,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T04-0,T04,frames,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T04-0,T04,fuse,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T04-0,T04,grid,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T04-0,T04,guided,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T04-0,T04,menu,motion,8,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T04-0,T04,single,motion,8,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T04-1,T04,fuse,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T04-1,T04,grid,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T04-1,T04,single,motion,8,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T04-1,T04,video,motion,8,0,BLUE,RED,0,0,0,0,direct,direct,TRACK,1,wrong first event,RED,0
+smol,T05-0,T05,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T05-0,T05,fuse,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,0
+smol,T05-0,T05,grid,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T05-0,T05,guided,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T05-0,T05,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T05-0,T05,single,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T05-0,T05,video,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T05-1,T05,fuse,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,1
+smol,T05-1,T05,grid,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T05-1,T05,single,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,1
+smol,T06-0,T06,fuse,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,1
+smol,T06-0,T06,grid,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T06-0,T06,single,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T06-1,T06,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T06-1,T06,fuse,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,0
+smol,T06-1,T06,grid,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T06-1,T06,guided,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T06-1,T06,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T06-1,T06,single,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T07-0,T07,fuse,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,1
+smol,T07-0,T07,grid,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T07-0,T07,single,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T07-1,T07,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T07-1,T07,fuse,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,0
+smol,T07-1,T07,grid,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,0
+smol,T07-1,T07,guided,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T07-1,T07,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T07-1,T07,single,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T07-1,T07,video,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T08-0,T08,frames,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,wrong first event,BLUE,0
+smol,T08-0,T08,fuse,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T08-0,T08,grid,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,1
+smol,T08-0,T08,guided,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T08-0,T08,menu,motion,16,0,RED,BLUE,0,0,0,0,direct,direct,TRACK,1,direct answer with tools available,BLUE,0
+smol,T08-0,T08,single,motion,16,0,RED,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,BLUE,0
+smol,T08-1,T08,fuse,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T08-1,T08,grid,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0
+smol,T08-1,T08,single,motion,16,0,BLUE,?,0,0,1,0,direct,direct,TRACK,1,unparsed response,RED,0

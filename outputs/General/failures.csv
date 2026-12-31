@@ -1,0 +1,1244 @@
+model,group,family,clip,method,truth,prediction,correct,sensitivity,sensitivity_correct,invalid,direct,blind,fixed,broke,agrees_blind,actions,edit,revisions,fallback,program,executed,calls,panels,timestamps,largest_gap_sec,pattern
+gpt,hosted,keyboard,v100,blind,C,A,0,A,0,0,C,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,keyboard,v100,adaptive,C,D,0,D,0,0,C,A,0,1,0,,,0,0,,,1,12,12,2.47,lost direct success
+gpt,hosted,keyboard,v100,evolve,C,D,0,D,0,0,C,A,0,1,0,DG,A,0,1,,,4,36,22,1.6,action fallback
+gpt,hosted,keyboard,v102,blind,A,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,keyboard,v102,direct,A,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,1.77,wrong despite valid input
+gpt,hosted,keyboard,v102,adaptive,A,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,3.23,wrong despite valid input
+gpt,hosted,keyboard,v102,dense,A,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+gpt,hosted,keyboard,v102,python,A,B,0,B,0,0,D,B,0,0,1,,,0,0,sampling / grayscale,1,2,24,22,1.77,matches wrong no-video answer
+gpt,hosted,keyboard,v102,tools,A,D,0,D,0,0,D,B,0,0,0,DF,,0,0,,,3,36,24,1.77,wrong despite valid input
+gpt,hosted,keyboard,v102,memory,A,D,0,D,0,0,D,B,0,0,0,ED,A,0,0,,,4,36,24,2.47,wrong despite valid input
+gpt,hosted,keyboard,v102,evolve,A,D,0,D,0,0,D,B,0,0,0,DG,A,0,0,,,4,36,20,2.43,wrong despite valid input
+gpt,hosted,cup_stacking,v104,blind,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,cup_stacking,v104,direct,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.74,matches wrong no-video answer
+gpt,hosted,cup_stacking,v104,adaptive,B,D,0,D,0,0,C,C,0,0,0,,,0,0,,,1,12,12,5.04,wrong despite valid input
+gpt,hosted,cup_stacking,v104,python,B,C,0,C,0,0,C,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.74,code failed
+gpt,hosted,cup_stacking,v104,evolve,B,D,0,D,0,0,C,C,0,0,0,LE,A,0,0,,,4,36,21,4.1,wrong despite valid input
+gpt,hosted,cup_stacking,v105,blind,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,cup_stacking,v105,direct,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,5.51,matches wrong no-video answer
+gpt,hosted,cup_stacking,v105,adaptive,A,C,0,C,0,0,B,B,0,0,0,,,0,0,,,1,12,12,10.08,wrong despite valid input
+gpt,hosted,cup_stacking,v105,dense,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,36,36,1.74,matches wrong no-video answer
+gpt,hosted,cup_stacking,v105,python,A,C,0,C,0,0,B,B,0,0,0,,,0,0,SyntaxError,0,2,12,12,5.51,code failed
+gpt,hosted,cup_stacking,v105,tools,A,C,0,C,0,0,B,B,0,0,0,DM,,0,0,,,3,36,36,4.84,wrong despite valid input
+gpt,hosted,cup_stacking,v105,memory,A,C,0,C,0,0,B,B,0,0,0,MD,A,0,0,,,4,36,35,5.54,wrong despite valid input
+gpt,hosted,cup_stacking,v105,evolve,A,D,0,D,0,0,B,B,0,0,0,BH,A,0,0,,,4,36,30,5.74,wrong despite valid input
+gpt,hosted,numberpad,v106,direct,C,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,2.13,wrong despite valid input
+gpt,hosted,numberpad,v106,adaptive,C,A,0,A,0,0,B,C,0,0,0,,,0,0,,,1,12,12,3.87,wrong despite valid input
+gpt,hosted,numberpad,v106,dense,C,A,0,A,0,0,B,C,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+gpt,hosted,numberpad,v106,tools,C,A,0,A,0,0,B,C,0,0,0,EL,,0,0,,,3,36,28,2.03,wrong despite valid input
+gpt,hosted,numberpad,v106,memory,C,B,0,B,0,0,B,C,0,0,0,DG,A,0,0,,,4,36,24,2.77,wrong despite valid input
+gpt,hosted,numberpad,v106,evolve,C,A,0,A,0,0,B,C,0,0,0,CD,A,0,0,,,4,36,29,2.77,wrong despite valid input
+gpt,hosted,funnel_ball,v107,blind,B,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,funnel_ball,v107,direct,B,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,1.83,matches wrong no-video answer
+gpt,hosted,funnel_ball,v107,dense,B,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,36,36,0.58,matches wrong no-video answer
+gpt,hosted,funnel_ball,v107,python,B,A,0,A,0,0,A,A,0,0,1,,,0,0,motion,1,2,24,20,1.83,matches wrong no-video answer
+gpt,hosted,funnel_ball,v107,memory,B,A,0,A,0,0,A,A,0,0,1,FL,A,0,0,,,4,36,25,2.42,matches wrong no-video answer
+gpt,hosted,funnel_ball,v107,evolve,B,C,0,C,0,0,A,A,0,0,0,EL,A,0,0,,,4,36,23,2.42,wrong despite valid input
+gpt,hosted,funnel_ball,v108,blind,D,A,0,A,0,0,C,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,funnel_ball,v108,direct,D,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+gpt,hosted,funnel_ball,v108,adaptive,D,A,0,A,0,0,C,A,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+gpt,hosted,funnel_ball,v108,dense,D,B,0,B,0,0,C,A,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+gpt,hosted,funnel_ball,v108,python,D,B,0,B,0,0,C,A,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+gpt,hosted,funnel_ball,v108,tools,D,B,0,B,0,0,C,A,0,0,0,FL,,0,0,,,3,36,27,1.83,wrong despite valid input
+gpt,hosted,funnel_ball,v108,evolve,D,A,0,A,0,0,C,A,0,0,1,MF,A,0,0,,,4,36,35,2.25,matches wrong no-video answer
+gpt,hosted,cup_stacking,v109,blind,C,D,0,D,0,0,C,D,0,1,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,cup_stacking,v109,dense,C,B,0,B,0,0,C,D,0,1,0,,,0,0,,,1,36,36,1.1,lost direct success
+gpt,hosted,cup_stacking,v109,python,C,A,0,A,0,0,C,D,0,1,0,,,0,0,SyntaxError,0,2,12,12,3.47,code failed
+gpt,hosted,cup_stacking,v109,tools,C,D,0,D,0,0,C,D,0,1,1,GD,,0,0,,,3,36,24,3.47,lost direct success
+gpt,hosted,shuffle_puzzle,v110,blind,A,B,0,B,0,0,A,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,cup_stacking,v111,blind,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,cup_stacking,v111,direct,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,4.54,wrong despite valid input
+gpt,hosted,cup_stacking,v111,adaptive,D,A,0,A,0,0,B,C,0,0,0,,,0,0,,,1,12,12,8.27,wrong despite valid input
+gpt,hosted,cup_stacking,v111,dense,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,36,36,1.43,wrong despite valid input
+gpt,hosted,cup_stacking,v111,python,D,B,0,B,0,0,B,C,0,0,0,,,0,0,crop,1,2,24,22,4.54,wrong despite valid input
+gpt,hosted,cup_stacking,v111,tools,D,C,0,C,0,0,B,C,0,0,1,DM,,0,0,,,3,36,35,4.5,matches wrong no-video answer
+gpt,hosted,cup_stacking,v111,memory,D,C,0,C,0,0,B,C,0,0,1,MD,A,0,0,,,4,36,34,4.37,matches wrong no-video answer
+gpt,hosted,cup_stacking,v111,evolve,D,C,0,C,0,0,B,C,0,0,1,DB,A,0,1,,,4,36,30,5.67,action fallback
+gpt,hosted,funnel_ball,v112,blind,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,funnel_ball,v112,direct,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,2.04,matches wrong no-video answer
+gpt,hosted,funnel_ball,v112,dense,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+gpt,hosted,funnel_ball,v112,python,C,A,0,A,0,0,B,B,0,0,0,,,0,0,SyntaxError,0,2,12,12,2.04,code failed
+gpt,hosted,funnel_ball,v112,tools,C,A,0,A,0,0,B,B,0,0,0,EF,,0,0,,,3,36,24,2.0,wrong despite valid input
+gpt,hosted,funnel_ball,v112,memory,C,B,0,B,0,0,B,B,0,0,1,ME,A,0,0,,,4,36,36,3.12,matches wrong no-video answer
+gpt,hosted,funnel_ball,v112,evolve,C,D,0,D,0,0,B,B,0,0,0,EM,A,0,0,,,4,36,36,3.0,wrong despite valid input
+gpt,hosted,funnel_ball,v113,blind,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,funnel_ball,v113,direct,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.96,matches wrong no-video answer
+gpt,hosted,funnel_ball,v113,adaptive,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.58,matches wrong no-video answer
+gpt,hosted,funnel_ball,v113,dense,A,B,0,B,0,0,C,C,0,0,0,,,0,0,,,1,36,36,0.62,wrong despite valid input
+gpt,hosted,funnel_ball,v113,python,A,C,0,C,0,0,C,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.96,code failed
+gpt,hosted,funnel_ball,v113,tools,A,B,0,B,0,0,C,C,0,0,0,FD,,0,0,,,3,36,24,1.92,wrong despite valid input
+gpt,hosted,funnel_ball,v113,memory,A,B,0,B,0,0,C,C,0,0,0,MF,A,0,0,,,4,36,34,3.08,wrong despite valid input
+gpt,hosted,funnel_ball,v113,evolve,A,C,0,C,0,0,C,C,0,0,1,FL,A,0,0,,,4,36,28,3.33,matches wrong no-video answer
+gpt,hosted,numberpad,v115,blind,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,numberpad,v115,direct,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,2.07,matches wrong no-video answer
+gpt,hosted,numberpad,v115,adaptive,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,3.8,matches wrong no-video answer
+gpt,hosted,numberpad,v115,dense,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+gpt,hosted,numberpad,v115,tools,D,B,0,B,0,0,A,A,0,0,0,EF,,0,0,,,3,36,24,2.07,wrong despite valid input
+gpt,hosted,numberpad,v115,memory,D,B,0,B,0,0,A,A,0,0,0,DE,A,0,0,,,4,36,22,2.63,wrong despite valid input
+gpt,hosted,numberpad,v115,evolve,D,B,0,B,0,0,A,A,0,0,0,EM,A,0,0,,,4,36,32,2.43,wrong despite valid input
+gpt,hosted,shuffle_puzzle,v116,blind,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,shuffle_puzzle,v116,direct,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+gpt,hosted,shuffle_puzzle,v116,adaptive,D,A,0,A,0,0,B,C,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+gpt,hosted,shuffle_puzzle,v116,python,D,B,0,B,0,0,B,C,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+gpt,hosted,shuffle_puzzle,v116,evolve,D,C,0,C,0,0,B,C,0,0,1,ME,A,0,0,,,4,36,34,2.04,matches wrong no-video answer
+gpt,hosted,morse,v117,blind,D,B,0,B,0,0,D,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,morse,v117,tools,D,B,0,B,0,0,D,B,0,1,1,FL,,0,0,,,3,36,29,1.9,lost direct success
+gpt,hosted,morse,v117,memory,D,B,0,B,0,0,D,B,0,1,1,LE,A,0,0,,,4,36,26,2.74,lost direct success
+gpt,hosted,keyboard,v118,blind,D,C,0,C,0,0,D,C,0,1,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,keyboard,v118,adaptive,D,A,0,A,0,0,D,C,0,1,0,,,0,0,,,1,12,12,2.9,lost direct success
+gpt,hosted,keyboard,v118,dense,D,C,0,C,0,0,D,C,0,1,1,,,0,0,,,1,36,36,0.5,lost direct success
+gpt,hosted,keyboard,v118,python,D,C,0,C,0,0,D,C,0,1,1,,,0,0,sampling / grayscale,1,2,24,20,1.6,lost direct success
+gpt,hosted,keyboard,v118,memory,D,C,0,C,0,0,D,C,0,1,1,EG,A,0,0,,,4,36,23,2.13,lost direct success
+gpt,hosted,numberpad,v119,blind,A,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,numberpad,v119,direct,A,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,1.8,wrong despite valid input
+gpt,hosted,numberpad,v119,dense,A,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+gpt,hosted,numberpad,v119,tools,A,B,0,B,0,0,D,B,0,0,1,EM,,0,0,,,3,36,35,1.77,matches wrong no-video answer
+gpt,hosted,numberpad,v119,memory,A,B,0,B,0,0,D,B,0,0,1,EF,A,0,0,,,4,36,21,1.7,matches wrong no-video answer
+gpt,hosted,numberpad,v119,evolve,A,D,0,D,0,0,D,B,0,0,0,EK,A,0,0,,,4,36,20,2.57,wrong despite valid input
+gpt,hosted,numberpad,v120,direct,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,2.13,wrong despite valid input
+gpt,hosted,numberpad,v120,dense,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+gpt,hosted,numberpad,v120,evolve,B,A,0,A,0,0,A,B,0,0,0,DE,A,0,0,,,4,36,22,3.23,wrong despite valid input
+gpt,hosted,shuffle_puzzle,v121,evolve,B,C,0,C,0,0,B,B,0,1,0,FE,A,0,0,,,4,36,24,2.58,lost direct success
+gpt,hosted,shuffle_puzzle,v122,blind,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+gpt,hosted,shuffle_puzzle,v122,direct,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,1.83,matches wrong no-video answer
+gpt,hosted,shuffle_puzzle,v122,adaptive,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+gpt,hosted,shuffle_puzzle,v122,dense,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,36,36,0.58,matches wrong no-video answer
+gpt,hosted,shuffle_puzzle,v122,python,C,A,0,A,0,0,A,A,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+gpt,hosted,shuffle_puzzle,v122,tools,C,D,0,D,0,0,A,A,0,0,0,ME,,0,0,,,3,36,35,1.79,wrong despite valid input
+gpt,hosted,shuffle_puzzle,v122,memory,C,D,0,D,0,0,A,A,0,0,0,ME,B,1,0,,,4,36,27,2.0,wrong despite valid input
+gpt,hosted,shuffle_puzzle,v122,evolve,C,D,0,D,0,0,A,A,0,0,0,HI,A,0,0,,,4,36,23,2.25,wrong despite valid input
+gpt,hosted,morse,v123,direct,A,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,2.07,wrong despite valid input
+gpt,hosted,morse,v123,dense,A,B,0,B,0,0,D,A,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+gpt,hosted,morse,v123,python,A,B,0,B,0,0,D,A,0,0,0,,,0,0,sampling / grayscale,1,2,24,22,2.07,wrong despite valid input
+gpt,hosted,morse,v123,evolve,A,C,0,C,0,0,D,A,0,0,0,FC,A,0,1,,,4,36,31,1.84,action fallback
+astra,hosted,morse,v101,adaptive,C,D,0,D,0,0,C,C,0,1,0,,,0,0,,,1,12,12,3.14,lost direct success
+astra,hosted,morse,v103,python,B,D,0,D,0,0,B,B,0,1,0,,,0,0,crop,1,2,24,24,2.04,lost direct success
+astra,hosted,cup_stacking,v104,blind,B,C,0,C,0,0,B,C,0,1,1,,,0,0,,,1,0,0,,no visual input
+astra,hosted,cup_stacking,v104,adaptive,B,D,0,D,0,0,B,C,0,1,0,,,0,0,,,1,12,12,5.04,lost direct success
+astra,hosted,cup_stacking,v104,dense,B,A,0,A,0,0,B,C,0,1,0,,,0,0,,,1,36,36,0.87,lost direct success
+astra,hosted,cup_stacking,v104,python,B,A,0,A,0,0,B,C,0,1,0,,,0,0,crop,1,2,24,22,2.74,lost direct success
+astra,hosted,cup_stacking,v105,blind,A,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+astra,hosted,cup_stacking,v105,direct,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,5.51,wrong despite valid input
+astra,hosted,cup_stacking,v105,python,A,B,0,B,0,0,B,C,0,0,0,,,0,0,crop,1,2,24,22,5.51,wrong despite valid input
+astra,hosted,numberpad,v106,direct,C,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,12,12,2.13,wrong despite valid input
+astra,hosted,numberpad,v106,dense,C,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+astra,hosted,numberpad,v106,python,C,B,0,B,0,0,A,C,0,0,0,,,0,0,OpenCV,1,2,24,24,1.77,wrong despite valid input
+astra,hosted,funnel_ball,v107,blind,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+astra,hosted,funnel_ball,v107,direct,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.83,matches wrong no-video answer
+astra,hosted,funnel_ball,v107,adaptive,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+astra,hosted,funnel_ball,v107,tools,B,D,0,D,0,0,C,C,0,0,0,DF,,0,0,,,3,36,24,1.83,wrong despite valid input
+astra,hosted,funnel_ball,v107,evolve,B,D,0,D,0,0,C,C,0,0,0,DA,A,0,0,,,4,36,32,2.42,wrong despite valid input
+astra,hosted,funnel_ball,v108,blind,D,C,0,C,0,0,A,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+astra,hosted,funnel_ball,v108,direct,D,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+astra,hosted,funnel_ball,v108,adaptive,D,B,0,B,0,0,A,C,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+astra,hosted,funnel_ball,v108,dense,D,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+astra,hosted,funnel_ball,v108,python,D,B,0,B,0,0,A,C,0,0,0,,,0,0,crop,1,2,24,23,1.83,wrong despite valid input
+astra,hosted,funnel_ball,v108,tools,D,B,0,B,0,0,A,C,0,0,0,DA,,0,0,,,3,36,34,1.79,wrong despite valid input
+astra,hosted,funnel_ball,v108,memory,D,C,0,C,0,0,A,C,0,0,1,DA,B,1,0,,,4,36,35,2.46,matches wrong no-video answer
+astra,hosted,funnel_ball,v108,evolve,D,A,0,A,0,0,A,C,0,0,0,DF,D,1,0,,,4,36,35,2.33,wrong despite valid input
+astra,hosted,cup_stacking,v109,blind,C,D,0,D,0,0,C,D,0,1,1,,,0,0,,,1,0,0,,no visual input
+astra,hosted,cup_stacking,v109,tools,C,A,0,A,0,0,C,D,0,1,0,HI,,0,0,,,3,36,24,3.47,lost direct success
+astra,hosted,cup_stacking,v109,evolve,C,D,0,D,0,0,C,D,0,1,1,DA,A,0,0,,,4,36,31,3.87,lost direct success
+astra,hosted,cup_stacking,v111,blind,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+astra,hosted,cup_stacking,v111,direct,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,4.54,wrong despite valid input
+astra,hosted,cup_stacking,v111,adaptive,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,8.27,wrong despite valid input
+astra,hosted,cup_stacking,v111,dense,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,36,36,1.43,matches wrong no-video answer
+astra,hosted,cup_stacking,v111,python,D,B,0,B,0,0,B,C,0,0,0,,,0,0,crop,1,2,24,23,4.54,wrong despite valid input
+astra,hosted,cup_stacking,v111,tools,D,B,0,B,0,0,B,C,0,0,0,DA,,0,0,,,3,36,34,4.5,wrong despite valid input
+astra,hosted,funnel_ball,v112,adaptive,C,B,0,B,0,0,C,C,0,1,0,,,0,0,,,1,12,12,3.71,lost direct success
+astra,hosted,funnel_ball,v112,dense,C,D,0,D,0,0,C,C,0,1,0,,,0,0,,,1,36,36,0.67,lost direct success
+astra,hosted,funnel_ball,v112,memory,C,B,0,B,0,0,C,C,0,1,0,DF,C,1,0,,,4,36,36,3.33,lost direct success
+astra,hosted,funnel_ball,v112,evolve,C,B,0,B,0,0,C,C,0,1,0,DF,C,1,0,,,4,36,36,3.21,lost direct success
+astra,hosted,funnel_ball,v113,blind,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+astra,hosted,funnel_ball,v113,direct,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,1.96,matches wrong no-video answer
+astra,hosted,funnel_ball,v113,adaptive,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,3.58,matches wrong no-video answer
+astra,hosted,funnel_ball,v113,dense,A,C,0,C,0,0,B,B,0,0,0,,,0,0,,,1,36,36,0.62,wrong despite valid input
+astra,hosted,funnel_ball,v113,evolve,A,C,0,C,0,0,B,B,0,0,0,DA,A,0,0,,,4,36,33,3.33,wrong despite valid input
+astra,hosted,keyboard,v114,python,B,C,0,C,0,0,B,B,0,1,0,,,0,0,crop,1,2,24,24,1.23,lost direct success
+astra,hosted,numberpad,v115,direct,D,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,2.07,wrong despite valid input
+astra,hosted,numberpad,v115,tools,D,C,0,C,0,0,C,D,0,0,0,DE,,0,0,,,3,36,24,2.07,wrong despite valid input
+astra,hosted,numberpad,v115,evolve,D,B,0,B,0,0,C,D,0,0,0,DL,A,0,0,,,4,36,29,2.4,wrong despite valid input
+astra,hosted,morse,v117,evolve,D,B,0,B,0,0,D,D,0,1,0,LC,B,1,0,,,4,36,35,2.34,lost direct success
+astra,hosted,numberpad,v119,blind,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+astra,hosted,numberpad,v119,direct,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,1.8,matches wrong no-video answer
+astra,hosted,numberpad,v120,direct,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,2.13,wrong despite valid input
+astra,hosted,numberpad,v120,adaptive,B,C,0,C,0,0,A,B,0,0,0,,,0,0,,,1,12,12,3.87,wrong despite valid input
+astra,hosted,numberpad,v120,python,B,C,0,C,0,0,A,B,0,0,0,,,0,0,crop,1,2,24,23,1.97,wrong despite valid input
+astra,hosted,numberpad,v120,tools,B,A,0,A,0,0,A,B,0,0,0,DG,,0,0,,,3,36,24,2.1,wrong despite valid input
+astra,hosted,numberpad,v120,memory,B,A,0,A,0,0,A,B,0,0,0,DL,A,0,0,,,4,36,32,2.8,wrong despite valid input
+astra,hosted,shuffle_puzzle,v122,blind,C,D,0,D,0,0,C,D,0,1,1,,,0,0,,,1,0,0,,no visual input
+astra,hosted,morse,v123,direct,A,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,2.07,wrong despite valid input
+astra,hosted,morse,v123,dense,A,D,0,D,0,0,B,A,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+claude,hosted,keyboard,v100,blind,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,keyboard,v100,direct,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,1.37,matches wrong no-video answer
+claude,hosted,keyboard,v100,adaptive,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,2.47,matches wrong no-video answer
+claude,hosted,keyboard,v100,dense,C,,0,B,0,1,B,B,0,0,0,,,0,0,,,1,36,36,0.43,invalid reply
+claude,hosted,keyboard,v100,python,C,B,0,B,0,0,B,B,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.37,code failed
+claude,hosted,keyboard,v100,tools,C,D,0,D,0,0,B,B,0,0,0,KL,,0,0,,,3,36,33,1.3,wrong despite valid input
+claude,hosted,keyboard,v100,memory,C,D,0,D,0,0,B,B,0,0,0,DL,A,0,0,,,4,36,33,1.3,wrong despite valid input
+claude,hosted,morse,v101,blind,C,,0,C,1,1,,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+claude,hosted,morse,v101,direct,C,,0,C,1,1,,,0,0,0,,,0,0,,,1,12,12,1.74,invalid reply
+claude,hosted,morse,v101,adaptive,C,D,0,D,0,0,,,0,0,0,,,0,0,,,1,12,12,3.14,wrong despite valid input
+claude,hosted,morse,v101,python,C,,0,C,1,1,,,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.74,invalid reply
+claude,hosted,keyboard,v102,direct,A,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,1.77,wrong despite valid input
+claude,hosted,keyboard,v102,adaptive,A,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,3.23,wrong despite valid input
+claude,hosted,keyboard,v102,dense,A,,0,A,1,1,B,A,0,0,0,,,0,0,,,1,36,36,0.57,invalid reply
+claude,hosted,keyboard,v102,tools,A,B,0,B,0,0,B,A,0,0,0,LD,,0,0,,,3,36,28,1.77,wrong despite valid input
+claude,hosted,keyboard,v102,memory,A,D,0,D,0,0,B,A,0,0,0,AK,B,1,1,,,4,36,35,2.47,action fallback
+claude,hosted,morse,v103,adaptive,B,,0,B,1,1,B,B,0,1,0,,,0,0,,,1,12,12,3.67,invalid reply
+claude,hosted,cup_stacking,v104,blind,B,D,0,D,0,0,A,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,cup_stacking,v104,direct,B,A,0,A,0,0,A,D,0,0,0,,,0,0,,,1,12,12,2.74,wrong despite valid input
+claude,hosted,cup_stacking,v104,adaptive,B,A,0,A,0,0,A,D,0,0,0,,,0,0,,,1,12,12,5.04,wrong despite valid input
+claude,hosted,cup_stacking,v104,dense,B,A,0,A,0,0,A,D,0,0,0,,,0,0,,,1,36,36,0.87,wrong despite valid input
+claude,hosted,cup_stacking,v104,python,B,A,0,A,0,0,A,D,0,0,0,,,0,0,crop,1,2,24,23,2.74,wrong despite valid input
+claude,hosted,cup_stacking,v104,tools,B,A,0,A,0,0,A,D,0,0,0,KH,,0,0,,,3,36,24,2.74,wrong despite valid input
+claude,hosted,cup_stacking,v104,memory,B,A,0,A,0,0,A,D,0,0,0,KC,C,1,1,,,4,36,33,3.97,action fallback
+claude,hosted,cup_stacking,v104,evolve,B,D,0,D,0,0,A,D,0,0,1,KH,C,1,0,,,4,36,31,4.07,matches wrong no-video answer
+claude,hosted,cup_stacking,v105,blind,A,C,0,C,0,0,,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,cup_stacking,v105,direct,A,,0,C,0,1,,C,0,0,0,,,0,0,,,1,12,12,5.51,invalid reply
+claude,hosted,cup_stacking,v105,adaptive,A,,0,C,0,1,,C,0,0,0,,,0,0,,,1,12,12,10.08,invalid reply
+claude,hosted,cup_stacking,v105,dense,A,,0,C,0,1,,C,0,0,0,,,0,0,,,1,36,36,1.74,invalid reply
+claude,hosted,cup_stacking,v105,python,A,C,0,C,0,0,,C,0,0,1,,,0,0,crop,1,2,24,23,5.51,matches wrong no-video answer
+claude,hosted,cup_stacking,v105,tools,A,C,0,C,0,0,,C,0,0,1,ID,,0,0,,,3,36,24,4.84,matches wrong no-video answer
+claude,hosted,cup_stacking,v105,memory,A,C,0,C,0,0,,C,0,0,1,CA,C,1,1,,,4,36,33,7.64,action fallback
+claude,hosted,cup_stacking,v105,evolve,A,C,0,C,0,0,,C,0,0,1,CA,B,1,0,,,4,36,34,5.91,matches wrong no-video answer
+claude,hosted,numberpad,v106,direct,C,,0,C,1,1,,C,0,0,0,,,0,0,,,1,12,12,2.13,invalid reply
+claude,hosted,numberpad,v106,adaptive,C,D,0,D,0,0,,C,0,0,0,,,0,0,,,1,12,12,3.87,wrong despite valid input
+claude,hosted,numberpad,v106,dense,C,B,0,B,0,0,,C,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+claude,hosted,numberpad,v106,memory,C,B,0,B,0,0,,C,0,0,0,CB,D,2,0,,,4,36,35,3.87,wrong despite valid input
+claude,hosted,funnel_ball,v107,direct,B,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+claude,hosted,funnel_ball,v107,dense,B,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+claude,hosted,funnel_ball,v107,python,B,A,0,A,0,0,C,B,0,0,0,,,0,0,sampling / grayscale,1,2,24,22,1.83,wrong despite valid input
+claude,hosted,funnel_ball,v107,tools,B,C,0,C,0,0,C,B,0,0,0,KL,,0,0,,,3,36,26,1.83,wrong despite valid input
+claude,hosted,funnel_ball,v107,memory,B,C,0,C,0,0,C,B,0,0,0,KL,B,1,0,,,4,36,35,2.5,wrong despite valid input
+claude,hosted,funnel_ball,v107,evolve,B,,0,B,1,1,C,B,0,0,0,KL,B,1,0,,,4,36,33,2.5,invalid reply
+claude,hosted,funnel_ball,v108,blind,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,funnel_ball,v108,direct,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+claude,hosted,funnel_ball,v108,adaptive,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+claude,hosted,funnel_ball,v108,python,D,,0,B,0,1,B,C,0,0,0,,,0,0,sampling / grayscale,1,2,24,23,1.83,invalid reply
+claude,hosted,funnel_ball,v108,tools,D,B,0,B,0,0,B,C,0,0,0,KL,,0,0,,,3,36,27,1.83,wrong despite valid input
+claude,hosted,funnel_ball,v108,memory,D,,0,B,0,1,B,C,0,0,0,KL,B,1,0,,,4,36,35,2.33,invalid reply
+claude,hosted,funnel_ball,v108,evolve,D,B,0,B,0,0,B,C,0,0,0,KL,D,2,0,,,4,36,27,2.46,wrong despite valid input
+claude,hosted,cup_stacking,v109,blind,C,A,0,A,0,0,C,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,shuffle_puzzle,v110,blind,A,D,0,D,0,0,A,D,0,1,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,cup_stacking,v111,blind,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,cup_stacking,v111,direct,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,4.54,matches wrong no-video answer
+claude,hosted,cup_stacking,v111,adaptive,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,8.27,matches wrong no-video answer
+claude,hosted,cup_stacking,v111,dense,D,,0,A,0,1,A,A,0,0,0,,,0,0,,,1,36,36,1.43,invalid reply
+claude,hosted,cup_stacking,v111,python,D,B,0,B,0,0,A,A,0,0,0,,,0,0,crop,1,2,24,22,4.54,wrong despite valid input
+claude,hosted,cup_stacking,v111,tools,D,C,0,C,0,0,A,A,0,0,0,KH,,0,0,,,3,36,24,4.5,wrong despite valid input
+claude,hosted,cup_stacking,v111,memory,D,C,0,C,0,0,A,A,0,0,0,AK,C,1,1,,,4,36,35,5.07,action fallback
+claude,hosted,cup_stacking,v111,evolve,D,C,0,C,0,0,A,A,0,0,0,GK,B,1,0,,,4,36,30,5.21,wrong despite valid input
+claude,hosted,funnel_ball,v112,direct,C,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,2.04,wrong despite valid input
+claude,hosted,funnel_ball,v112,python,C,,0,C,1,1,B,C,0,0,0,,,0,0,sampling / grayscale,1,2,24,23,2.0,invalid reply
+claude,hosted,funnel_ball,v112,tools,C,A,0,A,0,0,B,C,0,0,0,KL,,0,0,,,3,36,31,2.0,wrong despite valid input
+claude,hosted,funnel_ball,v112,evolve,C,B,0,B,0,0,B,C,0,0,0,KL,B,1,0,,,4,36,34,3.21,wrong despite valid input
+claude,hosted,funnel_ball,v113,blind,A,B,0,B,0,0,,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,funnel_ball,v113,direct,A,,0,C,0,1,,B,0,0,0,,,0,0,,,1,12,12,1.96,invalid reply
+claude,hosted,funnel_ball,v113,adaptive,A,D,0,D,0,0,,B,0,0,0,,,0,0,,,1,12,12,3.58,wrong despite valid input
+claude,hosted,funnel_ball,v113,dense,A,D,0,D,0,0,,B,0,0,0,,,0,0,,,1,36,36,0.62,wrong despite valid input
+claude,hosted,funnel_ball,v113,python,A,D,0,D,0,0,,B,0,0,0,,,0,0,sampling / grayscale,1,2,24,23,1.96,wrong despite valid input
+claude,hosted,funnel_ball,v113,tools,A,B,0,B,0,0,,B,0,0,1,KL,,0,0,,,3,36,29,1.92,matches wrong no-video answer
+claude,hosted,funnel_ball,v113,memory,A,C,0,C,0,0,,B,0,0,0,KL,B,1,0,,,4,36,34,3.33,wrong despite valid input
+claude,hosted,funnel_ball,v113,evolve,A,C,0,C,0,0,,B,0,0,0,KL,C,1,0,,,4,36,34,3.25,wrong despite valid input
+claude,hosted,keyboard,v114,direct,B,,0,B,1,1,,B,0,0,0,,,0,0,,,1,12,12,1.5,invalid reply
+claude,hosted,numberpad,v115,adaptive,D,,0,C,0,1,D,D,0,1,0,,,0,0,,,1,12,12,3.8,invalid reply
+claude,hosted,numberpad,v115,python,D,,0,D,1,1,D,D,0,1,0,,,0,0,crop,1,2,24,22,2.07,invalid reply
+claude,hosted,shuffle_puzzle,v116,blind,D,C,0,C,0,0,D,C,0,1,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,morse,v117,direct,D,,0,D,1,1,,D,0,0,0,,,0,0,,,1,12,12,2.34,invalid reply
+claude,hosted,morse,v117,python,D,,0,D,1,1,,D,0,0,0,,,0,0,crop,1,2,24,22,2.34,invalid reply
+claude,hosted,morse,v117,tools,D,,0,D,1,1,,D,0,0,0,LM,,0,0,,,3,36,36,1.9,invalid reply
+claude,hosted,keyboard,v118,blind,D,C,0,C,0,0,,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,keyboard,v118,direct,D,,0,C,0,1,,C,0,0,0,,,0,0,,,1,12,12,1.6,invalid reply
+claude,hosted,keyboard,v118,adaptive,D,,0,C,0,1,,C,0,0,0,,,0,0,,,1,12,12,2.9,invalid reply
+claude,hosted,keyboard,v118,dense,D,C,0,C,0,0,,C,0,0,1,,,0,0,,,1,36,36,0.5,matches wrong no-video answer
+claude,hosted,keyboard,v118,python,D,,0,C,0,1,,C,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.6,invalid reply
+claude,hosted,keyboard,v118,tools,D,C,0,C,0,0,,C,0,0,1,LD,,0,0,,,3,36,31,1.57,matches wrong no-video answer
+claude,hosted,keyboard,v118,memory,D,C,0,C,0,0,,C,0,0,1,CK,B,1,0,,,4,36,32,2.13,matches wrong no-video answer
+claude,hosted,keyboard,v118,evolve,D,,0,C,0,1,,C,0,0,0,AK,A,0,1,,,4,36,29,2.23,invalid reply
+claude,hosted,numberpad,v119,blind,A,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,numberpad,v119,direct,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,1.8,wrong despite valid input
+claude,hosted,numberpad,v119,adaptive,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,3.27,wrong despite valid input
+claude,hosted,numberpad,v119,dense,A,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+claude,hosted,numberpad,v119,python,A,B,0,B,0,0,B,C,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.8,code failed
+claude,hosted,numberpad,v119,tools,A,C,0,C,0,0,B,C,0,0,1,MB,,0,0,,,3,36,33,1.37,matches wrong no-video answer
+claude,hosted,numberpad,v119,memory,A,,0,C,0,1,B,C,0,0,0,BK,A,0,1,,,4,36,31,1.7,invalid reply
+claude,hosted,numberpad,v119,evolve,A,B,0,B,0,0,B,C,0,0,0,JD,B,1,1,,,4,36,32,2.1,action fallback
+claude,hosted,numberpad,v120,blind,B,C,0,C,0,0,A,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,numberpad,v120,direct,B,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,12,12,2.13,wrong despite valid input
+claude,hosted,numberpad,v120,adaptive,B,,0,B,1,1,A,C,0,0,0,,,0,0,,,1,12,12,3.87,invalid reply
+claude,hosted,numberpad,v120,dense,B,C,0,C,0,0,A,C,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+claude,hosted,numberpad,v120,python,B,C,0,C,0,0,A,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.13,code failed
+claude,hosted,numberpad,v120,tools,B,C,0,C,0,0,A,C,0,0,1,IL,,0,0,,,3,36,33,2.1,matches wrong no-video answer
+claude,hosted,shuffle_puzzle,v121,blind,B,C,0,C,0,0,B,C,0,1,1,,,0,0,,,1,0,0,,no visual input
+claude,hosted,shuffle_puzzle,v122,direct,C,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+claude,hosted,shuffle_puzzle,v122,adaptive,C,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+claude,hosted,shuffle_puzzle,v122,tools,C,A,0,A,0,0,A,C,0,0,0,HA,,0,0,,,3,36,33,1.83,wrong despite valid input
+claude,hosted,shuffle_puzzle,v122,memory,C,A,0,A,0,0,A,C,0,0,0,AK,A,0,1,,,4,36,32,2.0,action fallback
+claude,hosted,shuffle_puzzle,v122,evolve,C,A,0,A,0,0,A,C,0,0,0,AJ,A,0,0,,,4,36,34,1.92,wrong despite valid input
+claude,hosted,morse,v123,adaptive,A,,0,A,1,1,A,A,0,1,0,,,0,0,,,1,12,12,3.77,invalid reply
+claude,hosted,morse,v123,python,A,C,0,C,0,0,A,A,0,1,0,,,0,0,crop,1,2,24,22,2.07,lost direct success
+claude,hosted,morse,v123,memory,A,B,0,B,0,0,A,A,0,1,0,LK,B,1,0,,,4,36,33,2.47,lost direct success
+sonnet,hosted,morse,v101,tools,C,B,0,B,0,0,C,C,0,1,0,LA,,0,0,,,3,36,33,1.7,lost direct success
+sonnet,hosted,keyboard,v102,blind,A,,0,,0,1,B,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,keyboard,v102,direct,A,B,0,B,0,0,B,,0,0,0,,,0,0,,,1,12,12,1.77,wrong despite valid input
+sonnet,hosted,morse,v103,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,cup_stacking,v104,blind,B,A,0,A,0,0,C,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+sonnet,hosted,cup_stacking,v104,direct,B,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,12,12,2.74,wrong despite valid input
+sonnet,hosted,cup_stacking,v104,adaptive,B,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,12,12,5.04,wrong despite valid input
+sonnet,hosted,cup_stacking,v104,dense,B,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,36,36,0.87,wrong despite valid input
+sonnet,hosted,cup_stacking,v104,python,B,C,0,C,0,0,C,A,0,0,0,,,0,0,ValueError,0,2,12,12,2.74,code failed
+sonnet,hosted,cup_stacking,v104,tools,B,A,0,A,0,0,C,A,0,0,1,GJ,,0,0,,,3,36,24,2.74,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v104,memory,B,A,0,A,0,0,C,A,0,0,1,CG,A,0,0,,,4,36,32,3.97,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v104,evolve,B,A,0,A,0,0,C,A,0,0,1,GC,A,0,0,,,4,36,29,4.1,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v105,blind,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+sonnet,hosted,cup_stacking,v105,direct,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,5.51,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v105,adaptive,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,10.08,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v105,dense,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,1.74,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v105,python,A,C,0,C,0,0,C,C,0,0,1,,,0,0,crop,1,2,24,20,5.51,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v105,tools,A,C,0,C,0,0,C,C,0,0,1,AG,,0,0,,,3,36,33,4.74,matches wrong no-video answer
+sonnet,hosted,numberpad,v106,blind,C,,0,B,0,1,C,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,funnel_ball,v107,blind,B,A,0,A,0,0,B,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+sonnet,hosted,funnel_ball,v107,adaptive,B,C,0,C,0,0,B,A,0,1,0,,,0,0,,,1,12,12,3.33,lost direct success
+sonnet,hosted,funnel_ball,v107,dense,B,C,0,C,0,0,B,A,0,1,0,,,0,0,,,1,36,36,0.58,lost direct success
+sonnet,hosted,funnel_ball,v107,python,B,C,0,C,0,0,B,A,0,1,0,,,0,0,crop,1,2,24,23,1.83,lost direct success
+sonnet,hosted,funnel_ball,v107,tools,B,A,0,A,0,0,B,A,0,1,1,EA,,0,0,,,3,36,34,1.79,lost direct success
+sonnet,hosted,funnel_ball,v107,memory,B,D,0,D,0,0,B,A,0,1,0,GA,A,0,0,,,4,36,34,2.42,lost direct success
+sonnet,hosted,funnel_ball,v107,evolve,B,C,0,C,0,0,B,A,0,1,0,CB,A,0,0,,,4,36,35,1.62,lost direct success
+sonnet,hosted,funnel_ball,v108,blind,D,A,0,A,0,0,C,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+sonnet,hosted,funnel_ball,v108,direct,D,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+sonnet,hosted,funnel_ball,v108,adaptive,D,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+sonnet,hosted,funnel_ball,v108,dense,D,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+sonnet,hosted,funnel_ball,v108,python,D,C,0,C,0,0,C,A,0,0,0,,,0,0,crop,1,2,24,24,1.83,wrong despite valid input
+sonnet,hosted,funnel_ball,v108,tools,D,A,0,A,0,0,C,A,0,0,1,AB,,0,0,,,3,36,32,1.83,matches wrong no-video answer
+sonnet,hosted,funnel_ball,v108,memory,D,B,0,B,0,0,C,A,0,0,0,GA,A,0,0,,,4,36,34,2.33,wrong despite valid input
+sonnet,hosted,funnel_ball,v108,evolve,D,B,0,B,0,0,C,A,0,0,0,CA,A,0,0,,,4,36,34,3.33,wrong despite valid input
+sonnet,hosted,cup_stacking,v109,blind,C,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+sonnet,hosted,cup_stacking,v109,direct,C,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,3.47,wrong despite valid input
+sonnet,hosted,cup_stacking,v109,adaptive,C,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,12,12,6.34,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v109,dense,C,A,0,A,0,0,D,B,0,0,0,,,0,0,,,1,36,36,1.1,wrong despite valid input
+sonnet,hosted,cup_stacking,v109,python,C,D,0,D,0,0,D,B,0,0,0,,,0,0,crop,1,2,24,15,3.47,wrong despite valid input
+sonnet,hosted,cup_stacking,v109,tools,C,D,0,D,0,0,D,B,0,0,0,IC,,0,0,,,3,36,32,3.47,wrong despite valid input
+sonnet,hosted,cup_stacking,v109,memory,C,D,0,D,0,0,D,B,0,0,0,CG,A,0,0,,,4,36,32,3.94,wrong despite valid input
+sonnet,hosted,cup_stacking,v109,evolve,C,A,0,A,0,0,D,B,0,0,0,IC,A,0,0,,,4,36,32,4.54,wrong despite valid input
+sonnet,hosted,shuffle_puzzle,v110,blind,A,,0,,0,1,A,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,cup_stacking,v111,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+sonnet,hosted,cup_stacking,v111,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,4.54,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v111,adaptive,D,B,0,B,0,0,C,C,0,0,0,,,0,0,,,1,12,12,8.27,wrong despite valid input
+sonnet,hosted,cup_stacking,v111,dense,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,1.43,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v111,python,D,C,0,C,0,0,C,C,0,0,1,,,0,0,crop,1,2,24,23,4.54,matches wrong no-video answer
+sonnet,hosted,cup_stacking,v111,tools,D,B,0,B,0,0,C,C,0,0,0,IC,,0,0,,,3,36,32,4.27,wrong despite valid input
+sonnet,hosted,cup_stacking,v111,memory,D,B,0,B,0,0,C,C,0,0,0,CJ,A,0,0,,,4,36,32,4.37,wrong despite valid input
+sonnet,hosted,funnel_ball,v112,blind,C,B,0,B,0,0,A,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+sonnet,hosted,funnel_ball,v112,direct,C,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,2.04,wrong despite valid input
+sonnet,hosted,funnel_ball,v112,adaptive,C,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,3.71,wrong despite valid input
+sonnet,hosted,funnel_ball,v112,python,C,A,0,A,0,0,A,B,0,0,0,,,0,0,crop,1,2,24,24,2.0,wrong despite valid input
+sonnet,hosted,funnel_ball,v112,memory,C,A,0,A,0,0,A,B,0,0,0,GA,A,0,0,,,4,36,34,3.33,wrong despite valid input
+sonnet,hosted,funnel_ball,v112,evolve,C,D,0,D,0,0,A,B,0,0,0,AB,A,0,0,,,4,36,35,5.5,wrong despite valid input
+sonnet,hosted,funnel_ball,v113,direct,A,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,1.96,wrong despite valid input
+sonnet,hosted,funnel_ball,v113,adaptive,A,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,3.58,wrong despite valid input
+sonnet,hosted,funnel_ball,v113,dense,A,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,36,36,0.62,wrong despite valid input
+sonnet,hosted,funnel_ball,v113,python,A,D,0,D,0,0,D,A,0,0,0,,,0,0,crop,1,2,24,24,1.96,wrong despite valid input
+sonnet,hosted,funnel_ball,v113,tools,A,C,0,C,0,0,D,A,0,0,0,CA,,0,0,,,3,36,30,1.96,wrong despite valid input
+sonnet,hosted,funnel_ball,v113,memory,A,D,0,D,0,0,D,A,0,0,0,GA,A,0,0,,,4,36,33,3.33,wrong despite valid input
+sonnet,hosted,funnel_ball,v113,evolve,A,D,0,D,0,0,D,A,0,0,0,AC,A,0,0,,,4,36,33,3.58,wrong despite valid input
+sonnet,hosted,numberpad,v115,blind,D,,0,,0,1,A,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,numberpad,v115,direct,D,A,0,A,0,0,A,,0,0,0,,,0,0,,,1,12,12,2.07,wrong despite valid input
+sonnet,hosted,numberpad,v115,python,D,C,0,C,0,0,A,,0,0,0,,,0,0,crop,1,2,24,23,2.07,wrong despite valid input
+sonnet,hosted,numberpad,v115,tools,D,C,0,C,0,0,A,,0,0,0,DG,,0,0,,,3,36,24,2.07,wrong despite valid input
+sonnet,hosted,shuffle_puzzle,v116,blind,D,,0,,0,1,D,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,morse,v117,tools,D,A,0,A,0,0,D,D,0,1,0,CA,,0,0,,,3,36,30,2.34,lost direct success
+sonnet,hosted,keyboard,v118,blind,D,C,0,C,0,0,D,C,0,1,1,,,0,0,,,1,0,0,,no visual input
+sonnet,hosted,numberpad,v119,blind,A,,0,,0,1,B,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,numberpad,v119,direct,A,B,0,B,0,0,B,,0,0,0,,,0,0,,,1,12,12,1.8,wrong despite valid input
+sonnet,hosted,numberpad,v119,adaptive,A,B,0,B,0,0,B,,0,0,0,,,0,0,,,1,12,12,3.27,wrong despite valid input
+sonnet,hosted,numberpad,v119,dense,A,B,0,B,0,0,B,,0,0,0,,,0,0,,,1,36,36,0.57,wrong despite valid input
+sonnet,hosted,numberpad,v119,python,A,B,0,B,0,0,B,,0,0,0,,,0,0,crop,1,2,24,22,1.8,wrong despite valid input
+sonnet,hosted,numberpad,v119,evolve,A,B,0,B,0,0,B,,0,0,0,DL,B,1,0,,,4,36,31,2.1,wrong despite valid input
+sonnet,hosted,numberpad,v120,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,numberpad,v120,dense,B,A,0,A,0,0,B,,0,1,0,,,0,0,,,1,36,36,0.67,lost direct success
+sonnet,hosted,shuffle_puzzle,v121,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+sonnet,hosted,shuffle_puzzle,v122,blind,C,,0,,0,1,C,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,morse,v101,direct,C,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,1.74,wrong despite valid input
+gemini,hosted,keyboard,v102,blind,A,,0,,0,1,A,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,keyboard,v102,adaptive,A,C,0,C,0,0,A,,0,1,0,,,0,0,,,1,12,12,3.23,lost direct success
+gemini,hosted,keyboard,v102,python,A,C,0,C,0,0,A,,0,1,0,,,0,0,crop,1,2,24,22,1.77,lost direct success
+gemini,hosted,keyboard,v102,tools,A,C,0,C,0,0,A,,0,1,0,MA,,0,0,,,3,36,34,1.77,lost direct success
+gemini,hosted,keyboard,v102,memory,A,C,0,C,0,0,A,,0,1,0,AM,A,0,0,,,4,36,34,2.47,lost direct success
+gemini,hosted,keyboard,v102,evolve,A,C,0,C,0,0,A,,0,1,0,BA,A,0,0,,,4,36,35,2.87,lost direct success
+gemini,hosted,cup_stacking,v104,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,cup_stacking,v104,adaptive,B,C,0,C,0,0,B,,0,1,0,,,0,0,,,1,12,12,5.04,lost direct success
+gemini,hosted,cup_stacking,v104,dense,B,A,0,A,0,0,B,,0,1,0,,,0,0,,,1,36,36,0.87,lost direct success
+gemini,hosted,cup_stacking,v104,python,B,A,0,A,0,0,B,,0,1,0,,,0,0,crop,1,2,24,23,2.74,lost direct success
+gemini,hosted,cup_stacking,v104,tools,B,D,0,D,0,0,B,,0,1,0,AH,,0,0,,,3,36,33,2.74,lost direct success
+gemini,hosted,cup_stacking,v104,memory,B,D,0,D,0,0,B,,0,1,0,KH,A,0,0,,,4,36,22,3.97,lost direct success
+gemini,hosted,cup_stacking,v104,evolve,B,D,0,D,0,0,B,,0,1,0,KJ,A,0,0,,,4,36,19,4.1,lost direct success
+gemini,hosted,cup_stacking,v105,blind,A,,0,,0,1,B,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,cup_stacking,v105,direct,A,B,0,B,0,0,B,,0,0,0,,,0,0,,,1,12,12,5.51,wrong despite valid input
+gemini,hosted,cup_stacking,v105,dense,A,C,0,C,0,0,B,,0,0,0,,,0,0,,,1,36,36,1.74,wrong despite valid input
+gemini,hosted,cup_stacking,v105,python,A,C,0,C,0,0,B,,0,0,0,,,0,0,crop,1,2,24,22,5.51,wrong despite valid input
+gemini,hosted,cup_stacking,v105,memory,A,C,0,C,0,0,B,,0,0,0,HI,C,1,0,,,4,36,35,5.77,wrong despite valid input
+gemini,hosted,cup_stacking,v105,evolve,A,D,0,D,0,0,B,,0,0,0,DC,A,0,1,,,4,36,29,5.84,action fallback
+gemini,hosted,numberpad,v106,blind,C,,0,,0,1,C,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,numberpad,v106,python,C,D,0,D,0,0,C,,0,1,0,,,0,0,crop,1,2,24,24,2.13,lost direct success
+gemini,hosted,numberpad,v106,tools,C,A,0,A,0,0,C,,0,1,0,ML,,0,0,,,3,36,36,2.03,lost direct success
+gemini,hosted,funnel_ball,v107,blind,B,A,0,A,0,0,B,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+gemini,hosted,funnel_ball,v107,python,B,A,0,A,0,0,B,A,0,1,1,,,0,0,sampling / grayscale,1,2,24,23,1.83,lost direct success
+gemini,hosted,funnel_ball,v107,tools,B,A,0,A,0,0,B,A,0,1,1,AI,,0,0,,,3,36,34,1.79,lost direct success
+gemini,hosted,funnel_ball,v107,memory,B,A,0,A,0,0,B,A,0,1,1,KJ,A,0,0,,,4,36,23,2.42,lost direct success
+gemini,hosted,funnel_ball,v107,evolve,B,A,0,A,0,0,B,A,0,1,1,KC,A,0,0,,,4,36,32,2.42,lost direct success
+gemini,hosted,funnel_ball,v108,blind,D,A,0,A,0,0,C,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+gemini,hosted,funnel_ball,v108,direct,D,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+gemini,hosted,funnel_ball,v108,adaptive,D,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+gemini,hosted,funnel_ball,v108,dense,D,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+gemini,hosted,funnel_ball,v108,tools,D,A,0,A,0,0,C,A,0,0,1,IH,,0,0,,,3,36,24,1.83,matches wrong no-video answer
+gemini,hosted,funnel_ball,v108,memory,D,B,0,B,0,0,C,A,0,0,0,KJ,A,0,1,,,4,36,23,2.33,action fallback
+gemini,hosted,cup_stacking,v109,blind,C,,0,,0,1,C,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,cup_stacking,v109,dense,C,B,0,B,0,0,C,,0,1,0,,,0,0,,,1,36,36,1.1,lost direct success
+gemini,hosted,cup_stacking,v109,evolve,C,A,0,A,0,0,C,,0,1,0,GH,A,0,0,,,4,36,21,4.54,lost direct success
+gemini,hosted,cup_stacking,v111,blind,D,,0,,0,1,C,,0,0,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,cup_stacking,v111,direct,D,C,0,C,0,0,C,,0,0,0,,,0,0,,,1,12,12,4.54,wrong despite valid input
+gemini,hosted,cup_stacking,v111,adaptive,D,C,0,C,0,0,C,,0,0,0,,,0,0,,,1,12,12,8.27,wrong despite valid input
+gemini,hosted,cup_stacking,v111,dense,D,C,0,C,0,0,C,,0,0,0,,,0,0,,,1,36,36,1.43,wrong despite valid input
+gemini,hosted,cup_stacking,v111,python,D,C,0,C,0,0,C,,0,0,0,,,0,0,crop,1,2,24,21,4.54,wrong despite valid input
+gemini,hosted,cup_stacking,v111,tools,D,C,0,C,0,0,C,,0,0,0,KM,,0,0,,,3,36,35,4.5,wrong despite valid input
+gemini,hosted,cup_stacking,v111,memory,D,C,0,C,0,0,C,,0,0,0,IB,A,0,1,,,4,36,33,4.6,action fallback
+gemini,hosted,cup_stacking,v111,evolve,D,C,0,C,0,0,C,,0,0,0,KD,A,0,0,,,4,36,18,5.67,wrong despite valid input
+gemini,hosted,funnel_ball,v112,blind,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+gemini,hosted,funnel_ball,v112,direct,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,2.04,matches wrong no-video answer
+gemini,hosted,funnel_ball,v112,dense,C,D,0,D,0,0,A,A,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+gemini,hosted,funnel_ball,v112,memory,C,D,0,D,0,0,A,A,0,0,0,DG,A,0,1,,,4,36,24,3.33,action fallback
+gemini,hosted,funnel_ball,v113,blind,A,B,0,B,0,0,C,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+gemini,hosted,funnel_ball,v113,direct,A,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,12,12,1.96,wrong despite valid input
+gemini,hosted,funnel_ball,v113,tools,A,B,0,B,0,0,C,B,0,0,1,JI,,0,0,,,3,36,24,1.92,matches wrong no-video answer
+gemini,hosted,funnel_ball,v113,evolve,A,C,0,C,0,0,C,B,0,0,0,KI,A,0,0,,,4,36,23,3.33,wrong despite valid input
+gemini,hosted,numberpad,v115,python,D,C,0,C,0,0,D,D,0,1,0,,,0,0,crop,1,2,24,24,2.07,lost direct success
+gemini,hosted,numberpad,v115,tools,D,C,0,C,0,0,D,D,0,1,0,ML,,0,0,,,3,36,35,1.53,lost direct success
+gemini,hosted,numberpad,v115,memory,D,C,0,C,0,0,D,D,0,1,0,ML,A,0,0,,,4,36,35,1.73,lost direct success
+gemini,hosted,shuffle_puzzle,v116,blind,D,A,0,A,0,0,D,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+gemini,hosted,morse,v117,direct,D,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,2.34,wrong despite valid input
+gemini,hosted,morse,v117,adaptive,D,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,4.27,wrong despite valid input
+gemini,hosted,morse,v117,python,D,C,0,C,0,0,C,D,0,0,0,,,0,0,crop,1,2,24,22,2.34,wrong despite valid input
+gemini,hosted,keyboard,v118,direct,D,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,1.6,wrong despite valid input
+gemini,hosted,keyboard,v118,dense,D,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,36,36,0.5,wrong despite valid input
+gemini,hosted,keyboard,v118,python,D,C,0,C,0,0,C,D,0,0,0,,,0,0,crop,1,2,24,20,1.6,wrong despite valid input
+gemini,hosted,keyboard,v118,memory,D,C,0,C,0,0,C,D,0,0,0,LH,B,1,0,,,4,36,35,2.13,wrong despite valid input
+gemini,hosted,keyboard,v118,evolve,D,C,0,C,0,0,C,D,0,0,0,DH,A,0,1,,,4,36,19,2.23,action fallback
+gemini,hosted,numberpad,v119,blind,A,C,0,C,0,0,D,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+gemini,hosted,numberpad,v119,direct,A,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,1.8,wrong despite valid input
+gemini,hosted,numberpad,v119,adaptive,A,B,0,B,0,0,D,C,0,0,0,,,0,0,,,1,12,12,3.27,wrong despite valid input
+gemini,hosted,numberpad,v119,dense,A,C,0,C,0,0,D,C,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+gemini,hosted,numberpad,v119,python,A,C,0,C,0,0,D,C,0,0,1,,,0,0,crop,1,2,24,20,1.8,matches wrong no-video answer
+gemini,hosted,numberpad,v119,memory,A,B,0,B,0,0,D,C,0,0,0,AM,A,0,1,,,4,36,35,1.5,action fallback
+gemini,hosted,numberpad,v119,evolve,A,C,0,C,0,0,D,C,0,0,1,CB,A,0,0,,,4,36,34,2.8,matches wrong no-video answer
+gemini,hosted,numberpad,v120,blind,B,D,0,D,0,0,B,D,0,1,1,,,0,0,,,1,0,0,,no visual input
+gemini,hosted,numberpad,v120,adaptive,B,C,0,C,0,0,B,D,0,1,0,,,0,0,,,1,12,12,3.87,lost direct success
+gemini,hosted,numberpad,v120,dense,B,C,0,C,0,0,B,D,0,1,0,,,0,0,,,1,36,36,0.67,lost direct success
+gemini,hosted,numberpad,v120,python,B,C,0,C,0,0,B,D,0,1,0,,,0,0,crop,1,2,24,22,2.1,lost direct success
+gemini,hosted,numberpad,v120,tools,B,C,0,C,0,0,B,D,0,1,0,HI,,0,0,,,3,36,24,2.1,lost direct success
+gemini,hosted,numberpad,v120,memory,B,C,0,C,0,0,B,D,0,1,0,HI,A,0,0,,,4,36,23,2.87,lost direct success
+gemini,hosted,numberpad,v120,evolve,B,C,0,C,0,0,B,D,0,1,0,DH,A,0,0,,,4,36,22,3.23,lost direct success
+gemini,hosted,shuffle_puzzle,v121,blind,B,,0,,0,1,B,,0,1,0,,,0,0,,,1,0,0,,invalid reply
+gemini,hosted,shuffle_puzzle,v122,blind,C,A,0,A,0,0,D,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+gemini,hosted,shuffle_puzzle,v122,direct,C,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+gemini,hosted,shuffle_puzzle,v122,adaptive,C,,0,,0,1,D,A,0,0,0,,,0,0,,,1,12,12,3.33,invalid reply
+gemini,hosted,shuffle_puzzle,v122,python,C,,0,,0,1,D,A,0,0,0,,,0,0,sampling / grayscale,1,2,24,22,1.79,invalid reply
+gemini,hosted,shuffle_puzzle,v122,tools,C,D,0,D,0,0,D,A,0,0,0,ML,,0,0,,,3,36,36,1.79,wrong despite valid input
+gemini,hosted,shuffle_puzzle,v122,memory,C,D,0,D,0,0,D,A,0,0,0,ML,C,1,0,,,4,36,34,1.83,wrong despite valid input
+gemini,hosted,shuffle_puzzle,v122,evolve,C,,0,,0,1,D,A,0,0,0,KJ,A,0,1,,,4,36,23,2.25,invalid reply
+gemini,hosted,morse,v123,blind,A,B,0,B,0,0,C,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+gemini,hosted,morse,v123,direct,A,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,12,12,2.07,wrong despite valid input
+gemini,hosted,morse,v123,adaptive,A,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,12,12,3.77,wrong despite valid input
+gemini,hosted,morse,v123,python,A,B,0,B,0,0,C,B,0,0,1,,,0,0,ValueError,0,2,12,12,2.07,code failed
+gemini,hosted,morse,v123,tools,A,C,0,C,0,0,C,B,0,0,0,LM,,0,0,,,3,36,35,2.04,wrong despite valid input
+gemini,hosted,morse,v123,evolve,A,C,0,C,0,0,C,B,0,0,0,LM,A,0,0,,,4,36,33,2.27,wrong despite valid input
+neon,hosted,keyboard,v100,adaptive,C,A,0,A,0,0,C,C,0,1,0,,,0,0,,,1,12,12,2.47,lost direct success
+neon,hosted,morse,v101,python,C,D,0,D,0,0,C,C,0,1,0,,,0,0,crop,1,2,24,23,1.74,lost direct success
+neon,hosted,morse,v101,memory,C,B,0,B,0,0,C,C,0,1,0,AB,A,0,0,,,4,36,32,3.14,lost direct success
+neon,hosted,cup_stacking,v104,direct,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,2.74,wrong despite valid input
+neon,hosted,cup_stacking,v104,adaptive,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,5.04,wrong despite valid input
+neon,hosted,cup_stacking,v104,dense,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,36,36,0.87,wrong despite valid input
+neon,hosted,cup_stacking,v105,blind,A,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+neon,hosted,cup_stacking,v105,direct,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,5.51,wrong despite valid input
+neon,hosted,cup_stacking,v105,adaptive,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,10.08,wrong despite valid input
+neon,hosted,numberpad,v106,direct,C,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,12,12,2.13,wrong despite valid input
+neon,hosted,numberpad,v106,adaptive,C,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,12,12,3.87,wrong despite valid input
+neon,hosted,numberpad,v106,python,C,D,0,D,0,0,A,C,0,0,0,,,0,0,OpenCV,1,2,24,22,2.1,wrong despite valid input
+neon,hosted,funnel_ball,v107,blind,B,A,0,A,0,0,C,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+neon,hosted,funnel_ball,v107,direct,B,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+neon,hosted,funnel_ball,v107,adaptive,B,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+neon,hosted,funnel_ball,v107,dense,B,C,0,C,0,0,C,A,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+neon,hosted,funnel_ball,v107,python,B,D,0,D,0,0,C,A,0,0,0,,,0,0,crop,1,2,24,24,1.83,wrong despite valid input
+neon,hosted,funnel_ball,v107,evolve,B,C,0,C,0,0,C,A,0,0,0,AF,C,1,0,,,4,36,35,2.71,wrong despite valid input
+neon,hosted,funnel_ball,v108,blind,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+neon,hosted,funnel_ball,v108,direct,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+neon,hosted,funnel_ball,v108,adaptive,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+neon,hosted,funnel_ball,v108,dense,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+neon,hosted,funnel_ball,v108,python,D,B,0,B,0,0,B,C,0,0,0,,,0,0,sampling / grayscale,1,2,24,24,1.83,wrong despite valid input
+neon,hosted,funnel_ball,v108,tools,D,B,0,B,0,0,B,C,0,0,0,AB,,0,0,,,3,36,32,1.83,wrong despite valid input
+neon,hosted,funnel_ball,v108,memory,D,B,0,B,0,0,B,C,0,0,0,AB,A,0,0,,,4,36,34,3.33,wrong despite valid input
+neon,hosted,funnel_ball,v108,evolve,D,B,0,B,0,0,B,C,0,0,0,AB,C,1,0,,,4,36,34,5.0,wrong despite valid input
+neon,hosted,cup_stacking,v109,blind,C,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+neon,hosted,cup_stacking,v109,direct,C,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,3.47,wrong despite valid input
+neon,hosted,cup_stacking,v109,python,C,D,0,D,0,0,D,B,0,0,0,,,0,0,crop,1,2,24,22,3.47,wrong despite valid input
+neon,hosted,cup_stacking,v111,blind,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+neon,hosted,cup_stacking,v111,direct,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,4.54,matches wrong no-video answer
+neon,hosted,cup_stacking,v111,adaptive,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,8.27,matches wrong no-video answer
+neon,hosted,funnel_ball,v112,blind,C,A,0,A,0,0,C,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+neon,hosted,funnel_ball,v112,adaptive,C,B,0,B,0,0,C,A,0,1,0,,,0,0,,,1,12,12,3.71,lost direct success
+neon,hosted,funnel_ball,v112,python,C,A,0,A,0,0,C,A,0,1,1,,,0,0,crop,1,2,24,24,2.04,lost direct success
+neon,hosted,funnel_ball,v112,memory,C,B,0,B,0,0,C,A,0,1,0,AB,A,0,0,,,4,36,34,3.67,lost direct success
+neon,hosted,funnel_ball,v112,evolve,C,B,0,B,0,0,C,A,0,1,0,AB,A,0,0,,,4,36,35,5.5,lost direct success
+neon,hosted,funnel_ball,v113,blind,A,D,0,D,0,0,B,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+neon,hosted,funnel_ball,v113,direct,A,B,0,B,0,0,B,D,0,0,0,,,0,0,,,1,12,12,1.96,wrong despite valid input
+neon,hosted,funnel_ball,v113,adaptive,A,B,0,B,0,0,B,D,0,0,0,,,0,0,,,1,12,12,3.58,wrong despite valid input
+neon,hosted,funnel_ball,v113,dense,A,B,0,B,0,0,B,D,0,0,0,,,0,0,,,1,36,36,0.62,wrong despite valid input
+neon,hosted,funnel_ball,v113,python,A,B,0,B,0,0,B,D,0,0,0,,,0,0,sampling / grayscale,1,2,24,24,1.96,wrong despite valid input
+neon,hosted,funnel_ball,v113,tools,A,B,0,B,0,0,B,D,0,0,0,AB,,0,0,,,3,36,32,1.96,wrong despite valid input
+neon,hosted,funnel_ball,v113,memory,A,B,0,B,0,0,B,D,0,0,0,AC,C,1,0,,,4,36,33,3.38,wrong despite valid input
+neon,hosted,funnel_ball,v113,evolve,A,B,0,B,0,0,B,D,0,0,0,AB,A,0,0,,,4,36,34,5.33,wrong despite valid input
+neon,hosted,keyboard,v114,direct,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,1.5,wrong despite valid input
+neon,hosted,numberpad,v115,adaptive,D,B,0,B,0,0,D,D,0,1,0,,,0,0,,,1,12,12,3.8,lost direct success
+neon,hosted,numberpad,v115,dense,D,B,0,B,0,0,D,D,0,1,0,,,0,0,,,1,36,36,0.67,lost direct success
+neon,hosted,numberpad,v115,tools,D,B,0,B,0,0,D,D,0,1,0,GB,,0,0,,,3,36,34,1.53,lost direct success
+neon,hosted,numberpad,v115,memory,D,B,0,B,0,0,D,D,0,1,0,GB,A,0,0,,,4,36,33,2.27,lost direct success
+neon,hosted,numberpad,v115,evolve,D,B,0,B,0,0,D,D,0,1,0,GB,C,1,0,,,4,36,31,2.67,lost direct success
+neon,hosted,morse,v117,python,D,B,0,B,0,0,D,D,0,1,0,,,0,0,crop,1,2,24,23,2.34,lost direct success
+neon,hosted,morse,v117,evolve,D,B,0,B,0,0,D,D,0,1,0,CA,A,0,0,,,4,36,34,2.54,lost direct success
+neon,hosted,numberpad,v119,blind,A,B,0,B,0,0,A,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+neon,hosted,numberpad,v119,python,A,B,0,B,0,0,A,B,0,1,1,,,0,0,crop,1,2,24,20,1.8,lost direct success
+neon,hosted,numberpad,v119,tools,A,C,0,C,0,0,A,B,0,1,0,GL,,0,0,,,3,36,33,1.77,lost direct success
+neon,hosted,numberpad,v119,evolve,A,B,0,B,0,0,A,B,0,1,1,GL,A,0,0,,,4,36,27,2.57,lost direct success
+neon,hosted,numberpad,v120,adaptive,B,A,0,A,0,0,B,B,0,1,0,,,0,0,,,1,12,12,3.87,lost direct success
+neon,hosted,numberpad,v120,python,B,A,0,A,0,0,B,B,0,1,0,,,0,0,crop,1,2,24,22,2.1,lost direct success
+neon,hosted,numberpad,v120,tools,B,A,0,A,0,0,B,B,0,1,0,GA,,0,0,,,3,36,34,2.1,lost direct success
+neon,hosted,numberpad,v120,memory,B,A,0,A,0,0,B,B,0,1,0,GL,C,1,0,,,4,36,34,2.67,lost direct success
+neon,hosted,morse,v123,dense,A,D,0,D,0,0,A,A,0,1,0,,,0,0,,,1,36,36,0.67,lost direct success
+qwen25,open,keyboard,v100,blind,C,A,0,A,0,0,C,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,keyboard,v100,python,C,A,0,A,0,0,C,A,0,1,1,,,0,0,crop,1,2,24,20,1.37,lost direct success
+qwen25,open,keyboard,v100,tools,C,A,0,A,0,0,C,A,0,1,1,EB,,0,0,,,3,36,34,1.3,lost direct success
+qwen25,open,keyboard,v100,evolve,C,B,0,B,0,0,C,A,0,1,0,EB,A,0,0,,,4,36,34,1.6,lost direct success
+qwen25,open,keyboard,v102,blind,A,B,0,B,0,0,A,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,keyboard,v102,memory,A,B,0,B,0,0,A,B,0,1,1,EF,A,0,0,,,4,36,24,2.47,lost direct success
+qwen25,open,cup_stacking,v104,blind,B,D,0,D,0,0,A,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,cup_stacking,v104,direct,B,A,0,A,0,0,A,D,0,0,0,,,0,0,,,1,12,12,2.74,wrong despite valid input
+qwen25,open,cup_stacking,v104,adaptive,B,A,0,A,0,0,A,D,0,0,0,,,0,0,,,1,12,12,5.04,wrong despite valid input
+qwen25,open,cup_stacking,v104,dense,B,A,0,A,0,0,A,D,0,0,0,,,0,0,,,1,36,36,0.87,wrong despite valid input
+qwen25,open,cup_stacking,v104,python,B,A,0,A,0,0,A,D,0,0,0,,,0,0,crop,1,2,24,22,2.74,wrong despite valid input
+qwen25,open,cup_stacking,v104,tools,B,A,0,A,0,0,A,D,0,0,0,ED,,0,0,,,3,36,24,2.74,wrong despite valid input
+qwen25,open,cup_stacking,v104,memory,B,A,0,A,0,0,A,D,0,0,0,EB,A,0,0,,,4,36,32,3.97,wrong despite valid input
+qwen25,open,cup_stacking,v104,evolve,B,A,0,A,0,0,A,D,0,0,0,EB,A,0,0,,,4,36,30,3.37,wrong despite valid input
+qwen25,open,cup_stacking,v105,blind,A,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,cup_stacking,v105,direct,A,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,5.51,wrong despite valid input
+qwen25,open,cup_stacking,v105,adaptive,A,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,10.08,wrong despite valid input
+qwen25,open,cup_stacking,v105,dense,A,C,0,C,0,0,D,B,0,0,0,,,0,0,,,1,36,36,1.74,wrong despite valid input
+qwen25,open,cup_stacking,v105,memory,A,D,0,D,0,0,D,B,0,0,0,EB,A,0,0,,,4,36,34,5.77,wrong despite valid input
+qwen25,open,cup_stacking,v105,evolve,A,B,0,B,0,0,D,B,0,0,1,EB,A,0,0,,,4,36,30,5.74,matches wrong no-video answer
+qwen25,open,numberpad,v106,blind,C,D,0,D,0,0,C,D,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,numberpad,v106,adaptive,C,B,0,B,0,0,C,D,0,1,0,,,0,0,,,1,12,12,3.87,lost direct success
+qwen25,open,numberpad,v106,python,C,B,0,B,0,0,C,D,0,1,0,,,0,0,crop,1,2,24,22,2.1,lost direct success
+qwen25,open,numberpad,v106,tools,C,B,0,B,0,0,C,D,0,1,0,BE,,0,0,,,3,36,34,2.03,lost direct success
+qwen25,open,numberpad,v106,memory,C,B,0,B,0,0,C,D,0,1,0,BE,A,0,0,,,4,36,35,2.0,lost direct success
+qwen25,open,numberpad,v106,evolve,C,B,0,B,0,0,C,D,0,1,0,BE,A,0,0,,,4,36,30,2.5,lost direct success
+qwen25,open,funnel_ball,v107,blind,B,D,0,D,0,0,C,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,funnel_ball,v107,direct,B,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen25,open,funnel_ball,v107,adaptive,B,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen25,open,funnel_ball,v107,dense,B,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+qwen25,open,funnel_ball,v107,python,B,C,0,C,0,0,C,D,0,0,0,,,0,0,crop,1,2,24,20,1.83,wrong despite valid input
+qwen25,open,funnel_ball,v107,tools,B,C,0,C,0,0,C,D,0,0,0,CE,,0,0,,,3,36,34,1.83,wrong despite valid input
+qwen25,open,funnel_ball,v107,memory,B,C,0,C,0,0,C,D,0,0,0,CE,A,0,0,,,4,36,34,2.42,wrong despite valid input
+qwen25,open,funnel_ball,v107,evolve,B,C,0,C,0,0,C,D,0,0,0,CE,A,0,0,,,4,36,32,2.42,wrong despite valid input
+qwen25,open,funnel_ball,v108,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,funnel_ball,v108,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.83,matches wrong no-video answer
+qwen25,open,funnel_ball,v108,adaptive,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+qwen25,open,funnel_ball,v108,dense,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.58,matches wrong no-video answer
+qwen25,open,funnel_ball,v108,python,D,C,0,C,0,0,C,C,0,0,1,,,0,0,crop,1,2,24,22,1.83,matches wrong no-video answer
+qwen25,open,funnel_ball,v108,tools,D,C,0,C,0,0,C,C,0,0,1,CE,,0,0,,,3,36,31,1.83,matches wrong no-video answer
+qwen25,open,funnel_ball,v108,memory,D,C,0,C,0,0,C,C,0,0,1,CE,A,0,0,,,4,36,33,2.33,matches wrong no-video answer
+qwen25,open,cup_stacking,v109,blind,C,B,0,B,0,0,C,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,cup_stacking,v109,python,C,A,0,A,0,0,C,B,0,1,0,,,0,0,crop,1,2,24,22,3.47,lost direct success
+qwen25,open,cup_stacking,v109,evolve,C,B,0,B,0,0,C,B,0,1,1,EB,A,0,0,,,4,36,32,4.54,lost direct success
+qwen25,open,shuffle_puzzle,v110,direct,A,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen25,open,shuffle_puzzle,v110,adaptive,A,D,0,D,0,0,B,A,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen25,open,shuffle_puzzle,v110,dense,A,D,0,D,0,0,B,A,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+qwen25,open,shuffle_puzzle,v110,python,A,B,0,B,0,0,B,A,0,0,0,,,0,0,ValueError,0,2,12,12,1.83,code failed
+qwen25,open,shuffle_puzzle,v110,tools,A,D,0,D,0,0,B,A,0,0,0,EB,,0,0,,,3,36,33,1.62,wrong despite valid input
+qwen25,open,cup_stacking,v111,blind,D,B,0,B,0,0,A,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,cup_stacking,v111,direct,D,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,4.54,wrong despite valid input
+qwen25,open,cup_stacking,v111,adaptive,D,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,8.27,wrong despite valid input
+qwen25,open,cup_stacking,v111,dense,D,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,36,36,1.43,wrong despite valid input
+qwen25,open,cup_stacking,v111,python,D,A,0,A,0,0,A,B,0,0,0,,,0,0,crop,1,2,24,22,4.54,wrong despite valid input
+qwen25,open,cup_stacking,v111,tools,D,A,0,A,0,0,A,B,0,0,0,ED,,0,0,,,3,36,24,4.5,wrong despite valid input
+qwen25,open,funnel_ball,v113,blind,A,D,0,D,0,0,C,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,funnel_ball,v113,direct,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,1.96,wrong despite valid input
+qwen25,open,funnel_ball,v113,adaptive,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,3.58,wrong despite valid input
+qwen25,open,funnel_ball,v113,dense,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,36,36,0.62,wrong despite valid input
+qwen25,open,funnel_ball,v113,python,A,D,0,D,0,0,C,D,0,0,1,,,0,0,crop,1,2,24,20,1.96,matches wrong no-video answer
+qwen25,open,funnel_ball,v113,tools,A,C,0,C,0,0,C,D,0,0,0,CE,,0,0,,,3,36,31,1.92,wrong despite valid input
+qwen25,open,funnel_ball,v113,memory,A,D,0,D,0,0,C,D,0,0,1,CE,A,0,0,,,4,36,33,3.33,matches wrong no-video answer
+qwen25,open,funnel_ball,v113,evolve,A,D,0,D,0,0,C,D,0,0,1,CE,A,0,0,,,4,36,33,3.33,matches wrong no-video answer
+qwen25,open,numberpad,v115,blind,D,B,0,B,0,0,D,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,numberpad,v115,tools,D,B,0,B,0,0,D,B,0,1,1,BD,,0,0,,,3,36,34,1.53,lost direct success
+qwen25,open,shuffle_puzzle,v116,adaptive,D,A,0,A,0,0,D,D,0,1,0,,,0,0,,,1,12,12,3.33,lost direct success
+qwen25,open,shuffle_puzzle,v116,python,D,A,0,A,0,0,D,D,0,1,0,,,0,0,ValueError,0,2,12,12,1.83,code failed
+qwen25,open,shuffle_puzzle,v116,tools,D,A,0,A,0,0,D,D,0,1,0,EB,,0,0,,,3,36,34,1.38,lost direct success
+qwen25,open,shuffle_puzzle,v116,memory,D,A,0,A,0,0,D,D,0,1,0,EB,A,0,0,,,4,36,33,1.5,lost direct success
+qwen25,open,shuffle_puzzle,v116,evolve,D,A,0,A,0,0,D,D,0,1,0,EB,A,0,0,,,4,36,35,2.25,lost direct success
+qwen25,open,morse,v117,blind,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,morse,v117,direct,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,2.34,matches wrong no-video answer
+qwen25,open,morse,v117,adaptive,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,4.27,matches wrong no-video answer
+qwen25,open,morse,v117,dense,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,36,36,0.73,matches wrong no-video answer
+qwen25,open,morse,v117,python,D,A,0,A,0,0,B,B,0,0,0,,,0,0,motion,1,2,24,22,2.34,wrong despite valid input
+qwen25,open,morse,v117,tools,D,B,0,B,0,0,B,B,0,0,1,EB,,0,0,,,3,36,33,1.9,matches wrong no-video answer
+qwen25,open,morse,v117,memory,D,B,0,B,0,0,B,B,0,0,1,BE,A,0,0,,,4,36,31,2.74,matches wrong no-video answer
+qwen25,open,morse,v117,evolve,D,B,0,B,0,0,B,B,0,0,1,BE,A,0,0,,,4,36,29,3.6,matches wrong no-video answer
+qwen25,open,keyboard,v118,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,keyboard,v118,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.6,matches wrong no-video answer
+qwen25,open,keyboard,v118,adaptive,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.9,matches wrong no-video answer
+qwen25,open,keyboard,v118,dense,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.5,matches wrong no-video answer
+qwen25,open,keyboard,v118,python,D,A,0,A,0,0,C,C,0,0,0,,,0,0,crop,1,2,24,20,1.6,wrong despite valid input
+qwen25,open,keyboard,v118,tools,D,A,0,A,0,0,C,C,0,0,0,EB,,0,0,,,3,36,33,1.57,wrong despite valid input
+qwen25,open,keyboard,v118,memory,D,C,0,C,0,0,C,C,0,0,1,EB,A,0,0,,,4,36,34,2.13,matches wrong no-video answer
+qwen25,open,keyboard,v118,evolve,D,C,0,C,0,0,C,C,0,0,1,EB,A,0,0,,,4,36,31,2.23,matches wrong no-video answer
+qwen25,open,numberpad,v119,blind,A,D,0,D,0,0,C,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,numberpad,v119,direct,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,1.8,wrong despite valid input
+qwen25,open,numberpad,v119,adaptive,A,B,0,B,0,0,C,D,0,0,0,,,0,0,,,1,12,12,3.27,wrong despite valid input
+qwen25,open,numberpad,v119,dense,A,B,0,B,0,0,C,D,0,0,0,,,0,0,,,1,36,36,0.57,wrong despite valid input
+qwen25,open,numberpad,v119,python,A,B,0,B,0,0,C,D,0,0,0,,,0,0,crop,1,2,24,20,1.8,wrong despite valid input
+qwen25,open,numberpad,v119,memory,A,B,0,B,0,0,C,D,0,0,0,BE,A,0,0,,,4,36,31,1.7,wrong despite valid input
+qwen25,open,numberpad,v119,evolve,A,B,0,B,0,0,C,D,0,0,0,EB,A,0,0,,,4,36,31,2.07,wrong despite valid input
+qwen25,open,shuffle_puzzle,v121,tools,B,A,0,A,0,0,B,B,0,1,0,EB,,0,0,,,3,36,34,1.62,lost direct success
+qwen25,open,shuffle_puzzle,v121,memory,B,A,0,A,0,0,B,B,0,1,0,BE,A,0,0,,,4,36,32,1.83,lost direct success
+qwen25,open,shuffle_puzzle,v122,blind,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,shuffle_puzzle,v122,direct,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,1.83,matches wrong no-video answer
+qwen25,open,shuffle_puzzle,v122,adaptive,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+qwen25,open,shuffle_puzzle,v122,dense,C,D,0,D,0,0,B,B,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+qwen25,open,shuffle_puzzle,v122,python,C,A,0,A,0,0,B,B,0,0,0,,,0,0,ValueError,0,2,12,12,1.83,code failed
+qwen25,open,shuffle_puzzle,v122,tools,C,A,0,A,0,0,B,B,0,0,0,EB,,0,0,,,3,36,33,1.83,wrong despite valid input
+qwen25,open,shuffle_puzzle,v122,memory,C,A,0,A,0,0,B,B,0,0,0,BE,A,0,0,,,4,36,32,2.0,wrong despite valid input
+qwen25,open,shuffle_puzzle,v122,evolve,C,A,0,A,0,0,B,B,0,0,0,BE,A,0,0,,,4,36,35,2.25,wrong despite valid input
+qwen25,open,morse,v123,blind,A,B,0,B,0,0,A,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen25,open,morse,v123,dense,A,C,0,C,0,0,A,B,0,1,0,,,0,0,,,1,36,36,0.67,lost direct success
+qwen25,open,morse,v123,memory,A,B,0,B,0,0,A,B,0,1,1,BE,A,0,0,,,4,36,30,2.47,lost direct success
+qwen25,open,morse,v123,evolve,A,B,0,B,0,0,A,B,0,1,1,BE,A,0,0,,,4,36,31,2.47,lost direct success
+qwen3,open,keyboard,v100,blind,C,A,0,A,0,0,D,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,keyboard,v100,direct,C,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,1.37,wrong despite valid input
+qwen3,open,keyboard,v100,adaptive,C,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,2.47,wrong despite valid input
+qwen3,open,keyboard,v100,memory,C,D,0,D,0,0,D,A,0,0,0,EB,D,2,0,,,4,36,31,2.23,wrong despite valid input
+qwen3,open,keyboard,v100,evolve,C,D,0,D,0,0,D,A,0,0,0,EB,D,2,0,,,4,36,31,1.13,wrong despite valid input
+qwen3,open,morse,v101,blind,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,morse,v101,direct,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,1.74,matches wrong no-video answer
+qwen3,open,morse,v101,adaptive,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,3.14,matches wrong no-video answer
+qwen3,open,morse,v101,python,C,A,0,A,0,0,A,A,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.74,code failed
+qwen3,open,morse,v101,memory,C,A,0,A,0,0,A,A,0,0,1,EB,D,2,0,,,4,36,36,2.04,matches wrong no-video answer
+qwen3,open,keyboard,v102,blind,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,keyboard,v102,direct,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,1.77,matches wrong no-video answer
+qwen3,open,keyboard,v102,adaptive,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,3.23,matches wrong no-video answer
+qwen3,open,keyboard,v102,dense,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+qwen3,open,keyboard,v102,python,A,D,0,D,0,0,D,D,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.77,code failed
+qwen3,open,keyboard,v102,tools,A,D,0,D,0,0,D,D,0,0,1,EA,,0,0,,,3,36,34,1.77,matches wrong no-video answer
+qwen3,open,keyboard,v102,memory,A,D,0,D,0,0,D,D,0,0,1,EB,D,2,0,,,4,36,34,2.1,matches wrong no-video answer
+qwen3,open,keyboard,v102,evolve,A,D,0,D,0,0,D,D,0,0,1,EB,D,2,0,,,4,36,34,1.37,matches wrong no-video answer
+qwen3,open,morse,v103,blind,B,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,morse,v103,direct,B,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,2.04,matches wrong no-video answer
+qwen3,open,morse,v103,adaptive,B,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,3.67,matches wrong no-video answer
+qwen3,open,morse,v103,dense,B,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,36,36,0.63,matches wrong no-video answer
+qwen3,open,morse,v103,python,B,A,0,A,0,0,A,A,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.04,code failed
+qwen3,open,morse,v103,tools,B,A,0,A,0,0,A,A,0,0,1,EA,,0,0,,,3,36,33,2.0,matches wrong no-video answer
+qwen3,open,morse,v103,memory,B,A,0,A,0,0,A,A,0,0,1,EB,D,2,0,,,4,36,34,1.9,matches wrong no-video answer
+qwen3,open,morse,v103,evolve,B,A,0,A,0,0,A,A,0,0,1,EB,D,2,0,,,4,36,35,3.14,matches wrong no-video answer
+qwen3,open,cup_stacking,v104,blind,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,cup_stacking,v104,direct,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.74,matches wrong no-video answer
+qwen3,open,cup_stacking,v104,adaptive,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,5.04,matches wrong no-video answer
+qwen3,open,cup_stacking,v104,dense,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.87,matches wrong no-video answer
+qwen3,open,cup_stacking,v104,python,B,C,0,C,0,0,C,C,0,0,1,,,0,0,copied example,1,2,24,22,2.74,matches wrong no-video answer
+qwen3,open,cup_stacking,v104,tools,B,C,0,C,0,0,C,C,0,0,1,CB,,0,0,,,3,36,29,2.74,matches wrong no-video answer
+qwen3,open,cup_stacking,v104,memory,B,C,0,C,0,0,C,C,0,0,1,CB,D,2,0,,,4,36,35,4.8,matches wrong no-video answer
+qwen3,open,cup_stacking,v104,evolve,B,C,0,C,0,0,C,C,0,0,1,CB,D,2,0,,,4,36,35,2.8,matches wrong no-video answer
+qwen3,open,cup_stacking,v105,blind,A,D,0,D,0,0,C,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,cup_stacking,v105,direct,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,5.51,wrong despite valid input
+qwen3,open,cup_stacking,v105,adaptive,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,10.08,wrong despite valid input
+qwen3,open,cup_stacking,v105,dense,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,36,36,1.74,wrong despite valid input
+qwen3,open,cup_stacking,v105,python,A,C,0,C,0,0,C,D,0,0,0,,,0,0,copied example,1,2,24,22,5.51,wrong despite valid input
+qwen3,open,cup_stacking,v105,tools,A,C,0,C,0,0,C,D,0,0,0,CB,,0,0,,,3,36,30,5.51,wrong despite valid input
+qwen3,open,cup_stacking,v105,memory,A,C,0,C,0,0,C,D,0,0,0,CE,D,2,0,,,4,36,35,6.01,wrong despite valid input
+qwen3,open,cup_stacking,v105,evolve,A,C,0,C,0,0,C,D,0,0,0,CE,D,2,0,,,4,36,35,5.74,wrong despite valid input
+qwen3,open,numberpad,v106,adaptive,C,D,0,D,0,0,C,C,0,1,0,,,0,0,,,1,12,12,3.87,lost direct success
+qwen3,open,funnel_ball,v107,blind,B,C,0,C,0,0,D,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,funnel_ball,v107,direct,B,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen3,open,funnel_ball,v107,adaptive,B,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen3,open,funnel_ball,v107,dense,B,A,0,A,0,0,D,C,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+qwen3,open,funnel_ball,v107,python,B,A,0,A,0,0,D,C,0,0,0,,,0,0,crop,1,2,24,23,1.83,wrong despite valid input
+qwen3,open,funnel_ball,v107,tools,B,C,0,C,0,0,D,C,0,0,1,EA,,0,0,,,3,36,34,1.79,matches wrong no-video answer
+qwen3,open,funnel_ball,v107,memory,B,A,0,A,0,0,D,C,0,0,0,EB,D,2,0,,,4,36,35,2.46,wrong despite valid input
+qwen3,open,funnel_ball,v107,evolve,B,A,0,A,0,0,D,C,0,0,0,EB,D,2,0,,,4,36,35,2.46,wrong despite valid input
+qwen3,open,funnel_ball,v108,blind,D,B,0,B,0,0,D,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,funnel_ball,v108,dense,D,A,0,A,0,0,D,B,0,1,0,,,0,0,,,1,36,36,0.58,lost direct success
+qwen3,open,funnel_ball,v108,python,D,A,0,A,0,0,D,B,0,1,0,,,0,0,crop,1,2,24,23,1.83,lost direct success
+qwen3,open,funnel_ball,v108,tools,D,A,0,A,0,0,D,B,0,1,0,EA,,0,0,,,3,36,34,1.79,lost direct success
+qwen3,open,funnel_ball,v108,memory,D,A,0,A,0,0,D,B,0,1,0,EB,D,2,0,,,4,36,36,2.29,lost direct success
+qwen3,open,funnel_ball,v108,evolve,D,A,0,A,0,0,D,B,0,1,0,EB,D,2,0,,,4,36,35,2.04,lost direct success
+qwen3,open,cup_stacking,v109,blind,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,cup_stacking,v109,direct,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,3.47,matches wrong no-video answer
+qwen3,open,cup_stacking,v109,adaptive,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,6.34,matches wrong no-video answer
+qwen3,open,cup_stacking,v109,dense,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,36,36,1.1,matches wrong no-video answer
+qwen3,open,cup_stacking,v109,python,C,D,0,D,0,0,D,D,0,0,1,,,0,0,copied example,1,2,24,22,3.47,matches wrong no-video answer
+qwen3,open,cup_stacking,v109,tools,C,D,0,D,0,0,D,D,0,0,1,KC,,0,0,,,3,36,32,3.47,matches wrong no-video answer
+qwen3,open,cup_stacking,v109,memory,C,D,0,D,0,0,D,D,0,0,1,CB,D,2,0,,,4,36,35,4.1,matches wrong no-video answer
+qwen3,open,cup_stacking,v109,evolve,C,D,0,D,0,0,D,D,0,0,1,CB,D,2,0,,,4,36,35,4.64,matches wrong no-video answer
+qwen3,open,cup_stacking,v111,blind,D,C,0,C,0,0,D,C,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,funnel_ball,v112,direct,C,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,2.04,wrong despite valid input
+qwen3,open,funnel_ball,v112,adaptive,C,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,3.71,wrong despite valid input
+qwen3,open,funnel_ball,v112,dense,C,A,0,A,0,0,D,C,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+qwen3,open,funnel_ball,v112,python,C,A,0,A,0,0,D,C,0,0,0,,,0,0,copied example,1,2,24,22,2.04,wrong despite valid input
+qwen3,open,funnel_ball,v112,tools,C,D,0,D,0,0,D,C,0,0,0,EA,,0,0,,,3,36,33,2.0,wrong despite valid input
+qwen3,open,funnel_ball,v112,memory,C,A,0,A,0,0,D,C,0,0,0,EB,D,2,0,,,4,36,34,3.5,wrong despite valid input
+qwen3,open,funnel_ball,v112,evolve,C,A,0,A,0,0,D,C,0,0,0,EB,D,2,0,,,4,36,34,2.04,wrong despite valid input
+qwen3,open,funnel_ball,v113,blind,A,C,0,C,0,0,D,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,funnel_ball,v113,direct,A,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,1.96,wrong despite valid input
+qwen3,open,funnel_ball,v113,adaptive,A,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,3.58,wrong despite valid input
+qwen3,open,funnel_ball,v113,dense,A,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,36,36,0.62,wrong despite valid input
+qwen3,open,funnel_ball,v113,python,A,D,0,D,0,0,D,C,0,0,0,,,0,0,copied example,1,2,24,20,1.96,wrong despite valid input
+qwen3,open,funnel_ball,v113,tools,A,D,0,D,0,0,D,C,0,0,0,EA,,0,0,,,3,36,34,1.92,wrong despite valid input
+qwen3,open,funnel_ball,v113,memory,A,D,0,D,0,0,D,C,0,0,0,EB,D,2,0,,,4,36,35,2.75,wrong despite valid input
+qwen3,open,funnel_ball,v113,evolve,A,D,0,D,0,0,D,C,0,0,0,EB,D,2,0,,,4,36,36,1.96,wrong despite valid input
+qwen3,open,keyboard,v114,blind,B,C,0,C,0,0,D,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,keyboard,v114,direct,B,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,1.5,wrong despite valid input
+qwen3,open,keyboard,v114,adaptive,B,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,2.73,wrong despite valid input
+qwen3,open,keyboard,v114,dense,B,C,0,C,0,0,D,C,0,0,1,,,0,0,,,1,36,36,0.47,matches wrong no-video answer
+qwen3,open,keyboard,v114,tools,B,C,0,C,0,0,D,C,0,0,1,EA,,0,0,,,3,36,34,1.5,matches wrong no-video answer
+qwen3,open,keyboard,v114,memory,B,C,0,C,0,0,D,C,0,0,1,EB,D,2,0,,,4,36,35,2.47,matches wrong no-video answer
+qwen3,open,keyboard,v114,evolve,B,C,0,C,0,0,D,C,0,0,1,EB,D,2,0,,,4,36,35,1.8,matches wrong no-video answer
+qwen3,open,shuffle_puzzle,v116,blind,D,A,0,A,0,0,D,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,shuffle_puzzle,v116,tools,D,A,0,A,0,0,D,A,0,1,1,CA,,0,0,,,3,36,30,1.83,lost direct success
+qwen3,open,shuffle_puzzle,v116,memory,D,A,0,A,0,0,D,A,0,1,1,CB,D,2,0,,,4,36,35,3.33,lost direct success
+qwen3,open,shuffle_puzzle,v116,evolve,D,A,0,A,0,0,D,A,0,1,1,CB,D,2,0,,,4,36,34,4.96,lost direct success
+qwen3,open,morse,v117,blind,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,morse,v117,direct,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,2.34,matches wrong no-video answer
+qwen3,open,morse,v117,adaptive,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,4.27,matches wrong no-video answer
+qwen3,open,morse,v117,dense,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,36,36,0.73,matches wrong no-video answer
+qwen3,open,morse,v117,python,D,A,0,A,0,0,A,A,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.34,code failed
+qwen3,open,morse,v117,tools,D,C,0,C,0,0,A,A,0,0,0,EA,,0,0,,,3,36,34,1.84,wrong despite valid input
+qwen3,open,morse,v117,memory,D,A,0,A,0,0,A,A,0,0,1,EB,D,2,0,,,4,36,35,3.2,matches wrong no-video answer
+qwen3,open,morse,v117,evolve,D,A,0,A,0,0,A,A,0,0,1,EB,D,2,0,,,4,36,35,3.14,matches wrong no-video answer
+qwen3,open,keyboard,v118,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,keyboard,v118,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.6,matches wrong no-video answer
+qwen3,open,keyboard,v118,adaptive,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.9,matches wrong no-video answer
+qwen3,open,keyboard,v118,dense,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.5,matches wrong no-video answer
+qwen3,open,keyboard,v118,python,D,C,0,C,0,0,C,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.6,code failed
+qwen3,open,keyboard,v118,tools,D,C,0,C,0,0,C,C,0,0,1,CB,,0,0,,,3,36,31,1.6,matches wrong no-video answer
+qwen3,open,keyboard,v118,memory,D,C,0,C,0,0,C,C,0,0,1,CB,D,2,0,,,4,36,33,2.2,matches wrong no-video answer
+qwen3,open,keyboard,v118,evolve,D,C,0,C,0,0,C,C,0,0,1,CB,D,2,0,,,4,36,34,1.53,matches wrong no-video answer
+qwen3,open,numberpad,v119,blind,A,D,0,D,0,0,B,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,numberpad,v119,direct,A,B,0,B,0,0,B,D,0,0,0,,,0,0,,,1,12,12,1.8,wrong despite valid input
+qwen3,open,numberpad,v119,adaptive,A,D,0,D,0,0,B,D,0,0,1,,,0,0,,,1,12,12,3.27,matches wrong no-video answer
+qwen3,open,numberpad,v119,dense,A,C,0,C,0,0,B,D,0,0,0,,,0,0,,,1,36,36,0.57,wrong despite valid input
+qwen3,open,numberpad,v119,python,A,C,0,C,0,0,B,D,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.8,code failed
+qwen3,open,numberpad,v119,tools,A,C,0,C,0,0,B,D,0,0,0,CB,,0,0,,,3,36,31,1.8,wrong despite valid input
+qwen3,open,numberpad,v119,memory,A,C,0,C,0,0,B,D,0,0,0,CB,D,2,0,,,4,36,35,3.27,wrong despite valid input
+qwen3,open,numberpad,v119,evolve,A,C,0,C,0,0,B,D,0,0,0,DB,D,2,0,,,4,36,35,1.7,wrong despite valid input
+qwen3,open,numberpad,v120,blind,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,numberpad,v120,direct,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.13,matches wrong no-video answer
+qwen3,open,numberpad,v120,adaptive,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.87,matches wrong no-video answer
+qwen3,open,numberpad,v120,dense,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+qwen3,open,numberpad,v120,python,B,C,0,C,0,0,C,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.13,code failed
+qwen3,open,numberpad,v120,tools,B,C,0,C,0,0,C,C,0,0,1,CB,,0,0,,,3,36,30,2.13,matches wrong no-video answer
+qwen3,open,numberpad,v120,memory,B,C,0,C,0,0,C,C,0,0,1,CB,D,2,0,,,4,36,34,2.7,matches wrong no-video answer
+qwen3,open,numberpad,v120,evolve,B,C,0,C,0,0,C,C,0,0,1,CB,D,2,0,,,4,36,35,3.27,matches wrong no-video answer
+qwen3,open,shuffle_puzzle,v121,blind,B,C,0,C,0,0,B,C,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,shuffle_puzzle,v121,dense,B,A,0,A,0,0,B,C,0,1,0,,,0,0,,,1,36,36,0.58,lost direct success
+qwen3,open,shuffle_puzzle,v121,python,B,A,0,A,0,0,B,C,0,1,0,,,0,0,copied example,1,2,24,22,1.79,lost direct success
+qwen3,open,shuffle_puzzle,v121,tools,B,A,0,A,0,0,B,C,0,1,0,CA,,0,0,,,3,36,30,1.83,lost direct success
+qwen3,open,shuffle_puzzle,v121,memory,B,A,0,A,0,0,B,C,0,1,0,AB,D,2,0,,,4,36,35,3.29,lost direct success
+qwen3,open,shuffle_puzzle,v121,evolve,B,A,0,A,0,0,B,C,0,1,0,CB,D,2,0,,,4,36,35,4.96,lost direct success
+qwen3,open,shuffle_puzzle,v122,blind,C,A,0,A,0,0,B,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen3,open,shuffle_puzzle,v122,direct,C,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen3,open,shuffle_puzzle,v122,adaptive,C,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen3,open,shuffle_puzzle,v122,tools,C,A,0,A,0,0,B,A,0,0,1,CB,,0,0,,,3,36,30,1.83,matches wrong no-video answer
+qwen3,open,shuffle_puzzle,v122,memory,C,A,0,A,0,0,B,A,0,0,1,CB,D,2,0,,,4,36,34,3.33,matches wrong no-video answer
+qwen3,open,shuffle_puzzle,v122,evolve,C,A,0,A,0,0,B,A,0,0,1,CB,D,2,0,,,4,36,35,4.96,matches wrong no-video answer
+qwen3,open,morse,v123,tools,A,C,0,C,0,0,A,A,0,1,0,EA,,0,0,,,3,36,33,2.07,lost direct success
+qwen35,open,keyboard,v100,blind,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,keyboard,v100,direct,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,1.37,matches wrong no-video answer
+qwen35,open,keyboard,v100,adaptive,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,2.47,matches wrong no-video answer
+qwen35,open,keyboard,v100,dense,C,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,36,36,0.43,matches wrong no-video answer
+qwen35,open,keyboard,v100,python,C,B,0,B,0,0,A,A,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.37,code failed
+qwen35,open,keyboard,v100,tools,C,A,0,A,0,0,A,A,0,0,1,AB,,0,0,,,3,36,32,1.37,matches wrong no-video answer
+qwen35,open,keyboard,v100,evolve,C,A,0,A,0,0,A,A,0,0,1,DC,A,0,0,,,4,36,33,1.6,matches wrong no-video answer
+qwen35,open,morse,v101,dense,C,A,0,A,0,0,C,C,0,1,0,,,0,0,,,1,36,36,0.57,lost direct success
+qwen35,open,morse,v101,python,C,A,0,A,0,0,C,C,0,1,0,,,0,0,sampling / grayscale,1,2,24,20,1.74,lost direct success
+qwen35,open,morse,v101,tools,C,A,0,A,0,0,C,C,0,1,0,CI,,0,0,,,3,36,33,1.7,lost direct success
+qwen35,open,morse,v101,memory,C,A,0,A,0,0,C,C,0,1,0,LC,A,0,0,,,4,36,35,2.2,lost direct success
+qwen35,open,morse,v101,evolve,C,A,0,A,0,0,C,C,0,1,0,LC,A,0,0,,,4,36,31,2.2,lost direct success
+qwen35,open,keyboard,v102,blind,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,keyboard,v102,direct,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,1.77,matches wrong no-video answer
+qwen35,open,keyboard,v102,adaptive,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,3.23,matches wrong no-video answer
+qwen35,open,keyboard,v102,python,A,D,0,D,0,0,B,B,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.77,code failed
+qwen35,open,keyboard,v102,tools,A,B,0,B,0,0,B,B,0,0,1,EC,,0,0,,,3,36,32,1.77,matches wrong no-video answer
+qwen35,open,keyboard,v102,memory,A,B,0,B,0,0,B,B,0,0,1,DL,A,0,0,,,4,36,28,2.43,matches wrong no-video answer
+qwen35,open,morse,v103,dense,B,A,0,A,0,0,B,B,0,1,0,,,0,0,,,1,36,36,0.63,lost direct success
+qwen35,open,morse,v103,python,B,A,0,A,0,0,B,B,0,1,0,,,0,0,sampling / grayscale,1,2,24,20,2.04,lost direct success
+qwen35,open,morse,v103,tools,B,A,0,A,0,0,B,B,0,1,0,LI,,0,0,,,3,36,25,2.0,lost direct success
+qwen35,open,morse,v103,memory,B,A,0,A,0,0,B,B,0,1,0,LA,A,0,0,,,4,36,30,2.74,lost direct success
+qwen35,open,morse,v103,evolve,B,A,0,A,0,0,B,B,0,1,0,EL,A,0,0,,,4,36,20,3.6,lost direct success
+qwen35,open,cup_stacking,v104,blind,B,A,0,A,0,0,D,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,cup_stacking,v104,direct,B,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,2.74,wrong despite valid input
+qwen35,open,cup_stacking,v104,adaptive,B,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,5.04,wrong despite valid input
+qwen35,open,cup_stacking,v104,python,B,D,0,D,0,0,D,A,0,0,0,,,0,0,ValueError,0,2,12,12,2.74,code failed
+qwen35,open,cup_stacking,v104,evolve,B,A,0,A,0,0,D,A,0,0,1,DC,A,0,0,,,4,36,29,4.1,matches wrong no-video answer
+qwen35,open,cup_stacking,v105,blind,A,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,cup_stacking,v105,direct,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,5.51,wrong despite valid input
+qwen35,open,cup_stacking,v105,adaptive,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,10.08,wrong despite valid input
+qwen35,open,cup_stacking,v105,dense,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,36,36,1.74,wrong despite valid input
+qwen35,open,cup_stacking,v105,python,A,B,0,B,0,0,B,C,0,0,0,,,0,0,copied example,1,2,24,22,5.51,wrong despite valid input
+qwen35,open,cup_stacking,v105,tools,A,B,0,B,0,0,B,C,0,0,0,CB,,0,0,,,3,36,30,5.51,wrong despite valid input
+qwen35,open,cup_stacking,v105,memory,A,B,0,B,0,0,B,C,0,0,0,CF,A,0,0,,,4,36,33,5.77,wrong despite valid input
+qwen35,open,numberpad,v106,blind,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,numberpad,v106,direct,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,2.13,matches wrong no-video answer
+qwen35,open,numberpad,v106,adaptive,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,3.87,matches wrong no-video answer
+qwen35,open,numberpad,v106,dense,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+qwen35,open,numberpad,v106,tools,C,B,0,B,0,0,B,B,0,0,1,EC,,0,0,,,3,36,32,1.73,matches wrong no-video answer
+qwen35,open,numberpad,v106,evolve,C,B,0,B,0,0,B,B,0,0,1,EC,D,2,0,,,4,36,35,2.8,matches wrong no-video answer
+qwen35,open,funnel_ball,v107,dense,B,A,0,A,0,0,B,B,0,1,0,,,0,0,,,1,36,36,0.58,lost direct success
+qwen35,open,funnel_ball,v107,evolve,B,A,0,A,0,0,B,B,0,1,0,ML,A,0,0,,,4,36,33,2.29,lost direct success
+qwen35,open,funnel_ball,v108,blind,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,funnel_ball,v108,direct,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,1.83,matches wrong no-video answer
+qwen35,open,funnel_ball,v108,adaptive,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+qwen35,open,funnel_ball,v108,dense,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,36,36,0.58,matches wrong no-video answer
+qwen35,open,funnel_ball,v108,python,D,A,0,A,0,0,A,A,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+qwen35,open,funnel_ball,v108,tools,D,A,0,A,0,0,A,A,0,0,1,CA,,0,0,,,3,36,30,1.83,matches wrong no-video answer
+qwen35,open,funnel_ball,v108,memory,D,C,0,C,0,0,A,A,0,0,0,CG,A,0,0,,,4,36,33,2.33,wrong despite valid input
+qwen35,open,funnel_ball,v108,evolve,D,A,0,A,0,0,A,A,0,0,1,ML,A,0,0,,,4,36,36,2.25,matches wrong no-video answer
+qwen35,open,cup_stacking,v109,direct,C,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,3.47,wrong despite valid input
+qwen35,open,cup_stacking,v109,adaptive,C,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,6.34,wrong despite valid input
+qwen35,open,cup_stacking,v109,dense,C,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,36,36,1.1,wrong despite valid input
+qwen35,open,cup_stacking,v109,python,C,B,0,B,0,0,B,C,0,0,0,,,0,0,copied example,1,2,24,22,3.47,wrong despite valid input
+qwen35,open,cup_stacking,v109,tools,C,B,0,B,0,0,B,C,0,0,0,HC,,0,0,,,3,36,32,3.47,wrong despite valid input
+qwen35,open,cup_stacking,v109,memory,C,B,0,B,0,0,B,C,0,0,0,HI,A,0,0,,,4,36,22,3.94,wrong despite valid input
+qwen35,open,cup_stacking,v109,evolve,C,A,0,A,0,0,B,C,0,0,0,HI,A,0,0,,,4,36,21,4.54,wrong despite valid input
+qwen35,open,shuffle_puzzle,v110,direct,A,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen35,open,shuffle_puzzle,v110,adaptive,A,D,0,D,0,0,D,A,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen35,open,shuffle_puzzle,v110,memory,A,B,0,B,0,0,D,A,0,0,0,AB,A,0,0,,,4,36,33,3.33,wrong despite valid input
+qwen35,open,cup_stacking,v111,blind,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,cup_stacking,v111,direct,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,4.54,matches wrong no-video answer
+qwen35,open,cup_stacking,v111,adaptive,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,8.27,matches wrong no-video answer
+qwen35,open,cup_stacking,v111,dense,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,36,36,1.43,matches wrong no-video answer
+qwen35,open,cup_stacking,v111,python,D,A,0,A,0,0,A,A,0,0,1,,,0,0,copied example,1,2,24,22,4.54,matches wrong no-video answer
+qwen35,open,cup_stacking,v111,tools,D,B,0,B,0,0,A,A,0,0,0,DC,,0,0,,,3,36,32,4.27,wrong despite valid input
+qwen35,open,cup_stacking,v111,memory,D,B,0,B,0,0,A,A,0,0,0,DC,A,0,0,,,4,36,32,4.37,wrong despite valid input
+qwen35,open,cup_stacking,v111,evolve,D,A,0,A,0,0,A,A,0,0,1,DC,A,0,0,,,4,36,29,5.67,matches wrong no-video answer
+qwen35,open,funnel_ball,v112,dense,C,A,0,A,0,0,C,C,0,1,0,,,0,0,,,1,36,36,0.67,lost direct success
+qwen35,open,funnel_ball,v112,python,C,A,0,A,0,0,C,C,0,1,0,,,0,0,sampling / grayscale,1,2,24,22,2.04,lost direct success
+qwen35,open,funnel_ball,v112,evolve,C,A,0,A,0,0,C,C,0,1,0,CG,A,0,0,,,4,36,35,3.21,lost direct success
+qwen35,open,funnel_ball,v113,blind,A,C,0,C,0,0,A,C,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,keyboard,v114,direct,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,1.5,wrong despite valid input
+qwen35,open,keyboard,v114,adaptive,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,2.73,wrong despite valid input
+qwen35,open,numberpad,v115,blind,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,numberpad,v115,direct,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,2.07,matches wrong no-video answer
+qwen35,open,numberpad,v115,adaptive,D,A,0,A,0,0,B,B,0,0,0,,,0,0,,,1,12,12,3.8,wrong despite valid input
+qwen35,open,numberpad,v115,dense,D,C,0,C,0,0,B,B,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+qwen35,open,numberpad,v115,python,D,B,0,B,0,0,B,B,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.07,code failed
+qwen35,open,numberpad,v115,tools,D,A,0,A,0,0,B,B,0,0,0,DC,,0,0,,,3,36,32,2.07,wrong despite valid input
+qwen35,open,numberpad,v115,memory,D,A,0,A,0,0,B,B,0,0,0,DA,A,0,0,,,4,36,33,2.63,wrong despite valid input
+qwen35,open,numberpad,v115,evolve,D,B,0,B,0,0,B,B,0,0,1,ED,D,1,0,,,4,36,32,2.67,matches wrong no-video answer
+qwen35,open,shuffle_puzzle,v116,blind,D,C,0,C,0,0,A,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,shuffle_puzzle,v116,direct,D,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen35,open,shuffle_puzzle,v116,adaptive,D,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen35,open,shuffle_puzzle,v116,dense,D,A,0,A,0,0,A,C,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+qwen35,open,shuffle_puzzle,v116,python,D,A,0,A,0,0,A,C,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+qwen35,open,shuffle_puzzle,v116,tools,D,A,0,A,0,0,A,C,0,0,0,AC,,0,0,,,3,36,30,1.83,wrong despite valid input
+qwen35,open,shuffle_puzzle,v116,memory,D,A,0,A,0,0,A,C,0,0,0,DA,A,0,0,,,4,36,34,1.5,wrong despite valid input
+qwen35,open,shuffle_puzzle,v116,evolve,D,A,0,A,0,0,A,C,0,0,0,EA,A,0,0,,,4,36,34,1.58,wrong despite valid input
+qwen35,open,morse,v117,blind,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,morse,v117,direct,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,2.34,matches wrong no-video answer
+qwen35,open,morse,v117,adaptive,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,4.27,matches wrong no-video answer
+qwen35,open,morse,v117,dense,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,36,36,0.73,matches wrong no-video answer
+qwen35,open,morse,v117,python,D,A,0,A,0,0,A,A,0,0,1,,,0,0,sampling / grayscale,1,2,24,22,2.34,matches wrong no-video answer
+qwen35,open,morse,v117,tools,D,A,0,A,0,0,A,A,0,0,1,LI,,0,0,,,3,36,29,1.9,matches wrong no-video answer
+qwen35,open,morse,v117,memory,D,A,0,A,0,0,A,A,0,0,1,LA,A,0,0,,,4,36,33,2.77,matches wrong no-video answer
+qwen35,open,morse,v117,evolve,D,A,0,A,0,0,A,A,0,0,1,EL,A,0,0,,,4,36,23,2.7,matches wrong no-video answer
+qwen35,open,keyboard,v118,blind,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,keyboard,v118,direct,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,1.6,matches wrong no-video answer
+qwen35,open,keyboard,v118,adaptive,D,A,0,A,0,0,A,A,0,0,1,,,0,0,,,1,12,12,2.9,matches wrong no-video answer
+qwen35,open,keyboard,v118,dense,D,C,0,C,0,0,A,A,0,0,0,,,0,0,,,1,36,36,0.5,wrong despite valid input
+qwen35,open,keyboard,v118,python,D,C,0,C,0,0,A,A,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.6,code failed
+qwen35,open,keyboard,v118,tools,D,B,0,B,0,0,A,A,0,0,0,AC,,0,0,,,3,36,31,1.6,wrong despite valid input
+qwen35,open,keyboard,v118,memory,D,C,0,C,0,0,A,A,0,0,0,CL,A,0,0,,,4,36,34,2.13,wrong despite valid input
+qwen35,open,keyboard,v118,evolve,D,C,0,C,0,0,A,A,0,0,0,EC,A,0,0,,,4,36,30,2.0,wrong despite valid input
+qwen35,open,numberpad,v119,blind,A,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,numberpad,v119,direct,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,1.8,wrong despite valid input
+qwen35,open,numberpad,v119,adaptive,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,3.27,wrong despite valid input
+qwen35,open,numberpad,v119,python,A,B,0,B,0,0,B,C,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.8,code failed
+qwen35,open,numberpad,v119,tools,A,B,0,B,0,0,B,C,0,0,0,ED,,0,0,,,3,36,24,1.77,wrong despite valid input
+qwen35,open,numberpad,v119,memory,A,B,0,B,0,0,B,C,0,0,0,ED,A,0,0,,,4,36,21,1.7,wrong despite valid input
+qwen35,open,numberpad,v119,evolve,A,B,0,B,0,0,B,C,0,0,0,ED,A,0,0,,,4,36,20,2.57,wrong despite valid input
+qwen35,open,numberpad,v120,direct,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,2.13,wrong despite valid input
+qwen35,open,numberpad,v120,adaptive,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,12,12,3.87,wrong despite valid input
+qwen35,open,numberpad,v120,dense,B,A,0,A,0,0,A,B,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+qwen35,open,numberpad,v120,python,B,A,0,A,0,0,A,B,0,0,0,,,0,0,copied example,1,2,24,22,2.1,wrong despite valid input
+qwen35,open,numberpad,v120,memory,B,A,0,A,0,0,A,B,0,0,0,DA,A,0,0,,,4,36,34,2.4,wrong despite valid input
+qwen35,open,numberpad,v120,evolve,B,A,0,A,0,0,A,B,0,0,0,DC,A,0,0,,,4,36,33,3.13,wrong despite valid input
+qwen35,open,shuffle_puzzle,v121,blind,B,A,0,A,0,0,B,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen35,open,shuffle_puzzle,v122,direct,C,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen35,open,shuffle_puzzle,v122,adaptive,C,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen35,open,shuffle_puzzle,v122,dense,C,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+qwen35,open,shuffle_puzzle,v122,python,C,D,0,D,0,0,D,C,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+qwen35,open,shuffle_puzzle,v122,tools,C,D,0,D,0,0,D,C,0,0,0,DA,,0,0,,,3,36,33,1.83,wrong despite valid input
+qwen35,open,shuffle_puzzle,v122,memory,C,D,0,D,0,0,D,C,0,0,0,DA,A,0,0,,,4,36,32,2.0,wrong despite valid input
+qwen35,open,shuffle_puzzle,v122,evolve,C,B,0,B,0,0,D,C,0,0,0,DC,A,0,0,,,4,36,31,2.25,wrong despite valid input
+qwen4,open,keyboard,v100,tools,C,B,0,B,0,0,C,C,0,1,0,CH,,0,0,,,3,36,32,1.3,lost direct success
+qwen4,open,morse,v101,blind,C,D,0,D,0,0,C,D,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,morse,v101,tools,C,B,0,B,0,0,C,D,0,1,0,LE,,0,0,,,3,36,28,1.7,lost direct success
+qwen4,open,keyboard,v102,blind,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,keyboard,v102,direct,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,1.77,matches wrong no-video answer
+qwen4,open,keyboard,v102,adaptive,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,3.23,matches wrong no-video answer
+qwen4,open,keyboard,v102,dense,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+qwen4,open,keyboard,v102,python,A,D,0,D,0,0,D,D,0,0,1,,,0,0,crop,1,2,24,22,1.77,matches wrong no-video answer
+qwen4,open,keyboard,v102,tools,A,D,0,D,0,0,D,D,0,0,1,EF,,0,0,,,3,36,24,1.77,matches wrong no-video answer
+qwen4,open,keyboard,v102,memory,A,D,0,D,0,0,D,D,0,0,1,BD,C,1,0,,,4,36,34,2.1,matches wrong no-video answer
+qwen4,open,keyboard,v102,evolve,A,D,0,D,0,0,D,D,0,0,1,BH,A,0,0,,,4,36,32,1.83,matches wrong no-video answer
+qwen4,open,cup_stacking,v104,blind,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,cup_stacking,v104,direct,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.74,matches wrong no-video answer
+qwen4,open,cup_stacking,v104,adaptive,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,5.04,matches wrong no-video answer
+qwen4,open,cup_stacking,v104,dense,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.87,matches wrong no-video answer
+qwen4,open,cup_stacking,v104,python,B,A,0,A,0,0,C,C,0,0,0,,,0,0,crop,1,2,24,22,2.74,wrong despite valid input
+qwen4,open,cup_stacking,v104,tools,B,D,0,D,0,0,C,C,0,0,0,KH,,0,0,,,3,36,24,2.74,wrong despite valid input
+qwen4,open,cup_stacking,v104,memory,B,A,0,A,0,0,C,C,0,0,0,KG,A,0,0,,,4,36,22,3.97,wrong despite valid input
+qwen4,open,cup_stacking,v104,evolve,B,A,0,A,0,0,C,C,0,0,0,KG,B,1,0,,,4,36,31,4.07,wrong despite valid input
+qwen4,open,cup_stacking,v105,blind,A,D,0,D,0,0,C,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,cup_stacking,v105,direct,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,5.51,wrong despite valid input
+qwen4,open,cup_stacking,v105,adaptive,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,12,12,10.08,wrong despite valid input
+qwen4,open,cup_stacking,v105,dense,A,C,0,C,0,0,C,D,0,0,0,,,0,0,,,1,36,36,1.74,wrong despite valid input
+qwen4,open,cup_stacking,v105,python,A,B,0,B,0,0,C,D,0,0,0,,,0,0,crop,1,2,24,22,5.51,wrong despite valid input
+qwen4,open,cup_stacking,v105,tools,A,C,0,C,0,0,C,D,0,0,0,HI,,0,0,,,3,36,24,4.84,wrong despite valid input
+qwen4,open,cup_stacking,v105,memory,A,C,0,C,0,0,C,D,0,0,0,HI,B,1,0,,,4,36,35,5.77,wrong despite valid input
+qwen4,open,cup_stacking,v105,evolve,A,C,0,C,0,0,C,D,0,0,0,HI,A,0,0,,,4,36,18,6.21,wrong despite valid input
+qwen4,open,numberpad,v106,blind,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,numberpad,v106,direct,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,2.13,matches wrong no-video answer
+qwen4,open,numberpad,v106,adaptive,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,3.87,matches wrong no-video answer
+qwen4,open,numberpad,v106,dense,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+qwen4,open,numberpad,v106,python,C,D,0,D,0,0,D,D,0,0,1,,,0,0,crop,1,2,24,22,2.1,matches wrong no-video answer
+qwen4,open,numberpad,v106,tools,C,B,0,B,0,0,D,D,0,0,0,DC,,0,0,,,3,36,32,1.73,wrong despite valid input
+qwen4,open,numberpad,v106,memory,C,D,0,D,0,0,D,D,0,0,1,DG,A,0,0,,,4,36,24,2.77,matches wrong no-video answer
+qwen4,open,numberpad,v106,evolve,C,D,0,D,0,0,D,D,0,0,1,DB,A,0,0,,,4,36,30,2.5,matches wrong no-video answer
+qwen4,open,funnel_ball,v107,direct,B,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen4,open,funnel_ball,v107,adaptive,B,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen4,open,funnel_ball,v107,python,B,A,0,A,0,0,D,B,0,0,0,,,0,0,motion,1,2,24,20,1.83,wrong despite valid input
+qwen4,open,funnel_ball,v107,tools,B,A,0,A,0,0,D,B,0,0,0,EC,,0,0,,,3,36,34,1.83,wrong despite valid input
+qwen4,open,funnel_ball,v107,evolve,B,D,0,D,0,0,D,B,0,0,0,DC,A,0,0,,,4,36,32,2.42,wrong despite valid input
+qwen4,open,funnel_ball,v108,direct,D,A,0,A,0,0,A,D,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen4,open,funnel_ball,v108,adaptive,D,A,0,A,0,0,A,D,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen4,open,funnel_ball,v108,dense,D,B,0,B,0,0,A,D,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+qwen4,open,funnel_ball,v108,python,D,A,0,A,0,0,A,D,0,0,0,,,0,0,motion,1,2,24,22,1.83,wrong despite valid input
+qwen4,open,funnel_ball,v108,tools,D,A,0,A,0,0,A,D,0,0,0,EC,,0,0,,,3,36,31,1.83,wrong despite valid input
+qwen4,open,funnel_ball,v108,memory,D,B,0,B,0,0,A,D,0,0,0,BC,A,0,0,,,4,36,33,2.12,wrong despite valid input
+qwen4,open,funnel_ball,v108,evolve,D,A,0,A,0,0,A,D,0,0,0,EF,B,1,0,,,4,36,35,2.33,wrong despite valid input
+qwen4,open,cup_stacking,v109,blind,C,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,cup_stacking,v109,direct,C,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,3.47,wrong despite valid input
+qwen4,open,cup_stacking,v109,adaptive,C,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,12,12,6.34,matches wrong no-video answer
+qwen4,open,cup_stacking,v109,dense,C,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,36,36,1.1,wrong despite valid input
+qwen4,open,cup_stacking,v109,python,C,A,0,A,0,0,D,B,0,0,0,,,0,0,crop,1,2,24,22,3.47,wrong despite valid input
+qwen4,open,cup_stacking,v109,tools,C,B,0,B,0,0,D,B,0,0,1,HK,,0,0,,,3,36,24,3.47,matches wrong no-video answer
+qwen4,open,cup_stacking,v109,memory,C,A,0,A,0,0,D,B,0,0,0,KH,B,1,0,,,4,36,34,3.94,wrong despite valid input
+qwen4,open,cup_stacking,v109,evolve,C,D,0,D,0,0,D,B,0,0,0,KH,B,1,0,,,4,36,33,4.07,wrong despite valid input
+qwen4,open,shuffle_puzzle,v110,blind,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,shuffle_puzzle,v110,direct,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,1.83,matches wrong no-video answer
+qwen4,open,cup_stacking,v111,blind,D,B,0,B,0,0,D,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,cup_stacking,v111,python,D,B,0,B,0,0,D,B,0,1,1,,,0,0,crop,1,2,24,21,4.54,lost direct success
+qwen4,open,funnel_ball,v112,blind,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,funnel_ball,v112,direct,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,2.04,matches wrong no-video answer
+qwen4,open,funnel_ball,v112,adaptive,C,A,0,A,0,0,D,D,0,0,0,,,0,0,,,1,12,12,3.71,wrong despite valid input
+qwen4,open,funnel_ball,v112,dense,C,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+qwen4,open,funnel_ball,v112,python,C,A,0,A,0,0,D,D,0,0,0,,,0,0,motion,1,2,24,22,2.04,wrong despite valid input
+qwen4,open,funnel_ball,v112,tools,C,A,0,A,0,0,D,D,0,0,0,CB,,0,0,,,3,36,30,2.0,wrong despite valid input
+qwen4,open,funnel_ball,v112,memory,C,D,0,D,0,0,D,D,0,0,1,DM,A,0,0,,,4,36,36,3.12,matches wrong no-video answer
+qwen4,open,funnel_ball,v112,evolve,C,D,0,D,0,0,D,D,0,0,1,DM,A,0,0,,,4,36,36,3.0,matches wrong no-video answer
+qwen4,open,funnel_ball,v113,blind,A,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,funnel_ball,v113,direct,A,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,1.96,wrong despite valid input
+qwen4,open,funnel_ball,v113,adaptive,A,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,3.58,wrong despite valid input
+qwen4,open,funnel_ball,v113,dense,A,C,0,C,0,0,D,B,0,0,0,,,0,0,,,1,36,36,0.62,wrong despite valid input
+qwen4,open,funnel_ball,v113,memory,A,D,0,D,0,0,D,B,0,0,0,DC,A,0,0,,,4,36,33,3.33,wrong despite valid input
+qwen4,open,keyboard,v114,direct,B,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,1.5,wrong despite valid input
+qwen4,open,keyboard,v114,adaptive,B,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,2.73,wrong despite valid input
+qwen4,open,keyboard,v114,python,B,A,0,A,0,0,D,B,0,0,0,,,0,0,crop,1,2,24,20,1.5,wrong despite valid input
+qwen4,open,morse,v117,python,D,A,0,A,0,0,D,D,0,1,0,,,0,0,crop,1,2,24,22,2.34,lost direct success
+qwen4,open,keyboard,v118,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,keyboard,v118,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.6,matches wrong no-video answer
+qwen4,open,keyboard,v118,dense,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.5,matches wrong no-video answer
+qwen4,open,keyboard,v118,python,D,C,0,C,0,0,C,C,0,0,1,,,0,0,crop,1,2,24,20,1.6,matches wrong no-video answer
+qwen4,open,keyboard,v118,tools,D,C,0,C,0,0,C,C,0,0,1,DH,,0,0,,,3,36,23,1.57,matches wrong no-video answer
+qwen4,open,keyboard,v118,memory,D,C,0,C,0,0,C,C,0,0,1,EH,C,1,0,,,4,36,35,2.13,matches wrong no-video answer
+qwen4,open,keyboard,v118,evolve,D,C,0,C,0,0,C,C,0,0,1,CD,B,1,0,,,4,36,29,2.0,matches wrong no-video answer
+qwen4,open,numberpad,v119,blind,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,numberpad,v119,direct,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,1.8,matches wrong no-video answer
+qwen4,open,numberpad,v119,adaptive,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,3.27,matches wrong no-video answer
+qwen4,open,numberpad,v119,dense,A,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+qwen4,open,numberpad,v119,python,A,D,0,D,0,0,D,D,0,0,1,,,0,0,crop,1,2,24,20,1.8,matches wrong no-video answer
+qwen4,open,numberpad,v119,tools,A,B,0,B,0,0,D,D,0,0,0,DH,,0,0,,,3,36,24,1.77,wrong despite valid input
+qwen4,open,numberpad,v119,memory,A,D,0,D,0,0,D,D,0,0,1,HI,A,0,0,,,4,36,21,1.7,matches wrong no-video answer
+qwen4,open,numberpad,v119,evolve,A,D,0,D,0,0,D,D,0,0,1,HI,A,0,0,,,4,36,20,2.57,matches wrong no-video answer
+qwen4,open,numberpad,v120,blind,B,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,numberpad,v120,direct,B,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,2.13,matches wrong no-video answer
+qwen4,open,shuffle_puzzle,v121,python,B,D,0,D,0,0,B,B,0,1,0,,,0,0,ValueError,0,2,12,12,1.83,code failed
+qwen4,open,shuffle_puzzle,v121,tools,B,D,0,D,0,0,B,B,0,1,0,BC,,0,0,,,3,36,30,1.83,lost direct success
+qwen4,open,shuffle_puzzle,v122,direct,C,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+qwen4,open,shuffle_puzzle,v122,adaptive,C,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+qwen4,open,shuffle_puzzle,v122,dense,C,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+qwen4,open,shuffle_puzzle,v122,python,C,D,0,D,0,0,D,C,0,0,0,,,0,0,crop,1,2,24,17,1.83,wrong despite valid input
+qwen4,open,shuffle_puzzle,v122,tools,C,D,0,D,0,0,D,C,0,0,0,BC,,0,0,,,3,36,30,1.83,wrong despite valid input
+qwen4,open,shuffle_puzzle,v122,memory,C,A,0,A,0,0,D,C,0,0,0,IH,A,0,0,,,4,36,21,2.0,wrong despite valid input
+qwen4,open,shuffle_puzzle,v122,evolve,C,A,0,A,0,0,D,C,0,0,0,BE,A,0,0,,,4,36,35,2.25,wrong despite valid input
+qwen4,open,morse,v123,blind,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+qwen4,open,morse,v123,direct,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,2.07,matches wrong no-video answer
+qwen4,open,morse,v123,adaptive,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,3.77,matches wrong no-video answer
+qwen4,open,morse,v123,dense,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+qwen4,open,morse,v123,python,A,B,0,B,0,0,B,B,0,0,1,,,0,0,crop,1,2,24,22,2.07,matches wrong no-video answer
+qwen4,open,morse,v123,tools,A,B,0,B,0,0,B,B,0,0,1,LE,,0,0,,,3,36,27,2.07,matches wrong no-video answer
+qwen4,open,morse,v123,memory,A,C,0,C,0,0,B,B,0,0,0,DL,A,0,0,,,4,36,24,2.47,wrong despite valid input
+qwen4,open,morse,v123,evolve,A,B,0,B,0,0,B,B,0,0,1,LE,A,0,0,,,4,36,23,2.47,matches wrong no-video answer
+smol,open,morse,v101,blind,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,morse,v101,direct,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,1.74,matches wrong no-video answer
+smol,open,morse,v101,adaptive,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,3.14,matches wrong no-video answer
+smol,open,morse,v101,dense,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+smol,open,morse,v101,python,C,B,0,B,0,0,B,B,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.74,code failed
+smol,open,morse,v101,tools,C,B,0,B,0,0,B,B,0,0,1,DF,,0,0,,,3,36,24,1.7,matches wrong no-video answer
+smol,open,morse,v101,memory,C,B,0,B,0,0,B,B,0,0,1,DF,D,1,0,,,4,36,36,2.2,matches wrong no-video answer
+smol,open,morse,v101,evolve,C,B,0,B,0,0,B,B,0,0,1,DF,D,1,0,,,4,36,31,2.2,matches wrong no-video answer
+smol,open,keyboard,v102,blind,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,keyboard,v102,direct,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.77,matches wrong no-video answer
+smol,open,keyboard,v102,adaptive,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.23,matches wrong no-video answer
+smol,open,keyboard,v102,dense,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+smol,open,keyboard,v102,python,A,C,0,C,0,0,C,C,0,0,1,,,0,0,ValueError,0,2,12,12,1.77,code failed
+smol,open,keyboard,v102,tools,A,C,0,C,0,0,C,C,0,0,1,DI,,0,0,,,3,36,24,1.77,matches wrong no-video answer
+smol,open,keyboard,v102,memory,A,C,0,C,0,0,C,C,0,0,1,DI,D,1,0,,,4,36,35,2.47,matches wrong no-video answer
+smol,open,keyboard,v102,evolve,A,C,0,C,0,0,C,C,0,0,1,DI,D,1,0,,,4,36,31,2.43,matches wrong no-video answer
+smol,open,morse,v103,blind,B,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,morse,v103,direct,B,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,2.04,matches wrong no-video answer
+smol,open,morse,v103,adaptive,B,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,12,12,3.67,matches wrong no-video answer
+smol,open,morse,v103,dense,B,D,0,D,0,0,D,D,0,0,1,,,0,0,,,1,36,36,0.63,matches wrong no-video answer
+smol,open,morse,v103,python,B,D,0,D,0,0,D,D,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.04,code failed
+smol,open,morse,v103,tools,B,D,0,D,0,0,D,D,0,0,1,DF,,0,0,,,3,36,24,2.0,matches wrong no-video answer
+smol,open,morse,v103,memory,B,D,0,D,0,0,D,D,0,0,1,DF,D,1,0,,,4,36,29,2.67,matches wrong no-video answer
+smol,open,morse,v103,evolve,B,D,0,D,0,0,D,D,0,0,1,DF,D,1,0,,,4,36,29,3.14,matches wrong no-video answer
+smol,open,cup_stacking,v105,blind,A,D,0,D,0,0,B,D,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,cup_stacking,v105,direct,A,B,0,B,0,0,B,D,0,0,0,,,0,0,,,1,12,12,5.51,wrong despite valid input
+smol,open,cup_stacking,v105,adaptive,A,B,0,B,0,0,B,D,0,0,0,,,0,0,,,1,12,12,10.08,wrong despite valid input
+smol,open,cup_stacking,v105,dense,A,B,0,B,0,0,B,D,0,0,0,,,0,0,,,1,36,36,1.74,wrong despite valid input
+smol,open,cup_stacking,v105,python,A,B,0,B,0,0,B,D,0,0,0,,,0,0,SyntaxError,0,2,12,12,5.51,code failed
+smol,open,cup_stacking,v105,tools,A,B,0,B,0,0,B,D,0,0,0,DI,,0,0,,,3,36,24,4.84,wrong despite valid input
+smol,open,cup_stacking,v105,memory,A,B,0,B,0,0,B,D,0,0,0,DI,D,1,0,,,4,36,35,5.77,wrong despite valid input
+smol,open,cup_stacking,v105,evolve,A,B,0,B,0,0,B,D,0,0,0,DI,D,1,0,,,4,36,30,5.74,wrong despite valid input
+smol,open,numberpad,v106,dense,C,D,0,D,0,0,C,C,0,1,0,,,0,0,,,1,36,36,0.67,lost direct success
+smol,open,numberpad,v106,tools,C,B,0,B,0,0,C,C,0,1,0,CD,,0,0,,,3,36,32,1.73,lost direct success
+smol,open,numberpad,v106,memory,C,B,0,B,0,0,C,C,0,1,0,CD,D,2,0,,,4,36,35,2.87,lost direct success
+smol,open,numberpad,v106,evolve,C,B,0,B,0,0,C,C,0,1,0,DI,D,1,0,,,4,36,30,2.77,lost direct success
+smol,open,funnel_ball,v107,blind,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,funnel_ball,v107,direct,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.83,matches wrong no-video answer
+smol,open,funnel_ball,v107,adaptive,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+smol,open,funnel_ball,v107,dense,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.58,matches wrong no-video answer
+smol,open,funnel_ball,v107,python,B,C,0,C,0,0,C,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+smol,open,funnel_ball,v107,tools,B,C,0,C,0,0,C,C,0,0,1,CD,,0,0,,,3,36,34,1.83,matches wrong no-video answer
+smol,open,funnel_ball,v107,memory,B,C,0,C,0,0,C,C,0,0,1,CD,D,2,0,,,4,36,35,2.71,matches wrong no-video answer
+smol,open,funnel_ball,v107,evolve,B,C,0,C,0,0,C,C,0,0,1,CF,D,2,0,,,4,36,35,2.71,matches wrong no-video answer
+smol,open,funnel_ball,v108,blind,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,funnel_ball,v108,direct,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+smol,open,funnel_ball,v108,adaptive,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+smol,open,funnel_ball,v108,python,D,C,0,C,0,0,B,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+smol,open,funnel_ball,v108,tools,D,C,0,C,0,0,B,C,0,0,1,CD,,0,0,,,3,36,31,1.83,matches wrong no-video answer
+smol,open,funnel_ball,v108,memory,D,C,0,C,0,0,B,C,0,0,1,CD,D,2,0,,,4,36,34,2.46,matches wrong no-video answer
+smol,open,funnel_ball,v108,evolve,D,C,0,C,0,0,B,C,0,0,1,CD,D,2,0,,,4,36,34,2.46,matches wrong no-video answer
+smol,open,cup_stacking,v109,blind,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,cup_stacking,v109,direct,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,3.47,matches wrong no-video answer
+smol,open,cup_stacking,v109,adaptive,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,6.34,matches wrong no-video answer
+smol,open,cup_stacking,v109,dense,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,36,36,1.1,matches wrong no-video answer
+smol,open,shuffle_puzzle,v110,blind,A,B,0,B,0,0,C,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,shuffle_puzzle,v110,direct,A,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+smol,open,shuffle_puzzle,v110,adaptive,A,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+smol,open,shuffle_puzzle,v110,dense,A,D,0,D,0,0,C,B,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+smol,open,shuffle_puzzle,v110,python,A,C,0,C,0,0,C,B,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+smol,open,shuffle_puzzle,v110,tools,A,D,0,D,0,0,C,B,0,0,0,CD,,0,0,,,3,36,31,1.83,wrong despite valid input
+smol,open,shuffle_puzzle,v110,memory,A,C,0,C,0,0,C,B,0,0,0,CD,D,2,0,,,4,36,35,2.33,wrong despite valid input
+smol,open,shuffle_puzzle,v110,evolve,A,C,0,C,0,0,C,B,0,0,0,CD,D,2,0,,,4,36,34,2.17,wrong despite valid input
+smol,open,cup_stacking,v111,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,cup_stacking,v111,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,4.54,matches wrong no-video answer
+smol,open,cup_stacking,v111,adaptive,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,8.27,matches wrong no-video answer
+smol,open,cup_stacking,v111,python,D,C,0,C,0,0,C,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,4.54,code failed
+smol,open,cup_stacking,v111,tools,D,C,0,C,0,0,C,C,0,0,1,DC,,0,0,,,3,36,32,4.27,matches wrong no-video answer
+smol,open,cup_stacking,v111,memory,D,C,0,C,0,0,C,C,0,0,1,CD,D,2,0,,,4,36,35,4.6,matches wrong no-video answer
+smol,open,cup_stacking,v111,evolve,D,C,0,C,0,0,C,C,0,0,1,CD,D,2,0,,,4,36,35,5.21,matches wrong no-video answer
+smol,open,funnel_ball,v113,blind,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,funnel_ball,v113,direct,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.96,matches wrong no-video answer
+smol,open,funnel_ball,v113,adaptive,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.58,matches wrong no-video answer
+smol,open,funnel_ball,v113,dense,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.62,matches wrong no-video answer
+smol,open,funnel_ball,v113,python,A,C,0,C,0,0,C,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.96,code failed
+smol,open,funnel_ball,v113,tools,A,C,0,C,0,0,C,C,0,0,1,CB,,0,0,,,3,36,30,1.96,matches wrong no-video answer
+smol,open,funnel_ball,v113,memory,A,C,0,C,0,0,C,C,0,0,1,CI,D,2,0,,,4,36,34,3.33,matches wrong no-video answer
+smol,open,funnel_ball,v113,evolve,A,C,0,C,0,0,C,C,0,0,1,CF,D,2,0,,,4,36,35,3.33,matches wrong no-video answer
+smol,open,keyboard,v114,blind,B,C,0,C,0,0,D,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,keyboard,v114,direct,B,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,1.5,wrong despite valid input
+smol,open,keyboard,v114,adaptive,B,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,2.73,wrong despite valid input
+smol,open,keyboard,v114,python,B,D,0,D,0,0,D,C,0,0,0,,,0,0,ValueError,0,2,12,12,1.5,code failed
+smol,open,keyboard,v114,tools,B,D,0,D,0,0,D,C,0,0,0,DI,,0,0,,,3,36,23,1.5,wrong despite valid input
+smol,open,keyboard,v114,memory,B,D,0,D,0,0,D,C,0,0,0,DI,D,1,0,,,4,36,34,2.43,wrong despite valid input
+smol,open,keyboard,v114,evolve,B,D,0,D,0,0,D,C,0,0,0,DI,D,1,0,,,4,36,32,1.83,wrong despite valid input
+smol,open,numberpad,v115,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,numberpad,v115,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.07,matches wrong no-video answer
+smol,open,numberpad,v115,adaptive,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.8,matches wrong no-video answer
+smol,open,numberpad,v115,dense,D,B,0,B,0,0,C,C,0,0,0,,,0,0,,,1,36,36,0.67,wrong despite valid input
+smol,open,numberpad,v115,python,D,C,0,C,0,0,C,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.07,code failed
+smol,open,numberpad,v115,tools,D,B,0,B,0,0,C,C,0,0,0,CD,,0,0,,,3,36,32,2.07,wrong despite valid input
+smol,open,numberpad,v115,memory,D,B,0,B,0,0,C,C,0,0,0,CD,D,2,0,,,4,36,34,2.87,wrong despite valid input
+smol,open,numberpad,v115,evolve,D,B,0,B,0,0,C,C,0,0,0,CD,D,2,0,,,4,36,34,2.9,wrong despite valid input
+smol,open,shuffle_puzzle,v116,blind,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,shuffle_puzzle,v116,direct,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,1.83,matches wrong no-video answer
+smol,open,shuffle_puzzle,v116,adaptive,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,3.33,matches wrong no-video answer
+smol,open,shuffle_puzzle,v116,dense,D,C,0,C,0,0,B,B,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+smol,open,shuffle_puzzle,v116,python,D,B,0,B,0,0,B,B,0,0,1,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+smol,open,shuffle_puzzle,v116,tools,D,B,0,B,0,0,B,B,0,0,1,BD,,0,0,,,3,36,34,1.38,matches wrong no-video answer
+smol,open,shuffle_puzzle,v116,memory,D,C,0,C,0,0,B,B,0,0,0,DF,D,1,0,,,4,36,35,1.5,wrong despite valid input
+smol,open,shuffle_puzzle,v116,evolve,D,C,0,C,0,0,B,B,0,0,0,DF,D,1,0,,,4,36,34,1.83,wrong despite valid input
+smol,open,keyboard,v118,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,keyboard,v118,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.6,matches wrong no-video answer
+smol,open,keyboard,v118,adaptive,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.9,matches wrong no-video answer
+smol,open,keyboard,v118,dense,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.5,matches wrong no-video answer
+smol,open,keyboard,v118,python,D,B,0,B,0,0,C,C,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.6,code failed
+smol,open,keyboard,v118,tools,D,C,0,C,0,0,C,C,0,0,1,DI,,0,0,,,3,36,23,1.57,matches wrong no-video answer
+smol,open,keyboard,v118,memory,D,C,0,C,0,0,C,C,0,0,1,CD,D,2,0,,,4,36,34,2.2,matches wrong no-video answer
+smol,open,keyboard,v118,evolve,D,C,0,C,0,0,C,C,0,0,1,DI,D,1,0,,,4,36,31,2.0,matches wrong no-video answer
+smol,open,numberpad,v119,blind,A,C,0,C,0,0,D,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,numberpad,v119,direct,A,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,1.8,wrong despite valid input
+smol,open,numberpad,v119,adaptive,A,D,0,D,0,0,D,C,0,0,0,,,0,0,,,1,12,12,3.27,wrong despite valid input
+smol,open,numberpad,v119,dense,A,B,0,B,0,0,D,C,0,0,0,,,0,0,,,1,36,36,0.57,wrong despite valid input
+smol,open,numberpad,v119,python,A,D,0,D,0,0,D,C,0,0,0,,,0,0,SyntaxError,0,2,12,12,1.8,code failed
+smol,open,numberpad,v119,tools,A,B,0,B,0,0,D,C,0,0,0,CD,,0,0,,,3,36,33,1.6,wrong despite valid input
+smol,open,numberpad,v119,memory,A,D,0,D,0,0,D,C,0,0,0,DI,D,1,0,,,4,36,33,1.7,wrong despite valid input
+smol,open,numberpad,v119,evolve,A,B,0,B,0,0,D,C,0,0,0,DI,D,1,0,,,4,36,32,2.1,wrong despite valid input
+smol,open,numberpad,v120,blind,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,numberpad,v120,direct,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.13,matches wrong no-video answer
+smol,open,numberpad,v120,adaptive,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.87,matches wrong no-video answer
+smol,open,numberpad,v120,dense,B,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+smol,open,numberpad,v120,python,B,C,0,C,0,0,C,C,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.13,code failed
+smol,open,numberpad,v120,tools,B,C,0,C,0,0,C,C,0,0,1,CD,,0,0,,,3,36,32,2.0,matches wrong no-video answer
+smol,open,numberpad,v120,memory,B,C,0,C,0,0,C,C,0,0,1,CD,D,2,0,,,4,36,33,2.93,matches wrong no-video answer
+smol,open,numberpad,v120,evolve,B,C,0,C,0,0,C,C,0,0,1,CD,D,2,0,,,4,36,34,3.27,matches wrong no-video answer
+smol,open,shuffle_puzzle,v121,adaptive,B,C,0,C,0,0,B,B,0,1,0,,,0,0,,,1,12,12,3.33,lost direct success
+smol,open,shuffle_puzzle,v121,python,B,C,0,C,0,0,B,B,0,1,0,,,0,0,SyntaxError,0,2,12,12,1.83,code failed
+smol,open,shuffle_puzzle,v121,memory,B,C,0,C,0,0,B,B,0,1,0,CD,D,2,0,,,4,36,33,2.58,lost direct success
+smol,open,shuffle_puzzle,v121,evolve,B,C,0,C,0,0,B,B,0,1,0,CD,D,2,0,,,4,36,34,2.42,lost direct success
+smol,open,shuffle_puzzle,v122,blind,C,B,0,B,0,0,C,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+smol,open,shuffle_puzzle,v122,adaptive,C,B,0,B,0,0,C,B,0,1,1,,,0,0,,,1,12,12,3.33,lost direct success
+smol,open,shuffle_puzzle,v122,dense,C,B,0,B,0,0,C,B,0,1,1,,,0,0,,,1,36,36,0.58,lost direct success
+smol,open,shuffle_puzzle,v122,tools,C,D,0,D,0,0,C,B,0,1,0,CD,,0,0,,,3,36,29,1.79,lost direct success
+smol,open,morse,v123,blind,A,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+smol,open,morse,v123,direct,A,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,2.07,wrong despite valid input
+smol,open,morse,v123,adaptive,A,D,0,D,0,0,D,B,0,0,0,,,0,0,,,1,12,12,3.77,wrong despite valid input
+smol,open,morse,v123,dense,A,B,0,B,0,0,D,B,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+smol,open,morse,v123,python,A,B,0,B,0,0,D,B,0,0,1,,,0,0,SyntaxError,0,2,12,12,2.07,code failed
+smol,open,morse,v123,tools,A,D,0,D,0,0,D,B,0,0,0,DF,,0,0,,,3,36,24,2.07,wrong despite valid input
+smol,open,morse,v123,memory,A,D,0,D,0,0,D,B,0,0,0,DF,D,1,0,,,4,36,33,2.47,wrong despite valid input
+smol,open,morse,v123,evolve,A,D,0,D,0,0,D,B,0,0,0,DF,D,1,0,,,4,36,32,2.47,wrong despite valid input
+muse,open,keyboard,v102,blind,A,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,keyboard,v102,direct,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,1.77,wrong despite valid input
+muse,open,keyboard,v102,adaptive,A,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,3.23,wrong despite valid input
+muse,open,keyboard,v102,dense,A,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,36,36,0.57,matches wrong no-video answer
+muse,open,keyboard,v102,python,A,B,0,B,0,0,B,C,0,0,0,,,0,0,crop,1,2,24,22,1.77,wrong despite valid input
+muse,open,keyboard,v102,tools,A,C,0,C,0,0,B,C,0,0,1,BC,,0,0,,,3,36,30,1.77,matches wrong no-video answer
+muse,open,keyboard,v102,memory,A,C,0,C,0,0,B,C,0,0,1,DE,B,1,0,,,4,36,35,2.47,matches wrong no-video answer
+muse,open,keyboard,v102,evolve,A,B,0,B,0,0,B,C,0,0,0,DE,A,0,0,,,4,36,20,2.43,wrong despite valid input
+muse,open,cup_stacking,v105,blind,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,cup_stacking,v105,direct,A,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,5.51,matches wrong no-video answer
+muse,open,cup_stacking,v105,adaptive,A,C,0,C,0,0,B,B,0,0,0,,,0,0,,,1,12,12,10.08,wrong despite valid input
+muse,open,cup_stacking,v105,dense,A,C,0,C,0,0,B,B,0,0,0,,,0,0,,,1,36,36,1.74,wrong despite valid input
+muse,open,cup_stacking,v105,python,A,B,0,B,0,0,B,B,0,0,1,,,0,0,copied example,1,2,24,22,5.51,matches wrong no-video answer
+muse,open,cup_stacking,v105,tools,A,B,0,B,0,0,B,B,0,0,1,HK,,0,0,,,3,36,24,4.84,matches wrong no-video answer
+muse,open,cup_stacking,v105,memory,A,C,0,C,0,0,B,B,0,0,0,HI,A,0,0,,,4,36,23,5.77,wrong despite valid input
+muse,open,cup_stacking,v105,evolve,A,B,0,B,0,0,B,B,0,0,1,HI,A,0,0,,,4,36,18,6.21,matches wrong no-video answer
+muse,open,funnel_ball,v108,blind,D,C,0,C,0,0,B,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,funnel_ball,v108,direct,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+muse,open,funnel_ball,v108,adaptive,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+muse,open,funnel_ball,v108,dense,D,B,0,B,0,0,B,C,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+muse,open,funnel_ball,v108,python,D,B,0,B,0,0,B,C,0,0,0,,,0,0,copied example,1,2,24,22,1.83,wrong despite valid input
+muse,open,funnel_ball,v108,tools,D,B,0,B,0,0,B,C,0,0,0,EA,,0,0,,,3,36,34,1.79,wrong despite valid input
+muse,open,funnel_ball,v108,memory,D,B,0,B,0,0,B,C,0,0,0,DE,A,0,0,,,4,36,23,2.33,wrong despite valid input
+muse,open,funnel_ball,v108,evolve,D,B,0,B,0,0,B,C,0,0,0,DE,A,0,0,,,4,36,23,2.46,wrong despite valid input
+muse,open,cup_stacking,v109,blind,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,cup_stacking,v109,direct,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,3.47,matches wrong no-video answer
+muse,open,cup_stacking,v109,adaptive,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,6.34,matches wrong no-video answer
+muse,open,cup_stacking,v109,dense,C,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,36,36,1.1,matches wrong no-video answer
+muse,open,cup_stacking,v109,python,C,B,0,B,0,0,B,B,0,0,1,,,0,0,crop,1,2,24,22,3.47,matches wrong no-video answer
+muse,open,cup_stacking,v109,tools,C,B,0,B,0,0,B,B,0,0,1,KH,,0,0,,,3,36,24,3.47,matches wrong no-video answer
+muse,open,cup_stacking,v109,memory,C,B,0,B,0,0,B,B,0,0,1,HK,A,0,0,,,4,36,22,3.94,matches wrong no-video answer
+muse,open,cup_stacking,v109,evolve,C,B,0,B,0,0,B,B,0,0,1,HK,A,0,0,,,4,36,21,4.54,matches wrong no-video answer
+muse,open,shuffle_puzzle,v110,blind,A,B,0,B,0,0,A,B,0,1,1,,,0,0,,,1,0,0,,no visual input
+muse,open,shuffle_puzzle,v110,adaptive,A,B,0,B,0,0,A,B,0,1,1,,,0,0,,,1,12,12,3.33,lost direct success
+muse,open,shuffle_puzzle,v110,dense,A,B,0,B,0,0,A,B,0,1,1,,,0,0,,,1,36,36,0.58,lost direct success
+muse,open,shuffle_puzzle,v110,python,A,B,0,B,0,0,A,B,0,1,1,,,0,0,copied example,1,2,24,22,1.79,lost direct success
+muse,open,shuffle_puzzle,v110,tools,A,B,0,B,0,0,A,B,0,1,1,AB,,0,0,,,3,36,32,1.83,lost direct success
+muse,open,shuffle_puzzle,v110,memory,A,D,0,D,0,0,A,B,0,1,0,HD,A,0,0,,,4,36,23,2.25,lost direct success
+muse,open,shuffle_puzzle,v110,evolve,A,D,0,D,0,0,A,B,0,1,0,HD,A,0,0,,,4,36,24,2.29,lost direct success
+muse,open,cup_stacking,v111,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,cup_stacking,v111,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,4.54,matches wrong no-video answer
+muse,open,cup_stacking,v111,adaptive,D,B,0,B,0,0,C,C,0,0,0,,,0,0,,,1,12,12,8.27,wrong despite valid input
+muse,open,cup_stacking,v111,dense,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,1.43,matches wrong no-video answer
+muse,open,cup_stacking,v111,python,D,B,0,B,0,0,C,C,0,0,0,,,0,0,crop,1,2,24,22,4.54,wrong despite valid input
+muse,open,cup_stacking,v111,tools,D,C,0,C,0,0,C,C,0,0,1,KH,,0,0,,,3,36,24,4.5,matches wrong no-video answer
+muse,open,cup_stacking,v111,memory,D,B,0,B,0,0,C,C,0,0,0,HK,A,0,0,,,4,36,22,4.6,wrong despite valid input
+muse,open,cup_stacking,v111,evolve,D,B,0,B,0,0,C,C,0,0,0,HK,A,0,0,,,4,36,18,5.67,wrong despite valid input
+muse,open,funnel_ball,v113,blind,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,funnel_ball,v113,direct,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.96,matches wrong no-video answer
+muse,open,funnel_ball,v113,adaptive,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.58,matches wrong no-video answer
+muse,open,funnel_ball,v113,dense,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.62,matches wrong no-video answer
+muse,open,funnel_ball,v113,python,A,B,0,B,0,0,C,C,0,0,0,,,0,0,copied example,1,2,24,20,1.96,wrong despite valid input
+muse,open,funnel_ball,v113,tools,A,B,0,B,0,0,C,C,0,0,0,EA,,0,0,,,3,36,34,1.92,wrong despite valid input
+muse,open,funnel_ball,v113,memory,A,B,0,B,0,0,C,C,0,0,0,GD,A,0,0,,,4,36,23,3.33,wrong despite valid input
+muse,open,funnel_ball,v113,evolve,A,B,0,B,0,0,C,C,0,0,0,DE,A,0,0,,,4,36,23,3.33,wrong despite valid input
+muse,open,numberpad,v115,blind,D,A,0,A,0,0,D,A,0,1,1,,,0,0,,,1,0,0,,no visual input
+muse,open,numberpad,v115,tools,D,B,0,B,0,0,D,A,0,1,0,AB,,0,0,,,3,36,32,2.07,lost direct success
+muse,open,numberpad,v115,memory,D,C,0,C,0,0,D,A,0,1,0,HD,A,0,0,,,4,36,22,2.63,lost direct success
+muse,open,numberpad,v115,evolve,D,C,0,C,0,0,D,A,0,1,0,HD,A,0,0,,,4,36,20,2.67,lost direct success
+muse,open,shuffle_puzzle,v116,blind,D,A,0,A,0,0,B,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,shuffle_puzzle,v116,direct,D,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+muse,open,shuffle_puzzle,v116,adaptive,D,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+muse,open,shuffle_puzzle,v116,dense,D,A,0,A,0,0,B,A,0,0,1,,,0,0,,,1,36,36,0.58,matches wrong no-video answer
+muse,open,shuffle_puzzle,v116,python,D,B,0,B,0,0,B,A,0,0,0,,,0,0,copied example,1,2,24,22,1.79,wrong despite valid input
+muse,open,shuffle_puzzle,v116,tools,D,A,0,A,0,0,B,A,0,0,1,FA,,0,0,,,3,36,34,1.83,matches wrong no-video answer
+muse,open,shuffle_puzzle,v116,memory,D,C,0,C,0,0,B,A,0,0,0,HD,A,0,0,,,4,36,23,1.5,wrong despite valid input
+muse,open,shuffle_puzzle,v116,evolve,D,C,0,C,0,0,B,A,0,0,0,HD,A,0,0,,,4,36,23,2.25,wrong despite valid input
+muse,open,morse,v117,blind,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,morse,v117,direct,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,2.34,matches wrong no-video answer
+muse,open,morse,v117,adaptive,D,B,0,B,0,0,B,B,0,0,1,,,0,0,,,1,12,12,4.27,matches wrong no-video answer
+muse,open,morse,v117,python,D,B,0,B,0,0,B,B,0,0,1,,,0,0,crop,1,2,24,22,2.34,matches wrong no-video answer
+muse,open,morse,v117,tools,D,B,0,B,0,0,B,B,0,0,1,AB,,0,0,,,3,36,32,2.34,matches wrong no-video answer
+muse,open,morse,v117,memory,D,B,0,B,0,0,B,B,0,0,1,LM,A,0,0,,,4,36,34,2.54,matches wrong no-video answer
+muse,open,morse,v117,evolve,D,B,0,B,0,0,B,B,0,0,1,LM,A,0,0,,,4,36,31,2.7,matches wrong no-video answer
+muse,open,keyboard,v118,blind,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,keyboard,v118,direct,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,1.6,matches wrong no-video answer
+muse,open,keyboard,v118,adaptive,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.9,matches wrong no-video answer
+muse,open,keyboard,v118,dense,D,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.5,matches wrong no-video answer
+muse,open,keyboard,v118,python,D,C,0,C,0,0,C,C,0,0,1,,,0,0,copied example,1,2,24,20,1.6,matches wrong no-video answer
+muse,open,keyboard,v118,tools,D,C,0,C,0,0,C,C,0,0,1,BC,,0,0,,,3,36,31,1.6,matches wrong no-video answer
+muse,open,keyboard,v118,memory,D,C,0,C,0,0,C,C,0,0,1,DE,A,0,0,,,4,36,23,2.13,matches wrong no-video answer
+muse,open,keyboard,v118,evolve,D,C,0,C,0,0,C,C,0,0,1,DE,A,0,0,,,4,36,19,2.23,matches wrong no-video answer
+muse,open,numberpad,v119,blind,A,B,0,B,0,0,C,B,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,numberpad,v119,direct,A,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,12,12,1.8,wrong despite valid input
+muse,open,numberpad,v119,adaptive,A,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,12,12,3.27,wrong despite valid input
+muse,open,numberpad,v119,dense,A,C,0,C,0,0,C,B,0,0,0,,,0,0,,,1,36,36,0.57,wrong despite valid input
+muse,open,numberpad,v119,python,A,C,0,C,0,0,C,B,0,0,0,,,0,0,crop,1,2,24,20,1.8,wrong despite valid input
+muse,open,numberpad,v119,tools,A,C,0,C,0,0,C,B,0,0,0,BC,,0,0,,,3,36,31,1.8,wrong despite valid input
+muse,open,numberpad,v119,memory,A,C,0,C,0,0,C,B,0,0,0,HD,A,0,0,,,4,36,21,1.7,wrong despite valid input
+muse,open,numberpad,v119,evolve,A,C,0,C,0,0,C,B,0,0,0,HD,A,0,0,,,4,36,20,2.57,wrong despite valid input
+muse,open,shuffle_puzzle,v122,blind,C,A,0,A,0,0,B,A,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,shuffle_puzzle,v122,direct,C,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,1.83,wrong despite valid input
+muse,open,shuffle_puzzle,v122,adaptive,C,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,12,12,3.33,wrong despite valid input
+muse,open,shuffle_puzzle,v122,dense,C,B,0,B,0,0,B,A,0,0,0,,,0,0,,,1,36,36,0.58,wrong despite valid input
+muse,open,shuffle_puzzle,v122,python,C,B,0,B,0,0,B,A,0,0,0,,,0,0,crop,1,2,24,22,1.79,wrong despite valid input
+muse,open,shuffle_puzzle,v122,tools,C,B,0,B,0,0,B,A,0,0,0,HA,,0,0,,,3,36,33,1.83,wrong despite valid input
+muse,open,morse,v123,blind,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,0,0,,no visual input
+muse,open,morse,v123,direct,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,2.07,matches wrong no-video answer
+muse,open,morse,v123,adaptive,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,12,12,3.77,matches wrong no-video answer
+muse,open,morse,v123,dense,A,C,0,C,0,0,C,C,0,0,1,,,0,0,,,1,36,36,0.67,matches wrong no-video answer
+muse,open,morse,v123,python,A,C,0,C,0,0,C,C,0,0,1,,,0,0,crop,1,2,24,22,2.07,matches wrong no-video answer
+muse,open,morse,v123,tools,A,C,0,C,0,0,C,C,0,0,1,AB,,0,0,,,3,36,31,2.07,matches wrong no-video answer
+muse,open,morse,v123,memory,A,C,0,C,0,0,C,C,0,0,1,LM,A,0,0,,,4,36,34,2.27,matches wrong no-video answer
+muse,open,morse,v123,evolve,A,C,0,C,0,0,C,C,0,0,1,LM,A,0,0,,,4,36,33,2.27,matches wrong no-video answer

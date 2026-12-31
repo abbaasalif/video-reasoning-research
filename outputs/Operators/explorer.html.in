@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<meta name="referrer" content="no-referrer"><title>Qwen · Inspect an operation</title>
+<style>
+:root{--ink:#192d3b;--mid:#4d6474;--faint:#72828d;--border:#d5dfdf;--page:#f2f5f4;--blue:#174d84;--teal:#056d58;--red:#9d3340;--gold:#865000;--a:#146c99;--b:#a95135;font-family:"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--page);font-size:16px;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}a{color:var(--blue);text-underline-offset:.18em}a:hover{color:#116651}button,select{font:inherit;color:inherit;cursor:pointer;max-width:100%;background:white;border:1px solid #b5c6cc;border-radius:6px;padding:.53rem .66rem;line-height:1.2}button:hover,select:hover{background:#f0f8fa;border-color:var(--blue)}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ecac3e;outline-offset:2px}button:disabled{cursor:default;opacity:.46}
+.wrap{max-width:1440px;padding:0 clamp(13px,3vw,50px);margin:auto}header{background:#112d40;color:#fff;padding:25px 0 26px}header a{color:#ceecf9;font-size:.91rem}header a:hover{color:white}.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.tag{font-size:.73rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--teal)}header .tag{color:#90dcca}header h1{font-size:clamp(1.55rem,2.7vw,2.3rem);font-weight:600;letter-spacing:-.03em;line-height:1.17;margin:12px 0 8px}header p{font-size:.97rem;max-width:100ch;color:#d3e3ea}main{padding-top:18px!important}p{line-height:1.48}.muted,.note,small{color:var(--mid)}.note,small{font-size:.84rem}.panel{background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:0 2px 4px #263a4305;padding:clamp(13px,1.48vw,23px);margin:0 0 16px;min-width:0}
+#filters{display:grid;gap:10px 12px;grid-template-columns:1.8fr 1fr 1fr 1.24fr 1.1fr 1.1fr}
+label{font-size:.79rem;font-weight:650;line-height:1.2;display:flex;flex-direction:column;gap:6px;min-width:0;color:var(--mid)}label select{font-weight:500;font-size:.92rem;color:var(--ink);min-height:40px;width:100%;text-overflow:ellipsis}
+#progress{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.step{font-size:.85rem;font-weight:600;padding:8px 11px}.statline{margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}#sceneText{flex:1;min-width:min(100%,270px);font-size:.9rem;color:var(--mid)}
+.grid{display:grid;grid-template-columns:minmax(345px,.95fr) minmax(462px,1.16fr);gap:16px;align-items:start}.grid>div{min-width:0}
+h2{font-size:1.17rem;line-height:1.3;font-weight:650;letter-spacing:-.015em;margin-bottom:10px}.lead{font-size:clamp(1.1rem,1.8vw,1.38rem);line-height:1.32;margin-top:7px;margin-bottom:12px}.subhead{font-size:.92rem;font-weight:650;margin:19px 0 7px}.badge{border-radius:6px;padding:4px 8px;background:#ecf2f6;color:#365369;display:inline-block;font-size:.78rem;font-weight:650;white-space:normal}.frame{position:relative;aspect-ratio:3/2;border:0;padding:0;border-radius:0;background-size:500% 300%;background-color:#263747;background-repeat:no-repeat;overflow:hidden}.frame:hover,.frame[data-current="1"]{outline:3px solid #f8c14c;outline-offset:-3px;z-index:2}.frame span{position:absolute;bottom:2px;right:2px;border-radius:3px;padding:1px 4px;background:#0f1d26d6;color:white;font-size:.67rem;line-height:1.36}
+#frames{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;margin:10px 0 6px}#focus{width:100%;aspect-ratio:3/2;background-size:500% 300%;background-repeat:no-repeat;border-radius:7px;margin:10px 0 4px;background-color:var(--ink)}
+#timing{margin-top:10px}.lane{display:grid;grid-template-columns:2em 1fr;align-items:center;gap:10px;margin:8px 0}.symbol{font:700 1rem ui-monospace,Consolas,monospace;background:#edf3f5;color:var(--a);display:inline-block;text-align:center;border-radius:4px;padding:4px 6px;min-width:1.75em}
+.band{height:14px;position:relative;background:#eef3f4;border-radius:3px}.span{position:absolute;height:100%;border-radius:2px}.pin{position:absolute;top:-5px;height:24px;width:2px;background:#112732;box-shadow:0 0 0 1px #fff}.ticks{margin:0 0 4px calc(2em + 14px);font-size:.75rem;color:var(--mid)}
+.tablewrap{max-width:100%;overflow:auto}table{width:100%;border-collapse:collapse;font-size:.87rem;line-height:1.35}th,td{text-align:left;padding:.61rem .47rem;border-bottom:1px solid #e0e7e9;vertical-align:middle}th{color:var(--mid);font-size:.76rem;font-weight:650}td:first-child,th:first-child{padding-left:.12rem}td:last-child,th:last-child{padding-right:.12rem}#facts td:not(:first-child),#facts th:not(:first-child){text-align:right}.picked{background:#e7f3f2;color:#065d53;font-weight:700}.nameline{margin-top:9px;display:flex;gap:9px;align-items:start;font-size:.87rem;line-height:1.38}.nameline>div{min-width:0}.nameline small{display:block}.answerbox{background:#ecf6f4;border-left:4px solid #057962;padding:12px 14px;border-radius:3px 8px 8px 3px;line-height:1.5}.answerbox div{margin-top:3px;font-size:.9rem}
+.good{color:var(--teal);background:#e1f3ee}.bad{color:var(--red);background:#ffebec}.lucky{color:var(--gold);background:#fff2d8}.plain{background:#edf1f9;color:#465b81}.selected{background:#f1f6fc}.selected td:first-child{border-left:3px solid #1c637c}
+#routes td{font-size:.85rem}.pickRoute{border:0;padding:5px 5px 5px 3px;background:none;text-align:left;font-weight:650;color:var(--blue);font-size:.86rem;line-height:1.25}.pickRoute:hover{text-decoration:underline}.selected .pickRoute{color:#103a69}.rowGroup th{background:#f2f6f7;font-size:.72rem;letter-spacing:.05em;padding:.39rem .44rem;text-transform:uppercase;color:#4a6472}.rowGroup td{padding:0}.mono,code,pre{font-family:ui-monospace,Consolas,"Cascadia Mono",monospace}.mono{white-space:nowrap}.right{text-align:right}
+#traceChoice{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tab{font-size:.83rem;min-height:37px}.tab.active{background:#164965;color:white;border-color:#164965}.databar{height:7px;border-radius:5px;background:#e8eef0;min-width:60px;overflow:hidden}.databar i{height:100%;background:#7b9bae;display:block}.selected .databar i{background:#006f63}#legal td{padding-top:.38rem;padding-bottom:.38rem}#legal td:nth-child(3){width:28%}#legal td:first-child{padding-left:.42rem}#traceIntro{font-size:.9rem;margin-bottom:8px}#traceMeta{margin-top:8px;overflow-wrap:anywhere}
+pre{font-size:.8rem;line-height:1.57;white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f6f6;border-radius:7px;margin:10px 0 0;padding:13px}summary{cursor:pointer;font-weight:620;color:var(--blue);font-size:.9rem;padding:3px 0}details{margin-top:12px}.links{margin:20px 0 0;font-size:.87rem}footer{padding:6px 0 30px}#rightBoxes{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0 6px}#rightBoxes label{flex:1;min-width:133px}#rightBoxes select{font-size:.83rem;min-height:36px}
+@media(max-width:1060px){#filters{grid-template-columns:repeat(3,1fr)}.wrap{padding:0 15px}.grid{grid-template-columns:minmax(310px,.9fr) minmax(440px,1.12fr)}}
+@media(max-width:850px){.grid{display:flex;flex-direction:column;gap:0}.grid>div{width:100%}.panel{padding:16px}#facts{max-width:700px}}
+@media(max-width:560px){.wrap{padding:0 9px}.panel{padding:13px;margin-bottom:11px}header{padding:18px 4px}header p{font-size:.89rem}#filters{grid-template-columns:1fr 1fr;gap:10px}#filters label:first-child{grid-column:1/-1}.tag{font-size:.67rem}.statline{margin-top:10px}.step{padding:9px 9px}#progress{gap:6px}.frame span{font-size:.6rem}th,td{padding:.48rem .25rem}#routes td,.pickRoute,#legal td{font-size:.77rem}.pickRoute{padding-right:2px}.badge{font-size:.7rem;padding:4px 5px}#routes .mono{white-space:normal}#routes th:nth-child(4),#routes td:nth-child(4){display:none}#progress .note{font-size:.78rem}.nameline small{font-size:.78rem}h2{font-size:1.05rem}.rowGroup th{font-size:.68rem}}
+</style></head><body>
+<header><div class="wrap"><div class="flex"><div class="tag">Video reasoning &nbsp; / &nbsp; E38 &nbsp; / &nbsp; Case viewer</div><a href="Findings.html">Read the findings ↗</a></div>
+<h1>Which operation did Qwen choose?</h1><p>Both event IDs are given. Inspect the same question across response formats, then open a method to see the original prompt and token scores.</p></div></header>
+<main class="wrap">
+<div class="panel">
+<div id="filters"><label>Find a pattern<select id="filter"></select></label><label>Recording<select id="code"></select></label>
+<label>Playback<select id="play"><option value="forward">Forward</option><option value="reverse">Reversed</option></select></label>
+<label>Question<select id="word"><option value="short">Short</option><option value="alternate">Rephrased</option><option value="copy">Operation supplied</option><option value="text">Without images</option></select></label>
+<label>Quantity<select id="field"><option value="start">Start</option><option value="end">Finish</option><option value="length">Duration</option><option value="count">Count</option></select></label>
+<label>Comparison<select id="op"></select></label></div>
+<div class="flex statline"><p id="sceneText"></p><div id="progress"><button type="button" class="step" id="prev" aria-label="Previous matching question">← Prev</button><span class="note" id="count"></span><button type="button" class="step" id="next" aria-label="Next matching question">Next →</button></div></div></div>
+<div class="grid"><div>
+<section class="panel" aria-live="polite"><div class="tag" id="queryHead"></div><h2 class="lead" id="question"></h2>
+<div class="answerbox" id="correct"></div><div class="subhead">Numbers supplied to the reader</div>
+<div class="tablewrap"><table id="facts"><thead><tr><th>ID</th><th>Start</th><th>End</th><th>Length</th><th>Count</th></tr></thead><tbody></tbody></table></div><div id="events"></div>
+<p class="note" style="margin-top:12px">Each ID names one action type across objects. Length counts active frames including both endpoints. Gaps are excluded.</p></section>
+<section class="panel"><div class="flex"><h2 id="framesTitle" style="margin:0">What Qwen saw</h2><span class="badge" id="src"></span></div>
+<p class="note" id="framesNote" style="margin-top:8px"></p><div id="frames"></div>
+<div id="timing"></div><div class="ticks flex"><span>0</span><span id="dur"></span><span id="endTick"></span></div>
+<p class="note" id="focusLabel"></p>
+<details id="large"><summary>Enlarge the selected frame</summary><div id="focus"></div><p class="note">The model received the original sampled size of 192 × 128 pixels. Frame numbers and annotations here are for inspection.</p></details>
+<p class="note" id="sourceMeta" style="margin-top:10px"></p></section>
+<section class="panel"><h2>How to read one result</h2><p class="note">An exact operation selects both the intended quantity and the right comparison. A different calculation can select the same ID. The direct answer has no visible operation. The study’s paired score requires both opposite questions to pass.</p><p class="links"><a href="protocol.md">Study plan</a> &nbsp;·&nbsp; <a href="case_notes.csv">Pattern index</a> &nbsp;·&nbsp; <a href="README.md">How to replay</a></p></section></div>
+<div>
+<section class="panel"><div class="flex"><h2 style="margin:0">Same evidence, different decisions</h2><span id="methodCount" class="tag"></span></div>
+<div id="rightBoxes"><label>Letter mapping<select id="map"><option value="A">A · Original</option><option value="B">B · Reassigned</option></select></label><label>Equal scores<select id="priority"><option value="first">First legal choice</option><option value="last">Last legal choice</option></select></label></div>
+<div class="tablewrap"><table id="routes"><thead><tr><th>Method</th><th>Selected</th><th>ID</th><th>Steps</th><th>Result</th></tr></thead><tbody></tbody></table></div>
+<p class="note" id="pickHint" style="margin-top:12px"></p></section>
+<section class="panel" id="trace"><div class="tag">Decision trace</div><h2 id="traceTitle" style="margin-top:6px"></h2><p id="traceIntro"></p><div id="traceChoice"></div>
+<div class="tablewrap"><table id="legal"><thead><tr><th>Token</th><th>Meaning</th><th>Relative score</th><th class="right">Logit</th></tr></thead><tbody></tbody></table></div>
+<p id="traceMeta" class="note"></p><details open><summary>Text sent to Qwen</summary><pre id="prompt"></pre></details><details><summary>Full model input template</summary><pre id="rawPrompt"></pre></details><details><summary>All calls for this question</summary><div id="allCalls" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px"></div></details></section></div>
+</div>
+<footer class="note">Private research sample · Qwen3-VL-2B-Instruct · Video frames and annotations from Google DeepMind, Perception Test, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a>. Images are sampled, resized and optionally reversed. Keep the archive local.</footer>
+</main>
+<script type="application/json" id="dataset"><!--OFFLINE_DATA--></script>
+<script>
+'use strict';
+const D=JSON.parse(document.getElementById('dataset').textContent), $=s=>document.getElementById(s);
+const fields=['start','end','length','count'],ops=['min','max'],pal=['var(--a)','var(--b)'];
+const names={separate:'Separate letters',joint:'Joint letter',plain:'Separate words',q_first:'Quantity first',o_first:'Comparison first',direct:'Direct ID',combined:'Both mappings',marginal:'Marginal choice',q_tree:'Search quantity first',o_tree:'Search comparison first'};
+const details={
+ separate:'Two independent letters select one quantity and one comparison. The interpreter combines them.',
+ joint:'One letter selects a complete operation from eight alternatives.',
+ plain:'Two independent prompts ask for a quantity and for min or max.',
+ q_first:'Qwen chooses a quantity first. Its next choice is conditioned on that word.',
+ o_first:'Qwen chooses min or max first. Its next choice is conditioned on that word.',
+ direct:'Qwen returns an event ID directly. No intermediate calculation is observed.',
+ combined:'Add the two full-program logits for each meaning across maps A and B. Select the largest sum.',
+ marginal:'Sum the probabilities from the joint letter call by quantity and by comparison. Combine their independent maxima.',
+ q_tree:'Score all eight paths starting with the quantity. The selected path has the largest product of legal-token probabilities.',
+ o_tree:'Score all eight paths starting with the comparison. The selected path has the largest product of legal-token probabilities.'};
+const labels={start:['Earlier','Later'],end:['Earlier','Later'],length:['Shorter','Longer'],count:['Fewer','More']};
+const sub={word_q:'Quantity word',word_o:'Comparison word',q_first:'First quantity',o_first:'First comparison',direct:'Direct ID',quantity:'Quantity letter',comparison:'Operator letter',program:'Full operation'};
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const dict=(id,v,t)=>$(id).add(new Option(t,v));
+const nfmt=v=>Number(v).toLocaleString('en-US');const set=(id,t)=>{$(id).textContent=t};const html=(id,t)=>{$(id).innerHTML=t};
+function stepName(slot,full=false){const a=D.plan[slot],p=a[5],book=a[4];return (full&&book!=='words'?book+' · ':'')+(sub[p]||'After '+p.slice(6))}
+const allCodes=Object.keys(D.data),first=allCodes[0],allKeys=[],pool={};
+for(const c of allCodes){dict('code',c,c);D.order.forEach((q,j)=>{const x=c+'/'+q;allKeys.push(x);for(const k of D.data[c].answers[j][1]) (pool[k]??=[]).push(x)})}
+dict('filter','','Every question');
+for(const r of D.filters){if(+r.questions)dict('filter',r.pattern,r.label+' ('+nfmt(r.questions)+')')}
+let key='',record,play,word,q,op,code,request,truth,answers,list,selected='joint',activeRoute,activeStep=0,idx=7,currentIdx=0,available=[],timer=null;
+const allBtn='All questions', typed=(x)=>x.replaceAll(' ',' · ');
+function controls(){
+ code=$('code').value;play=$('play').value;word=$('word').value;q=$('field').value;op=$('op').value;
+ return [code,play,word,q,op].join('/')
+}
+function go(x,keepFilter=true){
+ if(!allKeys.includes(x))x=first+'/forward/short/start/max';
+ if(!keepFilter&&$('filter').value&&!pool[$('filter').value].includes(x))$('filter').value='';
+ key=x;[code,play,word,q,op]=x.split('/');request=[play,word,q,op].join('/');
+ record=D.data[code];answers=record.answers[D.order.indexOf(request)];truth=answers[0];list=answers[2];
+ for(const [k,v]of Object.entries({code,play,word,field:q}))$(k).value=v;
+ $('op').replaceChildren();ops.forEach((v,i)=>dict('op',v,labels[q][i]+' · '+v));$('op').value=op;
+ if(word==='text')$('map').value='A';$('map').disabled=word==='text';
+ const filter=$('filter').value;available=filter?pool[filter]:allKeys;
+ currentIdx=available.indexOf(x);
+ if(currentIdx<0){$('filter').value='';return go(x)}
+ const note=D.filters.find(t=>t.pattern===filter);
+ set('sceneText',note?note.description:'Select any two-event question. The arrows step through matching questions.');
+ set('count',nfmt(currentIdx+1)+' / '+nfmt(available.length));
+ $('prev').disabled=$('next').disabled=available.length<2;
+ if(location.hash!=='#'+key){try{history.replaceState(null,'','#'+key)}catch(e){location.hash=key}}
+ const questionLabels={short:'Short question',alternate:'Rephrased question',text:'Log only',copy:'Copy check'};
+ set('queryHead',code+'    /    '+questionLabels[word]+'    /    '+(play==='reverse'?'Reversed':'Forward'));
+ set('question',record.pair.join(' and ')+' · '+D.qs[request]);
+ present();
+ displayRoutes();
+}
+function reference(){
+ return record.events.map((e,i)=>{
+  let spans=e.spans.map(t=>t.slice());
+  if(play==='reverse')spans=spans.reverse().map(([a,b])=>[record.frames-1-b,record.frames-1-a]);
+  return {...e,spans,start:spans[0][0],end:spans.at(-1)[1],length:spans.reduce((s,t)=>s+t[1]-t[0]+1,0),count:spans.length,shade:pal[i]}
+ })
+}
+const idTag=r=>'<span class="symbol" style="color:'+r.shade+'">'+esc(r.id)+'</span>';
+function present(){
+ const e=reference(),a=e.find(r=>r.id===truth),b=e.find(r=>r.id!==truth);
+ html('correct','<strong>Reference &nbsp; <span class="mono">'+q+' '+op+'</span> &nbsp; → &nbsp; '+esc(truth)+'</strong><div>'+esc(a.id)+' has '+a[q]+', '+(op==='min'?'less':'more')+' than '+esc(b.id)+' at '+b[q]+'.</div>');
+ document.querySelector('#facts tbody').innerHTML=e.map(t=>'<tr><td>'+idTag(t)+'</td>'+fields.map(f=>'<td class="'+(f===q?'picked':'')+'">'+t[f]+'</td>').join('')+'</tr>').join('');
+ html('events',e.map(t=>'<div class="nameline">'+idTag(t)+'<div>'+esc(t.title)+'<small>Frames '+t.spans.map(z=>z.join('–')).join(', ')+'</small></div></div>').join(''));
+ set('src',record.source);set('framesTitle',word==='text'?'Recording for reference':'The 15 sampled frames');
+ set('framesNote',word==='text'?'Qwen saw no images for this control. The log was supplied.':'Read left to right and top to bottom. Select any frame to move the marker. The numbers are playback indices.');
+ set('dur',(record.frames/record.fps).toFixed(1)+' seconds');set('endTick',record.frames-1);
+ set('sourceMeta',(record.camera?'Moving camera':'Fixed camera')+' · '+record.frames+' source frames · '+record.fps.toFixed(2)+' fps. Action names come from the source recording.');
+ draw(idx)
+}
+function shot(k){
+ const orig=play==='reverse'?14-k:k;
+ return {style:"background-image:url('sheets/"+code+".jpg');background-position:"+(orig%5)*25+'% '+Math.floor(orig/5)*50+'%',frame:play==='reverse'?record.frames-1-record.indices[orig]:record.indices[orig],src:record.indices[orig]}
+}
+function draw(k){
+ idx=k;const snap=shot(k);const es=reference(),n=record.frames;
+ html('frames',Array.from({length:15},(_,v)=>{const z=shot(v);return '<button class="frame" type="button" data-frame="'+v+'" data-current="'+(v===k?1:0)+'" aria-pressed="'+(v===k)+'" aria-label="Inspect playback frame '+z.frame+'" style="'+z.style+'"><span>'+z.frame+'</span></button>'}).join(''));
+ html('timing',es.map(t=>'<div class="lane">'+idTag(t)+'<div class="band">'+t.spans.map(([a,b])=>'<span class="span" style="left:'+(100*a/n)+'%;width:'+(100*(b-a+1)/n)+'%;background:'+t.shade+'"></span>').join('')+'<i class="pin" style="left:'+100*(snap.frame+.5)/n+'%"></i></div></div>').join(''));
+ const active=es.filter(t=>t.spans.some(([a,b])=>a<=snap.frame&&b>=snap.frame)).map(t=>t.id);
+ set('focusLabel','Playback frame '+snap.frame+' · Source frame '+snap.src+' · '+(active.length?'Active '+active.join(' and '):'Neither selected type active'));
+ $('focus').setAttribute('style',snap.style);
+}
+function routeKey(r){return D.routes[r[0]]}
+function method(r){return routeKey(r).split('-')[1]}
+function picked(r){const pos=$('priority').value==='last'&&r.length>4?4:1;return {prog:r[pos]<0?'':D.programs[r[pos]],id:r[pos+1],slots:r[pos+2]}}
+function displayRoutes(){
+ let visible=list.filter(r=>['AB','words',$('map').value].includes(routeKey(r).split('-')[0]));
+ let route=visible.find(r=>method(r)===selected)||visible.find(r=>method(r)==='joint')||visible[0];
+ selected=method(route);activeRoute=route;activeStep=0;
+ let groups=[['Letter choices',['separate','joint']],['Plain words',['plain','q_first','o_first']],['Direct response',['direct']],['Additional decoding checks',['combined','marginal','q_tree','o_tree']]];
+ const render=r=>{
+   const p=picked(r),tag=p.prog===q+' '+op?'Exact':p.id!==truth?'Miss':p.prog?'Other operation':'Right ID',color=tag==='Exact'?'good':tag==='Miss'?'bad':tag==='Right ID'?'plain':'lucky';
+   return '<tr class="'+(route===r?'selected':'')+'"><td><button type="button" class="pickRoute" data-route="'+method(r)+'" aria-pressed="'+(route===r)+'">'+names[method(r)]+'</button></td><td class="mono">'+(p.prog||'—')+'</td><td><b>'+esc(p.id)+'</b></td><td>'+p.slots.length+'</td><td><span class="badge '+color+'">'+tag+'</span></td></tr>'
+ };
+ let txt='';
+ for(const [label,ms]of groups){
+    const members=ms.map(m=>visible.find(r=>method(r)===m)).filter(Boolean);if(!members.length)continue;
+    txt+='<tr class="rowGroup"><th colspan="5">'+label+'</th></tr>'+members.map(render).join('')
+ }
+ document.querySelector('#routes tbody').innerHTML=txt;set('methodCount',visible.length+' methods');
+ set('pickHint','Choose a method to inspect its steps. “Other operation” means the right ID came from a different calculation. '+(list.some(x=>x.length>4)?'Changing the tie rule affects at least one path.':''));
+ set('traceTitle',names[selected]);set('traceIntro',details[selected]);
+ trace(picked(activeRoute).slots[0])
+}
+function trace(slot){
+ const path=picked(activeRoute);activeStep=slot;
+ const raw=record.raw[slot], [keyIdx,menuIdx,highIdx,topLogit,tokenCount,...scores]=raw;
+ const opt=D.options[menuIdx],body=D.prompts[keyIdx].map(i=>D.lines[i]).join('\n');
+ const [play1,w1,m,o,b,part]=D.plan[slot];const force=part.startsWith('given_')?part.slice(6):'';
+ const wrapper=D.wrappers[w1==='text'?'0':'15'];
+ const button=(j,full)=>'<button type="button" data-slot="'+j+'" class="tab '+(slot===j?'active':'')+'" aria-pressed="'+(slot===j)+'">'+esc(stepName(j,full))+'</button>';
+ html('traceChoice',path.slots.map(j=>button(j,path.slots.length>1)).join(''));
+ html('allCalls',D.slots[request].map(j=>button(j,true)).join(''));
+ const hi=Math.max(...scores),ii=$('priority').value==='first'?scores.indexOf(hi):scores.lastIndexOf(hi);
+ const menu=Object.fromEntries(body.split('\n').filter(t=>/^[A-H] = /.test(t)).map(t=>t.split(' = ')));
+ const score=s=>Number(s).toFixed(3).replace(/\.?0+$/,'')||'0';
+ const rows=scores.map((s,j)=>{
+   let label=menu[opt[j]]||opt[j].trim();
+   if(part==='direct')label=record.events.find(x=>x.id===opt[j]).title;
+   return '<tr class="'+(ii===j?'selected':'')+'"><td class="mono">'+esc(opt[j].replaceAll(' ','␣'))+'</td><td>'+esc(label)+'</td><td><div class="databar"><i style="width:'+(100*Math.exp(s-hi))+'%"></i></div></td><td class="right mono">'+score(s)+'</td></tr>'
+ }).join('');
+ document.querySelector('#legal tbody').innerHTML=rows;
+ const top=D.tops[highIdx];
+ set('traceMeta','Slot '+slot+' · '+stepName(slot,true)+' · '+tokenCount+' input tokens. Highest unrestricted token '+JSON.stringify(top[1])+' ('+score(topLogit)+'). '+(scores.filter(s=>s===hi).length>1?'Legal scores tie. ':'')+'Bars show exp(score − best score). '+(force?'␣ marks a leading space. ':'')+(path.slots.includes(slot)?'':'This extra probe is outside the selected path.'));
+ set('prompt',body+(force?'\n\nAssistant prefix already supplied\n'+force:''));
+ set('rawPrompt',wrapper[0]+body+wrapper[1]+force)
+}
+$('frames').addEventListener('click',e=>{let b=e.target.closest('[data-frame]');if(b){const keep=e.detail===0;draw(+b.dataset.frame);if(keep)$('frames').children[idx].focus()}});
+$('routes').addEventListener('click',e=>{let b=e.target.closest('[data-route]');if(b){selected=b.dataset.route;displayRoutes();if(e.detail===0)document.querySelector('[data-route="'+selected+'"]').focus();if(innerWidth<700)$('trace').scrollIntoView({block:'start'})}});
+for(const k of ['allCalls','traceChoice'])$(k).addEventListener('click',e=>{const t=e.target.closest('[data-slot]');if(t){trace(+t.dataset.slot);if(e.detail===0)$(k).querySelector('[data-slot="'+activeStep+'"]').focus()}});
+for(const k of ['play','code','field','op','word'])$(k).addEventListener('change',()=>go(controls(),false));
+for(const k of ['priority','map'])$(k).addEventListener('change',displayRoutes);
+$('filter').addEventListener('change',()=>go($('filter').value?pool[$('filter').value][0]:key));
+$('prev').addEventListener('click',()=>go(available[(currentIdx+available.length-1)%available.length]));
+$('next').addEventListener('click',()=>go(available[(currentIdx+1)%available.length]));
+addEventListener('hashchange',()=>go(location.hash.slice(1),false));
+go(location.hash.slice(1));
+</script>
+</body></html>

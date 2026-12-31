@@ -1,0 +1,17 @@
+reader,endpoint,check,excluded,delta_pp
+qwen,exact,equal_cells,0,0.0
+qwen,exact,timing,5,0.0
+qwen,exact,similar,3,0.0
+qwen,exact,union,8,0.0
+qwen,answer_ok,equal_cells,0,2.1990740740740735
+qwen,answer_ok,timing,5,1.8279569892473118
+qwen,answer_ok,similar,3,2.653927813163482
+qwen,answer_ok,union,8,2.192982456140351
+smol,exact,equal_cells,0,0.0
+smol,exact,timing,5,0.0
+smol,exact,similar,3,0.0
+smol,exact,union,8,0.0
+smol,answer_ok,equal_cells,0,-9.953703703703704
+smol,answer_ok,timing,5,-9.56989247311828
+smol,answer_ok,similar,3,-9.766454352441613
+smol,answer_ok,union,8,-9.758771929824562

@@ -1,0 +1,13 @@
+﻿model,first_listed,explicit,n,hits,red_answers
+claude,RED,0,16,13,11
+claude,RED,1,16,14,10
+claude,BLUE,0,16,10,2
+claude,BLUE,1,16,14,6
+gemini,RED,0,16,8,16
+gemini,RED,1,16,9,15
+gemini,BLUE,0,16,11,3
+gemini,BLUE,1,16,13,5
+gpt,RED,0,16,12,12
+gpt,RED,1,16,16,8
+gpt,BLUE,0,16,8,0
+gpt,BLUE,1,16,14,6

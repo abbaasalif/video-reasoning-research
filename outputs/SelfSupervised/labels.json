@@ -1,0 +1,2562 @@
+{
+ "h01": {
+  "query": "after",
+  "pair": "after4",
+  "variant": 0,
+  "pins": [
+   [
+    -0.41222,
+    -0.26533
+   ],
+   [
+    -0.41019,
+    -0.09166
+   ],
+   [
+    -0.42412,
+    0.08083
+   ],
+   [
+    -0.41214,
+    0.26599
+   ],
+   [
+    -0.23088,
+    -0.25872
+   ],
+   [
+    -0.24636,
+    -0.12811
+   ],
+   [
+    -0.22941,
+    -0.0046
+   ],
+   [
+    -0.23665,
+    0.1546
+   ],
+   [
+    -0.23028,
+    0.30692
+   ],
+   [
+    -0.05408,
+    -0.23957
+   ],
+   [
+    -0.05916,
+    -0.08403
+   ],
+   [
+    -0.04305,
+    0.102
+   ],
+   [
+    -0.04263,
+    0.26466
+   ],
+   [
+    0.12852,
+    -0.28234
+   ],
+   [
+    0.12171,
+    -0.15585
+   ],
+   [
+    0.12777,
+    -0.01121
+   ],
+   [
+    0.11953,
+    0.13225
+   ],
+   [
+    0.10921,
+    0.27496
+   ],
+   [
+    0.26419,
+    -0.25947
+   ],
+   [
+    0.27742,
+    -0.07985
+   ],
+   [
+    0.27726,
+    0.06642
+   ],
+   [
+    0.27197,
+    0.23417
+   ]
+  ],
+  "start_y": [
+   -0.26996428074305096,
+   0.04613230954383115,
+   0.24584626339995802,
+   -0.03606786338538285
+  ],
+  "ref": 1,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately AFTER the blue marble?\n(A) yellow\n(B) blue\n(C) red\n(D) white",
+  "choices": [
+   "yellow",
+   "blue",
+   "red",
+   "white"
+  ],
+  "changed": "white",
+  "expected": 2,
+  "answer": "A"
+ },
+ "h02": {
+  "query": "duration",
+  "pair": "duration3",
+  "variant": 1,
+  "pins": [
+   [
+    -0.41417,
+    -0.22047
+   ],
+   [
+    -0.42521,
+    -0.08406
+   ],
+   [
+    -0.41789,
+    0.25753
+   ],
+   [
+    -0.24583,
+    -0.28737
+   ],
+   [
+    -0.24348,
+    -0.15277
+   ],
+   [
+    -0.23927,
+    -0.02797
+   ],
+   [
+    -0.23423,
+    0.1656
+   ],
+   [
+    -0.22684,
+    0.26015
+   ],
+   [
+    -0.04163,
+    -0.21189
+   ],
+   [
+    -0.05007,
+    -0.05404
+   ],
+   [
+    -0.05727,
+    0.06052
+   ],
+   [
+    -0.04535,
+    0.25623
+   ],
+   [
+    0.12566,
+    -0.28382
+   ],
+   [
+    0.11835,
+    -0.14581
+   ],
+   [
+    0.12317,
+    -0.0038
+   ],
+   [
+    0.12456,
+    0.15987
+   ],
+   [
+    0.11144,
+    0.29619
+   ],
+   [
+    0.26755,
+    -0.25833
+   ],
+   [
+    0.28493,
+    -0.06552
+   ],
+   [
+    0.27848,
+    0.0862
+   ]
+  ],
+  "start_y": [
+   -0.03251527526117594,
+   -0.22306086327087882,
+   0.2302951030648188,
+   0.051008507646463
+  ],
+  "ref": 3,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble took the LONGEST time from crossing the first gate to crossing the finish?\n(A) white\n(B) blue\n(C) yellow\n(D) red",
+  "choices": [
+   "white",
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "changed": "red",
+  "expected": 0,
+  "answer": "D"
+ },
+ "h03": {
+  "query": "duration",
+  "pair": "duration4",
+  "variant": 0,
+  "pins": [
+   [
+    -0.42941,
+    -0.23761
+   ],
+   [
+    -0.41961,
+    -0.07221
+   ],
+   [
+    -0.42315,
+    0.07897
+   ],
+   [
+    -0.42739,
+    0.23389
+   ],
+   [
+    -0.23197,
+    -0.27545
+   ],
+   [
+    -0.22975,
+    -0.16208
+   ],
+   [
+    -0.24338,
+    0.00131
+   ],
+   [
+    -0.23748,
+    0.16057
+   ],
+   [
+    -0.24305,
+    0.28534
+   ],
+   [
+    -0.06024,
+    -0.2682
+   ],
+   [
+    -0.04159,
+    -0.08326
+   ],
+   [
+    -0.04326,
+    0.05522
+   ],
+   [
+    -0.05853,
+    0.2523
+   ],
+   [
+    0.11308,
+    -0.26891
+   ],
+   [
+    0.11411,
+    -0.13307
+   ],
+   [
+    0.12587,
+    -0.02382
+   ],
+   [
+    0.10994,
+    0.1273
+   ],
+   [
+    0.12898,
+    0.28556
+   ],
+   [
+    0.28186,
+    -0.26083
+   ],
+   [
+    0.26593,
+    -0.09368
+   ],
+   [
+    0.26691,
+    0.10131
+   ],
+   [
+    0.27231,
+    0.26841
+   ]
+  ],
+  "start_y": [
+   0.28026527159650666,
+   -0.05739973224777015,
+   0.07094390449642803,
+   -0.21496207604876955
+  ],
+  "ref": 2,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble took the LONGEST time from crossing the first gate to crossing the finish?\n(A) red\n(B) yellow\n(C) blue\n(D) white",
+  "choices": [
+   "red",
+   "yellow",
+   "blue",
+   "white"
+  ],
+  "changed": "white",
+  "expected": 3,
+  "answer": "D"
+ },
+ "h04": {
+  "query": "before",
+  "pair": "before1",
+  "variant": 1,
+  "pins": [
+   [
+    -0.42905,
+    -0.23062
+   ],
+   [
+    -0.41198,
+    0.05188
+   ],
+   [
+    -0.42055,
+    0.25243
+   ],
+   [
+    -0.2326,
+    -0.26231
+   ],
+   [
+    -0.23049,
+    -0.01308
+   ],
+   [
+    -0.2339,
+    0.13636
+   ],
+   [
+    -0.24394,
+    0.31086
+   ],
+   [
+    -0.05047,
+    -0.24115
+   ],
+   [
+    -0.05683,
+    -0.07258
+   ],
+   [
+    -0.05094,
+    0.09998
+   ],
+   [
+    -0.04272,
+    0.26098
+   ],
+   [
+    0.12912,
+    -0.28307
+   ],
+   [
+    0.12737,
+    -0.12331
+   ],
+   [
+    0.1106,
+    -0.01939
+   ],
+   [
+    0.12625,
+    0.13438
+   ],
+   [
+    0.1203,
+    0.26835
+   ],
+   [
+    0.2846,
+    -0.23733
+   ],
+   [
+    0.27705,
+    -0.10107
+   ],
+   [
+    0.26538,
+    0.10527
+   ],
+   [
+    0.27966,
+    0.21351
+   ]
+  ],
+  "start_y": [
+   -0.06201612009666796,
+   -0.21294319766613792,
+   0.2189213824990292,
+   0.08685813865261824
+  ],
+  "ref": 0,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately BEFORE the red marble?\n(A) yellow\n(B) blue\n(C) white\n(D) red",
+  "choices": [
+   "yellow",
+   "blue",
+   "white",
+   "red"
+  ],
+  "changed": "white",
+  "expected": 1,
+  "answer": "B"
+ },
+ "h05": {
+  "query": "before",
+  "pair": "before1",
+  "variant": 0,
+  "pins": [
+   [
+    -0.42905,
+    -0.23062
+   ],
+   [
+    -0.41198,
+    0.05188
+   ],
+   [
+    -0.42055,
+    0.25243
+   ],
+   [
+    -0.2326,
+    -0.26231
+   ],
+   [
+    -0.23049,
+    -0.01308
+   ],
+   [
+    -0.2339,
+    0.13636
+   ],
+   [
+    -0.24394,
+    0.31086
+   ],
+   [
+    -0.05047,
+    -0.24115
+   ],
+   [
+    -0.05683,
+    -0.07258
+   ],
+   [
+    -0.05094,
+    0.09998
+   ],
+   [
+    -0.04272,
+    0.26098
+   ],
+   [
+    0.12912,
+    -0.28307
+   ],
+   [
+    0.12737,
+    -0.12331
+   ],
+   [
+    0.1106,
+    -0.01939
+   ],
+   [
+    0.12625,
+    0.13438
+   ],
+   [
+    0.1203,
+    0.26835
+   ],
+   [
+    0.2846,
+    -0.23733
+   ],
+   [
+    0.27705,
+    -0.10107
+   ],
+   [
+    0.26538,
+    0.10527
+   ],
+   [
+    0.27966,
+    0.21351
+   ]
+  ],
+  "start_y": [
+   -0.06201612009666796,
+   -0.21294319766613792,
+   0.2189213824990292,
+   0.11885813865261824
+  ],
+  "ref": 0,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately BEFORE the red marble?\n(A) yellow\n(B) blue\n(C) white\n(D) red",
+  "choices": [
+   "yellow",
+   "blue",
+   "white",
+   "red"
+  ],
+  "changed": "white",
+  "expected": 3,
+  "answer": "C"
+ },
+ "h06": {
+  "query": "before",
+  "pair": "before4",
+  "variant": 1,
+  "pins": [
+   [
+    -0.42921,
+    -0.2453
+   ],
+   [
+    -0.41847,
+    -0.06417
+   ],
+   [
+    -0.42162,
+    0.07138
+   ],
+   [
+    -0.42565,
+    0.24446
+   ],
+   [
+    -0.23376,
+    -0.11636
+   ],
+   [
+    -0.22621,
+    0.27901
+   ],
+   [
+    -0.05011,
+    -0.26087
+   ],
+   [
+    -0.05849,
+    -0.06356
+   ],
+   [
+    -0.06263,
+    0.08033
+   ],
+   [
+    -0.05992,
+    0.23142
+   ],
+   [
+    0.12565,
+    -0.26238
+   ],
+   [
+    0.11838,
+    -0.14816
+   ],
+   [
+    0.11451,
+    -0.02746
+   ],
+   [
+    0.11081,
+    0.16557
+   ],
+   [
+    0.1138,
+    0.27956
+   ],
+   [
+    0.27491,
+    -0.21737
+   ],
+   [
+    0.26658,
+    -0.06883
+   ],
+   [
+    0.27758,
+    0.05696
+   ],
+   [
+    0.2845,
+    0.2486
+   ]
+  ],
+  "start_y": [
+   0.261108904623667,
+   0.05072086436410758,
+   -0.22766240456731487,
+   -0.06272509650507843
+  ],
+  "ref": 1,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately BEFORE the blue marble?\n(A) blue\n(B) yellow\n(C) red\n(D) white",
+  "choices": [
+   "blue",
+   "yellow",
+   "red",
+   "white"
+  ],
+  "changed": "white",
+  "expected": 0,
+  "answer": "C"
+ },
+ "h07": {
+  "query": "duration",
+  "pair": "duration1",
+  "variant": 0,
+  "pins": [
+   [
+    -0.42632,
+    -0.24411
+   ],
+   [
+    -0.41028,
+    -0.08758
+   ],
+   [
+    -0.41751,
+    0.10792
+   ],
+   [
+    -0.23926,
+    -0.28928
+   ],
+   [
+    -0.23485,
+    -0.17024
+   ],
+   [
+    -0.24587,
+    0.02217
+   ],
+   [
+    -0.22879,
+    0.1229
+   ],
+   [
+    -0.23864,
+    0.2894
+   ],
+   [
+    -0.04262,
+    -0.23966
+   ],
+   [
+    -0.04336,
+    -0.10433
+   ],
+   [
+    -0.04123,
+    0.05472
+   ],
+   [
+    -0.0596,
+    0.21472
+   ],
+   [
+    0.11288,
+    -0.28956
+   ],
+   [
+    0.11704,
+    -0.1702
+   ],
+   [
+    0.11441,
+    0.00328
+   ],
+   [
+    0.11045,
+    0.11948
+   ],
+   [
+    0.11064,
+    0.28441
+   ],
+   [
+    0.26492,
+    -0.22368
+   ],
+   [
+    0.28379,
+    -0.05979
+   ],
+   [
+    0.28241,
+    0.06703
+   ],
+   [
+    0.27011,
+    0.25174
+   ]
+  ],
+  "start_y": [
+   -0.06732161548315142,
+   0.06120081267074302,
+   -0.2832190484533795,
+   0.2612987272470966
+  ],
+  "ref": 3,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble took the LONGEST time from crossing the first gate to crossing the finish?\n(A) white\n(B) blue\n(C) yellow\n(D) red",
+  "choices": [
+   "white",
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "changed": "blue",
+  "expected": 1,
+  "answer": "B"
+ },
+ "h08": {
+  "query": "after",
+  "pair": "after4",
+  "variant": 1,
+  "pins": [
+   [
+    -0.41222,
+    -0.26533
+   ],
+   [
+    -0.41019,
+    -0.09166
+   ],
+   [
+    -0.42412,
+    0.08083
+   ],
+   [
+    -0.41214,
+    0.26599
+   ],
+   [
+    -0.23088,
+    -0.25872
+   ],
+   [
+    -0.24636,
+    -0.12811
+   ],
+   [
+    -0.22941,
+    -0.0046
+   ],
+   [
+    -0.23665,
+    0.1546
+   ],
+   [
+    -0.23028,
+    0.30692
+   ],
+   [
+    -0.05408,
+    -0.23957
+   ],
+   [
+    -0.05916,
+    -0.08403
+   ],
+   [
+    -0.04305,
+    0.102
+   ],
+   [
+    -0.04263,
+    0.26466
+   ],
+   [
+    0.12852,
+    -0.28234
+   ],
+   [
+    0.12171,
+    -0.15585
+   ],
+   [
+    0.12777,
+    -0.01121
+   ],
+   [
+    0.11953,
+    0.13225
+   ],
+   [
+    0.10921,
+    0.27496
+   ],
+   [
+    0.26419,
+    -0.25947
+   ],
+   [
+    0.27742,
+    -0.07985
+   ],
+   [
+    0.27726,
+    0.06642
+   ],
+   [
+    0.27197,
+    0.23417
+   ]
+  ],
+  "start_y": [
+   -0.26996428074305096,
+   0.04613230954383115,
+   0.24584626339995802,
+   -0.02006786338538285
+  ],
+  "ref": 1,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately AFTER the blue marble?\n(A) yellow\n(B) blue\n(C) red\n(D) white",
+  "choices": [
+   "yellow",
+   "blue",
+   "red",
+   "white"
+  ],
+  "changed": "white",
+  "expected": 3,
+  "answer": "D"
+ },
+ "h09": {
+  "query": "before",
+  "pair": "before4",
+  "variant": 0,
+  "pins": [
+   [
+    -0.42921,
+    -0.2453
+   ],
+   [
+    -0.41847,
+    -0.06417
+   ],
+   [
+    -0.42162,
+    0.07138
+   ],
+   [
+    -0.42565,
+    0.24446
+   ],
+   [
+    -0.23376,
+    -0.11636
+   ],
+   [
+    -0.22621,
+    0.27901
+   ],
+   [
+    -0.05011,
+    -0.26087
+   ],
+   [
+    -0.05849,
+    -0.06356
+   ],
+   [
+    -0.06263,
+    0.08033
+   ],
+   [
+    -0.05992,
+    0.23142
+   ],
+   [
+    0.12565,
+    -0.26238
+   ],
+   [
+    0.11838,
+    -0.14816
+   ],
+   [
+    0.11451,
+    -0.02746
+   ],
+   [
+    0.11081,
+    0.16557
+   ],
+   [
+    0.1138,
+    0.27956
+   ],
+   [
+    0.27491,
+    -0.21737
+   ],
+   [
+    0.26658,
+    -0.06883
+   ],
+   [
+    0.27758,
+    0.05696
+   ],
+   [
+    0.2845,
+    0.2486
+   ]
+  ],
+  "start_y": [
+   0.261108904623667,
+   0.05072086436410758,
+   -0.22766240456731487,
+   -0.10272509650507844
+  ],
+  "ref": 1,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately BEFORE the blue marble?\n(A) blue\n(B) yellow\n(C) red\n(D) white",
+  "choices": [
+   "blue",
+   "yellow",
+   "red",
+   "white"
+  ],
+  "changed": "white",
+  "expected": 3,
+  "answer": "D"
+ },
+ "h10": {
+  "query": "after",
+  "pair": "after2",
+  "variant": 1,
+  "pins": [
+   [
+    -0.4266,
+    -0.23168
+   ],
+   [
+    -0.42689,
+    -0.06417
+   ],
+   [
+    -0.41423,
+    0.09898
+   ],
+   [
+    -0.41322,
+    0.22595
+   ],
+   [
+    -0.23733,
+    -0.28884
+   ],
+   [
+    -0.2367,
+    -0.12439
+   ],
+   [
+    -0.23943,
+    0.00825
+   ],
+   [
+    -0.23935,
+    0.14921
+   ],
+   [
+    -0.24184,
+    0.31053
+   ],
+   [
+    -0.04728,
+    -0.10344
+   ],
+   [
+    -0.05019,
+    0.05977
+   ],
+   [
+    -0.0469,
+    0.2549
+   ],
+   [
+    0.12399,
+    -0.28848
+   ],
+   [
+    0.11933,
+    -0.1523
+   ],
+   [
+    0.12289,
+    -0.01618
+   ],
+   [
+    0.116,
+    0.12784
+   ],
+   [
+    0.11506,
+    0.30132
+   ],
+   [
+    0.27964,
+    -0.24254
+   ],
+   [
+    0.27472,
+    -0.05859
+   ],
+   [
+    0.27445,
+    0.10824
+   ],
+   [
+    0.27409,
+    0.24099
+   ]
+  ],
+  "start_y": [
+   -0.20245128221430608,
+   0.26182410363522307,
+   0.04097520124607692,
+   -0.029402137344289085
+  ],
+  "ref": 2,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately AFTER the yellow marble?\n(A) white\n(B) blue\n(C) red\n(D) yellow",
+  "choices": [
+   "white",
+   "blue",
+   "red",
+   "yellow"
+  ],
+  "changed": "white",
+  "expected": 1,
+  "answer": "B"
+ },
+ "h11": {
+  "query": "after",
+  "pair": "after1",
+  "variant": 0,
+  "pins": [
+   [
+    -0.41425,
+    -0.05246
+   ],
+   [
+    -0.4168,
+    0.22296
+   ],
+   [
+    -0.22902,
+    -0.27972
+   ],
+   [
+    -0.23841,
+    -0.15966
+   ],
+   [
+    -0.22961,
+    -0.02214
+   ],
+   [
+    -0.23113,
+    0.14743
+   ],
+   [
+    -0.2371,
+    0.28825
+   ],
+   [
+    -0.0472,
+    -0.25037
+   ],
+   [
+    -0.04795,
+    -0.07366
+   ],
+   [
+    -0.05497,
+    0.1
+   ],
+   [
+    -0.05189,
+    0.22863
+   ],
+   [
+    0.11294,
+    -0.26127
+   ],
+   [
+    0.10868,
+    -0.13064
+   ],
+   [
+    0.10978,
+    -0.02436
+   ],
+   [
+    0.1104,
+    0.14781
+   ],
+   [
+    0.11785,
+    0.2976
+   ],
+   [
+    0.27167,
+    -0.25199
+   ],
+   [
+    0.28368,
+    -0.07125
+   ],
+   [
+    0.27747,
+    0.06115
+   ],
+   [
+    0.28222,
+    0.23804
+   ]
+  ],
+  "start_y": [
+   -0.24525185686572867,
+   0.21621169258671408,
+   0.09937406994716684,
+   -0.07581802276430072
+  ],
+  "ref": 2,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately AFTER the yellow marble?\n(A) red\n(B) yellow\n(C) white\n(D) blue",
+  "choices": [
+   "red",
+   "yellow",
+   "white",
+   "blue"
+  ],
+  "changed": "white",
+  "expected": 1,
+  "answer": "D"
+ },
+ "h12": {
+  "query": "duration",
+  "pair": "duration4",
+  "variant": 1,
+  "pins": [
+   [
+    -0.42941,
+    -0.23761
+   ],
+   [
+    -0.41961,
+    -0.07221
+   ],
+   [
+    -0.42315,
+    0.07897
+   ],
+   [
+    -0.42739,
+    0.23389
+   ],
+   [
+    -0.23197,
+    -0.27545
+   ],
+   [
+    -0.22975,
+    -0.16208
+   ],
+   [
+    -0.24338,
+    0.00131
+   ],
+   [
+    -0.23748,
+    0.16057
+   ],
+   [
+    -0.24305,
+    0.28534
+   ],
+   [
+    -0.06024,
+    -0.2682
+   ],
+   [
+    -0.04159,
+    -0.08326
+   ],
+   [
+    -0.04326,
+    0.05522
+   ],
+   [
+    -0.05853,
+    0.2523
+   ],
+   [
+    0.11308,
+    -0.26891
+   ],
+   [
+    0.11411,
+    -0.13307
+   ],
+   [
+    0.12587,
+    -0.02382
+   ],
+   [
+    0.10994,
+    0.1273
+   ],
+   [
+    0.12898,
+    0.28556
+   ],
+   [
+    0.28186,
+    -0.26083
+   ],
+   [
+    0.26593,
+    -0.09368
+   ],
+   [
+    0.26691,
+    0.10131
+   ],
+   [
+    0.27231,
+    0.26841
+   ]
+  ],
+  "start_y": [
+   0.28026527159650666,
+   -0.05739973224777015,
+   0.07094390449642803,
+   -0.18296207604876952
+  ],
+  "ref": 2,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble took the LONGEST time from crossing the first gate to crossing the finish?\n(A) red\n(B) yellow\n(C) blue\n(D) white",
+  "choices": [
+   "red",
+   "yellow",
+   "blue",
+   "white"
+  ],
+  "changed": "white",
+  "expected": 2,
+  "answer": "B"
+ },
+ "h13": {
+  "query": "after",
+  "pair": "after1",
+  "variant": 1,
+  "pins": [
+   [
+    -0.41425,
+    -0.05246
+   ],
+   [
+    -0.4168,
+    0.22296
+   ],
+   [
+    -0.22902,
+    -0.27972
+   ],
+   [
+    -0.23841,
+    -0.15966
+   ],
+   [
+    -0.22961,
+    -0.02214
+   ],
+   [
+    -0.23113,
+    0.14743
+   ],
+   [
+    -0.2371,
+    0.28825
+   ],
+   [
+    -0.0472,
+    -0.25037
+   ],
+   [
+    -0.04795,
+    -0.07366
+   ],
+   [
+    -0.05497,
+    0.1
+   ],
+   [
+    -0.05189,
+    0.22863
+   ],
+   [
+    0.11294,
+    -0.26127
+   ],
+   [
+    0.10868,
+    -0.13064
+   ],
+   [
+    0.10978,
+    -0.02436
+   ],
+   [
+    0.1104,
+    0.14781
+   ],
+   [
+    0.11785,
+    0.2976
+   ],
+   [
+    0.27167,
+    -0.25199
+   ],
+   [
+    0.28368,
+    -0.07125
+   ],
+   [
+    0.27747,
+    0.06115
+   ],
+   [
+    0.28222,
+    0.23804
+   ]
+  ],
+  "start_y": [
+   -0.24525185686572867,
+   0.21621169258671408,
+   0.09937406994716684,
+   -0.059818022764300725
+  ],
+  "ref": 2,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately AFTER the yellow marble?\n(A) red\n(B) yellow\n(C) white\n(D) blue",
+  "choices": [
+   "red",
+   "yellow",
+   "white",
+   "blue"
+  ],
+  "changed": "white",
+  "expected": 3,
+  "answer": "C"
+ },
+ "h14": {
+  "query": "after",
+  "pair": "after3",
+  "variant": 1,
+  "pins": [
+   [
+    -0.41052,
+    -0.24303
+   ],
+   [
+    -0.42281,
+    -0.06233
+   ],
+   [
+    -0.42972,
+    0.09868
+   ],
+   [
+    -0.40988,
+    0.23902
+   ],
+   [
+    -0.23855,
+    -0.30754
+   ],
+   [
+    -0.2309,
+    -0.13765
+   ],
+   [
+    -0.22599,
+    0.02839
+   ],
+   [
+    -0.23648,
+    0.1347
+   ],
+   [
+    -0.236,
+    0.27311
+   ],
+   [
+    -0.05036,
+    -0.26402
+   ],
+   [
+    -0.06246,
+    -0.09517
+   ],
+   [
+    -0.0525,
+    0.06444
+   ],
+   [
+    -0.04735,
+    0.25191
+   ],
+   [
+    0.12914,
+    -0.27931
+   ],
+   [
+    0.11943,
+    -0.12468
+   ],
+   [
+    0.1096,
+    0.0244
+   ],
+   [
+    0.10813,
+    0.12373
+   ],
+   [
+    0.11207,
+    0.26876
+   ],
+   [
+    0.26667,
+    -0.23209
+   ],
+   [
+    0.28447,
+    -0.06729
+   ],
+   [
+    0.28377,
+    0.09699
+   ],
+   [
+    0.27563,
+    0.254
+   ]
+  ],
+  "start_y": [
+   -0.08272609051862367,
+   0.27013987736370787,
+   0.0506481571590377,
+   -0.2814350773833904
+  ],
+  "ref": 1,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately AFTER the blue marble?\n(A) white\n(B) red\n(C) yellow\n(D) blue",
+  "choices": [
+   "white",
+   "red",
+   "yellow",
+   "blue"
+  ],
+  "changed": "white",
+  "expected": 3,
+  "answer": "A"
+ },
+ "h15": {
+  "query": "after",
+  "pair": "after3",
+  "variant": 0,
+  "pins": [
+   [
+    -0.41052,
+    -0.24303
+   ],
+   [
+    -0.42281,
+    -0.06233
+   ],
+   [
+    -0.42972,
+    0.09868
+   ],
+   [
+    -0.40988,
+    0.23902
+   ],
+   [
+    -0.23855,
+    -0.30754
+   ],
+   [
+    -0.2309,
+    -0.13765
+   ],
+   [
+    -0.22599,
+    0.02839
+   ],
+   [
+    -0.23648,
+    0.1347
+   ],
+   [
+    -0.236,
+    0.27311
+   ],
+   [
+    -0.05036,
+    -0.26402
+   ],
+   [
+    -0.06246,
+    -0.09517
+   ],
+   [
+    -0.0525,
+    0.06444
+   ],
+   [
+    -0.04735,
+    0.25191
+   ],
+   [
+    0.12914,
+    -0.27931
+   ],
+   [
+    0.11943,
+    -0.12468
+   ],
+   [
+    0.1096,
+    0.0244
+   ],
+   [
+    0.10813,
+    0.12373
+   ],
+   [
+    0.11207,
+    0.26876
+   ],
+   [
+    0.26667,
+    -0.23209
+   ],
+   [
+    0.28447,
+    -0.06729
+   ],
+   [
+    0.28377,
+    0.09699
+   ],
+   [
+    0.27563,
+    0.254
+   ]
+  ],
+  "start_y": [
+   -0.08272609051862367,
+   0.27013987736370787,
+   0.0506481571590377,
+   -0.29743507738339037
+  ],
+  "ref": 1,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately AFTER the blue marble?\n(A) white\n(B) red\n(C) yellow\n(D) blue",
+  "choices": [
+   "white",
+   "red",
+   "yellow",
+   "blue"
+  ],
+  "changed": "white",
+  "expected": 0,
+  "answer": "B"
+ },
+ "h16": {
+  "query": "duration",
+  "pair": "duration1",
+  "variant": 1,
+  "pins": [
+   [
+    -0.42632,
+    -0.24411
+   ],
+   [
+    -0.41028,
+    -0.08758
+   ],
+   [
+    -0.41751,
+    0.10792
+   ],
+   [
+    -0.23926,
+    -0.28928
+   ],
+   [
+    -0.23485,
+    -0.17024
+   ],
+   [
+    -0.24587,
+    0.02217
+   ],
+   [
+    -0.22879,
+    0.1229
+   ],
+   [
+    -0.23864,
+    0.2894
+   ],
+   [
+    -0.04262,
+    -0.23966
+   ],
+   [
+    -0.04336,
+    -0.10433
+   ],
+   [
+    -0.04123,
+    0.05472
+   ],
+   [
+    -0.0596,
+    0.21472
+   ],
+   [
+    0.11288,
+    -0.28956
+   ],
+   [
+    0.11704,
+    -0.1702
+   ],
+   [
+    0.11441,
+    0.00328
+   ],
+   [
+    0.11045,
+    0.11948
+   ],
+   [
+    0.11064,
+    0.28441
+   ],
+   [
+    0.26492,
+    -0.22368
+   ],
+   [
+    0.28379,
+    -0.05979
+   ],
+   [
+    0.28241,
+    0.06703
+   ],
+   [
+    0.27011,
+    0.25174
+   ]
+  ],
+  "start_y": [
+   -0.06732161548315142,
+   0.08520081267074302,
+   -0.2832190484533795,
+   0.2612987272470966
+  ],
+  "ref": 3,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble took the LONGEST time from crossing the first gate to crossing the finish?\n(A) white\n(B) blue\n(C) yellow\n(D) red",
+  "choices": [
+   "white",
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "changed": "blue",
+  "expected": 2,
+  "answer": "C"
+ },
+ "h17": {
+  "query": "before",
+  "pair": "before2",
+  "variant": 0,
+  "pins": [
+   [
+    -0.41224,
+    -0.25211
+   ],
+   [
+    -0.41414,
+    -0.07837
+   ],
+   [
+    -0.40842,
+    0.05689
+   ],
+   [
+    -0.4181,
+    0.21628
+   ],
+   [
+    -0.23095,
+    -0.26261
+   ],
+   [
+    -0.23412,
+    -0.00355
+   ],
+   [
+    -0.23881,
+    0.14839
+   ],
+   [
+    -0.2301,
+    0.30116
+   ],
+   [
+    -0.05998,
+    -0.2478
+   ],
+   [
+    -0.05295,
+    -0.09325
+   ],
+   [
+    -0.05267,
+    0.08318
+   ],
+   [
+    -0.05964,
+    0.215
+   ],
+   [
+    0.12205,
+    -0.26368
+   ],
+   [
+    0.11865,
+    -0.12893
+   ],
+   [
+    0.12735,
+    -0.00327
+   ],
+   [
+    0.12001,
+    0.16514
+   ],
+   [
+    0.10839,
+    0.2693
+   ],
+   [
+    0.27895,
+    -0.23128
+   ],
+   [
+    0.27545,
+    -0.07713
+   ],
+   [
+    0.28567,
+    0.0979
+   ],
+   [
+    0.26612,
+    0.22924
+   ]
+  ],
+  "start_y": [
+   -0.2483769480708728,
+   0.043057513838100886,
+   0.27214055061372777,
+   -0.1221853514842546
+  ],
+  "ref": 0,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately BEFORE the red marble?\n(A) white\n(B) blue\n(C) yellow\n(D) red",
+  "choices": [
+   "white",
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "changed": "blue",
+  "expected": 1,
+  "answer": "B"
+ },
+ "h18": {
+  "query": "before",
+  "pair": "before2",
+  "variant": 1,
+  "pins": [
+   [
+    -0.41224,
+    -0.25211
+   ],
+   [
+    -0.41414,
+    -0.07837
+   ],
+   [
+    -0.40842,
+    0.05689
+   ],
+   [
+    -0.4181,
+    0.21628
+   ],
+   [
+    -0.23095,
+    -0.26261
+   ],
+   [
+    -0.23412,
+    -0.00355
+   ],
+   [
+    -0.23881,
+    0.14839
+   ],
+   [
+    -0.2301,
+    0.30116
+   ],
+   [
+    -0.05998,
+    -0.2478
+   ],
+   [
+    -0.05295,
+    -0.09325
+   ],
+   [
+    -0.05267,
+    0.08318
+   ],
+   [
+    -0.05964,
+    0.215
+   ],
+   [
+    0.12205,
+    -0.26368
+   ],
+   [
+    0.11865,
+    -0.12893
+   ],
+   [
+    0.12735,
+    -0.00327
+   ],
+   [
+    0.12001,
+    0.16514
+   ],
+   [
+    0.10839,
+    0.2693
+   ],
+   [
+    0.27895,
+    -0.23128
+   ],
+   [
+    0.27545,
+    -0.07713
+   ],
+   [
+    0.28567,
+    0.0979
+   ],
+   [
+    0.26612,
+    0.22924
+   ]
+  ],
+  "start_y": [
+   -0.2483769480708728,
+   0.09105751383810089,
+   0.27214055061372777,
+   -0.1221853514842546
+  ],
+  "ref": 0,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately BEFORE the red marble?\n(A) white\n(B) blue\n(C) yellow\n(D) red",
+  "choices": [
+   "white",
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "changed": "blue",
+  "expected": 3,
+  "answer": "A"
+ },
+ "h19": {
+  "query": "before",
+  "pair": "before3",
+  "variant": 1,
+  "pins": [
+   [
+    -0.42742,
+    -0.23577
+   ],
+   [
+    -0.40954,
+    -0.06461
+   ],
+   [
+    -0.42945,
+    0.09339
+   ],
+   [
+    -0.40849,
+    0.24661
+   ],
+   [
+    -0.22937,
+    -0.29086
+   ],
+   [
+    -0.23684,
+    0.16553
+   ],
+   [
+    -0.22573,
+    0.31211
+   ],
+   [
+    -0.04403,
+    -0.24941
+   ],
+   [
+    -0.05786,
+    -0.09517
+   ],
+   [
+    -0.04209,
+    0.08033
+   ],
+   [
+    -0.04879,
+    0.25575
+   ],
+   [
+    0.11938,
+    -0.2702
+   ],
+   [
+    0.12211,
+    -0.1554
+   ],
+   [
+    0.11624,
+    0.01767
+   ],
+   [
+    0.11657,
+    0.15337
+   ],
+   [
+    0.12593,
+    0.29012
+   ],
+   [
+    0.27966,
+    -0.24921
+   ],
+   [
+    0.27373,
+    -0.05318
+   ],
+   [
+    0.26831,
+    0.08407
+   ],
+   [
+    0.26457,
+    0.22128
+   ]
+  ],
+  "start_y": [
+   0.06618951581274805,
+   0.21952443126184895,
+   -0.05126097941437868,
+   -0.19673664417939019
+  ],
+  "ref": 0,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately BEFORE the red marble?\n(A) yellow\n(B) red\n(C) blue\n(D) white",
+  "choices": [
+   "yellow",
+   "red",
+   "blue",
+   "white"
+  ],
+  "changed": "red",
+  "expected": 3,
+  "answer": "D"
+ },
+ "h20": {
+  "query": "duration",
+  "pair": "duration2",
+  "variant": 1,
+  "pins": [
+   [
+    -0.42716,
+    -0.22054
+   ],
+   [
+    -0.41574,
+    -0.08593
+   ],
+   [
+    -0.42419,
+    0.05817
+   ],
+   [
+    -0.42324,
+    0.22393
+   ],
+   [
+    -0.23948,
+    -0.30965
+   ],
+   [
+    -0.23984,
+    -0.17024
+   ],
+   [
+    -0.24123,
+    0.01564
+   ],
+   [
+    -0.24498,
+    0.13539
+   ],
+   [
+    -0.04428,
+    -0.26756
+   ],
+   [
+    -0.0433,
+    -0.08128
+   ],
+   [
+    -0.0419,
+    0.25858
+   ],
+   [
+    0.1154,
+    -0.28355
+   ],
+   [
+    0.11883,
+    -0.15937
+   ],
+   [
+    0.12664,
+    -0.02668
+   ],
+   [
+    0.1263,
+    0.17155
+   ],
+   [
+    0.12494,
+    0.25898
+   ],
+   [
+    0.26492,
+    -0.2453
+   ],
+   [
+    0.27946,
+    -0.05725
+   ],
+   [
+    0.28087,
+    0.0689
+   ],
+   [
+    0.27729,
+    0.23097
+   ]
+  ],
+  "start_y": [
+   -0.20724202123208227,
+   -0.11690078873193585,
+   0.21943763128296653,
+   0.08998923695453022
+  ],
+  "ref": 1,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble took the LONGEST time from crossing the first gate to crossing the finish?\n(A) yellow\n(B) white\n(C) blue\n(D) red",
+  "choices": [
+   "yellow",
+   "white",
+   "blue",
+   "red"
+  ],
+  "changed": "red",
+  "expected": 2,
+  "answer": "A"
+ },
+ "h21": {
+  "query": "duration",
+  "pair": "duration2",
+  "variant": 0,
+  "pins": [
+   [
+    -0.42716,
+    -0.22054
+   ],
+   [
+    -0.41574,
+    -0.08593
+   ],
+   [
+    -0.42419,
+    0.05817
+   ],
+   [
+    -0.42324,
+    0.22393
+   ],
+   [
+    -0.23948,
+    -0.30965
+   ],
+   [
+    -0.23984,
+    -0.17024
+   ],
+   [
+    -0.24123,
+    0.01564
+   ],
+   [
+    -0.24498,
+    0.13539
+   ],
+   [
+    -0.04428,
+    -0.26756
+   ],
+   [
+    -0.0433,
+    -0.08128
+   ],
+   [
+    -0.0419,
+    0.25858
+   ],
+   [
+    0.1154,
+    -0.28355
+   ],
+   [
+    0.11883,
+    -0.15937
+   ],
+   [
+    0.12664,
+    -0.02668
+   ],
+   [
+    0.1263,
+    0.17155
+   ],
+   [
+    0.12494,
+    0.25898
+   ],
+   [
+    0.26492,
+    -0.2453
+   ],
+   [
+    0.27946,
+    -0.05725
+   ],
+   [
+    0.28087,
+    0.0689
+   ],
+   [
+    0.27729,
+    0.23097
+   ]
+  ],
+  "start_y": [
+   -0.2552420212320823,
+   -0.11690078873193585,
+   0.21943763128296653,
+   0.08998923695453022
+  ],
+  "ref": 1,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble took the LONGEST time from crossing the first gate to crossing the finish?\n(A) yellow\n(B) white\n(C) blue\n(D) red",
+  "choices": [
+   "yellow",
+   "white",
+   "blue",
+   "red"
+  ],
+  "changed": "red",
+  "expected": 1,
+  "answer": "C"
+ },
+ "h22": {
+  "query": "after",
+  "pair": "after2",
+  "variant": 0,
+  "pins": [
+   [
+    -0.4266,
+    -0.23168
+   ],
+   [
+    -0.42689,
+    -0.06417
+   ],
+   [
+    -0.41423,
+    0.09898
+   ],
+   [
+    -0.41322,
+    0.22595
+   ],
+   [
+    -0.23733,
+    -0.28884
+   ],
+   [
+    -0.2367,
+    -0.12439
+   ],
+   [
+    -0.23943,
+    0.00825
+   ],
+   [
+    -0.23935,
+    0.14921
+   ],
+   [
+    -0.24184,
+    0.31053
+   ],
+   [
+    -0.04728,
+    -0.10344
+   ],
+   [
+    -0.05019,
+    0.05977
+   ],
+   [
+    -0.0469,
+    0.2549
+   ],
+   [
+    0.12399,
+    -0.28848
+   ],
+   [
+    0.11933,
+    -0.1523
+   ],
+   [
+    0.12289,
+    -0.01618
+   ],
+   [
+    0.116,
+    0.12784
+   ],
+   [
+    0.11506,
+    0.30132
+   ],
+   [
+    0.27964,
+    -0.24254
+   ],
+   [
+    0.27472,
+    -0.05859
+   ],
+   [
+    0.27445,
+    0.10824
+   ],
+   [
+    0.27409,
+    0.24099
+   ]
+  ],
+  "start_y": [
+   -0.20245128221430608,
+   0.26182410363522307,
+   0.04097520124607692,
+   -0.07740213734428908
+  ],
+  "ref": 2,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately AFTER the yellow marble?\n(A) white\n(B) blue\n(C) red\n(D) yellow",
+  "choices": [
+   "white",
+   "blue",
+   "red",
+   "yellow"
+  ],
+  "changed": "white",
+  "expected": 0,
+  "answer": "C"
+ },
+ "h23": {
+  "query": "duration",
+  "pair": "duration3",
+  "variant": 0,
+  "pins": [
+   [
+    -0.41417,
+    -0.22047
+   ],
+   [
+    -0.42521,
+    -0.08406
+   ],
+   [
+    -0.41789,
+    0.25753
+   ],
+   [
+    -0.24583,
+    -0.28737
+   ],
+   [
+    -0.24348,
+    -0.15277
+   ],
+   [
+    -0.23927,
+    -0.02797
+   ],
+   [
+    -0.23423,
+    0.1656
+   ],
+   [
+    -0.22684,
+    0.26015
+   ],
+   [
+    -0.04163,
+    -0.21189
+   ],
+   [
+    -0.05007,
+    -0.05404
+   ],
+   [
+    -0.05727,
+    0.06052
+   ],
+   [
+    -0.04535,
+    0.25623
+   ],
+   [
+    0.12566,
+    -0.28382
+   ],
+   [
+    0.11835,
+    -0.14581
+   ],
+   [
+    0.12317,
+    -0.0038
+   ],
+   [
+    0.12456,
+    0.15987
+   ],
+   [
+    0.11144,
+    0.29619
+   ],
+   [
+    0.26755,
+    -0.25833
+   ],
+   [
+    0.28493,
+    -0.06552
+   ],
+   [
+    0.27848,
+    0.0862
+   ]
+  ],
+  "start_y": [
+   -0.04051527526117594,
+   -0.22306086327087882,
+   0.2302951030648188,
+   0.051008507646463
+  ],
+  "ref": 3,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble took the LONGEST time from crossing the first gate to crossing the finish?\n(A) white\n(B) blue\n(C) yellow\n(D) red",
+  "choices": [
+   "white",
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "changed": "red",
+  "expected": 3,
+  "answer": "A"
+ },
+ "h24": {
+  "query": "before",
+  "pair": "before3",
+  "variant": 0,
+  "pins": [
+   [
+    -0.42742,
+    -0.23577
+   ],
+   [
+    -0.40954,
+    -0.06461
+   ],
+   [
+    -0.42945,
+    0.09339
+   ],
+   [
+    -0.40849,
+    0.24661
+   ],
+   [
+    -0.22937,
+    -0.29086
+   ],
+   [
+    -0.23684,
+    0.16553
+   ],
+   [
+    -0.22573,
+    0.31211
+   ],
+   [
+    -0.04403,
+    -0.24941
+   ],
+   [
+    -0.05786,
+    -0.09517
+   ],
+   [
+    -0.04209,
+    0.08033
+   ],
+   [
+    -0.04879,
+    0.25575
+   ],
+   [
+    0.11938,
+    -0.2702
+   ],
+   [
+    0.12211,
+    -0.1554
+   ],
+   [
+    0.11624,
+    0.01767
+   ],
+   [
+    0.11657,
+    0.15337
+   ],
+   [
+    0.12593,
+    0.29012
+   ],
+   [
+    0.27966,
+    -0.24921
+   ],
+   [
+    0.27373,
+    -0.05318
+   ],
+   [
+    0.26831,
+    0.08407
+   ],
+   [
+    0.26457,
+    0.22128
+   ]
+  ],
+  "start_y": [
+   0.08218951581274805,
+   0.21952443126184895,
+   -0.05126097941437868,
+   -0.19673664417939019
+  ],
+  "ref": 0,
+  "question": "The marbles roll left to right. Count only the first left-to-right crossing by the center of each marble. The thin white stripe on the left is the first gate and the checkered stripe on the right is the finish.\nWhich marble crossed the finish immediately BEFORE the red marble?\n(A) yellow\n(B) red\n(C) blue\n(D) white",
+  "choices": [
+   "yellow",
+   "red",
+   "blue",
+   "white"
+  ],
+  "changed": "red",
+  "expected": 2,
+  "answer": "A"
+ }
+}

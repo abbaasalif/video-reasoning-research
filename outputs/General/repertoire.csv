@@ -1,0 +1,13 @@
+model,n,ran,unique_executions,exact_example,contains_example,explicit_cv2,most_frequent,frequency
+gpt,24,9,7,0,0,0,"frames(0,100)",3
+astra,24,24,24,0,0,1,"crop(frames(0,95),20,8,80,78)",1
+claude,24,16,14,0,0,0,"frames(50,100)",3
+sonnet,24,23,22,0,0,0,"frames(20,100)",2
+gemini,24,23,21,0,0,0,"crop(frames(0,100),0,0,100,100)",2
+neon,24,24,24,0,0,1,"crop(frames(0,55),20,5,80,90)",1
+qwen25,24,20,3,0,19,0,"gray(crop(frames(0,100),10,5,85,90))",17
+qwen3,24,13,3,11,11,0,"crop(frames(0,100),10,5,85,90)",11
+qwen35,24,11,2,6,6,0,"crop(frames(0,100),10,5,85,90)",6
+qwen4,24,22,20,0,0,0,"crop(frames(0,100),70,0,100,100)",2
+smol,24,0,0,0,0,0,,0
+muse,24,24,5,12,12,0,"crop(frames(0,100),10,5,85,90)",12

@@ -1,0 +1,7 @@
+sample,model,n,correct,tied,fractional,pairs,both,same,opposite
+footage,original,575,391,8,390.0,80,14,64,2
+footage,joint,575,387,3,388.5,80,14,64,2
+footage,static,575,386,4,386.0,80,15,63,2
+all,original,946,643,14,642.0,290,79,204,7
+all,joint,946,642,7,644.0,290,79,207,4
+all,static,946,642,8,641.0,290,78,207,5

@@ -1,0 +1,1218 @@
+{
+ "v00": {
+  "stratum": "before",
+  "source": "video_5710",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5710",
+   "frame_rate": 30.03717041015625,
+   "num_frames": 591,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 944128,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v01": {
+  "stratum": "before",
+  "source": "video_8155",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_8155",
+   "frame_rate": 30.0,
+   "num_frames": 307,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 491521,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v02": {
+  "stratum": "before",
+  "source": "video_247",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_247",
+   "frame_rate": 30.040943145751953,
+   "num_frames": 597,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 954368,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v03": {
+  "stratum": "before",
+  "source": "video_3707",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_3707",
+   "frame_rate": 29.591402053833008,
+   "num_frames": 382,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 620544,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v04": {
+  "stratum": "before",
+  "source": "video_8249",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_8249",
+   "frame_rate": 27.6417236328125,
+   "num_frames": 323,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 573440,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v05": {
+  "stratum": "before",
+  "source": "video_9617",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9617",
+   "frame_rate": 28.80731773376465,
+   "num_frames": 417,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 696320,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v06": {
+  "stratum": "before",
+  "source": "video_3195",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_3195",
+   "frame_rate": 30.27158546447754,
+   "num_frames": 823,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1305600,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v07": {
+  "stratum": "before",
+  "source": "video_6814",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_6814",
+   "frame_rate": 29.602798461914062,
+   "num_frames": 395,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 643072,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v08": {
+  "stratum": "before",
+  "source": "video_10321",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_10321",
+   "frame_rate": 30.046140670776367,
+   "num_frames": 453,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 726016,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v09": {
+  "stratum": "before",
+  "source": "video_4232",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_4232",
+   "frame_rate": 28.807388305664062,
+   "num_frames": 408,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 685056,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v10": {
+  "stratum": "before",
+  "source": "video_5492",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5492",
+   "frame_rate": 29.9786434173584,
+   "num_frames": 700,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1121280,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v11": {
+  "stratum": "before",
+  "source": "video_3898",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_3898",
+   "frame_rate": 29.446134567260742,
+   "num_frames": 740,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1213440,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v12": {
+  "stratum": "before",
+  "source": "video_2178",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_2178",
+   "frame_rate": 30.02376937866211,
+   "num_frames": 720,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1148928,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v13": {
+  "stratum": "before",
+  "source": "video_5822",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5822",
+   "frame_rate": 29.924373626708984,
+   "num_frames": 318,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 509952,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v14": {
+  "stratum": "before",
+  "source": "video_4162",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_4162",
+   "frame_rate": 30.0,
+   "num_frames": 676,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1082237,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v15": {
+  "stratum": "before",
+  "source": "video_1641",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_1641",
+   "frame_rate": 30.011981964111328,
+   "num_frames": 440,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 703488,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v16": {
+  "stratum": "after",
+  "source": "video_8903",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_8903",
+   "frame_rate": 29.56265640258789,
+   "num_frames": 396,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 645120,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v17": {
+  "stratum": "after",
+  "source": "video_9376",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9376",
+   "frame_rate": 30.30537223815918,
+   "num_frames": 1059,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 1681408,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v18": {
+  "stratum": "after",
+  "source": "video_9613",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9613",
+   "frame_rate": 29.552444458007812,
+   "num_frames": 457,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 741376,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v19": {
+  "stratum": "after",
+  "source": "video_5495",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5495",
+   "frame_rate": 30.024385452270508,
+   "num_frames": 985,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 1574871,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v20": {
+  "stratum": "after",
+  "source": "video_3848",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_3848",
+   "frame_rate": 29.602920532226562,
+   "num_frames": 374,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 609280,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v21": {
+  "stratum": "after",
+  "source": "video_5558",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5558",
+   "frame_rate": 30.0,
+   "num_frames": 515,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 824774,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v22": {
+  "stratum": "after",
+  "source": "video_976",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_976",
+   "frame_rate": 29.96619415283203,
+   "num_frames": 528,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 845824,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v23": {
+  "stratum": "after",
+  "source": "video_6232",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_6232",
+   "frame_rate": 30.015350341796875,
+   "num_frames": 1052,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1681408,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v24": {
+  "stratum": "after",
+  "source": "video_5637",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5637",
+   "frame_rate": 30.18108558654785,
+   "num_frames": 920,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1464320,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 1
+  },
+  "cut": -1
+ },
+ "v25": {
+  "stratum": "after",
+  "source": "video_6139",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_6139",
+   "frame_rate": 30.014646530151367,
+   "num_frames": 1052,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1681408,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v26": {
+  "stratum": "after",
+  "source": "video_11104",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_11104",
+   "frame_rate": 30.00642204284668,
+   "num_frames": 324,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 517120,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v27": {
+  "stratum": "after",
+  "source": "video_3010",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_3010",
+   "frame_rate": 29.98287582397461,
+   "num_frames": 963,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1542549,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 1
+  },
+  "cut": -1
+ },
+ "v28": {
+  "stratum": "after",
+  "source": "video_9952",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9952",
+   "frame_rate": 30.128387451171875,
+   "num_frames": 588,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 939008,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v29": {
+  "stratum": "after",
+  "source": "video_1374",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_1374",
+   "frame_rate": 29.394813537597656,
+   "num_frames": 782,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1273856,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v30": {
+  "stratum": "after",
+  "source": "video_9491",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9491",
+   "frame_rate": 29.602874755859375,
+   "num_frames": 530,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 863232,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v31": {
+  "stratum": "after",
+  "source": "video_9938",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9938",
+   "frame_rate": 29.902212142944336,
+   "num_frames": 428,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 687104,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 1
+  },
+  "cut": -1
+ },
+ "v32": {
+  "stratum": "random",
+  "source": "video_6316",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_6316",
+   "frame_rate": 30.0,
+   "num_frames": 772,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1236046,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v33": {
+  "stratum": "random",
+  "source": "video_7224",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_7224",
+   "frame_rate": 30.07689666748047,
+   "num_frames": 512,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 816128,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v34": {
+  "stratum": "random",
+  "source": "video_5550",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5550",
+   "frame_rate": 29.86503028869629,
+   "num_frames": 681,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 1095680,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v35": {
+  "stratum": "random",
+  "source": "video_4939",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_4939",
+   "frame_rate": 29.97150230407715,
+   "num_frames": 773,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1240064,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v36": {
+  "stratum": "random",
+  "source": "video_9906",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9906",
+   "frame_rate": 30.010671615600586,
+   "num_frames": 434,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 694272,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v37": {
+  "stratum": "random",
+  "source": "video_97",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_97",
+   "frame_rate": 30.0,
+   "num_frames": 623,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 997530,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 1
+  },
+  "cut": -1
+ },
+ "v38": {
+  "stratum": "random",
+  "source": "video_4513",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_4513",
+   "frame_rate": 29.969879150390625,
+   "num_frames": 398,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 637528,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v39": {
+  "stratum": "random",
+  "source": "video_8338",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_8338",
+   "frame_rate": 30.01222801208496,
+   "num_frames": 679,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 1086464,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v40": {
+  "stratum": "random",
+  "source": "video_9877",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9877",
+   "frame_rate": 30.258886337280273,
+   "num_frames": 607,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 960750,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v41": {
+  "stratum": "random",
+  "source": "video_7895",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_7895",
+   "frame_rate": 29.744489669799805,
+   "num_frames": 501,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 808960,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v42": {
+  "stratum": "random",
+  "source": "video_4223",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_4223",
+   "frame_rate": 30.0,
+   "num_frames": 322,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 516041,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v43": {
+  "stratum": "random",
+  "source": "video_3618",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_3618",
+   "frame_rate": 30.019651412963867,
+   "num_frames": 608,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 974848,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 1
+  },
+  "cut": -1
+ },
+ "v44": {
+  "stratum": "random",
+  "source": "video_199",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_199",
+   "frame_rate": 29.970029830932617,
+   "num_frames": 815,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1305148,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v45": {
+  "stratum": "random",
+  "source": "video_9628",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9628",
+   "frame_rate": 30.024507522583008,
+   "num_frames": 430,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 685056,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v46": {
+  "stratum": "random",
+  "source": "video_2660",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_2660",
+   "frame_rate": 30.0,
+   "num_frames": 580,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 928428,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v47": {
+  "stratum": "random",
+  "source": "video_9240",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9240",
+   "frame_rate": 29.91244125366211,
+   "num_frames": 531,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 849920,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v48": {
+  "stratum": "random",
+  "source": "video_5582",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5582",
+   "frame_rate": 29.602861404418945,
+   "num_frames": 531,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 863232,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v49": {
+  "stratum": "random",
+  "source": "video_9620",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9620",
+   "frame_rate": 29.838027954101562,
+   "num_frames": 484,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 779264,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v50": {
+  "stratum": "random",
+  "source": "video_5466",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5466",
+   "frame_rate": 30.0,
+   "num_frames": 987,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 1579330,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v51": {
+  "stratum": "random",
+  "source": "video_5021",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5021",
+   "frame_rate": 30.0,
+   "num_frames": 534,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 854867,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v52": {
+  "stratum": "random",
+  "source": "video_8203",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_8203",
+   "frame_rate": 30.04711151123047,
+   "num_frames": 1050,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1681408,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v53": {
+  "stratum": "random",
+  "source": "video_10236",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_10236",
+   "frame_rate": 29.979524612426758,
+   "num_frames": 1043,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1670144,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v54": {
+  "stratum": "random",
+  "source": "video_8186",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_8186",
+   "frame_rate": 29.63389778137207,
+   "num_frames": 1039,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1681408,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v55": {
+  "stratum": "random",
+  "source": "video_9734",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_9734",
+   "frame_rate": 30.020727157592773,
+   "num_frames": 1051,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1681408,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v56": {
+  "stratum": "random",
+  "source": "video_762",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_762",
+   "frame_rate": 29.816797256469727,
+   "num_frames": 1042,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1681408,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v57": {
+  "stratum": "random",
+  "source": "video_1772",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_1772",
+   "frame_rate": 30.194265365600586,
+   "num_frames": 862,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1369088,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v58": {
+  "stratum": "random",
+  "source": "video_5425",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_5425",
+   "frame_rate": 30.047969818115234,
+   "num_frames": 1049,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1681408,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v59": {
+  "stratum": "random",
+  "source": "video_31",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_31",
+   "frame_rate": 29.995975494384766,
+   "num_frames": 718,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1147904,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v60": {
+  "stratum": "random",
+  "source": "video_10959",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_10959",
+   "frame_rate": 30.0,
+   "num_frames": 711,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1317409,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ },
+ "v61": {
+  "stratum": "random",
+  "source": "video_7932",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_7932",
+   "frame_rate": 30.00890350341797,
+   "num_frames": 464,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 744448,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 1
+  },
+  "cut": -1
+ },
+ "v62": {
+  "stratum": "random",
+  "source": "video_4714",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_4714",
+   "frame_rate": 29.98674201965332,
+   "num_frames": 665,
+   "resolution": [
+    720,
+    1280
+   ],
+   "audio_samples": 1063936,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 1
+  },
+  "cut": -1
+ },
+ "v63": {
+  "stratum": "random",
+  "source": "video_11423",
+  "metadata": {
+   "split": "valid",
+   "video_id": "video_11423",
+   "frame_rate": 29.594032287597656,
+   "num_frames": 1035,
+   "resolution": [
+    1080,
+    1920
+   ],
+   "audio_samples": 1681408,
+   "audio_sample_rate": 48000.0,
+   "is_cup_game": 0,
+   "is_camera_moving": 0
+  },
+  "cut": -1
+ }
+}

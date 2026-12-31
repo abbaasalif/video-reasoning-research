@@ -1,0 +1,10 @@
+mode,elapsed,links,miss,same_sample,stable,first_long_gap,old_reassigned,different_existing,new_id
+persistent,all,9069,8429,4,127,41,0,445,23
+persistent,le600,346,329,4,4,0,0,7,2
+persistent,gt600,8723,8100,0,123,41,0,438,21
+reset,all,9069,8429,4,439,64,0,89,44
+reset,le600,346,329,4,7,0,0,4,2
+reset,gt600,8723,8100,0,432,64,0,85,42
+boxes_persistent,all,9069,2,0,409,8478,14,31,135
+boxes_persistent,le600,316,0,0,206,0,1,24,85
+boxes_persistent,gt600,8753,2,0,203,8478,13,7,50

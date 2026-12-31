@@ -1,0 +1,50 @@
+{
+ "main both": {
+  "axes": 320,
+  "grid_sign": 317,
+  "median_grid_error_px": 1.2722475243777716,
+  "shared_scene_sign": 209,
+  "targets": 160,
+  "stationary_both": 35
+ },
+ "main x": {
+  "axes": 160,
+  "grid_sign": 158,
+  "median_grid_error_px": 1.1743577617570153,
+  "shared_scene_sign": 98,
+  "targets": 160,
+  "stationary_both": 35
+ },
+ "main y": {
+  "axes": 160,
+  "grid_sign": 159,
+  "median_grid_error_px": 1.3289637756331736,
+  "shared_scene_sign": 111,
+  "targets": 160,
+  "stationary_both": 35
+ },
+ "opposite both": {
+  "axes": 128,
+  "grid_sign": 128,
+  "median_grid_error_px": 1.2560240261422742,
+  "shared_scene_sign": 59,
+  "targets": 128,
+  "stationary_both": 44
+ },
+ "opposite x": {
+  "axes": 102,
+  "grid_sign": 102,
+  "median_grid_error_px": 1.1736569573139484,
+  "shared_scene_sign": 47,
+  "targets": 102,
+  "stationary_both": 36
+ },
+ "opposite y": {
+  "axes": 26,
+  "grid_sign": 26,
+  "median_grid_error_px": 1.32868556080515,
+  "shared_scene_sign": 12,
+  "targets": 26,
+  "stationary_both": 8
+ }
+}

@@ -1,0 +1,40 @@
+study,evidence_file,rows,reader_field,tags_or_scope,unit_note
+E01,outputs/Replication/predictions.csv,1378,run,actions claude claude_low counts functions gemini_web gpt matched2 matched3 qwen qwen3 reasoning,Run names can include interface controls
+E02,outputs/API-rerun/predictions.csv,864,model,claude-sonnet-4-6 gemini-3.5-flash-lite,"Rows in the named file, not independent trials"
+E03,outputs/Hard/predictions.csv,2688,model,claude gemini gpt muse qwen25 qwen3 smol,"Rows in the named file, not independent trials"
+E04,outputs/Integration/predictions.csv,2250,model,claude gemini gpt muse qwen25 qwen3 smol,"Rows in the named file, not independent trials"
+E05,outputs/EventMemory/decisions.csv,4746,model,claude gemini gpt muse qwen25 qwen3 smol,"Rows in the named file, not independent trials"
+E06,outputs/Adaptive/decisions.csv,4200,model,claude gemini gpt muse qwen25 qwen3 smol,"Rows in the named file, not independent trials"
+E07,outputs/Actor/decisions.csv,4328,model,astra claude gemini gpt muse native neon qwen25 qwen3 qwen35 qwen4 smol sonnet,native is a Qwen4 input condition
+E08,outputs/Pro/decisions.csv,2216,model,muse native qwen25 qwen3 qwen35 qwen4 smol,native is a Qwen4 input condition
+E09,outputs/Order/Challenge/decisions.csv,1893,model,claude gemini muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Moving test, includes partial records"
+E10,outputs/Execute/control_decisions.csv,832,model,claude muse qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E11,outputs/Intervals/search_decisions.csv,832,tag,claude muse qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E12,outputs/Timeline/main_decisions.csv,3192,tag,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E13,outputs/Depth/decisions.csv,8640,tag,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E14,outputs/VSTAT/predictions.csv,796,system,astra claude gemini gpt neon sonnet state,state is the task-specific program
+E15,outputs/Shell/predictions.csv,576,tag,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E16,outputs/Workbench/evaluation_v2/test.json,,,sampling,No reader panel in this file
+E17,outputs/Compare/trials.csv,576,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E18,outputs/Identity/trials.csv,720,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E19,outputs/General/trials.csv,2304,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E20,outputs/SimPilot/README.md,,,prototype,No reader panel in this file
+E21,outputs/Physics/trials.csv,2304,tag,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E22,outputs/Transfer/race_diagnostic.csv,576,model,astra claude gemini gpt neon sonnet,Race table stored with the following study
+E23,outputs/Transfer/trials.csv,864,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E24,outputs/Continuity/trials.csv,1152,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E25,outputs/Chronicle/trials.csv,2160,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E26,outputs/Pulse/trials.csv,3456,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E27,outputs/Inquiry/trials.csv,3200,model,astra claude gpt muse qwen25 qwen3 qwen35 qwen4 smol sonnet,Ten complete readers only
+E28,outputs/Resolve-complete/Resolve/trials.csv,4608,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,Completed edition
+E29,outputs/Branch/trials.csv,11520,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E30,outputs/Tempo/trials.csv,10752,model,astra claude gemini gpt muse neon qwen25 qwen3 qwen35 qwen4 smol sonnet,"Rows in the named file, not independent trials"
+E31,outputs/Reader/items.csv,154,,qwen3,"Rows in the named file, not independent trials"
+E32,outputs/Vision/items.csv,156,,qwen3,"Rows in the named file, not independent trials"
+E33,outputs/Joint/answers.csv,1526,,qwen3,"Rows in the named file, not independent trials"
+E34,outputs/Tracks/trials.csv,804,,qwen3,"Rows in the named file, not independent trials"
+E35,outputs/Motion/trials.csv,3584,,qwen3,"Rows in the named file, not independent trials"
+E36,outputs/Axes/cases.csv,23680,,qwen3,"Rows in the named file, not independent trials"
+E37,outputs/Relations/questions.csv,7488,,qwen3,"Rows in the named file, not independent trials"
+E38,outputs/Operators/pairs.csv,75776,,qwen3,"Rows in the named file, not independent trials"
+E39,outputs/Fluency/primary.csv,4,reader,qwen smol,"Four primary contrasts, see scores.csv for breakdowns"

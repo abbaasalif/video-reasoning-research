@@ -1,0 +1,781 @@
+﻿model,split,arm,n,correct,accuracy,attempted,fixes,from_nonanswers,losses,delta_pp,low,high
+gpt,all,direct,104,67,64.42,99,0,0,0,0.0,,
+gpt,all,tracked,104,69,66.35,100,16,3,14,1.92,-8.11,11.82
+gpt,all,shared,104,77,74.04,99,12,0,2,9.62,2.0,16.98
+gpt,all,shared_rescue,104,68,65.38,100,1,1,0,0.96,0.0,3.06
+gpt,original,direct,40,22,55.0,35,0,0,0,0.0,,
+gpt,original,tracked,40,24,60.0,36,7,3,5,5.0,-11.63,21.62
+gpt,original,shared,40,22,55.0,35,0,0,0,0.0,0.0,0.0
+gpt,original,shared_rescue,40,23,57.5,36,1,1,0,2.5,0.0,8.11
+gpt,authored,direct,64,45,70.31,64,0,0,0,0.0,,
+gpt,authored,tracked,64,45,70.31,64,9,0,9,0.0,-12.5,12.5
+gpt,authored,shared,64,55,85.94,64,12,0,2,15.62,3.12,26.56
+gpt,authored,shared_rescue,64,45,70.31,64,0,0,0,0.0,0.0,0.0
+gpt,before,direct,36,26,72.22,36,0,0,0,0.0,,
+gpt,before,tracked,36,22,61.11,36,2,0,6,-11.11,-25.0,2.78
+gpt,before,shared,36,32,88.89,36,7,0,1,16.67,2.78,30.56
+gpt,before,shared_rescue,36,26,72.22,36,0,0,0,0.0,0.0,0.0
+gpt,after,direct,68,41,60.29,63,0,0,0,0.0,,
+gpt,after,tracked,68,47,69.12,64,14,3,8,8.82,-4.35,22.73
+gpt,after,shared,68,45,66.18,63,5,0,1,5.88,0.0,13.24
+gpt,after,shared_rescue,68,42,61.76,64,1,1,0,1.47,0.0,4.55
+gpt,Video-MME,direct,36,24,66.67,36,0,0,0,0.0,,
+gpt,Video-MME,tracked,36,24,66.67,36,5,0,5,0.0,-17.65,17.14
+gpt,Video-MME,shared,36,31,86.11,36,7,0,0,19.44,6.25,34.21
+gpt,Video-MME,shared_rescue,36,24,66.67,36,0,0,0,0.0,0.0,0.0
+gpt,NExT-QA,direct,68,43,63.24,63,0,0,0,0.0,,
+gpt,NExT-QA,tracked,68,45,66.18,64,11,3,9,2.94,-8.83,15.39
+gpt,NExT-QA,shared,68,46,67.65,63,5,0,2,4.41,-4.48,12.31
+gpt,NExT-QA,shared_rescue,68,44,64.71,64,1,1,0,1.47,0.0,4.69
+gpt,original Video-MME,direct,4,2,50.0,4,0,0,0,0.0,,
+gpt,original Video-MME,tracked,4,1,25.0,4,0,0,1,-25.0,,
+gpt,original Video-MME,shared,4,2,50.0,4,0,0,0,0.0,,
+gpt,original Video-MME,shared_rescue,4,2,50.0,4,0,0,0,0.0,,
+gpt,original NExT-QA,direct,36,20,55.56,31,0,0,0,0.0,,
+gpt,original NExT-QA,tracked,36,23,63.89,32,7,3,4,8.33,,
+gpt,original NExT-QA,shared,36,20,55.56,31,0,0,0,0.0,,
+gpt,original NExT-QA,shared_rescue,36,21,58.33,32,1,1,0,2.78,,
+gpt,original before,direct,4,2,50.0,4,0,0,0,0.0,,
+gpt,original before,tracked,4,1,25.0,4,0,0,1,-25.0,,
+gpt,original before,shared,4,2,50.0,4,0,0,0,0.0,,
+gpt,original before,shared_rescue,4,2,50.0,4,0,0,0,0.0,,
+gpt,original after,direct,36,20,55.56,31,0,0,0,0.0,,
+gpt,original after,tracked,36,23,63.89,32,7,3,4,8.33,,
+gpt,original after,shared,36,20,55.56,31,0,0,0,0.0,,
+gpt,original after,shared_rescue,36,21,58.33,32,1,1,0,2.78,,
+gpt,authored Video-MME,direct,32,22,68.75,32,0,0,0,0.0,,
+gpt,authored Video-MME,tracked,32,23,71.88,32,5,0,4,3.12,,
+gpt,authored Video-MME,shared,32,29,90.62,32,7,0,0,21.88,,
+gpt,authored Video-MME,shared_rescue,32,22,68.75,32,0,0,0,0.0,,
+gpt,authored NExT-QA,direct,32,23,71.88,32,0,0,0,0.0,,
+gpt,authored NExT-QA,tracked,32,22,68.75,32,4,0,5,-3.12,,
+gpt,authored NExT-QA,shared,32,26,81.25,32,5,0,2,9.38,,
+gpt,authored NExT-QA,shared_rescue,32,23,71.88,32,0,0,0,0.0,,
+gpt,authored before,direct,32,24,75.0,32,0,0,0,0.0,,
+gpt,authored before,tracked,32,21,65.62,32,2,0,5,-9.38,,
+gpt,authored before,shared,32,30,93.75,32,7,0,1,18.75,,
+gpt,authored before,shared_rescue,32,24,75.0,32,0,0,0,0.0,,
+gpt,authored after,direct,32,21,65.62,32,0,0,0,0.0,,
+gpt,authored after,tracked,32,24,75.0,32,7,0,4,9.38,,
+gpt,authored after,shared,32,25,78.12,32,5,0,1,12.5,,
+gpt,authored after,shared_rescue,32,21,65.62,32,0,0,0,0.0,,
+astra,all,direct,104,97,93.27,103,0,0,0,0.0,,
+astra,all,tracked,104,93,89.42,102,0,0,4,-3.85,-7.77,-0.91
+astra,all,shared,104,93,89.42,103,0,0,4,-3.85,-8.65,0.0
+astra,all,shared_rescue,104,97,93.27,104,0,0,0,0.0,0.0,0.0
+astra,original,direct,40,33,82.5,39,0,0,0,0.0,,
+astra,original,tracked,40,30,75.0,38,0,0,3,-7.5,-16.67,0.0
+astra,original,shared,40,33,82.5,39,0,0,0,0.0,0.0,0.0
+astra,original,shared_rescue,40,33,82.5,40,0,0,0,0.0,0.0,0.0
+astra,authored,direct,64,64,100.0,64,0,0,0,0.0,,
+astra,authored,tracked,64,63,98.44,64,0,0,1,-1.56,-4.69,0.0
+astra,authored,shared,64,60,93.75,64,0,0,4,-6.25,-14.06,0.0
+astra,authored,shared_rescue,64,64,100.0,64,0,0,0,0.0,0.0,0.0
+astra,before,direct,36,35,97.22,35,0,0,0,0.0,,
+astra,before,tracked,36,35,97.22,35,0,0,0,0.0,0.0,0.0
+astra,before,shared,36,34,94.44,35,0,0,1,-2.78,-8.33,0.0
+astra,before,shared_rescue,36,35,97.22,36,0,0,0,0.0,0.0,0.0
+astra,after,direct,68,62,91.18,68,0,0,0,0.0,,
+astra,after,tracked,68,58,85.29,67,0,0,4,-5.88,-11.76,-1.45
+astra,after,shared,68,59,86.76,68,0,0,3,-4.41,-10.29,0.0
+astra,after,shared_rescue,68,62,91.18,68,0,0,0,0.0,0.0,0.0
+astra,Video-MME,direct,36,35,97.22,35,0,0,0,0.0,,
+astra,Video-MME,tracked,36,35,97.22,35,0,0,0,0.0,0.0,0.0
+astra,Video-MME,shared,36,34,94.44,35,0,0,1,-2.78,-8.82,0.0
+astra,Video-MME,shared_rescue,36,35,97.22,36,0,0,0,0.0,0.0,0.0
+astra,NExT-QA,direct,68,62,91.18,68,0,0,0,0.0,,
+astra,NExT-QA,tracked,68,58,85.29,67,0,0,4,-5.88,-11.76,-1.39
+astra,NExT-QA,shared,68,59,86.76,68,0,0,3,-4.41,-11.43,0.0
+astra,NExT-QA,shared_rescue,68,62,91.18,68,0,0,0,0.0,0.0,0.0
+astra,original Video-MME,direct,4,3,75.0,3,0,0,0,0.0,,
+astra,original Video-MME,tracked,4,3,75.0,3,0,0,0,0.0,,
+astra,original Video-MME,shared,4,3,75.0,3,0,0,0,0.0,,
+astra,original Video-MME,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+astra,original NExT-QA,direct,36,30,83.33,36,0,0,0,0.0,,
+astra,original NExT-QA,tracked,36,27,75.0,35,0,0,3,-8.33,,
+astra,original NExT-QA,shared,36,30,83.33,36,0,0,0,0.0,,
+astra,original NExT-QA,shared_rescue,36,30,83.33,36,0,0,0,0.0,,
+astra,original before,direct,4,3,75.0,3,0,0,0,0.0,,
+astra,original before,tracked,4,3,75.0,3,0,0,0,0.0,,
+astra,original before,shared,4,3,75.0,3,0,0,0,0.0,,
+astra,original before,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+astra,original after,direct,36,30,83.33,36,0,0,0,0.0,,
+astra,original after,tracked,36,27,75.0,35,0,0,3,-8.33,,
+astra,original after,shared,36,30,83.33,36,0,0,0,0.0,,
+astra,original after,shared_rescue,36,30,83.33,36,0,0,0,0.0,,
+astra,authored Video-MME,direct,32,32,100.0,32,0,0,0,0.0,,
+astra,authored Video-MME,tracked,32,32,100.0,32,0,0,0,0.0,,
+astra,authored Video-MME,shared,32,31,96.88,32,0,0,1,-3.12,,
+astra,authored Video-MME,shared_rescue,32,32,100.0,32,0,0,0,0.0,,
+astra,authored NExT-QA,direct,32,32,100.0,32,0,0,0,0.0,,
+astra,authored NExT-QA,tracked,32,31,96.88,32,0,0,1,-3.12,,
+astra,authored NExT-QA,shared,32,29,90.62,32,0,0,3,-9.38,,
+astra,authored NExT-QA,shared_rescue,32,32,100.0,32,0,0,0,0.0,,
+astra,authored before,direct,32,32,100.0,32,0,0,0,0.0,,
+astra,authored before,tracked,32,32,100.0,32,0,0,0,0.0,,
+astra,authored before,shared,32,31,96.88,32,0,0,1,-3.12,,
+astra,authored before,shared_rescue,32,32,100.0,32,0,0,0,0.0,,
+astra,authored after,direct,32,32,100.0,32,0,0,0,0.0,,
+astra,authored after,tracked,32,31,96.88,32,0,0,1,-3.12,,
+astra,authored after,shared,32,29,90.62,32,0,0,3,-9.38,,
+astra,authored after,shared_rescue,32,32,100.0,32,0,0,0,0.0,,
+claude,all,direct,104,72,69.23,92,0,0,0,0.0,,
+claude,all,tracked,104,73,70.19,94,8,2,7,0.96,-6.54,8.83
+claude,all,shared,104,76,73.08,92,7,0,3,3.85,-3.48,11.54
+claude,all,shared_rescue,104,73,70.19,95,1,1,0,0.96,0.0,2.94
+claude,original,direct,40,18,45.0,30,0,0,0,0.0,,
+claude,original,tracked,40,21,52.5,32,3,2,0,7.5,0.0,16.28
+claude,original,shared,40,18,45.0,30,0,0,0,0.0,0.0,0.0
+claude,original,shared_rescue,40,19,47.5,33,1,1,0,2.5,0.0,6.98
+claude,authored,direct,64,54,84.38,62,0,0,0,0.0,,
+claude,authored,tracked,64,52,81.25,62,5,0,7,-3.12,-14.06,9.38
+claude,authored,shared,64,58,90.62,62,7,0,3,6.25,-6.25,18.75
+claude,authored,shared_rescue,64,54,84.38,62,0,0,0,0.0,0.0,0.0
+claude,before,direct,36,31,86.11,35,0,0,0,0.0,,
+claude,before,tracked,36,28,77.78,35,1,0,4,-8.33,-22.22,2.78
+claude,before,shared,36,33,91.67,35,3,0,1,5.56,-5.56,16.67
+claude,before,shared_rescue,36,32,88.89,36,1,1,0,2.78,0.0,8.33
+claude,after,direct,68,41,60.29,57,0,0,0,0.0,,
+claude,after,tracked,68,45,66.18,59,7,2,3,5.88,-2.99,14.93
+claude,after,shared,68,43,63.24,57,4,0,2,2.94,-4.35,10.29
+claude,after,shared_rescue,68,41,60.29,59,0,0,0,0.0,0.0,0.0
+claude,Video-MME,direct,36,31,86.11,35,0,0,0,0.0,,
+claude,Video-MME,tracked,36,32,88.89,35,3,0,2,2.78,-10.81,18.42
+claude,Video-MME,shared,36,33,91.67,35,3,0,1,5.56,-5.71,20.0
+claude,Video-MME,shared_rescue,36,31,86.11,35,0,0,0,0.0,0.0,0.0
+claude,NExT-QA,direct,68,41,60.29,57,0,0,0,0.0,,
+claude,NExT-QA,tracked,68,41,60.29,59,5,2,5,0.0,-8.82,9.09
+claude,NExT-QA,shared,68,43,63.24,57,4,0,2,2.94,-5.97,12.12
+claude,NExT-QA,shared_rescue,68,42,61.76,60,1,1,0,1.47,0.0,4.55
+claude,original Video-MME,direct,4,3,75.0,4,0,0,0,0.0,,
+claude,original Video-MME,tracked,4,3,75.0,4,0,0,0,0.0,,
+claude,original Video-MME,shared,4,3,75.0,4,0,0,0,0.0,,
+claude,original Video-MME,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+claude,original NExT-QA,direct,36,15,41.67,26,0,0,0,0.0,,
+claude,original NExT-QA,tracked,36,18,50.0,28,3,2,0,8.33,,
+claude,original NExT-QA,shared,36,15,41.67,26,0,0,0,0.0,,
+claude,original NExT-QA,shared_rescue,36,16,44.44,29,1,1,0,2.78,,
+claude,original before,direct,4,2,50.0,3,0,0,0,0.0,,
+claude,original before,tracked,4,2,50.0,3,0,0,0,0.0,,
+claude,original before,shared,4,2,50.0,3,0,0,0,0.0,,
+claude,original before,shared_rescue,4,3,75.0,4,1,1,0,25.0,,
+claude,original after,direct,36,16,44.44,27,0,0,0,0.0,,
+claude,original after,tracked,36,19,52.78,29,3,2,0,8.33,,
+claude,original after,shared,36,16,44.44,27,0,0,0,0.0,,
+claude,original after,shared_rescue,36,16,44.44,29,0,0,0,0.0,,
+claude,authored Video-MME,direct,32,28,87.5,31,0,0,0,0.0,,
+claude,authored Video-MME,tracked,32,29,90.62,31,3,0,2,3.12,,
+claude,authored Video-MME,shared,32,30,93.75,31,3,0,1,6.25,,
+claude,authored Video-MME,shared_rescue,32,28,87.5,31,0,0,0,0.0,,
+claude,authored NExT-QA,direct,32,26,81.25,31,0,0,0,0.0,,
+claude,authored NExT-QA,tracked,32,23,71.88,31,2,0,5,-9.38,,
+claude,authored NExT-QA,shared,32,28,87.5,31,4,0,2,6.25,,
+claude,authored NExT-QA,shared_rescue,32,26,81.25,31,0,0,0,0.0,,
+claude,authored before,direct,32,29,90.62,32,0,0,0,0.0,,
+claude,authored before,tracked,32,26,81.25,32,1,0,4,-9.38,,
+claude,authored before,shared,32,31,96.88,32,3,0,1,6.25,,
+claude,authored before,shared_rescue,32,29,90.62,32,0,0,0,0.0,,
+claude,authored after,direct,32,25,78.12,30,0,0,0,0.0,,
+claude,authored after,tracked,32,26,81.25,30,4,0,3,3.12,,
+claude,authored after,shared,32,27,84.38,30,4,0,2,6.25,,
+claude,authored after,shared_rescue,32,25,78.12,30,0,0,0,0.0,,
+sonnet,all,direct,104,87,83.65,93,0,0,0,0.0,,
+sonnet,all,tracked,104,88,84.62,93,5,4,4,0.96,-4.72,6.86
+sonnet,all,shared,104,84,80.77,93,0,0,3,-2.88,-7.48,0.0
+sonnet,all,shared_rescue,104,89,85.58,96,2,2,0,1.92,0.0,4.81
+sonnet,original,direct,40,25,62.5,30,0,0,0,0.0,,
+sonnet,original,tracked,40,27,67.5,31,5,4,3,5.0,-7.89,19.44
+sonnet,original,shared,40,25,62.5,30,0,0,0,0.0,0.0,0.0
+sonnet,original,shared_rescue,40,27,67.5,33,2,2,0,5.0,0.0,12.5
+sonnet,authored,direct,64,62,96.88,63,0,0,0,0.0,,
+sonnet,authored,tracked,64,61,95.31,62,0,0,1,-1.56,-4.69,0.0
+sonnet,authored,shared,64,59,92.19,63,0,0,3,-4.69,-12.5,0.0
+sonnet,authored,shared_rescue,64,62,96.88,63,0,0,0,0.0,0.0,0.0
+sonnet,before,direct,36,35,97.22,36,0,0,0,0.0,,
+sonnet,before,tracked,36,35,97.22,35,0,0,0,0.0,0.0,0.0
+sonnet,before,shared,36,34,94.44,36,0,0,1,-2.78,-8.33,0.0
+sonnet,before,shared_rescue,36,35,97.22,36,0,0,0,0.0,0.0,0.0
+sonnet,after,direct,68,52,76.47,57,0,0,0,0.0,,
+sonnet,after,tracked,68,53,77.94,58,5,4,4,1.47,-7.25,10.45
+sonnet,after,shared,68,50,73.53,57,0,0,2,-2.94,-7.46,0.0
+sonnet,after,shared_rescue,68,54,79.41,60,2,2,0,2.94,0.0,7.35
+sonnet,Video-MME,direct,36,33,91.67,35,0,0,0,0.0,,
+sonnet,Video-MME,tracked,36,33,91.67,33,0,0,0,0.0,0.0,0.0
+sonnet,Video-MME,shared,36,33,91.67,35,0,0,0,0.0,0.0,0.0
+sonnet,Video-MME,shared_rescue,36,33,91.67,35,0,0,0,0.0,0.0,0.0
+sonnet,NExT-QA,direct,68,54,79.41,58,0,0,0,0.0,,
+sonnet,NExT-QA,tracked,68,55,80.88,60,5,4,4,1.47,-6.94,10.39
+sonnet,NExT-QA,shared,68,51,75.0,58,0,0,3,-4.41,-11.43,0.0
+sonnet,NExT-QA,shared_rescue,68,56,82.35,61,2,2,0,2.94,0.0,7.69
+sonnet,original Video-MME,direct,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original Video-MME,tracked,4,3,75.0,3,0,0,0,0.0,,
+sonnet,original Video-MME,shared,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original Video-MME,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original NExT-QA,direct,36,22,61.11,26,0,0,0,0.0,,
+sonnet,original NExT-QA,tracked,36,24,66.67,28,5,4,3,5.56,,
+sonnet,original NExT-QA,shared,36,22,61.11,26,0,0,0,0.0,,
+sonnet,original NExT-QA,shared_rescue,36,24,66.67,29,2,2,0,5.56,,
+sonnet,original before,direct,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original before,tracked,4,3,75.0,3,0,0,0,0.0,,
+sonnet,original before,shared,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original before,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+sonnet,original after,direct,36,22,61.11,26,0,0,0,0.0,,
+sonnet,original after,tracked,36,24,66.67,28,5,4,3,5.56,,
+sonnet,original after,shared,36,22,61.11,26,0,0,0,0.0,,
+sonnet,original after,shared_rescue,36,24,66.67,29,2,2,0,5.56,,
+sonnet,authored Video-MME,direct,32,30,93.75,31,0,0,0,0.0,,
+sonnet,authored Video-MME,tracked,32,30,93.75,30,0,0,0,0.0,,
+sonnet,authored Video-MME,shared,32,30,93.75,31,0,0,0,0.0,,
+sonnet,authored Video-MME,shared_rescue,32,30,93.75,31,0,0,0,0.0,,
+sonnet,authored NExT-QA,direct,32,32,100.0,32,0,0,0,0.0,,
+sonnet,authored NExT-QA,tracked,32,31,96.88,32,0,0,1,-3.12,,
+sonnet,authored NExT-QA,shared,32,29,90.62,32,0,0,3,-9.38,,
+sonnet,authored NExT-QA,shared_rescue,32,32,100.0,32,0,0,0,0.0,,
+sonnet,authored before,direct,32,32,100.0,32,0,0,0,0.0,,
+sonnet,authored before,tracked,32,32,100.0,32,0,0,0,0.0,,
+sonnet,authored before,shared,32,31,96.88,32,0,0,1,-3.12,,
+sonnet,authored before,shared_rescue,32,32,100.0,32,0,0,0,0.0,,
+sonnet,authored after,direct,32,30,93.75,31,0,0,0,0.0,,
+sonnet,authored after,tracked,32,29,90.62,30,0,0,1,-3.12,,
+sonnet,authored after,shared,32,28,87.5,31,0,0,2,-6.25,,
+sonnet,authored after,shared_rescue,32,30,93.75,31,0,0,0,0.0,,
+gemini,all,direct,104,71,68.27,92,0,0,0,0.0,,
+gemini,all,tracked,104,72,69.23,91,9,3,8,0.96,-5.94,7.62
+gemini,all,shared,104,77,74.04,93,8,1,2,5.77,-0.93,12.12
+gemini,all,shared_rescue,104,76,73.08,99,5,5,0,4.81,0.98,9.26
+gemini,original,direct,40,23,57.5,29,0,0,0,0.0,,
+gemini,original,tracked,40,22,55.0,28,2,2,3,-2.5,-13.89,7.5
+gemini,original,shared,40,23,57.5,29,0,0,0,0.0,0.0,0.0
+gemini,original,shared_rescue,40,27,67.5,35,4,4,0,10.0,2.56,19.05
+gemini,authored,direct,64,48,75.0,63,0,0,0,0.0,,
+gemini,authored,tracked,64,50,78.12,63,7,1,5,3.12,-6.25,12.5
+gemini,authored,shared,64,54,84.38,64,8,1,2,9.38,-1.56,18.75
+gemini,authored,shared_rescue,64,49,76.56,64,1,1,0,1.56,0.0,4.69
+gemini,before,direct,36,32,88.89,35,0,0,0,0.0,,
+gemini,before,tracked,36,29,80.56,35,0,0,3,-8.33,-19.44,0.0
+gemini,before,shared,36,32,88.89,35,1,0,1,0.0,-8.33,8.33
+gemini,before,shared_rescue,36,33,91.67,36,1,1,0,2.78,0.0,8.33
+gemini,after,direct,68,39,57.35,57,0,0,0,0.0,,
+gemini,after,tracked,68,43,63.24,56,9,3,5,5.88,-4.48,16.67
+gemini,after,shared,68,45,66.18,58,7,1,1,8.82,1.45,16.92
+gemini,after,shared_rescue,68,43,63.24,63,4,4,0,5.88,1.45,11.94
+gemini,Video-MME,direct,36,27,75.0,35,0,0,0,0.0,,
+gemini,Video-MME,tracked,36,28,77.78,35,5,1,4,2.78,-9.68,14.71
+gemini,Video-MME,shared,36,31,86.11,36,4,1,0,11.11,2.78,21.05
+gemini,Video-MME,shared_rescue,36,28,77.78,36,1,1,0,2.78,0.0,8.57
+gemini,NExT-QA,direct,68,44,64.71,57,0,0,0,0.0,,
+gemini,NExT-QA,tracked,68,44,64.71,56,4,2,4,0.0,-8.57,7.69
+gemini,NExT-QA,shared,68,46,67.65,57,4,0,2,2.94,-5.56,10.61
+gemini,NExT-QA,shared_rescue,68,48,70.59,63,4,4,0,5.88,1.41,11.59
+gemini,original Video-MME,direct,4,3,75.0,4,0,0,0,0.0,,
+gemini,original Video-MME,tracked,4,3,75.0,4,0,0,0,0.0,,
+gemini,original Video-MME,shared,4,3,75.0,4,0,0,0,0.0,,
+gemini,original Video-MME,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+gemini,original NExT-QA,direct,36,20,55.56,25,0,0,0,0.0,,
+gemini,original NExT-QA,tracked,36,19,52.78,24,2,2,3,-2.78,,
+gemini,original NExT-QA,shared,36,20,55.56,25,0,0,0,0.0,,
+gemini,original NExT-QA,shared_rescue,36,24,66.67,31,4,4,0,11.11,,
+gemini,original before,direct,4,2,50.0,3,0,0,0,0.0,,
+gemini,original before,tracked,4,2,50.0,3,0,0,0,0.0,,
+gemini,original before,shared,4,2,50.0,3,0,0,0,0.0,,
+gemini,original before,shared_rescue,4,3,75.0,4,1,1,0,25.0,,
+gemini,original after,direct,36,21,58.33,26,0,0,0,0.0,,
+gemini,original after,tracked,36,20,55.56,25,2,2,3,-2.78,,
+gemini,original after,shared,36,21,58.33,26,0,0,0,0.0,,
+gemini,original after,shared_rescue,36,24,66.67,31,3,3,0,8.33,,
+gemini,authored Video-MME,direct,32,24,75.0,31,0,0,0,0.0,,
+gemini,authored Video-MME,tracked,32,25,78.12,31,5,1,4,3.12,,
+gemini,authored Video-MME,shared,32,28,87.5,32,4,1,0,12.5,,
+gemini,authored Video-MME,shared_rescue,32,25,78.12,32,1,1,0,3.12,,
+gemini,authored NExT-QA,direct,32,24,75.0,32,0,0,0,0.0,,
+gemini,authored NExT-QA,tracked,32,25,78.12,32,2,0,1,3.12,,
+gemini,authored NExT-QA,shared,32,26,81.25,32,4,0,2,6.25,,
+gemini,authored NExT-QA,shared_rescue,32,24,75.0,32,0,0,0,0.0,,
+gemini,authored before,direct,32,30,93.75,32,0,0,0,0.0,,
+gemini,authored before,tracked,32,27,84.38,32,0,0,3,-9.38,,
+gemini,authored before,shared,32,30,93.75,32,1,0,1,0.0,,
+gemini,authored before,shared_rescue,32,30,93.75,32,0,0,0,0.0,,
+gemini,authored after,direct,32,18,56.25,31,0,0,0,0.0,,
+gemini,authored after,tracked,32,23,71.88,31,7,1,2,15.62,,
+gemini,authored after,shared,32,24,75.0,32,7,1,1,18.75,,
+gemini,authored after,shared_rescue,32,19,59.38,32,1,1,0,3.12,,
+neon,all,direct,104,88,84.62,95,0,0,0,0.0,,
+neon,all,tracked,104,92,88.46,97,7,3,3,3.85,-1.91,9.8
+neon,all,shared,104,85,81.73,95,0,0,3,-2.88,-7.48,0.0
+neon,all,shared_rescue,104,90,86.54,99,2,2,0,1.92,0.0,4.9
+neon,original,direct,40,27,67.5,33,0,0,0,0.0,,
+neon,original,tracked,40,30,75.0,34,5,2,2,7.5,-5.26,20.93
+neon,original,shared,40,27,67.5,33,0,0,0,0.0,0.0,0.0
+neon,original,shared_rescue,40,29,72.5,37,2,2,0,5.0,0.0,12.5
+neon,authored,direct,64,61,95.31,62,0,0,0,0.0,,
+neon,authored,tracked,64,62,96.88,63,2,1,1,1.56,-3.12,6.29
+neon,authored,shared,64,58,90.62,62,0,0,3,-4.69,-12.5,0.0
+neon,authored,shared_rescue,64,61,95.31,62,0,0,0,0.0,0.0,0.0
+neon,before,direct,36,34,94.44,34,0,0,0,0.0,,
+neon,before,tracked,36,35,97.22,35,1,1,0,2.78,0.0,8.33
+neon,before,shared,36,33,91.67,34,0,0,1,-2.78,-8.33,0.0
+neon,before,shared_rescue,36,34,94.44,35,0,0,0,0.0,0.0,0.0
+neon,after,direct,68,54,79.41,61,0,0,0,0.0,,
+neon,after,tracked,68,57,83.82,62,6,2,3,4.41,-4.35,13.04
+neon,after,shared,68,52,76.47,61,0,0,2,-2.94,-7.46,0.0
+neon,after,shared_rescue,68,56,82.35,64,2,2,0,2.94,0.0,7.25
+neon,Video-MME,direct,36,33,91.67,34,0,0,0,0.0,,
+neon,Video-MME,tracked,36,34,94.44,34,1,0,0,2.78,0.0,8.82
+neon,Video-MME,shared,36,33,91.67,34,0,0,0,0.0,0.0,0.0
+neon,Video-MME,shared_rescue,36,33,91.67,35,0,0,0,0.0,0.0,0.0
+neon,NExT-QA,direct,68,55,80.88,61,0,0,0,0.0,,
+neon,NExT-QA,tracked,68,58,85.29,63,6,3,3,4.41,-4.17,13.24
+neon,NExT-QA,shared,68,52,76.47,61,0,0,3,-4.41,-11.43,0.0
+neon,NExT-QA,shared_rescue,68,57,83.82,64,2,2,0,2.94,0.0,7.58
+neon,original Video-MME,direct,4,3,75.0,3,0,0,0,0.0,,
+neon,original Video-MME,tracked,4,3,75.0,3,0,0,0,0.0,,
+neon,original Video-MME,shared,4,3,75.0,3,0,0,0,0.0,,
+neon,original Video-MME,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+neon,original NExT-QA,direct,36,24,66.67,30,0,0,0,0.0,,
+neon,original NExT-QA,tracked,36,27,75.0,31,5,2,2,8.33,,
+neon,original NExT-QA,shared,36,24,66.67,30,0,0,0,0.0,,
+neon,original NExT-QA,shared_rescue,36,26,72.22,33,2,2,0,5.56,,
+neon,original before,direct,4,3,75.0,3,0,0,0,0.0,,
+neon,original before,tracked,4,3,75.0,3,0,0,0,0.0,,
+neon,original before,shared,4,3,75.0,3,0,0,0,0.0,,
+neon,original before,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+neon,original after,direct,36,24,66.67,30,0,0,0,0.0,,
+neon,original after,tracked,36,27,75.0,31,5,2,2,8.33,,
+neon,original after,shared,36,24,66.67,30,0,0,0,0.0,,
+neon,original after,shared_rescue,36,26,72.22,33,2,2,0,5.56,,
+neon,authored Video-MME,direct,32,30,93.75,31,0,0,0,0.0,,
+neon,authored Video-MME,tracked,32,31,96.88,31,1,0,0,3.12,,
+neon,authored Video-MME,shared,32,30,93.75,31,0,0,0,0.0,,
+neon,authored Video-MME,shared_rescue,32,30,93.75,31,0,0,0,0.0,,
+neon,authored NExT-QA,direct,32,31,96.88,31,0,0,0,0.0,,
+neon,authored NExT-QA,tracked,32,31,96.88,32,1,1,1,0.0,,
+neon,authored NExT-QA,shared,32,28,87.5,31,0,0,3,-9.38,,
+neon,authored NExT-QA,shared_rescue,32,31,96.88,31,0,0,0,0.0,,
+neon,authored before,direct,32,31,96.88,31,0,0,0,0.0,,
+neon,authored before,tracked,32,32,100.0,32,1,1,0,3.12,,
+neon,authored before,shared,32,30,93.75,31,0,0,1,-3.12,,
+neon,authored before,shared_rescue,32,31,96.88,31,0,0,0,0.0,,
+neon,authored after,direct,32,30,93.75,31,0,0,0,0.0,,
+neon,authored after,tracked,32,30,93.75,31,1,0,1,0.0,,
+neon,authored after,shared,32,28,87.5,31,0,0,2,-6.25,,
+neon,authored after,shared_rescue,32,30,93.75,31,0,0,0,0.0,,
+qwen25,all,direct,104,65,62.5,103,0,0,0,0.0,,
+qwen25,all,tracked,104,68,65.38,102,4,0,1,2.88,-0.97,7.41
+qwen25,all,shared,104,79,75.96,103,16,0,2,13.46,6.67,20.37
+qwen25,all,shared_rescue,104,65,62.5,104,0,0,0,0.0,0.0,0.0
+qwen25,original,direct,40,26,65.0,39,0,0,0,0.0,,
+qwen25,original,tracked,40,28,70.0,39,2,0,0,5.0,0.0,13.16
+qwen25,original,shared,40,26,65.0,39,0,0,0,0.0,0.0,0.0
+qwen25,original,shared_rescue,40,26,65.0,40,0,0,0,0.0,0.0,0.0
+qwen25,authored,direct,64,39,60.94,64,0,0,0,0.0,,
+qwen25,authored,tracked,64,40,62.5,63,2,0,1,1.56,-3.12,6.25
+qwen25,authored,shared,64,53,82.81,64,16,0,2,21.88,10.94,32.81
+qwen25,authored,shared_rescue,64,39,60.94,64,0,0,0,0.0,0.0,0.0
+qwen25,before,direct,36,28,77.78,36,0,0,0,0.0,,
+qwen25,before,tracked,36,28,77.78,36,0,0,0,0.0,0.0,0.0
+qwen25,before,shared,36,33,91.67,36,5,0,0,13.89,2.78,25.0
+qwen25,before,shared_rescue,36,28,77.78,36,0,0,0,0.0,0.0,0.0
+qwen25,after,direct,68,37,54.41,67,0,0,0,0.0,,
+qwen25,after,tracked,68,40,58.82,66,4,0,1,4.41,-1.49,11.43
+qwen25,after,shared,68,46,67.65,67,11,0,2,13.24,3.03,23.88
+qwen25,after,shared_rescue,68,37,54.41,68,0,0,0,0.0,0.0,0.0
+qwen25,Video-MME,direct,36,24,66.67,36,0,0,0,0.0,,
+qwen25,Video-MME,tracked,36,26,72.22,35,3,0,1,5.56,-5.13,17.14
+qwen25,Video-MME,shared,36,30,83.33,36,7,0,1,16.67,2.86,29.73
+qwen25,Video-MME,shared_rescue,36,24,66.67,36,0,0,0,0.0,0.0,0.0
+qwen25,NExT-QA,direct,68,41,60.29,67,0,0,0,0.0,,
+qwen25,NExT-QA,tracked,68,42,61.76,67,1,0,0,1.47,0.0,4.84
+qwen25,NExT-QA,shared,68,49,72.06,67,9,0,1,11.76,4.29,19.7
+qwen25,NExT-QA,shared_rescue,68,41,60.29,68,0,0,0,0.0,0.0,0.0
+qwen25,original Video-MME,direct,4,2,50.0,4,0,0,0,0.0,,
+qwen25,original Video-MME,tracked,4,3,75.0,4,1,0,0,25.0,,
+qwen25,original Video-MME,shared,4,2,50.0,4,0,0,0,0.0,,
+qwen25,original Video-MME,shared_rescue,4,2,50.0,4,0,0,0,0.0,,
+qwen25,original NExT-QA,direct,36,24,66.67,35,0,0,0,0.0,,
+qwen25,original NExT-QA,tracked,36,25,69.44,35,1,0,0,2.78,,
+qwen25,original NExT-QA,shared,36,24,66.67,35,0,0,0,0.0,,
+qwen25,original NExT-QA,shared_rescue,36,24,66.67,36,0,0,0,0.0,,
+qwen25,original before,direct,4,3,75.0,4,0,0,0,0.0,,
+qwen25,original before,tracked,4,3,75.0,4,0,0,0,0.0,,
+qwen25,original before,shared,4,3,75.0,4,0,0,0,0.0,,
+qwen25,original before,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+qwen25,original after,direct,36,23,63.89,35,0,0,0,0.0,,
+qwen25,original after,tracked,36,25,69.44,35,2,0,0,5.56,,
+qwen25,original after,shared,36,23,63.89,35,0,0,0,0.0,,
+qwen25,original after,shared_rescue,36,23,63.89,36,0,0,0,0.0,,
+qwen25,authored Video-MME,direct,32,22,68.75,32,0,0,0,0.0,,
+qwen25,authored Video-MME,tracked,32,23,71.88,31,2,0,1,3.12,,
+qwen25,authored Video-MME,shared,32,28,87.5,32,7,0,1,18.75,,
+qwen25,authored Video-MME,shared_rescue,32,22,68.75,32,0,0,0,0.0,,
+qwen25,authored NExT-QA,direct,32,17,53.12,32,0,0,0,0.0,,
+qwen25,authored NExT-QA,tracked,32,17,53.12,32,0,0,0,0.0,,
+qwen25,authored NExT-QA,shared,32,25,78.12,32,9,0,1,25.0,,
+qwen25,authored NExT-QA,shared_rescue,32,17,53.12,32,0,0,0,0.0,,
+qwen25,authored before,direct,32,25,78.12,32,0,0,0,0.0,,
+qwen25,authored before,tracked,32,25,78.12,32,0,0,0,0.0,,
+qwen25,authored before,shared,32,30,93.75,32,5,0,0,15.62,,
+qwen25,authored before,shared_rescue,32,25,78.12,32,0,0,0,0.0,,
+qwen25,authored after,direct,32,14,43.75,32,0,0,0,0.0,,
+qwen25,authored after,tracked,32,15,46.88,31,2,0,1,3.12,,
+qwen25,authored after,shared,32,23,71.88,32,11,0,2,28.12,,
+qwen25,authored after,shared_rescue,32,14,43.75,32,0,0,0,0.0,,
+qwen3,all,direct,104,37,35.58,63,0,0,0,0.0,,
+qwen3,all,tracked,104,31,29.81,46,2,1,8,-5.77,-12.38,0.0
+qwen3,all,shared,104,67,64.42,87,31,22,1,28.85,18.81,38.89
+qwen3,all,shared_rescue,104,65,62.5,95,28,28,0,26.92,17.31,37.04
+qwen3,original,direct,40,17,42.5,29,0,0,0,0.0,,
+qwen3,original,tracked,40,15,37.5,25,1,0,3,-5.0,-15.0,4.88
+qwen3,original,shared,40,17,42.5,29,0,0,0,0.0,0.0,0.0
+qwen3,original,shared_rescue,40,23,57.5,37,6,6,0,15.0,5.13,25.65
+qwen3,authored,direct,64,20,31.25,34,0,0,0,0.0,,
+qwen3,authored,tracked,64,16,25.0,21,1,1,5,-6.25,-15.62,1.56
+qwen3,authored,shared,64,50,78.12,58,31,22,1,46.88,32.81,60.94
+qwen3,authored,shared_rescue,64,42,65.62,58,22,22,0,34.38,20.31,50.0
+qwen3,before,direct,36,13,36.11,19,0,0,0,0.0,,
+qwen3,before,tracked,36,11,30.56,12,1,1,3,-5.56,-16.67,5.56
+qwen3,before,shared,36,27,75.0,32,14,12,0,38.89,22.22,55.56
+qwen3,before,shared_rescue,36,27,75.0,34,14,14,0,38.89,22.22,55.56
+qwen3,after,direct,68,24,35.29,44,0,0,0,0.0,,
+qwen3,after,tracked,68,20,29.41,34,1,0,5,-5.88,-13.04,0.0
+qwen3,after,shared,68,40,58.82,55,17,10,1,23.53,12.86,34.85
+qwen3,after,shared_rescue,68,38,55.88,61,14,14,0,20.59,11.76,30.43
+qwen3,Video-MME,direct,36,17,47.22,28,0,0,0,0.0,,
+qwen3,Video-MME,tracked,36,12,33.33,14,0,0,5,-13.89,-27.78,-2.78
+qwen3,Video-MME,shared,36,30,83.33,35,14,7,1,36.11,17.65,54.05
+qwen3,Video-MME,shared_rescue,36,24,66.67,35,7,7,0,19.44,5.0,37.84
+qwen3,NExT-QA,direct,68,20,29.41,35,0,0,0,0.0,,
+qwen3,NExT-QA,tracked,68,19,27.94,32,2,1,3,-1.47,-7.81,4.69
+qwen3,NExT-QA,shared,68,37,54.41,52,17,15,0,25.0,13.43,36.62
+qwen3,NExT-QA,shared_rescue,68,41,60.29,60,21,21,0,30.88,19.35,43.06
+qwen3,original Video-MME,direct,4,3,75.0,4,0,0,0,0.0,,
+qwen3,original Video-MME,tracked,4,3,75.0,3,0,0,0,0.0,,
+qwen3,original Video-MME,shared,4,3,75.0,4,0,0,0,0.0,,
+qwen3,original Video-MME,shared_rescue,4,3,75.0,4,0,0,0,0.0,,
+qwen3,original NExT-QA,direct,36,14,38.89,25,0,0,0,0.0,,
+qwen3,original NExT-QA,tracked,36,12,33.33,22,1,0,3,-5.56,,
+qwen3,original NExT-QA,shared,36,14,38.89,25,0,0,0,0.0,,
+qwen3,original NExT-QA,shared_rescue,36,20,55.56,33,6,6,0,16.67,,
+qwen3,original before,direct,4,1,25.0,2,0,0,0,0.0,,
+qwen3,original before,tracked,4,1,25.0,1,0,0,0,0.0,,
+qwen3,original before,shared,4,1,25.0,2,0,0,0,0.0,,
+qwen3,original before,shared_rescue,4,3,75.0,4,2,2,0,50.0,,
+qwen3,original after,direct,36,16,44.44,27,0,0,0,0.0,,
+qwen3,original after,tracked,36,14,38.89,24,1,0,3,-5.56,,
+qwen3,original after,shared,36,16,44.44,27,0,0,0,0.0,,
+qwen3,original after,shared_rescue,36,20,55.56,33,4,4,0,11.11,,
+qwen3,authored Video-MME,direct,32,14,43.75,24,0,0,0,0.0,,
+qwen3,authored Video-MME,tracked,32,9,28.12,11,0,0,5,-15.62,,
+qwen3,authored Video-MME,shared,32,27,84.38,31,14,7,1,40.62,,
+qwen3,authored Video-MME,shared_rescue,32,21,65.62,31,7,7,0,21.88,,
+qwen3,authored NExT-QA,direct,32,6,18.75,10,0,0,0,0.0,,
+qwen3,authored NExT-QA,tracked,32,7,21.88,10,1,1,0,3.12,,
+qwen3,authored NExT-QA,shared,32,23,71.88,27,17,15,0,53.12,,
+qwen3,authored NExT-QA,shared_rescue,32,21,65.62,27,15,15,0,46.88,,
+qwen3,authored before,direct,32,12,37.5,17,0,0,0,0.0,,
+qwen3,authored before,tracked,32,10,31.25,11,1,1,3,-6.25,,
+qwen3,authored before,shared,32,26,81.25,30,14,12,0,43.75,,
+qwen3,authored before,shared_rescue,32,24,75.0,30,12,12,0,37.5,,
+qwen3,authored after,direct,32,8,25.0,17,0,0,0,0.0,,
+qwen3,authored after,tracked,32,6,18.75,10,0,0,2,-6.25,,
+qwen3,authored after,shared,32,24,75.0,28,17,10,1,50.0,,
+qwen3,authored after,shared_rescue,32,18,56.25,28,10,10,0,31.25,,
+qwen35,all,direct,104,18,17.31,28,0,0,0,0.0,,
+qwen35,all,tracked,104,17,16.35,25,3,2,4,-0.96,-5.94,3.96
+qwen35,all,shared,104,60,57.69,75,42,42,0,40.38,28.85,51.49
+qwen35,all,shared_rescue,104,67,64.42,87,49,49,0,47.12,35.64,57.8
+qwen35,original,direct,40,10,25.0,20,0,0,0,0.0,,
+qwen35,original,tracked,40,10,25.0,17,1,0,1,0.0,-7.5,7.5
+qwen35,original,shared,40,10,25.0,20,0,0,0,0.0,0.0,0.0
+qwen35,original,shared_rescue,40,17,42.5,32,7,7,0,17.5,7.14,29.73
+qwen35,authored,direct,64,8,12.5,8,0,0,0,0.0,,
+qwen35,authored,tracked,64,7,10.94,8,2,2,3,-1.56,-7.81,4.69
+qwen35,authored,shared,64,50,78.12,55,42,42,0,65.62,51.56,79.69
+qwen35,authored,shared_rescue,64,50,78.12,55,42,42,0,65.62,51.56,79.69
+qwen35,before,direct,36,3,8.33,3,0,0,0,0.0,,
+qwen35,before,tracked,36,5,13.89,5,2,2,0,5.56,0.0,13.89
+qwen35,before,shared,36,27,75.0,28,24,24,0,66.67,50.0,80.56
+qwen35,before,shared_rescue,36,30,83.33,32,27,27,0,75.0,61.11,88.89
+qwen35,after,direct,68,15,22.06,25,0,0,0,0.0,,
+qwen35,after,tracked,68,12,17.65,20,1,0,4,-4.41,-11.43,1.49
+qwen35,after,shared,68,33,48.53,47,18,18,0,26.47,16.18,36.92
+qwen35,after,shared_rescue,68,37,54.41,55,22,22,0,32.35,21.43,43.94
+qwen35,Video-MME,direct,36,5,13.89,6,0,0,0,0.0,,
+qwen35,Video-MME,tracked,36,6,16.67,6,2,1,1,2.78,-5.71,12.5
+qwen35,Video-MME,shared,36,27,75.0,30,22,22,0,61.11,40.54,78.95
+qwen35,Video-MME,shared_rescue,36,28,77.78,32,23,23,0,63.89,44.44,81.08
+qwen35,NExT-QA,direct,68,13,19.12,22,0,0,0,0.0,,
+qwen35,NExT-QA,tracked,68,11,16.18,19,1,1,3,-2.94,-9.09,2.74
+qwen35,NExT-QA,shared,68,33,48.53,45,20,20,0,29.41,15.87,42.86
+qwen35,NExT-QA,shared_rescue,68,39,57.35,55,26,26,0,38.24,24.66,51.47
+qwen35,original Video-MME,direct,4,1,25.0,2,0,0,0,0.0,,
+qwen35,original Video-MME,tracked,4,2,50.0,2,1,0,0,25.0,,
+qwen35,original Video-MME,shared,4,1,25.0,2,0,0,0,0.0,,
+qwen35,original Video-MME,shared_rescue,4,2,50.0,4,1,1,0,25.0,,
+qwen35,original NExT-QA,direct,36,9,25.0,18,0,0,0,0.0,,
+qwen35,original NExT-QA,tracked,36,8,22.22,15,0,0,1,-2.78,,
+qwen35,original NExT-QA,shared,36,9,25.0,18,0,0,0,0.0,,
+qwen35,original NExT-QA,shared_rescue,36,15,41.67,28,6,6,0,16.67,,
+qwen35,original before,direct,4,0,0.0,0,0,0,0,0.0,,
+qwen35,original before,tracked,4,0,0.0,0,0,0,0,0.0,,
+qwen35,original before,shared,4,0,0.0,0,0,0,0,0.0,,
+qwen35,original before,shared_rescue,4,3,75.0,4,3,3,0,75.0,,
+qwen35,original after,direct,36,10,27.78,20,0,0,0,0.0,,
+qwen35,original after,tracked,36,10,27.78,17,1,0,1,0.0,,
+qwen35,original after,shared,36,10,27.78,20,0,0,0,0.0,,
+qwen35,original after,shared_rescue,36,14,38.89,28,4,4,0,11.11,,
+qwen35,authored Video-MME,direct,32,4,12.5,4,0,0,0,0.0,,
+qwen35,authored Video-MME,tracked,32,4,12.5,4,1,1,1,0.0,,
+qwen35,authored Video-MME,shared,32,26,81.25,28,22,22,0,68.75,,
+qwen35,authored Video-MME,shared_rescue,32,26,81.25,28,22,22,0,68.75,,
+qwen35,authored NExT-QA,direct,32,4,12.5,4,0,0,0,0.0,,
+qwen35,authored NExT-QA,tracked,32,3,9.38,4,1,1,2,-3.12,,
+qwen35,authored NExT-QA,shared,32,24,75.0,27,20,20,0,62.5,,
+qwen35,authored NExT-QA,shared_rescue,32,24,75.0,27,20,20,0,62.5,,
+qwen35,authored before,direct,32,3,9.38,3,0,0,0,0.0,,
+qwen35,authored before,tracked,32,5,15.62,5,2,2,0,6.25,,
+qwen35,authored before,shared,32,27,84.38,28,24,24,0,75.0,,
+qwen35,authored before,shared_rescue,32,27,84.38,28,24,24,0,75.0,,
+qwen35,authored after,direct,32,5,15.62,5,0,0,0,0.0,,
+qwen35,authored after,tracked,32,2,6.25,3,0,0,3,-9.38,,
+qwen35,authored after,shared,32,23,71.88,27,18,18,0,56.25,,
+qwen35,authored after,shared_rescue,32,23,71.88,27,18,18,0,56.25,,
+qwen4,all,direct,104,36,34.62,42,0,0,0,0.0,,
+qwen4,all,tracked,104,31,29.81,37,2,2,7,-4.81,-11.21,0.95
+qwen4,all,shared,104,62,59.62,72,26,25,0,25.0,15.38,34.95
+qwen4,all,shared_rescue,104,70,67.31,86,34,34,0,32.69,23.0,42.57
+qwen4,original,direct,40,10,25.0,15,0,0,0,0.0,,
+qwen4,original,tracked,40,8,20.0,13,0,0,2,-5.0,-12.2,0.0
+qwen4,original,shared,40,10,25.0,15,0,0,0,0.0,0.0,0.0
+qwen4,original,shared_rescue,40,19,47.5,29,9,9,0,22.5,10.53,35.0
+qwen4,authored,direct,64,26,40.62,27,0,0,0,0.0,,
+qwen4,authored,tracked,64,23,35.94,24,2,2,5,-4.69,-14.06,3.12
+qwen4,authored,shared,64,52,81.25,57,26,25,0,40.62,26.56,54.69
+qwen4,authored,shared_rescue,64,51,79.69,57,25,25,0,39.06,25.0,53.12
+qwen4,before,direct,36,21,58.33,22,0,0,0,0.0,,
+qwen4,before,tracked,36,20,55.56,20,1,1,2,-2.78,-13.89,5.56
+qwen4,before,shared,36,30,83.33,31,9,8,0,25.0,11.11,38.89
+qwen4,before,shared_rescue,36,31,86.11,34,10,10,0,27.78,13.89,41.67
+qwen4,after,direct,68,15,22.06,20,0,0,0,0.0,,
+qwen4,after,tracked,68,11,16.18,17,1,1,5,-5.88,-13.04,0.0
+qwen4,after,shared,68,32,47.06,41,17,17,0,25.0,14.93,35.82
+qwen4,after,shared_rescue,68,39,57.35,52,24,24,0,35.29,24.24,46.38
+qwen4,Video-MME,direct,36,17,47.22,18,0,0,0,0.0,,
+qwen4,Video-MME,tracked,36,14,38.89,14,0,0,3,-8.33,-21.62,0.0
+qwen4,Video-MME,shared,36,29,80.56,31,12,11,0,33.33,17.13,50.0
+qwen4,Video-MME,shared_rescue,36,29,80.56,33,12,12,0,33.33,18.42,48.72
+qwen4,NExT-QA,direct,68,19,27.94,24,0,0,0,0.0,,
+qwen4,NExT-QA,tracked,68,17,25.0,23,2,2,4,-2.94,-10.14,4.23
+qwen4,NExT-QA,shared,68,33,48.53,41,14,14,0,20.59,9.09,32.43
+qwen4,NExT-QA,shared_rescue,68,41,60.29,53,22,22,0,32.35,19.99,44.93
+qwen4,original Video-MME,direct,4,2,50.0,2,0,0,0,0.0,,
+qwen4,original Video-MME,tracked,4,2,50.0,2,0,0,0,0.0,,
+qwen4,original Video-MME,shared,4,2,50.0,2,0,0,0,0.0,,
+qwen4,original Video-MME,shared_rescue,4,3,75.0,4,1,1,0,25.0,,
+qwen4,original NExT-QA,direct,36,8,22.22,13,0,0,0,0.0,,
+qwen4,original NExT-QA,tracked,36,6,16.67,11,0,0,2,-5.56,,
+qwen4,original NExT-QA,shared,36,8,22.22,13,0,0,0,0.0,,
+qwen4,original NExT-QA,shared_rescue,36,16,44.44,25,8,8,0,22.22,,
+qwen4,original before,direct,4,1,25.0,1,0,0,0,0.0,,
+qwen4,original before,tracked,4,1,25.0,1,0,0,0,0.0,,
+qwen4,original before,shared,4,1,25.0,1,0,0,0,0.0,,
+qwen4,original before,shared_rescue,4,3,75.0,4,2,2,0,50.0,,
+qwen4,original after,direct,36,9,25.0,14,0,0,0,0.0,,
+qwen4,original after,tracked,36,7,19.44,12,0,0,2,-5.56,,
+qwen4,original after,shared,36,9,25.0,14,0,0,0,0.0,,
+qwen4,original after,shared_rescue,36,16,44.44,25,7,7,0,19.44,,
+qwen4,authored Video-MME,direct,32,15,46.88,16,0,0,0,0.0,,
+qwen4,authored Video-MME,tracked,32,12,37.5,12,0,0,3,-9.38,,
+qwen4,authored Video-MME,shared,32,27,84.38,29,12,11,0,37.5,,
+qwen4,authored Video-MME,shared_rescue,32,26,81.25,29,11,11,0,34.38,,
+qwen4,authored NExT-QA,direct,32,11,34.38,11,0,0,0,0.0,,
+qwen4,authored NExT-QA,tracked,32,11,34.38,12,2,2,2,0.0,,
+qwen4,authored NExT-QA,shared,32,25,78.12,28,14,14,0,43.75,,
+qwen4,authored NExT-QA,shared_rescue,32,25,78.12,28,14,14,0,43.75,,
+qwen4,authored before,direct,32,20,62.5,21,0,0,0,0.0,,
+qwen4,authored before,tracked,32,19,59.38,19,1,1,2,-3.12,,
+qwen4,authored before,shared,32,29,90.62,30,9,8,0,28.12,,
+qwen4,authored before,shared_rescue,32,28,87.5,30,8,8,0,25.0,,
+qwen4,authored after,direct,32,6,18.75,6,0,0,0,0.0,,
+qwen4,authored after,tracked,32,4,12.5,5,1,1,3,-6.25,,
+qwen4,authored after,shared,32,23,71.88,27,17,17,0,53.12,,
+qwen4,authored after,shared_rescue,32,23,71.88,27,17,17,0,53.12,,
+smol,all,direct,104,32,30.77,72,0,0,0,0.0,,
+smol,all,tracked,104,34,32.69,75,4,2,2,1.92,-2.8,6.86
+smol,all,shared,104,62,59.62,86,32,13,2,28.85,18.08,39.81
+smol,all,shared_rescue,104,50,48.08,97,18,18,0,17.31,9.47,26.21
+smol,original,direct,40,11,27.5,24,0,0,0,0.0,,
+smol,original,tracked,40,13,32.5,26,2,1,0,5.0,0.0,12.82
+smol,original,shared,40,11,27.5,24,0,0,0,0.0,0.0,0.0
+smol,original,shared_rescue,40,16,40.0,35,5,5,0,12.5,2.7,22.5
+smol,authored,direct,64,21,32.81,48,0,0,0,0.0,,
+smol,authored,tracked,64,21,32.81,49,2,1,2,0.0,-6.25,6.25
+smol,authored,shared,64,51,79.69,62,32,13,2,46.88,31.25,62.5
+smol,authored,shared_rescue,64,34,53.12,62,13,13,0,20.31,9.38,32.81
+smol,before,direct,36,12,33.33,27,0,0,0,0.0,,
+smol,before,tracked,36,12,33.33,28,1,0,1,0.0,-8.33,8.33
+smol,before,shared,36,26,72.22,34,15,7,1,38.89,22.22,55.56
+smol,before,shared_rescue,36,21,58.33,36,9,9,0,25.0,11.11,38.89
+smol,after,direct,68,20,29.41,45,0,0,0,0.0,,
+smol,after,tracked,68,22,32.35,47,3,2,1,2.94,-2.86,8.83
+smol,after,shared,68,36,52.94,52,17,6,1,23.53,12.68,34.85
+smol,after,shared_rescue,68,29,42.65,61,9,9,0,13.24,5.88,21.74
+smol,Video-MME,direct,36,15,41.67,35,0,0,0,0.0,,
+smol,Video-MME,tracked,36,14,38.89,35,1,0,2,-2.78,-11.76,5.88
+smol,Video-MME,shared,36,29,80.56,35,15,0,1,38.89,19.34,57.14
+smol,Video-MME,shared_rescue,36,15,41.67,36,0,0,0,0.0,0.0,0.0
+smol,NExT-QA,direct,68,17,25.0,37,0,0,0,0.0,,
+smol,NExT-QA,tracked,68,20,29.41,40,3,2,0,4.41,0.0,9.84
+smol,NExT-QA,shared,68,33,48.53,51,17,13,1,23.53,10.45,36.76
+smol,NExT-QA,shared_rescue,68,35,51.47,61,18,18,0,26.47,15.38,38.36
+smol,original Video-MME,direct,4,1,25.0,3,0,0,0,0.0,,
+smol,original Video-MME,tracked,4,1,25.0,3,0,0,0,0.0,,
+smol,original Video-MME,shared,4,1,25.0,3,0,0,0,0.0,,
+smol,original Video-MME,shared_rescue,4,1,25.0,4,0,0,0,0.0,,
+smol,original NExT-QA,direct,36,10,27.78,21,0,0,0,0.0,,
+smol,original NExT-QA,tracked,36,12,33.33,23,2,1,0,5.56,,
+smol,original NExT-QA,shared,36,10,27.78,21,0,0,0,0.0,,
+smol,original NExT-QA,shared_rescue,36,15,41.67,31,5,5,0,13.89,,
+smol,original before,direct,4,0,0.0,2,0,0,0,0.0,,
+smol,original before,tracked,4,0,0.0,3,0,0,0,0.0,,
+smol,original before,shared,4,0,0.0,2,0,0,0,0.0,,
+smol,original before,shared_rescue,4,2,50.0,4,2,2,0,50.0,,
+smol,original after,direct,36,11,30.56,22,0,0,0,0.0,,
+smol,original after,tracked,36,13,36.11,23,2,1,0,5.56,,
+smol,original after,shared,36,11,30.56,22,0,0,0,0.0,,
+smol,original after,shared_rescue,36,14,38.89,31,3,3,0,8.33,,
+smol,authored Video-MME,direct,32,14,43.75,32,0,0,0,0.0,,
+smol,authored Video-MME,tracked,32,13,40.62,32,1,0,2,-3.12,,
+smol,authored Video-MME,shared,32,28,87.5,32,15,0,1,43.75,,
+smol,authored Video-MME,shared_rescue,32,14,43.75,32,0,0,0,0.0,,
+smol,authored NExT-QA,direct,32,7,21.88,16,0,0,0,0.0,,
+smol,authored NExT-QA,tracked,32,8,25.0,17,1,1,0,3.12,,
+smol,authored NExT-QA,shared,32,23,71.88,30,17,13,1,50.0,,
+smol,authored NExT-QA,shared_rescue,32,20,62.5,30,13,13,0,40.62,,
+smol,authored before,direct,32,12,37.5,25,0,0,0,0.0,,
+smol,authored before,tracked,32,12,37.5,25,1,0,1,0.0,,
+smol,authored before,shared,32,26,81.25,32,15,7,1,43.75,,
+smol,authored before,shared_rescue,32,19,59.38,32,7,7,0,21.88,,
+smol,authored after,direct,32,9,28.12,23,0,0,0,0.0,,
+smol,authored after,tracked,32,9,28.12,24,1,1,1,0.0,,
+smol,authored after,shared,32,25,78.12,30,17,6,1,50.0,,
+smol,authored after,shared_rescue,32,15,46.88,30,6,6,0,18.75,,
+muse,all,direct,104,69,66.35,92,0,0,0,0.0,,
+muse,all,tracked,104,64,61.54,92,4,1,9,-4.81,-11.65,2.86
+muse,all,shared,104,78,75.0,92,11,0,2,8.65,1.98,15.89
+muse,all,shared_rescue,104,72,69.23,97,3,3,0,2.88,0.0,6.38
+muse,original,direct,40,21,52.5,29,0,0,0,0.0,,
+muse,original,tracked,40,20,50.0,30,1,1,2,-2.5,-10.53,5.41
+muse,original,shared,40,21,52.5,29,0,0,0,0.0,0.0,0.0
+muse,original,shared_rescue,40,24,60.0,34,3,3,0,7.5,0.0,15.38
+muse,authored,direct,64,48,75.0,63,0,0,0,0.0,,
+muse,authored,tracked,64,44,68.75,62,3,0,7,-6.25,-15.62,4.69
+muse,authored,shared,64,57,89.06,63,11,0,2,14.06,3.12,25.0
+muse,authored,shared_rescue,64,48,75.0,63,0,0,0,0.0,0.0,0.0
+muse,before,direct,36,29,80.56,34,0,0,0,0.0,,
+muse,before,tracked,36,29,80.56,34,2,0,2,0.0,-11.11,11.11
+muse,before,shared,36,32,88.89,34,3,0,0,8.33,0.0,19.44
+muse,before,shared_rescue,36,30,83.33,35,1,1,0,2.78,0.0,8.33
+muse,after,direct,68,40,58.82,58,0,0,0,0.0,,
+muse,after,tracked,68,35,51.47,58,2,1,7,-7.35,-16.18,1.45
+muse,after,shared,68,46,67.65,58,8,0,2,8.82,0.0,17.91
+muse,after,shared_rescue,68,42,61.76,62,2,2,0,2.94,0.0,7.35
+muse,Video-MME,direct,36,25,69.44,35,0,0,0,0.0,,
+muse,Video-MME,tracked,36,23,63.89,34,2,0,4,-5.56,-19.44,11.11
+muse,Video-MME,shared,36,30,83.33,35,6,0,1,13.89,0.0,29.73
+muse,Video-MME,shared_rescue,36,25,69.44,35,0,0,0,0.0,0.0,0.0
+muse,NExT-QA,direct,68,44,64.71,57,0,0,0,0.0,,
+muse,NExT-QA,tracked,68,41,60.29,58,2,1,5,-4.41,-11.76,3.03
+muse,NExT-QA,shared,68,48,70.59,57,5,0,1,5.88,0.0,12.5
+muse,NExT-QA,shared_rescue,68,47,69.12,62,3,3,0,4.41,0.0,9.59
+muse,original Video-MME,direct,4,2,50.0,4,0,0,0,0.0,,
+muse,original Video-MME,tracked,4,2,50.0,4,0,0,0,0.0,,
+muse,original Video-MME,shared,4,2,50.0,4,0,0,0,0.0,,
+muse,original Video-MME,shared_rescue,4,2,50.0,4,0,0,0,0.0,,
+muse,original NExT-QA,direct,36,19,52.78,25,0,0,0,0.0,,
+muse,original NExT-QA,tracked,36,18,50.0,26,1,1,2,-2.78,,
+muse,original NExT-QA,shared,36,19,52.78,25,0,0,0,0.0,,
+muse,original NExT-QA,shared_rescue,36,22,61.11,30,3,3,0,8.33,,
+muse,original before,direct,4,2,50.0,3,0,0,0,0.0,,
+muse,original before,tracked,4,2,50.0,3,0,0,0,0.0,,
+muse,original before,shared,4,2,50.0,3,0,0,0,0.0,,
+muse,original before,shared_rescue,4,3,75.0,4,1,1,0,25.0,,
+muse,original after,direct,36,19,52.78,26,0,0,0,0.0,,
+muse,original after,tracked,36,18,50.0,27,1,1,2,-2.78,,
+muse,original after,shared,36,19,52.78,26,0,0,0,0.0,,
+muse,original after,shared_rescue,36,21,58.33,30,2,2,0,5.56,,
+muse,authored Video-MME,direct,32,23,71.88,31,0,0,0,0.0,,
+muse,authored Video-MME,tracked,32,21,65.62,30,2,0,4,-6.25,,
+muse,authored Video-MME,shared,32,28,87.5,31,6,0,1,15.62,,
+muse,authored Video-MME,shared_rescue,32,23,71.88,31,0,0,0,0.0,,
+muse,authored NExT-QA,direct,32,25,78.12,32,0,0,0,0.0,,
+muse,authored NExT-QA,tracked,32,23,71.88,32,1,0,3,-6.25,,
+muse,authored NExT-QA,shared,32,29,90.62,32,5,0,1,12.5,,
+muse,authored NExT-QA,shared_rescue,32,25,78.12,32,0,0,0,0.0,,
+muse,authored before,direct,32,27,84.38,31,0,0,0,0.0,,
+muse,authored before,tracked,32,27,84.38,31,2,0,2,0.0,,
+muse,authored before,shared,32,30,93.75,31,3,0,0,9.38,,
+muse,authored before,shared_rescue,32,27,84.38,31,0,0,0,0.0,,
+muse,authored after,direct,32,21,65.62,32,0,0,0,0.0,,
+muse,authored after,tracked,32,17,53.12,31,1,0,5,-12.5,,
+muse,authored after,shared,32,27,84.38,32,8,0,2,18.75,,
+muse,authored after,shared_rescue,32,21,65.62,32,0,0,0,0.0,,
+all,all,direct,1248,739,59.21,974,0,0,0,0.0,,
+all,all,tracked,1248,732,58.65,954,64,23,71,-0.56,-2.53,1.36
+all,all,shared,1248,900,72.12,1090,185,103,24,12.9,7.42,18.12
+all,all,shared_rescue,1248,882,70.67,1159,143,143,0,11.46,8.8,14.24
+all,original,direct,480,243,50.62,352,0,0,0,0.0,,
+all,original,tracked,480,248,51.67,349,29,15,24,1.04,-1.71,3.95
+all,original,shared,480,243,50.62,352,0,0,0,0.0,0.0,0.0
+all,original,shared_rescue,480,283,58.96,421,40,40,0,8.33,3.83,12.9
+all,authored,direct,768,496,64.58,622,0,0,0,0.0,,
+all,authored,tracked,768,484,63.02,605,35,8,47,-1.56,-4.17,0.91
+all,authored,shared,768,657,85.55,738,185,103,24,20.96,12.37,28.39
+all,authored,shared_rescue,768,599,77.99,738,103,103,0,13.41,10.16,16.8
+all,before,direct,432,299,69.21,352,0,0,0,0.0,,
+all,before,tracked,432,289,66.9,346,11,5,21,-2.31,-4.86,0.0
+all,before,shared,432,373,86.34,406,81,51,7,17.13,10.19,23.15
+all,before,shared_rescue,432,362,83.8,422,63,63,0,14.58,10.42,18.75
+all,after,direct,816,440,53.92,622,0,0,0,0.0,,
+all,after,tracked,816,443,54.29,608,53,18,50,0.37,-2.15,2.86
+all,after,shared,816,527,64.58,684,104,52,17,10.66,4.98,16.41
+all,after,shared_rescue,816,520,63.73,737,80,80,0,9.8,6.82,12.98
+all,Video-MME,direct,432,286,66.2,368,0,0,0,0.0,,
+all,Video-MME,tracked,432,281,65.05,346,22,2,27,-1.16,-4.66,2.41
+all,Video-MME,shared,432,370,85.65,413,90,41,6,19.44,11.29,26.54
+all,Video-MME,shared_rescue,432,329,76.16,420,43,43,0,9.95,6.94,12.73
+all,NExT-QA,direct,816,453,55.51,606,0,0,0,0.0,,
+all,NExT-QA,tracked,816,451,55.27,608,42,21,44,-0.25,-2.41,1.98
+all,NExT-QA,shared,816,530,64.95,677,95,62,18,9.44,2.24,16.21
+all,NExT-QA,shared_rescue,816,553,67.77,739,100,100,0,12.25,8.47,16.09
+all,original Video-MME,direct,48,28,58.33,41,0,0,0,0.0,,
+all,original Video-MME,tracked,48,29,60.42,39,2,0,1,2.08,,
+all,original Video-MME,shared,48,28,58.33,41,0,0,0,0.0,,
+all,original Video-MME,shared_rescue,48,30,62.5,48,2,2,0,4.17,,
+all,original NExT-QA,direct,432,215,49.77,311,0,0,0,0.0,,
+all,original NExT-QA,tracked,432,219,50.69,310,27,15,23,0.93,,
+all,original NExT-QA,shared,432,215,49.77,311,0,0,0,0.0,,
+all,original NExT-QA,shared_rescue,432,253,58.56,373,38,38,0,8.8,,
+all,original before,direct,48,22,45.83,32,0,0,0,0.0,,
+all,original before,tracked,48,21,43.75,31,0,0,1,-2.08,,
+all,original before,shared,48,22,45.83,32,0,0,0,0.0,,
+all,original before,shared_rescue,48,34,70.83,48,12,12,0,25.0,,
+all,original after,direct,432,221,51.16,320,0,0,0,0.0,,
+all,original after,tracked,432,227,52.55,318,29,15,23,1.39,,
+all,original after,shared,432,221,51.16,320,0,0,0,0.0,,
+all,original after,shared_rescue,432,249,57.64,373,28,28,0,6.48,,
+all,authored Video-MME,direct,384,258,67.19,327,0,0,0,0.0,,
+all,authored Video-MME,tracked,384,252,65.62,307,20,2,26,-1.56,,
+all,authored Video-MME,shared,384,342,89.06,372,90,41,6,21.88,,
+all,authored Video-MME,shared_rescue,384,299,77.86,372,41,41,0,10.68,,
+all,authored NExT-QA,direct,384,238,61.98,295,0,0,0,0.0,,
+all,authored NExT-QA,tracked,384,232,60.42,298,15,6,21,-1.56,,
+all,authored NExT-QA,shared,384,315,82.03,366,95,62,18,20.05,,
+all,authored NExT-QA,shared_rescue,384,300,78.12,366,62,62,0,16.15,,
+all,authored before,direct,384,277,72.14,320,0,0,0,0.0,,
+all,authored before,tracked,384,268,69.79,315,11,5,20,-2.34,,
+all,authored before,shared,384,351,91.41,374,81,51,7,19.27,,
+all,authored before,shared_rescue,384,328,85.42,374,51,51,0,13.28,,
+all,authored after,direct,384,219,57.03,302,0,0,0,0.0,,
+all,authored after,tracked,384,216,56.25,290,24,3,27,-0.78,,
+all,authored after,shared,384,306,79.69,364,104,52,17,22.66,,
+all,authored after,shared_rescue,384,271,70.57,364,52,52,0,13.54,,

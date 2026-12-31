@@ -1,0 +1,122 @@
+[
+ {
+  "recordings": 1,
+  "rows": 1344,
+  "generated": 8333,
+  "complete": false,
+  "sha256": "41baa00e0e64f6fd086683399ce9e082337dd6ac4a3b4a0a336d0c1b314da4fe",
+  "spot_checks": 28,
+  "matching_top": 28,
+  "checked_utc": "2026-12-30T20:09:36.151842+00:00"
+ },
+ {
+  "recordings": 8,
+  "rows": 10752,
+  "generated": 68310,
+  "complete": false,
+  "sha256": "f482e8af20dd45c700894ebf67173aa59a723ec14c24c4df0769dcc7b4e013c4",
+  "spot_checks": 28,
+  "matching_top": 28,
+  "checked_utc": "2026-12-30T20:12:01.156265+00:00"
+ },
+ {
+  "recordings": 16,
+  "rows": 21504,
+  "generated": 134318,
+  "complete": false,
+  "sha256": "89721425bf2cb2abb0b488b2f52402ec532e7d5940311e0037a8daf329510c1b",
+  "spot_checks": 28,
+  "matching_top": 28,
+  "checked_utc": "2026-12-30T20:16:10.455578+00:00"
+ },
+ {
+  "recordings": 32,
+  "rows": 43008,
+  "generated": 266466,
+  "complete": false,
+  "sha256": "1080dd9ece6ec9c8fc489a7f7cfd99adc350f52ea5b7fc10e93a228e101247a1",
+  "spot_checks": 56,
+  "matching_top": 56,
+  "checked_utc": "2026-12-30T20:24:20.101531+00:00"
+ },
+ {
+  "recordings": 48,
+  "rows": 64512,
+  "generated": 399092,
+  "complete": false,
+  "sha256": "51e477d69a255b066065aa76488868ac111b39948125701aca14f30ef53f8217",
+  "spot_checks": 56,
+  "matching_top": 56,
+  "checked_utc": "2026-12-30T20:31:55.063287+00:00"
+ },
+ {
+  "recordings": 64,
+  "rows": 86016,
+  "generated": 533835,
+  "complete": false,
+  "sha256": "2514e4d48f949cba242312a67f10329da2be00fa90d5914ed49f165fbf920b13",
+  "spot_checks": 84,
+  "matching_top": 84,
+  "checked_utc": "2026-12-30T20:39:51.329077+00:00"
+ },
+ {
+  "recordings": 80,
+  "rows": 107520,
+  "generated": 662610,
+  "complete": false,
+  "sha256": "b84ff7bed58ebdd7e80753caeb67bf7f49fed78183a128ce09dd34eba2d7411d",
+  "spot_checks": 84,
+  "matching_top": 84,
+  "checked_utc": "2026-12-30T20:48:05.484762+00:00"
+ },
+ {
+  "recordings": 96,
+  "rows": 129024,
+  "generated": 792820,
+  "complete": false,
+  "sha256": "e1b4f1f86f8b6db9f107cf547a91a7b3995d4c5e6c15fc83185a4a4135b978b0",
+  "spot_checks": 112,
+  "matching_top": 112,
+  "checked_utc": "2026-12-30T20:55:17.690561+00:00"
+ },
+ {
+  "recordings": 112,
+  "rows": 150528,
+  "generated": 923499,
+  "complete": false,
+  "sha256": "83caf75e37fcbc7eea41ce260d8757f187d5fe75fda65aabb1bbb37cd6853f83",
+  "spot_checks": 112,
+  "matching_top": 112,
+  "checked_utc": "2026-12-30T21:03:15.564855+00:00"
+ },
+ {
+  "recordings": 128,
+  "rows": 172032,
+  "generated": 1057379,
+  "complete": false,
+  "sha256": "66d920ef61d5fe5e02febfbb1df88dd58aad2b2dfed0b0832214442210fa547d",
+  "spot_checks": 140,
+  "matching_top": 140,
+  "checked_utc": "2026-12-30T21:11:00.752598+00:00"
+ },
+ {
+  "recordings": 144,
+  "rows": 193536,
+  "generated": 1190716,
+  "complete": false,
+  "sha256": "8947abbd01619a357130a11d701d45cbf4e64814c00e571f4f7b4300adc4a871",
+  "spot_checks": 140,
+  "matching_top": 140,
+  "checked_utc": "2026-12-30T21:18:47.640524+00:00"
+ },
+ {
+  "recordings": 160,
+  "rows": 215040,
+  "generated": 1323440,
+  "complete": true,
+  "sha256": "aa23517066520746a85631d04ba6c294813ffe85de4523a41d21ad23ab0ef4fe",
+  "spot_checks": 168,
+  "matching_top": 167,
+  "checked_utc": "2026-12-30T21:27:13.925649+00:00"
+ }
+]

@@ -1,0 +1,72 @@
+﻿model,origin,status,n,strict_hits,direct_hits
+claude,original,nearest,17,5,9
+claude,original,unique,10,6,4
+claude,original,no candidate,5,0,1
+claude,original,no anchor,4,0,2
+claude,original,invalid,4,0,0
+claude,authored,unique,38,38,36
+claude,authored,invalid,2,0,2
+claude,authored,no candidate,13,0,9
+claude,authored,nearest,11,2,10
+sonnet,original,nearest,20,11,16
+sonnet,original,unique,9,4,5
+sonnet,original,no candidate,8,0,4
+sonnet,original,tie,1,0,1
+sonnet,original,no anchor,2,0,1
+sonnet,authored,unique,52,48,50
+sonnet,authored,no candidate,8,0,3
+sonnet,authored,nearest,2,1,2
+sonnet,authored,no anchor,2,0,2
+qwen25,original,invalid,13,0,7
+qwen25,original,no anchor,17,0,11
+qwen25,original,nearest,9,3,6
+qwen25,original,no candidate,1,0,1
+qwen25,authored,no anchor,30,0,16
+qwen25,authored,invalid,16,0,9
+qwen25,authored,no candidate,9,0,7
+qwen25,authored,nearest,9,3,7
+qwen3,original,no candidate,3,0,0
+qwen3,original,nearest,13,5,7
+qwen3,original,invalid,18,0,8
+qwen3,original,no anchor,6,0,4
+qwen3,authored,invalid,28,0,10
+qwen3,authored,no candidate,16,0,4
+qwen3,authored,nearest,16,4,4
+qwen3,authored,no anchor,4,0,1
+qwen35,original,invalid,16,0,5
+qwen35,original,no anchor,23,0,11
+qwen35,original,unique,1,0,1
+qwen35,authored,invalid,26,0,7
+qwen35,authored,no anchor,36,0,3
+qwen35,authored,no candidate,1,0,0
+qwen35,authored,unique,1,0,0
+qwen4,original,nearest,3,3,3
+qwen4,original,invalid,19,0,10
+qwen4,original,unique,4,2,2
+qwen4,original,no candidate,4,0,3
+qwen4,original,no anchor,10,0,6
+qwen4,authored,unique,29,24,13
+qwen4,authored,no anchor,16,0,9
+qwen4,authored,invalid,8,0,6
+qwen4,authored,no candidate,10,0,5
+qwen4,authored,nearest,1,1,0
+smol,original,invalid,38,0,9
+smol,original,no anchor,2,0,0
+smol,authored,invalid,58,0,22
+smol,authored,no anchor,6,0,3
+muse,original,invalid,34,0,19
+muse,original,no anchor,4,0,2
+muse,original,no candidate,2,0,1
+muse,authored,invalid,62,0,42
+muse,authored,unique,2,2,1
+all,original,nearest,62,27,41
+all,original,unique,24,12,12
+all,original,no candidate,23,0,10
+all,original,no anchor,68,0,37
+all,original,invalid,142,0,58
+all,original,tie,1,0,1
+all,authored,unique,122,112,100
+all,authored,invalid,200,0,98
+all,authored,no candidate,57,0,28
+all,authored,nearest,39,11,23
+all,authored,no anchor,94,0,34

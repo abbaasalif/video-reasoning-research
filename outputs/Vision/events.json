@@ -1,0 +1,898 @@
+{
+  "v00b": {
+    "clip": "v00",
+    "options": [
+      "Pouring something from something into something",
+      "Tearing something into pieces",
+      "Hitting something against/with something"
+    ],
+    "reference": "Mixing something with something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Mixing something with something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Mixing something with something\"?\n(A) Pouring something from something into something\n(B) Tearing something into pieces\n(C) Hitting something against/with something",
+    "answer": "A",
+    "frames": {
+      "Tearing something into pieces": [
+        72,
+        130
+      ],
+      "Pouring something from something into something": [
+        402,
+        568
+      ],
+      "Mixing something with something": [
+        698,
+        785
+      ],
+      "Hitting something against/with something": [
+        800,
+        872
+      ]
+    },
+    "gap": 102
+  },
+  "v00a": {
+    "clip": "v00",
+    "options": [
+      "Pouring something from something into something",
+      "Tearing something into pieces",
+      "Hitting something against/with something"
+    ],
+    "reference": "Mixing something with something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Mixing something with something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Mixing something with something\"?\n(A) Pouring something from something into something\n(B) Tearing something into pieces\n(C) Hitting something against/with something",
+    "answer": "C",
+    "frames": {
+      "Tearing something into pieces": [
+        72,
+        130
+      ],
+      "Pouring something from something into something": [
+        402,
+        568
+      ],
+      "Mixing something with something": [
+        698,
+        785
+      ],
+      "Hitting something against/with something": [
+        800,
+        872
+      ]
+    },
+    "gap": 102
+  },
+  "v01b": {
+    "clip": "v01",
+    "options": [
+      "Opening something",
+      "Showing something to the camera",
+      "Taking something out of something"
+    ],
+    "reference": "Writing or drawing something on a piece of paper",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Writing or drawing something on a piece of paper\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Writing or drawing something on a piece of paper\"?\n(A) Opening something\n(B) Showing something to the camera\n(C) Taking something out of something",
+    "answer": "A",
+    "frames": {
+      "Opening something": [
+        57,
+        101
+      ],
+      "Writing or drawing something on a piece of paper": [
+        109,
+        355
+      ],
+      "Showing something to the camera": [
+        408,
+        589
+      ],
+      "Taking something out of something": [
+        707,
+        727
+      ]
+    },
+    "gap": 52
+  },
+  "v01a": {
+    "clip": "v01",
+    "options": [
+      "Opening something",
+      "Showing something to the camera",
+      "Taking something out of something"
+    ],
+    "reference": "Writing or drawing something on a piece of paper",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Writing or drawing something on a piece of paper\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Writing or drawing something on a piece of paper\"?\n(A) Opening something\n(B) Showing something to the camera\n(C) Taking something out of something",
+    "answer": "B",
+    "frames": {
+      "Opening something": [
+        57,
+        101
+      ],
+      "Writing or drawing something on a piece of paper": [
+        109,
+        355
+      ],
+      "Showing something to the camera": [
+        408,
+        589
+      ],
+      "Taking something out of something": [
+        707,
+        727
+      ]
+    },
+    "gap": 52
+  },
+  "v04b": {
+    "clip": "v04",
+    "options": [
+      "Putting something on top of something",
+      "Putting something into something",
+      "Turning something on"
+    ],
+    "reference": "Unplugging something from something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Unplugging something from something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Unplugging something from something\"?\n(A) Putting something on top of something\n(B) Putting something into something\n(C) Turning something on",
+    "answer": "A",
+    "frames": {
+      "Putting something on top of something": [
+        52,
+        122
+      ],
+      "Unplugging something from something": [
+        146,
+        205
+      ],
+      "Putting something into something": [
+        218,
+        324
+      ],
+      "Turning something on": [
+        350,
+        421
+      ]
+    },
+    "gap": 72
+  },
+  "v04a": {
+    "clip": "v04",
+    "options": [
+      "Putting something on top of something",
+      "Putting something into something",
+      "Turning something on"
+    ],
+    "reference": "Unplugging something from something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Unplugging something from something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Unplugging something from something\"?\n(A) Putting something on top of something\n(B) Putting something into something\n(C) Turning something on",
+    "answer": "B",
+    "frames": {
+      "Putting something on top of something": [
+        52,
+        122
+      ],
+      "Unplugging something from something": [
+        146,
+        205
+      ],
+      "Putting something into something": [
+        218,
+        324
+      ],
+      "Turning something on": [
+        350,
+        421
+      ]
+    },
+    "gap": 72
+  },
+  "v06b": {
+    "clip": "v06",
+    "options": [
+      "Putting something on top of something",
+      "Turning something on",
+      "Turning something off"
+    ],
+    "reference": "Rotating something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Rotating something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Rotating something\"?\n(A) Putting something on top of something\n(B) Turning something on\n(C) Turning something off",
+    "answer": "B",
+    "frames": {
+      "Turning something on": [
+        42,
+        75
+      ],
+      "Rotating something": [
+        84,
+        251
+      ],
+      "Putting something on top of something": [
+        270,
+        354
+      ],
+      "Turning something off": [
+        557,
+        631
+      ]
+    },
+    "gap": 42
+  },
+  "v06a": {
+    "clip": "v06",
+    "options": [
+      "Putting something on top of something",
+      "Turning something on",
+      "Turning something off"
+    ],
+    "reference": "Rotating something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Rotating something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Rotating something\"?\n(A) Putting something on top of something\n(B) Turning something on\n(C) Turning something off",
+    "answer": "A",
+    "frames": {
+      "Turning something on": [
+        42,
+        75
+      ],
+      "Rotating something": [
+        84,
+        251
+      ],
+      "Putting something on top of something": [
+        270,
+        354
+      ],
+      "Turning something off": [
+        557,
+        631
+      ]
+    },
+    "gap": 42
+  },
+  "v17b": {
+    "clip": "v17",
+    "options": [
+      "Opening something",
+      "Taking something out of something",
+      "Putting something on top of something"
+    ],
+    "reference": "Putting something into something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Putting something into something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Putting something into something\"?\n(A) Opening something\n(B) Taking something out of something\n(C) Putting something on top of something",
+    "answer": "A",
+    "frames": {
+      "Opening something": [
+        30,
+        92
+      ],
+      "Putting something into something": [
+        108,
+        157
+      ],
+      "Taking something out of something": [
+        474,
+        579
+      ],
+      "Putting something on top of something": [
+        794,
+        896
+      ]
+    },
+    "gap": 78
+  },
+  "v17a": {
+    "clip": "v17",
+    "options": [
+      "Opening something",
+      "Taking something out of something",
+      "Putting something on top of something"
+    ],
+    "reference": "Putting something into something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Putting something into something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Putting something into something\"?\n(A) Opening something\n(B) Taking something out of something\n(C) Putting something on top of something",
+    "answer": "B",
+    "frames": {
+      "Opening something": [
+        30,
+        92
+      ],
+      "Putting something into something": [
+        108,
+        157
+      ],
+      "Taking something out of something": [
+        474,
+        579
+      ],
+      "Putting something on top of something": [
+        794,
+        896
+      ]
+    },
+    "gap": 78
+  },
+  "v19b": {
+    "clip": "v19",
+    "options": [
+      "Putting something into something",
+      "Clapping hands",
+      "Hitting something against/with something"
+    ],
+    "reference": "Juggling something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Juggling something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Juggling something\"?\n(A) Putting something into something\n(B) Clapping hands\n(C) Hitting something against/with something",
+    "answer": "C",
+    "frames": {
+      "Clapping hands": [
+        27,
+        41
+      ],
+      "Hitting something against/with something": [
+        131,
+        147
+      ],
+      "Juggling something": [
+        223,
+        290
+      ],
+      "Putting something into something": [
+        304,
+        358
+      ]
+    },
+    "gap": 81
+  },
+  "v19a": {
+    "clip": "v19",
+    "options": [
+      "Putting something into something",
+      "Clapping hands",
+      "Hitting something against/with something"
+    ],
+    "reference": "Juggling something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Juggling something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Juggling something\"?\n(A) Putting something into something\n(B) Clapping hands\n(C) Hitting something against/with something",
+    "answer": "A",
+    "frames": {
+      "Clapping hands": [
+        27,
+        41
+      ],
+      "Hitting something against/with something": [
+        131,
+        147
+      ],
+      "Juggling something": [
+        223,
+        290
+      ],
+      "Putting something into something": [
+        304,
+        358
+      ]
+    },
+    "gap": 81
+  },
+  "v21b": {
+    "clip": "v21",
+    "options": [
+      "Putting something into something",
+      "Mixing something with something",
+      "Shuffling objects"
+    ],
+    "reference": "Breaking something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Breaking something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Breaking something\"?\n(A) Putting something into something\n(B) Mixing something with something\n(C) Shuffling objects",
+    "answer": "C",
+    "frames": {
+      "Shuffling objects": [
+        35,
+        133
+      ],
+      "Breaking something": [
+        153,
+        287
+      ],
+      "Putting something into something": [
+        287,
+        363
+      ],
+      "Mixing something with something": [
+        541,
+        683
+      ]
+    },
+    "gap": 118
+  },
+  "v21a": {
+    "clip": "v21",
+    "options": [
+      "Putting something into something",
+      "Mixing something with something",
+      "Shuffling objects"
+    ],
+    "reference": "Breaking something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Breaking something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Breaking something\"?\n(A) Putting something into something\n(B) Mixing something with something\n(C) Shuffling objects",
+    "answer": "A",
+    "frames": {
+      "Shuffling objects": [
+        35,
+        133
+      ],
+      "Breaking something": [
+        153,
+        287
+      ],
+      "Putting something into something": [
+        287,
+        363
+      ],
+      "Mixing something with something": [
+        541,
+        683
+      ]
+    },
+    "gap": 118
+  },
+  "v26b": {
+    "clip": "v26",
+    "options": [
+      "Opening something",
+      "Putting something into something",
+      "Taking something out of something"
+    ],
+    "reference": "Closing something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Closing something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Closing something\"?\n(A) Opening something\n(B) Putting something into something\n(C) Taking something out of something",
+    "answer": "B",
+    "frames": {
+      "Opening something": [
+        19,
+        84
+      ],
+      "Putting something into something": [
+        71,
+        118
+      ],
+      "Closing something": [
+        249,
+        254
+      ],
+      "Taking something out of something": [
+        321,
+        344
+      ]
+    },
+    "gap": 52
+  },
+  "v26a": {
+    "clip": "v26",
+    "options": [
+      "Opening something",
+      "Putting something into something",
+      "Taking something out of something"
+    ],
+    "reference": "Closing something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Closing something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Closing something\"?\n(A) Opening something\n(B) Putting something into something\n(C) Taking something out of something",
+    "answer": "C",
+    "frames": {
+      "Opening something": [
+        19,
+        84
+      ],
+      "Putting something into something": [
+        71,
+        118
+      ],
+      "Closing something": [
+        249,
+        254
+      ],
+      "Taking something out of something": [
+        321,
+        344
+      ]
+    },
+    "gap": 52
+  },
+  "v27b": {
+    "clip": "v27",
+    "options": [
+      "Putting something into something",
+      "Mixing something with something",
+      "Breaking something"
+    ],
+    "reference": "Shuffling objects",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Shuffling objects\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Shuffling objects\"?\n(A) Putting something into something\n(B) Mixing something with something\n(C) Breaking something",
+    "answer": "A",
+    "frames": {
+      "Breaking something": [
+        147,
+        247
+      ],
+      "Putting something into something": [
+        247,
+        287
+      ],
+      "Shuffling objects": [
+        377,
+        513
+      ],
+      "Mixing something with something": [
+        623,
+        747
+      ]
+    },
+    "gap": 100
+  },
+  "v27a": {
+    "clip": "v27",
+    "options": [
+      "Putting something into something",
+      "Mixing something with something",
+      "Breaking something"
+    ],
+    "reference": "Shuffling objects",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Shuffling objects\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Shuffling objects\"?\n(A) Putting something into something\n(B) Mixing something with something\n(C) Breaking something",
+    "answer": "B",
+    "frames": {
+      "Breaking something": [
+        147,
+        247
+      ],
+      "Putting something into something": [
+        247,
+        287
+      ],
+      "Shuffling objects": [
+        377,
+        513
+      ],
+      "Mixing something with something": [
+        623,
+        747
+      ]
+    },
+    "gap": 100
+  },
+  "v34b": {
+    "clip": "v34",
+    "options": [
+      "Putting something into something",
+      "Putting something on top of something",
+      "Pouring something from something into something"
+    ],
+    "reference": "Opening something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Opening something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Opening something\"?\n(A) Putting something into something\n(B) Putting something on top of something\n(C) Pouring something from something into something",
+    "answer": "B",
+    "frames": {
+      "Putting something on top of something": [
+        37,
+        182
+      ],
+      "Opening something": [
+        198,
+        312
+      ],
+      "Putting something into something": [
+        325,
+        413
+      ],
+      "Pouring something from something into something": [
+        1000,
+        1047
+      ]
+    },
+    "gap": 127
+  },
+  "v34a": {
+    "clip": "v34",
+    "options": [
+      "Putting something into something",
+      "Putting something on top of something",
+      "Pouring something from something into something"
+    ],
+    "reference": "Opening something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Opening something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Opening something\"?\n(A) Putting something into something\n(B) Putting something on top of something\n(C) Pouring something from something into something",
+    "answer": "A",
+    "frames": {
+      "Putting something on top of something": [
+        37,
+        182
+      ],
+      "Opening something": [
+        198,
+        312
+      ],
+      "Putting something into something": [
+        325,
+        413
+      ],
+      "Pouring something from something into something": [
+        1000,
+        1047
+      ]
+    },
+    "gap": 127
+  },
+  "v40b": {
+    "clip": "v40",
+    "options": [
+      "Turning something on",
+      "Hitting something against/with something",
+      "Opening something"
+    ],
+    "reference": "Lifting something and placing it back down",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Lifting something and placing it back down\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Lifting something and placing it back down\"?\n(A) Turning something on\n(B) Hitting something against/with something\n(C) Opening something",
+    "answer": "C",
+    "frames": {
+      "Hitting something against/with something": [
+        44,
+        97
+      ],
+      "Opening something": [
+        110,
+        143
+      ],
+      "Lifting something and placing it back down": [
+        175,
+        234
+      ],
+      "Turning something on": [
+        441,
+        449
+      ]
+    },
+    "gap": 65
+  },
+  "v40a": {
+    "clip": "v40",
+    "options": [
+      "Turning something on",
+      "Hitting something against/with something",
+      "Opening something"
+    ],
+    "reference": "Lifting something and placing it back down",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Lifting something and placing it back down\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Lifting something and placing it back down\"?\n(A) Turning something on\n(B) Hitting something against/with something\n(C) Opening something",
+    "answer": "A",
+    "frames": {
+      "Hitting something against/with something": [
+        44,
+        97
+      ],
+      "Opening something": [
+        110,
+        143
+      ],
+      "Lifting something and placing it back down": [
+        175,
+        234
+      ],
+      "Turning something on": [
+        441,
+        449
+      ]
+    },
+    "gap": 65
+  },
+  "v41b": {
+    "clip": "v41",
+    "options": [
+      "Covering something with something",
+      "Tearing something into pieces",
+      "Shuffling objects"
+    ],
+    "reference": "Opening something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Opening something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Opening something\"?\n(A) Covering something with something\n(B) Tearing something into pieces\n(C) Shuffling objects",
+    "answer": "B",
+    "frames": {
+      "Tearing something into pieces": [
+        34,
+        77
+      ],
+      "Opening something": [
+        234,
+        307
+      ],
+      "Covering something with something": [
+        457,
+        515
+      ],
+      "Shuffling objects": [
+        721,
+        844
+      ]
+    },
+    "gap": 200
+  },
+  "v41a": {
+    "clip": "v41",
+    "options": [
+      "Covering something with something",
+      "Tearing something into pieces",
+      "Shuffling objects"
+    ],
+    "reference": "Opening something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Opening something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Opening something\"?\n(A) Covering something with something\n(B) Tearing something into pieces\n(C) Shuffling objects",
+    "answer": "A",
+    "frames": {
+      "Tearing something into pieces": [
+        34,
+        77
+      ],
+      "Opening something": [
+        234,
+        307
+      ],
+      "Covering something with something": [
+        457,
+        515
+      ],
+      "Shuffling objects": [
+        721,
+        844
+      ]
+    },
+    "gap": 200
+  },
+  "v48b": {
+    "clip": "v48",
+    "options": [
+      "Rotating something",
+      "Turning something on",
+      "Turning something off"
+    ],
+    "reference": "Unplugging something from something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Unplugging something from something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Unplugging something from something\"?\n(A) Rotating something\n(B) Turning something on\n(C) Turning something off",
+    "answer": "A",
+    "frames": {
+      "Rotating something": [
+        19,
+        195
+      ],
+      "Unplugging something from something": [
+        225,
+        299
+      ],
+      "Turning something on": [
+        577,
+        609
+      ],
+      "Turning something off": [
+        610,
+        672
+      ]
+    },
+    "gap": 33
+  },
+  "v48a": {
+    "clip": "v48",
+    "options": [
+      "Rotating something",
+      "Turning something on",
+      "Turning something off"
+    ],
+    "reference": "Unplugging something from something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Unplugging something from something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Unplugging something from something\"?\n(A) Rotating something\n(B) Turning something on\n(C) Turning something off",
+    "answer": "B",
+    "frames": {
+      "Rotating something": [
+        19,
+        195
+      ],
+      "Unplugging something from something": [
+        225,
+        299
+      ],
+      "Turning something on": [
+        577,
+        609
+      ],
+      "Turning something off": [
+        610,
+        672
+      ]
+    },
+    "gap": 33
+  },
+  "v52b": {
+    "clip": "v52",
+    "options": [
+      "Turning something on",
+      "Taking something out of something",
+      "Turning something off"
+    ],
+    "reference": "Covering something with something",
+    "direction": "before",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Covering something with something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time before the first start of \"Covering something with something\"?\n(A) Turning something on\n(B) Taking something out of something\n(C) Turning something off",
+    "answer": "A",
+    "frames": {
+      "Turning something on": [
+        32,
+        42
+      ],
+      "Covering something with something": [
+        261,
+        528
+      ],
+      "Turning something off": [
+        521,
+        535
+      ],
+      "Taking something out of something": [
+        686,
+        709
+      ]
+    },
+    "gap": 165
+  },
+  "v52a": {
+    "clip": "v52",
+    "options": [
+      "Turning something on",
+      "Taking something out of something",
+      "Turning something off"
+    ],
+    "reference": "Covering something with something",
+    "direction": "after",
+    "stem": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Covering something with something\"?",
+    "question": "Consider only the first time each listed action starts. Which option starts closest in time after the first start of \"Covering something with something\"?\n(A) Turning something on\n(B) Taking something out of something\n(C) Turning something off",
+    "answer": "C",
+    "frames": {
+      "Turning something on": [
+        32,
+        42
+      ],
+      "Covering something with something": [
+        261,
+        528
+      ],
+      "Turning something off": [
+        521,
+        535
+      ],
+      "Taking something out of something": [
+        686,
+        709
+      ]
+    },
+    "gap": 165
+  }
+}

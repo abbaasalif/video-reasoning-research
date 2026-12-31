@@ -1,0 +1,1018 @@
+model,family,clip,camera,method,answer,prediction,correct,invalid,audit_correct,evidence,change_vs_previous,change_vs_reset,change_vs_raw,change_vs_uniform
+gpt,action counting,r01,moving,persistent,C,B,0,0,0,59210e9ef5a5316ff467c9265130a8d76ccd1184416d7451a1d160e4f992add5,-1,0,0,0
+gpt,sequencing,r08,moving,previous,B,A,0,0,0,658ced572767392cce97157a72403f4042a535d0ca63989fd76cd2b81a0018bc,0,0,0,0
+gpt,object permanence,r11,moving,persistent,C,B,0,0,0,7b46c9cfb740fde10f7340ec51d7abdbb192a53724251a021cef472857aad6a6,0,0,0,0
+gpt,event recall,r13,moving,previous,B,A,0,0,0,d7af76810333abe0ea83b2d90718d3ae59a7c6d3e5df15a115fb4ee65cdf5669,0,-1,0,0
+gpt,action counting,r15,stationary,uniform,A,B,0,0,0,5c1361d75241e9302678cb4e105ff15212b28ec6ea3ee019481c21edd66a3def,0,0,0,0
+gpt,sequencing,r17,stationary,reset,C,B,0,0,0,bd358fe90969394089f43a1f01a782e118ecbf9bb62eb39b610ea2be26112d8b,0,0,0,0
+gpt,object permanence,r19,stationary,raw,C,B,0,0,0,3626dc4dfe6be41fabe0e408343470baba98ef36a39df40106d277feabc0bec9,0,0,0,0
+gpt,event recall,r20,stationary,uniform,A,B,0,0,0,72a099dddd926d93fdf47f0843d5f21bf7ee644c712abba7bb8ce74b9fd7ee3b,0,0,-1,0
+gpt,event recall,r27,stationary,reset,C,B,0,0,0,0ae655a7c5ce54deca79f51ced8440fec7d1b5b798859e877504838555f2c176,0,0,0,0
+gpt,change detection,r31,moving,persistent,B,C,0,0,0,180d455c3aeb43ee60880b37e987e083179c66a421080c1d780bd90a49270d7c,-1,-1,0,0
+gpt,sequencing,r30,moving,uniform,A,B,0,0,0,4e665a0b2a9537c2bc0666eb929e768cea4f4c4d608dc9842a91fe4ce6e6642c,0,-1,-1,0
+gpt,action counting,r32,stationary,reset,B,A,0,0,0,e67aaeb2b02dc1b9128ffb13800d42d8f560502049786fabf00ca2346061bbc4,0,0,-1,0
+gpt,action counting,r21,stationary,persistent,C,B,0,0,0,85d9e317ff7ff7f64ae20dab6b3e21e2190e3c8eaf15f52380c77695556106fa,0,0,0,-1
+gpt,event recall,r33,moving,previous,C,B,0,0,0,b18a1ea0e322d791e192fe7cb622b0e1be5553efc112b177966913f5d2f196eb,0,0,0,-1
+gpt,sequencing,r10,moving,uniform,C,B,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,0,0,0,0
+gpt,action counting,r01,moving,uniform,C,B,0,0,0,e0003f54611aed2fb145b127d68cc040d6426a70538e5595cbc347c4cd5fd2ce,-1,0,0,0
+gpt,sequencing,r08,moving,reset,B,A,0,0,0,58b00b1952f8d3e3c7ce4ee2d0789b0b8002770a9422923c7b687fcea3e51f88,0,0,0,0
+gpt,object permanence,r11,moving,uniform,C,B,0,0,0,8730e57f6bd04389e7597db1ef3097906691ccfdbda440c2c6bb8783a2ec5d07,0,0,0,0
+gpt,collision,r02,stationary,persistent,C,A,0,0,0,d0b5aabcec50189af5d1d4a9f26b5528b29d8923edb4924f1631dd6b59c42b1b,0,-1,0,0
+gpt,sequencing,r17,stationary,persistent,C,B,0,0,0,53e9482437a72a8363db1cb060497c04387e7c7716217cce909854cf16eb85e8,0,0,0,0
+gpt,collision,r05,stationary,raw,B,C,0,0,0,17a78f71079a558d4dd12bd3d4a11bba5515af3a73151448a6a7362624d2b2e8,-1,0,0,-1
+gpt,action counting,r15,stationary,raw,A,B,0,0,0,10f8cb5f73695af303b5e078c123ec1fca32d961986713098f80ca0595b8a6bd,0,0,0,0
+gpt,object permanence,r19,stationary,previous,C,B,0,0,0,252ff61baaa2fd7edd611c8c4f2f7db2f7fad355d6fff5f7c50d0cd4dcbd95ec,0,0,0,0
+gpt,collision,r06,stationary,uniform,A,C,0,0,0,395ab166c7521b2cc36159991b46510820aaa1456bd787d7b851a5ed91127215,0,0,-1,0
+gpt,sequencing,r10,moving,raw,C,B,0,0,0,98b801565bc16fa950800cefa8b356009f7ed10d74436ef820b04ff53e4688a2,0,0,0,0
+gpt,event recall,r27,stationary,persistent,C,B,0,0,0,e72e87f3bd4526c89a9d28ebd2eb61d73bf7d0097f668f14e266f05b4ca2f168,0,0,0,0
+gpt,object permanence,r28,moving,reset,A,B,0,0,0,65f41b0c57a337f48b3e2898aaf415b57cf6c77c7cf58564f1474c25c47f6b22,-1,0,0,0
+gpt,action counting,r18,moving,reset,A,B,0,0,0,d73fb6f0d9b2b4e065da7e157756ef4d8e932b46ef846639947ca9f012c9cb79,-1,0,-1,-1
+gpt,collision,r26,moving,uniform,A,B,0,0,0,a02c309dc4483580d261b44bba13c2003e66bf6e95f9fcb17cca9bf5fd5514b7,0,-1,0,0
+gpt,change detection,r31,moving,uniform,B,C,0,0,0,5b44c15663bb977e785b5c2be6b6f4dc5bfa03c4e8829b2ea00ff885c3bc3e26,-1,-1,0,0
+gpt,event recall,r33,moving,reset,C,B,0,0,0,7ca6025be77d51b977efa8a72532935542607e2bff65dd3d803c2f6ab9352714,0,0,0,-1
+gpt,event recall,r24,moving,previous,A,B,0,0,0,89d98649aba135726849ee7bea68d6e9601473db550005532f5564c252e68e08,0,0,-1,0
+gpt,action counting,r01,moving,raw,C,A,0,0,0,687e4036490db03dc9539d90acac861aa838b73771a4b168d00bb86efb5d9cd1,-1,0,0,0
+gpt,collision,r02,stationary,uniform,C,A,0,0,0,35a6a1a33cb5b9c7a121bc97688cdfa90656b138c6836c48f0f5bb7ae477055e,0,-1,0,0
+gpt,sequencing,r08,moving,persistent,B,C,0,0,0,acf852296ef1f582bb87d7c44474f4bfd091b798277fc377548cf6e4ac37b058,0,0,0,0
+gpt,collision,r07,moving,uniform,C,A,0,0,0,38bbe0ff076d3b071d6499cae19a1205ca5391ccc9adcd19d68e0ea32ed2af3f,0,-1,0,0
+gpt,sequencing,r10,moving,previous,C,B,0,0,0,d98934a094cbc838ea68ac634a5fcf761e95c8bfe887ed3ee34a933afc5423de,0,0,0,0
+gpt,object permanence,r19,stationary,reset,C,B,0,0,0,f319d4e69ac03e66dd9157890b7edd321d364a3f891bfe930d715247d2d75ee7,0,0,0,0
+gpt,action counting,r15,stationary,previous,A,B,0,0,0,2f74a0cca887de7839f454751af2161c1171b71e19fe545dd32cbb1f338fd928,0,0,0,0
+gpt,event recall,r20,stationary,previous,A,B,0,0,0,63b84d9ac6fb2cb61a5a24959a9cbd9445c0ecbf1163bc4e1d0054b10ca38811,0,0,-1,0
+gpt,object permanence,r11,moving,raw,C,B,0,0,0,ab83e399182f977b69a88b92fc00dc7438c95025e9f47ad9bbf308e8ad7deaf1,0,0,0,0
+gpt,collision,r26,moving,raw,A,B,0,0,0,96ea65ec492809c93505bda71aef1fa24424c4989236baad07e953f871ffc0dd,0,-1,0,0
+gpt,event recall,r27,stationary,uniform,C,B,0,0,0,5ad5c2b43f37e0d5895c46867cd842ba9bf6291fd12c6d89dca680c9c6ced27d,0,0,0,0
+gpt,change detection,r29,moving,reset,A,C,0,0,0,d9b0e00dc7eb11efc3ae9e45c71d58c5f284d9a21f91fdc5997da01661b97085,-1,0,-1,-1
+gpt,sequencing,r30,moving,previous,A,C,0,0,0,51e85bcdfef42a170e634d7730eacba47becce42433dee1590075240b2a80fac,0,-1,-1,0
+gpt,sequencing,r17,stationary,uniform,C,B,0,0,0,92c8be90a97d3686680d17c20267ba25446e624b7c632bbddddfe1aa2f6926ad,0,0,0,0
+gpt,object permanence,r28,moving,persistent,A,B,0,0,0,926bb21d912b7b5cc8d78fc6a05b6752b240da203def46e8d39c9813bd74fb2d,-1,0,0,0
+gpt,action counting,r21,stationary,raw,C,B,0,0,0,ddbf57b23ff7b51adb94b8d490950776b5f26fa6f461e32b421d22243446ded5,0,0,0,-1
+gpt,action counting,r32,stationary,uniform,B,A,0,0,0,3e0031b4a9e9796a98fdac71a7fc19971d8d0ebc5e96beab292e317dc32df935,0,0,-1,0
+gpt,sequencing,r25,stationary,previous,B,A,0,0,0,bfc8958172512ba8db4923d9a7b7e923dc9496f2af8fe9851a06e32862251302,0,-1,-1,-1
+gpt,event recall,r24,moving,reset,A,B,0,0,0,70614d3507bd9a9f08c14a92dcdbabcb5dcaad9c73e279b2b8bf8055bc6356b3,0,0,-1,0
+gpt,change detection,r31,moving,raw,B,C,0,0,0,420fbb1885430c0b5c3b94093c3d59e99194e5ed4d0984c9fbdbade9b0af0ae9,-1,-1,0,0
+gpt,collision,r05,stationary,reset,B,C,0,0,0,2e267c81496c100104865ab2fbcd3fcd170b57407dc995a7ebc867aa414809de,-1,0,0,-1
+gpt,sequencing,r08,moving,uniform,B,A,0,0,0,f157dacef21fcafc3caca939c4a3b34f4ccfa78c792230effca5808263ea737e,0,0,0,0
+gpt,object permanence,r11,moving,previous,C,B,0,0,0,c57d5320b8986b772c132c4287ffb69d050eabcd43b54143ed55b58aa0edb6dd,0,0,0,0
+gpt,collision,r06,stationary,previous,A,C,0,0,0,84803787a1b25a6530ce413ef90861ef5dfd81cf69b5c015faa7b5cfebef7fc9,0,0,-1,0
+gpt,action counting,r15,stationary,reset,A,B,0,0,0,288214e4e91b044fc936257a890a2c675684209cb4e670e1b7cbe3026e58a605,0,0,0,0
+gpt,collision,r02,stationary,raw,C,A,0,0,0,f9bf017e07c08cea47a74d665eb51e7fc86d358b1d840c48431b441c00d09d12,0,-1,0,0
+gpt,collision,r07,moving,raw,C,A,0,0,0,febe81da8c37ccb5f3fe661d9f59e5c6d65a50e127af99dd63774c467152f0de,0,-1,0,0
+gpt,event recall,r20,stationary,reset,A,B,0,0,0,9aeed0649af42feb9418f6b74eff5d5a3caed87ec6808d719bbc68a7af6e5d9e,0,0,-1,0
+gpt,action counting,r21,stationary,previous,C,B,0,0,0,b029156dad83f04b9ce82bbf4373020137c0a4044c3b8b7ee9e2ef5a4c6d1c3a,0,0,0,-1
+gpt,object permanence,r19,stationary,persistent,C,B,0,0,0,5cef23e9d9e0a48532da014abc5d296ccf2c9dd5f9918d13190a454146a1cf96,0,0,0,0
+gpt,object permanence,r16,stationary,previous,B,A,0,0,0,81bc33ffffcf773eccad0a14d90bbdce5f6fa848ead9580af1319c419907da8b,0,-1,-1,-1
+gpt,event recall,r24,moving,persistent,A,C,0,0,0,572dac778e11f82b27dad3a3ed7926aca374223cff30fdb67427e2fae78ac302,0,0,-1,0
+gpt,event recall,r27,stationary,raw,C,B,0,0,0,0d53e028663378741a4ce9575a49cd236b836c356af644052091e2d75b2766e1,0,0,0,0
+gpt,object permanence,r28,moving,uniform,A,B,0,0,0,7cf99d33a89581980803ec111fb9127a3d3e1b9b1c139d246f58b63584eca4b1,-1,0,0,0
+gpt,sequencing,r17,stationary,raw,C,B,0,0,0,5a06a1a5f5a53ff90f4e3ed2a7687959f2448176f8cdb15a6e9f410e4d18ca8f,0,0,0,0
+gpt,event recall,r13,moving,uniform,B,C,0,0,0,a786189a17cf0381ff8ab0642b6de3cc254105c3ad54b1c4a16c4dd8b097c44c,0,-1,0,0
+gpt,collision,r26,moving,previous,A,B,0,0,0,58b722350c502582bce02399bba72c021bf868b879f0ab2ccdf584b23795b1be,0,-1,0,0
+gpt,sequencing,r10,moving,reset,C,B,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,0,0,0,0
+gpt,collision,r02,stationary,previous,C,A,0,0,0,bfbe673f403eb2d1f7c2b245952d8bbb3a4db3032980dad9a152f093e22d852d,0,-1,0,0
+gpt,action counting,r01,moving,reset,C,B,0,0,0,dc8084a1c71dabd4b278407b89cccf37e4ad8737234afb0e77593dd9bf81f171,-1,0,0,0
+gpt,collision,r06,stationary,reset,A,C,0,0,0,1b267fd83ff1b70e6150e1bde6fc902046921569da85bbe2c839eb8041496fda,0,0,-1,0
+gpt,collision,r07,moving,previous,C,A,0,0,0,58a0821a65f1a7c0651811ddcce4f641fd61b5c5ee1b7aecb9d955b5b760da09,0,-1,0,0
+gpt,event recall,r12,stationary,previous,B,A,0,0,0,2dd9ac4d109ddd2a6037694c751d81957050eb4402ef996c996c695549e80c6e,0,-1,-1,-1
+gpt,event recall,r13,moving,raw,B,C,0,0,0,c7196e9d2de0e0d848289adf5d19fa0953afc24c5b5184a1457fc6c46924ed26,0,-1,0,0
+gpt,collision,r05,stationary,persistent,B,C,0,0,0,93e15c53dee84873410c93470cd5f0ef195d75d69e9ae159a6d90a5a2a5830b2,-1,0,0,-1
+gpt,sequencing,r10,moving,persistent,C,B,0,0,0,9953671bc9a13af1d07cbd4d379d9af82b2309a28d29366f899cfaec6dfbf2e7,0,0,0,0
+gpt,object permanence,r11,moving,reset,C,B,0,0,0,c68a5b628e5e8cd27986fa884306892e1de4de1001f5303c69cfcef2e62b46e6,0,0,0,0
+gpt,event recall,r20,stationary,persistent,A,B,0,0,0,d0142989cf00440b26a5a05836abe8ce621f7866024265cfa13b4781bbeddfea,0,0,-1,0
+gpt,action counting,r21,stationary,reset,C,B,0,0,0,73de795dec6a0b2206eb85b8c21f975264fee6e37e376b7382286965e0941782,0,0,0,-1
+gpt,collision,r14,moving,uniform,B,A,0,0,0,9ed509130f4d29ac53c6754ca3aca1ca05028dda244d2cb68571d1d49c81d19a,-1,-1,-1,0
+gpt,event recall,r24,moving,uniform,A,B,0,0,0,5cdf4112fdc055a7ecd0c88c6f05fca08b124cf39faa8534e586fdbdc3d364fc,0,0,-1,0
+gpt,object permanence,r19,stationary,uniform,C,B,0,0,0,2a383aca64daa3d9633141fbc72edde0d23ccab56ef9067f8177aa6cacb97623,0,0,0,0
+gpt,sequencing,r17,stationary,previous,C,B,0,0,0,e4cc747a4db9e657b477c69e57f92b9f87f465e01f8218ed2210f813ab3dd148,0,0,0,0
+gpt,sequencing,r08,moving,raw,B,A,0,0,0,b4ad8181e6e892e5438ea91b42b0d627d700798ae89747e34d37510b99144e93,0,0,0,0
+gpt,action counting,r32,stationary,previous,B,A,0,0,0,402f89af59ae4802536bee844e62379991036295dfa29d5bf5a4f0fac75e0eeb,0,0,-1,0
+gpt,event recall,r27,stationary,previous,C,B,0,0,0,86b6c51e8fd273437fefb503e0e111bd80d4c31ffeac68e1f2fca004e26ae90d,0,0,0,0
+gpt,object permanence,r28,moving,raw,A,B,0,0,0,f192e8d042cd5fb7afbf0fff66349665aaddc3501dbe0b3e0211762c1b013959,-1,0,0,0
+gpt,event recall,r33,moving,raw,C,A,0,0,0,9bd26e14bbc84057db6736691330df6b9abfeec5c8451eb868b848a79569c8e6,0,0,0,-1
+gpt,sequencing,r30,moving,persistent,A,B,0,0,0,0d7d84d6dedfc9a47561fdfc4f316b7d92367d560f52947f3435c47acb5c06c3,0,-1,-1,0
+astra,object permanence,r11,moving,persistent,C,B,0,0,0,7b46c9cfb740fde10f7340ec51d7abdbb192a53724251a021cef472857aad6a6,-1,0,-1,-1
+astra,event recall,r12,stationary,reset,B,C,0,0,0,baa5688e3a36ed468e53256dbb78875dfec10ffcb698a33e8ff251b5e82ae113,0,0,0,0
+astra,sequencing,r10,moving,uniform,C,A,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,0,0,0,0
+astra,sequencing,r08,moving,previous,B,A,0,0,0,658ced572767392cce97157a72403f4042a535d0ca63989fd76cd2b81a0018bc,0,-1,-1,-1
+astra,event recall,r13,moving,previous,B,A,0,0,0,d7af76810333abe0ea83b2d90718d3ae59a7c6d3e5df15a115fb4ee65cdf5669,0,0,0,0
+astra,sequencing,r17,stationary,reset,C,B,0,0,0,bd358fe90969394089f43a1f01a782e118ecbf9bb62eb39b610ea2be26112d8b,-1,0,0,0
+astra,event recall,r24,moving,raw,A,B,0,0,0,3194967a95b56a8a5cd024c1e42f31850dd81e72eebc5126a30bb74bf406be9f,0,0,0,0
+astra,event recall,r20,stationary,uniform,A,B,0,0,0,72a099dddd926d93fdf47f0843d5f21bf7ee644c712abba7bb8ce74b9fd7ee3b,0,-1,-1,0
+astra,action counting,r32,stationary,reset,B,C,0,0,0,e67aaeb2b02dc1b9128ffb13800d42d8f560502049786fabf00ca2346061bbc4,0,0,0,0
+astra,event recall,r13,moving,reset,B,A,0,0,0,bdb3eb90eb8be4db32e5d6daadd8a6b6eb50b66b3e74eb5d93da357fa4d22d4c,0,0,0,0
+astra,sequencing,r10,moving,raw,C,A,0,0,0,98b801565bc16fa950800cefa8b356009f7ed10d74436ef820b04ff53e4688a2,0,0,0,0
+astra,action counting,r09,moving,previous,B,A,0,0,0,5fb0eb632f6e36b2fc270b33aa3ed2e2ceb6f1b053fd32e87cb0e0822acf4c88,0,0,-1,0
+astra,sequencing,r17,stationary,persistent,C,A,0,0,0,53e9482437a72a8363db1cb060497c04387e7c7716217cce909854cf16eb85e8,-1,0,0,0
+astra,change detection,r22,stationary,persistent,B,A,0,0,0,b77a74e3bcd6d0f48d7f9ba7ca5c6cb519279d688f97c1e788093ffb91642342,0,-1,-1,0
+astra,event recall,r24,moving,previous,A,B,0,0,0,89d98649aba135726849ee7bea68d6e9601473db550005532f5564c252e68e08,0,0,0,0
+astra,event recall,r33,moving,reset,C,A,0,0,0,7ca6025be77d51b977efa8a72532935542607e2bff65dd3d803c2f6ab9352714,-1,0,0,0
+astra,action counting,r32,stationary,persistent,B,C,0,0,0,6c37d1cf5d1689abd0ce06f8c7a705fe1fcee7d982c043f0ca8146ab9338b487,0,0,0,0
+astra,sequencing,r08,moving,persistent,B,A,0,0,0,acf852296ef1f582bb87d7c44474f4bfd091b798277fc377548cf6e4ac37b058,0,-1,-1,-1
+astra,action counting,r09,moving,reset,B,A,0,0,0,9ec4277b274272f9c03b2de254c23664d322171a55994521d643f0fc286e4c2d,0,0,-1,0
+astra,event recall,r12,stationary,uniform,B,C,0,0,0,0b486560d92492a2cd9ec737b363b7e9b8e95ea730485e8eb1e1321b6652f810,0,0,0,0
+astra,event recall,r13,moving,persistent,B,C,0,0,0,518f6954a0f980ff0e385e8d89b103eac8b5e052e15e1fd44af85d5f088d286e,0,0,0,0
+astra,object permanence,r16,stationary,raw,B,C,0,0,0,f4db79449df35177bddca4f584d9082a4aaee34fbf30f7afc318d1c8ada644a6,0,-1,0,-1
+astra,event recall,r20,stationary,previous,A,C,0,0,0,63b84d9ac6fb2cb61a5a24959a9cbd9445c0ecbf1163bc4e1d0054b10ca38811,0,-1,-1,0
+astra,change detection,r22,stationary,uniform,B,A,0,0,0,b5cb8976ea6ac8145db0e5c506db0fa4703ddda7df68aa22f2e9fa9ab1d9a001,0,-1,-1,0
+astra,sequencing,r10,moving,previous,C,A,0,0,0,d98934a094cbc838ea68ac634a5fcf761e95c8bfe887ed3ee34a933afc5423de,0,0,0,0
+astra,sequencing,r17,stationary,uniform,C,A,0,0,0,92c8be90a97d3686680d17c20267ba25446e624b7c632bbddddfe1aa2f6926ad,-1,0,0,0
+astra,event recall,r24,moving,reset,A,B,0,0,0,70614d3507bd9a9f08c14a92dcdbabcb5dcaad9c73e279b2b8bf8055bc6356b3,0,0,0,0
+astra,event recall,r27,stationary,uniform,C,B,0,0,0,5ad5c2b43f37e0d5895c46867cd842ba9bf6291fd12c6d89dca680c9c6ced27d,0,-1,-1,0
+astra,event recall,r33,moving,persistent,C,B,0,0,0,681aa1e5901b64b3c9c60019b7f1434cf3669106b32ca3617fa3ad2eda519f19,-1,0,0,0
+astra,action counting,r32,stationary,uniform,B,C,0,0,0,3e0031b4a9e9796a98fdac71a7fc19971d8d0ebc5e96beab292e317dc32df935,0,0,0,0
+astra,sequencing,r10,moving,reset,C,B,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,0,0,0,0
+astra,event recall,r12,stationary,raw,B,C,0,0,0,53f38643c96937e23ba8c9184bfd043cd859febdf714cd6624c7e8653f732d72,0,0,0,0
+astra,event recall,r13,moving,uniform,B,A,0,0,0,a786189a17cf0381ff8ab0642b6de3cc254105c3ad54b1c4a16c4dd8b097c44c,0,0,0,0
+astra,object permanence,r16,stationary,previous,B,C,0,0,0,81bc33ffffcf773eccad0a14d90bbdce5f6fa848ead9580af1319c419907da8b,0,-1,0,-1
+astra,sequencing,r17,stationary,raw,C,B,0,0,0,5a06a1a5f5a53ff90f4e3ed2a7687959f2448176f8cdb15a6e9f410e4d18ca8f,-1,0,0,0
+astra,event recall,r24,moving,persistent,A,C,0,0,0,572dac778e11f82b27dad3a3ed7926aca374223cff30fdb67427e2fae78ac302,0,0,0,0
+astra,action counting,r32,stationary,raw,B,A,0,0,0,96a1b20f61f44237d06f1ed1fa68cb06d408f2f77f5cbe18d6504898e27e3063,0,0,0,0
+astra,event recall,r33,moving,uniform,C,A,0,0,0,d96ea1158fa4777ebd886a7283cec3759c4201999e55ddda078dad4a55eaa9fb,-1,0,0,0
+astra,object permanence,r11,moving,reset,C,B,0,0,0,c68a5b628e5e8cd27986fa884306892e1de4de1001f5303c69cfcef2e62b46e6,-1,0,-1,-1
+astra,event recall,r12,stationary,previous,B,C,0,0,0,2dd9ac4d109ddd2a6037694c751d81957050eb4402ef996c996c695549e80c6e,0,0,0,0
+astra,action counting,r09,moving,uniform,B,A,0,0,0,e2ce4f9b032bc66d4e1223526ca784ac2c3a37b38639aad2a75d265aeb155d51,0,0,-1,0
+astra,sequencing,r10,moving,persistent,C,B,0,0,0,9953671bc9a13af1d07cbd4d379d9af82b2309a28d29366f899cfaec6dfbf2e7,0,0,0,0
+astra,event recall,r24,moving,uniform,A,B,0,0,0,5cdf4112fdc055a7ecd0c88c6f05fca08b124cf39faa8534e586fdbdc3d364fc,0,0,0,0
+astra,event recall,r13,moving,raw,B,C,0,0,0,c7196e9d2de0e0d848289adf5d19fa0953afc24c5b5184a1457fc6c46924ed26,0,0,0,0
+astra,event recall,r27,stationary,previous,C,A,0,0,0,86b6c51e8fd273437fefb503e0e111bd80d4c31ffeac68e1f2fca004e26ae90d,0,-1,-1,0
+astra,event recall,r20,stationary,persistent,A,B,0,0,0,d0142989cf00440b26a5a05836abe8ce621f7866024265cfa13b4781bbeddfea,0,-1,-1,0
+astra,change detection,r22,stationary,previous,B,A,0,0,0,78b5391abc1d6cba00833f7c01ab8fbdafd791ad961bec1016588764dee67538,0,-1,-1,0
+astra,event recall,r33,moving,raw,C,A,0,0,0,9bd26e14bbc84057db6736691330df6b9abfeec5c8451eb868b848a79569c8e6,-1,0,0,0
+astra,action counting,r32,stationary,previous,B,A,0,0,0,402f89af59ae4802536bee844e62379991036295dfa29d5bf5a4f0fac75e0eeb,0,0,0,0
+claude,action counting,r01,moving,persistent,C,A,0,0,0,59210e9ef5a5316ff467c9265130a8d76ccd1184416d7451a1d160e4f992add5,0,0,0,0
+claude,collision,r07,moving,reset,C,A,0,0,0,98f4659f014638d6463fa4b9b53f1e6625fe4da3af24ccaf74487d8da1ee7c8a,0,0,0,0
+claude,sequencing,r10,moving,uniform,C,B,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,0,0,0,0
+claude,collision,r06,stationary,persistent,A,C,0,0,0,e80901f7bd7e8dde03f69b213b3cae54475496515f6c786863b7e7e8d569e0a2,0,0,0,0
+claude,object permanence,r04,stationary,raw,A,B,0,0,0,827cdd35e832812ba1cde054569732c3459594f01ef545d400255704ed5ca338,0,0,0,0
+claude,event recall,r13,moving,previous,B,C,0,0,0,d7af76810333abe0ea83b2d90718d3ae59a7c6d3e5df15a115fb4ee65cdf5669,0,0,0,0
+claude,object permanence,r19,stationary,raw,C,A,0,0,0,3626dc4dfe6be41fabe0e408343470baba98ef36a39df40106d277feabc0bec9,-1,-1,0,0
+claude,collision,r14,moving,raw,B,A,0,0,0,eea08299ab55a3a2fb329abab6c631ac6566a6a1d5d6592cefae0f5fe286da99,0,0,0,0
+claude,event recall,r20,stationary,uniform,A,C,0,0,0,72a099dddd926d93fdf47f0843d5f21bf7ee644c712abba7bb8ce74b9fd7ee3b,0,0,0,0
+claude,event recall,r12,stationary,reset,B,C,0,0,0,baa5688e3a36ed468e53256dbb78875dfec10ffcb698a33e8ff251b5e82ae113,0,0,0,0
+claude,object permanence,r11,moving,persistent,C,B,0,0,0,7b46c9cfb740fde10f7340ec51d7abdbb192a53724251a021cef472857aad6a6,0,0,0,0
+claude,change detection,r22,stationary,reset,B,A,0,0,0,3a214ca7384063eaefe241b2db41aa50537c9dc990b438eb0c93cf99f90586a5,0,0,-1,0
+claude,action counting,r15,stationary,uniform,A,B,0,0,0,5c1361d75241e9302678cb4e105ff15212b28ec6ea3ee019481c21edd66a3def,0,0,0,0
+claude,collision,r26,moving,persistent,A,C,0,0,0,d485392d26ed92928303a3ddd303d0fcd812cd2b3f23ebb5a683514789a48039,0,0,0,0
+claude,event recall,r24,moving,raw,A,C,0,0,0,3194967a95b56a8a5cd024c1e42f31850dd81e72eebc5126a30bb74bf406be9f,0,0,0,0
+claude,change detection,r31,moving,persistent,B,C,0,0,0,180d455c3aeb43ee60880b37e987e083179c66a421080c1d780bd90a49270d7c,0,0,0,0
+claude,change detection,r29,moving,raw,A,B,0,0,0,4939cc7608e9ab8587130def82dd33c7ece7081a6a22f2c70368649654e2a90c,0,0,0,0
+claude,action counting,r21,stationary,persistent,C,A,0,0,0,85d9e317ff7ff7f64ae20dab6b3e21e2190e3c8eaf15f52380c77695556106fa,0,0,0,0
+claude,change detection,r34,stationary,raw,C,B,0,0,0,d77c9ef85e12677ebc39f76383783a22c4e11637bf0f996b65430bef1c6772ae,-1,0,0,0
+claude,action counting,r01,moving,uniform,C,A,0,0,0,e0003f54611aed2fb145b127d68cc040d6426a70538e5595cbc347c4cd5fd2ce,0,0,0,0
+claude,collision,r07,moving,persistent,C,A,0,0,0,84d6da1f418ab0d5ec21b037bb9b83ff091da78223308ba4ede9718552be2ced,0,0,0,0
+claude,sequencing,r08,moving,reset,B,A,0,0,0,58b00b1952f8d3e3c7ce4ee2d0789b0b8002770a9422923c7b687fcea3e51f88,-1,0,0,-1
+claude,object permanence,r11,moving,uniform,C,B,0,0,0,8730e57f6bd04389e7597db1ef3097906691ccfdbda440c2c6bb8783a2ec5d07,0,0,0,0
+claude,event recall,r12,stationary,persistent,B,C,0,0,0,1d6cd02eae587e1beecbd0422712ffd10d601dbeff9e8efc289272c3ddcc97fe,0,0,0,0
+claude,collision,r06,stationary,uniform,A,C,0,0,0,395ab166c7521b2cc36159991b46510820aaa1456bd787d7b851a5ed91127215,0,0,0,0
+claude,sequencing,r10,moving,raw,C,B,0,0,0,98b801565bc16fa950800cefa8b356009f7ed10d74436ef820b04ff53e4688a2,0,0,0,0
+claude,event recall,r13,moving,reset,B,C,0,0,0,bdb3eb90eb8be4db32e5d6daadd8a6b6eb50b66b3e74eb5d93da357fa4d22d4c,0,0,0,0
+claude,collision,r14,moving,previous,B,A,0,0,0,f88554e216723e24547886093e8b02152b5ca6c4e40820db60f8fb43cbbdc855,0,0,0,0
+claude,object permanence,r04,stationary,previous,A,B,0,0,0,60308eeb9a8dec88676f98b1c7de7e319c09723a72d9c72ab059920b21ca6796,0,0,0,0
+claude,action counting,r15,stationary,raw,A,B,0,0,0,10f8cb5f73695af303b5e078c123ec1fca32d961986713098f80ca0595b8a6bd,0,0,0,0
+claude,event recall,r24,moving,previous,A,C,0,0,0,89d98649aba135726849ee7bea68d6e9601473db550005532f5564c252e68e08,0,0,0,0
+claude,event recall,r20,stationary,raw,A,C,0,0,0,2a3344dedca810451a9e0580cd8f9f1f21ac186fe4bdfb9ddb4c116faaa6e8dc,0,0,0,0
+claude,change detection,r22,stationary,persistent,B,A,0,0,0,b77a74e3bcd6d0f48d7f9ba7ca5c6cb519279d688f97c1e788093ffb91642342,0,0,-1,0
+claude,collision,r26,moving,uniform,A,C,0,0,0,a02c309dc4483580d261b44bba13c2003e66bf6e95f9fcb17cca9bf5fd5514b7,0,0,0,0
+claude,action counting,r21,stationary,uniform,C,A,0,0,0,28f2a8bb7dc8636a0e9028026e3d2788be26928f562d7ceec2dff7adc7956d3a,0,0,0,0
+claude,change detection,r31,moving,uniform,B,C,0,0,0,5b44c15663bb977e785b5c2be6b6f4dc5bfa03c4e8829b2ea00ff885c3bc3e26,0,0,0,0
+claude,sequencing,r17,stationary,persistent,C,A,0,0,0,53e9482437a72a8363db1cb060497c04387e7c7716217cce909854cf16eb85e8,-1,-1,-1,-1
+claude,change detection,r29,moving,previous,A,B,0,0,0,521115bda8be3f0e746580ace5e847477442fa992cc8e52b84b334f19b97edfe,0,0,0,0
+claude,event recall,r33,moving,reset,C,A,0,0,0,7ca6025be77d51b977efa8a72532935542607e2bff65dd3d803c2f6ab9352714,-1,0,0,0
+claude,action counting,r01,moving,raw,C,A,0,0,0,687e4036490db03dc9539d90acac861aa838b73771a4b168d00bb86efb5d9cd1,0,0,0,0
+claude,collision,r07,moving,uniform,C,A,0,0,0,38bbe0ff076d3b071d6499cae19a1205ca5391ccc9adcd19d68e0ea32ed2af3f,0,0,0,0
+claude,sequencing,r08,moving,persistent,B,A,0,0,0,acf852296ef1f582bb87d7c44474f4bfd091b798277fc377548cf6e4ac37b058,-1,0,0,-1
+claude,collision,r14,moving,reset,B,A,0,0,0,1af63e37fe7f3b6dad3b64fd2ddfc6e139058128ed735abc3817a4d883f8584d,0,0,0,0
+claude,object permanence,r11,moving,raw,C,B,0,0,0,ab83e399182f977b69a88b92fc00dc7438c95025e9f47ad9bbf308e8ad7deaf1,0,0,0,0
+claude,sequencing,r10,moving,previous,C,B,0,0,0,d98934a094cbc838ea68ac634a5fcf761e95c8bfe887ed3ee34a933afc5423de,0,0,0,0
+claude,change detection,r03,stationary,persistent,A,B,0,0,0,0cee9f00fb5b4485067ead45e7b49e0d79a0cb9479e0ca0158119332dd4ac05c,-1,-1,-1,0
+claude,event recall,r12,stationary,uniform,B,C,0,0,0,0b486560d92492a2cd9ec737b363b7e9b8e95ea730485e8eb1e1321b6652f810,0,0,0,0
+claude,object permanence,r04,stationary,reset,A,B,0,0,0,e9889a40637d47e388f23da937ac55f1a88089273c6613f4579d0a3cd183b38a,0,0,0,0
+claude,collision,r06,stationary,raw,A,C,0,0,0,640739bae461f50ca6455fa632cf48cf95dbe0dcdb2a28974e0d11af1fe9282f,0,0,0,0
+claude,change detection,r22,stationary,uniform,B,A,0,0,0,b5cb8976ea6ac8145db0e5c506db0fa4703ddda7df68aa22f2e9fa9ab1d9a001,0,0,-1,0
+claude,action counting,r15,stationary,previous,A,B,0,0,0,2f74a0cca887de7839f454751af2161c1171b71e19fe545dd32cbb1f338fd928,0,0,0,0
+claude,event recall,r20,stationary,previous,A,C,0,0,0,63b84d9ac6fb2cb61a5a24959a9cbd9445c0ecbf1163bc4e1d0054b10ca38811,0,0,0,0
+claude,change detection,r29,moving,reset,A,B,0,0,0,d9b0e00dc7eb11efc3ae9e45c71d58c5f284d9a21f91fdc5997da01661b97085,0,0,0,0
+claude,action counting,r21,stationary,raw,C,A,0,0,0,ddbf57b23ff7b51adb94b8d490950776b5f26fa6f461e32b421d22243446ded5,0,0,0,0
+claude,change detection,r31,moving,raw,B,C,0,0,0,420fbb1885430c0b5c3b94093c3d59e99194e5ed4d0984c9fbdbade9b0af0ae9,0,0,0,0
+claude,action counting,r32,stationary,uniform,B,A,0,0,0,3e0031b4a9e9796a98fdac71a7fc19971d8d0ebc5e96beab292e317dc32df935,-1,-1,-1,0
+claude,change detection,r34,stationary,reset,C,B,0,0,0,a9a460f92f4f572cb7865b1671b67d7ec602b6bcbf388fce1a15bdbb4b577e79,-1,0,0,0
+claude,object permanence,r28,moving,persistent,A,B,0,0,0,926bb21d912b7b5cc8d78fc6a05b6752b240da203def46e8d39c9813bd74fb2d,-1,-1,0,0
+claude,collision,r26,moving,raw,A,C,0,0,0,96ea65ec492809c93505bda71aef1fa24424c4989236baad07e953f871ffc0dd,0,0,0,0
+claude,event recall,r33,moving,persistent,C,B,0,0,0,681aa1e5901b64b3c9c60019b7f1434cf3669106b32ca3617fa3ad2eda519f19,-1,0,0,0
+claude,event recall,r24,moving,reset,A,C,0,0,0,70614d3507bd9a9f08c14a92dcdbabcb5dcaad9c73e279b2b8bf8055bc6356b3,0,0,0,0
+claude,action counting,r01,moving,previous,C,A,0,0,0,d8dc3ede597b8c4a7153c6a330d735ce73f384f3089383ccb7eff418920402cc,0,0,0,0
+claude,sequencing,r10,moving,reset,C,B,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,0,0,0,0
+claude,collision,r07,moving,raw,C,A,0,0,0,febe81da8c37ccb5f3fe661d9f59e5c6d65a50e127af99dd63774c467152f0de,0,0,0,0
+claude,change detection,r03,stationary,uniform,A,B,0,0,0,562b09bc5382b58c3e6c604e85f5ee49b277686d2944685639096e902e14dfed,-1,-1,-1,0
+claude,collision,r14,moving,persistent,B,A,0,0,0,97bd08b4ce9438867eb2cbbbba4b9ca3b95598087daf0b4aa02f1b3ab5a40559,0,0,0,0
+claude,event recall,r13,moving,uniform,B,C,0,0,0,a786189a17cf0381ff8ab0642b6de3cc254105c3ad54b1c4a16c4dd8b097c44c,0,0,0,0
+claude,action counting,r15,stationary,reset,A,B,0,0,0,288214e4e91b044fc936257a890a2c675684209cb4e670e1b7cbe3026e58a605,0,0,0,0
+claude,object permanence,r11,moving,previous,C,B,0,0,0,c57d5320b8986b772c132c4287ffb69d050eabcd43b54143ed55b58aa0edb6dd,0,0,0,0
+claude,collision,r06,stationary,previous,A,C,0,0,0,84803787a1b25a6530ce413ef90861ef5dfd81cf69b5c015faa7b5cfebef7fc9,0,0,0,0
+claude,event recall,r24,moving,persistent,A,C,0,0,0,572dac778e11f82b27dad3a3ed7926aca374223cff30fdb67427e2fae78ac302,0,0,0,0
+claude,object permanence,r19,stationary,persistent,C,B,0,0,0,5cef23e9d9e0a48532da014abc5d296ccf2c9dd5f9918d13190a454146a1cf96,-1,-1,0,0
+claude,action counting,r21,stationary,previous,C,B,0,0,0,b029156dad83f04b9ce82bbf4373020137c0a4044c3b8b7ee9e2ef5a4c6d1c3a,0,0,0,0
+claude,event recall,r12,stationary,raw,B,C,0,0,0,53f38643c96937e23ba8c9184bfd043cd859febdf714cd6624c7e8653f732d72,0,0,0,0
+claude,change detection,r29,moving,persistent,A,B,0,0,0,a7c81007f0bf1bb5adf83ebc04b1e2a49c179a00c5b0b1f9ae7543454fcfea5d,0,0,0,0
+claude,change detection,r31,moving,previous,B,C,0,0,0,615a686ad8ad3cc9d9a7f8716e47c220a12ddba0d354b49dae397c9a336b8860,0,0,0,0
+claude,event recall,r20,stationary,reset,A,C,0,0,0,9aeed0649af42feb9418f6b74eff5d5a3caed87ec6808d719bbc68a7af6e5d9e,0,0,0,0
+claude,collision,r26,moving,previous,A,C,0,0,0,58b722350c502582bce02399bba72c021bf868b879f0ab2ccdf584b23795b1be,0,0,0,0
+claude,event recall,r33,moving,uniform,C,B,0,0,0,d96ea1158fa4777ebd886a7283cec3759c4201999e55ddda078dad4a55eaa9fb,-1,0,0,0
+claude,object permanence,r28,moving,uniform,A,C,0,0,0,7cf99d33a89581980803ec111fb9127a3d3e1b9b1c139d246f58b63584eca4b1,-1,-1,0,0
+claude,action counting,r01,moving,reset,C,A,0,0,0,dc8084a1c71dabd4b278407b89cccf37e4ad8737234afb0e77593dd9bf81f171,0,0,0,0
+claude,collision,r07,moving,previous,C,A,0,0,0,58a0821a65f1a7c0651811ddcce4f641fd61b5c5ee1b7aecb9d955b5b760da09,0,0,0,0
+claude,collision,r06,stationary,reset,A,C,0,0,0,1b267fd83ff1b70e6150e1bde6fc902046921569da85bbe2c839eb8041496fda,0,0,0,0
+claude,collision,r02,stationary,previous,C,B,0,0,0,bfbe673f403eb2d1f7c2b245952d8bbb3a4db3032980dad9a152f093e22d852d,0,-1,-1,-1
+claude,sequencing,r10,moving,persistent,C,B,0,0,0,9953671bc9a13af1d07cbd4d379d9af82b2309a28d29366f899cfaec6dfbf2e7,0,0,0,0
+claude,object permanence,r11,moving,reset,C,B,0,0,0,c68a5b628e5e8cd27986fa884306892e1de4de1001f5303c69cfcef2e62b46e6,0,0,0,0
+claude,sequencing,r08,moving,raw,B,A,0,0,0,b4ad8181e6e892e5438ea91b42b0d627d700798ae89747e34d37510b99144e93,-1,0,0,-1
+claude,collision,r14,moving,uniform,B,A,0,0,0,9ed509130f4d29ac53c6754ca3aca1ca05028dda244d2cb68571d1d49c81d19a,0,0,0,0
+claude,action counting,r15,stationary,persistent,A,B,0,0,0,b577352b8dfb0d8ffce6a4de4168d329c57908354763ed82e37f8c690bfa24e7,0,0,0,0
+claude,event recall,r20,stationary,persistent,A,C,0,0,0,d0142989cf00440b26a5a05836abe8ce621f7866024265cfa13b4781bbeddfea,0,0,0,0
+claude,object permanence,r19,stationary,uniform,C,A,0,0,0,2a383aca64daa3d9633141fbc72edde0d23ccab56ef9067f8177aa6cacb97623,-1,-1,0,0
+claude,action counting,r21,stationary,reset,C,A,0,0,0,73de795dec6a0b2206eb85b8c21f975264fee6e37e376b7382286965e0941782,0,0,0,0
+claude,event recall,r12,stationary,previous,B,C,0,0,0,2dd9ac4d109ddd2a6037694c751d81957050eb4402ef996c996c695549e80c6e,0,0,0,0
+claude,event recall,r13,moving,raw,B,C,0,0,0,c7196e9d2de0e0d848289adf5d19fa0953afc24c5b5184a1457fc6c46924ed26,0,0,0,0
+claude,collision,r26,moving,reset,A,C,0,0,0,a093c2cfb6b00b4b4632e6da42a4a05332f8e3ada6e5edeea3525e3bfbc44018,0,0,0,0
+claude,change detection,r29,moving,uniform,A,B,0,0,0,e2dd69cff735d6394d2784c6cbe00338c8a8959ad5871cc1c7cb0d2d7d50a4f2,0,0,0,0
+claude,event recall,r24,moving,uniform,A,C,0,0,0,5cdf4112fdc055a7ecd0c88c6f05fca08b124cf39faa8534e586fdbdc3d364fc,0,0,0,0
+claude,change detection,r31,moving,reset,B,C,0,0,0,ccd6d220002c862e98bf1344150af871b39ddefeae808e68c3fc27ea6ca9cf36,0,0,0,0
+claude,change detection,r22,stationary,previous,B,A,0,0,0,78b5391abc1d6cba00833f7c01ab8fbdafd791ad961bec1016588764dee67538,0,0,-1,0
+claude,object permanence,r04,stationary,uniform,A,B,0,0,0,de2e3638d1548b5b026cf6794c429fc88c8624ab95c0ccf5673ed652a7286175,0,0,0,0
+claude,sequencing,r23,stationary,raw,A,B,0,0,0,1b15395f571841480f199927702e6314c4e2fd6357b4dddd7e2d0fa48efbf354,-1,-1,0,-1
+claude,change detection,r34,stationary,uniform,C,B,0,0,0,a2a1c59d668bf6b3439146e33bc41fe1ad25ac534a98a02eeb09da15a76e74a4,-1,0,0,0
+claude,object permanence,r28,moving,raw,A,B,0,0,0,f192e8d042cd5fb7afbf0fff66349665aaddc3501dbe0b3e0211762c1b013959,-1,-1,0,0
+claude,event recall,r33,moving,raw,C,B,0,0,0,9bd26e14bbc84057db6736691330df6b9abfeec5c8451eb868b848a79569c8e6,-1,0,0,0
+sonnet,action counting,r01,moving,persistent,C,A,0,0,0,59210e9ef5a5316ff467c9265130a8d76ccd1184416d7451a1d160e4f992add5,-1,0,-1,-1
+sonnet,sequencing,r08,moving,previous,B,A,0,0,0,658ced572767392cce97157a72403f4042a535d0ca63989fd76cd2b81a0018bc,0,-1,-1,-1
+sonnet,object permanence,r11,moving,persistent,C,A,0,0,0,7b46c9cfb740fde10f7340ec51d7abdbb192a53724251a021cef472857aad6a6,0,0,0,0
+sonnet,event recall,r12,stationary,reset,B,C,0,0,0,baa5688e3a36ed468e53256dbb78875dfec10ffcb698a33e8ff251b5e82ae113,0,0,0,0
+sonnet,sequencing,r10,moving,uniform,C,A,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,0,0,0,0
+sonnet,sequencing,r17,stationary,reset,C,A,0,0,0,bd358fe90969394089f43a1f01a782e118ecbf9bb62eb39b610ea2be26112d8b,0,0,0,0
+sonnet,event recall,r13,moving,previous,B,A,0,0,0,d7af76810333abe0ea83b2d90718d3ae59a7c6d3e5df15a115fb4ee65cdf5669,0,0,0,0
+sonnet,change detection,r03,stationary,previous,A,B,0,0,0,f026b8bdbb6f7087115911823b22fb687209fbbd9817acf0b67e44f7902d856b,0,0,0,0
+sonnet,change detection,r22,stationary,reset,B,A,0,0,0,3a214ca7384063eaefe241b2db41aa50537c9dc990b438eb0c93cf99f90586a5,0,0,0,0
+sonnet,event recall,r20,stationary,uniform,A,C,0,0,0,72a099dddd926d93fdf47f0843d5f21bf7ee644c712abba7bb8ce74b9fd7ee3b,0,0,0,0
+sonnet,event recall,r24,moving,raw,A,C,0,0,0,3194967a95b56a8a5cd024c1e42f31850dd81e72eebc5126a30bb74bf406be9f,0,0,0,0
+sonnet,change detection,r34,stationary,raw,C,B,0,0,0,d77c9ef85e12677ebc39f76383783a22c4e11637bf0f996b65430bef1c6772ae,0,-1,0,0
+sonnet,action counting,r32,stationary,reset,B,C,0,0,0,e67aaeb2b02dc1b9128ffb13800d42d8f560502049786fabf00ca2346061bbc4,0,0,0,0
+sonnet,change detection,r03,stationary,reset,A,B,0,0,0,0eca5ac915f8ab2e609a2246c79dd6e2137569f747630923a39fc1d6a93d11f5,0,0,0,0
+sonnet,action counting,r09,moving,previous,B,A,0,0,0,5fb0eb632f6e36b2fc270b33aa3ed2e2ceb6f1b053fd32e87cb0e0822acf4c88,0,-1,-1,0
+sonnet,event recall,r12,stationary,persistent,B,C,0,0,0,1d6cd02eae587e1beecbd0422712ffd10d601dbeff9e8efc289272c3ddcc97fe,0,0,0,0
+sonnet,action counting,r15,stationary,raw,A,C,0,0,0,10f8cb5f73695af303b5e078c123ec1fca32d961986713098f80ca0595b8a6bd,0,0,0,-1
+sonnet,event recall,r13,moving,reset,B,A,0,0,0,bdb3eb90eb8be4db32e5d6daadd8a6b6eb50b66b3e74eb5d93da357fa4d22d4c,0,0,0,0
+sonnet,sequencing,r17,stationary,persistent,C,A,0,0,0,53e9482437a72a8363db1cb060497c04387e7c7716217cce909854cf16eb85e8,0,0,0,0
+sonnet,collision,r07,moving,persistent,C,A,0,0,0,84d6da1f418ab0d5ec21b037bb9b83ff091da78223308ba4ede9718552be2ced,-1,-1,-1,-1
+sonnet,sequencing,r10,moving,raw,C,A,0,0,0,98b801565bc16fa950800cefa8b356009f7ed10d74436ef820b04ff53e4688a2,0,0,0,0
+sonnet,event recall,r20,stationary,raw,A,C,0,0,0,2a3344dedca810451a9e0580cd8f9f1f21ac186fe4bdfb9ddb4c116faaa6e8dc,0,0,0,0
+sonnet,object permanence,r11,moving,uniform,C,A,0,0,0,8730e57f6bd04389e7597db1ef3097906691ccfdbda440c2c6bb8783a2ec5d07,0,0,0,0
+sonnet,collision,r14,moving,previous,B,A,0,0,0,f88554e216723e24547886093e8b02152b5ca6c4e40820db60f8fb43cbbdc855,0,-1,-1,-1
+sonnet,event recall,r24,moving,previous,A,C,0,0,0,89d98649aba135726849ee7bea68d6e9601473db550005532f5564c252e68e08,0,0,0,0
+sonnet,change detection,r22,stationary,persistent,B,A,0,0,0,b77a74e3bcd6d0f48d7f9ba7ca5c6cb519279d688f97c1e788093ffb91642342,0,0,0,0
+sonnet,event recall,r27,stationary,persistent,C,A,0,0,0,e72e87f3bd4526c89a9d28ebd2eb61d73bf7d0097f668f14e266f05b4ca2f168,-1,-1,-1,-1
+sonnet,event recall,r33,moving,reset,C,A,0,0,0,7ca6025be77d51b977efa8a72532935542607e2bff65dd3d803c2f6ab9352714,-1,0,0,0
+sonnet,action counting,r32,stationary,persistent,B,C,0,0,0,6c37d1cf5d1689abd0ce06f8c7a705fe1fcee7d982c043f0ca8146ab9338b487,0,0,0,0
+sonnet,change detection,r34,stationary,previous,C,B,0,0,0,b389cb5365f57e5b4d7d165dee9d2cc765afd2ac26d444de0c180072a9984507,0,-1,0,0
+sonnet,change detection,r31,moving,uniform,B,C,0,0,0,5b44c15663bb977e785b5c2be6b6f4dc5bfa03c4e8829b2ea00ff885c3bc3e26,-1,-1,-1,0
+sonnet,change detection,r03,stationary,persistent,A,B,0,0,0,0cee9f00fb5b4485067ead45e7b49e0d79a0cb9479e0ca0158119332dd4ac05c,0,0,0,0
+sonnet,sequencing,r08,moving,persistent,B,A,0,0,0,acf852296ef1f582bb87d7c44474f4bfd091b798277fc377548cf6e4ac37b058,0,-1,-1,-1
+sonnet,sequencing,r10,moving,previous,C,A,0,0,0,d98934a094cbc838ea68ac634a5fcf761e95c8bfe887ed3ee34a933afc5423de,0,0,0,0
+sonnet,event recall,r13,moving,persistent,B,A,0,0,0,518f6954a0f980ff0e385e8d89b103eac8b5e052e15e1fd44af85d5f088d286e,0,0,0,0
+sonnet,object permanence,r11,moving,raw,C,A,0,0,0,ab83e399182f977b69a88b92fc00dc7438c95025e9f47ad9bbf308e8ad7deaf1,0,0,0,0
+sonnet,event recall,r12,stationary,uniform,B,C,0,0,0,0b486560d92492a2cd9ec737b363b7e9b8e95ea730485e8eb1e1321b6652f810,0,0,0,0
+sonnet,sequencing,r17,stationary,uniform,C,A,0,0,0,92c8be90a97d3686680d17c20267ba25446e624b7c632bbddddfe1aa2f6926ad,0,0,0,0
+sonnet,event recall,r20,stationary,previous,A,C,0,0,0,63b84d9ac6fb2cb61a5a24959a9cbd9445c0ecbf1163bc4e1d0054b10ca38811,0,0,0,0
+sonnet,change detection,r22,stationary,uniform,B,A,0,0,0,b5cb8976ea6ac8145db0e5c506db0fa4703ddda7df68aa22f2e9fa9ab1d9a001,0,0,0,0
+sonnet,object permanence,r16,stationary,raw,B,C,0,0,0,f4db79449df35177bddca4f584d9082a4aaee34fbf30f7afc318d1c8ada644a6,0,0,0,-1
+sonnet,event recall,r33,moving,persistent,C,A,0,0,0,681aa1e5901b64b3c9c60019b7f1434cf3669106b32ca3617fa3ad2eda519f19,-1,0,0,0
+sonnet,event recall,r24,moving,reset,A,C,0,0,0,70614d3507bd9a9f08c14a92dcdbabcb5dcaad9c73e279b2b8bf8055bc6356b3,0,0,0,0
+sonnet,action counting,r15,stationary,previous,A,C,0,0,0,2f74a0cca887de7839f454751af2161c1171b71e19fe545dd32cbb1f338fd928,0,0,0,-1
+sonnet,action counting,r32,stationary,uniform,B,C,0,0,0,3e0031b4a9e9796a98fdac71a7fc19971d8d0ebc5e96beab292e317dc32df935,0,0,0,0
+sonnet,action counting,r09,moving,persistent,B,A,0,0,0,4ef18bc9f2c8fe51d1363494de6d630decb01c7292863fa0f449b6a6088930d1,0,-1,-1,0
+sonnet,change detection,r03,stationary,uniform,A,B,0,0,0,562b09bc5382b58c3e6c604e85f5ee49b277686d2944685639096e902e14dfed,0,0,0,0
+sonnet,sequencing,r10,moving,reset,C,A,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,0,0,0,0
+sonnet,object permanence,r11,moving,previous,C,A,0,0,0,c57d5320b8986b772c132c4287ffb69d050eabcd43b54143ed55b58aa0edb6dd,0,0,0,0
+sonnet,event recall,r12,stationary,raw,B,C,0,0,0,53f38643c96937e23ba8c9184bfd043cd859febdf714cd6624c7e8653f732d72,0,0,0,0
+sonnet,action counting,r15,stationary,reset,A,C,0,0,0,288214e4e91b044fc936257a890a2c675684209cb4e670e1b7cbe3026e58a605,0,0,0,-1
+sonnet,event recall,r13,moving,uniform,B,A,0,0,0,a786189a17cf0381ff8ab0642b6de3cc254105c3ad54b1c4a16c4dd8b097c44c,0,0,0,0
+sonnet,sequencing,r17,stationary,raw,C,A,0,0,0,5a06a1a5f5a53ff90f4e3ed2a7687959f2448176f8cdb15a6e9f410e4d18ca8f,0,0,0,0
+sonnet,collision,r14,moving,persistent,B,A,0,0,0,97bd08b4ce9438867eb2cbbbba4b9ca3b95598087daf0b4aa02f1b3ab5a40559,0,-1,-1,-1
+sonnet,object permanence,r16,stationary,previous,B,C,0,0,0,81bc33ffffcf773eccad0a14d90bbdce5f6fa848ead9580af1319c419907da8b,0,0,0,-1
+sonnet,event recall,r20,stationary,reset,A,C,0,0,0,9aeed0649af42feb9418f6b74eff5d5a3caed87ec6808d719bbc68a7af6e5d9e,0,0,0,0
+sonnet,change detection,r22,stationary,raw,B,A,0,0,0,cc0d8d9bc93de834a46d1e6c040910deb92b04b61a79e29e9d16015fdded7279,0,0,0,0
+sonnet,action counting,r18,moving,uniform,A,B,0,0,0,3e3abc4e51a91c5985abcf6a4ce96d4516b59cfcca6ea08bbe6d4d60e0907d6a,-1,-1,-1,0
+sonnet,event recall,r24,moving,persistent,A,C,0,0,0,572dac778e11f82b27dad3a3ed7926aca374223cff30fdb67427e2fae78ac302,0,0,0,0
+sonnet,change detection,r34,stationary,persistent,C,B,0,0,0,7e658360c98407dab15fdf3b49e2b30ccb9dbc2246c43f668c454e5255577cb4,0,-1,0,0
+sonnet,action counting,r32,stationary,raw,B,C,0,0,0,96a1b20f61f44237d06f1ed1fa68cb06d408f2f77f5cbe18d6504898e27e3063,0,0,0,0
+sonnet,event recall,r33,moving,uniform,C,B,0,0,0,d96ea1158fa4777ebd886a7283cec3759c4201999e55ddda078dad4a55eaa9fb,-1,0,0,0
+sonnet,action counting,r01,moving,reset,C,A,0,0,0,dc8084a1c71dabd4b278407b89cccf37e4ad8737234afb0e77593dd9bf81f171,-1,0,-1,-1
+sonnet,event recall,r13,moving,raw,B,C,0,0,0,c7196e9d2de0e0d848289adf5d19fa0953afc24c5b5184a1457fc6c46924ed26,0,0,0,0
+sonnet,change detection,r03,stationary,raw,A,B,0,0,0,604d94abd4d3cbf73ad94e7da334d7b0a06fa8365de9fd9a3da9410e6eed34eb,0,0,0,0
+sonnet,object permanence,r11,moving,reset,C,A,0,0,0,c68a5b628e5e8cd27986fa884306892e1de4de1001f5303c69cfcef2e62b46e6,0,0,0,0
+sonnet,sequencing,r10,moving,persistent,C,A,0,0,0,9953671bc9a13af1d07cbd4d379d9af82b2309a28d29366f899cfaec6dfbf2e7,0,0,0,0
+sonnet,action counting,r09,moving,uniform,B,A,0,0,0,e2ce4f9b032bc66d4e1223526ca784ac2c3a37b38639aad2a75d265aeb155d51,0,-1,-1,0
+sonnet,event recall,r12,stationary,previous,B,C,0,0,0,2dd9ac4d109ddd2a6037694c751d81957050eb4402ef996c996c695549e80c6e,0,0,0,0
+sonnet,event recall,r20,stationary,persistent,A,B,0,0,0,d0142989cf00440b26a5a05836abe8ce621f7866024265cfa13b4781bbeddfea,0,0,0,0
+sonnet,object permanence,r16,stationary,reset,B,C,0,0,0,512a6eaa2cd37431be45c0388c10db2b0b37f1e0a302881d1ce7d4d57dd69ec1,0,0,0,-1
+sonnet,action counting,r15,stationary,persistent,A,C,0,0,0,b577352b8dfb0d8ffce6a4de4168d329c57908354763ed82e37f8c690bfa24e7,0,0,0,-1
+sonnet,sequencing,r17,stationary,previous,C,A,0,0,0,e4cc747a4db9e657b477c69e57f92b9f87f465e01f8218ed2210f813ab3dd148,0,0,0,0
+sonnet,event recall,r24,moving,uniform,A,C,0,0,0,5cdf4112fdc055a7ecd0c88c6f05fca08b124cf39faa8534e586fdbdc3d364fc,0,0,0,0
+sonnet,action counting,r32,stationary,previous,B,C,0,0,0,402f89af59ae4802536bee844e62379991036295dfa29d5bf5a4f0fac75e0eeb,0,0,0,0
+sonnet,change detection,r22,stationary,previous,B,A,0,0,0,78b5391abc1d6cba00833f7c01ab8fbdafd791ad961bec1016588764dee67538,0,0,0,0
+sonnet,event recall,r33,moving,raw,C,A,0,0,0,9bd26e14bbc84057db6736691330df6b9abfeec5c8451eb868b848a79569c8e6,-1,0,0,0
+sonnet,change detection,r34,stationary,uniform,C,B,0,0,0,a2a1c59d668bf6b3439146e33bc41fe1ad25ac534a98a02eeb09da15a76e74a4,0,-1,0,0
+gemini,action counting,r01,moving,persistent,C,B,0,0,0,59210e9ef5a5316ff467c9265130a8d76ccd1184416d7451a1d160e4f992add5,0,0,0,0
+gemini,collision,r06,stationary,persistent,A,B,0,0,0,e80901f7bd7e8dde03f69b213b3cae54475496515f6c786863b7e7e8d569e0a2,0,0,0,0
+gemini,collision,r07,moving,reset,C,A,0,0,0,98f4659f014638d6463fa4b9b53f1e6625fe4da3af24ccaf74487d8da1ee7c8a,-1,0,-1,0
+gemini,sequencing,r08,moving,previous,B,C,0,0,0,658ced572767392cce97157a72403f4042a535d0ca63989fd76cd2b81a0018bc,0,-1,0,0
+gemini,event recall,r13,moving,previous,B,C,0,0,0,d7af76810333abe0ea83b2d90718d3ae59a7c6d3e5df15a115fb4ee65cdf5669,0,0,-1,-1
+gemini,collision,r14,moving,raw,B,A,0,0,0,eea08299ab55a3a2fb329abab6c631ac6566a6a1d5d6592cefae0f5fe286da99,0,0,0,0
+gemini,event recall,r27,stationary,reset,C,B,0,0,0,0ae655a7c5ce54deca79f51ced8440fec7d1b5b798859e877504838555f2c176,0,0,-1,0
+gemini,action counting,r18,moving,previous,A,B,0,0,0,f50a89527c1cfa63dac5e1324e164d2ff9e3637315917eeaf777b016da7b6639,0,0,0,0
+gemini,change detection,r29,moving,raw,A,C,0,0,0,4939cc7608e9ab8587130def82dd33c7ece7081a6a22f2c70368649654e2a90c,-1,0,0,-1
+gemini,sequencing,r10,moving,uniform,C,A,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,-1,0,-1,0
+gemini,sequencing,r23,stationary,previous,A,B,0,0,0,e06ef598bbb0953e3faa72a83e9ed4a2fd5c02c6961565c944b7de91777f33c6,0,0,0,0
+gemini,action counting,r32,stationary,reset,B,A,0,0,0,e67aaeb2b02dc1b9128ffb13800d42d8f560502049786fabf00ca2346061bbc4,-1,0,0,0
+gemini,collision,r26,moving,persistent,A,C,0,0,0,d485392d26ed92928303a3ddd303d0fcd812cd2b3f23ebb5a683514789a48039,0,0,0,0
+gemini,action counting,r01,moving,uniform,C,B,0,0,0,e0003f54611aed2fb145b127d68cc040d6426a70538e5595cbc347c4cd5fd2ce,0,0,0,0
+gemini,action counting,r09,moving,previous,B,C,0,0,0,5fb0eb632f6e36b2fc270b33aa3ed2e2ceb6f1b053fd32e87cb0e0822acf4c88,0,0,-1,0
+gemini,event recall,r12,stationary,persistent,B,C,0,0,0,1d6cd02eae587e1beecbd0422712ffd10d601dbeff9e8efc289272c3ddcc97fe,-1,-1,-1,-1
+gemini,change detection,r03,stationary,reset,A,C,0,0,0,0eca5ac915f8ab2e609a2246c79dd6e2137569f747630923a39fc1d6a93d11f5,-1,0,0,-1
+gemini,collision,r14,moving,previous,B,A,0,0,0,f88554e216723e24547886093e8b02152b5ca6c4e40820db60f8fb43cbbdc855,0,0,0,0
+gemini,collision,r07,moving,persistent,C,A,0,0,0,84d6da1f418ab0d5ec21b037bb9b83ff091da78223308ba4ede9718552be2ced,-1,0,-1,0
+gemini,action counting,r18,moving,reset,A,B,0,0,0,d73fb6f0d9b2b4e065da7e157756ef4d8e932b46ef846639947ca9f012c9cb79,0,0,0,0
+gemini,event recall,r13,moving,reset,B,C,0,0,0,bdb3eb90eb8be4db32e5d6daadd8a6b6eb50b66b3e74eb5d93da357fa4d22d4c,0,0,-1,-1
+gemini,collision,r06,stationary,uniform,A,B,0,0,0,395ab166c7521b2cc36159991b46510820aaa1456bd787d7b851a5ed91127215,0,0,0,0
+gemini,sequencing,r23,stationary,reset,A,B,0,0,0,52eb65c0edd2dda88382fb17f446d4457c5c3f24d1c8c66c296e1e3cc6265026,0,0,0,0
+gemini,object permanence,r16,stationary,uniform,B,A,0,0,0,e46ea5ad2b45294e417fe6084a9f4058bebd3317686958f1c5614fac1d684cdc,0,0,0,0
+gemini,event recall,r24,moving,previous,A,C,0,0,0,89d98649aba135726849ee7bea68d6e9601473db550005532f5564c252e68e08,0,0,-1,0
+gemini,collision,r26,moving,uniform,A,C,0,0,0,a02c309dc4483580d261b44bba13c2003e66bf6e95f9fcb17cca9bf5fd5514b7,0,0,0,0
+gemini,event recall,r33,moving,reset,C,A,0,0,0,7ca6025be77d51b977efa8a72532935542607e2bff65dd3d803c2f6ab9352714,-1,0,0,-1
+gemini,change detection,r31,moving,uniform,B,C,0,0,0,5b44c15663bb977e785b5c2be6b6f4dc5bfa03c4e8829b2ea00ff885c3bc3e26,0,0,-1,0
+gemini,action counting,r01,moving,raw,C,B,0,0,0,687e4036490db03dc9539d90acac861aa838b73771a4b168d00bb86efb5d9cd1,0,0,0,0
+gemini,object permanence,r04,stationary,reset,A,C,0,0,0,e9889a40637d47e388f23da937ac55f1a88089273c6613f4579d0a3cd183b38a,-1,0,-1,0
+gemini,collision,r07,moving,uniform,C,A,0,0,0,38bbe0ff076d3b071d6499cae19a1205ca5391ccc9adcd19d68e0ea32ed2af3f,-1,0,-1,0
+gemini,event recall,r13,moving,persistent,B,C,0,0,0,518f6954a0f980ff0e385e8d89b103eac8b5e052e15e1fd44af85d5f088d286e,0,0,-1,-1
+gemini,object permanence,r11,moving,raw,C,B,0,0,0,ab83e399182f977b69a88b92fc00dc7438c95025e9f47ad9bbf308e8ad7deaf1,-1,-1,0,-1
+gemini,collision,r06,stationary,raw,A,B,0,0,0,640739bae461f50ca6455fa632cf48cf95dbe0dcdb2a28974e0d11af1fe9282f,0,0,0,0
+gemini,action counting,r09,moving,reset,B,A,0,0,0,9ec4277b274272f9c03b2de254c23664d322171a55994521d643f0fc286e4c2d,0,0,-1,0
+gemini,collision,r14,moving,reset,B,A,0,0,0,1af63e37fe7f3b6dad3b64fd2ddfc6e139058128ed735abc3817a4d883f8584d,0,0,0,0
+gemini,event recall,r24,moving,reset,A,C,0,0,0,70614d3507bd9a9f08c14a92dcdbabcb5dcaad9c73e279b2b8bf8055bc6356b3,0,0,-1,0
+gemini,object permanence,r16,stationary,raw,B,C,0,0,0,f4db79449df35177bddca4f584d9082a4aaee34fbf30f7afc318d1c8ada644a6,0,0,0,0
+gemini,action counting,r18,moving,persistent,A,B,0,0,0,40fc7b1d9595862aa36c21c7fef44f98879fa1ebcb3bd487e10274ecec5f4b98,0,0,0,0
+gemini,sequencing,r23,stationary,persistent,A,B,0,0,0,251468e109467dd1576ac0fa53a63ab7a8af06eb3a4b778c4020bc20f6ff3a58,0,0,0,0
+gemini,event recall,r27,stationary,uniform,C,A,0,0,0,5ad5c2b43f37e0d5895c46867cd842ba9bf6291fd12c6d89dca680c9c6ced27d,0,0,-1,0
+gemini,sequencing,r08,moving,persistent,B,A,0,0,0,acf852296ef1f582bb87d7c44474f4bfd091b798277fc377548cf6e4ac37b058,0,-1,0,0
+gemini,change detection,r29,moving,reset,A,C,0,0,0,d9b0e00dc7eb11efc3ae9e45c71d58c5f284d9a21f91fdc5997da01661b97085,-1,0,0,-1
+gemini,action counting,r32,stationary,uniform,B,A,0,0,0,3e0031b4a9e9796a98fdac71a7fc19971d8d0ebc5e96beab292e317dc32df935,-1,0,0,0
+gemini,collision,r26,moving,raw,A,C,0,0,0,96ea65ec492809c93505bda71aef1fa24424c4989236baad07e953f871ffc0dd,0,0,0,0
+gemini,action counting,r01,moving,previous,C,B,0,0,0,d8dc3ede597b8c4a7153c6a330d735ce73f384f3089383ccb7eff418920402cc,0,0,0,0
+gemini,object permanence,r04,stationary,persistent,A,C,0,0,0,a59c90e94a8f3bc5969d4ba08cfb5e328508dacdb4bb4cb01895964f7477b674,-1,0,-1,0
+gemini,action counting,r09,moving,persistent,B,C,0,0,0,4ef18bc9f2c8fe51d1363494de6d630decb01c7292863fa0f449b6a6088930d1,0,0,-1,0
+gemini,collision,r06,stationary,previous,A,C,0,0,0,84803787a1b25a6530ce413ef90861ef5dfd81cf69b5c015faa7b5cfebef7fc9,0,0,0,0
+gemini,collision,r14,moving,persistent,B,A,0,0,0,97bd08b4ce9438867eb2cbbbba4b9ca3b95598087daf0b4aa02f1b3ab5a40559,0,0,0,0
+gemini,sequencing,r10,moving,reset,C,B,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,-1,0,-1,0
+gemini,action counting,r15,stationary,reset,A,B,0,0,0,288214e4e91b044fc936257a890a2c675684209cb4e670e1b7cbe3026e58a605,-1,0,-1,-1
+gemini,object permanence,r16,stationary,previous,B,A,0,0,0,81bc33ffffcf773eccad0a14d90bbdce5f6fa848ead9580af1319c419907da8b,0,0,0,0
+gemini,sequencing,r08,moving,uniform,B,C,0,0,0,f157dacef21fcafc3caca939c4a3b34f4ccfa78c792230effca5808263ea737e,0,-1,0,0
+gemini,action counting,r18,moving,uniform,A,B,0,0,0,3e3abc4e51a91c5985abcf6a4ce96d4516b59cfcca6ea08bbe6d4d60e0907d6a,0,0,0,0
+gemini,event recall,r24,moving,persistent,A,C,0,0,0,572dac778e11f82b27dad3a3ed7926aca374223cff30fdb67427e2fae78ac302,0,0,-1,0
+gemini,collision,r26,moving,previous,A,B,0,0,0,58b722350c502582bce02399bba72c021bf868b879f0ab2ccdf584b23795b1be,0,0,0,0
+gemini,change detection,r31,moving,previous,B,C,0,0,0,615a686ad8ad3cc9d9a7f8716e47c220a12ddba0d354b49dae397c9a336b8860,0,0,-1,0
+gemini,action counting,r32,stationary,raw,B,A,0,0,0,96a1b20f61f44237d06f1ed1fa68cb06d408f2f77f5cbe18d6504898e27e3063,-1,0,0,0
+gemini,sequencing,r23,stationary,uniform,A,B,0,0,0,536be119934f30acd74050a640096d00cc00e4963d2db43a779adb69f71538b3,0,0,0,0
+gemini,action counting,r01,moving,reset,C,B,0,0,0,dc8084a1c71dabd4b278407b89cccf37e4ad8737234afb0e77593dd9bf81f171,0,0,0,0
+gemini,collision,r06,stationary,reset,A,C,0,0,0,1b267fd83ff1b70e6150e1bde6fc902046921569da85bbe2c839eb8041496fda,0,0,0,0
+gemini,object permanence,r04,stationary,uniform,A,C,0,0,0,de2e3638d1548b5b026cf6794c429fc88c8624ab95c0ccf5673ed652a7286175,-1,0,-1,0
+gemini,action counting,r09,moving,uniform,B,A,0,0,0,e2ce4f9b032bc66d4e1223526ca784ac2c3a37b38639aad2a75d265aeb155d51,0,0,-1,0
+gemini,change detection,r03,stationary,raw,A,C,0,0,0,604d94abd4d3cbf73ad94e7da334d7b0a06fa8365de9fd9a3da9410e6eed34eb,-1,0,0,-1
+gemini,collision,r14,moving,uniform,B,A,0,0,0,9ed509130f4d29ac53c6754ca3aca1ca05028dda244d2cb68571d1d49c81d19a,0,0,0,0
+gemini,sequencing,r08,moving,raw,B,A,0,0,0,b4ad8181e6e892e5438ea91b42b0d627d700798ae89747e34d37510b99144e93,0,-1,0,0
+gemini,sequencing,r17,stationary,previous,C,A,0,0,0,e4cc747a4db9e657b477c69e57f92b9f87f465e01f8218ed2210f813ab3dd148,0,-1,-1,-1
+gemini,action counting,r18,moving,raw,A,B,0,0,0,a3c0015fcf6748f9f35ccfd73800e6dbf6ea37c18cb8d46d4cfcc228e731a63f,0,0,0,0
+gemini,event recall,r20,stationary,persistent,A,C,0,0,0,d0142989cf00440b26a5a05836abe8ce621f7866024265cfa13b4781bbeddfea,-1,-1,-1,-1
+gemini,sequencing,r23,stationary,raw,A,B,0,0,0,1b15395f571841480f199927702e6314c4e2fd6357b4dddd7e2d0fa48efbf354,0,0,0,0
+gemini,collision,r26,moving,reset,A,B,0,0,0,a093c2cfb6b00b4b4632e6da42a4a05332f8e3ada6e5edeea3525e3bfbc44018,0,0,0,0
+gemini,event recall,r27,stationary,previous,C,A,0,0,0,86b6c51e8fd273437fefb503e0e111bd80d4c31ffeac68e1f2fca004e26ae90d,0,0,-1,0
+gemini,object permanence,r16,stationary,reset,B,A,0,0,0,512a6eaa2cd37431be45c0388c10db2b0b37f1e0a302881d1ce7d4d57dd69ec1,0,0,0,0
+gemini,change detection,r31,moving,reset,B,C,0,0,0,ccd6d220002c862e98bf1344150af871b39ddefeae808e68c3fc27ea6ca9cf36,0,0,-1,0
+gemini,event recall,r33,moving,raw,C,B,0,0,0,9bd26e14bbc84057db6736691330df6b9abfeec5c8451eb868b848a79569c8e6,-1,0,0,-1
+gemini,event recall,r24,moving,uniform,A,C,0,0,0,5cdf4112fdc055a7ecd0c88c6f05fca08b124cf39faa8534e586fdbdc3d364fc,0,0,-1,0
+gemini,object permanence,r28,moving,raw,A,B,0,0,0,f192e8d042cd5fb7afbf0fff66349665aaddc3501dbe0b3e0211762c1b013959,-1,-1,0,-1
+neon,action counting,r01,moving,persistent,C,A,0,0,0,59210e9ef5a5316ff467c9265130a8d76ccd1184416d7451a1d160e4f992add5,-1,-1,-1,-1
+neon,object permanence,r00,moving,uniform,B,A,0,0,0,85cf1c24750eb7be719ce540b0d06bb49e58aaf868927dabfaaf169e894bb722,0,0,0,0
+neon,event recall,r12,stationary,reset,B,C,0,0,0,baa5688e3a36ed468e53256dbb78875dfec10ffcb698a33e8ff251b5e82ae113,0,0,0,0
+neon,sequencing,r10,moving,uniform,C,A,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,-1,-1,-1,0
+neon,change detection,r22,stationary,reset,B,A,0,0,0,3a214ca7384063eaefe241b2db41aa50537c9dc990b438eb0c93cf99f90586a5,0,0,0,0
+neon,event recall,r24,moving,raw,A,B,0,0,0,3194967a95b56a8a5cd024c1e42f31850dd81e72eebc5126a30bb74bf406be9f,0,0,0,0
+neon,action counting,r32,stationary,reset,B,A,0,0,0,e67aaeb2b02dc1b9128ffb13800d42d8f560502049786fabf00ca2346061bbc4,0,0,0,0
+neon,object permanence,r00,moving,raw,B,A,0,0,0,89504337f5410e077d9b6409bca744111be15cd625b01c6a34d21e8b0536ea46,0,0,0,0
+neon,event recall,r12,stationary,persistent,B,C,0,0,0,1d6cd02eae587e1beecbd0422712ffd10d601dbeff9e8efc289272c3ddcc97fe,0,0,0,0
+neon,event recall,r13,moving,reset,B,C,0,0,0,bdb3eb90eb8be4db32e5d6daadd8a6b6eb50b66b3e74eb5d93da357fa4d22d4c,-1,0,-1,-1
+neon,change detection,r22,stationary,persistent,B,A,0,0,0,b77a74e3bcd6d0f48d7f9ba7ca5c6cb519279d688f97c1e788093ffb91642342,0,0,0,0
+neon,event recall,r24,moving,previous,A,C,0,0,0,89d98649aba135726849ee7bea68d6e9601473db550005532f5564c252e68e08,0,0,0,0
+neon,action counting,r32,stationary,persistent,B,A,0,0,0,6c37d1cf5d1689abd0ce06f8c7a705fe1fcee7d982c043f0ca8146ab9338b487,0,0,0,0
+neon,event recall,r33,moving,reset,C,A,0,0,0,7ca6025be77d51b977efa8a72532935542607e2bff65dd3d803c2f6ab9352714,-1,0,0,0
+neon,object permanence,r00,moving,previous,B,A,0,0,0,59bfd1e0045a3b6e14f988e0e174aab473722d950c1b1b5dd4e460c45b73821c,0,0,0,0
+neon,event recall,r13,moving,persistent,B,C,0,0,0,518f6954a0f980ff0e385e8d89b103eac8b5e052e15e1fd44af85d5f088d286e,-1,0,-1,-1
+neon,event recall,r12,stationary,uniform,B,C,0,0,0,0b486560d92492a2cd9ec737b363b7e9b8e95ea730485e8eb1e1321b6652f810,0,0,0,0
+neon,change detection,r22,stationary,uniform,B,A,0,0,0,b5cb8976ea6ac8145db0e5c506db0fa4703ddda7df68aa22f2e9fa9ab1d9a001,0,0,0,0
+neon,event recall,r24,moving,reset,A,B,0,0,0,70614d3507bd9a9f08c14a92dcdbabcb5dcaad9c73e279b2b8bf8055bc6356b3,0,0,0,0
+neon,action counting,r18,moving,persistent,A,C,0,0,0,40fc7b1d9595862aa36c21c7fef44f98879fa1ebcb3bd487e10274ecec5f4b98,-1,-1,-1,-1
+neon,action counting,r32,stationary,uniform,B,A,0,0,0,3e0031b4a9e9796a98fdac71a7fc19971d8d0ebc5e96beab292e317dc32df935,0,0,0,0
+neon,event recall,r33,moving,persistent,C,A,0,0,0,681aa1e5901b64b3c9c60019b7f1434cf3669106b32ca3617fa3ad2eda519f19,-1,0,0,0
+neon,object permanence,r00,moving,reset,B,A,0,0,0,da9be18bafdf688454b099d1df517b6a5656f55cccc9809548fecd790b0f8db6,0,0,0,0
+neon,event recall,r12,stationary,raw,B,C,0,0,0,53f38643c96937e23ba8c9184bfd043cd859febdf714cd6624c7e8653f732d72,0,0,0,0
+neon,change detection,r22,stationary,raw,B,A,0,0,0,cc0d8d9bc93de834a46d1e6c040910deb92b04b61a79e29e9d16015fdded7279,0,0,0,0
+neon,event recall,r24,moving,persistent,A,C,0,0,0,572dac778e11f82b27dad3a3ed7926aca374223cff30fdb67427e2fae78ac302,0,0,0,0
+neon,action counting,r32,stationary,raw,B,A,0,0,0,96a1b20f61f44237d06f1ed1fa68cb06d408f2f77f5cbe18d6504898e27e3063,0,0,0,0
+neon,event recall,r33,moving,uniform,C,B,0,0,0,d96ea1158fa4777ebd886a7283cec3759c4201999e55ddda078dad4a55eaa9fb,-1,0,0,0
+neon,object permanence,r00,moving,persistent,B,A,0,0,0,ab6817867cb121d2d11764d712690f1d589b7621eec38823c24f2a242fa0bdd3,0,0,0,0
+neon,event recall,r12,stationary,previous,B,C,0,0,0,2dd9ac4d109ddd2a6037694c751d81957050eb4402ef996c996c695549e80c6e,0,0,0,0
+neon,change detection,r22,stationary,previous,B,A,0,0,0,78b5391abc1d6cba00833f7c01ab8fbdafd791ad961bec1016588764dee67538,0,0,0,0
+neon,event recall,r24,moving,uniform,A,B,0,0,0,5cdf4112fdc055a7ecd0c88c6f05fca08b124cf39faa8534e586fdbdc3d364fc,0,0,0,0
+neon,action counting,r32,stationary,previous,B,A,0,0,0,402f89af59ae4802536bee844e62379991036295dfa29d5bf5a4f0fac75e0eeb,0,0,0,0
+neon,event recall,r33,moving,raw,C,A,0,0,0,9bd26e14bbc84057db6736691330df6b9abfeec5c8451eb868b848a79569c8e6,-1,0,0,0
+qwen25,collision,r06,stationary,persistent,A,C,0,0,0,e80901f7bd7e8dde03f69b213b3cae54475496515f6c786863b7e7e8d569e0a2,0,0,0,0
+qwen25,object permanence,r11,moving,persistent,C,B,0,0,0,7b46c9cfb740fde10f7340ec51d7abdbb192a53724251a021cef472857aad6a6,0,0,0,0
+qwen25,object permanence,r16,stationary,persistent,B,C,0,0,0,aee83b7a5b8769e6d9d03904a0b2901193b785e2b776ed0960fb28b89cc0c80e,0,0,0,0
+qwen25,collision,r26,moving,persistent,A,B,0,0,0,d485392d26ed92928303a3ddd303d0fcd812cd2b3f23ebb5a683514789a48039,0,0,0,0
+qwen25,change detection,r31,moving,persistent,B,A,0,0,0,180d455c3aeb43ee60880b37e987e083179c66a421080c1d780bd90a49270d7c,0,0,0,0
+qwen25,event recall,r13,moving,previous,B,C,0,0,0,d7af76810333abe0ea83b2d90718d3ae59a7c6d3e5df15a115fb4ee65cdf5669,0,0,0,0
+qwen25,action counting,r18,moving,previous,A,B,0,0,0,f50a89527c1cfa63dac5e1324e164d2ff9e3637315917eeaf777b016da7b6639,0,0,0,0
+qwen25,object permanence,r28,moving,previous,A,B,0,0,0,13461307b9165ddeb007968f99f0e2f74a0adad5e4d126afa101638d09b67037,0,0,0,0
+qwen25,object permanence,r04,stationary,raw,A,C,0,0,0,827cdd35e832812ba1cde054569732c3459594f01ef545d400255704ed5ca338,-1,0,0,0
+qwen25,action counting,r09,moving,raw,B,A,0,0,0,16b1501541e1d563408fe4b45bcb79ab4c72a02b6b915f3918592d7080aebb22,-1,0,0,0
+qwen25,object permanence,r19,stationary,raw,C,A,0,0,0,3626dc4dfe6be41fabe0e408343470baba98ef36a39df40106d277feabc0bec9,0,0,0,0
+qwen25,collision,r02,stationary,reset,C,B,0,0,0,3e62cdbd25a184793bf1286d8efacd7d5781f02258386d6f59b32f08f09ca5e0,0,0,0,0
+qwen25,collision,r07,moving,reset,C,A,0,0,0,98f4659f014638d6463fa4b9b53f1e6625fe4da3af24ccaf74487d8da1ee7c8a,0,0,0,0
+qwen25,change detection,r22,stationary,reset,B,C,0,0,0,3a214ca7384063eaefe241b2db41aa50537c9dc990b438eb0c93cf99f90586a5,0,0,0,0
+qwen25,event recall,r27,stationary,reset,C,B,0,0,0,0ae655a7c5ce54deca79f51ced8440fec7d1b5b798859e877504838555f2c176,0,0,0,0
+qwen25,collision,r05,stationary,uniform,B,C,0,0,0,478dc33ca945d5c43dc3266add07c0f96bd68e0c00836b1fea064eb716101720,0,0,0,0
+qwen25,sequencing,r10,moving,uniform,C,B,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,0,0,0,0
+qwen25,sequencing,r30,moving,uniform,A,B,0,0,0,4e665a0b2a9537c2bc0666eb929e768cea4f4c4d608dc9842a91fe4ce6e6642c,0,0,-1,0
+qwen25,collision,r02,stationary,persistent,C,B,0,0,0,d0b5aabcec50189af5d1d4a9f26b5528b29d8923edb4924f1631dd6b59c42b1b,0,0,0,0
+qwen25,collision,r07,moving,persistent,C,A,0,0,0,84d6da1f418ab0d5ec21b037bb9b83ff091da78223308ba4ede9718552be2ced,0,0,0,0
+qwen25,change detection,r22,stationary,persistent,B,C,0,0,0,b77a74e3bcd6d0f48d7f9ba7ca5c6cb519279d688f97c1e788093ffb91642342,0,0,0,0
+qwen25,event recall,r27,stationary,persistent,C,B,0,0,0,e72e87f3bd4526c89a9d28ebd2eb61d73bf7d0097f668f14e266f05b4ca2f168,0,0,0,0
+qwen25,action counting,r32,stationary,persistent,B,C,0,0,0,6c37d1cf5d1689abd0ce06f8c7a705fe1fcee7d982c043f0ca8146ab9338b487,0,-1,0,0
+qwen25,object permanence,r19,stationary,previous,C,A,0,0,0,252ff61baaa2fd7edd611c8c4f2f7db2f7fad355d6fff5f7c50d0cd4dcbd95ec,0,0,0,0
+qwen25,collision,r05,stationary,raw,B,C,0,0,0,17a78f71079a558d4dd12bd3d4a11bba5515af3a73151448a6a7362624d2b2e8,0,0,0,0
+qwen25,sequencing,r10,moving,raw,C,B,0,0,0,98b801565bc16fa950800cefa8b356009f7ed10d74436ef820b04ff53e4688a2,0,0,0,0
+qwen25,action counting,r15,stationary,raw,A,C,0,0,0,10f8cb5f73695af303b5e078c123ec1fca32d961986713098f80ca0595b8a6bd,0,0,0,-1
+qwen25,event recall,r13,moving,reset,B,C,0,0,0,bdb3eb90eb8be4db32e5d6daadd8a6b6eb50b66b3e74eb5d93da357fa4d22d4c,0,0,0,0
+qwen25,action counting,r18,moving,reset,A,B,0,0,0,d73fb6f0d9b2b4e065da7e157756ef4d8e932b46ef846639947ca9f012c9cb79,0,0,0,0
+qwen25,object permanence,r28,moving,reset,A,B,0,0,0,65f41b0c57a337f48b3e2898aaf415b57cf6c77c7cf58564f1474c25c47f6b22,0,0,0,0
+qwen25,collision,r06,stationary,uniform,A,C,0,0,0,395ab166c7521b2cc36159991b46510820aaa1456bd787d7b851a5ed91127215,0,0,0,0
+qwen25,object permanence,r11,moving,uniform,C,B,0,0,0,8730e57f6bd04389e7597db1ef3097906691ccfdbda440c2c6bb8783a2ec5d07,0,0,0,0
+qwen25,object permanence,r16,stationary,uniform,B,A,0,0,0,e46ea5ad2b45294e417fe6084a9f4058bebd3317686958f1c5614fac1d684cdc,0,0,0,0
+qwen25,collision,r26,moving,uniform,A,B,0,0,0,a02c309dc4483580d261b44bba13c2003e66bf6e95f9fcb17cca9bf5fd5514b7,0,0,0,0
+qwen25,change detection,r31,moving,uniform,B,A,0,0,0,5b44c15663bb977e785b5c2be6b6f4dc5bfa03c4e8829b2ea00ff885c3bc3e26,0,0,0,0
+qwen25,event recall,r13,moving,persistent,B,C,0,0,0,518f6954a0f980ff0e385e8d89b103eac8b5e052e15e1fd44af85d5f088d286e,0,0,0,0
+qwen25,action counting,r18,moving,persistent,A,B,0,0,0,40fc7b1d9595862aa36c21c7fef44f98879fa1ebcb3bd487e10274ecec5f4b98,0,0,0,0
+qwen25,object permanence,r28,moving,persistent,A,B,0,0,0,926bb21d912b7b5cc8d78fc6a05b6752b240da203def46e8d39c9813bd74fb2d,0,0,0,0
+qwen25,collision,r05,stationary,previous,B,C,0,0,0,5b145a0a9d712e05ad7d6db31ab8798b0d40de1b0439e2aa773052baf316488d,0,0,0,0
+qwen25,sequencing,r10,moving,previous,C,B,0,0,0,d98934a094cbc838ea68ac634a5fcf761e95c8bfe887ed3ee34a933afc5423de,0,0,0,0
+qwen25,action counting,r15,stationary,previous,A,B,0,0,0,2f74a0cca887de7839f454751af2161c1171b71e19fe545dd32cbb1f338fd928,0,0,0,-1
+qwen25,sequencing,r30,moving,previous,A,B,0,0,0,51e85bcdfef42a170e634d7730eacba47becce42433dee1590075240b2a80fac,0,0,-1,0
+qwen25,collision,r06,stationary,raw,A,C,0,0,0,640739bae461f50ca6455fa632cf48cf95dbe0dcdb2a28974e0d11af1fe9282f,0,0,0,0
+qwen25,object permanence,r11,moving,raw,C,B,0,0,0,ab83e399182f977b69a88b92fc00dc7438c95025e9f47ad9bbf308e8ad7deaf1,0,0,0,0
+qwen25,object permanence,r16,stationary,raw,B,C,0,0,0,f4db79449df35177bddca4f584d9082a4aaee34fbf30f7afc318d1c8ada644a6,0,0,0,0
+qwen25,collision,r26,moving,raw,A,B,0,0,0,96ea65ec492809c93505bda71aef1fa24424c4989236baad07e953f871ffc0dd,0,0,0,0
+qwen25,change detection,r31,moving,raw,B,A,0,0,0,420fbb1885430c0b5c3b94093c3d59e99194e5ed4d0984c9fbdbade9b0af0ae9,0,0,0,0
+qwen25,object permanence,r04,stationary,reset,A,C,0,0,0,e9889a40637d47e388f23da937ac55f1a88089273c6613f4579d0a3cd183b38a,-1,0,0,0
+qwen25,action counting,r09,moving,reset,B,A,0,0,0,9ec4277b274272f9c03b2de254c23664d322171a55994521d643f0fc286e4c2d,-1,0,0,0
+qwen25,object permanence,r19,stationary,reset,C,A,0,0,0,f319d4e69ac03e66dd9157890b7edd321d364a3f891bfe930d715247d2d75ee7,0,0,0,0
+qwen25,collision,r02,stationary,uniform,C,B,0,0,0,35a6a1a33cb5b9c7a121bc97688cdfa90656b138c6836c48f0f5bb7ae477055e,0,0,0,0
+qwen25,collision,r07,moving,uniform,C,A,0,0,0,38bbe0ff076d3b071d6499cae19a1205ca5391ccc9adcd19d68e0ea32ed2af3f,0,0,0,0
+qwen25,change detection,r22,stationary,uniform,B,C,0,0,0,b5cb8976ea6ac8145db0e5c506db0fa4703ddda7df68aa22f2e9fa9ab1d9a001,0,0,0,0
+qwen25,event recall,r27,stationary,uniform,C,B,0,0,0,5ad5c2b43f37e0d5895c46867cd842ba9bf6291fd12c6d89dca680c9c6ced27d,0,0,0,0
+qwen25,action counting,r32,stationary,uniform,B,C,0,0,0,3e0031b4a9e9796a98fdac71a7fc19971d8d0ebc5e96beab292e317dc32df935,0,-1,0,0
+qwen25,object permanence,r04,stationary,persistent,A,C,0,0,0,a59c90e94a8f3bc5969d4ba08cfb5e328508dacdb4bb4cb01895964f7477b674,-1,0,0,0
+qwen25,action counting,r09,moving,persistent,B,A,0,0,0,4ef18bc9f2c8fe51d1363494de6d630decb01c7292863fa0f449b6a6088930d1,-1,0,0,0
+qwen25,object permanence,r19,stationary,persistent,C,A,0,0,0,5cef23e9d9e0a48532da014abc5d296ccf2c9dd5f9918d13190a454146a1cf96,0,0,0,0
+qwen25,collision,r06,stationary,previous,A,C,0,0,0,84803787a1b25a6530ce413ef90861ef5dfd81cf69b5c015faa7b5cfebef7fc9,0,0,0,0
+qwen25,object permanence,r11,moving,previous,C,B,0,0,0,c57d5320b8986b772c132c4287ffb69d050eabcd43b54143ed55b58aa0edb6dd,0,0,0,0
+qwen25,object permanence,r16,stationary,previous,B,A,0,0,0,81bc33ffffcf773eccad0a14d90bbdce5f6fa848ead9580af1319c419907da8b,0,0,0,0
+qwen25,collision,r26,moving,previous,A,C,0,0,0,58b722350c502582bce02399bba72c021bf868b879f0ab2ccdf584b23795b1be,0,0,0,0
+qwen25,change detection,r31,moving,previous,B,A,0,0,0,615a686ad8ad3cc9d9a7f8716e47c220a12ddba0d354b49dae397c9a336b8860,0,0,0,0
+qwen25,collision,r02,stationary,raw,C,B,0,0,0,f9bf017e07c08cea47a74d665eb51e7fc86d358b1d840c48431b441c00d09d12,0,0,0,0
+qwen25,collision,r07,moving,raw,C,A,0,0,0,febe81da8c37ccb5f3fe661d9f59e5c6d65a50e127af99dd63774c467152f0de,0,0,0,0
+qwen25,change detection,r22,stationary,raw,B,C,0,0,0,cc0d8d9bc93de834a46d1e6c040910deb92b04b61a79e29e9d16015fdded7279,0,0,0,0
+qwen25,event recall,r27,stationary,raw,C,B,0,0,0,0d53e028663378741a4ce9575a49cd236b836c356af644052091e2d75b2766e1,0,0,0,0
+qwen25,action counting,r32,stationary,raw,B,A,0,0,0,96a1b20f61f44237d06f1ed1fa68cb06d408f2f77f5cbe18d6504898e27e3063,0,-1,0,0
+qwen25,collision,r05,stationary,reset,B,C,0,0,0,2e267c81496c100104865ab2fbcd3fcd170b57407dc995a7ebc867aa414809de,0,0,0,0
+qwen25,sequencing,r10,moving,reset,C,B,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,0,0,0,0
+qwen25,action counting,r15,stationary,reset,A,C,0,0,0,288214e4e91b044fc936257a890a2c675684209cb4e670e1b7cbe3026e58a605,0,0,0,-1
+qwen25,sequencing,r30,moving,reset,A,B,0,0,0,7018257b705289015cd85a501263e7faa5c337c593e4f56934b1e30cf193a68a,0,0,-1,0
+qwen25,event recall,r13,moving,uniform,B,C,0,0,0,a786189a17cf0381ff8ab0642b6de3cc254105c3ad54b1c4a16c4dd8b097c44c,0,0,0,0
+qwen25,action counting,r18,moving,uniform,A,B,0,0,0,3e3abc4e51a91c5985abcf6a4ce96d4516b59cfcca6ea08bbe6d4d60e0907d6a,0,0,0,0
+qwen25,object permanence,r28,moving,uniform,A,B,0,0,0,7cf99d33a89581980803ec111fb9127a3d3e1b9b1c139d246f58b63584eca4b1,0,0,0,0
+qwen25,collision,r05,stationary,persistent,B,C,0,0,0,93e15c53dee84873410c93470cd5f0ef195d75d69e9ae159a6d90a5a2a5830b2,0,0,0,0
+qwen25,sequencing,r10,moving,persistent,C,B,0,0,0,9953671bc9a13af1d07cbd4d379d9af82b2309a28d29366f899cfaec6dfbf2e7,0,0,0,0
+qwen25,action counting,r15,stationary,persistent,A,C,0,0,0,b577352b8dfb0d8ffce6a4de4168d329c57908354763ed82e37f8c690bfa24e7,0,0,0,-1
+qwen25,sequencing,r30,moving,persistent,A,B,0,0,0,0d7d84d6dedfc9a47561fdfc4f316b7d92367d560f52947f3435c47acb5c06c3,0,0,-1,0
+qwen25,collision,r02,stationary,previous,C,B,0,0,0,bfbe673f403eb2d1f7c2b245952d8bbb3a4db3032980dad9a152f093e22d852d,0,0,0,0
+qwen25,collision,r07,moving,previous,C,A,0,0,0,58a0821a65f1a7c0651811ddcce4f641fd61b5c5ee1b7aecb9d955b5b760da09,0,0,0,0
+qwen25,change detection,r22,stationary,previous,B,C,0,0,0,78b5391abc1d6cba00833f7c01ab8fbdafd791ad961bec1016588764dee67538,0,0,0,0
+qwen25,event recall,r27,stationary,previous,C,B,0,0,0,86b6c51e8fd273437fefb503e0e111bd80d4c31ffeac68e1f2fca004e26ae90d,0,0,0,0
+qwen25,action counting,r32,stationary,previous,B,A,0,0,0,402f89af59ae4802536bee844e62379991036295dfa29d5bf5a4f0fac75e0eeb,0,-1,0,0
+qwen25,event recall,r13,moving,raw,B,C,0,0,0,c7196e9d2de0e0d848289adf5d19fa0953afc24c5b5184a1457fc6c46924ed26,0,0,0,0
+qwen25,action counting,r18,moving,raw,A,B,0,0,0,a3c0015fcf6748f9f35ccfd73800e6dbf6ea37c18cb8d46d4cfcc228e731a63f,0,0,0,0
+qwen25,object permanence,r28,moving,raw,A,B,0,0,0,f192e8d042cd5fb7afbf0fff66349665aaddc3501dbe0b3e0211762c1b013959,0,0,0,0
+qwen25,collision,r06,stationary,reset,A,C,0,0,0,1b267fd83ff1b70e6150e1bde6fc902046921569da85bbe2c839eb8041496fda,0,0,0,0
+qwen25,object permanence,r11,moving,reset,C,B,0,0,0,c68a5b628e5e8cd27986fa884306892e1de4de1001f5303c69cfcef2e62b46e6,0,0,0,0
+qwen25,object permanence,r16,stationary,reset,B,A,0,0,0,512a6eaa2cd37431be45c0388c10db2b0b37f1e0a302881d1ce7d4d57dd69ec1,0,0,0,0
+qwen25,collision,r26,moving,reset,A,B,0,0,0,a093c2cfb6b00b4b4632e6da42a4a05332f8e3ada6e5edeea3525e3bfbc44018,0,0,0,0
+qwen25,change detection,r31,moving,reset,B,A,0,0,0,ccd6d220002c862e98bf1344150af871b39ddefeae808e68c3fc27ea6ca9cf36,0,0,0,0
+qwen25,object permanence,r04,stationary,uniform,A,C,0,0,0,de2e3638d1548b5b026cf6794c429fc88c8624ab95c0ccf5673ed652a7286175,-1,0,0,0
+qwen25,action counting,r09,moving,uniform,B,A,0,0,0,e2ce4f9b032bc66d4e1223526ca784ac2c3a37b38639aad2a75d265aeb155d51,-1,0,0,0
+qwen25,object permanence,r19,stationary,uniform,C,A,0,0,0,2a383aca64daa3d9633141fbc72edde0d23ccab56ef9067f8177aa6cacb97623,0,0,0,0
+qwen3,action counting,r01,moving,persistent,C,B,0,0,0,59210e9ef5a5316ff467c9265130a8d76ccd1184416d7451a1d160e4f992add5,0,0,0,0
+qwen3,collision,r06,stationary,persistent,A,C,0,0,0,e80901f7bd7e8dde03f69b213b3cae54475496515f6c786863b7e7e8d569e0a2,0,0,0,0
+qwen3,object permanence,r11,moving,persistent,C,B,0,0,0,7b46c9cfb740fde10f7340ec51d7abdbb192a53724251a021cef472857aad6a6,0,0,-1,0
+qwen3,action counting,r21,stationary,persistent,C,B,0,0,0,85d9e317ff7ff7f64ae20dab6b3e21e2190e3c8eaf15f52380c77695556106fa,0,0,0,0
+qwen3,collision,r26,moving,persistent,A,B,0,0,0,d485392d26ed92928303a3ddd303d0fcd812cd2b3f23ebb5a683514789a48039,0,0,0,0
+qwen3,change detection,r31,moving,persistent,B,C,0,0,0,180d455c3aeb43ee60880b37e987e083179c66a421080c1d780bd90a49270d7c,0,0,0,0
+qwen3,sequencing,r08,moving,previous,B,C,0,0,0,658ced572767392cce97157a72403f4042a535d0ca63989fd76cd2b81a0018bc,0,0,0,0
+qwen3,event recall,r13,moving,previous,B,C,0,0,0,d7af76810333abe0ea83b2d90718d3ae59a7c6d3e5df15a115fb4ee65cdf5669,0,0,0,0
+qwen3,action counting,r18,moving,previous,A,C,0,0,0,f50a89527c1cfa63dac5e1324e164d2ff9e3637315917eeaf777b016da7b6639,0,0,0,0
+qwen3,sequencing,r23,stationary,previous,A,C,0,0,0,e06ef598bbb0953e3faa72a83e9ed4a2fd5c02c6961565c944b7de91777f33c6,0,0,0,0
+qwen3,object permanence,r28,moving,previous,A,C,0,0,0,13461307b9165ddeb007968f99f0e2f74a0adad5e4d126afa101638d09b67037,0,0,0,0
+qwen3,collision,r14,moving,raw,B,A,0,0,0,eea08299ab55a3a2fb329abab6c631ac6566a6a1d5d6592cefae0f5fe286da99,0,0,0,0
+qwen3,object permanence,r19,stationary,raw,C,A,0,0,0,3626dc4dfe6be41fabe0e408343470baba98ef36a39df40106d277feabc0bec9,0,0,0,0
+qwen3,change detection,r29,moving,raw,A,B,0,0,0,4939cc7608e9ab8587130def82dd33c7ece7081a6a22f2c70368649654e2a90c,0,0,0,0
+qwen3,collision,r07,moving,reset,C,A,0,0,0,98f4659f014638d6463fa4b9b53f1e6625fe4da3af24ccaf74487d8da1ee7c8a,0,0,0,0
+qwen3,event recall,r27,stationary,reset,C,B,0,0,0,0ae655a7c5ce54deca79f51ced8440fec7d1b5b798859e877504838555f2c176,0,0,-1,0
+qwen3,action counting,r32,stationary,reset,B,A,0,0,0,e67aaeb2b02dc1b9128ffb13800d42d8f560502049786fabf00ca2346061bbc4,0,0,0,0
+qwen3,object permanence,r00,moving,uniform,B,A,0,0,0,85cf1c24750eb7be719ce540b0d06bb49e58aaf868927dabfaaf169e894bb722,-1,-1,-1,0
+qwen3,collision,r05,stationary,uniform,B,C,0,0,0,478dc33ca945d5c43dc3266add07c0f96bd68e0c00836b1fea064eb716101720,0,0,0,0
+qwen3,sequencing,r10,moving,uniform,C,B,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,0,0,0,0
+qwen3,sequencing,r30,moving,uniform,A,B,0,0,0,4e665a0b2a9537c2bc0666eb929e768cea4f4c4d608dc9842a91fe4ce6e6642c,0,0,0,0
+qwen3,collision,r07,moving,persistent,C,A,0,0,0,84d6da1f418ab0d5ec21b037bb9b83ff091da78223308ba4ede9718552be2ced,0,0,0,0
+qwen3,action counting,r32,stationary,persistent,B,A,0,0,0,6c37d1cf5d1689abd0ce06f8c7a705fe1fcee7d982c043f0ca8146ab9338b487,0,0,0,0
+qwen3,collision,r14,moving,previous,B,A,0,0,0,f88554e216723e24547886093e8b02152b5ca6c4e40820db60f8fb43cbbdc855,0,0,0,0
+qwen3,object permanence,r19,stationary,previous,C,A,0,0,0,252ff61baaa2fd7edd611c8c4f2f7db2f7fad355d6fff5f7c50d0cd4dcbd95ec,0,0,0,0
+qwen3,change detection,r29,moving,previous,A,B,0,0,0,521115bda8be3f0e746580ace5e847477442fa992cc8e52b84b334f19b97edfe,0,0,0,0
+qwen3,collision,r05,stationary,raw,B,C,0,0,0,17a78f71079a558d4dd12bd3d4a11bba5515af3a73151448a6a7362624d2b2e8,0,0,0,0
+qwen3,sequencing,r10,moving,raw,C,B,0,0,0,98b801565bc16fa950800cefa8b356009f7ed10d74436ef820b04ff53e4688a2,0,0,0,0
+qwen3,sequencing,r30,moving,raw,A,C,0,0,0,244046c65c23844f779805eb573de614aacf9dd684e6e27f6df4b75279ec5df4,0,0,0,0
+qwen3,sequencing,r08,moving,reset,B,C,0,0,0,58b00b1952f8d3e3c7ce4ee2d0789b0b8002770a9422923c7b687fcea3e51f88,0,0,0,0
+qwen3,event recall,r13,moving,reset,B,C,0,0,0,bdb3eb90eb8be4db32e5d6daadd8a6b6eb50b66b3e74eb5d93da357fa4d22d4c,0,0,0,0
+qwen3,action counting,r18,moving,reset,A,C,0,0,0,d73fb6f0d9b2b4e065da7e157756ef4d8e932b46ef846639947ca9f012c9cb79,0,0,0,0
+qwen3,sequencing,r23,stationary,reset,A,C,0,0,0,52eb65c0edd2dda88382fb17f446d4457c5c3f24d1c8c66c296e1e3cc6265026,0,0,0,0
+qwen3,object permanence,r28,moving,reset,A,C,0,0,0,65f41b0c57a337f48b3e2898aaf415b57cf6c77c7cf58564f1474c25c47f6b22,0,0,0,0
+qwen3,action counting,r01,moving,uniform,C,B,0,0,0,e0003f54611aed2fb145b127d68cc040d6426a70538e5595cbc347c4cd5fd2ce,0,0,0,0
+qwen3,collision,r06,stationary,uniform,A,C,0,0,0,395ab166c7521b2cc36159991b46510820aaa1456bd787d7b851a5ed91127215,0,0,0,0
+qwen3,object permanence,r11,moving,uniform,C,B,0,0,0,8730e57f6bd04389e7597db1ef3097906691ccfdbda440c2c6bb8783a2ec5d07,0,0,-1,0
+qwen3,object permanence,r16,stationary,uniform,B,A,0,0,0,e46ea5ad2b45294e417fe6084a9f4058bebd3317686958f1c5614fac1d684cdc,-1,-1,0,0
+qwen3,action counting,r21,stationary,uniform,C,B,0,0,0,28f2a8bb7dc8636a0e9028026e3d2788be26928f562d7ceec2dff7adc7956d3a,0,0,0,0
+qwen3,collision,r26,moving,uniform,A,B,0,0,0,a02c309dc4483580d261b44bba13c2003e66bf6e95f9fcb17cca9bf5fd5514b7,0,0,0,0
+qwen3,change detection,r31,moving,uniform,B,C,0,0,0,5b44c15663bb977e785b5c2be6b6f4dc5bfa03c4e8829b2ea00ff885c3bc3e26,0,0,0,0
+qwen3,sequencing,r08,moving,persistent,B,C,0,0,0,acf852296ef1f582bb87d7c44474f4bfd091b798277fc377548cf6e4ac37b058,0,0,0,0
+qwen3,event recall,r13,moving,persistent,B,C,0,0,0,518f6954a0f980ff0e385e8d89b103eac8b5e052e15e1fd44af85d5f088d286e,0,0,0,0
+qwen3,action counting,r18,moving,persistent,A,C,0,0,0,40fc7b1d9595862aa36c21c7fef44f98879fa1ebcb3bd487e10274ecec5f4b98,0,0,0,0
+qwen3,sequencing,r23,stationary,persistent,A,C,0,0,0,251468e109467dd1576ac0fa53a63ab7a8af06eb3a4b778c4020bc20f6ff3a58,0,0,0,0
+qwen3,object permanence,r28,moving,persistent,A,C,0,0,0,926bb21d912b7b5cc8d78fc6a05b6752b240da203def46e8d39c9813bd74fb2d,0,0,0,0
+qwen3,collision,r05,stationary,previous,B,C,0,0,0,5b145a0a9d712e05ad7d6db31ab8798b0d40de1b0439e2aa773052baf316488d,0,0,0,0
+qwen3,sequencing,r10,moving,previous,C,B,0,0,0,d98934a094cbc838ea68ac634a5fcf761e95c8bfe887ed3ee34a933afc5423de,0,0,0,0
+qwen3,sequencing,r30,moving,previous,A,C,0,0,0,51e85bcdfef42a170e634d7730eacba47becce42433dee1590075240b2a80fac,0,0,0,0
+qwen3,action counting,r01,moving,raw,C,B,0,0,0,687e4036490db03dc9539d90acac861aa838b73771a4b168d00bb86efb5d9cd1,0,0,0,0
+qwen3,collision,r06,stationary,raw,A,C,0,0,0,640739bae461f50ca6455fa632cf48cf95dbe0dcdb2a28974e0d11af1fe9282f,0,0,0,0
+qwen3,object permanence,r16,stationary,raw,B,A,0,0,0,f4db79449df35177bddca4f584d9082a4aaee34fbf30f7afc318d1c8ada644a6,-1,-1,0,0
+qwen3,action counting,r21,stationary,raw,C,B,0,0,0,ddbf57b23ff7b51adb94b8d490950776b5f26fa6f461e32b421d22243446ded5,0,0,0,0
+qwen3,collision,r26,moving,raw,A,B,0,0,0,96ea65ec492809c93505bda71aef1fa24424c4989236baad07e953f871ffc0dd,0,0,0,0
+qwen3,change detection,r31,moving,raw,B,C,0,0,0,420fbb1885430c0b5c3b94093c3d59e99194e5ed4d0984c9fbdbade9b0af0ae9,0,0,0,0
+qwen3,collision,r14,moving,reset,B,A,0,0,0,1af63e37fe7f3b6dad3b64fd2ddfc6e139058128ed735abc3817a4d883f8584d,0,0,0,0
+qwen3,object permanence,r19,stationary,reset,C,A,0,0,0,f319d4e69ac03e66dd9157890b7edd321d364a3f891bfe930d715247d2d75ee7,0,0,0,0
+qwen3,change detection,r29,moving,reset,A,B,0,0,0,d9b0e00dc7eb11efc3ae9e45c71d58c5f284d9a21f91fdc5997da01661b97085,0,0,0,0
+qwen3,collision,r07,moving,uniform,C,A,0,0,0,38bbe0ff076d3b071d6499cae19a1205ca5391ccc9adcd19d68e0ea32ed2af3f,0,0,0,0
+qwen3,event recall,r27,stationary,uniform,C,B,0,0,0,5ad5c2b43f37e0d5895c46867cd842ba9bf6291fd12c6d89dca680c9c6ced27d,0,0,-1,0
+qwen3,action counting,r32,stationary,uniform,B,A,0,0,0,3e0031b4a9e9796a98fdac71a7fc19971d8d0ebc5e96beab292e317dc32df935,0,0,0,0
+qwen3,collision,r14,moving,persistent,B,A,0,0,0,97bd08b4ce9438867eb2cbbbba4b9ca3b95598087daf0b4aa02f1b3ab5a40559,0,0,0,0
+qwen3,object permanence,r19,stationary,persistent,C,A,0,0,0,5cef23e9d9e0a48532da014abc5d296ccf2c9dd5f9918d13190a454146a1cf96,0,0,0,0
+qwen3,change detection,r29,moving,persistent,A,B,0,0,0,a7c81007f0bf1bb5adf83ebc04b1e2a49c179a00c5b0b1f9ae7543454fcfea5d,0,0,0,0
+qwen3,action counting,r01,moving,previous,C,B,0,0,0,d8dc3ede597b8c4a7153c6a330d735ce73f384f3089383ccb7eff418920402cc,0,0,0,0
+qwen3,collision,r06,stationary,previous,A,C,0,0,0,84803787a1b25a6530ce413ef90861ef5dfd81cf69b5c015faa7b5cfebef7fc9,0,0,0,0
+qwen3,object permanence,r11,moving,previous,C,B,0,0,0,c57d5320b8986b772c132c4287ffb69d050eabcd43b54143ed55b58aa0edb6dd,0,0,-1,0
+qwen3,action counting,r21,stationary,previous,C,B,0,0,0,b029156dad83f04b9ce82bbf4373020137c0a4044c3b8b7ee9e2ef5a4c6d1c3a,0,0,0,0
+qwen3,collision,r26,moving,previous,A,B,0,0,0,58b722350c502582bce02399bba72c021bf868b879f0ab2ccdf584b23795b1be,0,0,0,0
+qwen3,change detection,r31,moving,previous,B,C,0,0,0,615a686ad8ad3cc9d9a7f8716e47c220a12ddba0d354b49dae397c9a336b8860,0,0,0,0
+qwen3,collision,r07,moving,raw,C,A,0,0,0,febe81da8c37ccb5f3fe661d9f59e5c6d65a50e127af99dd63774c467152f0de,0,0,0,0
+qwen3,action counting,r32,stationary,raw,B,C,0,0,0,96a1b20f61f44237d06f1ed1fa68cb06d408f2f77f5cbe18d6504898e27e3063,0,0,0,0
+qwen3,collision,r05,stationary,reset,B,C,0,0,0,2e267c81496c100104865ab2fbcd3fcd170b57407dc995a7ebc867aa414809de,0,0,0,0
+qwen3,sequencing,r10,moving,reset,C,B,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,0,0,0,0
+qwen3,action counting,r15,stationary,reset,A,B,0,0,0,288214e4e91b044fc936257a890a2c675684209cb4e670e1b7cbe3026e58a605,-1,0,-1,-1
+qwen3,sequencing,r30,moving,reset,A,C,0,0,0,7018257b705289015cd85a501263e7faa5c337c593e4f56934b1e30cf193a68a,0,0,0,0
+qwen3,sequencing,r08,moving,uniform,B,C,0,0,0,f157dacef21fcafc3caca939c4a3b34f4ccfa78c792230effca5808263ea737e,0,0,0,0
+qwen3,event recall,r13,moving,uniform,B,C,0,0,0,a786189a17cf0381ff8ab0642b6de3cc254105c3ad54b1c4a16c4dd8b097c44c,0,0,0,0
+qwen3,action counting,r18,moving,uniform,A,C,0,0,0,3e3abc4e51a91c5985abcf6a4ce96d4516b59cfcca6ea08bbe6d4d60e0907d6a,0,0,0,0
+qwen3,sequencing,r23,stationary,uniform,A,C,0,0,0,536be119934f30acd74050a640096d00cc00e4963d2db43a779adb69f71538b3,0,0,0,0
+qwen3,object permanence,r28,moving,uniform,A,C,0,0,0,7cf99d33a89581980803ec111fb9127a3d3e1b9b1c139d246f58b63584eca4b1,0,0,0,0
+qwen3,collision,r05,stationary,persistent,B,C,0,0,0,93e15c53dee84873410c93470cd5f0ef195d75d69e9ae159a6d90a5a2a5830b2,0,0,0,0
+qwen3,sequencing,r10,moving,persistent,C,B,0,0,0,9953671bc9a13af1d07cbd4d379d9af82b2309a28d29366f899cfaec6dfbf2e7,0,0,0,0
+qwen3,action counting,r15,stationary,persistent,A,B,0,0,0,b577352b8dfb0d8ffce6a4de4168d329c57908354763ed82e37f8c690bfa24e7,-1,0,-1,-1
+qwen3,sequencing,r30,moving,persistent,A,C,0,0,0,0d7d84d6dedfc9a47561fdfc4f316b7d92367d560f52947f3435c47acb5c06c3,0,0,0,0
+qwen3,collision,r07,moving,previous,C,A,0,0,0,58a0821a65f1a7c0651811ddcce4f641fd61b5c5ee1b7aecb9d955b5b760da09,0,0,0,0
+qwen3,event recall,r27,stationary,previous,C,B,0,0,0,86b6c51e8fd273437fefb503e0e111bd80d4c31ffeac68e1f2fca004e26ae90d,0,0,-1,0
+qwen3,action counting,r32,stationary,previous,B,C,0,0,0,402f89af59ae4802536bee844e62379991036295dfa29d5bf5a4f0fac75e0eeb,0,0,0,0
+qwen3,sequencing,r08,moving,raw,B,C,0,0,0,b4ad8181e6e892e5438ea91b42b0d627d700798ae89747e34d37510b99144e93,0,0,0,0
+qwen3,event recall,r13,moving,raw,B,C,0,0,0,c7196e9d2de0e0d848289adf5d19fa0953afc24c5b5184a1457fc6c46924ed26,0,0,0,0
+qwen3,action counting,r18,moving,raw,A,C,0,0,0,a3c0015fcf6748f9f35ccfd73800e6dbf6ea37c18cb8d46d4cfcc228e731a63f,0,0,0,0
+qwen3,sequencing,r23,stationary,raw,A,C,0,0,0,1b15395f571841480f199927702e6314c4e2fd6357b4dddd7e2d0fa48efbf354,0,0,0,0
+qwen3,object permanence,r28,moving,raw,A,C,0,0,0,f192e8d042cd5fb7afbf0fff66349665aaddc3501dbe0b3e0211762c1b013959,0,0,0,0
+qwen3,action counting,r01,moving,reset,C,B,0,0,0,dc8084a1c71dabd4b278407b89cccf37e4ad8737234afb0e77593dd9bf81f171,0,0,0,0
+qwen3,collision,r06,stationary,reset,A,C,0,0,0,1b267fd83ff1b70e6150e1bde6fc902046921569da85bbe2c839eb8041496fda,0,0,0,0
+qwen3,object permanence,r11,moving,reset,C,B,0,0,0,c68a5b628e5e8cd27986fa884306892e1de4de1001f5303c69cfcef2e62b46e6,0,0,-1,0
+qwen3,action counting,r21,stationary,reset,C,B,0,0,0,73de795dec6a0b2206eb85b8c21f975264fee6e37e376b7382286965e0941782,0,0,0,0
+qwen3,collision,r26,moving,reset,A,B,0,0,0,a093c2cfb6b00b4b4632e6da42a4a05332f8e3ada6e5edeea3525e3bfbc44018,0,0,0,0
+qwen3,change detection,r31,moving,reset,B,C,0,0,0,ccd6d220002c862e98bf1344150af871b39ddefeae808e68c3fc27ea6ca9cf36,0,0,0,0
+qwen3,collision,r14,moving,uniform,B,A,0,0,0,9ed509130f4d29ac53c6754ca3aca1ca05028dda244d2cb68571d1d49c81d19a,0,0,0,0
+qwen3,object permanence,r19,stationary,uniform,C,A,0,0,0,2a383aca64daa3d9633141fbc72edde0d23ccab56ef9067f8177aa6cacb97623,0,0,0,0
+qwen3,change detection,r29,moving,uniform,A,B,0,0,0,e2dd69cff735d6394d2784c6cbe00338c8a8959ad5871cc1c7cb0d2d7d50a4f2,0,0,0,0
+qwen35,action counting,r01,moving,persistent,C,A,0,0,0,59210e9ef5a5316ff467c9265130a8d76ccd1184416d7451a1d160e4f992add5,0,0,0,0
+qwen35,collision,r06,stationary,persistent,A,B,0,0,0,e80901f7bd7e8dde03f69b213b3cae54475496515f6c786863b7e7e8d569e0a2,0,0,0,0
+qwen35,object permanence,r16,stationary,persistent,B,C,0,0,0,aee83b7a5b8769e6d9d03904a0b2901193b785e2b776ed0960fb28b89cc0c80e,0,0,0,0
+qwen35,action counting,r21,stationary,persistent,C,A,0,0,0,85d9e317ff7ff7f64ae20dab6b3e21e2190e3c8eaf15f52380c77695556106fa,0,0,0,0
+qwen35,collision,r26,moving,persistent,A,B,0,0,0,d485392d26ed92928303a3ddd303d0fcd812cd2b3f23ebb5a683514789a48039,0,0,0,0
+qwen35,event recall,r13,moving,previous,B,C,0,0,0,d7af76810333abe0ea83b2d90718d3ae59a7c6d3e5df15a115fb4ee65cdf5669,0,0,0,0
+qwen35,action counting,r18,moving,previous,A,B,0,0,0,f50a89527c1cfa63dac5e1324e164d2ff9e3637315917eeaf777b016da7b6639,0,0,0,0
+qwen35,sequencing,r23,stationary,previous,A,B,0,0,0,e06ef598bbb0953e3faa72a83e9ed4a2fd5c02c6961565c944b7de91777f33c6,0,0,0,0
+qwen35,object permanence,r28,moving,previous,A,B,0,0,0,13461307b9165ddeb007968f99f0e2f74a0adad5e4d126afa101638d09b67037,0,0,0,0
+qwen35,object permanence,r04,stationary,raw,A,C,0,0,0,827cdd35e832812ba1cde054569732c3459594f01ef545d400255704ed5ca338,0,0,0,0
+qwen35,collision,r14,moving,raw,B,A,0,0,0,eea08299ab55a3a2fb329abab6c631ac6566a6a1d5d6592cefae0f5fe286da99,0,0,0,0
+qwen35,change detection,r34,stationary,raw,C,A,0,0,0,d77c9ef85e12677ebc39f76383783a22c4e11637bf0f996b65430bef1c6772ae,0,0,0,0
+qwen35,collision,r02,stationary,reset,C,B,0,0,0,3e62cdbd25a184793bf1286d8efacd7d5781f02258386d6f59b32f08f09ca5e0,0,0,0,0
+qwen35,collision,r07,moving,reset,C,A,0,0,0,98f4659f014638d6463fa4b9b53f1e6625fe4da3af24ccaf74487d8da1ee7c8a,0,0,0,0
+qwen35,sequencing,r17,stationary,reset,C,A,0,0,0,bd358fe90969394089f43a1f01a782e118ecbf9bb62eb39b610ea2be26112d8b,0,0,0,0
+qwen35,event recall,r27,stationary,reset,C,B,0,0,0,0ae655a7c5ce54deca79f51ced8440fec7d1b5b798859e877504838555f2c176,0,0,0,0
+qwen35,object permanence,r00,moving,uniform,B,A,0,0,0,85cf1c24750eb7be719ce540b0d06bb49e58aaf868927dabfaaf169e894bb722,0,0,0,0
+qwen35,sequencing,r10,moving,uniform,C,B,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,0,0,0,0
+qwen35,sequencing,r30,moving,uniform,A,B,0,0,0,4e665a0b2a9537c2bc0666eb929e768cea4f4c4d608dc9842a91fe4ce6e6642c,0,0,0,0
+qwen35,collision,r02,stationary,persistent,C,B,0,0,0,d0b5aabcec50189af5d1d4a9f26b5528b29d8923edb4924f1631dd6b59c42b1b,0,0,0,0
+qwen35,collision,r07,moving,persistent,C,A,0,0,0,84d6da1f418ab0d5ec21b037bb9b83ff091da78223308ba4ede9718552be2ced,0,0,0,0
+qwen35,sequencing,r17,stationary,persistent,C,A,0,0,0,53e9482437a72a8363db1cb060497c04387e7c7716217cce909854cf16eb85e8,0,0,0,0
+qwen35,event recall,r27,stationary,persistent,C,B,0,0,0,e72e87f3bd4526c89a9d28ebd2eb61d73bf7d0097f668f14e266f05b4ca2f168,0,0,0,0
+qwen35,object permanence,r04,stationary,previous,A,C,0,0,0,60308eeb9a8dec88676f98b1c7de7e319c09723a72d9c72ab059920b21ca6796,0,0,0,0
+qwen35,collision,r14,moving,previous,B,A,0,0,0,f88554e216723e24547886093e8b02152b5ca6c4e40820db60f8fb43cbbdc855,0,0,0,0
+qwen35,change detection,r34,stationary,previous,C,A,0,0,0,b389cb5365f57e5b4d7d165dee9d2cc765afd2ac26d444de0c180072a9984507,0,0,0,0
+qwen35,object permanence,r00,moving,raw,B,A,0,0,0,89504337f5410e077d9b6409bca744111be15cd625b01c6a34d21e8b0536ea46,0,0,0,0
+qwen35,sequencing,r10,moving,raw,C,B,0,0,0,98b801565bc16fa950800cefa8b356009f7ed10d74436ef820b04ff53e4688a2,0,0,0,0
+qwen35,action counting,r15,stationary,raw,A,C,0,0,0,10f8cb5f73695af303b5e078c123ec1fca32d961986713098f80ca0595b8a6bd,0,0,0,-1
+qwen35,sequencing,r30,moving,raw,A,B,0,0,0,244046c65c23844f779805eb573de614aacf9dd684e6e27f6df4b75279ec5df4,0,0,0,0
+qwen35,event recall,r13,moving,reset,B,C,0,0,0,bdb3eb90eb8be4db32e5d6daadd8a6b6eb50b66b3e74eb5d93da357fa4d22d4c,0,0,0,0
+qwen35,action counting,r18,moving,reset,A,B,0,0,0,d73fb6f0d9b2b4e065da7e157756ef4d8e932b46ef846639947ca9f012c9cb79,0,0,0,0
+qwen35,sequencing,r23,stationary,reset,A,B,0,0,0,52eb65c0edd2dda88382fb17f446d4457c5c3f24d1c8c66c296e1e3cc6265026,0,0,0,0
+qwen35,object permanence,r28,moving,reset,A,B,0,0,0,65f41b0c57a337f48b3e2898aaf415b57cf6c77c7cf58564f1474c25c47f6b22,0,0,0,0
+qwen35,action counting,r01,moving,uniform,C,A,0,0,0,e0003f54611aed2fb145b127d68cc040d6426a70538e5595cbc347c4cd5fd2ce,0,0,0,0
+qwen35,collision,r06,stationary,uniform,A,B,0,0,0,395ab166c7521b2cc36159991b46510820aaa1456bd787d7b851a5ed91127215,0,0,0,0
+qwen35,object permanence,r16,stationary,uniform,B,C,0,0,0,e46ea5ad2b45294e417fe6084a9f4058bebd3317686958f1c5614fac1d684cdc,0,0,0,0
+qwen35,action counting,r21,stationary,uniform,C,A,0,0,0,28f2a8bb7dc8636a0e9028026e3d2788be26928f562d7ceec2dff7adc7956d3a,0,0,0,0
+qwen35,collision,r26,moving,uniform,A,B,0,0,0,a02c309dc4483580d261b44bba13c2003e66bf6e95f9fcb17cca9bf5fd5514b7,0,0,0,0
+qwen35,event recall,r13,moving,persistent,B,C,0,0,0,518f6954a0f980ff0e385e8d89b103eac8b5e052e15e1fd44af85d5f088d286e,0,0,0,0
+qwen35,action counting,r18,moving,persistent,A,B,0,0,0,40fc7b1d9595862aa36c21c7fef44f98879fa1ebcb3bd487e10274ecec5f4b98,0,0,0,0
+qwen35,sequencing,r23,stationary,persistent,A,B,0,0,0,251468e109467dd1576ac0fa53a63ab7a8af06eb3a4b778c4020bc20f6ff3a58,0,0,0,0
+qwen35,object permanence,r28,moving,persistent,A,B,0,0,0,926bb21d912b7b5cc8d78fc6a05b6752b240da203def46e8d39c9813bd74fb2d,0,0,0,0
+qwen35,object permanence,r00,moving,previous,B,A,0,0,0,59bfd1e0045a3b6e14f988e0e174aab473722d950c1b1b5dd4e460c45b73821c,0,0,0,0
+qwen35,sequencing,r10,moving,previous,C,B,0,0,0,d98934a094cbc838ea68ac634a5fcf761e95c8bfe887ed3ee34a933afc5423de,0,0,0,0
+qwen35,action counting,r15,stationary,previous,A,C,0,0,0,2f74a0cca887de7839f454751af2161c1171b71e19fe545dd32cbb1f338fd928,0,0,0,-1
+qwen35,sequencing,r30,moving,previous,A,B,0,0,0,51e85bcdfef42a170e634d7730eacba47becce42433dee1590075240b2a80fac,0,0,0,0
+qwen35,action counting,r01,moving,raw,C,A,0,0,0,687e4036490db03dc9539d90acac861aa838b73771a4b168d00bb86efb5d9cd1,0,0,0,0
+qwen35,collision,r06,stationary,raw,A,B,0,0,0,640739bae461f50ca6455fa632cf48cf95dbe0dcdb2a28974e0d11af1fe9282f,0,0,0,0
+qwen35,object permanence,r16,stationary,raw,B,C,0,0,0,f4db79449df35177bddca4f584d9082a4aaee34fbf30f7afc318d1c8ada644a6,0,0,0,0
+qwen35,action counting,r21,stationary,raw,C,A,0,0,0,ddbf57b23ff7b51adb94b8d490950776b5f26fa6f461e32b421d22243446ded5,0,0,0,0
+qwen35,collision,r26,moving,raw,A,B,0,0,0,96ea65ec492809c93505bda71aef1fa24424c4989236baad07e953f871ffc0dd,0,0,0,0
+qwen35,change detection,r31,moving,raw,B,A,0,0,0,420fbb1885430c0b5c3b94093c3d59e99194e5ed4d0984c9fbdbade9b0af0ae9,-1,-1,0,-1
+qwen35,object permanence,r04,stationary,reset,A,C,0,0,0,e9889a40637d47e388f23da937ac55f1a88089273c6613f4579d0a3cd183b38a,0,0,0,0
+qwen35,collision,r14,moving,reset,B,A,0,0,0,1af63e37fe7f3b6dad3b64fd2ddfc6e139058128ed735abc3817a4d883f8584d,0,0,0,0
+qwen35,change detection,r34,stationary,reset,C,A,0,0,0,a9a460f92f4f572cb7865b1671b67d7ec602b6bcbf388fce1a15bdbb4b577e79,0,0,0,0
+qwen35,collision,r02,stationary,uniform,C,B,0,0,0,35a6a1a33cb5b9c7a121bc97688cdfa90656b138c6836c48f0f5bb7ae477055e,0,0,0,0
+qwen35,collision,r07,moving,uniform,C,A,0,0,0,38bbe0ff076d3b071d6499cae19a1205ca5391ccc9adcd19d68e0ea32ed2af3f,0,0,0,0
+qwen35,sequencing,r17,stationary,uniform,C,A,0,0,0,92c8be90a97d3686680d17c20267ba25446e624b7c632bbddddfe1aa2f6926ad,0,0,0,0
+qwen35,event recall,r27,stationary,uniform,C,B,0,0,0,5ad5c2b43f37e0d5895c46867cd842ba9bf6291fd12c6d89dca680c9c6ced27d,0,0,0,0
+qwen35,object permanence,r04,stationary,persistent,A,C,0,0,0,a59c90e94a8f3bc5969d4ba08cfb5e328508dacdb4bb4cb01895964f7477b674,0,0,0,0
+qwen35,collision,r14,moving,persistent,B,A,0,0,0,97bd08b4ce9438867eb2cbbbba4b9ca3b95598087daf0b4aa02f1b3ab5a40559,0,0,0,0
+qwen35,change detection,r34,stationary,persistent,C,A,0,0,0,7e658360c98407dab15fdf3b49e2b30ccb9dbc2246c43f668c454e5255577cb4,0,0,0,0
+qwen35,action counting,r01,moving,previous,C,A,0,0,0,d8dc3ede597b8c4a7153c6a330d735ce73f384f3089383ccb7eff418920402cc,0,0,0,0
+qwen35,collision,r06,stationary,previous,A,B,0,0,0,84803787a1b25a6530ce413ef90861ef5dfd81cf69b5c015faa7b5cfebef7fc9,0,0,0,0
+qwen35,object permanence,r16,stationary,previous,B,C,0,0,0,81bc33ffffcf773eccad0a14d90bbdce5f6fa848ead9580af1319c419907da8b,0,0,0,0
+qwen35,action counting,r21,stationary,previous,C,A,0,0,0,b029156dad83f04b9ce82bbf4373020137c0a4044c3b8b7ee9e2ef5a4c6d1c3a,0,0,0,0
+qwen35,collision,r26,moving,previous,A,B,0,0,0,58b722350c502582bce02399bba72c021bf868b879f0ab2ccdf584b23795b1be,0,0,0,0
+qwen35,collision,r02,stationary,raw,C,B,0,0,0,f9bf017e07c08cea47a74d665eb51e7fc86d358b1d840c48431b441c00d09d12,0,0,0,0
+qwen35,collision,r07,moving,raw,C,A,0,0,0,febe81da8c37ccb5f3fe661d9f59e5c6d65a50e127af99dd63774c467152f0de,0,0,0,0
+qwen35,sequencing,r17,stationary,raw,C,A,0,0,0,5a06a1a5f5a53ff90f4e3ed2a7687959f2448176f8cdb15a6e9f410e4d18ca8f,0,0,0,0
+qwen35,event recall,r27,stationary,raw,C,B,0,0,0,0d53e028663378741a4ce9575a49cd236b836c356af644052091e2d75b2766e1,0,0,0,0
+qwen35,object permanence,r00,moving,reset,B,A,0,0,0,da9be18bafdf688454b099d1df517b6a5656f55cccc9809548fecd790b0f8db6,0,0,0,0
+qwen35,sequencing,r10,moving,reset,C,B,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,0,0,0,0
+qwen35,action counting,r15,stationary,reset,A,B,0,0,0,288214e4e91b044fc936257a890a2c675684209cb4e670e1b7cbe3026e58a605,0,0,0,-1
+qwen35,sequencing,r30,moving,reset,A,B,0,0,0,7018257b705289015cd85a501263e7faa5c337c593e4f56934b1e30cf193a68a,0,0,0,0
+qwen35,event recall,r13,moving,uniform,B,C,0,0,0,a786189a17cf0381ff8ab0642b6de3cc254105c3ad54b1c4a16c4dd8b097c44c,0,0,0,0
+qwen35,action counting,r18,moving,uniform,A,B,0,0,0,3e3abc4e51a91c5985abcf6a4ce96d4516b59cfcca6ea08bbe6d4d60e0907d6a,0,0,0,0
+qwen35,sequencing,r23,stationary,uniform,A,B,0,0,0,536be119934f30acd74050a640096d00cc00e4963d2db43a779adb69f71538b3,0,0,0,0
+qwen35,object permanence,r28,moving,uniform,A,B,0,0,0,7cf99d33a89581980803ec111fb9127a3d3e1b9b1c139d246f58b63584eca4b1,0,0,0,0
+qwen35,object permanence,r00,moving,persistent,B,A,0,0,0,ab6817867cb121d2d11764d712690f1d589b7621eec38823c24f2a242fa0bdd3,0,0,0,0
+qwen35,sequencing,r10,moving,persistent,C,B,0,0,0,9953671bc9a13af1d07cbd4d379d9af82b2309a28d29366f899cfaec6dfbf2e7,0,0,0,0
+qwen35,action counting,r15,stationary,persistent,A,B,0,0,0,b577352b8dfb0d8ffce6a4de4168d329c57908354763ed82e37f8c690bfa24e7,0,0,0,-1
+qwen35,sequencing,r30,moving,persistent,A,B,0,0,0,0d7d84d6dedfc9a47561fdfc4f316b7d92367d560f52947f3435c47acb5c06c3,0,0,0,0
+qwen35,collision,r02,stationary,previous,C,B,0,0,0,bfbe673f403eb2d1f7c2b245952d8bbb3a4db3032980dad9a152f093e22d852d,0,0,0,0
+qwen35,collision,r07,moving,previous,C,A,0,0,0,58a0821a65f1a7c0651811ddcce4f641fd61b5c5ee1b7aecb9d955b5b760da09,0,0,0,0
+qwen35,sequencing,r17,stationary,previous,C,A,0,0,0,e4cc747a4db9e657b477c69e57f92b9f87f465e01f8218ed2210f813ab3dd148,0,0,0,0
+qwen35,event recall,r27,stationary,previous,C,B,0,0,0,86b6c51e8fd273437fefb503e0e111bd80d4c31ffeac68e1f2fca004e26ae90d,0,0,0,0
+qwen35,event recall,r13,moving,raw,B,C,0,0,0,c7196e9d2de0e0d848289adf5d19fa0953afc24c5b5184a1457fc6c46924ed26,0,0,0,0
+qwen35,action counting,r18,moving,raw,A,B,0,0,0,a3c0015fcf6748f9f35ccfd73800e6dbf6ea37c18cb8d46d4cfcc228e731a63f,0,0,0,0
+qwen35,sequencing,r23,stationary,raw,A,B,0,0,0,1b15395f571841480f199927702e6314c4e2fd6357b4dddd7e2d0fa48efbf354,0,0,0,0
+qwen35,object permanence,r28,moving,raw,A,B,0,0,0,f192e8d042cd5fb7afbf0fff66349665aaddc3501dbe0b3e0211762c1b013959,0,0,0,0
+qwen35,action counting,r01,moving,reset,C,A,0,0,0,dc8084a1c71dabd4b278407b89cccf37e4ad8737234afb0e77593dd9bf81f171,0,0,0,0
+qwen35,collision,r06,stationary,reset,A,B,0,0,0,1b267fd83ff1b70e6150e1bde6fc902046921569da85bbe2c839eb8041496fda,0,0,0,0
+qwen35,object permanence,r16,stationary,reset,B,C,0,0,0,512a6eaa2cd37431be45c0388c10db2b0b37f1e0a302881d1ce7d4d57dd69ec1,0,0,0,0
+qwen35,action counting,r21,stationary,reset,C,A,0,0,0,73de795dec6a0b2206eb85b8c21f975264fee6e37e376b7382286965e0941782,0,0,0,0
+qwen35,collision,r26,moving,reset,A,B,0,0,0,a093c2cfb6b00b4b4632e6da42a4a05332f8e3ada6e5edeea3525e3bfbc44018,0,0,0,0
+qwen35,object permanence,r04,stationary,uniform,A,C,0,0,0,de2e3638d1548b5b026cf6794c429fc88c8624ab95c0ccf5673ed652a7286175,0,0,0,0
+qwen35,collision,r14,moving,uniform,B,A,0,0,0,9ed509130f4d29ac53c6754ca3aca1ca05028dda244d2cb68571d1d49c81d19a,0,0,0,0
+qwen35,change detection,r34,stationary,uniform,C,A,0,0,0,a2a1c59d668bf6b3439146e33bc41fe1ad25ac534a98a02eeb09da15a76e74a4,0,0,0,0
+qwen4,action counting,r01,moving,persistent,C,A,0,0,0,59210e9ef5a5316ff467c9265130a8d76ccd1184416d7451a1d160e4f992add5,-1,0,0,0
+qwen4,change detection,r03,stationary,previous,A,C,0,0,0,f026b8bdbb6f7087115911823b22fb687209fbbd9817acf0b67e44f7902d856b,0,0,0,0
+qwen4,object permanence,r04,stationary,raw,A,C,0,0,0,827cdd35e832812ba1cde054569732c3459594f01ef545d400255704ed5ca338,0,0,0,0
+qwen4,collision,r06,stationary,persistent,A,C,0,0,0,e80901f7bd7e8dde03f69b213b3cae54475496515f6c786863b7e7e8d569e0a2,0,0,0,0
+qwen4,collision,r07,moving,reset,C,A,0,0,0,98f4659f014638d6463fa4b9b53f1e6625fe4da3af24ccaf74487d8da1ee7c8a,0,0,0,0
+qwen4,object permanence,r11,moving,persistent,C,B,0,0,0,7b46c9cfb740fde10f7340ec51d7abdbb192a53724251a021cef472857aad6a6,0,0,0,0
+qwen4,event recall,r13,moving,previous,B,C,0,0,0,d7af76810333abe0ea83b2d90718d3ae59a7c6d3e5df15a115fb4ee65cdf5669,0,0,-1,0
+qwen4,collision,r14,moving,raw,B,A,0,0,0,eea08299ab55a3a2fb329abab6c631ac6566a6a1d5d6592cefae0f5fe286da99,0,0,0,0
+qwen4,action counting,r15,stationary,uniform,A,C,0,0,0,5c1361d75241e9302678cb4e105ff15212b28ec6ea3ee019481c21edd66a3def,0,-1,0,0
+qwen4,object permanence,r16,stationary,persistent,B,C,0,0,0,aee83b7a5b8769e6d9d03904a0b2901193b785e2b776ed0960fb28b89cc0c80e,0,0,0,0
+qwen4,action counting,r18,moving,previous,A,B,0,0,0,f50a89527c1cfa63dac5e1324e164d2ff9e3637315917eeaf777b016da7b6639,0,0,0,0
+qwen4,event recall,r20,stationary,uniform,A,C,0,0,0,72a099dddd926d93fdf47f0843d5f21bf7ee644c712abba7bb8ce74b9fd7ee3b,0,0,0,0
+qwen4,sequencing,r23,stationary,previous,A,C,0,0,0,e06ef598bbb0953e3faa72a83e9ed4a2fd5c02c6961565c944b7de91777f33c6,0,0,0,0
+qwen4,event recall,r24,moving,raw,A,C,0,0,0,3194967a95b56a8a5cd024c1e42f31850dd81e72eebc5126a30bb74bf406be9f,-1,0,0,0
+qwen4,event recall,r27,stationary,reset,C,B,0,0,0,0ae655a7c5ce54deca79f51ced8440fec7d1b5b798859e877504838555f2c176,0,0,0,0
+qwen4,object permanence,r28,moving,previous,A,C,0,0,0,13461307b9165ddeb007968f99f0e2f74a0adad5e4d126afa101638d09b67037,0,0,0,0
+qwen4,change detection,r29,moving,raw,A,C,0,0,0,4939cc7608e9ab8587130def82dd33c7ece7081a6a22f2c70368649654e2a90c,0,0,0,0
+qwen4,change detection,r31,moving,persistent,B,C,0,0,0,180d455c3aeb43ee60880b37e987e083179c66a421080c1d780bd90a49270d7c,0,0,0,0
+qwen4,action counting,r01,moving,uniform,C,A,0,0,0,e0003f54611aed2fb145b127d68cc040d6426a70538e5595cbc347c4cd5fd2ce,-1,0,0,0
+qwen4,collision,r02,stationary,persistent,C,B,0,0,0,d0b5aabcec50189af5d1d4a9f26b5528b29d8923edb4924f1631dd6b59c42b1b,-1,-1,-1,-1
+qwen4,change detection,r03,stationary,reset,A,C,0,0,0,0eca5ac915f8ab2e609a2246c79dd6e2137569f747630923a39fc1d6a93d11f5,0,0,0,0
+qwen4,object permanence,r04,stationary,previous,A,C,0,0,0,60308eeb9a8dec88676f98b1c7de7e319c09723a72d9c72ab059920b21ca6796,0,0,0,0
+qwen4,collision,r05,stationary,raw,B,C,0,0,0,17a78f71079a558d4dd12bd3d4a11bba5515af3a73151448a6a7362624d2b2e8,-1,-1,0,-1
+qwen4,collision,r06,stationary,uniform,A,C,0,0,0,395ab166c7521b2cc36159991b46510820aaa1456bd787d7b851a5ed91127215,0,0,0,0
+qwen4,collision,r07,moving,persistent,C,A,0,0,0,84d6da1f418ab0d5ec21b037bb9b83ff091da78223308ba4ede9718552be2ced,0,0,0,0
+qwen4,object permanence,r11,moving,uniform,C,B,0,0,0,8730e57f6bd04389e7597db1ef3097906691ccfdbda440c2c6bb8783a2ec5d07,0,0,0,0
+qwen4,event recall,r13,moving,reset,B,C,0,0,0,bdb3eb90eb8be4db32e5d6daadd8a6b6eb50b66b3e74eb5d93da357fa4d22d4c,0,0,-1,0
+qwen4,collision,r14,moving,previous,B,A,0,0,0,f88554e216723e24547886093e8b02152b5ca6c4e40820db60f8fb43cbbdc855,0,0,0,0
+qwen4,action counting,r15,stationary,raw,A,C,0,0,0,10f8cb5f73695af303b5e078c123ec1fca32d961986713098f80ca0595b8a6bd,0,-1,0,0
+qwen4,object permanence,r16,stationary,uniform,B,C,0,0,0,e46ea5ad2b45294e417fe6084a9f4058bebd3317686958f1c5614fac1d684cdc,0,0,0,0
+qwen4,action counting,r18,moving,reset,A,B,0,0,0,d73fb6f0d9b2b4e065da7e157756ef4d8e932b46ef846639947ca9f012c9cb79,0,0,0,0
+qwen4,event recall,r20,stationary,raw,A,C,0,0,0,2a3344dedca810451a9e0580cd8f9f1f21ac186fe4bdfb9ddb4c116faaa6e8dc,0,0,0,0
+qwen4,change detection,r22,stationary,persistent,B,C,0,0,0,b77a74e3bcd6d0f48d7f9ba7ca5c6cb519279d688f97c1e788093ffb91642342,-1,-1,-1,-1
+qwen4,sequencing,r23,stationary,reset,A,B,0,0,0,52eb65c0edd2dda88382fb17f446d4457c5c3f24d1c8c66c296e1e3cc6265026,0,0,0,0
+qwen4,event recall,r27,stationary,persistent,C,B,0,0,0,e72e87f3bd4526c89a9d28ebd2eb61d73bf7d0097f668f14e266f05b4ca2f168,0,0,0,0
+qwen4,object permanence,r28,moving,reset,A,C,0,0,0,65f41b0c57a337f48b3e2898aaf415b57cf6c77c7cf58564f1474c25c47f6b22,0,0,0,0
+qwen4,change detection,r29,moving,previous,A,C,0,0,0,521115bda8be3f0e746580ace5e847477442fa992cc8e52b84b334f19b97edfe,0,0,0,0
+qwen4,change detection,r31,moving,uniform,B,C,0,0,0,5b44c15663bb977e785b5c2be6b6f4dc5bfa03c4e8829b2ea00ff885c3bc3e26,0,0,0,0
+qwen4,action counting,r01,moving,raw,C,B,0,0,0,687e4036490db03dc9539d90acac861aa838b73771a4b168d00bb86efb5d9cd1,-1,0,0,0
+qwen4,change detection,r03,stationary,persistent,A,C,0,0,0,0cee9f00fb5b4485067ead45e7b49e0d79a0cb9479e0ca0158119332dd4ac05c,0,0,0,0
+qwen4,object permanence,r04,stationary,reset,A,C,0,0,0,e9889a40637d47e388f23da937ac55f1a88089273c6613f4579d0a3cd183b38a,0,0,0,0
+qwen4,collision,r06,stationary,raw,A,C,0,0,0,640739bae461f50ca6455fa632cf48cf95dbe0dcdb2a28974e0d11af1fe9282f,0,0,0,0
+qwen4,collision,r07,moving,uniform,C,A,0,0,0,38bbe0ff076d3b071d6499cae19a1205ca5391ccc9adcd19d68e0ea32ed2af3f,0,0,0,0
+qwen4,sequencing,r10,moving,previous,C,B,0,0,0,d98934a094cbc838ea68ac634a5fcf761e95c8bfe887ed3ee34a933afc5423de,0,0,-1,-1
+qwen4,object permanence,r11,moving,raw,C,B,0,0,0,ab83e399182f977b69a88b92fc00dc7438c95025e9f47ad9bbf308e8ad7deaf1,0,0,0,0
+qwen4,collision,r14,moving,reset,B,A,0,0,0,1af63e37fe7f3b6dad3b64fd2ddfc6e139058128ed735abc3817a4d883f8584d,0,0,0,0
+qwen4,action counting,r15,stationary,previous,A,C,0,0,0,2f74a0cca887de7839f454751af2161c1171b71e19fe545dd32cbb1f338fd928,0,-1,0,0
+qwen4,object permanence,r16,stationary,raw,B,C,0,0,0,f4db79449df35177bddca4f584d9082a4aaee34fbf30f7afc318d1c8ada644a6,0,0,0,0
+qwen4,action counting,r18,moving,persistent,A,B,0,0,0,40fc7b1d9595862aa36c21c7fef44f98879fa1ebcb3bd487e10274ecec5f4b98,0,0,0,0
+qwen4,event recall,r20,stationary,previous,A,C,0,0,0,63b84d9ac6fb2cb61a5a24959a9cbd9445c0ecbf1163bc4e1d0054b10ca38811,0,0,0,0
+qwen4,sequencing,r23,stationary,persistent,A,C,0,0,0,251468e109467dd1576ac0fa53a63ab7a8af06eb3a4b778c4020bc20f6ff3a58,0,0,0,0
+qwen4,event recall,r24,moving,reset,A,C,0,0,0,70614d3507bd9a9f08c14a92dcdbabcb5dcaad9c73e279b2b8bf8055bc6356b3,-1,0,0,0
+qwen4,event recall,r27,stationary,uniform,C,B,0,0,0,5ad5c2b43f37e0d5895c46867cd842ba9bf6291fd12c6d89dca680c9c6ced27d,0,0,0,0
+qwen4,object permanence,r28,moving,persistent,A,C,0,0,0,926bb21d912b7b5cc8d78fc6a05b6752b240da203def46e8d39c9813bd74fb2d,0,0,0,0
+qwen4,change detection,r29,moving,reset,A,C,0,0,0,d9b0e00dc7eb11efc3ae9e45c71d58c5f284d9a21f91fdc5997da01661b97085,0,0,0,0
+qwen4,change detection,r31,moving,raw,B,C,0,0,0,420fbb1885430c0b5c3b94093c3d59e99194e5ed4d0984c9fbdbade9b0af0ae9,0,0,0,0
+qwen4,change detection,r03,stationary,uniform,A,C,0,0,0,562b09bc5382b58c3e6c604e85f5ee49b277686d2944685639096e902e14dfed,0,0,0,0
+qwen4,object permanence,r04,stationary,persistent,A,C,0,0,0,a59c90e94a8f3bc5969d4ba08cfb5e328508dacdb4bb4cb01895964f7477b674,0,0,0,0
+qwen4,collision,r06,stationary,previous,A,C,0,0,0,84803787a1b25a6530ce413ef90861ef5dfd81cf69b5c015faa7b5cfebef7fc9,0,0,0,0
+qwen4,collision,r07,moving,raw,C,A,0,0,0,febe81da8c37ccb5f3fe661d9f59e5c6d65a50e127af99dd63774c467152f0de,0,0,0,0
+qwen4,sequencing,r10,moving,reset,C,B,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,0,0,-1,-1
+qwen4,object permanence,r11,moving,previous,C,B,0,0,0,c57d5320b8986b772c132c4287ffb69d050eabcd43b54143ed55b58aa0edb6dd,0,0,0,0
+qwen4,event recall,r13,moving,uniform,B,C,0,0,0,a786189a17cf0381ff8ab0642b6de3cc254105c3ad54b1c4a16c4dd8b097c44c,0,0,-1,0
+qwen4,collision,r14,moving,persistent,B,A,0,0,0,97bd08b4ce9438867eb2cbbbba4b9ca3b95598087daf0b4aa02f1b3ab5a40559,0,0,0,0
+qwen4,object permanence,r16,stationary,previous,B,C,0,0,0,81bc33ffffcf773eccad0a14d90bbdce5f6fa848ead9580af1319c419907da8b,0,0,0,0
+qwen4,action counting,r18,moving,uniform,A,B,0,0,0,3e3abc4e51a91c5985abcf6a4ce96d4516b59cfcca6ea08bbe6d4d60e0907d6a,0,0,0,0
+qwen4,event recall,r20,stationary,reset,A,C,0,0,0,9aeed0649af42feb9418f6b74eff5d5a3caed87ec6808d719bbc68a7af6e5d9e,0,0,0,0
+qwen4,sequencing,r23,stationary,uniform,A,C,0,0,0,536be119934f30acd74050a640096d00cc00e4963d2db43a779adb69f71538b3,0,0,0,0
+qwen4,event recall,r24,moving,persistent,A,C,0,0,0,572dac778e11f82b27dad3a3ed7926aca374223cff30fdb67427e2fae78ac302,-1,0,0,0
+qwen4,event recall,r27,stationary,raw,C,B,0,0,0,0d53e028663378741a4ce9575a49cd236b836c356af644052091e2d75b2766e1,0,0,0,0
+qwen4,object permanence,r28,moving,uniform,A,C,0,0,0,7cf99d33a89581980803ec111fb9127a3d3e1b9b1c139d246f58b63584eca4b1,0,0,0,0
+qwen4,change detection,r29,moving,persistent,A,C,0,0,0,a7c81007f0bf1bb5adf83ebc04b1e2a49c179a00c5b0b1f9ae7543454fcfea5d,0,0,0,0
+qwen4,change detection,r31,moving,previous,B,C,0,0,0,615a686ad8ad3cc9d9a7f8716e47c220a12ddba0d354b49dae397c9a336b8860,0,0,0,0
+qwen4,action counting,r01,moving,reset,C,A,0,0,0,dc8084a1c71dabd4b278407b89cccf37e4ad8737234afb0e77593dd9bf81f171,-1,0,0,0
+qwen4,change detection,r03,stationary,raw,A,C,0,0,0,604d94abd4d3cbf73ad94e7da334d7b0a06fa8365de9fd9a3da9410e6eed34eb,0,0,0,0
+qwen4,object permanence,r04,stationary,uniform,A,C,0,0,0,de2e3638d1548b5b026cf6794c429fc88c8624ab95c0ccf5673ed652a7286175,0,0,0,0
+qwen4,collision,r06,stationary,reset,A,C,0,0,0,1b267fd83ff1b70e6150e1bde6fc902046921569da85bbe2c839eb8041496fda,0,0,0,0
+qwen4,collision,r07,moving,previous,C,A,0,0,0,58a0821a65f1a7c0651811ddcce4f641fd61b5c5ee1b7aecb9d955b5b760da09,0,0,0,0
+qwen4,object permanence,r11,moving,reset,C,B,0,0,0,c68a5b628e5e8cd27986fa884306892e1de4de1001f5303c69cfcef2e62b46e6,0,0,0,0
+qwen4,collision,r14,moving,uniform,B,A,0,0,0,9ed509130f4d29ac53c6754ca3aca1ca05028dda244d2cb68571d1d49c81d19a,0,0,0,0
+qwen4,action counting,r15,stationary,persistent,A,C,0,0,0,b577352b8dfb0d8ffce6a4de4168d329c57908354763ed82e37f8c690bfa24e7,0,-1,0,0
+qwen4,object permanence,r16,stationary,reset,B,C,0,0,0,512a6eaa2cd37431be45c0388c10db2b0b37f1e0a302881d1ce7d4d57dd69ec1,0,0,0,0
+qwen4,action counting,r18,moving,raw,A,B,0,0,0,a3c0015fcf6748f9f35ccfd73800e6dbf6ea37c18cb8d46d4cfcc228e731a63f,0,0,0,0
+qwen4,event recall,r20,stationary,persistent,A,C,0,0,0,d0142989cf00440b26a5a05836abe8ce621f7866024265cfa13b4781bbeddfea,0,0,0,0
+qwen4,sequencing,r23,stationary,raw,A,C,0,0,0,1b15395f571841480f199927702e6314c4e2fd6357b4dddd7e2d0fa48efbf354,0,0,0,0
+qwen4,event recall,r24,moving,uniform,A,C,0,0,0,5cdf4112fdc055a7ecd0c88c6f05fca08b124cf39faa8534e586fdbdc3d364fc,-1,0,0,0
+qwen4,event recall,r27,stationary,previous,C,B,0,0,0,86b6c51e8fd273437fefb503e0e111bd80d4c31ffeac68e1f2fca004e26ae90d,0,0,0,0
+qwen4,object permanence,r28,moving,raw,A,C,0,0,0,f192e8d042cd5fb7afbf0fff66349665aaddc3501dbe0b3e0211762c1b013959,0,0,0,0
+qwen4,change detection,r29,moving,uniform,A,B,0,0,0,e2dd69cff735d6394d2784c6cbe00338c8a8959ad5871cc1c7cb0d2d7d50a4f2,0,0,0,0
+qwen4,change detection,r31,moving,reset,B,C,0,0,0,ccd6d220002c862e98bf1344150af871b39ddefeae808e68c3fc27ea6ca9cf36,0,0,0,0
+smol,collision,r06,stationary,persistent,A,C,0,0,0,e80901f7bd7e8dde03f69b213b3cae54475496515f6c786863b7e7e8d569e0a2,0,0,0,0
+smol,action counting,r21,stationary,persistent,C,B,0,0,0,85d9e317ff7ff7f64ae20dab6b3e21e2190e3c8eaf15f52380c77695556106fa,-1,-1,0,0
+smol,collision,r26,moving,persistent,A,C,0,0,0,d485392d26ed92928303a3ddd303d0fcd812cd2b3f23ebb5a683514789a48039,0,0,0,0
+smol,change detection,r31,moving,persistent,B,C,0,0,0,180d455c3aeb43ee60880b37e987e083179c66a421080c1d780bd90a49270d7c,0,0,0,0
+smol,change detection,r03,stationary,previous,A,C,0,0,0,f026b8bdbb6f7087115911823b22fb687209fbbd9817acf0b67e44f7902d856b,0,0,0,0
+smol,action counting,r18,moving,previous,A,B,0,0,0,f50a89527c1cfa63dac5e1324e164d2ff9e3637315917eeaf777b016da7b6639,0,0,0,0
+smol,sequencing,r23,stationary,previous,A,C,0,0,0,e06ef598bbb0953e3faa72a83e9ed4a2fd5c02c6961565c944b7de91777f33c6,0,0,0,0
+smol,object permanence,r28,moving,previous,A,C,0,0,0,13461307b9165ddeb007968f99f0e2f74a0adad5e4d126afa101638d09b67037,0,0,0,0
+smol,event recall,r33,moving,previous,C,B,0,0,0,b18a1ea0e322d791e192fe7cb622b0e1be5553efc112b177966913f5d2f196eb,0,0,0,0
+smol,object permanence,r04,stationary,raw,A,B,0,0,0,827cdd35e832812ba1cde054569732c3459594f01ef545d400255704ed5ca338,0,0,0,0
+smol,action counting,r09,moving,raw,B,C,0,0,0,16b1501541e1d563408fe4b45bcb79ab4c72a02b6b915f3918592d7080aebb22,0,0,0,-1
+smol,event recall,r24,moving,raw,A,C,0,0,0,3194967a95b56a8a5cd024c1e42f31850dd81e72eebc5126a30bb74bf406be9f,0,0,0,0
+smol,change detection,r29,moving,raw,A,C,0,0,0,4939cc7608e9ab8587130def82dd33c7ece7081a6a22f2c70368649654e2a90c,0,0,0,0
+smol,change detection,r22,stationary,reset,B,C,0,0,0,3a214ca7384063eaefe241b2db41aa50537c9dc990b438eb0c93cf99f90586a5,0,0,0,0
+smol,action counting,r32,stationary,reset,B,C,0,0,0,e67aaeb2b02dc1b9128ffb13800d42d8f560502049786fabf00ca2346061bbc4,0,0,0,0
+smol,collision,r05,stationary,uniform,B,C,0,0,0,478dc33ca945d5c43dc3266add07c0f96bd68e0c00836b1fea064eb716101720,0,0,0,0
+smol,action counting,r15,stationary,uniform,A,B,0,0,0,5c1361d75241e9302678cb4e105ff15212b28ec6ea3ee019481c21edd66a3def,0,0,0,0
+smol,event recall,r20,stationary,uniform,A,C,0,0,0,72a099dddd926d93fdf47f0843d5f21bf7ee644c712abba7bb8ce74b9fd7ee3b,0,0,0,0
+smol,sequencing,r25,stationary,uniform,B,C,0,0,0,700070d7ae65603db4b3995d131cde2289c200da931fb59ce3a55bacde0fc44e,0,0,0,0
+smol,sequencing,r30,moving,uniform,A,B,0,0,0,4e665a0b2a9537c2bc0666eb929e768cea4f4c4d608dc9842a91fe4ce6e6642c,0,0,0,0
+smol,collision,r07,moving,persistent,C,B,0,0,0,84d6da1f418ab0d5ec21b037bb9b83ff091da78223308ba4ede9718552be2ced,-1,-1,-1,-1
+smol,change detection,r22,stationary,persistent,B,C,0,0,0,b77a74e3bcd6d0f48d7f9ba7ca5c6cb519279d688f97c1e788093ffb91642342,0,0,0,0
+smol,action counting,r32,stationary,persistent,B,C,0,0,0,6c37d1cf5d1689abd0ce06f8c7a705fe1fcee7d982c043f0ca8146ab9338b487,0,0,0,0
+smol,object permanence,r04,stationary,previous,A,B,0,0,0,60308eeb9a8dec88676f98b1c7de7e319c09723a72d9c72ab059920b21ca6796,0,0,0,0
+smol,action counting,r09,moving,previous,B,C,0,0,0,5fb0eb632f6e36b2fc270b33aa3ed2e2ceb6f1b053fd32e87cb0e0822acf4c88,0,0,0,-1
+smol,event recall,r24,moving,previous,A,C,0,0,0,89d98649aba135726849ee7bea68d6e9601473db550005532f5564c252e68e08,0,0,0,0
+smol,change detection,r29,moving,previous,A,C,0,0,0,521115bda8be3f0e746580ace5e847477442fa992cc8e52b84b334f19b97edfe,0,0,0,0
+smol,collision,r05,stationary,raw,B,C,0,0,0,17a78f71079a558d4dd12bd3d4a11bba5515af3a73151448a6a7362624d2b2e8,0,0,0,0
+smol,action counting,r15,stationary,raw,A,B,0,0,0,10f8cb5f73695af303b5e078c123ec1fca32d961986713098f80ca0595b8a6bd,0,0,0,0
+smol,event recall,r20,stationary,raw,A,C,0,0,0,2a3344dedca810451a9e0580cd8f9f1f21ac186fe4bdfb9ddb4c116faaa6e8dc,0,0,0,0
+smol,sequencing,r25,stationary,raw,B,C,0,0,0,1a7ca5311e0497fb13bbf010da9955c3f8d9a0b659c8ac67358180fa294c1744,0,0,0,0
+smol,sequencing,r30,moving,raw,A,B,0,0,0,244046c65c23844f779805eb573de614aacf9dd684e6e27f6df4b75279ec5df4,0,0,0,0
+smol,change detection,r03,stationary,reset,A,C,0,0,0,0eca5ac915f8ab2e609a2246c79dd6e2137569f747630923a39fc1d6a93d11f5,0,0,0,0
+smol,action counting,r18,moving,reset,A,B,0,0,0,d73fb6f0d9b2b4e065da7e157756ef4d8e932b46ef846639947ca9f012c9cb79,0,0,0,0
+smol,sequencing,r23,stationary,reset,A,C,0,0,0,52eb65c0edd2dda88382fb17f446d4457c5c3f24d1c8c66c296e1e3cc6265026,0,0,0,0
+smol,object permanence,r28,moving,reset,A,C,0,0,0,65f41b0c57a337f48b3e2898aaf415b57cf6c77c7cf58564f1474c25c47f6b22,0,0,0,0
+smol,event recall,r33,moving,reset,C,B,0,0,0,7ca6025be77d51b977efa8a72532935542607e2bff65dd3d803c2f6ab9352714,0,0,0,0
+smol,collision,r06,stationary,uniform,A,C,0,0,0,395ab166c7521b2cc36159991b46510820aaa1456bd787d7b851a5ed91127215,0,0,0,0
+smol,action counting,r21,stationary,uniform,C,B,0,0,0,28f2a8bb7dc8636a0e9028026e3d2788be26928f562d7ceec2dff7adc7956d3a,-1,-1,0,0
+smol,collision,r26,moving,uniform,A,C,0,0,0,a02c309dc4483580d261b44bba13c2003e66bf6e95f9fcb17cca9bf5fd5514b7,0,0,0,0
+smol,change detection,r31,moving,uniform,B,C,0,0,0,5b44c15663bb977e785b5c2be6b6f4dc5bfa03c4e8829b2ea00ff885c3bc3e26,0,0,0,0
+smol,change detection,r03,stationary,persistent,A,C,0,0,0,0cee9f00fb5b4485067ead45e7b49e0d79a0cb9479e0ca0158119332dd4ac05c,0,0,0,0
+smol,action counting,r18,moving,persistent,A,B,0,0,0,40fc7b1d9595862aa36c21c7fef44f98879fa1ebcb3bd487e10274ecec5f4b98,0,0,0,0
+smol,sequencing,r23,stationary,persistent,A,C,0,0,0,251468e109467dd1576ac0fa53a63ab7a8af06eb3a4b778c4020bc20f6ff3a58,0,0,0,0
+smol,object permanence,r28,moving,persistent,A,C,0,0,0,926bb21d912b7b5cc8d78fc6a05b6752b240da203def46e8d39c9813bd74fb2d,0,0,0,0
+smol,event recall,r33,moving,persistent,C,B,0,0,0,681aa1e5901b64b3c9c60019b7f1434cf3669106b32ca3617fa3ad2eda519f19,0,0,0,0
+smol,collision,r05,stationary,previous,B,C,0,0,0,5b145a0a9d712e05ad7d6db31ab8798b0d40de1b0439e2aa773052baf316488d,0,0,0,0
+smol,action counting,r15,stationary,previous,A,B,0,0,0,2f74a0cca887de7839f454751af2161c1171b71e19fe545dd32cbb1f338fd928,0,0,0,0
+smol,event recall,r20,stationary,previous,A,C,0,0,0,63b84d9ac6fb2cb61a5a24959a9cbd9445c0ecbf1163bc4e1d0054b10ca38811,0,0,0,0
+smol,sequencing,r25,stationary,previous,B,C,0,0,0,bfc8958172512ba8db4923d9a7b7e923dc9496f2af8fe9851a06e32862251302,0,0,0,0
+smol,sequencing,r30,moving,previous,A,B,0,0,0,51e85bcdfef42a170e634d7730eacba47becce42433dee1590075240b2a80fac,0,0,0,0
+smol,collision,r06,stationary,raw,A,C,0,0,0,640739bae461f50ca6455fa632cf48cf95dbe0dcdb2a28974e0d11af1fe9282f,0,0,0,0
+smol,action counting,r21,stationary,raw,C,B,0,0,0,ddbf57b23ff7b51adb94b8d490950776b5f26fa6f461e32b421d22243446ded5,-1,-1,0,0
+smol,collision,r26,moving,raw,A,C,0,0,0,96ea65ec492809c93505bda71aef1fa24424c4989236baad07e953f871ffc0dd,0,0,0,0
+smol,change detection,r31,moving,raw,B,C,0,0,0,420fbb1885430c0b5c3b94093c3d59e99194e5ed4d0984c9fbdbade9b0af0ae9,0,0,0,0
+smol,object permanence,r04,stationary,reset,A,B,0,0,0,e9889a40637d47e388f23da937ac55f1a88089273c6613f4579d0a3cd183b38a,0,0,0,0
+smol,action counting,r09,moving,reset,B,C,0,0,0,9ec4277b274272f9c03b2de254c23664d322171a55994521d643f0fc286e4c2d,0,0,0,-1
+smol,event recall,r24,moving,reset,A,C,0,0,0,70614d3507bd9a9f08c14a92dcdbabcb5dcaad9c73e279b2b8bf8055bc6356b3,0,0,0,0
+smol,change detection,r29,moving,reset,A,C,0,0,0,d9b0e00dc7eb11efc3ae9e45c71d58c5f284d9a21f91fdc5997da01661b97085,0,0,0,0
+smol,sequencing,r17,stationary,uniform,C,B,0,0,0,92c8be90a97d3686680d17c20267ba25446e624b7c632bbddddfe1aa2f6926ad,-1,-1,-1,0
+smol,change detection,r22,stationary,uniform,B,C,0,0,0,b5cb8976ea6ac8145db0e5c506db0fa4703ddda7df68aa22f2e9fa9ab1d9a001,0,0,0,0
+smol,action counting,r32,stationary,uniform,B,C,0,0,0,3e0031b4a9e9796a98fdac71a7fc19971d8d0ebc5e96beab292e317dc32df935,0,0,0,0
+smol,object permanence,r04,stationary,persistent,A,B,0,0,0,a59c90e94a8f3bc5969d4ba08cfb5e328508dacdb4bb4cb01895964f7477b674,0,0,0,0
+smol,event recall,r24,moving,persistent,A,C,0,0,0,572dac778e11f82b27dad3a3ed7926aca374223cff30fdb67427e2fae78ac302,0,0,0,0
+smol,change detection,r29,moving,persistent,A,C,0,0,0,a7c81007f0bf1bb5adf83ebc04b1e2a49c179a00c5b0b1f9ae7543454fcfea5d,0,0,0,0
+smol,collision,r06,stationary,previous,A,C,0,0,0,84803787a1b25a6530ce413ef90861ef5dfd81cf69b5c015faa7b5cfebef7fc9,0,0,0,0
+smol,collision,r26,moving,previous,A,C,0,0,0,58b722350c502582bce02399bba72c021bf868b879f0ab2ccdf584b23795b1be,0,0,0,0
+smol,change detection,r31,moving,previous,B,C,0,0,0,615a686ad8ad3cc9d9a7f8716e47c220a12ddba0d354b49dae397c9a336b8860,0,0,0,0
+smol,event recall,r12,stationary,raw,B,C,0,0,0,53f38643c96937e23ba8c9184bfd043cd859febdf714cd6624c7e8653f732d72,-1,-1,0,-1
+smol,change detection,r22,stationary,raw,B,C,0,0,0,cc0d8d9bc93de834a46d1e6c040910deb92b04b61a79e29e9d16015fdded7279,0,0,0,0
+smol,action counting,r32,stationary,raw,B,C,0,0,0,96a1b20f61f44237d06f1ed1fa68cb06d408f2f77f5cbe18d6504898e27e3063,0,0,0,0
+smol,collision,r05,stationary,reset,B,C,0,0,0,2e267c81496c100104865ab2fbcd3fcd170b57407dc995a7ebc867aa414809de,0,0,0,0
+smol,action counting,r15,stationary,reset,A,B,0,0,0,288214e4e91b044fc936257a890a2c675684209cb4e670e1b7cbe3026e58a605,0,0,0,0
+smol,event recall,r20,stationary,reset,A,C,0,0,0,9aeed0649af42feb9418f6b74eff5d5a3caed87ec6808d719bbc68a7af6e5d9e,0,0,0,0
+smol,sequencing,r25,stationary,reset,B,C,0,0,0,6943e605c398d96048f36df8511cf696efddd16714269c766166ef000e8c55c2,0,0,0,0
+smol,sequencing,r30,moving,reset,A,B,0,0,0,7018257b705289015cd85a501263e7faa5c337c593e4f56934b1e30cf193a68a,0,0,0,0
+smol,change detection,r03,stationary,uniform,A,C,0,0,0,562b09bc5382b58c3e6c604e85f5ee49b277686d2944685639096e902e14dfed,0,0,0,0
+smol,action counting,r18,moving,uniform,A,B,0,0,0,3e3abc4e51a91c5985abcf6a4ce96d4516b59cfcca6ea08bbe6d4d60e0907d6a,0,0,0,0
+smol,sequencing,r23,stationary,uniform,A,C,0,0,0,536be119934f30acd74050a640096d00cc00e4963d2db43a779adb69f71538b3,0,0,0,0
+smol,object permanence,r28,moving,uniform,A,C,0,0,0,7cf99d33a89581980803ec111fb9127a3d3e1b9b1c139d246f58b63584eca4b1,0,0,0,0
+smol,event recall,r33,moving,uniform,C,B,0,0,0,d96ea1158fa4777ebd886a7283cec3759c4201999e55ddda078dad4a55eaa9fb,0,0,0,0
+smol,collision,r05,stationary,persistent,B,C,0,0,0,93e15c53dee84873410c93470cd5f0ef195d75d69e9ae159a6d90a5a2a5830b2,0,0,0,0
+smol,action counting,r15,stationary,persistent,A,B,0,0,0,b577352b8dfb0d8ffce6a4de4168d329c57908354763ed82e37f8c690bfa24e7,0,0,0,0
+smol,event recall,r20,stationary,persistent,A,C,0,0,0,d0142989cf00440b26a5a05836abe8ce621f7866024265cfa13b4781bbeddfea,0,0,0,0
+smol,sequencing,r25,stationary,persistent,B,C,0,0,0,53bdfb4723921bb626aacec901abeb6c68d6ec2ca4deda84903c3ec33f4eda16,0,0,0,0
+smol,sequencing,r30,moving,persistent,A,B,0,0,0,0d7d84d6dedfc9a47561fdfc4f316b7d92367d560f52947f3435c47acb5c06c3,0,0,0,0
+smol,change detection,r22,stationary,previous,B,C,0,0,0,78b5391abc1d6cba00833f7c01ab8fbdafd791ad961bec1016588764dee67538,0,0,0,0
+smol,action counting,r32,stationary,previous,B,C,0,0,0,402f89af59ae4802536bee844e62379991036295dfa29d5bf5a4f0fac75e0eeb,0,0,0,0
+smol,change detection,r03,stationary,raw,A,C,0,0,0,604d94abd4d3cbf73ad94e7da334d7b0a06fa8365de9fd9a3da9410e6eed34eb,0,0,0,0
+smol,action counting,r18,moving,raw,A,B,0,0,0,a3c0015fcf6748f9f35ccfd73800e6dbf6ea37c18cb8d46d4cfcc228e731a63f,0,0,0,0
+smol,sequencing,r23,stationary,raw,A,C,0,0,0,1b15395f571841480f199927702e6314c4e2fd6357b4dddd7e2d0fa48efbf354,0,0,0,0
+smol,object permanence,r28,moving,raw,A,C,0,0,0,f192e8d042cd5fb7afbf0fff66349665aaddc3501dbe0b3e0211762c1b013959,0,0,0,0
+smol,event recall,r33,moving,raw,C,B,0,0,0,9bd26e14bbc84057db6736691330df6b9abfeec5c8451eb868b848a79569c8e6,0,0,0,0
+smol,collision,r06,stationary,reset,A,C,0,0,0,1b267fd83ff1b70e6150e1bde6fc902046921569da85bbe2c839eb8041496fda,0,0,0,0
+smol,collision,r26,moving,reset,A,C,0,0,0,a093c2cfb6b00b4b4632e6da42a4a05332f8e3ada6e5edeea3525e3bfbc44018,0,0,0,0
+smol,change detection,r31,moving,reset,B,C,0,0,0,ccd6d220002c862e98bf1344150af871b39ddefeae808e68c3fc27ea6ca9cf36,0,0,0,0
+smol,object permanence,r04,stationary,uniform,A,B,0,0,0,de2e3638d1548b5b026cf6794c429fc88c8624ab95c0ccf5673ed652a7286175,0,0,0,0
+smol,event recall,r24,moving,uniform,A,B,0,0,0,5cdf4112fdc055a7ecd0c88c6f05fca08b124cf39faa8534e586fdbdc3d364fc,0,0,0,0
+smol,change detection,r29,moving,uniform,A,C,0,0,0,e2dd69cff735d6394d2784c6cbe00338c8a8959ad5871cc1c7cb0d2d7d50a4f2,0,0,0,0
+muse,action counting,r01,moving,persistent,C,B,0,0,0,59210e9ef5a5316ff467c9265130a8d76ccd1184416d7451a1d160e4f992add5,0,0,0,0
+muse,collision,r06,stationary,persistent,A,B,0,0,0,e80901f7bd7e8dde03f69b213b3cae54475496515f6c786863b7e7e8d569e0a2,0,0,0,0
+muse,object permanence,r11,moving,persistent,C,B,0,0,0,7b46c9cfb740fde10f7340ec51d7abdbb192a53724251a021cef472857aad6a6,0,0,0,0
+muse,object permanence,r16,stationary,persistent,B,A,0,0,0,aee83b7a5b8769e6d9d03904a0b2901193b785e2b776ed0960fb28b89cc0c80e,0,0,0,0
+muse,action counting,r21,stationary,persistent,C,B,0,0,0,85d9e317ff7ff7f64ae20dab6b3e21e2190e3c8eaf15f52380c77695556106fa,0,0,0,0
+muse,collision,r26,moving,persistent,A,B,0,0,0,d485392d26ed92928303a3ddd303d0fcd812cd2b3f23ebb5a683514789a48039,0,0,0,0
+muse,action counting,r18,moving,previous,A,B,0,0,0,f50a89527c1cfa63dac5e1324e164d2ff9e3637315917eeaf777b016da7b6639,0,0,0,0
+muse,sequencing,r23,stationary,previous,A,B,0,0,0,e06ef598bbb0953e3faa72a83e9ed4a2fd5c02c6961565c944b7de91777f33c6,0,0,0,0
+muse,object permanence,r28,moving,previous,A,B,0,0,0,13461307b9165ddeb007968f99f0e2f74a0adad5e4d126afa101638d09b67037,0,0,0,0
+muse,object permanence,r19,stationary,raw,C,B,0,0,0,3626dc4dfe6be41fabe0e408343470baba98ef36a39df40106d277feabc0bec9,0,0,0,0
+muse,event recall,r24,moving,raw,A,C,0,0,0,3194967a95b56a8a5cd024c1e42f31850dd81e72eebc5126a30bb74bf406be9f,0,0,0,0
+muse,change detection,r29,moving,raw,A,B,0,0,0,4939cc7608e9ab8587130def82dd33c7ece7081a6a22f2c70368649654e2a90c,0,0,0,0
+muse,collision,r02,stationary,reset,C,B,0,0,0,3e62cdbd25a184793bf1286d8efacd7d5781f02258386d6f59b32f08f09ca5e0,0,0,0,0
+muse,collision,r07,moving,reset,C,A,0,0,0,98f4659f014638d6463fa4b9b53f1e6625fe4da3af24ccaf74487d8da1ee7c8a,0,0,-1,0
+muse,sequencing,r17,stationary,reset,C,B,0,0,0,bd358fe90969394089f43a1f01a782e118ecbf9bb62eb39b610ea2be26112d8b,0,0,0,0
+muse,sequencing,r10,moving,uniform,C,B,0,0,0,d8eba6e97d1937717fd96394792144a0b469034aed58b1398745607d194d0bac,0,0,0,0
+muse,action counting,r15,stationary,uniform,A,B,0,0,0,5c1361d75241e9302678cb4e105ff15212b28ec6ea3ee019481c21edd66a3def,0,0,0,0
+muse,event recall,r20,stationary,uniform,A,B,0,0,0,72a099dddd926d93fdf47f0843d5f21bf7ee644c712abba7bb8ce74b9fd7ee3b,0,0,0,0
+muse,sequencing,r30,moving,uniform,A,B,0,0,0,4e665a0b2a9537c2bc0666eb929e768cea4f4c4d608dc9842a91fe4ce6e6642c,0,0,0,0
+muse,collision,r02,stationary,persistent,C,B,0,0,0,d0b5aabcec50189af5d1d4a9f26b5528b29d8923edb4924f1631dd6b59c42b1b,0,0,0,0
+muse,collision,r07,moving,persistent,C,A,0,0,0,84d6da1f418ab0d5ec21b037bb9b83ff091da78223308ba4ede9718552be2ced,0,0,-1,0
+muse,sequencing,r17,stationary,persistent,C,B,0,0,0,53e9482437a72a8363db1cb060497c04387e7c7716217cce909854cf16eb85e8,0,0,0,0
+muse,event recall,r27,stationary,persistent,C,B,0,0,0,e72e87f3bd4526c89a9d28ebd2eb61d73bf7d0097f668f14e266f05b4ca2f168,-1,-1,-1,-1
+muse,object permanence,r19,stationary,previous,C,B,0,0,0,252ff61baaa2fd7edd611c8c4f2f7db2f7fad355d6fff5f7c50d0cd4dcbd95ec,0,0,0,0
+muse,event recall,r24,moving,previous,A,C,0,0,0,89d98649aba135726849ee7bea68d6e9601473db550005532f5564c252e68e08,0,0,0,0
+muse,change detection,r29,moving,previous,A,B,0,0,0,521115bda8be3f0e746580ace5e847477442fa992cc8e52b84b334f19b97edfe,0,0,0,0
+muse,sequencing,r10,moving,raw,C,B,0,0,0,98b801565bc16fa950800cefa8b356009f7ed10d74436ef820b04ff53e4688a2,0,0,0,0
+muse,action counting,r15,stationary,raw,A,B,0,0,0,10f8cb5f73695af303b5e078c123ec1fca32d961986713098f80ca0595b8a6bd,0,0,0,0
+muse,event recall,r20,stationary,raw,A,B,0,0,0,2a3344dedca810451a9e0580cd8f9f1f21ac186fe4bdfb9ddb4c116faaa6e8dc,0,0,0,0
+muse,sequencing,r30,moving,raw,A,B,0,0,0,244046c65c23844f779805eb573de614aacf9dd684e6e27f6df4b75279ec5df4,0,0,0,0
+muse,action counting,r18,moving,reset,A,B,0,0,0,d73fb6f0d9b2b4e065da7e157756ef4d8e932b46ef846639947ca9f012c9cb79,0,0,0,0
+muse,sequencing,r23,stationary,reset,A,C,0,0,0,52eb65c0edd2dda88382fb17f446d4457c5c3f24d1c8c66c296e1e3cc6265026,0,0,0,0
+muse,object permanence,r28,moving,reset,A,B,0,0,0,65f41b0c57a337f48b3e2898aaf415b57cf6c77c7cf58564f1474c25c47f6b22,0,0,0,0
+muse,event recall,r33,moving,reset,C,B,0,0,0,7ca6025be77d51b977efa8a72532935542607e2bff65dd3d803c2f6ab9352714,-1,0,-1,-1
+muse,action counting,r01,moving,uniform,C,B,0,0,0,e0003f54611aed2fb145b127d68cc040d6426a70538e5595cbc347c4cd5fd2ce,0,0,0,0
+muse,collision,r06,stationary,uniform,A,B,0,0,0,395ab166c7521b2cc36159991b46510820aaa1456bd787d7b851a5ed91127215,0,0,0,0
+muse,object permanence,r11,moving,uniform,C,B,0,0,0,8730e57f6bd04389e7597db1ef3097906691ccfdbda440c2c6bb8783a2ec5d07,0,0,0,0
+muse,object permanence,r16,stationary,uniform,B,A,0,0,0,e46ea5ad2b45294e417fe6084a9f4058bebd3317686958f1c5614fac1d684cdc,0,0,0,0
+muse,action counting,r21,stationary,uniform,C,B,0,0,0,28f2a8bb7dc8636a0e9028026e3d2788be26928f562d7ceec2dff7adc7956d3a,0,0,0,0
+muse,collision,r26,moving,uniform,A,B,0,0,0,a02c309dc4483580d261b44bba13c2003e66bf6e95f9fcb17cca9bf5fd5514b7,0,0,0,0
+muse,action counting,r18,moving,persistent,A,B,0,0,0,40fc7b1d9595862aa36c21c7fef44f98879fa1ebcb3bd487e10274ecec5f4b98,0,0,0,0
+muse,sequencing,r23,stationary,persistent,A,B,0,0,0,251468e109467dd1576ac0fa53a63ab7a8af06eb3a4b778c4020bc20f6ff3a58,0,0,0,0
+muse,object permanence,r28,moving,persistent,A,B,0,0,0,926bb21d912b7b5cc8d78fc6a05b6752b240da203def46e8d39c9813bd74fb2d,0,0,0,0
+muse,sequencing,r10,moving,previous,C,B,0,0,0,d98934a094cbc838ea68ac634a5fcf761e95c8bfe887ed3ee34a933afc5423de,0,0,0,0
+muse,action counting,r15,stationary,previous,A,B,0,0,0,2f74a0cca887de7839f454751af2161c1171b71e19fe545dd32cbb1f338fd928,0,0,0,0
+muse,event recall,r20,stationary,previous,A,B,0,0,0,63b84d9ac6fb2cb61a5a24959a9cbd9445c0ecbf1163bc4e1d0054b10ca38811,0,0,0,0
+muse,sequencing,r30,moving,previous,A,B,0,0,0,51e85bcdfef42a170e634d7730eacba47becce42433dee1590075240b2a80fac,0,0,0,0
+muse,action counting,r01,moving,raw,C,B,0,0,0,687e4036490db03dc9539d90acac861aa838b73771a4b168d00bb86efb5d9cd1,0,0,0,0
+muse,collision,r06,stationary,raw,A,B,0,0,0,640739bae461f50ca6455fa632cf48cf95dbe0dcdb2a28974e0d11af1fe9282f,0,0,0,0
+muse,object permanence,r11,moving,raw,C,B,0,0,0,ab83e399182f977b69a88b92fc00dc7438c95025e9f47ad9bbf308e8ad7deaf1,0,0,0,0
+muse,object permanence,r16,stationary,raw,B,A,0,0,0,f4db79449df35177bddca4f584d9082a4aaee34fbf30f7afc318d1c8ada644a6,0,0,0,0
+muse,action counting,r21,stationary,raw,C,B,0,0,0,ddbf57b23ff7b51adb94b8d490950776b5f26fa6f461e32b421d22243446ded5,0,0,0,0
+muse,collision,r26,moving,raw,A,B,0,0,0,96ea65ec492809c93505bda71aef1fa24424c4989236baad07e953f871ffc0dd,0,0,0,0
+muse,object permanence,r19,stationary,reset,C,B,0,0,0,f319d4e69ac03e66dd9157890b7edd321d364a3f891bfe930d715247d2d75ee7,0,0,0,0
+muse,event recall,r24,moving,reset,A,C,0,0,0,70614d3507bd9a9f08c14a92dcdbabcb5dcaad9c73e279b2b8bf8055bc6356b3,0,0,0,0
+muse,change detection,r29,moving,reset,A,B,0,0,0,d9b0e00dc7eb11efc3ae9e45c71d58c5f284d9a21f91fdc5997da01661b97085,0,0,0,0
+muse,collision,r02,stationary,uniform,C,B,0,0,0,35a6a1a33cb5b9c7a121bc97688cdfa90656b138c6836c48f0f5bb7ae477055e,0,0,0,0
+muse,collision,r07,moving,uniform,C,A,0,0,0,38bbe0ff076d3b071d6499cae19a1205ca5391ccc9adcd19d68e0ea32ed2af3f,0,0,-1,0
+muse,sequencing,r17,stationary,uniform,C,B,0,0,0,92c8be90a97d3686680d17c20267ba25446e624b7c632bbddddfe1aa2f6926ad,0,0,0,0
+muse,collision,r14,moving,persistent,B,A,0,0,0,97bd08b4ce9438867eb2cbbbba4b9ca3b95598087daf0b4aa02f1b3ab5a40559,-1,-1,-1,-1
+muse,object permanence,r19,stationary,persistent,C,B,0,0,0,5cef23e9d9e0a48532da014abc5d296ccf2c9dd5f9918d13190a454146a1cf96,0,0,0,0
+muse,event recall,r24,moving,persistent,A,C,0,0,0,572dac778e11f82b27dad3a3ed7926aca374223cff30fdb67427e2fae78ac302,0,0,0,0
+muse,change detection,r29,moving,persistent,A,B,0,0,0,a7c81007f0bf1bb5adf83ebc04b1e2a49c179a00c5b0b1f9ae7543454fcfea5d,0,0,0,0
+muse,action counting,r01,moving,previous,C,B,0,0,0,d8dc3ede597b8c4a7153c6a330d735ce73f384f3089383ccb7eff418920402cc,0,0,0,0
+muse,collision,r06,stationary,previous,A,B,0,0,0,84803787a1b25a6530ce413ef90861ef5dfd81cf69b5c015faa7b5cfebef7fc9,0,0,0,0
+muse,object permanence,r11,moving,previous,C,B,0,0,0,c57d5320b8986b772c132c4287ffb69d050eabcd43b54143ed55b58aa0edb6dd,0,0,0,0
+muse,object permanence,r16,stationary,previous,B,A,0,0,0,81bc33ffffcf773eccad0a14d90bbdce5f6fa848ead9580af1319c419907da8b,0,0,0,0
+muse,action counting,r21,stationary,previous,C,B,0,0,0,b029156dad83f04b9ce82bbf4373020137c0a4044c3b8b7ee9e2ef5a4c6d1c3a,0,0,0,0
+muse,collision,r26,moving,previous,A,B,0,0,0,58b722350c502582bce02399bba72c021bf868b879f0ab2ccdf584b23795b1be,0,0,0,0
+muse,collision,r02,stationary,raw,C,B,0,0,0,f9bf017e07c08cea47a74d665eb51e7fc86d358b1d840c48431b441c00d09d12,0,0,0,0
+muse,sequencing,r17,stationary,raw,C,B,0,0,0,5a06a1a5f5a53ff90f4e3ed2a7687959f2448176f8cdb15a6e9f410e4d18ca8f,0,0,0,0
+muse,sequencing,r10,moving,reset,C,B,0,0,0,60e83ad66e89eac73d9409273c120112a622248af713419bf4e41558baef471e,0,0,0,0
+muse,action counting,r15,stationary,reset,A,B,0,0,0,288214e4e91b044fc936257a890a2c675684209cb4e670e1b7cbe3026e58a605,0,0,0,0
+muse,event recall,r20,stationary,reset,A,B,0,0,0,9aeed0649af42feb9418f6b74eff5d5a3caed87ec6808d719bbc68a7af6e5d9e,0,0,0,0
+muse,sequencing,r30,moving,reset,A,B,0,0,0,7018257b705289015cd85a501263e7faa5c337c593e4f56934b1e30cf193a68a,0,0,0,0
+muse,action counting,r18,moving,uniform,A,B,0,0,0,3e3abc4e51a91c5985abcf6a4ce96d4516b59cfcca6ea08bbe6d4d60e0907d6a,0,0,0,0
+muse,sequencing,r23,stationary,uniform,A,B,0,0,0,536be119934f30acd74050a640096d00cc00e4963d2db43a779adb69f71538b3,0,0,0,0
+muse,object permanence,r28,moving,uniform,A,B,0,0,0,7cf99d33a89581980803ec111fb9127a3d3e1b9b1c139d246f58b63584eca4b1,0,0,0,0
+muse,sequencing,r10,moving,persistent,C,B,0,0,0,9953671bc9a13af1d07cbd4d379d9af82b2309a28d29366f899cfaec6dfbf2e7,0,0,0,0
+muse,action counting,r15,stationary,persistent,A,B,0,0,0,b577352b8dfb0d8ffce6a4de4168d329c57908354763ed82e37f8c690bfa24e7,0,0,0,0
+muse,event recall,r20,stationary,persistent,A,B,0,0,0,d0142989cf00440b26a5a05836abe8ce621f7866024265cfa13b4781bbeddfea,0,0,0,0
+muse,sequencing,r30,moving,persistent,A,B,0,0,0,0d7d84d6dedfc9a47561fdfc4f316b7d92367d560f52947f3435c47acb5c06c3,0,0,0,0
+muse,collision,r02,stationary,previous,C,B,0,0,0,bfbe673f403eb2d1f7c2b245952d8bbb3a4db3032980dad9a152f093e22d852d,0,0,0,0
+muse,collision,r07,moving,previous,C,A,0,0,0,58a0821a65f1a7c0651811ddcce4f641fd61b5c5ee1b7aecb9d955b5b760da09,0,0,-1,0
+muse,sequencing,r17,stationary,previous,C,B,0,0,0,e4cc747a4db9e657b477c69e57f92b9f87f465e01f8218ed2210f813ab3dd148,0,0,0,0
+muse,action counting,r18,moving,raw,A,B,0,0,0,a3c0015fcf6748f9f35ccfd73800e6dbf6ea37c18cb8d46d4cfcc228e731a63f,0,0,0,0
+muse,sequencing,r23,stationary,raw,A,B,0,0,0,1b15395f571841480f199927702e6314c4e2fd6357b4dddd7e2d0fa48efbf354,0,0,0,0
+muse,object permanence,r28,moving,raw,A,B,0,0,0,f192e8d042cd5fb7afbf0fff66349665aaddc3501dbe0b3e0211762c1b013959,0,0,0,0
+muse,action counting,r01,moving,reset,C,B,0,0,0,dc8084a1c71dabd4b278407b89cccf37e4ad8737234afb0e77593dd9bf81f171,0,0,0,0
+muse,collision,r06,stationary,reset,A,B,0,0,0,1b267fd83ff1b70e6150e1bde6fc902046921569da85bbe2c839eb8041496fda,0,0,0,0
+muse,object permanence,r11,moving,reset,C,B,0,0,0,c68a5b628e5e8cd27986fa884306892e1de4de1001f5303c69cfcef2e62b46e6,0,0,0,0
+muse,object permanence,r16,stationary,reset,B,A,0,0,0,512a6eaa2cd37431be45c0388c10db2b0b37f1e0a302881d1ce7d4d57dd69ec1,0,0,0,0
+muse,action counting,r21,stationary,reset,C,B,0,0,0,73de795dec6a0b2206eb85b8c21f975264fee6e37e376b7382286965e0941782,0,0,0,0
+muse,collision,r26,moving,reset,A,B,0,0,0,a093c2cfb6b00b4b4632e6da42a4a05332f8e3ada6e5edeea3525e3bfbc44018,0,0,0,0
+muse,object permanence,r19,stationary,uniform,C,B,0,0,0,2a383aca64daa3d9633141fbc72edde0d23ccab56ef9067f8177aa6cacb97623,0,0,0,0
+muse,event recall,r24,moving,uniform,A,C,0,0,0,5cdf4112fdc055a7ecd0c88c6f05fca08b124cf39faa8534e586fdbdc3d364fc,0,0,0,0
+muse,change detection,r29,moving,uniform,A,B,0,0,0,e2dd69cff735d6394d2784c6cbe00338c8a8959ad5871cc1c7cb0d2d7d50a4f2,0,0,0,0

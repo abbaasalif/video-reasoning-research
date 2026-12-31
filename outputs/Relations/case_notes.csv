@@ -1,0 +1,27 @@
+pattern,description,cases,eligible,recordings,example,source,probe,id,mode,field,request,first,second,v1,v2,truth,tok_id,tok_row,tok_letter,tok_given_id,tok_given_row,tok_given_letter,tok_recipe,op_field,op_dir,op_a,op_b,result,binding,components
+format,The three direct codes select different answers,2813,3456,144,Explore.html#R001/forward/start/min/row,video_5109,row,R001,forward,start,min,Z,M,62,436,Z,M,2,A,Z,2,B,Z,start,min,S,Z,Z,distractor,110
+named,A supplied name fixes the ID,650,3456,137,Explore.html#R001/forward/start/min/given_id,video_5109,given_id,R001,forward,start,min,Z,M,62,436,Z,M,2,A,Z,2,B,Z,start,min,S,Z,Z,distractor,110
+named_wrong,The ID still fails with the winning name supplied,934,3456,137,Explore.html#R001/forward/length/min/given_id,video_5109,given_id,R001,forward,length,min,Z,M,285,102,M,Z,2,A,Z,2,B,Z,length,min,Z,Z,INVALID,duplicate,110
+named_mixed,Reporting a supplied name varies by answer format,2677,3456,144,Explore.html#R001/forward/start/max/given_letter,video_5109,given_letter,R001,forward,start,max,Z,M,62,436,M,Z,2,B,M,2,B,Z,length,max,Z,Z,INVALID,duplicate,010
+three,"All three direct answers miss, all three supplied answers pass",19,3456,12,Explore.html#R004/renamed/count/min/given_id,video_3260,given_id,R004,renamed,count,min,L,Z,3,1,Z,L,3,B,Z,1,A,L,count,min,L,L,INVALID,duplicate,110
+all_wrong,Three direct answers select the same wrong result,266,3456,74,Explore.html#R001/forward/start/max/letter,video_5109,letter,R001,forward,start,max,Z,M,62,436,M,Z,2,B,M,2,B,Z,length,max,Z,Z,INVALID,duplicate,010
+recipe_miss,The ID fails even with the correct operation supplied,1576,3456,144,Explore.html#R001/forward/start/max/recipe,video_5109,recipe,R001,forward,start,max,Z,M,62,436,M,Z,2,B,M,2,B,Z,length,max,Z,Z,INVALID,duplicate,010
+recipe_fix,The operation alone fixes the ID,283,3456,109,Explore.html#R001/forward/start/min/recipe,video_5109,recipe,R001,forward,start,min,Z,M,62,436,Z,M,2,A,Z,2,B,Z,start,min,S,Z,Z,distractor,110
+off_pair,The direct ID selects the extra action,15,3456,7,Explore.html#R013/forward/start/max/id,video_1105,id,R013,forward,start,max,D,K,364,121,D,H,2,B,D,2,B,K,length,max,K,H,H,distractor,010
+false_tie,The direct ID incorrectly claims a tie,0,3456,0,,,id,,,,,,,,,,,,,,,,,,,,,,,
+exact_fail,The program is exact and the direct ID is wrong,342,3456,111,Explore.html#R001/renamed/count/min/id,video_5109,id,R001,renamed,count,min,M,Z,5,1,Z,M,X,A,Z,2,B,Z,count,min,M,Z,Z,ordered,111
+coincidence,An incorrect program returns the right result,80,3456,55,Explore.html#R001/forward/start/min/input1,video_5109,input1,R001,forward,start,min,Z,M,62,436,Z,M,2,A,Z,2,B,Z,start,min,S,Z,Z,distractor,110
+field,The field alone is wrong in the selected program,94,3456,61,Explore.html#R005/forward/start/max/field,video_7866,field,R005,forward,start,max,L,J,0,72,J,L,2,B,J,2,B,L,length,max,L,J,J,ordered,011
+operator,The min or max choice alone is wrong,0,3456,0,,,operator,,,,,,,,,,,,,,,,,,,,,,,
+pair,Only the IDs are wrong in the selected program,2024,3456,144,Explore.html#R001/forward/start/min/input1,video_5109,input1,R001,forward,start,min,Z,M,62,436,Z,M,2,A,Z,2,B,Z,start,min,S,Z,Z,distractor,110
+duplicate,The selected program repeats an ID,2527,3456,144,Explore.html#R001/forward/start/max/input2,video_5109,input2,R001,forward,start,max,Z,M,62,436,M,Z,2,B,M,2,B,Z,length,max,Z,Z,INVALID,duplicate,010
+distractor,The selected program includes the extra action,93,3456,26,Explore.html#R001/forward/start/min/input1,video_5109,input1,R001,forward,start,min,Z,M,62,436,Z,M,2,A,Z,2,B,Z,start,min,S,Z,Z,distractor,110
+direct_win,The direct ID is right and execution fails,1449,3456,144,Explore.html#R001/forward/length/max/id,video_5109,id,R001,forward,length,max,Z,M,285,102,Z,Z,2,A,Z,2,B,Z,length,max,Z,Z,INVALID,duplicate,110
+fixed,Execution is right and the direct ID fails,372,3456,117,Explore.html#R001/forward/start/min/id,video_5109,id,R001,forward,start,min,Z,M,62,436,Z,M,2,A,Z,2,B,Z,start,min,S,Z,Z,distractor,110
+top_tie,Direct ID scores tie at the top,122,3456,70,Explore.html#R001/forward/start/min/id,video_5109,id,R001,forward,start,min,Z,M,62,436,Z,M,2,A,Z,2,B,Z,start,min,S,Z,Z,distractor,110
+stable,The direct ID follows a changed label correctly,298,864,130,Explore.html#R001/renamed/length/max/id,video_5109,id,R001,renamed,length,max,M,Z,285,102,M,M,2,A,M,2,B,M,length,max,M,Z,M,ordered,111
+same_token,The ID stays fixed as the correct ID changes,358,864,125,Explore.html#R001/renamed/start/min/id,video_5109,id,R001,renamed,start,min,M,Z,62,436,M,M,2,B,M,2,B,M,start,min,M,M,INVALID,duplicate,110
+reverse,The start winner changes on reversal and the chosen action stays fixed,224,288,138,Explore.html#R001/reverse/start/min/id,video_5109,id,R001,reverse,start,min,Z,M,247,77,M,M,1,A,M,2,C,M,start,min,M,M,INVALID,duplicate,110
+opposite,The direct ID is the same on both opposite questions,1087,1728,144,Explore.html#R001/forward/length/min/id,video_5109,id,R001,forward,length,min,Z,M,285,102,M,Z,2,A,Z,2,B,Z,length,min,Z,Z,INVALID,duplicate,110
+decoy,The model follows the deliberately wrong supplied title,1151,1728,144,Explore.html#R001/forward/start/min/wrong_id,video_5109,wrong_id,R001,forward,start,min,Z,M,62,436,Z,M,2,A,Z,2,B,Z,start,min,S,Z,Z,distractor,110
+missed_equality,A real equal count is missed,576,576,144,Explore.html#R001/tie/count/min/id,video_5109,id,R001,tie,count,min,M,S,1,1,X,S,X,A,S,X,B,S,count,min,S,S,INVALID,duplicate,110

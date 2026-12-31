@@ -1,0 +1,34 @@
+﻿field,label,questions,clips,n,uniform,blind,even,active,swap
+area,semantics,28,20,280,190,190,191,191,194
+area,physics,20,15,200,109,112,114,113,112
+area,abstraction,13,12,130,68,67,63,64,63
+area,memory,3,3,30,15,19,19,19,15
+reasoning,descriptive,47,31,470,295,295,298,299,295
+reasoning,explanatory,13,12,130,65,72,69,69,68
+reasoning,predictive,2,2,20,10,9,7,7,7
+reasoning,counterfactual,2,2,20,12,12,13,12,14
+tag,action recognition,12,11,120,86,86,87,87,85
+tag,motion,11,9,110,66,66,68,65,63
+tag,place recognition,9,9,90,66,66,67,67,70
+tag,spatial relations,8,7,80,32,37,36,36,37
+tag,task completion,7,6,70,41,43,41,41,41
+tag,object counting,7,7,70,39,38,37,42,39
+tag,distractor object,7,7,70,53,52,52,54,53
+tag,distractor action,7,6,70,56,54,54,56,55
+tag,object recognition,6,5,60,35,37,34,32,32
+tag,state recognition,6,4,60,25,28,27,30,28
+tag,sequencing,5,5,50,21,21,25,24,21
+tag,adversarial action,5,5,50,32,34,34,32,33
+tag,change detection,4,2,40,16,21,19,23,19
+tag,action counting,3,3,30,16,19,14,13,15
+tag,containment,3,3,30,22,18,20,21,20
+tag,general knowledge,2,1,20,12,11,10,12,11
+tag,pattern discovery,2,2,20,10,9,7,7,7
+tag,pattern breaking,1,1,10,1,0,2,1,0
+tag,material,1,1,10,7,7,7,7,8
+tag,occlusion,1,1,10,4,4,4,4,4
+tag,object permanence,1,1,10,4,4,4,4,4
+tag,event counting,1,1,10,6,6,6,5,6
+tag,object attributes,1,1,10,6,6,6,5,6
+tag,part recognition,1,1,10,4,3,3,3,3
+tag,feature matching,1,1,10,4,3,3,3,3

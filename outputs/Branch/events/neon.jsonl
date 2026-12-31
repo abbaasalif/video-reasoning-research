@@ -1,0 +1,3 @@
+{"utc": "2026-12-28T16:50:24.519530+00:00", "tag": "v17y  guided", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-28T16:50:38.614755+00:00", "tag": "v17y  guided", "status": 0, "reason": "ReadTimeout", "attempt": 2}
+{"utc": "2026-12-28T17:00:25.601611+00:00", "tag": "v42x  legacy", "status": 0, "reason": "ReadTimeout", "attempt": 1}

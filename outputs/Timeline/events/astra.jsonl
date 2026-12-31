@@ -1,0 +1,2 @@
+{"utc": "2026-12-26T03:01:30.998870+00:00", "tag": "S08F-after S08F ordered", "status": 429, "reason": "insufficient_quota", "attempt": 1}
+{"utc": "2026-12-26T04:13:32.443392+00:00", "tag": "S01R-between S01R ordered", "status": 429, "reason": "insufficient_quota", "attempt": 1}

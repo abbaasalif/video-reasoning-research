@@ -1,0 +1,374 @@
+{
+ "v100": {
+  "family": "keyboard",
+  "source": "videos/self_recorded/keyboard/0006_pt1.mp4",
+  "question": "What word was typed on the keyboard?\n\n(A) acrylate\n(B) airedale\n(C) airplane\n(D) warplane",
+  "answer": "C",
+  "complexity": [
+   "symbolic_decoding",
+   "action_ambiguity"
+  ],
+  "choices": [
+   "acrylate",
+   "airedale",
+   "airplane",
+   "warplane"
+  ]
+ },
+ "v101": {
+  "family": "morse",
+  "source": "videos/self_recorded/morse/0004_pt1.mp4",
+  "question": "What text message is encoded by the Morse light flashes? Use this Morse mapping: A=.-, B=-..., C=-.-., D=-.., E=., F=..-., G=--., H=...., I=.., J=.---, K=-.-, L=.-.., M=--, N=-., O=---, P=.--., Q=--.-, R=.-., S=..., T=-, U=..-, V=...-, W=.--, X=-..-, Y=-.--, Z=--.., 0=-----, 1=.----, 2=..---, 3=...--, 4=....-, 5=....., 6=-...., 7=--..., 8=---.., 9=----., .=.-.-.-, ,=--..--, ?=..--.., '=.----., !=-.-.--, /=-..-., (=-.--., )=-.--.-, &=.-..., :=---..., ;=-.-.-., ==-...-, +=.-.-., -=-....-, _=..--.-, \"=.-..-., $=...-..-, @=.--.-.\n\n(A) BIGHT\n(B) DIGHT\n(C) LIGHT\n(D) EIGHT",
+  "answer": "C",
+  "complexity": [
+   "symbolic_decoding"
+  ],
+  "choices": [
+   "BIGHT",
+   "DIGHT",
+   "LIGHT",
+   "EIGHT"
+  ]
+ },
+ "v102": {
+  "family": "keyboard",
+  "source": "videos/self_recorded/keyboard/0007_pt1.mp4",
+  "question": "What word was typed on the keyboard?\n\n(A) monitor\n(B) donator\n(C) genitor\n(D) ignitor",
+  "answer": "A",
+  "complexity": [
+   "symbolic_decoding",
+   "action_ambiguity"
+  ],
+  "choices": [
+   "monitor",
+   "donator",
+   "genitor",
+   "ignitor"
+  ]
+ },
+ "v103": {
+  "family": "morse",
+  "source": "videos/self_recorded/morse/0010_pt1.mp4",
+  "question": "What text message is encoded by the Morse light flashes? Use this Morse mapping: A=.-, B=-..., C=-.-., D=-.., E=., F=..-., G=--., H=...., I=.., J=.---, K=-.-, L=.-.., M=--, N=-., O=---, P=.--., Q=--.-, R=.-., S=..., T=-, U=..-, V=...-, W=.--, X=-..-, Y=-.--, Z=--.., 0=-----, 1=.----, 2=..---, 3=...--, 4=....-, 5=....., 6=-...., 7=--..., 8=---.., 9=----., .=.-.-.-, ,=--..--, ?=..--.., '=.----., !=-.-.--, /=-..-., (=-.--., )=-.--.-, &=.-..., :=---..., ;=-.-.-., ==-...-, +=.-.-., -=-....-, _=..--.-, \"=.-..-., $=...-..-, @=.--.-.\n\n(A) COFFER\n(B) COFFEE\n(C) COFFLE\n(D) COFFEA",
+  "answer": "B",
+  "complexity": [
+   "symbolic_decoding"
+  ],
+  "choices": [
+   "COFFER",
+   "COFFEE",
+   "COFFLE",
+   "COFFEA"
+  ]
+ },
+ "v104": {
+  "family": "cup_stacking",
+  "source": "videos/self_recorded/cup_stacking/0002_pt1.mp4",
+  "question": "What animal is drawn on the cup that is 1st from the bottom?\n\n(A) tiger\n(B) lion\n(C) hippo\n(D) giraffe",
+  "answer": "B",
+  "complexity": [
+   "occlusion"
+  ],
+  "choices": [
+   "tiger",
+   "lion",
+   "hippo",
+   "giraffe"
+  ]
+ },
+ "v105": {
+  "family": "cup_stacking",
+  "source": "videos/self_recorded/cup_stacking/0008_pt1.mp4",
+  "question": "What animal is drawn on the cup that is 7th from the bottom?\n\n(A) hippo\n(B) zebra\n(C) giraffe\n(D) tiger",
+  "answer": "A",
+  "complexity": [
+   "occlusion"
+  ],
+  "choices": [
+   "hippo",
+   "zebra",
+   "giraffe",
+   "tiger"
+  ]
+ },
+ "v106": {
+  "family": "numberpad",
+  "source": "videos/self_recorded/numberpad/0010_pt1.mp4",
+  "question": "Which two numbers on the number pad were not pressed? Answer with two numbers separated by a comma.\n\n(A) 2,3\n(B) 0,4\n(C) 2,4\n(D) 1,4",
+  "answer": "C",
+  "complexity": [
+   "action_ambiguity",
+   "symbolic_decoding"
+  ],
+  "choices": [
+   "2,3",
+   "0,4",
+   "2,4",
+   "1,4"
+  ]
+ },
+ "v107": {
+  "family": "funnel_ball",
+  "source": "videos/synthetic/funnel_ball/0010_pt1.mp4",
+  "question": "Balls are indexed left-to-right in the last frame before any release from `ball_1` through `ball_6`. Which ball took the longest time to fall through the hole after its own release?\n\n(A) ball_5\n(B) ball_1\n(C) ball_6\n(D) ball_2",
+  "answer": "B",
+  "complexity": [
+   "multi_entity_attribution",
+   "homogeneity"
+  ],
+  "choices": [
+   "ball_5",
+   "ball_1",
+   "ball_6",
+   "ball_2"
+  ]
+ },
+ "v108": {
+  "family": "funnel_ball",
+  "source": "videos/synthetic/funnel_ball/0038_pt1.mp4",
+  "question": "Balls are indexed left-to-right in the last frame before any release from `ball_1` through `ball_6`. Which ball took the longest time to fall through the hole after its own release?\n\n(A) ball_4\n(B) ball_6\n(C) ball_1\n(D) ball_5",
+  "answer": "D",
+  "complexity": [
+   "multi_entity_attribution",
+   "homogeneity"
+  ],
+  "choices": [
+   "ball_4",
+   "ball_6",
+   "ball_1",
+   "ball_5"
+  ]
+ },
+ "v109": {
+  "family": "cup_stacking",
+  "source": "videos/self_recorded/cup_stacking/0001_pt1.mp4",
+  "question": "What animal is drawn on the cup that is 1st from the bottom?\n\n(A) alligator\n(B) monkey\n(C) tiger\n(D) hippo",
+  "answer": "C",
+  "complexity": [
+   "occlusion"
+  ],
+  "choices": [
+   "alligator",
+   "monkey",
+   "tiger",
+   "hippo"
+  ]
+ },
+ "v110": {
+  "family": "shuffle_puzzle",
+  "source": "videos/synthetic/shuffle_puzzle/0005_pt1.mp4",
+  "question": "Where is the letter C tile located on the 3x3 board? Please answer in 'Row x, Column y' format, where x and y start from 1 (x=1, y=1 is the top-left corner).\n\n(A) Row 1, Column 3\n(B) Row 1, Column 1\n(C) Row 2, Column 3\n(D) Row 1, Column 2",
+  "answer": "A",
+  "complexity": [
+   "homogeneity"
+  ],
+  "choices": [
+   "Row 1, Column 3",
+   "Row 1, Column 1",
+   "Row 2, Column 3",
+   "Row 1, Column 2"
+  ]
+ },
+ "v111": {
+  "family": "cup_stacking",
+  "source": "videos/self_recorded/cup_stacking/0005_pt1.mp4",
+  "question": "What animal is drawn on the cup that is 1st from the bottom?\n\n(A) giraffe\n(B) hippo\n(C) lion\n(D) monkey",
+  "answer": "D",
+  "complexity": [
+   "occlusion"
+  ],
+  "choices": [
+   "giraffe",
+   "hippo",
+   "lion",
+   "monkey"
+  ]
+ },
+ "v112": {
+  "family": "funnel_ball",
+  "source": "videos/synthetic/funnel_ball/0020_pt1.mp4",
+  "question": "Balls are indexed left-to-right in the last frame before any release from `ball_1` through `ball_6`. Which ball took the longest time to fall through the hole after its own release?\n\n(A) ball_3\n(B) ball_2\n(C) ball_1\n(D) ball_4",
+  "answer": "C",
+  "complexity": [
+   "multi_entity_attribution",
+   "homogeneity"
+  ],
+  "choices": [
+   "ball_3",
+   "ball_2",
+   "ball_1",
+   "ball_4"
+  ]
+ },
+ "v113": {
+  "family": "funnel_ball",
+  "source": "videos/synthetic/funnel_ball/0014_pt1.mp4",
+  "question": "Balls are indexed left-to-right in the last frame before any release from `ball_1` through `ball_6`. Which ball took the longest time to fall through the hole after its own release?\n\n(A) ball_2\n(B) ball_5\n(C) ball_6\n(D) ball_3",
+  "answer": "A",
+  "complexity": [
+   "multi_entity_attribution",
+   "homogeneity"
+  ],
+  "choices": [
+   "ball_2",
+   "ball_5",
+   "ball_6",
+   "ball_3"
+  ]
+ },
+ "v114": {
+  "family": "keyboard",
+  "source": "videos/self_recorded/keyboard/0005_pt1.mp4",
+  "question": "What word was typed on the keyboard?\n\n(A) spaniard\n(B) standard\n(C) staggard\n(D) standage",
+  "answer": "B",
+  "complexity": [
+   "symbolic_decoding",
+   "action_ambiguity"
+  ],
+  "choices": [
+   "spaniard",
+   "standard",
+   "staggard",
+   "standage"
+  ]
+ },
+ "v115": {
+  "family": "numberpad",
+  "source": "videos/self_recorded/numberpad/0006_pt1.mp4",
+  "question": "Which two numbers on the number pad were not pressed? Answer with two numbers separated by a comma.\n\n(A) 0,8\n(B) 1,2\n(C) 1,3\n(D) 1,8",
+  "answer": "D",
+  "complexity": [
+   "action_ambiguity",
+   "symbolic_decoding"
+  ],
+  "choices": [
+   "0,8",
+   "1,2",
+   "1,3",
+   "1,8"
+  ]
+ },
+ "v116": {
+  "family": "shuffle_puzzle",
+  "source": "videos/synthetic/shuffle_puzzle/0016_pt1.mp4",
+  "question": "Where is the letter F tile located on the 3x3 board? Please answer in 'Row x, Column y' format, where x and y start from 1 (x=1, y=1 is the top-left corner).\n\n(A) Row 2, Column 2\n(B) Row 3, Column 3\n(C) Row 2, Column 1\n(D) Row 2, Column 3",
+  "answer": "D",
+  "complexity": [
+   "homogeneity"
+  ],
+  "choices": [
+   "Row 2, Column 2",
+   "Row 3, Column 3",
+   "Row 2, Column 1",
+   "Row 2, Column 3"
+  ]
+ },
+ "v117": {
+  "family": "morse",
+  "source": "videos/self_recorded/morse/0006_pt1.mp4",
+  "question": "What text message is encoded by the Morse light flashes? Use this Morse mapping: A=.-, B=-..., C=-.-., D=-.., E=., F=..-., G=--., H=...., I=.., J=.---, K=-.-, L=.-.., M=--, N=-., O=---, P=.--., Q=--.-, R=.-., S=..., T=-, U=..-, V=...-, W=.--, X=-..-, Y=-.--, Z=--.., 0=-----, 1=.----, 2=..---, 3=...--, 4=....-, 5=....., 6=-...., 7=--..., 8=---.., 9=----., .=.-.-.-, ,=--..--, ?=..--.., '=.----., !=-.-.--, /=-..-., (=-.--., )=-.--.-, &=.-..., :=---..., ;=-.-.-., ==-...-, +=.-.-., -=-....-, _=..--.-, \"=.-..-., $=...-..-, @=.--.-.\n\n(A) CAPTOR\n(B) LAWTON\n(C) LACTOL\n(D) LAPTOP",
+  "answer": "D",
+  "complexity": [
+   "symbolic_decoding"
+  ],
+  "choices": [
+   "CAPTOR",
+   "LAWTON",
+   "LACTOL",
+   "LAPTOP"
+  ]
+ },
+ "v118": {
+  "family": "keyboard",
+  "source": "videos/self_recorded/keyboard/0009_pt1.mp4",
+  "question": "What word was typed on the keyboard?\n\n(A) chinking\n(B) bricking\n(C) blinking\n(D) drinking",
+  "answer": "D",
+  "complexity": [
+   "symbolic_decoding",
+   "action_ambiguity"
+  ],
+  "choices": [
+   "chinking",
+   "bricking",
+   "blinking",
+   "drinking"
+  ]
+ },
+ "v119": {
+  "family": "numberpad",
+  "source": "videos/self_recorded/numberpad/0001_pt1.mp4",
+  "question": "Which two numbers on the number pad were not pressed? Answer with two numbers separated by a comma.\n\n(A) 5,7\n(B) 0,7\n(C) 1,7\n(D) 2,7",
+  "answer": "A",
+  "complexity": [
+   "action_ambiguity",
+   "symbolic_decoding"
+  ],
+  "choices": [
+   "5,7",
+   "0,7",
+   "1,7",
+   "2,7"
+  ]
+ },
+ "v120": {
+  "family": "numberpad",
+  "source": "videos/self_recorded/numberpad/0007_pt1.mp4",
+  "question": "Which two numbers on the number pad were not pressed? Answer with two numbers separated by a comma.\n\n(A) 0,9\n(B) 2,9\n(C) 1,9\n(D) 2,3",
+  "answer": "B",
+  "complexity": [
+   "action_ambiguity",
+   "symbolic_decoding"
+  ],
+  "choices": [
+   "0,9",
+   "2,9",
+   "1,9",
+   "2,3"
+  ]
+ },
+ "v121": {
+  "family": "shuffle_puzzle",
+  "source": "videos/synthetic/shuffle_puzzle/0018_pt1.mp4",
+  "question": "Where is the letter C tile located on the 3x3 board? Please answer in 'Row x, Column y' format, where x and y start from 1 (x=1, y=1 is the top-left corner).\n\n(A) Row 2, Column 3\n(B) Row 1, Column 3\n(C) Row 1, Column 2\n(D) Row 3, Column 3",
+  "answer": "B",
+  "complexity": [
+   "homogeneity"
+  ],
+  "choices": [
+   "Row 2, Column 3",
+   "Row 1, Column 3",
+   "Row 1, Column 2",
+   "Row 3, Column 3"
+  ]
+ },
+ "v122": {
+  "family": "shuffle_puzzle",
+  "source": "videos/synthetic/shuffle_puzzle/0019_pt1.mp4",
+  "question": "Where is the letter H tile located on the 3x3 board? Please answer in 'Row x, Column y' format, where x and y start from 1 (x=1, y=1 is the top-left corner).\n\n(A) Row 2, Column 2\n(B) Row 1, Column 3\n(C) Row 2, Column 3\n(D) Row 3, Column 3",
+  "answer": "C",
+  "complexity": [
+   "homogeneity"
+  ],
+  "choices": [
+   "Row 2, Column 2",
+   "Row 1, Column 3",
+   "Row 2, Column 3",
+   "Row 3, Column 3"
+  ]
+ },
+ "v123": {
+  "family": "morse",
+  "source": "videos/self_recorded/morse/0001_pt1.mp4",
+  "question": "What text message is encoded by the Morse light flashes? Use this Morse mapping: A=.-, B=-..., C=-.-., D=-.., E=., F=..-., G=--., H=...., I=.., J=.---, K=-.-, L=.-.., M=--, N=-., O=---, P=.--., Q=--.-, R=.-., S=..., T=-, U=..-, V=...-, W=.--, X=-..-, Y=-.--, Z=--.., 0=-----, 1=.----, 2=..---, 3=...--, 4=....-, 5=....., 6=-...., 7=--..., 8=---.., 9=----., .=.-.-.-, ,=--..--, ?=..--.., '=.----., !=-.-.--, /=-..-., (=-.--., )=-.--.-, &=.-..., :=---..., ;=-.-.-., ==-...-, +=.-.-., -=-....-, _=..--.-, \"=.-..-., $=...-..-, @=.--.-.\n\n(A) APPLE\n(B) AMPLE\n(C) APPLY\n(D) ABELE",
+  "answer": "A",
+  "complexity": [
+   "symbolic_decoding"
+  ],
+  "choices": [
+   "APPLE",
+   "AMPLE",
+   "APPLY",
+   "ABELE"
+  ]
+ }
+}

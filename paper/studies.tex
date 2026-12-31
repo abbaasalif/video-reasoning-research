@@ -1,0 +1,654 @@
+\study{E01}{Replication}{Can four partial views make one picture?}{A reader sees only a corner of the picture at a time. If the corners together reveal everything, does the reader still need help?}
+\sub{What the reader saw}
+The generator made 32 pictures, each 384 pixels square. Eight contained words, eight contained made-up strings and sixteen contained shapes. In half the shape scenes some shapes crossed the borders between quarters. Each of four lossless frames uncovered a different quarter. Every other pixel was black. The order was top left, top right, bottom left and bottom right. In the video file each frame lasted half a second.
+\par
+\sub{Try one}
+M01 asks for the eight letters in SUNLIGHT. M03 uses KAVUNELY, which is hard to guess from a dictionary. M02 requires the pair 2,3 for two red circles and three blue squares. An object that straddles a border still counts once.
+\par
+\sub{What we changed}
+We compared the sequence with one partial view, a grid, an intact picture and repeated complete views. A short OpenCV program kept the brightest value at each location in each color channel. Because zero marked missing data and the picture stayed still, it recovered the source exactly. We also asked models to write code, and separately gave GPT a menu of operations we had written.
+\par
+\sub{What happened}
+Using the recovered still raised GPT-5.4 mini from 12 to 29 correct out of 32. Qwen2.5-VL rose from 15 to 29 and Qwen3-VL from 13 to 18. GPT scored 16 with a matched text menu and 32 with callable functions that included a color counter. The first short code response ended at the token limit. In the M01 strip test the retried program missed 110,592 pixels and the guided version missed none. Both failed when pixels were absent.
+\par
+\sub{Why we changed course}
+These were our own examples inspired by the Sequential Mosaic Test. GPT saw ordered images, Qwen also had a video path, Claude ran through a command-line client and Gemini saw grouped boards. The interfaces differed. We repeated the same scenes through direct provider interfaces in E02 before attributing differences to the models.
+\par
+\studysources{E01}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Replication/data/manifest.json}{manifest.json}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Replication/summary.csv}{summary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Replication/program_scores.csv}{program\_scores.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Replication/functions_trial.py}{functions\_trial.py}}
+\study{E02}{API-rerun}{Does the way we offer a tool matter?}{A model can name an operation in a sentence or select it from a formal list of functions. Would the choice of interface change its answer on exactly the same picture?}
+\sub{What stayed fixed}
+We reused every E01 picture and key. Claude Sonnet 4.6 and Gemini 3.5 Flash-Lite each received 416 scored trials over 32 cases and two coding requests. Gemini also received the 32 original two-second video files. We requested two frames per second. We could verify the decoded files locally, but could not see which frames the provider processed internally.
+\par
+\sub{Try one}
+Imagine a blue square that touches two quarters of M02's kind of picture. Counting blue fragments in each view and adding them can give two. Joining the views before counting can give one. A tool may do exactly what it was asked and still be the wrong one to choose.
+\par
+\sub{What we changed}
+For the matched comparison the instructions stayed the same. One version parsed the whole reply as a tool name. The other let the provider return a structured function call. The menu could combine pixels, put views in a grid, count connected colored regions after combining, or add per-frame counts. A fresh request received the selected result and answered the task. It could still misreport the result. Other optional and required variants used different instructions.
+\par
+\sub{What happened}
+Out of 32, Claude scored 12 on ordered pictures, 21 on recovered pictures, 21 with the matched text menu and 29 with registered tools. Gemini scored 11, 30, 32 and 32 in the same sequence. Gemini scored 12 on native video. Two access errors before the working setup produced no scored predictions. We retained the recorded calls and scored the returned answers under the saved parsing rules.
+\par
+\sub{Why we changed course}
+A more structured interface helped Claude on these tasks. Gemini had already reached the maximum with text selection. Both had access to operations tailored to the scenes. This tells us little about moving objects. The next generator varied how and when the picture appeared.
+\par
+\studysources{E02}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/API-rerun/README.md}{README.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/API-rerun/predictions.csv}{predictions.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/API-rerun/tools.csv}{tools.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/API-rerun/direct.py}{direct.py}}
+\study{E03}{Hard}{Could one frame give away the race?}{We wanted to make the pictures harder to assemble and test whether the reader could follow a change. We found an unintended shortcut in our first motion test.}
+\sub{What the reader saw}
+Four strings and four shape scenes each appeared under four schedules. A 16 by 16 grid of tiles was assigned at random to eight or sixteen frames. Each tile appeared once or twice. Those 32 static clips were separate from 16 unmasked motion clips. In the latter, two colored disks moved in separate lanes past a dashed line. Yellow objects distracted the reader. Seven readers saw the main panel.
+\par
+\sub{Try one}
+Which disk center crossed the line at horizontal position 128 first, red or blue? Reverse the exact sequence. If each disk crosses once and the crossings are distinct, the correct answer switches. A picture that takes the maximum over time looks identical in both directions.
+\par
+\sub{What broke}
+In all 16 original races the lower disk won when the disks started on the left. The upper one won from the right. A rule that only sees frame one could get all 16. This proves a shortcut existed. It cannot tell us whether a particular model used it.
+\par
+\sub{What we fixed}
+We added 16 clips with identical first and last pictures to their partners. We exchanged which color crossed first inside each clip. For each of eight paths we now required correct answers for both schedules, each shown forward and backward. The extra tests used saved original replies plus fresh replies for the new clips.
+\par
+\sub{What happened}
+On the original 48 cases Claude went from 8 correct on frames to 34 with guided tools. Qwen3-VL stayed at 8. On the stricter motion test using ordered frames, Muse Glimmer passed all four versions on 4 of 8 paths and GPT on 0 of 8. Even this control allows a well-chosen interior frame to help. The static recovery result survived. We needed a separate test of what recovery buys on real footage.
+\par
+\studysources{E03}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Hard/protocol.py}{protocol.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Hard/predictions.csv}{predictions.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Hard/twins.py}{twins.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Hard/control/summary.csv}{summary.csv}}
+\study{E04}{Integration}{Can nearby frames repair a real video?}{In moving-strip videos, different parts of a real scene become visible at different times. We tried to fill each missing strip from a close moment while keeping eight pictures for the reader.}
+\sub{Data and question}
+We used the supplied NExT-QA v3 variants. Of 200 questions across two files, 117 matched complete sources. Sorting by a fixed file and question rule gave 25 different videos from each file, with no video used twice. Only 11 of the 50 questions had the explicit temporal type TN. Others asked about causes, actions or descriptions. T01 asks what a baby did after throwing away a green cup. Five choices were possible. A sixth let the reader decline. That option was never the answer key.
+\par
+\sub{What the program did}
+For each of eight evenly spaced times, we looked up to 12 frames either way, also limited by time and anchor spacing. We estimated whether the black gaps ran across rows or columns. A strip qualified if more than 3.5 percent of its pixels were brighter than 16 on a 0 to 255 gray scale. We took the closest qualifying strip, preferring the earlier frame in a tie. With no match we retained the center strip. We also tried taking maximum values, selecting a denser window and matching supplied reference views.
+\par
+\sub{What happened}
+In the 256-strip condition, GPT went from 8 to 38 correct out of 50 and Qwen2.5-VL went from 24 to 38. When we reversed the repaired views and kept the original keys, they still scored 34 and 37. Those are agreements with the old keys. We had no fresh answers for the backward stories.
+\par
+\sub{What stayed uncertain}
+The repair used extra decoded pictures, including future pictures. A moving camera or black clothing can confuse it. Most importantly, recognizing a now visible object can improve the score without using order. We next tried recording events explicitly, and kept declines separate because the questions all had valid choices.
+\par
+\studysources{E04}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Integration/README.md}{README.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Integration/cases.csv}{cases.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Integration/harness.py}{harness.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Integration/reversal.csv}{reversal.csv}}
+\study{E05}{EventMemory}{Do written observations help?}{A short video can be hard to remember. We asked one reader to take notes, then let seven readers use those notes while looking at the same pictures as before.}
+\sub{Data and question}
+NExT-QA contributed 117 questions on 90 videos with the 256-strip treatment. Video-MME contributed 102 questions on 34 videos from the forward vertical, 128-strip, 24-repeat release. We used supplied questions, choices and keys. Earlier model answers stayed out of the prompts. A narrower set of 40 event questions had 36 asking about after and just four about before. Some asked for explanations as well as order. We also built 32 probes separate from the 219 original questions.
+\par
+\sub{What we changed}
+We restored 16 views and arranged them on one numbered sheet. GPT-5.4 mini described each view without seeing the question. Every reader received the board alone and the board with the notes in time order. For the event questions and probes we also selected relevant notes and tried reversing the notes. No reader heard the audio or saw subtitles.
+\par
+\sub{How we checked order}
+For a probe with a reference event and two alternatives, the program compared their estimated positions. The rule chose a side only when the alternatives fell on opposite sides of the reference. A tie or missing match sent the decision back to the memory response. Other controls removed the option to decline, gave only a location or gave Claude more room to finish.
+\par
+\sub{What happened}
+Seven readers times 219 questions gave 1,533 decisions per method. With notes the correct count fell from 739 to 605. Declines increased from 405 to 695. NExT-QA lost 144 correct answers and Video-MME gained 10. One difference across the full panel would hide that split.
+\par
+\sub{What we kept}
+The saved notes make individual errors easier to inspect. Adding every note by default hurt this comparison. We tried finding the relevant part of the clip and showing the reader more pictures there. A later fix to the command-line tool recognized explicit starts and ends. It earned no credit in this run.
+\par
+\studysources{E05}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/EventMemory/README.md}{README.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/EventMemory/memory.py}{memory.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/EventMemory/scores.csv}{scores.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/EventMemory/decisions.csv}{decisions.csv}}
+\study{E06}{Adaptive}{Is a close-up worth the extra pictures?}{If a question asks what happened after a cup was thrown, perhaps the reader needs more views just after the throw. We compared that idea with spending the same picture budget across the full clip.}
+\sub{What stayed fixed}
+We returned to the 40 original event questions on 36 clips. All seven readers saw the same choices. An initial board held 16 pictures. The main comparison gave the answering model 32 pictures in both conditions, with matching tile sizes. The search itself could read more. This was a development test on familiar clips.
+\par
+\sub{How the search worked}
+OpenCV reconstructed 128 times. GPT-5.4 mini saw 64 of them and the phrase after the direction word, without the answer options. It proposed a time. A second call saw 16 larger nearby views, without the first explanation, and checked the event. Both calls used the same model. An error in the first location could put the true event outside the second call's reach.
+\par
+\sub{How we spent the budget}
+For 26 visible events we used 32 consecutive samples. For 13 partial matches we spread the views over twice that span. One question referred to a boundary. We aimed to put the reference near picture 9 for after questions and picture 24 for before questions. This leaves more pictures on the side being asked about. The edges of a clip can force a shift.
+\par
+\sub{What happened}
+Out of 280 decisions, 16 pictures gave 122 correct, 32 spread evenly gave 128, and 32 chosen by the search gave 125. The difference against 32 even pictures was minus 1.07 percentage points. Repeatedly drawing whole clips gave a 95 percent interval from minus 6.56 to plus 5.02. Adding the verifier's note reduced the count to 89.
+\par
+\sub{What changed next}
+Starting from the 16-picture response and retrying skips gave 137 correct whether the second pass was even or focused. A retry itself mattered. Cutting the question into a short phrase could lose who performed the action. E07 kept the actor and global views.
+\par
+\studysources{E06}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Adaptive/README.md}{README.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Adaptive/search.py}{search.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Adaptive/retrieval.csv}{retrieval.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Adaptive/scores.csv}{scores.csv}}
+\study{E07}{Actor}{What if we follow the right person?}{A phrase such as ``puts it down'' can match several people. We tried preserving the subject of the question, following that subject locally and always keeping a view of the whole scene.}
+\sub{Where the pairs came from}
+We kept the 40 original questions and added 32 different clips with two new questions each. In M004 the reference is a moon surrounded by dark clouds. One question asks about the earlier image, a red disc behind white writing. Its partner asks about the later image, a bird on a bare branch. These are authored choices from sampled views. The marked positions are examples of events, not measured boundaries.
+\par
+\sub{How we controlled the direction mix}
+The 104 questions now covered 68 clips. The full set still had more after questions. We also compared a balanced set of 36 before and 36 after. Across twelve readers this gives 864 decisions per method. We report the original and newly written questions separately because they differ in difficulty and construction.
+\par
+\sub{What we changed}
+All methods kept 16 global views and varied the next 16. One used a second wide view of the clip. Others searched by phrase, used the actor in the question, or added a magnified view of a tracked region. A shared GPT locator proposed positions. OpenCV followed distinctive image corners forward and back, checked how well nearby points moved together and compared appearance. A failed track could end. A missing reference returned the wide views.
+\par
+\sub{What happened}
+Wide views scored 518 of 864 and the tracked version 520. The change was plus 0.2 points, with a 95 percent interval from minus 2.0 to plus 2.5. On the original 40 questions, accuracy rose from 49.8 to 51.7 percent. On the new 64 it fell from 64.7 to 63.5 percent.
+\par
+\sub{What stayed uncertain}
+The tracker could follow a nearby patch without following the right person. We had no independent identity check. Qwen4 answered more often when given a video file. E08 tested how much that changed the outcome.
+\par
+\studysources{E07}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Actor/annotations.psv}{annotations.psv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Actor/tracking.py}{tracking.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Actor/scores.csv}{scores.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Actor/Findings.md}{Findings.md}}
+\study{E08}{Pro}{Did video help Qwen4 reason or answer more often?}{We repeated the open-model evaluation on an NVIDIA L4. The aim was to check whether a change of input format could rescue skipped questions and what errors that would cost.}
+\sub{What we repeated}
+Six open checkpoints returned to E07's 104 questions. The clearest format comparison used Qwen4 35B-A3B. One input consisted of two chronological sheets of pictures. The other was a silent video made from 32 restored images at two frames per second. The choices and labels stayed the same. Sample times, image resolution, encoding and the instructions describing the input could all differ.
+\par
+\sub{How to read the retry}
+For each saved sheet response, keep an actual choice. If the reply declines or cannot be read, use the recorded video answer. We also replayed the reverse policy. Reuse of saved replies lets us work out what each policy would have done. It gives no new independent observations.
+\par
+\sub{What happened}
+Sheets yielded 36 correct, 6 wrong and 62 skipped out of 104. Video alone gave 62 correct, 15 wrong and 27 skipped. Switching to video gained 33 correct answers and lost 7. All 33 gains were on questions skipped on sheets. On the 36 questions attempted in both formats, sheets gave 32 correct and video 29. The model itself determines that subset.
+\par
+\sub{What a retry costs}
+Sheets followed by video on the 62 skips would use 166 calls. Those 62 extra calls gave 33 correct decisions, 8 wrong ones and 21 further skips. The final totals were 69 correct, 14 wrong and 21 skipped. Of 32 paired clips, sheets got both questions right on 6, video on 18 and the sheet-first policy on 21. Video first followed by sheets used 131 calls and gave 66 correct overall.
+\par
+\sub{What we learned}
+The better policy depends on the cost of an incorrect answer and an extra call. The gain in total correct answers came from covering more questions. Next we tested whether a model could write its own visual analysis when the task required precise event order.
+\par
+\studysources{E08}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Pro/models.csv}{models.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Pro/routing.csv}{routing.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Pro/routed_decisions.csv}{routed\_decisions.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Pro/routes.py}{routes.py}}
+\study{E09}{Order}{Could a model write the tracking code?}{So far we had supplied most of the image operations. We gave the reader a restricted Python environment with numerical tools and OpenCV. It had to decide what to measure and write the program itself.}
+\sub{What the reader saw}
+Each test had 12 motion schedules, each played both ways. Each clip had 20 frames at two per second. Four colored disks, distracting marks and missing rows, columns or tiles made detection hard. At a fixed gate there were six contacts and one flash. Which color crossed just before the flash and which just after? Both letters had to be right and in order.
+\par
+\sub{How we made it harder}
+A second test moved the gate, used ten contacts and three flashes, and hid 55 or 72 percent of the image by design. A narrow gap kept the indicator visible. Around the middle flash, skip the nearest crossing on each side and name the next one out. We tried direct viewing, model-written code with and without guidance, filling gaps, and adding the output of a tracker.
+\par
+\sub{What ran}
+We saved 3,957 of 4,800 planned primary responses. Of these, 261 came from incomplete Gemini runs. GPT was unavailable. Eight readers completed the matched moving comparison. Only 81 of their 384 requested programs printed anything. There were 146 syntax failures, 103 unsupported operations or missing keys, 25 OpenCV failures, 24 other runtime failures and five silent runs. Output limits affected many attempts.
+\par
+\sub{What happened}
+Out of 192 moving decisions, direct scored 25, Python 31, guided Python 23, filling gaps 15 and tracking 34. Both direct and tracking solved both directions on 9 of 96 reader and scene pairs. Sonnet 4.6 rose from 2 to 17 of 24 with tracking. Removing it turns the pooled gain of nine into a loss of six.
+\par
+\sub{The useful control}
+A hand-written comparison of measured times solved 24 of 24 fixed trials and 20 of 24 moving ones. The gap suggested two separate questions. Could we measure events reliably? Could code then make the choice on a real question?
+\par
+\studysources{E09}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Order/README.md}{README.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Order/coverage.csv}{coverage.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Order/Challenge/totals.csv}{totals.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Order/guarded.py}{guarded.py}}
+\study{E10}{Execute}{When should code override a reader?}{If the reader can mark when each event occurs, a program can decide which option came before or after. This works only if the list of events is reliable.}
+\sub{The test}
+Eight readers returned to the same 104 questions on 68 clips. Direct viewing used two sheets of 16 pictures. The focused version kept the global sheet and picked eight close and eight more widely spread views on the requested side of an earlier GPT estimate. In five questions there were fewer than sixteen different suitable views.
+\par
+\sub{The decision rule}
+The reader marked a position for the reference and for each option, without knowing which direction the question would ask about. Zero meant absent. The program looked for the nearest eligible position on the requested side. It could decline. The combined policy retried skips with focused views and could replace an answer on an authored pair if just one candidate qualified.
+\par
+\sub{Where it broke}
+For PN037, Sonnet 5.6 gave both right answers directly, B and C. Its event list put A at 2, the reference at 21 and B at 25. It left out C. Code selected A and B, losing both answers. Across all questions the standalone rule could choose in only 247 of 832 cases. It got 162 right. In 342 cases the response could not be read as a map.
+\par
+\sub{What changed the score}
+Direct scored 442 of 832. The combined policy scored 497. Of 59 fixes, 56 rescued nonanswers. On the 650 initial attempts it corrected three and spoiled four. An exploratory check added after seeing Claude's results asked for a best guess on skips with the original pictures. It reached 539. Every question had an answer, which favored guessing.
+\par
+\sub{What carried forward}
+Separately, estimating a crossing between adjacent frames improved both-direction passes from 89 to 109 of 120 new simulated schedules. Only code ran on those. GPT and Gemini had quota failures on the real test. A twelve-reader historical replay used older answers with Sonnet maps and stays separate. Next we replaced single event times with intervals.
+\par
+\studysources{E10}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Execute/engine.py}{engine.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Execute/results.csv}{results.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Execute/control_results.csv}{control\_results.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Execute/historical.csv}{historical.csv}}
+\study{E11}{Intervals}{Can a system tell when evidence is missing?}{A single timestamp is a poor description of a long action. We tried start and end times, searched across the video and checked whether a target could be found again after its track ended.}
+\sub{How we checked the labels}
+Sonnet 4.6 and 5.6 independently marked an event interval using the description and images. Neither saw the other reply, direction or choices. One reference was the clip start. Only 23 of the other 71 events had agreement at half overlap or better. These were two related models, also used as answerers in separate calls. Their agreement is a check on consistency, not human verification.
+\par
+\sub{What changed on real questions}
+We reused the 68 clips and 104 questions. Across eight readers, direct scored 441 of 832. Searching 64 images with SigLIP2, which compares descriptions with image content, reached 447. Retrying skips using the earlier point estimate gave 490, and retrying with search gave 494. On the stricter paired questions the point retry scored 102 of 256 and search retry 100.
+\par
+\sub{Did the same object come back?}
+The tracker could keep a visual description after losing its points, widen the search and propose a return. Of 67 proposed returns, the two annotators agreed on a visible box at half overlap in only 15. Seven of the tracker boxes met that threshold against both. A further feature check accepted all 67 and filtered nothing. These numbers describe claimed returns. Missed returns remain unknown.
+\par
+\sub{A genuinely unanswerable control}
+We made 32 shuffled sequences of real stills. One question asked about a visible neighbor and another about a hidden one. Exchanging hidden pictures changed the hidden answer without changing any input pixel. A reliable system must decline that question. Direct got both questions right in 44 of 256 reader and sequence pairs. A location hint reached 72. Detecting the blank tile and forcing a decline reached 82.
+\par
+\sub{Where the conclusion ends}
+The missing tile had an explicit signal. A person behind a door need not leave such a signal. We next removed visual doubt by giving the reader exact event records.
+\par
+\studysources{E11}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Intervals/Findings.md}{Findings.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Intervals/intervals.csv}{intervals.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Intervals/reentry_audit.csv}{reentry\_audit.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Intervals/gap_scores.csv}{gap\_scores.csv}}
+\study{E12}{Timeline}{Can the reader use a correct list of events?}{We gave each reader a reliable timeline and then made the task even easier by telling it the precise time to look up. The gap between those scores measures how much work remains after reading a row.}
+\sub{What we knew}
+Twelve clean moving-gate schedules came from E09 and twenty were new. Each contained 20 frames, ten crossings and three flashes. We decoded the clips and recovered the events from colored pixels, checking against the generator. We played each schedule both ways. Four questions per presentation gave 32 times 2 times 4, or 256 choices per condition. Each had four possible colors.
+\par
+\sub{What we asked}
+Count outward one to four crossings before or after the middle flash. Find the first or second crossing strictly between two adjacent flashes. Or find the next crossing after a specified color appears for the second or third time. The same color can occur repeatedly. Naming the correct color can hide a wrong event choice.
+\par
+\sub{What we changed}
+A reader received all 20 frames, a time-ordered list, the same timestamped rows shuffled, or the ordered list and the exact target timestamp. Each request started fresh and kept the answer options fixed. A program for this limited question language solved all 256 ordered cases.
+\par
+\sub{What happened}
+Qwen3-VL scored 58, 65, 67 and 198 of 256 in that order. GPT-5.4 mini scored 64, 104, 78 and 252. It could answer the lookup for 151 of its 152 misses on the ordered list. Astra, Neon and Sonnet 5.6 solved both list orders perfectly. On 64 new schedules we asked only about the fourth crossing before or after. Latest first for before and earliest first for after raised Sonnet 4.6 from 107 to 128 of 128. The instructions changed with the row order.
+\par
+\sub{Limits and retries}
+Only five of 32 real-video pairs passed the timing checks. Each hosted reader saw three presentations of 256 controlled and ten pilot questions, or 798 trials. Another 256 lookup and 256 display-order trials were separate. Flash-Lite hit its 128-token limit on 727 of 798. We retried cutoffs once with a larger budget. Later GPT and Gemini calls completed this study.
+\par
+\studysources{E12}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Timeline/main_scores.csv}{main\_scores.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Timeline/main_residuals.csv}{main\_residuals.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Timeline/policy.csv}{policy.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Timeline/executor.py}{executor.py}}
+\study{E13}{Depth}{Can the reader follow a key through many exchanges?}{We replaced video with a complete written record. A model could now fail because it followed the wrong person, chose the wrong interval or lost track of a chain of events.}
+\sub{How the world works}
+Four people each hold one key. They exchange keys at recorded times and send signals that can overlap. A signal includes its start but excludes its end. The person who started a signal remains its sender even if a key changes hands. We made 24 scenarios, each with a 32-row prefix and a 96-row version. Every 32 rows contain 24 signals and eight exchanges.
+\par
+\sub{What we asked}
+Ten questions per length covered direct lookup, before, after, between, overlap, ownership, nested conditions, a combined ownership test and two kinds of uncertain reference. For example, find a sender at one signal's start. Identify that person's key. Follow it until another event ends. If two readings of the reference point to the same owner, answer with that owner. If they lead to different owners, choose undetermined.
+\par
+\sub{How we checked it}
+A separate solver verified the generated questions. Each had five shuffled options including undetermined. We also changed one exchange partner, added later irrelevant rows and supplied correct times or intermediate owners. The longer main questions themselves differed in difficulty. Adding rows to an unchanged question is a cleaner length test.
+\par
+\sub{What happened}
+Each reader answered 480 primary questions. Neon solved all 480. Sonnet 5.6 missed one equal-duration overlap. The six open readers together scored 667 of 2,880 with restricted answer choices. A separate exploratory test used 24 new logs of 192 rows. With four verified subtotals per key Astra rose from 16 to 24 of 24. Sonnet 4.6 scored 2 on its first unaided pass, 6 after retrying seven cutoffs and 22 with help. The open readers rose from 44 to 47 of 144.
+\par
+\sub{What the help assumed}
+Neon ran out of space on all 24 unaided attempts. Raising its limit from 4,096 to 16,384 tokens produced 24 correct answers. The program supplying subtotals already knew the calculation and had a complete log. A reader still had to add and recognize a tie. Nothing here located an event in video.
+\par
+\studysources{E13}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Depth/DATASET.md}{DATASET.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Depth/scores.csv}{scores.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Depth/stress_scores.csv}{stress\_scores.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Depth/stress.py}{stress.py}}
+\study{E14}{VSTAT}{Can code follow a changing scene?}{The VSTAT benchmark asks for a state that changes as a video unfolds. A state can be the location of a ball, the number of visits to a face of a die or the identity of a cup. We built a different visual detector and update rule for each family.}
+\sub{Try the authors' examples}
+In dice 0035 the yellow face visits the bottom four distinct times. In tilt 0007 a hidden ball starts at corner 3. The program read right, down, left, down, left, down. After those moves the ball's locations were 3, 3, 4, 4, 4, 4. Both examples matched the supplied answers. In filmed game 0001 the program chose the right cup. The key said center.
+\par
+\sub{How the test worked}
+We set aside eight development clips. We had already seen a picture sheet and the label for filmed game 0001 during setup and development. The panel was partly exposed. The programs knew which task they were solving and used information such as the opposite faces of the die or the ball's starting corner. We ran them on all remaining clips in four categories. The dense version used all synthetic frames and every second filmed frame.
+\par
+\sub{What happened}
+Code alone got 46 of 48 die clips, 48 of 48 tilt clips, 24 of 48 rotating cup games and 1 of 8 filmed games correct. For a smaller panel of six videos per category, six hosted readers saw the question alone, 60 pictures on sheets, an event list calculated from those same pictures or a list calculated from denser video. The last three scored 71, 83 and 80 of 144.
+\par
+\sub{Where the error came from}
+On the filmed subset the dense rule missed all six clips. Readers agreed with its wrong conclusions in 25 of 36 decisions. Direct viewing got 17 right and the dense lists only 6. In game 0001, two tracks attached to different heights of one cup and later marked empty table. A reader that follows an incorrect list perfectly will inherit its error.
+\par
+\sub{What changed next}
+E15 kept several possible identities alive through uncertain moments. It also tested whether readers could apply the same swaps more easily when grouped into short intervals.
+\par
+\studysources{E14}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/VSTAT/Findings.md}{Findings.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/VSTAT/metrics.csv}{metrics.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/VSTAT/solver.jsonl}{solver.jsonl}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/VSTAT/solve.py}{solve.py}}
+\study{E15}{Shell}{Which cup is still the same cup?}{Three similar cups cross. A tracker that commits immediately can follow the wrong one for the rest of the clip. We kept several plausible paths and checked them in both time directions.}
+\sub{What the tracker remembered}
+Each possible explanation carried three positions, three velocities and counts of missed sightings. We prevented two identities from taking the same detection at once. If a cup was missing we predicted where it might be. At each step we kept eight low-cost assignments. A second pass ran backward. The system compared how the paths moved between clearer moments. Two detections of the same cup could still fool it.
+\par
+\sub{What we measured}
+From 50 rotating and 10 filmed games we used four for development and 56 for testing. These came from E14. The old method got 25 final positions right. The new detector with just one path got 21. Retaining alternatives gave 35 forward and 37 backward. Combining the passes gave 39, fixing 20 previous errors and losing six correct answers.
+\par
+\sub{Where the gain stopped}
+The combined method solved 36 of 48 rotating games and 3 of 8 filmed games. Backward alone solved four filmed games. After looking at the errors, we adjusted for changes in camera scale and reached 46 of 48 rotating games. This last number is a development result on the same material. A rule to accept only agreeing paths kept 21 rotating cases, all correct, but kept zero filmed cases.
+\par
+\sub{Can the reader apply the swaps?}
+Twelve readers saw six games of each kind. Frames gave 50 correct out of 144. The old exchange list gave 41 and the new one 68. We then combined the same exchanges into four short maps. Each map says where every incoming position ended. Applying four maps gave 78. The underlying paths stayed fixed. Code following either new representation scored 9 of 12.
+\par
+\sub{Why add a workspace?}
+These readers inherited a specialist's paths. We wanted readers to decide what to inspect, remember useful pictures and revise a mistaken choice.
+\par
+\studysources{E15}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Shell/tracking.csv}{tracking.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Shell/model_summary.csv}{model\_summary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Shell/failures.csv}{failures.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Shell/tracker.py}{tracker.py}}
+\study{E16}{Workbench}{Can the reader return to a useful moment?}{We built a visual workspace. It could keep an image with its source time, crop a region, show motion, recall an earlier observation and replay an edit. We first checked whether the right moments even reached the reader.}
+\sub{What changed}
+A fixed sampler chooses frames by time. An adaptive sampler also looks for change. A small search inspired by Harness Squared tried a limited set of sampling weights and instructions, evaluated them locally and saved the selected version. The reader's weights stayed fixed. The search could rearrange the available tools and guidance within those limits.
+\par
+\sub{A test we could score exactly}
+Each generated clip lasted ten seconds at 24 frames per second. Six colored squares flashed for two to eight frames each. The background could pan or change brightness. Eight clips helped select the settings. We scored 24 new ones. Ten selected frames per clip gave 144 opportunities to catch a flash. One selected index inside the true interval counted as a hit, even if no model recognized it.
+\par
+\sub{What we fixed}
+On the first split the learned sampler caught 30 of 144 flashes. Fixed adaptive sampling caught 67. We added a signal for changes that disappear, checking both sides at gaps of 2, 5 and 10 frames. On a fresh split the old policy caught 59 and the revised one 87. One picture per second caught 29, even spacing including both ends 18 and an adaptive overview 59. The average largest gap grew from 1.00 seconds at one picture per second to 2.14 with the revision.
+\par
+\sub{Where it failed to transfer}
+We reused 23 real intervals where the E11 annotators agreed. With 32 views, the overview captured all seven NExT-QA and all sixteen Video-MME references. The transient setting captured seven and eleven. A short change can pull attention away from a longer event.
+\par
+\sub{What this did not measure}
+Adaptive methods read all 240 frames locally. The brief GPT demonstrations on cups could show tool behavior, but could not establish an answer gain. On one filmed trial the track failed at frame 67. E17 compared complete answers.
+\par
+\studysources{E16}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Workbench/Findings.md}{Findings.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Workbench/evaluation_v2/summary.csv}{summary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Workbench/interval_check.csv}{interval\_check.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Workbench/improve.py}{improve.py}}
+\study{E17}{Compare}{Does a policy chosen in practice help on test games?}{We returned to the twelve earlier cup games. Each model could choose where to look. We compared giving it tools, giving it persistent visual records and choosing its guidance from practice.}
+\sub{How a trial worked}
+There were twelve checkpoints and four conditions, for 576 final answers. The direct reader saw an overview and answered once. Each assisted reader made two tool choices before answering. It could choose a region or time window. The tools-only condition retained its two outputs as ordinary context. The memory condition kept indexed pictures, including reference positions, and added an adaptive overview. The final version used settings and instructions selected in calibration.
+\par
+\sub{What ``evolving'' meant}
+Two separate games were used for calibration. The available operations and candidate guidance were bounded. The system selected a policy for a reader and then used it on the evaluation clips. It could not write a new tracker or learn new model weights. Two of the twelve test clips had already been shown in workspace demonstrations. All twelve had appeared in earlier studies.
+\par
+\sub{What happened}
+Out of 144 answers per condition, direct got 52 right, tools only 52, memory with adaptive sampling 50 and the selected policy 55. Against direct the final version fixed 21 and spoiled 18. The 95 percent interval for the change ran from minus 8.33 to plus 11.81 points across games. Changing how one calibration reply was read moved the result by three answers, as large as the net difference.
+\par
+\sub{Why 55 is hard to interpret}
+Six of the twelve correct positions were on the right. Always saying right would score 72 of 144. In the selected policy, 102 of 131 chosen tracks were lost. Another 27 of 144 trials asked for the same time window twice. A memory full of repeated crops can look detailed while preserving little evidence.
+\par
+\sub{What changed next}
+We kept both direct and tools-only comparisons. E18 checked the starting object, kept alternative tracks, revisited disputed moments and avoided showing the same pictures repeatedly.
+\par
+\studysources{E17}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Compare/Findings.md}{Findings.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Compare/summary.csv}{summary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Compare/replays.csv}{replays.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Compare/policy.py}{policy.py}}
+\study{E18}{Identity}{What did the better cup tracker actually fix?}{We made the start of each track explicit and let the system revise the path between two moments where forward and backward estimates agreed. We separated this specialist from exploratory tests of other trackers.}
+\sub{What we changed}
+For filmed games the detector voted on the warm-colored inner cup early in the clip. For rotating tables it measured which cup lifted. We required three quarters of the votes and a minimum separation between candidates. Weak support would withhold the sentence describing the final position. All twelve panel clips passed. The tracker kept eight possible assignments per direction, revisited disputed segments and suppressed duplicate views. These choices use knowledge of the game.
+\par
+\sub{What happened}
+On the same twelve questions and twelve readers, direct scored 46 of 144, tools 58, memory and adaptive sampling 78, and the selected policy 79. Of the 33 extra correct answers over direct, 32 came from rotating tables and one from filmed games. The tracker alone solved all six rotating clips and two of six filmed clips. In eight readers the selected guidance was still the basic version.
+\par
+\sub{Was the final hint doing the work?}
+Removing the endpoint text lowered the selected version from 79 to 64. The reader could use an explicit position supplied by the tracker. We cannot attribute the 33-answer gain to memory alone. The direct count also changed from E17. We use the baseline measured in each run.
+\par
+\sub{Separate tracker checks}
+We tried DINOv3, an image model that describes appearance, and ARC-SORT, a method for linking detections over time. Neither supplied evidence to the readers. A DINOv3 check turned a correct endpoint into an error on R07. Similar cups can match the same background or hands. Across the panel and 46 more games, ARC-SORT supplied a matchable final identity on only 13 of 58. Ten of those were right. None of nine filmed games had a match.
+\par
+\sub{What changed next}
+A method that recognizes cup lifts has limited use on a keyboard or a puzzle. We removed all task-specific tools for E19.
+\par
+\studysources{E18}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Identity/README.md}{README.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Identity/summary.csv}{summary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Identity/tracking.csv}{tracking.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Identity/supplemental.csv}{supplemental.csv}}
+\study{E19}{General}{Does the same harness work on unfamiliar tasks?}{We removed the cup detector, swap rules and any code that recognized a particular task. We froze the general tools before testing six VSTAT families that had not been used to develop them.}
+\sub{How we chose the questions}
+We selected four clips each for cup stacking, funnel ball, keyboard, Morse flashes, number pad and shuffle puzzle. Each family had one correct answer at each letter A through D. The questions and labels were inspected for eligibility and balance. They were withheld from policy fitting. Four different clips helped choose sampling settings. Two supported instruction selection.
+\par
+\sub{What the reader could do}
+Twelve readers each faced 24 questions under eight conditions. The tools could inspect a time window or region, compare two images or estimate movement. The memory held two versioned visual records that could be replaced with neighboring views. A separate condition let a model propose one restricted Python program over 96 frames. We gave no detector for a named task.
+\par
+\sub{What happened}
+Out of 288 decisions, questions alone scored 111, twelve even frames 127, twelve adaptive frames 131, Python 127 and tools 136. Fixed memory reached 144 and selected memory 137. Thirty-six evenly spaced frames in one request reached 148. Both memory versions used four calls. Comparing 144 to 127 alone would credit the harness for an advantage that more uniform views could also deliver.
+\par
+\sub{What happened to the programs?}
+Of 288 proposals, 209 ran. There were 67 syntax errors and twelve rejected operations or values. Only two successful programs explicitly called OpenCV. Others used helpers, often repeating the example crop. A failed attempt kept the overview. Python fixed 33 answers and lost 33. Replay reproduced each successful image and each failure category. We also fixed an image-loading error and resumed the affected Qwen trials.
+\par
+\sub{Why we turned to simulation}
+A general visual tool can still lack a useful signal for what to inspect. We wanted many scenes whose physical state could be known without writing an answer key by hand. E20 through E24 tested that direction.
+\par
+\studysources{E19}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/General/protocol.md}{protocol.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/General/summary.csv}{summary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/General/programs.csv}{programs.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/General/policy.py}{policy.py}}
+\study{E20}{SimPilot}{Why replace an animation before testing it?}{Our first generator could prescribe a sequence of lights on a turntable. We stopped before measuring any model. We keep the design because it explains why the physical simulator came next.}
+\sub{What was built}
+The script described a rotating arrangement of four numbered positions. It scheduled red flashes and a central blue signal. Each clip contained 240 frames at 24 per second. The generator controlled the observations directly. A known event list made it possible to match a question to an exact answer without paying anyone to label a clip.
+\par
+\sub{What we planned to ask}
+Which pod flashed red immediately before the blue signal? Which flashed immediately after it? Which pod flashed twice in the entire recording? A light remaining on across several frames counts as one flash. The script was set up to change one event within a pair while keeping most of the scene stable.
+\par
+\sub{Why we moved on}
+A programmed light can test whether a sampler sees a short event. It does not test whether a small physical difference changes a sequence of collisions. We wanted a system where the answer would emerge from the motion of the objects. That would give us a second way to check the labels and keep the visual evidence separate from the measurements used to score it.
+\par
+\sub{Status}
+No evaluated reader, no accuracy denominator and no comparison belong to this entry. Zero correct would imply someone had taken a test. No one did. The code and generated material remain in the archive for provenance. E21 supersedes the prototype with a rigid-body simulation.
+\par
+\sub{A useful distinction}
+A simulator can supply an answer key for evaluation, exact measurements to help a reader, or just pictures for training. These are different uses. E21 deliberately gives some conditions the measurements. E22 learns one visual step from pixels. E23 and E24 try to learn a tool that does not need the marble-board rules.
+\par
+\studysources{E20}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/SimPilot/README.md}{README.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/SimPilot/simulate.py}{simulate.py}}
+\study{E21}{Physics}{If we know the exact moment, is the problem solved?}{We let a physics engine determine the order of a race. Then we changed one starting position so slightly that the picture looked nearly the same but the correct answer changed.}
+\sub{How a race was made}
+MuJoCo calculated the motion of four marbles among pins on a tilted board. Mitsuba rendered the images. We produced 112 frames at 40 per second. Physics ran at 1,600 steps per second. We estimated the first time each center crossed each gate and checked that running at twice the step rate gave the same answer. This checked the answer, not the precise crossing time.
+\par
+\sub{A pair to try}
+In r05 and r17, blue starts just 8 millimeters apart. Which marble finished immediately before yellow? In r05 the order was white, red, blue, yellow. In r17 yellow passed blue. The answer changes from blue to red. Qwen4 said red twice with even frames and blue twice with memory. It solved both with the event list.
+\par
+\sub{What the comparisons mean}
+There were twelve pairs, eight races per question type. The three types asked about the previous finisher, the next finisher or the longest time between gates. Twelve readers answered each. We tried the question alone, even spacing, adaptive views, reviewable memory, simulator-selected views, initials over the marbles and an exact written timeline.
+\par
+\sub{What happened}
+Out of 288 decisions, twelve evenly spaced pictures, twelve adaptive pictures and memory each scored 135. Thirty-six even pictures scored 136. Selecting twelve pictures with all crossings covered gave 141. Adding initials gave 134. The timeline gave 198. Requiring both races right changed 39 of 144 with twelve even views to 76 with the timeline.
+\par
+\sub{Why we kept going}
+In r12 GPT-5.4 mini chose the marble before blue when asked for the one after it, despite having the correct list. Time selection and comparison are different problems. Exact event text also assumes access to information a normal camera does not record. E22 tried to recover the list from pixels.
+\par
+\studysources{E21}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Physics/protocol.md}{protocol.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Physics/cases.md}{cases.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Physics/world.py}{world.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Physics/summary.csv}{summary.csv}}
+\study{E22}{SelfSupervised}{Could a learned detector replace part of the simulator?}{We wanted a written event record without reading the physics engine. The first learning target was deliberately small. Given one picture, find the parts that are moving.}
+\sub{How we obtained training targets}
+For each of the 24 previous races we formed a background estimate by taking the middle value at each pixel across time. Changes from that background supplied approximate foreground labels. A network trained on 20 clips and used four separate clips for checks, keeping similar backgrounds together. It saw 2,280 training patches and 456 validation patches. No human outlines or simulator positions were used as targets.
+\par
+\sub{What learned and what stayed fixed}
+The detector had 23,553 adjustable values and trained for eight passes over the data. On validation patches the overlap of predicted and teaching masks rose from 0.033 to 0.910, where 1 means agreement everywhere. This is agreement with an approximate teacher. We still wrote the line detector, the color names, the rules for linking sightings and the rule for a crossing. The background calculation can use later frames.
+\par
+\sub{What we tested}
+We generated twelve new board layouts with two races each, changing camera, pins, surface, gates and lighting. One release change had to flip the answer in each pair. For the duration question, finishing last could not reliably stand in for spending longest between gates. The readers saw twelve even frames or one of three lists in the same format. The lists left out ranks, durations and the final answer.
+\par
+\sub{What happened}
+Across six hosted readers, direct gave 97 correct of 144. The original background-change method gave 130. The learned detector gave 132 and the simulator log also gave 132. Equal totals can come from different correct answers. The learned component added only two over the simpler method.
+\par
+\sub{Status and evidence}
+We stopped before testing open readers because most of this solution depended on marbles and gates. The 576 condition responses are recorded once. The scored table lives in the E23 folder. They are a separate race experiment. E23 removed the vocabulary and the crossing rules.
+\par
+\studysources{E22}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/SelfSupervised/protocol.md}{protocol.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/SelfSupervised/learn.py}{learn.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/SelfSupervised/frozen/training.json}{training.json}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Transfer/race_diagnostic.csv}{race\_diagnostic.csv}}
+\study{E23}{Transfer}{Can we learn which pictures to remember?}{Instead of detecting a named object, we tried to predict how much visual detail would be lost if one moment stood in for another. A single selection algorithm could then use that estimate on any clip.}
+\sub{What we trained}
+Twenty-four rendered videos showed swings, falling blocks and gliding collisions, eight per family. For each video we sampled 512 pairs of images. A small network with 1,089 adjustable values learned from 12,288 pairs to predict the change in fine detail and edges using only inexpensive measurements from small images. It trained for 24 passes. It never received a question, name of an object or answer.
+\par
+\sub{The comparison that matters}
+We kept both endpoints and ten other views. One condition used even spacing. A second used a selection rule that minimized the cost of missing changes, estimated with raw pixel differences. The third used that same rule with the learned score. We fixed the pictures before attaching the question. All twelve readers returned to E19's 24 VSTAT videos. The test was new to the learned score, but familiar to the project.
+\par
+\sub{What happened}
+Out of 288 decisions, even spacing gave 124 correct, raw differences 142 and learned differences 128. The learned version fixed 18 and lost 32 relative to raw. On cup stacking, raw scored 15 of 48 and learned 7. In v109 the question asks which animal appears on the bottom cup. Both selections include frame 642. The next selected frame was 767 for raw and 863 for learned. Several other frames differed too, so we cannot blame just that gap.
+\par
+\sub{What the separate simulations showed}
+We also tested eight domino cascades and eight rotor scenes. Using the selected times to fill in missing positions reduced error on dominoes from 0.98 to 0.89 millimeters. On rotors error grew from 4.99 to 6.20. These were motion checks without questions.
+\par
+\sub{Why we changed the training target}
+Preserving fine detail need not preserve the object that answers the question. E24 added short tracks and asked the learner to predict what happened in a gap.
+\par
+\studysources{E23}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Transfer/protocol.md}{protocol.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Transfer/train.py}{train.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Transfer/freeze.json}{freeze.json}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Transfer/paired.csv}{paired.csv}}
+\study{E24}{Continuity}{Do several learning tasks make better visual memory?}{We tried to preserve motion and the identity of small image regions. An important comparison used the very same network before training. That helps distinguish learning from the selection procedure around it.}
+\sub{What we trained}
+We reused the first 24 simulations from E23 and added 24 showing scattering, rolling behind a curtain and rebounds. The 48 clips contained 3,840 frames. OpenCV followed 52,224 short point paths. A path was trusted only where following it forward and back returned close to the start. The estimates can still be wrong.
+\par
+\sub{What the network practiced}
+It predicted how a patch would persist across a gap, which nearby patch belonged to it, what the missing middle looked like, how it would move next and when recalling an earlier view would help. A network with 45,154 adjustable values trained for 18 passes. The five scores influenced which moments were expensive to omit. The reader received just twelve time-stamped pictures and the question.
+\par
+\sub{Where we tested it}
+Four new VSTAT videos each covered blocks, page turns, hockey, coffee, packing and tightening. All 24 had new file hashes. The hockey items retained the supplied options. For numeric questions, the other three answers from the same family became distractors. Each family used each answer letter once. We compared even sampling, raw differences, the untrained network and the trained one.
+\par
+\sub{What happened}
+Across twelve readers the four scores were 85, 89, 91 and 103 correct out of 288. Training versus raw differences fixed 31 and lost 17. On the sixteen synthetic videos it rose from 64 to 78 of 192. On eight recorded videos both methods scored 25 of 96. There were seven fixes and seven losses there.
+\par
+\sub{Why this changed our test set}
+The recorded and synthetic groups also differed in activity. We cannot isolate realism as the cause. The gain justified testing the approach on a larger supply of real recordings, keeping the number of pictures sent to each reader fixed. E25 moved to the Perception Test.
+\par
+\studysources{E24}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Continuity/Methods.md}{Methods.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Continuity/training.json}{training.json}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Continuity/learner.py}{learner.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Continuity/subgroups.csv}{subgroups.csv}}
+\study{E25}{Chronicle}{Can a longer memory keep the same object in view?}{If one glimpse is not enough, a tracker might remember a region's speed and appearance until it returns. We asked whether doing so would help choose twelve useful views of a real recording.}
+\sub{A new source of video}
+We selected 36 separate Perception Test validation recordings and one three-choice question each. We balanced the supplied camera flag and answer positions within action counting, change detection, collisions, event recall, object permanence and sequencing. Two unflagged clips still showed glass shuffling. These were new recordings of a familiar activity.
+\par
+\sub{What we trained}
+From the 48 E24 simulations we made 201,055 examples. Each asked a small model to distinguish a later view of the same tracked point from alternatives. OpenCV provided approximate matches. Gaps ran from 0.02 to 3.84 seconds. We varied playback rate and added panning, zoom with rotation and jitter alongside a fixed camera. A two-dimensional image shift only approximates a moving camera.
+\par
+\sub{What changed}
+A short version linked adjacent sightings. A persistent version kept velocity, older appearance and possible returns across gaps. Each selected twelve pictures before seeing the question. The reader saw those pictures and times, never the tracker records. In r06, which asks about the first launch, the persistent selection jumped from frame 71 to 109. The marked launch spans frames 75 to 81.
+\par
+\sub{What happened}
+Across 432 answers from twelve readers, even spacing scored 223, raw change 235, E24's earlier selector 234, short memory 227 and persistent memory 224. Only 640 of 9,069 annotated links had matching detected boxes at both ends. Among those 640, short memory kept the correct identity for 443 links and persistent memory for 131.
+\par
+\sub{Where the tracker broke}
+In a separate check with the correct boxes, many new identities expired after 0.6 seconds, before the next sparse observation. Setting a short artificial time step restored many links. E26 changed the way boxes were proposed and compared, then tested whether a few fast bursts could catch brief events.
+\par
+\studysources{E25}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Chronicle/Methods.md}{Methods.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Chronicle/scores.csv}{scores.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Chronicle/tracking_summary.csv}{tracking\_summary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Chronicle/tracker.py}{tracker.py}}
+\study{E26}{Pulse}{Better tracks, fewer moments seen}{We changed both object detection and how sightings were linked. We also tried spending half the picture budget on two short bursts. These changes addressed different failures and needed separate controls.}
+\sub{What we trained}
+A pretrained object detector proposed boxes. Its categories were discarded, but it had already learned from labeled COCO images. DINOv3 supplied visual descriptions of small regions. That image model stayed fixed. We trained six weights for comparing sightings on 90,190 examples from 48 simulations. A second fit used motion and color without the two DINOv3 distances. Both fits used the same noisy point tracks.
+\par
+\sub{What we measured on 48 new recordings}
+Of 12,453 annotated links, only 2,752 had a matched detection at each end. Counting all links, the old tracker kept 1.06 percent, the new motion and color version 17.67 percent and the version with DINOv3 17.61 percent. The last kept 2,193 links. Most of the increase came with changes shared by both new versions. A detector that misses one endpoint places a hard limit on later matching.
+\par
+\sub{How the bursts worked}
+Six global views remained, including both endpoints. We looked for local movement after compensating for camera motion and took two groups of three pictures. Each group used a center and nearby moments roughly 100 to 290 milliseconds away. Readers saw twelve ordered stills, with no access to the tracks.
+\par
+\sub{What happened}
+Across twelve readers and 576 answers, raw differences scored 296, motion 293, DINOv3 292, the older tracker 280 and DINOv3 with bursts 278. Of 325 annotated action intervals, ordinary DINOv3 selection reached 205 at least once. Bursts reached 159. They reached 69 intervals twice, up from 59, while the average largest gap grew from 4.00 to 6.46 seconds.
+\par
+\sub{The next question}
+In r19 the bursts used nine pictures before the first of four marked launches. They missed every launch. We next let the reader ask where to spend its extra pictures.
+\par
+\studysources{E26}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Pulse/Methods.md}{Methods.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Pulse/tracking_summary.csv}{tracking\_summary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Pulse/pulse.py}{pulse.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Pulse/scores.csv}{scores.csv}}
+\study{E27}{Inquiry}{Can the reader ask for a better view?}{Two questions about the same video may need different evidence. We let the answering model choose where to look and compared that choice with the request made for the other question.}
+\sub{What the reader did}
+Each of 32 new recordings had two three-choice questions. The reader saw eight overview pictures, asked for a time range, received four more and inspected them. It could then ask for another interval or a region of the image. Four more pictures brought the total to sixteen. The final answer came from a fresh request. The planning turns cost extra.
+\par
+\sub{What the selector learned}
+We reserved eight of the earlier simulations to check the new score and used forty for training. The inherited tracker had seen all 48. For each of 10,000 sets we hid some observations and estimated them from the closest retained views. A small network learned which next picture would reduce the average error most. It had 449 adjustable values. It saw no question text. The reader supplied the question-dependent part by choosing a region or time.
+\par
+\sub{What happened}
+Ten readers completed all conditions, giving 640 answers per condition. Even spacing scored 382. Learned selection without a question scored 388. Interactive requests scored 387 with even spacing inside the selected range and 387 with learned ranking. Using the partner question's choices of evidence gave 384. The learned interactive method fixed 34 answers and lost 29 against uniform. Its change of plus 0.78 points had a 95 percent interval from minus 1.88 to plus 3.44.
+\par
+\sub{A better picture can answer the wrong question}
+On v02y, Qwen4 concentrated both requests on the paper between 9.55 and 11.05 seconds. Uniform got the count of three. Interactive returned two. In a later check, learned selection reduced the error in reconstructing hidden visual features more than even spacing on all 32 clips on average across gaps. That score measures visual similarity, not the answer.
+\par
+\sub{Missing runs}
+Gemini credit exhaustion left 249 of 320 final answers for Flash-Lite and zero for Neon. We excluded both from the matched ten-reader table. E28 changed what the selector was trying to learn.
+\par
+\studysources{E27}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Inquiry/Methods.md}{Methods.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Inquiry/accuracy.csv}{accuracy.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Inquiry/coverage.csv}{coverage.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Inquiry/retrieval.py}{retrieval.py}}
+\study{E28}{Resolve}{Which view would separate early from late?}{The previous selector preferred an image that represented many others. An image of an empty table might do that beautifully and still tell us nothing about when the hand moved.}
+\sub{What we changed}
+For each training window we imagined seven different timings of the same movement. They shared endpoints. We asked how much an extra view could reduce uncertainty about which visual state occupied hidden moments. A small network learned to rank candidate times from visual distances and timing. It had 1,185 adjustable values and trained on 10,000 sets from forty simulations. On eight held-out simulations it beat the previous score on all eight and simple novelty on six.
+\par
+\sub{Where we tested it}
+We excluded 116 previously used real recordings and selected 32 new ones, each with two questions. We indexed 148 times, kept eight overview images and let the reader request four additional pictures twice. The uniform comparison kept those eight anchors and filled gaps at preset offsets. We also reassigned the menu letters and replayed the selections made for the other question about that recording.
+\par
+\sub{An example of late evidence}
+In v09x the choices were never connected, connected during the video or already connected at the start. The first eight pictures showed the socket empty at 0 and 5 seconds and connected by 14.99. Qwen4 requested about 20 to 25 seconds and then a close view of the upper left. Every extra picture came after the change. The fixed selection included the hand near the socket at 12.16 seconds. The reader correctly chose connected during the video there. With close views it kept its initial answer of already connected, despite the early evidence.
+\par
+\sub{What happened}
+With twelve readers, eight overview pictures alone scored 503 of 768. Uniform sixteen scored 489, interactive selection 487, reassigning menu letters 490 and using the partner question's pictures 478. The main method fixed 49 answers and spoiled 51 compared with uniform. Its simulation advantage did not produce the intended real-video gain.
+\par
+\sub{Which record to use}
+The original 576 and updated 640 answers per condition are incomplete snapshots. The completed revision has 768. Count these once. Next we generated physically different alternatives instead of playing the same motion at different speeds.
+\par
+\studysources{E28}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Resolve-complete/Resolve/Methods.md}{Methods.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Resolve-complete/Resolve/gain_training.json}{gain\_training.json}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Resolve-complete/Resolve/accuracy.csv}{accuracy.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Resolve-complete/Resolve/contrasts.csv}{contrasts.csv}}
+\study{E29}{Branch}{What if the world itself changes?}{Two scenes can share a start yet differ in who moved or which path an object took. We trained a selector to look where two such histories would be easiest to distinguish.}
+\sub{How the alternatives were made}
+MuJoCo moved six bodies on a table. Two runs shared the initial scene, camera and distractors. The other history could change a path, a moving object or the order of movements. We made 48 training pairs and 16 test pairs. Half the tests reserved a curved path. Each history had 40 rendered frames.
+\par
+\sub{What learned}
+The training calculation knew both histories. It estimated how much an extra picture would improve the choice between them for an ideal observer under an assumed noise level. The small selector saw only one history. It learned from visual distances and time. On the simulated test its chosen picture improved that theoretical score by 5.35 points versus 2.48 for even selection. These are expected gains under the assumed noise model.
+\par
+\sub{What happened on real recordings}
+Twelve readers answered two questions on each of 48 fresh videos. Uniform sixteen scored 706 of 1,152. The trained method scored 703, with 57 fixes and 60 losses. Shuffled targets gave 697. Editing timing on earlier simulations gave 682 and editing earlier real recordings gave 695. A reader request gave 695. An interval selected by Sonnet 4.6, also one of the readers, gave 701. It saw 48 thumbnails and the options. A separate Gemini review was used only for evaluation.
+\par
+\sub{What helped in particular cases}
+On v03x, a sign was concealed in a hand. One of twelve readers got it from uniform pictures and eight from the physics selection. Across the panel, adding published action intervals to uniform pictures reached 764. These descriptions can reveal the action or its count. On the sign question they gave zero correct.
+\par
+\sub{Why include real training data next?}
+After reducing each video to forty times, adjacent visual descriptions changed about eleven times more on the real recordings than on the paired simulations. Camera motion, lighting and appearance also affect this measure. It cannot tell us that objects moved eleven times faster. E30 added real clips to training.
+\par
+\studysources{E29}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Branch/Methods.md}{Methods.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Branch/learn.py}{learn.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Branch/paired.csv}{paired.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Branch/Transfer.md}{Transfer.md}}
+\study{E30}{Tempo}{Does training on real motion close the gap?}{We put a small network on top of a frozen image model. It could combine information across time and select pictures for any reader. The readers themselves stayed unchanged.}
+\sub{Where the training data came from}
+We trained on 168 groups. These were 48 paired physical scenes, 40 earlier rendered clips and 80 earlier real recordings from E27 to E29. Each paired scene counted once. We held out 40 groups to check this fit and reserved 64 new Perception Test recordings for answering questions. Earlier evaluation clips now contributed to training. They cannot be counted again as new tests.
+\par
+\sub{What the network practiced}
+DINOv3 described each image. We blanked short stretches of those descriptions and added noise to visible ones. A 112,480-parameter network tried to restore missing descriptions and predict the descriptions four steps earlier and later. A second copy trained after scrambling the times. Both used 1,400 updates. Neither used a question, answer or action interval. Some training clips ran backward, so the task rewarded continuity without always teaching the original direction.
+\par
+\sub{What happened}
+Each reader answered 128 questions, two per recording. Out of 1,536 decisions, uniform scored 805, the frozen E29 selector 800, raw visual coverage 812, scrambled training 796 and the trained adapter 801. Asking the reader to guide the older selector gave 806. Giving the same guidance to the adapter gave 791. Each condition supplied sixteen pictures.
+\par
+\sub{What changed for individual questions}
+Against the earlier selector the adapter fixed 75 and lost 74, a gain of 0.07 percentage points. The 95 percent interval ran from minus 1.69 to plus 1.89. On v08x the question asked how often a person showed objects to the camera. The key was seven. Correct readers rose from one to four. Such examples coexist with losses elsewhere.
+\par
+\sub{Why change the reader?}
+Four studies had now compared learned selection with sixteen spread-out views on separate real panels. None showed a one-point gain. We kept uniform sampling as a reference and tried changing how one open model interprets the same pictures.
+\par
+\studysources{E30}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Tempo/Methods.md}{Methods.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Tempo/temporal.py}{temporal.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Tempo/accuracy.csv}{accuracy.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Tempo/paired.csv}{paired.csv}}
+\study{E31}{Reader}{Can we train Qwen to read the same frames better?}{After many small changes to the frame selector, we changed a reader. We started with Qwen3-VL 2B and trained a small update to its language layers. We switched that update on and off while holding the processed images fixed.}
+\sub{What the update learned from}
+We reserved 160 older Perception Test videos for training and 36 for a check. One training video gave no suitable exercise. From the remaining 159 we built 943 exercises. Given three context pictures, choose a missing, nearby or next image from three candidates. Their times defined the target. We rejected near-duplicates. The answer was supplied as a letter during training. We used no published question or key.
+\par
+\sub{Which weights moved}
+We added small rank-eight updates to the parts of each language attention layer that form queries and values. These control what the layer looks for and what information it carries forward. The original model and the vision components stayed fixed. The new 1,605,632 values trained for one pass, 118 updates. On the 216 separate training-style exercises, accuracy fell from 76 correct to 72. The initial model chose B on 212 of 216. The updated model chose it 57 times.
+\par
+\sub{What happened on new videos}
+Two published questions on each of 64 new recordings gave 128 comparisons. With the same sixteen even frames the score went from 59 to 63. With E29 selection it moved from 62 to 65. With E30 selection it rose from 60 to 64, six fixes and two losses. The 95 percent interval for that last change ran from minus 0.78 to plus 7.81 points.
+\par
+\sub{What failed the stronger tests}
+Both models solved 18 of 43 sequencing questions. With E30 frames, 13 of those 64 clips also had opposite questions. Pairs solved fell from 2 to 1. In three option orders for the same 128 questions the original scored 60, 63 and 56. The trained reader scored 64, 64 and 60. Its answer changed on 89 questions. Only 27 were right in all orders, up from 26. All sixteen designated before questions concerned letters before a shuffle. They cannot represent every kind of before question. We removed letter targets in E32.
+\par
+\studysources{E31}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Reader/design.md}{design.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Reader/reader.py}{reader.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Reader/comparisons.csv}{comparisons.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Reader/order_summary.csv}{order\_summary.csv}}
+\study{E32}{Vision}{What changes when we train vision without letters?}{E31 could have taught a preference for particular reply letters. This time the learning algorithm received pictures and their relative timing. No prompt, label word or answer letter entered the fit.}
+\sub{What moved}
+We reused the 943 exercises and 216 checks. Each exercise contained three context images and three candidates. Qwen encoded the six crops separately. The loss rewarded similarity to the candidate nearest the intended time, combining whole-image and local comparisons. We also discouraged excessive change from the original representation. We updated the last visual attention output and the projection that passes visual information to language. The language layers stayed fixed.
+\par
+\sub{What the training check showed}
+Two passes took 158 updates. On held-out exercises the average matching loss fell from 0.911 to 0.870. Both models still got 142 of 216 top choices correct. Training fixed four matches and broke four. Assigning somewhat more weight to the right answer can improve a loss without moving that answer into first place.
+\par
+\sub{How we tested transfer}
+We excluded the 324 earlier Perception Test IDs and selected 64 new recordings. Each of 128 published questions had the same two sheets of eight pictures for the original and updated models within each selector. At evaluation only, we compared the three possible letter scores. No audio or native video stream was provided.
+\par
+\sub{What happened}
+On evenly spaced pictures the score fell from 62 to 60. With E29 selection it fell from 64 to 63. With E30 selection it fell from 66 to 62, zero fixes and four losses. The two-sided exact paired probability under equal odds of a fix or loss was 0.125. Keeping only the attention change gave 63. Keeping only the projection change gave 61. These weights had trained together.
+\par
+\sub{What remained difficult}
+On fourteen before and after pairs from those same 64 recordings both models solved one pair. Even with the event times supplied, the language reader got 5 of 28 single choices right and selected the last option 21 times. Independent crops may leave motion implicit. E33 let frames interact before the model answered.
+\par
+\studysources{E32}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Vision/design.md}{design.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Vision/reader.py}{reader.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Vision/matching.csv}{matching.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Vision/comparisons.csv}{comparisons.csv}}
+\study{E33}{Joint}{Can all sixteen frames inform one another?}{We trained a new component between the visual and language parts of Qwen. We then changed datasets to see whether what it learned could help on videos from a different source.}
+\sub{What the new part did}
+Each frame supplied 24 visual descriptions. The component processed all 384 descriptions together. A three-dimensional filter combined near neighbors across space and time. Two attention layers let distant positions exchange information. We added the resulting change to Qwen's original visual descriptions. Every existing Qwen weight stayed fixed.
+\par
+\sub{What we trained}
+We sampled 16 times from 40 saved views of each of 160 older Perception Test clips. Some sequences played backward. We hid regions and entire frames, exchanged two time positions and asked the module to restore clean features, identify their correct time and detect the swap. Its 1,087,361 values trained for 600 updates. On 36 held-out recordings in that domain the reconstruction error improved by 0.95 percent.
+\par
+\sub{Why there are two test totals}
+From 204 numeric TempCompass sources we screened one frame per video before inference. We kept 118 likely live-action clips for the main result, setting aside 26 game or graphic clips and 60 uncertain ones. One frame cannot certify origin. The all-source check includes those 118. Both versions received the same sixteen different pictures in the same order. A control made the new module see repetitions of each individual frame while the language model still saw all sixteen different pictures.
+\par
+\sub{What happened}
+On 575 published questions, original Qwen got 391 right, joint processing 387 and the repeated-frame control 386. The joint version fixed six answers and lost ten. On all 946 questions the corresponding counts were 643, 642 and 642.
+\par
+\sub{What reversal exposed}
+We also formed 80 pairs on 27 clips where reversing the video changed the answer. Original and joint each scored 92 of 160 single answers. Each solved both directions only 14 times, repeated the same answer 64 times and reversed the correct answers twice. We next made displacement and its sign explicit.
+\par
+\studysources{E33}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Joint/protocol.md}{protocol.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Joint/joint.py}{joint.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Joint/answers.csv}{answers.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Joint/pairs.csv}{pairs.csv}}
+\study{E34}{Tracks}{Can Qwen connect a direction to a visible object?}{We taught a module to estimate signed motion. We then compared putting motion into the internal picture representation with writing down the measured movement for the same reader.}
+\sub{What we trained}
+We took 960 windows of fifteen frames from 160 older Perception Test recordings, keeping 216 windows from 36 more for validation. OpenCV followed image corners away from the middle frame in both directions. Neighboring tracks supplied approximate paths for 24 regions per window. Only 10,507 of 23,040 training regions had supported estimates at both ends. A recurrent network trained for 800 updates. It processed the path both ways and subtracted the two outputs. Reversing playback flips the sign by design. The sign can still be wrong.
+\par
+\sub{What the reader saw}
+On DAVIS 2017, object masks gave us 134 eligible targets in 73 videos. Each had fifteen pictures. A dot on the middle picture identified the object. The question named the axis with the larger movement. We asked about direction, swapped the choices and asked the equivalent question about the first or last image. Each ran in both directions. We corrected ten markers that landed outside the resized masks and repeated all six presentations on those objects. The corrected rows replace the originals.
+\par
+\sub{What happened}
+On 268 ordinary direction questions, original Qwen scored 138, the internal update 140, images plus estimated numbers 186 and numbers alone 182. Requiring both playbacks right, images plus numbers solved 79 of 110 horizontal targets and zero of 24 vertical ones. No method solved an equivalent first versus last pair on any of the 134 objects.
+\par
+\sub{Did the tracker follow the object?}
+Only 22 of 134 learned paths landed inside the target at both ends. A point that never moved scored 19. The signed motion estimate got 101 directions right. In the boxing example the center moved 21.5 pixels left but the module reported 5.5 pixels right. Supplying it reversed two correct answers. We needed to separate the path, its numerical summary and how Qwen used that number. E35 supplied exact values as a control.
+\par
+\studysources{E34}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Tracks/protocol.md}{protocol.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Tracks/tracks.py}{tracks.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Tracks/tracking.csv}{tracking.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Tracks/corrections.json}{corrections.json}}
+\study{E35}{Motion}{If the movement is exact, does Qwen answer correctly?}{We kept Qwen and the E34 tracker fixed. The same object now supported questions on both axes. We changed how much help the model got, from no measurement to exact displacement computed from the object's visible pixels.}
+\sub{Two tests on YouTube-VOS 2019}
+The main set contained one marked object on each of 160 new recordings. Another 64 recordings contained two targets moving in opposite directions along the same axis. Fifteen images stayed fixed for each target. A question counted as passed only when both playbacks and both orders of the two choices were correct. The main set had four questions per target, or 640 such tests.
+\par
+\sub{What we could separate}
+The tracker predicted a path and separately reported signed movement. We also subtracted the predicted endpoints directly. Then we told the same estimator where the object lay on its grid. Finally we calculated the change from annotated mask centers. These are measurements in the image. Camera movement, changing shape and partial visibility can move the visible center too.
+\par
+\sub{What happened}
+Of 320 horizontal or vertical signs, the learned estimate got 247 right, path subtraction 264 and guided estimation 311. On the 64 opposing scenes both estimated signs were right in 23, rising to 59 with guidance. Losing the target was a real source of errors.
+\par
+\sub{What exact values could fix}
+Of 640 strict cases, images alone passed 2, adding the estimate 131, guiding it 157 and supplying exact values 160. Exact versus estimated fixed 29 and lost none. The gain was 4.53 points, below the five-point target set before the run. All 29 fixes involved left and right. Exact values alone without images passed 129 cases.
+\par
+\sub{One failure that survived}
+In M001 the learned point stayed on the train in every picture. Its center moved 15.41 pixels right and 12.15 up. With exact values Qwen changed right to left on reversal, yet picked down both ways and the last picture both times for rightmost. We verified 32,256 choices. E36 separated selecting the number from interpreting its sign.
+\par
+\studysources{E35}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Motion/protocol.md}{protocol.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Motion/motion.csv}{motion.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Motion/primary.json}{primary.json}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Motion/results.csv}{results.csv}}
+\study{E36}{Axes}{Can it read a sign but miss its meaning?}{In a picture the vertical coordinate grows downward. A negative vertical change therefore means the center ended higher. We tested every step from choosing the coordinate to naming which endpoint is lower.}
+\sub{How we controlled the comparison}
+We excluded all 252 recordings reviewed in E35. We balanced 160 new YouTube-VOS recordings by the signs of both changes and which axis changed more. Each of eight combinations had twenty clips. The same fifteen images, middle marker and original frozen Qwen appeared across conditions. The measurements came from the annotated visible centers. No learned tracker ran.
+\par
+\sub{Try A002}
+The owl moved 22.603 pixels left and 15.528 pixels up. Given the vertical number, minus 15.528, Qwen read the sign as negative. Asked which direction that meant, it chose down. Told explicitly that the owl moved up and asked which image showed it lower, it chose last. The first image was lower. This chain uses separate requests with the same evidence. We cannot see an internal chain of thought.
+\par
+\sub{Where behavior changed}
+A pass required both orders of the options and both playbacks. Qwen identified the two relevant axes on 159 of 160 clips. It selected both requested numbers on all 160 in either printed order. With the requested number alone, it identified the vertical sign on all 160. Horizontal direction passed 160 of 160. Vertical direction passed zero. It chose down on all 640 presentations, including 320 requiring up.
+\par
+\sub{Even a supplied word was fragile}
+Copying a supplied vertical direction passed 59 of 160. Rephrasing the request raised that to 154. Given the correct direction, Qwen picked last on all 1,280 presentations asking for the rightmost or lowest image. Leftmost passed 125 of 160. Highest passed three.
+\par
+\sub{What this isolates}
+Finding and reading a number can succeed when applying its meaning fails. An idle timeout interrupted the run. We retained the first 96 recordings and resumed, verifying 94,720 choices in total. The next test changed how a reader could report one event while keeping its meaning fixed.
+\par
+\studysources{E36}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Axes/questions.py}{questions.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Axes/results.csv}{results.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Axes/primary.csv}{primary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Axes/case_notes.csv}{case\_notes.csv}}
+\study{E37}{Relations}{Can the reader name the event it selected?}{If one event can be reported by its name, row or answer letter, the three responses should point to the same event. We randomized those codes to test whether the reporting step was stable.}
+\sub{How the table worked}
+We excluded the 388 earlier Perception Test recordings and selected 144 more. Each table had one repeated action type, two single types and random IDs. The main question compared the repeated type with one single type. The third was a distractor. The two single types also made an equal-count control. Each reader input contained fifteen pictures and verified facts.
+\par
+\sub{One event, three replies}
+In R001 putting something away started at frame 62 and closing something at 436. The earlier event was Z, row 2, option B. Qwen returned M, 2 and A in separate calls. Only the row was right. Its ID scores tied and the preset tie rule chose M. Supplying the winning action name made all three replies correct on that item.
+\par
+\sub{What happened across recordings}
+We asked both opposites for start, total active frames and number of occurrences. We crossed two playbacks with two ID assignments. This gave 1,728 pairs. Direct ID answers passed 401, rows 156 and letters 161. Giving the winner's name raised ID pairs to 869. Giving the operation and its inputs gave 496.
+\par
+\sub{The program compared an event with itself}
+Four calls picked the two input IDs, quantity and comparison. Code applied those choices. It passed 183 pairs, fixing 148 and losing 366 against direct ID. Qwen selected a duplicate ID on 2,527 of 3,456 questions.
+\par
+\sub{A useful but limited fix}
+After inspecting 12 recordings we specified another check, excluded the first 24 and tested the remaining 120. Requiring distinct IDs raised the program from 155 to 1,041 of 1,440 pairs. Direct ID got 335. Only 767 used the exact intended programs. Start pairs moved from 207 to 208 versus direct. Only four of 480 had both rules right. On 474 later-start questions Qwen selected duration. E38 supplied both inputs.
+\par
+\studysources{E37}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Relations/protocol.md}{protocol.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Relations/primary.csv}{primary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Relations/binding_plan.md}{binding\_plan.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Relations/binding_effects.csv}{binding\_effects.csv}}
+\study{E38}{Operators}{Should we ask for the whole rule at once?}{The two correct event IDs were now fixed in code. Qwen had to choose only what to compare and whether to take the smaller or larger value. Would making that one decision help?}
+\sub{The comparison}
+We excluded 532 previous IDs and selected 256 fresh Perception Test recordings. Each had two action types with different first starts, final finishes, active durations and counts. The more frequent action could start earlier or later, finish earlier or later, and last less or more time. We took 32 recordings for each combination. This made start and finish order disagree in half the clips.
+\par
+\sub{What went wrong in O001}
+J starts later. N finishes later. Asked for the later start, the separate word choices selected the larger finish and returned N. With one short wording we had 256 recordings in two playback directions. On all 512 later-start questions this version chose the larger finish. It chose the smaller start for every earlier-start question. It therefore got both IDs right for 256 pairs where the orders agreed and zero where they conflicted.
+\par
+\sub{Planned results}
+A second wording gave 1,024 pairs. Two letter assignments doubled that. Separate calls passed 836 of 2,048 start pairs. A single joint letter passed 560, with 241 fixes and 517 losses. With restricted words and two token decisions each, separate requests passed 500 of 1,024. Choosing the quantity first gave 57 and comparison first gave 292. Exact rule pairs were 148, zero and 72 respectively. Changing the call budget in secondary checks did not remove the disadvantage.
+\par
+\sub{A more promising combination}
+In a separate exploratory analysis we took the comparison from the independent request. We then used the quantity chosen when the second answer began with that comparison. This raised ID pairs from 500 to 628 of 1,024 and exact pairs from 148 to 379. Yet fewer recordings passed every start version, down from 65 to 52 of 256.
+\par
+\sub{Why repeat it}
+These decisions were restricted to permitted tokens. Ordinary replies could behave differently. A timer failed after O001. We retained its bytes, resumed with O002 and verified all 184,320 decisions. E39 repeated the comparison on new recordings with a broader response format.
+\par
+\studysources{E38}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Operators/questions.py}{questions.py}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Operators/primary.csv}{primary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Operators/secondary.csv}{secondary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Operators/word_diagnostic.md}{word\_diagnostic.md}}
+\study{E39}{Fluency}{Does the gain survive a short English answer?}{We tested the promising E38 combination on new recordings. The reader now had access to its full vocabulary for up to twenty generated tokens. The important distinction was between a correct event ID and a correct rule.}
+\sub{What we held fixed}
+We excluded 788 earlier Perception Test IDs. Sixteen new recordings were for choosing response styles and 160 were for testing. Every main comparison used the same two IDs, fifteen annotation-guided pictures, checked measurements and program. We crossed three wordings with two playbacks. Both earlier and later had to pass. This gave 960 start pairs per method and reader.
+\par
+\sub{How the two methods differ}
+Separate requests choose the comparison and quantity independently. The prefix method starts the second reply with the reader's own comparison, for example ``Use the larger''. It never supplies the correct comparison. We tested Qwen3-VL 2B and SmolVLM2 2.2B. Neither met the original copying target on every development format.
+\par
+\sub{What repeated and what failed}
+With restricted choices and the two E38 wordings, Qwen improved from 310 to 354 ID pairs out of 640. Recordings passing every version fell from 46 to 18. With English answers, neither reader produced both correct start rules on any of 960 pairs under either main method. Qwen's ID pairs rose from 171 to 193, with 126 fixes and 104 losses. SmolVLM2 fell from 92 to zero. It produced no complete readable prefix pairs.
+\par
+\sub{Why the Qwen gain is uncertain}
+The 95 percent interval for the change ran from minus 0.31 to plus 5.10 points. On the two prior wordings Qwen lost 42 ID pairs. It gained 64 on the third, all with at least one wrong rule. Across all four quantities its ID pairs fell from 1,403 to 1,103 of 3,840.
+\par
+\sub{What to keep}
+Keep separate decisions as a reference. Score whether a reply can be read, which rule it states and which event the program returns. A control putting the question last and the exact examples appear in the main text. The archive contains 506,880 test generations, including controls and alternate completions, and 7,680 development generations.
+\par
+\studysources{E39}{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Fluency/protocol.md}{protocol.md}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Fluency/primary.csv}{primary.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Fluency/scores.csv}{scores.csv}\enspace\textperiodcentered\enspace \href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/Fluency/robust/comparisons.csv}{extra comparisons.csv}}

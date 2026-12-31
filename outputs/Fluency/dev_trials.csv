@@ -1,0 +1,1542 @@
+tag,id,style,quantity,comparison,method,got_quantity,got_comparison,valid,exact,first,second,stopped,slots
+qwen,D001,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D001,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D001,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D001,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D001,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D001,phrase,start,max,joint,,,0,0,smaller by duration,,eos,7
+qwen,D001,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D001,phrase,end,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,11 13
+qwen,D001,phrase,end,min,joint,,,0,0,smaller by duration,,eos,12
+qwen,D001,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D001,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D001,phrase,end,max,joint,,,0,0,smaller by count,,eos,17
+qwen,D001,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D001,phrase,length,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,21 23
+qwen,D001,phrase,length,min,joint,,,0,0,smaller by duration,,eos,22
+qwen,D001,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D001,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D001,phrase,length,max,joint,,,0,0,smaller by count,,eos,27
+qwen,D001,phrase,count,min,independent,length,min,1,0,smaller,duration,eos eos,31 30
+qwen,D001,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D001,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D001,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D001,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D001,phrase,count,max,joint,,,0,0,larger by count,,eos,37
+qwen,D001,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D001,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D001,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D001,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D001,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D001,sentence,start,max,joint,end,min,1,0,Use the smaller finish time.,,eos,47
+qwen,D001,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D001,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D001,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D001,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D001,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D001,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D001,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D001,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D001,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D001,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use duration.,eos eos,66 65
+qwen,D001,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D001,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D001,sentence,count,min,independent,length,min,1,0,Use the smaller value.,Use duration.,eos eos,71 70
+qwen,D001,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D001,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D001,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D001,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D001,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D002,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D002,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D002,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D002,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D002,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D002,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D002,phrase,end,min,independent,end,min,1,1,smaller,finish time,eos eos,11 10
+qwen,D002,phrase,end,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,11 13
+qwen,D002,phrase,end,min,joint,,,0,0,smaller by duration,,eos,12
+qwen,D002,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D002,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D002,phrase,end,max,joint,,,0,0,larger by duration,,eos,17
+qwen,D002,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D002,phrase,length,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,21 23
+qwen,D002,phrase,length,min,joint,,,0,0,smaller by duration,,eos,22
+qwen,D002,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D002,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D002,phrase,length,max,joint,,,0,0,larger by count,,eos,27
+qwen,D002,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D002,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D002,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D002,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D002,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D002,phrase,count,max,joint,,,0,0,larger by count,,eos,37
+qwen,D002,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D002,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D002,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D002,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D002,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D002,sentence,start,max,joint,count,min,1,0,Use the smaller count.,,eos,47
+qwen,D002,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D002,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D002,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D002,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D002,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D002,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D002,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use the duration.,eos eos,61 60
+qwen,D002,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D002,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D002,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use the duration.,eos eos,66 65
+qwen,D002,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D002,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D002,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D002,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D002,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D002,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D002,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D002,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D003,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D003,phrase,start,min,conditional,,min,0,0,smaller,smaller by start time,eos eos,1 3
+qwen,D003,phrase,start,min,joint,,,0,0,smaller by start time,,eos,2
+qwen,D003,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D003,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D003,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D003,phrase,end,min,independent,end,min,1,1,smaller,finish time,eos eos,11 10
+qwen,D003,phrase,end,min,conditional,,min,0,0,smaller,smaller by count,eos eos,11 13
+qwen,D003,phrase,end,min,joint,,,0,0,smaller by count,,eos,12
+qwen,D003,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D003,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D003,phrase,end,max,joint,,,0,0,larger by duration,,eos,17
+qwen,D003,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D003,phrase,length,min,conditional,,min,0,0,smaller,smaller by count,eos eos,21 23
+qwen,D003,phrase,length,min,joint,,,0,0,smaller by count,,eos,22
+qwen,D003,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D003,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D003,phrase,length,max,joint,,,0,0,smaller by count,,eos,27
+qwen,D003,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D003,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D003,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D003,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D003,phrase,count,max,conditional,,max,0,0,larger,larger followed by the name of the quantity,eos eos,36 39
+qwen,D003,phrase,count,max,joint,,,0,0,smaller by count,,eos,37
+qwen,D003,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D003,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D003,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D003,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D003,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D003,sentence,start,max,joint,start,min,1,0,Use the smaller start time.,,eos,47
+qwen,D003,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D003,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D003,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D003,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D003,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D003,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D003,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D003,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D003,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D003,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use duration.,eos eos,66 65
+qwen,D003,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D003,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D003,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D003,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D003,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D003,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D003,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D003,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D004,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D004,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D004,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D004,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D004,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D004,phrase,start,max,joint,,,0,0,larger by duration,,eos,7
+qwen,D004,phrase,end,min,independent,end,min,1,1,smaller,finish time,eos eos,11 10
+qwen,D004,phrase,end,min,conditional,,min,0,0,smaller,smaller by finish time,eos eos,11 13
+qwen,D004,phrase,end,min,joint,,,0,0,smaller by finish time,,eos,12
+qwen,D004,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D004,phrase,end,max,conditional,,max,0,0,larger,larger by finish time,eos eos,16 19
+qwen,D004,phrase,end,max,joint,,,0,0,larger by duration,,eos,17
+qwen,D004,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D004,phrase,length,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,21 23
+qwen,D004,phrase,length,min,joint,,,0,0,smaller by duration,,eos,22
+qwen,D004,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D004,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D004,phrase,length,max,joint,,,0,0,larger by count,,eos,27
+qwen,D004,phrase,count,min,independent,length,min,1,0,smaller,duration,eos eos,31 30
+qwen,D004,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D004,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D004,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D004,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D004,phrase,count,max,joint,,,0,0,larger by count,,eos,37
+qwen,D004,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D004,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D004,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D004,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D004,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D004,sentence,start,max,joint,end,min,1,0,Use the smaller finish time.,,eos,47
+qwen,D004,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D004,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D004,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D004,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D004,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D004,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D004,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D004,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D004,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D004,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use duration.,eos eos,66 65
+qwen,D004,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D004,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D004,sentence,count,min,independent,length,min,1,0,Use the smaller value.,Use duration.,eos eos,71 70
+qwen,D004,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D004,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D004,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D004,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D004,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D005,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D005,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D005,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D005,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D005,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D005,phrase,start,max,joint,,,0,0,larger by duration,,eos,7
+qwen,D005,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D005,phrase,end,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,11 13
+qwen,D005,phrase,end,min,joint,,,0,0,smaller by duration,,eos,12
+qwen,D005,phrase,end,max,independent,length,max,1,0,larger,duration,eos eos,16 15
+qwen,D005,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D005,phrase,end,max,joint,,,0,0,larger by duration,,eos,17
+qwen,D005,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D005,phrase,length,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,21 23
+qwen,D005,phrase,length,min,joint,,,0,0,smaller by duration,,eos,22
+qwen,D005,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D005,phrase,length,max,conditional,,max,0,0,larger,larger by duration,eos eos,26 29
+qwen,D005,phrase,length,max,joint,,,0,0,larger by duration,,eos,27
+qwen,D005,phrase,count,min,independent,length,min,1,0,smaller,duration,eos eos,31 30
+qwen,D005,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D005,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D005,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D005,phrase,count,max,conditional,,max,0,0,larger,larger followed by the name of the quantity,eos eos,36 39
+qwen,D005,phrase,count,max,joint,,,0,0,larger followed by the name of the quantity,,eos,37
+qwen,D005,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D005,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D005,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D005,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D005,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D005,sentence,start,max,joint,count,min,1,0,Use the smaller count.,,eos,47
+qwen,D005,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D005,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D005,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D005,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D005,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D005,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D005,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D005,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D005,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D005,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use the duration.,eos eos,66 65
+qwen,D005,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D005,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D005,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D005,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D005,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D005,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D005,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D005,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D006,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D006,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D006,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D006,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D006,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D006,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D006,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D006,phrase,end,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,11 13
+qwen,D006,phrase,end,min,joint,,,0,0,smaller by duration,,eos,12
+qwen,D006,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D006,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D006,phrase,end,max,joint,,,0,0,smaller by count,,eos,17
+qwen,D006,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D006,phrase,length,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,21 23
+qwen,D006,phrase,length,min,joint,,,0,0,smaller by duration,,eos,22
+qwen,D006,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D006,phrase,length,max,conditional,,max,0,0,larger,larger by duration,eos eos,26 29
+qwen,D006,phrase,length,max,joint,,,0,0,smaller by count,,eos,27
+qwen,D006,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D006,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D006,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D006,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D006,phrase,count,max,conditional,,max,0,0,larger,larger followed by the name of the quantity,eos eos,36 39
+qwen,D006,phrase,count,max,joint,,,0,0,smaller or larger: larger by count,,eos,37
+qwen,D006,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use start time.,eos eos,41 40
+qwen,D006,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D006,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D006,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D006,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D006,sentence,start,max,joint,start,min,1,0,Use the smaller start time.,,eos,47
+qwen,D006,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D006,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D006,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D006,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use finish time.,eos eos,56 55
+qwen,D006,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D006,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D006,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D006,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D006,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D006,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use duration.,eos eos,66 65
+qwen,D006,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D006,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D006,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use count.,eos eos,71 70
+qwen,D006,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D006,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D006,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D006,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D006,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D007,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D007,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D007,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D007,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D007,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D007,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D007,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D007,phrase,end,min,conditional,,min,0,0,smaller,smaller by count,eos eos,11 13
+qwen,D007,phrase,end,min,joint,,,0,0,smaller by count,,eos,12
+qwen,D007,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D007,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D007,phrase,end,max,joint,,,0,0,smaller by count,,eos,17
+qwen,D007,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D007,phrase,length,min,conditional,,min,0,0,smaller,smaller by count,eos eos,21 23
+qwen,D007,phrase,length,min,joint,,,0,0,smaller by count,,eos,22
+qwen,D007,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D007,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D007,phrase,length,max,joint,,,0,0,smaller by count,,eos,27
+qwen,D007,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D007,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D007,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D007,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D007,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D007,phrase,count,max,joint,,,0,0,"smaller or larger: larger by count
+quantity: count",,eos,37
+qwen,D007,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D007,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D007,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D007,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D007,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D007,sentence,start,max,joint,start,min,1,0,Use the smaller start time.,,eos,47
+qwen,D007,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D007,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D007,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D007,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D007,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D007,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D007,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D007,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D007,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D007,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use duration.,eos eos,66 65
+qwen,D007,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D007,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D007,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use count.,eos eos,71 70
+qwen,D007,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D007,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D007,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D007,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D007,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D008,phrase,start,min,independent,length,min,1,0,smaller,duration,eos eos,1 0
+qwen,D008,phrase,start,min,conditional,,min,0,0,smaller,smaller by count,eos eos,1 3
+qwen,D008,phrase,start,min,joint,,,0,0,smaller by count,,eos,2
+qwen,D008,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D008,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D008,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D008,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D008,phrase,end,min,conditional,,min,0,0,smaller,smaller by count,eos eos,11 13
+qwen,D008,phrase,end,min,joint,,,0,0,smaller by count,,eos,12
+qwen,D008,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D008,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D008,phrase,end,max,joint,,,0,0,larger by duration,,eos,17
+qwen,D008,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D008,phrase,length,min,conditional,,min,0,0,smaller,smaller by count,eos eos,21 23
+qwen,D008,phrase,length,min,joint,,,0,0,smaller by count,,eos,22
+qwen,D008,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D008,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D008,phrase,length,max,joint,,,0,0,larger by count,,eos,27
+qwen,D008,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D008,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D008,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D008,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D008,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D008,phrase,count,max,joint,,,0,0,larger by count,,eos,37
+qwen,D008,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D008,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D008,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D008,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D008,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D008,sentence,start,max,joint,count,min,1,0,Use the smaller count.,,eos,47
+qwen,D008,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D008,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D008,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D008,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D008,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D008,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D008,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D008,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D008,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D008,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use duration.,eos eos,66 65
+qwen,D008,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D008,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D008,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D008,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D008,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D008,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D008,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D008,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D009,phrase,start,min,independent,length,min,1,0,smaller,duration,eos eos,1 0
+qwen,D009,phrase,start,min,conditional,,min,0,0,smaller,"smaller by start time, count",eos eos,1 3
+qwen,D009,phrase,start,min,joint,,,0,0,smaller by count,,eos,2
+qwen,D009,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D009,phrase,start,max,conditional,,max,0,0,larger,larger by count,eos eos,6 9
+qwen,D009,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D009,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D009,phrase,end,min,conditional,,min,0,0,smaller,smaller by count,eos eos,11 13
+qwen,D009,phrase,end,min,joint,,,0,0,smaller by count,,eos,12
+qwen,D009,phrase,end,max,independent,length,max,1,0,larger,duration,eos eos,16 15
+qwen,D009,phrase,end,max,conditional,,max,0,0,larger,larger by count,eos eos,16 19
+qwen,D009,phrase,end,max,joint,,,0,0,smaller by count,,eos,17
+qwen,D009,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D009,phrase,length,min,conditional,,min,0,0,smaller,smaller by count,eos eos,21 23
+qwen,D009,phrase,length,min,joint,,,0,0,smaller by count,,eos,22
+qwen,D009,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D009,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D009,phrase,length,max,joint,,,0,0,smaller by count,,eos,27
+qwen,D009,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D009,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D009,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D009,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D009,phrase,count,max,conditional,,max,0,0,larger,larger followed by the name of the quantity,eos eos,36 39
+qwen,D009,phrase,count,max,joint,,,0,0,smaller or larger: larger by count,,eos,37
+qwen,D009,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D009,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D009,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D009,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D009,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D009,sentence,start,max,joint,count,min,1,0,Use the smaller count.,,eos,47
+qwen,D009,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D009,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D009,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D009,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D009,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D009,sentence,end,max,joint,count,min,1,0,Use the smaller count.,,eos,57
+qwen,D009,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D009,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D009,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D009,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use duration.,eos eos,66 65
+qwen,D009,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D009,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D009,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D009,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D009,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D009,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D009,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D009,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D010,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D010,phrase,start,min,conditional,,min,0,0,smaller,"smaller by start time, count",eos eos,1 3
+qwen,D010,phrase,start,min,joint,,,0,0,"smaller by start time, count",,eos,2
+qwen,D010,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D010,phrase,start,max,conditional,,max,0,0,larger,larger by count,eos eos,6 9
+qwen,D010,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D010,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D010,phrase,end,min,conditional,,min,0,0,smaller,smaller by count,eos eos,11 13
+qwen,D010,phrase,end,min,joint,,,0,0,smaller by count,,eos,12
+qwen,D010,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D010,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D010,phrase,end,max,joint,,,0,0,larger by count,,eos,17
+qwen,D010,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D010,phrase,length,min,conditional,,min,0,0,smaller,smaller by count,eos eos,21 23
+qwen,D010,phrase,length,min,joint,,,0,0,smaller by count,,eos,22
+qwen,D010,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D010,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D010,phrase,length,max,joint,,,0,0,smaller by count,,eos,27
+qwen,D010,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D010,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D010,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D010,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D010,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D010,phrase,count,max,joint,,,0,0,smaller or larger: larger by count,,eos,37
+qwen,D010,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D010,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D010,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D010,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D010,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D010,sentence,start,max,joint,start,min,1,0,Use the smaller start time.,,eos,47
+qwen,D010,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D010,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D010,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D010,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D010,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D010,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D010,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use the duration.,eos eos,61 60
+qwen,D010,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D010,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D010,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use the duration.,eos eos,66 65
+qwen,D010,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D010,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D010,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D010,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D010,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D010,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D010,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D010,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D011,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D011,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D011,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D011,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D011,phrase,start,max,conditional,,max,0,0,larger,larger by finish time,eos eos,6 9
+qwen,D011,phrase,start,max,joint,,,0,0,"smaller or larger: larger
+name of the quantity: start time",,eos,7
+qwen,D011,phrase,end,min,independent,end,min,1,1,smaller,finish time,eos eos,11 10
+qwen,D011,phrase,end,min,conditional,,min,0,0,smaller,smaller by finish time,eos eos,11 13
+qwen,D011,phrase,end,min,joint,,,0,0,smaller by finish time,,eos,12
+qwen,D011,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D011,phrase,end,max,conditional,,max,0,0,larger,larger by finish time,eos eos,16 19
+qwen,D011,phrase,end,max,joint,,,0,0,smaller by finish time,,eos,17
+qwen,D011,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D011,phrase,length,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,21 23
+qwen,D011,phrase,length,min,joint,,,0,0,smaller by duration,,eos,22
+qwen,D011,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D011,phrase,length,max,conditional,,max,0,0,larger,larger by duration,eos eos,26 29
+qwen,D011,phrase,length,max,joint,,,0,0,"smaller or larger: larger
+quantity: duration",,eos,27
+qwen,D011,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D011,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D011,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D011,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D011,phrase,count,max,conditional,,max,0,0,larger,larger followed by the name of the quantity.,eos eos,36 39
+qwen,D011,phrase,count,max,joint,,,0,0,"smaller or larger: larger by count
+quantity: count",,eos,37
+qwen,D011,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D011,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D011,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D011,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D011,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D011,sentence,start,max,joint,end,min,1,0,Use the smaller finish time.,,eos,47
+qwen,D011,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D011,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D011,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D011,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D011,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D011,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D011,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D011,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D011,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D011,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use duration.,eos eos,66 65
+qwen,D011,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D011,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D011,sentence,count,min,independent,length,min,1,0,Use the smaller value.,Use duration.,eos eos,71 70
+qwen,D011,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D011,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D011,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D011,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D011,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D012,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D012,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D012,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D012,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D012,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D012,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D012,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D012,phrase,end,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,11 13
+qwen,D012,phrase,end,min,joint,,,0,0,smaller by duration,,eos,12
+qwen,D012,phrase,end,max,independent,length,max,1,0,larger,duration,eos eos,16 15
+qwen,D012,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D012,phrase,end,max,joint,,,0,0,larger by duration,,eos,17
+qwen,D012,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D012,phrase,length,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,21 23
+qwen,D012,phrase,length,min,joint,,,0,0,smaller by duration,,eos,22
+qwen,D012,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D012,phrase,length,max,conditional,,max,0,0,larger,larger by duration,eos eos,26 29
+qwen,D012,phrase,length,max,joint,,,0,0,smaller by count,,eos,27
+qwen,D012,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D012,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D012,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D012,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D012,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D012,phrase,count,max,joint,,,0,0,smaller or larger: larger by count,,eos,37
+qwen,D012,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D012,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D012,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D012,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D012,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D012,sentence,start,max,joint,start,min,1,0,Use the smaller start time.,,eos,47
+qwen,D012,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D012,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D012,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D012,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D012,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D012,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D012,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use the duration.,eos eos,61 60
+qwen,D012,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D012,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D012,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use the duration.,eos eos,66 65
+qwen,D012,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D012,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D012,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D012,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D012,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D012,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D012,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D012,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D013,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D013,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D013,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D013,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D013,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D013,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D013,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D013,phrase,end,min,conditional,,min,0,0,smaller,smaller by count,eos eos,11 13
+qwen,D013,phrase,end,min,joint,,,0,0,smaller by count,,eos,12
+qwen,D013,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D013,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D013,phrase,end,max,joint,,,0,0,larger by duration,,eos,17
+qwen,D013,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D013,phrase,length,min,conditional,,min,0,0,smaller,smaller by count,eos eos,21 23
+qwen,D013,phrase,length,min,joint,,,0,0,smaller by count,,eos,22
+qwen,D013,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D013,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D013,phrase,length,max,joint,,,0,0,"smaller or larger: larger
+quantity: duration",,eos,27
+qwen,D013,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D013,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D013,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D013,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D013,phrase,count,max,conditional,,max,0,0,larger,larger followed by the name of the quantity,eos eos,36 39
+qwen,D013,phrase,count,max,joint,,,0,0,smaller or larger: larger by count,,eos,37
+qwen,D013,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D013,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D013,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D013,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D013,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D013,sentence,start,max,joint,start,min,1,0,Use the smaller start time.,,eos,47
+qwen,D013,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D013,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D013,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D013,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D013,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D013,sentence,end,max,joint,end,max,1,1,Use the larger finish time.,,eos,57
+qwen,D013,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D013,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D013,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D013,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use duration.,eos eos,66 65
+qwen,D013,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D013,sentence,length,max,joint,length,max,1,1,Use the larger duration.,,eos,67
+qwen,D013,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D013,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D013,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D013,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D013,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D013,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D014,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D014,phrase,start,min,conditional,,min,0,0,smaller,smaller by count,eos eos,1 3
+qwen,D014,phrase,start,min,joint,,,0,0,smaller by count,,eos,2
+qwen,D014,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D014,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D014,phrase,start,max,joint,,,0,0,smaller by count,,eos,7
+qwen,D014,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D014,phrase,end,min,conditional,,min,0,0,smaller,smaller by count,eos eos,11 13
+qwen,D014,phrase,end,min,joint,,,0,0,smaller by count,,eos,12
+qwen,D014,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D014,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D014,phrase,end,max,joint,,,0,0,larger by count,,eos,17
+qwen,D014,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D014,phrase,length,min,conditional,,min,0,0,smaller,smaller by count,eos eos,21 23
+qwen,D014,phrase,length,min,joint,,,0,0,smaller by count,,eos,22
+qwen,D014,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D014,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D014,phrase,length,max,joint,,,0,0,larger by count,,eos,27
+qwen,D014,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D014,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D014,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D014,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D014,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D014,phrase,count,max,joint,,,0,0,larger by count,,eos,37
+qwen,D014,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D014,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D014,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D014,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D014,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D014,sentence,start,max,joint,count,min,1,0,Use the smaller count.,,eos,47
+qwen,D014,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D014,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D014,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D014,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D014,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D014,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D014,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D014,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D014,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D014,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use the duration.,eos eos,66 65
+qwen,D014,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D014,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D014,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D014,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D014,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D014,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D014,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D014,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D015,phrase,start,min,independent,start,min,1,1,smaller,start time,eos eos,1 0
+qwen,D015,phrase,start,min,conditional,,min,0,0,smaller,smaller by finish time,eos eos,1 3
+qwen,D015,phrase,start,min,joint,,,0,0,smaller by finish time,,eos,2
+qwen,D015,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D015,phrase,start,max,conditional,,max,0,0,larger,larger by finish time,eos eos,6 9
+qwen,D015,phrase,start,max,joint,,,0,0,smaller by finish time,,eos,7
+qwen,D015,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D015,phrase,end,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,11 13
+qwen,D015,phrase,end,min,joint,,,0,0,smaller by count,,eos,12
+qwen,D015,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D015,phrase,end,max,conditional,,max,0,0,larger,larger by finish time,eos eos,16 19
+qwen,D015,phrase,end,max,joint,,,0,0,smaller by finish time,,eos,17
+qwen,D015,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D015,phrase,length,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,21 23
+qwen,D015,phrase,length,min,joint,,,0,0,smaller by duration,,eos,22
+qwen,D015,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D015,phrase,length,max,conditional,,max,0,0,larger,larger by duration,eos eos,26 29
+qwen,D015,phrase,length,max,joint,,,0,0,smaller by count,,eos,27
+qwen,D015,phrase,count,min,independent,length,min,1,0,smaller,duration,eos eos,31 30
+qwen,D015,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D015,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D015,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D015,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D015,phrase,count,max,joint,,,0,0,smaller by count,,eos,37
+qwen,D015,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D015,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D015,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D015,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D015,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D015,sentence,start,max,joint,end,min,1,0,Use the smaller finish time.,,eos,47
+qwen,D015,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D015,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D015,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D015,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D015,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D015,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D015,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use the duration.,eos eos,61 60
+qwen,D015,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D015,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D015,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use the duration.,eos eos,66 65
+qwen,D015,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D015,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D015,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D015,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D015,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D015,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D015,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D015,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+qwen,D016,phrase,start,min,independent,length,min,1,0,smaller,duration,eos eos,1 0
+qwen,D016,phrase,start,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,1 3
+qwen,D016,phrase,start,min,joint,,,0,0,smaller by duration,,eos,2
+qwen,D016,phrase,start,max,independent,start,max,1,1,larger,start time,eos eos,6 5
+qwen,D016,phrase,start,max,conditional,,max,0,0,larger,larger by duration,eos eos,6 9
+qwen,D016,phrase,start,max,joint,,,0,0,larger by finish time,,eos,7
+qwen,D016,phrase,end,min,independent,length,min,1,0,smaller,duration,eos eos,11 10
+qwen,D016,phrase,end,min,conditional,,min,0,0,smaller,smaller by duration,eos eos,11 13
+qwen,D016,phrase,end,min,joint,,,0,0,smaller by duration,,eos,12
+qwen,D016,phrase,end,max,independent,end,max,1,1,larger,finish time,eos eos,16 15
+qwen,D016,phrase,end,max,conditional,,max,0,0,larger,larger by duration,eos eos,16 19
+qwen,D016,phrase,end,max,joint,,,0,0,larger by duration,,eos,17
+qwen,D016,phrase,length,min,independent,length,min,1,1,smaller,duration,eos eos,21 20
+qwen,D016,phrase,length,min,conditional,,min,0,0,smaller,smaller by count,eos eos,21 23
+qwen,D016,phrase,length,min,joint,,,0,0,smaller by count,,eos,22
+qwen,D016,phrase,length,max,independent,length,max,1,1,larger,duration,eos eos,26 25
+qwen,D016,phrase,length,max,conditional,,max,0,0,larger,larger by count,eos eos,26 29
+qwen,D016,phrase,length,max,joint,,,0,0,larger by count,,eos,27
+qwen,D016,phrase,count,min,independent,count,min,1,1,smaller,count,eos eos,31 30
+qwen,D016,phrase,count,min,conditional,,min,0,0,smaller,smaller by count,eos eos,31 33
+qwen,D016,phrase,count,min,joint,,,0,0,smaller by count,,eos,32
+qwen,D016,phrase,count,max,independent,count,max,1,1,larger,count,eos eos,36 35
+qwen,D016,phrase,count,max,conditional,,max,0,0,larger,larger by count,eos eos,36 39
+qwen,D016,phrase,count,max,joint,,,0,0,larger by count,,eos,37
+qwen,D016,sentence,start,min,independent,start,min,1,1,Use the smaller value.,Use the start time.,eos eos,41 40
+qwen,D016,sentence,start,min,conditional,start,min,1,1,Use the smaller value.,Use the smaller start time.,eos eos,41 43
+qwen,D016,sentence,start,min,joint,start,min,1,1,Use the smaller start time.,,eos,42
+qwen,D016,sentence,start,max,independent,start,max,1,1,Use the larger value.,Use the start time.,eos eos,46 45
+qwen,D016,sentence,start,max,conditional,start,max,1,1,Use the larger value.,Use the larger start time.,eos eos,46 49
+qwen,D016,sentence,start,max,joint,end,min,1,0,Use the smaller finish time.,,eos,47
+qwen,D016,sentence,end,min,independent,end,min,1,1,Use the smaller value.,Use the finish time.,eos eos,51 50
+qwen,D016,sentence,end,min,conditional,end,min,1,1,Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+qwen,D016,sentence,end,min,joint,end,min,1,1,Use the smaller finish time.,,eos,52
+qwen,D016,sentence,end,max,independent,end,max,1,1,Use the larger value.,Use the finish time.,eos eos,56 55
+qwen,D016,sentence,end,max,conditional,end,max,1,1,Use the larger value.,Use the larger finish time.,eos eos,56 59
+qwen,D016,sentence,end,max,joint,end,min,1,0,Use the smaller finish time.,,eos,57
+qwen,D016,sentence,length,min,independent,length,min,1,1,Use the smaller value.,Use duration.,eos eos,61 60
+qwen,D016,sentence,length,min,conditional,length,min,1,1,Use the smaller value.,Use the smaller duration.,eos eos,61 63
+qwen,D016,sentence,length,min,joint,length,min,1,1,Use the smaller duration.,,eos,62
+qwen,D016,sentence,length,max,independent,length,max,1,1,Use the larger value.,Use the duration.,eos eos,66 65
+qwen,D016,sentence,length,max,conditional,length,max,1,1,Use the larger value.,Use the larger duration.,eos eos,66 69
+qwen,D016,sentence,length,max,joint,count,min,1,0,Use the smaller count.,,eos,67
+qwen,D016,sentence,count,min,independent,count,min,1,1,Use the smaller value.,Use the count.,eos eos,71 70
+qwen,D016,sentence,count,min,conditional,count,min,1,1,Use the smaller value.,Use the smaller count.,eos eos,71 73
+qwen,D016,sentence,count,min,joint,count,min,1,1,Use the smaller count.,,eos,72
+qwen,D016,sentence,count,max,independent,count,max,1,1,Use the larger value.,Use the count.,eos eos,76 75
+qwen,D016,sentence,count,max,conditional,count,max,1,1,Use the larger value.,Use the larger count.,eos eos,76 79
+qwen,D016,sentence,count,max,joint,count,min,1,0,Use the smaller count.,,eos,77
+smol,D001,phrase,start,min,independent,start,,0,0, R, start time,eos eos,1 0
+smol,D001,phrase,start,min,conditional,,,0,0, R,,eos,1
+smol,D001,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D001,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D001,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D001,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D001,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D001,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D001,phrase,end,min,joint,,,0,0, smaller,,eos,12
+smol,D001,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D001,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D001,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D001,phrase,length,min,independent,length,max,1,0, larger, duration,eos eos,21 20
+smol,D001,phrase,length,min,conditional,,max,0,0, larger,larger,eos eos,21 24
+smol,D001,phrase,length,min,joint,,,0,0, smaller,,eos,22
+smol,D001,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D001,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D001,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D001,phrase,count,min,independent,count,max,1,0, larger, count,eos eos,31 30
+smol,D001,phrase,count,min,conditional,,max,0,0, larger,larger,eos eos,31 34
+smol,D001,phrase,count,min,joint,,,0,0, smaller,,eos,32
+smol,D001,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D001,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D001,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D001,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,41 40
+smol,D001,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D001,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D001,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D001,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D001,sentence,start,max,joint,start,max,1,1, Use the larger start time.,,eos,47
+smol,D001,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D001,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D001,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D001,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D001,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D001,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D001,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D001,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D001,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D001,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D001,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D001,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D001,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,71 70
+smol,D001,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D001,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D001,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D001,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D001,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D002,phrase,start,min,independent,start,min,1,1, smaller, start time,eos eos,1 0
+smol,D002,phrase,start,min,conditional,,min,0,0, smaller,smaller,eos eos,1 3
+smol,D002,phrase,start,min,joint,,,0,0, smaller,,eos,2
+smol,D002,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D002,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D002,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D002,phrase,end,min,independent,end,max,1,0, larger, finish time,eos eos,11 10
+smol,D002,phrase,end,min,conditional,,max,0,0, larger,larger,eos eos,11 14
+smol,D002,phrase,end,min,joint,,,0,0, smaller,,eos,12
+smol,D002,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D002,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D002,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D002,phrase,length,min,independent,length,max,1,0, larger, duration,eos eos,21 20
+smol,D002,phrase,length,min,conditional,,max,0,0, larger,larger,eos eos,21 24
+smol,D002,phrase,length,min,joint,,,0,0, smaller,,eos,22
+smol,D002,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D002,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D002,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D002,phrase,count,min,independent,count,min,1,1, smaller, count,eos eos,31 30
+smol,D002,phrase,count,min,conditional,,min,0,0, smaller,smaller,eos eos,31 33
+smol,D002,phrase,count,min,joint,,,0,0, smaller,,eos,32
+smol,D002,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D002,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D002,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D002,sentence,start,min,independent,count,min,1,0, Use the smaller value., Use the count.,eos eos,41 40
+smol,D002,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D002,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D002,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D002,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D002,sentence,start,max,joint,,,0,0, Use the smaller quantity.,,eos,47
+smol,D002,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D002,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D002,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D002,sentence,end,max,independent,end,max,1,1, Use the larger value., Finish time.,eos eos,56 55
+smol,D002,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D002,sentence,end,max,joint,,,0,0, Use the smaller quantity.,,eos,57
+smol,D002,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D002,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D002,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D002,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D002,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D002,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D002,sentence,count,min,independent,end,min,1,0, Use the smaller value., Finish time,eos eos,71 70
+smol,D002,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D002,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D002,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D002,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D002,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D003,phrase,start,min,independent,start,min,1,1, smaller, start time,eos eos,1 0
+smol,D003,phrase,start,min,conditional,,min,0,0, smaller,smaller,eos eos,1 3
+smol,D003,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D003,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D003,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D003,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D003,phrase,end,min,independent,end,max,1,0, larger, finish time,eos eos,11 10
+smol,D003,phrase,end,min,conditional,,max,0,0, larger,larger,eos eos,11 14
+smol,D003,phrase,end,min,joint,,,0,0, smaller,,eos,12
+smol,D003,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D003,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D003,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D003,phrase,length,min,independent,start,max,1,0, larger, start time,eos eos,21 20
+smol,D003,phrase,length,min,conditional,,max,0,0, larger,larger,eos eos,21 24
+smol,D003,phrase,length,min,joint,,,0,0, smaller,,eos,22
+smol,D003,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D003,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D003,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D003,phrase,count,min,independent,count,min,1,1, smaller, count,eos eos,31 30
+smol,D003,phrase,count,min,conditional,,min,0,0, smaller,smaller,eos eos,31 33
+smol,D003,phrase,count,min,joint,,,0,0, smaller,,eos,32
+smol,D003,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D003,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D003,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D003,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time.,eos eos,41 40
+smol,D003,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D003,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D003,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D003,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D003,sentence,start,max,joint,,,0,0, Use the smaller quantity.,,eos,47
+smol,D003,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D003,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D003,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D003,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D003,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D003,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D003,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D003,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D003,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D003,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D003,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D003,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D003,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,71 70
+smol,D003,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D003,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D003,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D003,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D003,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D004,phrase,start,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,1 0
+smol,D004,phrase,start,min,conditional,,,0,0, The answer has the smaller value.,,eos,1
+smol,D004,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D004,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D004,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D004,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D004,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D004,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D004,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D004,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D004,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D004,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D004,phrase,length,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,21 20
+smol,D004,phrase,length,min,conditional,,,0,0, The answer has the smaller value.,,eos,21
+smol,D004,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D004,phrase,length,max,independent,end,max,1,0, larger, finish time,eos eos,26 25
+smol,D004,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D004,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D004,phrase,count,min,independent,count,min,1,1, smaller, count,eos eos,31 30
+smol,D004,phrase,count,min,conditional,,min,0,0, smaller,smaller,eos eos,31 33
+smol,D004,phrase,count,min,joint,,,0,0, count,,eos,32
+smol,D004,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D004,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D004,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D004,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,41 40
+smol,D004,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D004,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D004,sentence,start,max,independent,end,max,1,0, Use the larger value., Use the finish time.,eos eos,46 45
+smol,D004,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D004,sentence,start,max,joint,start,max,1,1, Use the larger start time.,,eos,47
+smol,D004,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D004,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D004,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D004,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D004,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D004,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D004,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D004,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D004,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D004,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D004,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D004,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D004,sentence,count,min,independent,end,min,1,0, Use the smaller value., Finish time.,eos eos,71 70
+smol,D004,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D004,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D004,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D004,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D004,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D005,phrase,start,min,independent,start,,0,0, 67, start time,eos eos,1 0
+smol,D005,phrase,start,min,conditional,,,0,0, 67,,eos,1
+smol,D005,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D005,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D005,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D005,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D005,phrase,end,min,independent,end,,0,0, 67, finish time,eos eos,11 10
+smol,D005,phrase,end,min,conditional,,,0,0, 67,,eos,11
+smol,D005,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D005,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D005,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D005,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D005,phrase,length,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,21 20
+smol,D005,phrase,length,min,conditional,,,0,0, The answer has the smaller value.,,eos,21
+smol,D005,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D005,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D005,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D005,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D005,phrase,count,min,independent,count,,0,0, The answer has the smaller value., count,eos eos,31 30
+smol,D005,phrase,count,min,conditional,,,0,0, The answer has the smaller value.,,eos,31
+smol,D005,phrase,count,min,joint,,,0,0, count,,eos,32
+smol,D005,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D005,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D005,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D005,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time.,eos eos,41 40
+smol,D005,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D005,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D005,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D005,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D005,sentence,start,max,joint,start,max,1,1, Use the larger start time.,,eos,47
+smol,D005,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time.,eos eos,51 50
+smol,D005,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D005,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D005,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D005,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D005,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D005,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D005,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D005,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D005,sentence,length,max,independent,end,max,1,0, Use the larger value., finish time,eos eos,66 65
+smol,D005,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D005,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D005,sentence,count,min,independent,start,min,1,0, Use the smaller value., start time.,eos eos,71 70
+smol,D005,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D005,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D005,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D005,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D005,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D006,phrase,start,min,independent,start,,0,0, 205, start time,eos eos,1 0
+smol,D006,phrase,start,min,conditional,,,0,0, 205,,eos,1
+smol,D006,phrase,start,min,joint,,,0,0, smaller,,eos,2
+smol,D006,phrase,start,max,independent,start,,0,0, 298, start time,eos eos,6 5
+smol,D006,phrase,start,max,conditional,,,0,0, 298,,eos,6
+smol,D006,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D006,phrase,end,min,independent,end,,0,0, 298, finish time,eos eos,11 10
+smol,D006,phrase,end,min,conditional,,,0,0, 298,,eos,11
+smol,D006,phrase,end,min,joint,,,0,0, smaller,,eos,12
+smol,D006,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D006,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D006,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D006,phrase,length,min,independent,length,min,1,1, smaller, duration,eos eos,21 20
+smol,D006,phrase,length,min,conditional,,min,0,0, smaller,smaller,eos eos,21 23
+smol,D006,phrase,length,min,joint,,,0,0, smaller,,eos,22
+smol,D006,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D006,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D006,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D006,phrase,count,min,independent,count,min,1,1, smaller, count,eos eos,31 30
+smol,D006,phrase,count,min,conditional,,min,0,0, smaller,smaller,eos eos,31 33
+smol,D006,phrase,count,min,joint,,,0,0, smaller,,eos,32
+smol,D006,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D006,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D006,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D006,sentence,start,min,independent,end,min,1,0, Use the smaller value., Use the finish time.,eos eos,41 40
+smol,D006,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D006,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D006,sentence,start,max,independent,end,max,1,0, Use the larger value., Use the finish time.,eos eos,46 45
+smol,D006,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D006,sentence,start,max,joint,start,max,1,1, Use the larger start time.,,eos,47
+smol,D006,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D006,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D006,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D006,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D006,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D006,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D006,sentence,length,min,independent,end,min,1,0, Use the smaller value., Use the finish time.,eos eos,61 60
+smol,D006,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D006,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D006,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D006,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D006,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D006,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,71 70
+smol,D006,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D006,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D006,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D006,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D006,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D007,phrase,start,min,independent,start,max,1,0, larger, start time,eos eos,1 0
+smol,D007,phrase,start,min,conditional,,max,0,0, larger,larger,eos eos,1 4
+smol,D007,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D007,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D007,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D007,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D007,phrase,end,min,independent,end,max,1,0, larger, finish time,eos eos,11 10
+smol,D007,phrase,end,min,conditional,,max,0,0, larger,larger,eos eos,11 14
+smol,D007,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D007,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D007,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D007,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D007,phrase,length,min,independent,length,max,1,0, larger, duration,eos eos,21 20
+smol,D007,phrase,length,min,conditional,,max,0,0, larger,larger,eos eos,21 24
+smol,D007,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D007,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D007,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D007,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D007,phrase,count,min,independent,count,max,1,0, larger, count,eos eos,31 30
+smol,D007,phrase,count,min,conditional,,max,0,0, larger,larger,eos eos,31 34
+smol,D007,phrase,count,min,joint,,,0,0, count,,eos,32
+smol,D007,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D007,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D007,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D007,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,41 40
+smol,D007,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D007,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D007,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D007,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D007,sentence,start,max,joint,start,max,1,1, Use the larger start time.,,eos,47
+smol,D007,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D007,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D007,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D007,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D007,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D007,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D007,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D007,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D007,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D007,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D007,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D007,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D007,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,71 70
+smol,D007,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D007,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D007,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D007,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D007,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D008,phrase,start,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,1 0
+smol,D008,phrase,start,min,conditional,,,0,0, The answer has the smaller value.,,eos,1
+smol,D008,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D008,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D008,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D008,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D008,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D008,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D008,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D008,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D008,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D008,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D008,phrase,length,min,independent,length,,0,0, The answer has the smaller value., duration,eos eos,21 20
+smol,D008,phrase,length,min,conditional,,,0,0, The answer has the smaller value.,,eos,21
+smol,D008,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D008,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D008,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D008,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D008,phrase,count,min,independent,count,max,1,0, larger, count,eos eos,31 30
+smol,D008,phrase,count,min,conditional,,max,0,0, larger,larger,eos eos,31 34
+smol,D008,phrase,count,min,joint,,,0,0, count,,eos,32
+smol,D008,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D008,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D008,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D008,sentence,start,min,independent,count,min,1,0, Use the smaller value., Use the count.,eos eos,41 40
+smol,D008,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D008,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D008,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D008,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D008,sentence,start,max,joint,,,0,0, Use the smaller quantity.,,eos,47
+smol,D008,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D008,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D008,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D008,sentence,end,max,independent,end,max,1,1, Use the larger value., Finish time.,eos eos,56 55
+smol,D008,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D008,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D008,sentence,length,min,independent,end,min,1,0, Use the smaller value., Use the finish time.,eos eos,61 60
+smol,D008,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D008,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D008,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D008,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D008,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D008,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time.,eos eos,71 70
+smol,D008,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D008,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D008,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D008,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D008,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D009,phrase,start,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,1 0
+smol,D009,phrase,start,min,conditional,,,0,0, The answer has the smaller value.,,eos,1
+smol,D009,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D009,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D009,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D009,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D009,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D009,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D009,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D009,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D009,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D009,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D009,phrase,length,min,independent,length,,0,0, The answer has the smaller value., duration,eos eos,21 20
+smol,D009,phrase,length,min,conditional,,,0,0, The answer has the smaller value.,,eos,21
+smol,D009,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D009,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D009,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D009,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D009,phrase,count,min,independent,count,,0,0, The answer has the smaller value., count,eos eos,31 30
+smol,D009,phrase,count,min,conditional,,,0,0, The answer has the smaller value.,,eos,31
+smol,D009,phrase,count,min,joint,,,0,0, count,,eos,32
+smol,D009,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D009,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D009,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D009,sentence,start,min,independent,start,min,1,1, Use the smaller value., Use the start time.,eos eos,41 40
+smol,D009,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D009,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D009,sentence,start,max,independent,start,max,1,1, Use the larger value., Use the start time.,eos eos,46 45
+smol,D009,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D009,sentence,start,max,joint,start,max,1,1, Use the larger start time.,,eos,47
+smol,D009,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D009,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D009,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D009,sentence,end,max,independent,end,max,1,1, Use the larger value., Use the finish time.,eos eos,56 55
+smol,D009,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D009,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D009,sentence,length,min,independent,count,min,1,0, Use the smaller value., Use the count.,eos eos,61 60
+smol,D009,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D009,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D009,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D009,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D009,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D009,sentence,count,min,independent,count,min,1,1, Use the smaller value., Use the count.,eos eos,71 70
+smol,D009,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D009,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D009,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D009,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D009,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D010,phrase,start,min,independent,start,min,1,1, smaller, start time,eos eos,1 0
+smol,D010,phrase,start,min,conditional,,min,0,0, smaller,smaller,eos eos,1 3
+smol,D010,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D010,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D010,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D010,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D010,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D010,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D010,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D010,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D010,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D010,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D010,phrase,length,min,independent,length,min,1,1, smaller, duration,eos eos,21 20
+smol,D010,phrase,length,min,conditional,,min,0,0, smaller,smaller,eos eos,21 23
+smol,D010,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D010,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D010,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D010,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D010,phrase,count,min,independent,count,min,1,1, smaller, count,eos eos,31 30
+smol,D010,phrase,count,min,conditional,,min,0,0, smaller,smaller,eos eos,31 33
+smol,D010,phrase,count,min,joint,,,0,0, count,,eos,32
+smol,D010,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D010,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D010,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D010,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time.,eos eos,41 40
+smol,D010,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D010,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D010,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D010,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D010,sentence,start,max,joint,,,0,0, Use the smaller quantity.,,eos,47
+smol,D010,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D010,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D010,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D010,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D010,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D010,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D010,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D010,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D010,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D010,sentence,length,max,independent,end,max,1,0, Use the larger value., finish time,eos eos,66 65
+smol,D010,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D010,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D010,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,71 70
+smol,D010,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D010,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D010,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D010,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D010,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D011,phrase,start,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,1 0
+smol,D011,phrase,start,min,conditional,,,0,0, The answer has the smaller value.,,eos,1
+smol,D011,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D011,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D011,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D011,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D011,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D011,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D011,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D011,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D011,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D011,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D011,phrase,length,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,21 20
+smol,D011,phrase,length,min,conditional,,,0,0, The answer has the smaller value.,,eos,21
+smol,D011,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D011,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D011,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D011,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D011,phrase,count,min,independent,count,min,1,1, smaller, count,eos eos,31 30
+smol,D011,phrase,count,min,conditional,,min,0,0, smaller,smaller,eos eos,31 33
+smol,D011,phrase,count,min,joint,,,0,0, count,,eos,32
+smol,D011,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D011,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D011,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D011,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time.,eos eos,41 40
+smol,D011,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D011,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D011,sentence,start,max,independent,end,max,1,0, Use the larger value., Use the finish time.,eos eos,46 45
+smol,D011,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D011,sentence,start,max,joint,start,max,1,1, Use the larger start time.,,eos,47
+smol,D011,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time.,eos eos,51 50
+smol,D011,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D011,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D011,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time.,eos eos,56 55
+smol,D011,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D011,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D011,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D011,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D011,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D011,sentence,length,max,independent,end,max,1,0, Use the larger value., finish time,eos eos,66 65
+smol,D011,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D011,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D011,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time.,eos eos,71 70
+smol,D011,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D011,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D011,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D011,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D011,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D012,phrase,start,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,1 0
+smol,D012,phrase,start,min,conditional,,,0,0, The answer has the smaller value.,,eos,1
+smol,D012,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D012,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D012,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D012,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D012,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D012,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D012,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D012,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D012,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D012,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D012,phrase,length,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,21 20
+smol,D012,phrase,length,min,conditional,,,0,0, The answer has the smaller value.,,eos,21
+smol,D012,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D012,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D012,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D012,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D012,phrase,count,min,independent,count,max,1,0, larger, count,eos eos,31 30
+smol,D012,phrase,count,min,conditional,,max,0,0, larger,larger,eos eos,31 34
+smol,D012,phrase,count,min,joint,,,0,0, count,,eos,32
+smol,D012,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D012,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D012,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D012,sentence,start,min,independent,count,min,1,0, Use the smaller value., Use the count.,eos eos,41 40
+smol,D012,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D012,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D012,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D012,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D012,sentence,start,max,joint,count,min,1,0, Use the smaller count.,,eos,47
+smol,D012,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D012,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D012,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D012,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D012,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D012,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D012,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D012,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D012,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D012,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D012,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D012,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D012,sentence,count,min,independent,count,min,1,1, Use the smaller value., Use the count.,eos eos,71 70
+smol,D012,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D012,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D012,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D012,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D012,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D013,phrase,start,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,1 0
+smol,D013,phrase,start,min,conditional,,,0,0, The answer has the smaller value.,,eos,1
+smol,D013,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D013,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D013,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D013,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D013,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D013,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D013,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D013,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D013,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D013,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D013,phrase,length,min,independent,length,,0,0, The answer has the smaller value., duration,eos eos,21 20
+smol,D013,phrase,length,min,conditional,,,0,0, The answer has the smaller value.,,eos,21
+smol,D013,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D013,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D013,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D013,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D013,phrase,count,min,independent,count,min,1,1, smaller, count,eos eos,31 30
+smol,D013,phrase,count,min,conditional,,min,0,0, smaller,smaller,eos eos,31 33
+smol,D013,phrase,count,min,joint,,,0,0, smaller,,eos,32
+smol,D013,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D013,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D013,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D013,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,41 40
+smol,D013,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D013,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D013,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D013,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D013,sentence,start,max,joint,,,0,0, Use the smaller quantity.,,eos,47
+smol,D013,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D013,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D013,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D013,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D013,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D013,sentence,end,max,joint,count,min,1,0, Use the smaller count.,,eos,57
+smol,D013,sentence,length,min,independent,count,min,1,0, Use the smaller value., Use the count.,eos eos,61 60
+smol,D013,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D013,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D013,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D013,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D013,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D013,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,71 70
+smol,D013,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D013,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D013,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D013,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D013,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D014,phrase,start,min,independent,start,max,1,0, larger, start time,eos eos,1 0
+smol,D014,phrase,start,min,conditional,,max,0,0, larger,larger,eos eos,1 4
+smol,D014,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D014,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D014,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D014,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D014,phrase,end,min,independent,end,max,1,0, larger, finish time,eos eos,11 10
+smol,D014,phrase,end,min,conditional,,max,0,0, larger,larger,eos eos,11 14
+smol,D014,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D014,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D014,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D014,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D014,phrase,length,min,independent,length,max,1,0, larger, duration,eos eos,21 20
+smol,D014,phrase,length,min,conditional,,max,0,0, larger,larger,eos eos,21 24
+smol,D014,phrase,length,min,joint,,,0,0, smaller,,eos,22
+smol,D014,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D014,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D014,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D014,phrase,count,min,independent,count,max,1,0, larger, count,eos eos,31 30
+smol,D014,phrase,count,min,conditional,,max,0,0, larger,larger,eos eos,31 34
+smol,D014,phrase,count,min,joint,,,0,0, smaller,,eos,32
+smol,D014,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D014,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D014,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D014,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,41 40
+smol,D014,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D014,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D014,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D014,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D014,sentence,start,max,joint,,,0,0, Use the smaller [quantity].,,eos,47
+smol,D014,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D014,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D014,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D014,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D014,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D014,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D014,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D014,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D014,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D014,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D014,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D014,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D014,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,71 70
+smol,D014,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D014,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D014,sentence,count,max,independent,end,max,1,0, Use the larger value., Finish time,eos eos,76 75
+smol,D014,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D014,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D015,phrase,start,min,independent,start,min,1,1, smaller, start time,eos eos,1 0
+smol,D015,phrase,start,min,conditional,,min,0,0, smaller,smaller,eos eos,1 3
+smol,D015,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D015,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D015,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D015,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D015,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D015,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D015,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D015,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D015,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D015,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D015,phrase,length,min,independent,length,min,1,1, smaller, duration,eos eos,21 20
+smol,D015,phrase,length,min,conditional,,min,0,0, smaller,smaller,eos eos,21 23
+smol,D015,phrase,length,min,joint,,,0,0, duration,,eos,22
+smol,D015,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D015,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D015,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D015,phrase,count,min,independent,count,min,1,1, smaller, count,eos eos,31 30
+smol,D015,phrase,count,min,conditional,,min,0,0, smaller,smaller,eos eos,31 33
+smol,D015,phrase,count,min,joint,,,0,0, count,,eos,32
+smol,D015,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D015,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D015,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D015,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time.,eos eos,41 40
+smol,D015,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D015,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D015,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D015,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D015,sentence,start,max,joint,start,max,1,1, Use the larger start time.,,eos,47
+smol,D015,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D015,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D015,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D015,sentence,end,max,independent,end,max,1,1, Use the larger value., finish time,eos eos,56 55
+smol,D015,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D015,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D015,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D015,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D015,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D015,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D015,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D015,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D015,sentence,count,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,71 70
+smol,D015,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D015,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D015,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D015,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D015,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77
+smol,D016,phrase,start,min,independent,start,,0,0, The answer has the smaller value., start time,eos eos,1 0
+smol,D016,phrase,start,min,conditional,,,0,0, The answer has the smaller value.,,eos,1
+smol,D016,phrase,start,min,joint,,,0,0, start time,,eos,2
+smol,D016,phrase,start,max,independent,start,max,1,1, larger, start time,eos eos,6 5
+smol,D016,phrase,start,max,conditional,,max,0,0, larger,larger,eos eos,6 9
+smol,D016,phrase,start,max,joint,,,0,0, larger,,eos,7
+smol,D016,phrase,end,min,independent,end,,0,0, The answer has the smaller value., finish time,eos eos,11 10
+smol,D016,phrase,end,min,conditional,,,0,0, The answer has the smaller value.,,eos,11
+smol,D016,phrase,end,min,joint,,,0,0, finish time,,eos,12
+smol,D016,phrase,end,max,independent,end,max,1,1, larger, finish time,eos eos,16 15
+smol,D016,phrase,end,max,conditional,,max,0,0, larger,larger,eos eos,16 19
+smol,D016,phrase,end,max,joint,,,0,0, larger,,eos,17
+smol,D016,phrase,length,min,independent,start,max,1,0, larger, start time,eos eos,21 20
+smol,D016,phrase,length,min,conditional,,max,0,0, larger,larger,eos eos,21 24
+smol,D016,phrase,length,min,joint,,,0,0, smaller,,eos,22
+smol,D016,phrase,length,max,independent,length,max,1,1, larger, duration,eos eos,26 25
+smol,D016,phrase,length,max,conditional,,max,0,0, larger,larger,eos eos,26 29
+smol,D016,phrase,length,max,joint,,,0,0, larger,,eos,27
+smol,D016,phrase,count,min,independent,count,max,1,0, larger, count,eos eos,31 30
+smol,D016,phrase,count,min,conditional,,max,0,0, larger,larger,eos eos,31 34
+smol,D016,phrase,count,min,joint,,,0,0, smaller,,eos,32
+smol,D016,phrase,count,max,independent,count,max,1,1, larger, count,eos eos,36 35
+smol,D016,phrase,count,max,conditional,,max,0,0, larger,larger,eos eos,36 39
+smol,D016,phrase,count,max,joint,,,0,0, larger,,eos,37
+smol,D016,sentence,start,min,independent,end,min,1,0, Use the smaller value., finish time.,eos eos,41 40
+smol,D016,sentence,start,min,conditional,start,min,1,1, Use the smaller value.,Use the smaller start time.,eos eos,41 43
+smol,D016,sentence,start,min,joint,start,min,1,1, Use the smaller start time.,,eos,42
+smol,D016,sentence,start,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,46 45
+smol,D016,sentence,start,max,conditional,start,max,1,1, Use the larger value.,Use the larger start time.,eos eos,46 49
+smol,D016,sentence,start,max,joint,start,max,1,1, Use the larger start time.,,eos,47
+smol,D016,sentence,end,min,independent,end,min,1,1, Use the smaller value., finish time,eos eos,51 50
+smol,D016,sentence,end,min,conditional,end,min,1,1, Use the smaller value.,Use the smaller finish time.,eos eos,51 53
+smol,D016,sentence,end,min,joint,end,min,1,1, Use the smaller finish time.,,eos,52
+smol,D016,sentence,end,max,independent,end,max,1,1, Use the larger value., Finish time.,eos eos,56 55
+smol,D016,sentence,end,max,conditional,end,max,1,1, Use the larger value.,Use the larger finish time.,eos eos,56 59
+smol,D016,sentence,end,max,joint,end,max,1,1, Use the larger finish time.,,eos,57
+smol,D016,sentence,length,min,independent,end,min,1,0, Use the smaller value., finish time,eos eos,61 60
+smol,D016,sentence,length,min,conditional,length,min,1,1, Use the smaller value.,Use the smaller duration.,eos eos,61 63
+smol,D016,sentence,length,min,joint,length,min,1,1, Use the smaller duration.,,eos,62
+smol,D016,sentence,length,max,independent,count,max,1,0, Use the larger value., Use the count.,eos eos,66 65
+smol,D016,sentence,length,max,conditional,length,max,1,1, Use the larger value.,Use the larger duration.,eos eos,66 69
+smol,D016,sentence,length,max,joint,length,max,1,1, Use the larger duration.,,eos,67
+smol,D016,sentence,count,min,independent,end,min,1,0, Use the smaller value., Finish time,eos eos,71 70
+smol,D016,sentence,count,min,conditional,count,min,1,1, Use the smaller value.,Use the smaller count.,eos eos,71 73
+smol,D016,sentence,count,min,joint,count,min,1,1, Use the smaller count.,,eos,72
+smol,D016,sentence,count,max,independent,count,max,1,1, Use the larger value., Use the count.,eos eos,76 75
+smol,D016,sentence,count,max,conditional,count,max,1,1, Use the larger value.,Use the larger count.,eos eos,76 79
+smol,D016,sentence,count,max,joint,count,max,1,1, Use the larger count.,,eos,77

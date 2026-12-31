@@ -1,0 +1,52 @@
+{
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+ "gpu": "NVIDIA L4",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "python": "3.13.18",
+ "pillow": "13.0.0",
+ "choice_ids": [
+  [
+   32
+  ],
+  [
+   33
+  ]
+ ],
+ "hashes": {
+  "hardware.json": "3e2a1a4b15f023db680c63c37f4794f855160ab63f5a8a686ead85b12fdadae0",
+  "tracks.py": "2cbd905117ef5ef50105794af15fa38c66596b529c769b6cb65395040b077696",
+  "tracks.safetensors": "17d679e9b940b6bba12a23f7ee783fb7f4ad0155d11e247ac5beaf987fbfa6bd",
+  "prompts.py": "87477bbd96c12a2f14b4855e960ca7cdc28ed02d174d600dcd6c6931fa297329",
+  "guided.py": "7553695fb11305ece83f18da5d238a227199b7495466a8299125502d16464a65",
+  "reader.py": "a8453c3f303d8871e6c0d174c7e44ae20b9038e30b8dc5f8f3d5bfeed9edc8cd",
+  "movies.json": "999d66f99cc2b81d3a687e34f531c664a121fda4bf50d346ba5b89a8a18e93df",
+  "diagnostic.json": "4d1ed6b7f463c4b76d737085cf46f14fdf210cf68889314a89b1610883d8c229",
+  "protocol.md": "cb50aef50144ced9ff9955f905e59e8bd65268a7f72a837f1a10da5d74219f4f"
+ },
+ "checkpoint_parameters": 944739,
+ "frozen": true,
+ "verification": [],
+ "batch": 4,
+ "cache": false,
+ "arms": [
+  "image",
+  "estimate",
+  "guided",
+  "exact",
+  "wrong",
+  "text_estimate",
+  "text_exact",
+  "explicit_estimate",
+  "explicit_exact"
+ ],
+ "start_unix": 1798518131.4187396,
+ "objects_expected": 288,
+ "paired_pixels_checked": 64,
+ "previous_runs": [],
+ "objects": 288,
+ "complete": true,
+ "elapsed_s": 2730.250457763672,
+ "peak_allocated_gb": 4.58344448
+}

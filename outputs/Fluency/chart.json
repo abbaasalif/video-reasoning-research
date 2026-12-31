@@ -1,0 +1,5826 @@
+{
+ "qwen/extra/matched/copy/all": {
+  "conditional": {
+   "n": 1280,
+   "exact": 1278,
+   "answers": 1278,
+   "valid": 1278,
+   "incidental": 0,
+   "strictID": 159,
+   "strictOp": 159,
+   "fixed": 4,
+   "lost": 0,
+   "opUp": 7,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "fixed_rule": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F022/qwen/extra/matched/reverse/copy/start/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/start/max"
+   }
+  },
+  "independent": {
+   "n": 1280,
+   "exact": 1271,
+   "answers": 1274,
+   "valid": 1278,
+   "incidental": 3,
+   "strictID": 155,
+   "strictOp": 152,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F081/qwen/extra/matched/reverse/copy/start/max",
+    "wrong": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F022/qwen/extra/matched/reverse/copy/start/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/start/max"
+   }
+  },
+  "joint": {
+   "n": 1280,
+   "exact": 1280,
+   "answers": 1280,
+   "valid": 1280,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 6,
+   "lost": 0,
+   "opUp": 9,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "fixed_rule": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/start/max"
+   }
+  }
+ },
+ "qwen/extra/matched/copy/count": {
+  "conditional": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/count/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/count/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/count/max"
+   }
+  }
+ },
+ "qwen/extra/matched/copy/end": {
+  "conditional": {
+   "n": 320,
+   "exact": 319,
+   "answers": 319,
+   "valid": 319,
+   "incidental": 0,
+   "strictID": 159,
+   "strictOp": 159,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F022/qwen/extra/matched/reverse/copy/end/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/end/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 319,
+   "answers": 319,
+   "valid": 319,
+   "incidental": 0,
+   "strictID": 159,
+   "strictOp": 159,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F022/qwen/extra/matched/reverse/copy/end/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/end/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 1,
+   "lost": 0,
+   "opUp": 1,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F022/qwen/extra/matched/reverse/copy/end/max",
+    "fixed_rule": "Explore.html#F022/qwen/extra/matched/reverse/copy/end/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/end/max"
+   }
+  }
+ },
+ "qwen/extra/matched/copy/length": {
+  "conditional": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 1,
+   "lost": 0,
+   "opUp": 1,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F029/qwen/extra/matched/forward/copy/length/min",
+    "fixed_rule": "Explore.html#F029/qwen/extra/matched/forward/copy/length/min",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/length/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 319,
+   "answers": 319,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 159,
+   "strictOp": 159,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F029/qwen/extra/matched/forward/copy/length/min",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/length/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 1,
+   "lost": 0,
+   "opUp": 1,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F029/qwen/extra/matched/forward/copy/length/min",
+    "fixed_rule": "Explore.html#F029/qwen/extra/matched/forward/copy/length/min",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/length/max"
+   }
+  }
+ },
+ "qwen/extra/matched/copy/start": {
+  "conditional": {
+   "n": 320,
+   "exact": 319,
+   "answers": 319,
+   "valid": 319,
+   "incidental": 0,
+   "strictID": 159,
+   "strictOp": 159,
+   "fixed": 3,
+   "lost": 0,
+   "opUp": 6,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "fixed_rule": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F022/qwen/extra/matched/reverse/copy/start/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/start/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 313,
+   "answers": 316,
+   "valid": 319,
+   "incidental": 3,
+   "strictID": 156,
+   "strictOp": 153,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F081/qwen/extra/matched/reverse/copy/start/max",
+    "wrong": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F022/qwen/extra/matched/reverse/copy/start/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/start/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 4,
+   "lost": 0,
+   "opUp": 7,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "fixed_rule": "Explore.html#F004/qwen/extra/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/copy/start/max"
+   }
+  }
+ },
+ "qwen/extra/matched/questions/all": {
+  "conditional": {
+   "n": 3840,
+   "exact": 617,
+   "answers": 1003,
+   "valid": 2757,
+   "incidental": 386,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 104,
+   "lost": 365,
+   "opUp": 6,
+   "opDown": 500,
+   "samples": {
+    "fixed": "Explore.html#F006/qwen/extra/matched/forward/alternate/end/max",
+    "lost": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F037/qwen/extra/matched/forward/new/length/min",
+    "lost_rule": "Explore.html#F001/qwen/extra/matched/forward/short/length/min",
+    "accidental": "Explore.html#F002/qwen/extra/matched/reverse/short/end/max",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "invalid": "Explore.html#F001/qwen/extra/matched/reverse/alternate/start/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 3840,
+   "exact": 1111,
+   "answers": 1264,
+   "valid": 2781,
+   "incidental": 153,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/count/max",
+    "invalid": "Explore.html#F001/qwen/extra/matched/reverse/alternate/start/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 3840,
+   "exact": 1076,
+   "answers": 1698,
+   "valid": 3716,
+   "incidental": 622,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 861,
+   "lost": 427,
+   "opUp": 487,
+   "opDown": 522,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/extra/matched/forward/short/count/max",
+    "lost": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F003/qwen/extra/matched/forward/short/count/max",
+    "lost_rule": "Explore.html#F001/qwen/extra/matched/forward/short/length/min",
+    "accidental": "Explore.html#F002/qwen/extra/matched/reverse/short/end/max",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "invalid": "Explore.html#F002/qwen/extra/matched/forward/short/end/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/short/end/max"
+   }
+  }
+ },
+ "qwen/extra/matched/questions/count": {
+  "conditional": {
+   "n": 960,
+   "exact": 333,
+   "answers": 333,
+   "valid": 915,
+   "incidental": 0,
+   "strictID": 2,
+   "strictOp": 2,
+   "fixed": 0,
+   "lost": 6,
+   "opUp": 0,
+   "opDown": 6,
+   "samples": {
+    "lost": "Explore.html#F029/qwen/extra/matched/forward/alternate/count/min",
+    "lost_rule": "Explore.html#F029/qwen/extra/matched/forward/alternate/count/min",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/count/max",
+    "invalid": "Explore.html#F007/qwen/extra/matched/reverse/alternate/count/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/alternate/count/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 339,
+   "answers": 339,
+   "valid": 923,
+   "incidental": 0,
+   "strictID": 2,
+   "strictOp": 2,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/count/max",
+    "invalid": "Explore.html#F007/qwen/extra/matched/reverse/alternate/count/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 663,
+   "answers": 663,
+   "valid": 939,
+   "incidental": 0,
+   "strictID": 57,
+   "strictOp": 57,
+   "fixed": 335,
+   "lost": 11,
+   "opUp": 335,
+   "opDown": 11,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/extra/matched/forward/short/count/max",
+    "lost": "Explore.html#F029/qwen/extra/matched/forward/alternate/count/min",
+    "fixed_rule": "Explore.html#F003/qwen/extra/matched/forward/short/count/max",
+    "lost_rule": "Explore.html#F029/qwen/extra/matched/forward/alternate/count/min",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/count/max",
+    "invalid": "Explore.html#F029/qwen/extra/matched/forward/alternate/count/min",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/extra/matched/questions/end": {
+  "conditional": {
+   "n": 960,
+   "exact": 43,
+   "answers": 119,
+   "valid": 622,
+   "incidental": 76,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 27,
+   "lost": 60,
+   "opUp": 0,
+   "opDown": 109,
+   "samples": {
+    "fixed": "Explore.html#F006/qwen/extra/matched/forward/alternate/end/max",
+    "lost": "Explore.html#F001/qwen/extra/matched/forward/new/end/max",
+    "lost_rule": "Explore.html#F001/qwen/extra/matched/forward/new/end/max",
+    "accidental": "Explore.html#F002/qwen/extra/matched/reverse/short/end/max",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/alternate/end/min",
+    "invalid": "Explore.html#F002/qwen/extra/matched/forward/short/end/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 152,
+   "answers": 152,
+   "valid": 611,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/alternate/end/max",
+    "invalid": "Explore.html#F003/qwen/extra/matched/forward/short/end/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 117,
+   "answers": 278,
+   "valid": 946,
+   "incidental": 161,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 201,
+   "lost": 75,
+   "opUp": 74,
+   "opDown": 109,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/extra/matched/reverse/short/end/max",
+    "lost": "Explore.html#F001/qwen/extra/matched/forward/new/end/min",
+    "fixed_rule": "Explore.html#F003/qwen/extra/matched/reverse/short/end/max",
+    "lost_rule": "Explore.html#F001/qwen/extra/matched/forward/new/end/max",
+    "accidental": "Explore.html#F002/qwen/extra/matched/reverse/short/end/max",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/alternate/end/min",
+    "invalid": "Explore.html#F002/qwen/extra/matched/forward/short/end/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/short/end/max"
+   }
+  }
+ },
+ "qwen/extra/matched/questions/length": {
+  "conditional": {
+   "n": 960,
+   "exact": 237,
+   "answers": 470,
+   "valid": 822,
+   "incidental": 233,
+   "strictID": 31,
+   "strictOp": 0,
+   "fixed": 32,
+   "lost": 227,
+   "opUp": 4,
+   "opDown": 382,
+   "samples": {
+    "fixed": "Explore.html#F008/qwen/extra/matched/forward/alternate/length/min",
+    "lost": "Explore.html#F001/qwen/extra/matched/forward/short/length/min",
+    "fixed_rule": "Explore.html#F037/qwen/extra/matched/forward/new/length/min",
+    "lost_rule": "Explore.html#F001/qwen/extra/matched/forward/short/length/min",
+    "accidental": "Explore.html#F003/qwen/extra/matched/forward/short/length/min",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/length/min",
+    "invalid": "Explore.html#F003/qwen/extra/matched/reverse/new/length/max",
+    "exact": "Explore.html#F004/qwen/extra/matched/reverse/new/length/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 615,
+   "answers": 665,
+   "valid": 822,
+   "incidental": 50,
+   "strictID": 42,
+   "strictOp": 38,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F009/qwen/extra/matched/reverse/alternate/length/min",
+    "wrong": "Explore.html#F002/qwen/extra/matched/forward/alternate/length/min",
+    "invalid": "Explore.html#F003/qwen/extra/matched/reverse/new/length/max",
+    "exact": "Explore.html#F001/qwen/extra/matched/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 294,
+   "answers": 550,
+   "valid": 959,
+   "incidental": 256,
+   "strictID": 46,
+   "strictOp": 0,
+   "fixed": 152,
+   "lost": 267,
+   "opUp": 76,
+   "opDown": 397,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/extra/matched/reverse/new/length/max",
+    "lost": "Explore.html#F001/qwen/extra/matched/forward/short/length/min",
+    "fixed_rule": "Explore.html#F007/qwen/extra/matched/reverse/new/length/max",
+    "lost_rule": "Explore.html#F001/qwen/extra/matched/forward/short/length/min",
+    "accidental": "Explore.html#F003/qwen/extra/matched/forward/short/length/min",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/length/min",
+    "invalid": "Explore.html#F151/qwen/extra/matched/forward/new/length/max",
+    "exact": "Explore.html#F004/qwen/extra/matched/reverse/new/length/max"
+   }
+  }
+ },
+ "qwen/extra/matched/questions/start": {
+  "conditional": {
+   "n": 960,
+   "exact": 4,
+   "answers": 81,
+   "valid": 398,
+   "incidental": 77,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 45,
+   "lost": 72,
+   "opUp": 2,
+   "opDown": 3,
+   "samples": {
+    "fixed": "Explore.html#F006/qwen/extra/matched/forward/new/start/max",
+    "lost": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F041/qwen/extra/matched/reverse/new/start/max",
+    "lost_rule": "Explore.html#F135/qwen/extra/matched/forward/new/start/max",
+    "accidental": "Explore.html#F006/qwen/extra/matched/forward/new/start/max",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "invalid": "Explore.html#F001/qwen/extra/matched/reverse/alternate/start/max",
+    "exact": "Explore.html#F041/qwen/extra/matched/reverse/new/start/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 5,
+   "answers": 108,
+   "valid": 425,
+   "incidental": 103,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/alternate/start/max",
+    "invalid": "Explore.html#F001/qwen/extra/matched/reverse/alternate/start/max",
+    "exact": "Explore.html#F113/qwen/extra/matched/reverse/new/start/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 2,
+   "answers": 207,
+   "valid": 872,
+   "incidental": 205,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 173,
+   "lost": 74,
+   "opUp": 2,
+   "opDown": 5,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/extra/matched/reverse/short/start/max",
+    "lost": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F048/qwen/extra/matched/forward/new/start/max",
+    "lost_rule": "Explore.html#F113/qwen/extra/matched/reverse/new/start/max",
+    "accidental": "Explore.html#F003/qwen/extra/matched/reverse/short/start/max",
+    "wrong": "Explore.html#F001/qwen/extra/matched/forward/short/start/max",
+    "invalid": "Explore.html#F006/qwen/extra/matched/forward/short/start/min",
+    "exact": "Explore.html#F048/qwen/extra/matched/forward/new/start/max"
+   }
+  }
+ },
+ "qwen/free/matched/questions/all": {
+  "conditional": {
+   "n": 2560,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 971,
+   "opUp": 0,
+   "opDown": 378,
+   "samples": {
+    "lost": "Explore.html#F001/qwen/free/matched/forward/short/length/max",
+    "lost_rule": "Explore.html#F001/qwen/free/matched/forward/alternate/count/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/start/max"
+   }
+  },
+  "independent": {
+   "n": 2560,
+   "exact": 378,
+   "answers": 971,
+   "valid": 2497,
+   "incidental": 593,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/free/matched/forward/short/length/min",
+    "wrong": "Explore.html#F001/qwen/free/matched/forward/short/start/max",
+    "invalid": "Explore.html#F004/qwen/free/matched/forward/alternate/length/max",
+    "exact": "Explore.html#F001/qwen/free/matched/forward/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 2560,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 971,
+   "opUp": 0,
+   "opDown": 378,
+   "samples": {
+    "lost": "Explore.html#F001/qwen/free/matched/forward/short/length/max",
+    "lost_rule": "Explore.html#F001/qwen/free/matched/forward/alternate/count/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/start/max"
+   }
+  }
+ },
+ "qwen/free/matched/questions/count": {
+  "conditional": {
+   "n": 640,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 317,
+   "opUp": 0,
+   "opDown": 229,
+   "samples": {
+    "lost": "Explore.html#F001/qwen/free/matched/forward/short/count/max",
+    "lost_rule": "Explore.html#F001/qwen/free/matched/forward/alternate/count/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/count/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 229,
+   "answers": 317,
+   "valid": 639,
+   "incidental": 88,
+   "strictID": 17,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/free/matched/forward/short/count/min",
+    "wrong": "Explore.html#F002/qwen/free/matched/forward/short/count/min",
+    "invalid": "Explore.html#F130/qwen/free/matched/forward/alternate/count/min",
+    "exact": "Explore.html#F001/qwen/free/matched/forward/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 317,
+   "opUp": 0,
+   "opDown": 229,
+   "samples": {
+    "lost": "Explore.html#F001/qwen/free/matched/forward/short/count/max",
+    "lost_rule": "Explore.html#F001/qwen/free/matched/forward/alternate/count/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/count/max"
+   }
+  }
+ },
+ "qwen/free/matched/questions/end": {
+  "conditional": {
+   "n": 640,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 39,
+   "opUp": 0,
+   "opDown": 39,
+   "samples": {
+    "lost": "Explore.html#F012/qwen/free/matched/reverse/short/end/max",
+    "lost_rule": "Explore.html#F012/qwen/free/matched/reverse/short/end/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 39,
+   "answers": 39,
+   "valid": 635,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/free/matched/forward/short/end/min",
+    "invalid": "Explore.html#F021/qwen/free/matched/forward/alternate/end/min",
+    "exact": "Explore.html#F012/qwen/free/matched/reverse/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 39,
+   "opUp": 0,
+   "opDown": 39,
+   "samples": {
+    "lost": "Explore.html#F012/qwen/free/matched/reverse/short/end/max",
+    "lost_rule": "Explore.html#F012/qwen/free/matched/reverse/short/end/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/end/max"
+   }
+  }
+ },
+ "qwen/free/matched/questions/length": {
+  "conditional": {
+   "n": 640,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 328,
+   "opUp": 0,
+   "opDown": 55,
+   "samples": {
+    "lost": "Explore.html#F001/qwen/free/matched/forward/short/length/max",
+    "lost_rule": "Explore.html#F006/qwen/free/matched/forward/short/length/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/length/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 55,
+   "answers": 328,
+   "valid": 621,
+   "incidental": 273,
+   "strictID": 22,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/free/matched/forward/short/length/min",
+    "wrong": "Explore.html#F002/qwen/free/matched/forward/alternate/length/max",
+    "invalid": "Explore.html#F004/qwen/free/matched/forward/alternate/length/max",
+    "exact": "Explore.html#F006/qwen/free/matched/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 328,
+   "opUp": 0,
+   "opDown": 55,
+   "samples": {
+    "lost": "Explore.html#F001/qwen/free/matched/forward/short/length/max",
+    "lost_rule": "Explore.html#F006/qwen/free/matched/forward/short/length/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/length/max"
+   }
+  }
+ },
+ "qwen/free/matched/questions/start": {
+  "conditional": {
+   "n": 640,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 287,
+   "opUp": 0,
+   "opDown": 55,
+   "samples": {
+    "lost": "Explore.html#F003/qwen/free/matched/forward/short/start/max",
+    "lost_rule": "Explore.html#F003/qwen/free/matched/forward/alternate/start/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/start/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 55,
+   "answers": 287,
+   "valid": 602,
+   "incidental": 232,
+   "strictID": 40,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/qwen/free/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/free/matched/forward/short/start/max",
+    "invalid": "Explore.html#F009/qwen/free/matched/reverse/alternate/start/max",
+    "exact": "Explore.html#F003/qwen/free/matched/forward/alternate/start/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 287,
+   "opUp": 0,
+   "opDown": 55,
+   "samples": {
+    "lost": "Explore.html#F003/qwen/free/matched/forward/short/start/max",
+    "lost_rule": "Explore.html#F003/qwen/free/matched/forward/alternate/start/max",
+    "invalid": "Explore.html#F001/qwen/free/matched/forward/short/start/max"
+   }
+  }
+ },
+ "qwen/main/bare/questions/all": {
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 495,
+   "valid": 3840,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/bare/forward/short/start/max",
+    "correct_id": "Explore.html#F004/qwen/main/bare/forward/short/start/max"
+   }
+  }
+ },
+ "qwen/main/bare/questions/count": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 182,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 10,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/bare/forward/short/count/max",
+    "correct_id": "Explore.html#F007/qwen/main/bare/reverse/short/count/max"
+   }
+  }
+ },
+ "qwen/main/bare/questions/end": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 33,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/bare/forward/short/end/min",
+    "correct_id": "Explore.html#F007/qwen/main/bare/forward/new/end/max"
+   }
+  }
+ },
+ "qwen/main/bare/questions/length": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 147,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 10,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/bare/forward/short/length/min",
+    "correct_id": "Explore.html#F006/qwen/main/bare/forward/short/length/max"
+   }
+  }
+ },
+ "qwen/main/bare/questions/start": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 133,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 3,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/bare/forward/short/start/max",
+    "correct_id": "Explore.html#F004/qwen/main/bare/forward/short/start/max"
+   }
+  }
+ },
+ "qwen/main/matched/copy/all": {
+  "conditional": {
+   "n": 1280,
+   "exact": 1275,
+   "answers": 1277,
+   "valid": 1277,
+   "incidental": 2,
+   "strictID": 157,
+   "strictOp": 156,
+   "fixed": 1,
+   "lost": 3,
+   "opUp": 3,
+   "opDown": 5,
+   "samples": {
+    "fixed": "Explore.html#F056/qwen/main/matched/reverse/copy/count/min",
+    "lost": "Explore.html#F108/qwen/main/matched/forward/copy/start/max",
+    "fixed_rule": "Explore.html#F012/qwen/main/matched/forward/copy/count/min",
+    "lost_rule": "Explore.html#F108/qwen/main/matched/forward/copy/start/max",
+    "accidental": "Explore.html#F112/qwen/main/matched/forward/copy/length/min",
+    "invalid": "Explore.html#F108/qwen/main/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/start/max"
+   }
+  },
+  "independent": {
+   "n": 1280,
+   "exact": 1277,
+   "answers": 1279,
+   "valid": 1280,
+   "incidental": 2,
+   "strictID": 159,
+   "strictOp": 157,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F012/qwen/main/matched/forward/copy/count/min",
+    "wrong": "Explore.html#F056/qwen/main/matched/reverse/copy/count/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/start/max"
+   }
+  },
+  "joint": {
+   "n": 1280,
+   "exact": 5,
+   "answers": 259,
+   "valid": 1280,
+   "incidental": 254,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 1020,
+   "opUp": 0,
+   "opDown": 1272,
+   "samples": {
+    "lost": "Explore.html#F001/qwen/main/matched/forward/copy/end/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/copy/start/max",
+    "accidental": "Explore.html#F001/qwen/main/matched/forward/copy/start/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/copy/end/max",
+    "exact": "Explore.html#F016/qwen/main/matched/forward/copy/length/max"
+   }
+  }
+ },
+ "qwen/main/matched/copy/count": {
+  "conditional": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 1,
+   "lost": 0,
+   "opUp": 3,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F056/qwen/main/matched/reverse/copy/count/min",
+    "fixed_rule": "Explore.html#F012/qwen/main/matched/forward/copy/count/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/count/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 317,
+   "answers": 319,
+   "valid": 320,
+   "incidental": 2,
+   "strictID": 159,
+   "strictOp": 157,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F012/qwen/main/matched/forward/copy/count/min",
+    "wrong": "Explore.html#F056/qwen/main/matched/reverse/copy/count/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/count/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 0,
+   "answers": 0,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 319,
+   "opUp": 0,
+   "opDown": 317,
+   "samples": {
+    "lost": "Explore.html#F001/qwen/main/matched/forward/copy/count/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/copy/count/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/copy/count/max"
+   }
+  }
+ },
+ "qwen/main/matched/copy/end": {
+  "conditional": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/end/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/end/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 0,
+   "answers": 7,
+   "valid": 320,
+   "incidental": 7,
+   "strictID": 1,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 313,
+   "opUp": 0,
+   "opDown": 320,
+   "samples": {
+    "lost": "Explore.html#F001/qwen/main/matched/forward/copy/end/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/copy/end/max",
+    "accidental": "Explore.html#F005/qwen/main/matched/reverse/copy/end/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/copy/end/max"
+   }
+  }
+ },
+ "qwen/main/matched/copy/length": {
+  "conditional": {
+   "n": 320,
+   "exact": 318,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 2,
+   "strictID": 160,
+   "strictOp": 159,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 2,
+   "samples": {
+    "lost_rule": "Explore.html#F112/qwen/main/matched/forward/copy/length/min",
+    "accidental": "Explore.html#F112/qwen/main/matched/forward/copy/length/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/length/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/length/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 5,
+   "answers": 161,
+   "valid": 320,
+   "incidental": 156,
+   "strictID": 80,
+   "strictOp": 1,
+   "fixed": 0,
+   "lost": 159,
+   "opUp": 0,
+   "opDown": 315,
+   "samples": {
+    "lost": "Explore.html#F003/qwen/main/matched/forward/copy/length/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/copy/length/max",
+    "accidental": "Explore.html#F001/qwen/main/matched/forward/copy/length/max",
+    "wrong": "Explore.html#F003/qwen/main/matched/forward/copy/length/max",
+    "exact": "Explore.html#F016/qwen/main/matched/forward/copy/length/max"
+   }
+  }
+ },
+ "qwen/main/matched/copy/start": {
+  "conditional": {
+   "n": 320,
+   "exact": 317,
+   "answers": 317,
+   "valid": 317,
+   "incidental": 0,
+   "strictID": 157,
+   "strictOp": 157,
+   "fixed": 0,
+   "lost": 3,
+   "opUp": 0,
+   "opDown": 3,
+   "samples": {
+    "lost": "Explore.html#F108/qwen/main/matched/forward/copy/start/max",
+    "lost_rule": "Explore.html#F108/qwen/main/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F108/qwen/main/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/start/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "exact": "Explore.html#F001/qwen/main/matched/forward/copy/start/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 0,
+   "answers": 91,
+   "valid": 320,
+   "incidental": 91,
+   "strictID": 17,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 229,
+   "opUp": 0,
+   "opDown": 320,
+   "samples": {
+    "lost": "Explore.html#F003/qwen/main/matched/forward/copy/start/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/copy/start/max",
+    "accidental": "Explore.html#F001/qwen/main/matched/forward/copy/start/max",
+    "wrong": "Explore.html#F003/qwen/main/matched/forward/copy/start/max"
+   }
+  }
+ },
+ "qwen/main/matched/questions/all": {
+  "conditional": {
+   "n": 3840,
+   "exact": 537,
+   "answers": 1103,
+   "valid": 3735,
+   "incidental": 566,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 161,
+   "lost": 461,
+   "opUp": 0,
+   "opDown": 695,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/matched/forward/new/start/max",
+    "lost": "Explore.html#F001/qwen/main/matched/forward/short/length/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "accidental": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max",
+    "invalid": "Explore.html#F002/qwen/main/matched/forward/alternate/start/max",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/alternate/count/max"
+   }
+  },
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 1121,
+   "valid": 3840,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 674,
+   "lost": 956,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/matched/forward/short/count/max",
+    "lost": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max",
+    "correct_id": "Explore.html#F001/qwen/main/matched/forward/short/count/max"
+   }
+  },
+  "followup": {
+   "n": 3840,
+   "exact": 1223,
+   "answers": 1419,
+   "valid": 3735,
+   "incidental": 196,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 25,
+   "lost": 9,
+   "opUp": 0,
+   "opDown": 9,
+   "samples": {
+    "fixed": "Explore.html#F004/qwen/main/matched/reverse/new/end/max",
+    "lost": "Explore.html#F006/qwen/main/matched/forward/short/start/max",
+    "lost_rule": "Explore.html#F072/qwen/main/matched/reverse/new/length/max",
+    "accidental": "Explore.html#F002/qwen/main/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max",
+    "invalid": "Explore.html#F002/qwen/main/matched/forward/alternate/start/max",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 3840,
+   "exact": 1232,
+   "answers": 1403,
+   "valid": 3735,
+   "incidental": 171,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F002/qwen/main/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max",
+    "invalid": "Explore.html#F002/qwen/main/matched/forward/alternate/start/max",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 3840,
+   "exact": 78,
+   "answers": 512,
+   "valid": 3840,
+   "incidental": 434,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 166,
+   "lost": 1057,
+   "opUp": 3,
+   "opDown": 1157,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/matched/forward/new/start/max",
+    "lost": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "fixed_rule": "Explore.html#F015/qwen/main/matched/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "accidental": "Explore.html#F001/qwen/main/matched/forward/new/start/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/main/matched/questions/count": {
+  "conditional": {
+   "n": 960,
+   "exact": 300,
+   "answers": 300,
+   "valid": 959,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/count/max",
+    "invalid": "Explore.html#F056/qwen/main/matched/reverse/alternate/count/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/alternate/count/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 352,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 19,
+   "strictOp": 0,
+   "fixed": 240,
+   "lost": 188,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/matched/forward/short/count/max",
+    "lost": "Explore.html#F001/qwen/main/matched/forward/alternate/count/min",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/alternate/count/min",
+    "correct_id": "Explore.html#F001/qwen/main/matched/forward/short/count/max"
+   }
+  },
+  "followup": {
+   "n": 960,
+   "exact": 300,
+   "answers": 300,
+   "valid": 959,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/count/max",
+    "invalid": "Explore.html#F056/qwen/main/matched/reverse/alternate/count/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/alternate/count/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 300,
+   "answers": 300,
+   "valid": 959,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/count/max",
+    "invalid": "Explore.html#F056/qwen/main/matched/reverse/alternate/count/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 62,
+   "answers": 62,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 3,
+   "lost": 241,
+   "opUp": 3,
+   "opDown": 241,
+   "samples": {
+    "fixed": "Explore.html#F015/qwen/main/matched/forward/alternate/count/max",
+    "lost": "Explore.html#F002/qwen/main/matched/forward/alternate/count/max",
+    "fixed_rule": "Explore.html#F015/qwen/main/matched/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F002/qwen/main/matched/forward/alternate/count/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/count/max",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/main/matched/questions/end": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 185,
+   "valid": 960,
+   "incidental": 185,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 32,
+   "lost": 164,
+   "opUp": 0,
+   "opDown": 317,
+   "samples": {
+    "fixed": "Explore.html#F009/qwen/main/matched/forward/alternate/end/max",
+    "lost": "Explore.html#F002/qwen/main/matched/forward/short/end/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "accidental": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/alternate/end/min"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 147,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 89,
+   "lost": 259,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/main/matched/reverse/new/end/max",
+    "lost": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "correct_id": "Explore.html#F003/qwen/main/matched/reverse/short/end/max"
+   }
+  },
+  "followup": {
+   "n": 960,
+   "exact": 316,
+   "answers": 342,
+   "valid": 960,
+   "incidental": 26,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 25,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 1,
+   "samples": {
+    "fixed": "Explore.html#F004/qwen/main/matched/reverse/new/end/max",
+    "lost_rule": "Explore.html#F155/qwen/main/matched/forward/new/end/max",
+    "accidental": "Explore.html#F004/qwen/main/matched/reverse/new/end/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/alternate/end/max",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 317,
+   "answers": 317,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/alternate/end/max",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 119,
+   "valid": 960,
+   "incidental": 119,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 33,
+   "lost": 231,
+   "opUp": 0,
+   "opDown": 317,
+   "samples": {
+    "fixed": "Explore.html#F009/qwen/main/matched/forward/new/end/max",
+    "lost": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/short/end/max",
+    "accidental": "Explore.html#F006/qwen/main/matched/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/end/max"
+   }
+  }
+ },
+ "qwen/main/matched/questions/length": {
+  "conditional": {
+   "n": 960,
+   "exact": 237,
+   "answers": 425,
+   "valid": 959,
+   "incidental": 188,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 3,
+   "lost": 193,
+   "opUp": 0,
+   "opDown": 378,
+   "samples": {
+    "fixed": "Explore.html#F035/qwen/main/matched/reverse/alternate/length/max",
+    "lost": "Explore.html#F001/qwen/main/matched/forward/short/length/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/short/length/max",
+    "accidental": "Explore.html#F003/qwen/main/matched/forward/short/length/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/length/max",
+    "invalid": "Explore.html#F056/qwen/main/matched/reverse/short/length/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/new/length/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 315,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 21,
+   "strictOp": 0,
+   "fixed": 105,
+   "lost": 405,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/main/matched/reverse/alternate/length/max",
+    "lost": "Explore.html#F001/qwen/main/matched/forward/short/length/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/length/max",
+    "correct_id": "Explore.html#F003/qwen/main/matched/forward/new/length/max"
+   }
+  },
+  "followup": {
+   "n": 960,
+   "exact": 607,
+   "answers": 611,
+   "valid": 959,
+   "incidental": 4,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 4,
+   "opUp": 0,
+   "opDown": 8,
+   "samples": {
+    "lost": "Explore.html#F140/qwen/main/matched/forward/short/length/min",
+    "lost_rule": "Explore.html#F072/qwen/main/matched/reverse/new/length/max",
+    "accidental": "Explore.html#F072/qwen/main/matched/reverse/new/length/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/alternate/length/max",
+    "invalid": "Explore.html#F056/qwen/main/matched/reverse/short/length/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/short/length/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 615,
+   "answers": 615,
+   "valid": 959,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/alternate/length/max",
+    "invalid": "Explore.html#F056/qwen/main/matched/reverse/short/length/min",
+    "exact": "Explore.html#F001/qwen/main/matched/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 16,
+   "answers": 150,
+   "valid": 960,
+   "incidental": 134,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 2,
+   "lost": 467,
+   "opUp": 0,
+   "opDown": 599,
+   "samples": {
+    "fixed": "Explore.html#F139/qwen/main/matched/reverse/new/length/max",
+    "lost": "Explore.html#F001/qwen/main/matched/forward/short/length/max",
+    "lost_rule": "Explore.html#F001/qwen/main/matched/forward/short/length/max",
+    "accidental": "Explore.html#F001/qwen/main/matched/forward/new/length/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/length/max",
+    "exact": "Explore.html#F003/qwen/main/matched/forward/new/length/max"
+   }
+  }
+ },
+ "qwen/main/matched/questions/start": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 193,
+   "valid": 857,
+   "incidental": 193,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 126,
+   "lost": 104,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/matched/forward/new/start/max",
+    "lost": "Explore.html#F002/qwen/main/matched/forward/short/start/min",
+    "accidental": "Explore.html#F001/qwen/main/matched/forward/new/start/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max",
+    "invalid": "Explore.html#F002/qwen/main/matched/forward/alternate/start/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 307,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 11,
+   "strictOp": 0,
+   "fixed": 240,
+   "lost": 104,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/qwen/main/matched/forward/alternate/start/max",
+    "lost": "Explore.html#F003/qwen/main/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max",
+    "correct_id": "Explore.html#F002/qwen/main/matched/forward/short/start/max"
+   }
+  },
+  "followup": {
+   "n": 960,
+   "exact": 0,
+   "answers": 166,
+   "valid": 857,
+   "incidental": 166,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 5,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F006/qwen/main/matched/forward/short/start/max",
+    "accidental": "Explore.html#F002/qwen/main/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max",
+    "invalid": "Explore.html#F002/qwen/main/matched/forward/alternate/start/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 171,
+   "valid": 857,
+   "incidental": 171,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F002/qwen/main/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max",
+    "invalid": "Explore.html#F002/qwen/main/matched/forward/alternate/start/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 181,
+   "valid": 960,
+   "incidental": 181,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 128,
+   "lost": 118,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/matched/forward/new/start/max",
+    "lost": "Explore.html#F002/qwen/main/matched/forward/short/start/min",
+    "accidental": "Explore.html#F001/qwen/main/matched/forward/new/start/max",
+    "wrong": "Explore.html#F001/qwen/main/matched/forward/short/start/max"
+   }
+  }
+ },
+ "qwen/main/names/questions/all": {
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 47,
+   "valid": 1130,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/names/forward/alternate/length/min",
+    "invalid": "Explore.html#F001/qwen/main/names/forward/short/start/max",
+    "correct_id": "Explore.html#F009/qwen/main/names/forward/new/count/max"
+   }
+  }
+ },
+ "qwen/main/names/questions/count": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 16,
+   "valid": 356,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/names/forward/new/count/max",
+    "invalid": "Explore.html#F001/qwen/main/names/forward/short/count/max",
+    "correct_id": "Explore.html#F009/qwen/main/names/forward/new/count/max"
+   }
+  }
+ },
+ "qwen/main/names/questions/end": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 4,
+   "valid": 264,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/names/forward/new/end/min",
+    "invalid": "Explore.html#F001/qwen/main/names/forward/short/end/max",
+    "correct_id": "Explore.html#F038/qwen/main/names/forward/short/end/max"
+   }
+  }
+ },
+ "qwen/main/names/questions/length": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 14,
+   "valid": 370,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/names/forward/alternate/length/min",
+    "invalid": "Explore.html#F001/qwen/main/names/forward/short/length/max",
+    "correct_id": "Explore.html#F021/qwen/main/names/forward/alternate/length/max"
+   }
+  }
+ },
+ "qwen/main/names/questions/start": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 13,
+   "valid": 140,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F012/qwen/main/names/forward/alternate/start/max",
+    "invalid": "Explore.html#F001/qwen/main/names/forward/short/start/max",
+    "correct_id": "Explore.html#F021/qwen/main/names/forward/alternate/start/max"
+   }
+  }
+ },
+ "qwen/main/other/questions/all": {
+  "conditional": {
+   "n": 3840,
+   "exact": 527,
+   "answers": 1107,
+   "valid": 3741,
+   "incidental": 580,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 180,
+   "lost": 459,
+   "opUp": 0,
+   "opDown": 690,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/other/forward/new/start/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "lost_rule": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "accidental": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "invalid": "Explore.html#F001/qwen/main/other/forward/alternate/start/max",
+    "exact": "Explore.html#F001/qwen/main/other/forward/alternate/count/max"
+   }
+  },
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 1098,
+   "valid": 3840,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 680,
+   "lost": 968,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/other/forward/short/count/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "correct_id": "Explore.html#F001/qwen/main/other/forward/short/count/max"
+   }
+  },
+  "independent": {
+   "n": 3840,
+   "exact": 1217,
+   "answers": 1386,
+   "valid": 3741,
+   "incidental": 169,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/count/max",
+    "invalid": "Explore.html#F001/qwen/main/other/forward/alternate/start/max",
+    "exact": "Explore.html#F001/qwen/main/other/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 3840,
+   "exact": 53,
+   "answers": 473,
+   "valid": 3837,
+   "incidental": 420,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 171,
+   "lost": 1084,
+   "opUp": 2,
+   "opDown": 1166,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/other/forward/new/start/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "fixed_rule": "Explore.html#F045/qwen/main/other/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "accidental": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "invalid": "Explore.html#F092/qwen/main/other/forward/short/count/min",
+    "exact": "Explore.html#F009/qwen/main/other/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/main/other/questions/count": {
+  "conditional": {
+   "n": 960,
+   "exact": 288,
+   "answers": 288,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/count/max",
+    "exact": "Explore.html#F001/qwen/main/other/forward/alternate/count/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 313,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 11,
+   "strictOp": 0,
+   "fixed": 223,
+   "lost": 198,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/other/forward/short/count/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/alternate/count/min",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/alternate/count/min",
+    "correct_id": "Explore.html#F001/qwen/main/other/forward/short/count/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 288,
+   "answers": 288,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/count/max",
+    "exact": "Explore.html#F001/qwen/main/other/forward/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 44,
+   "answers": 44,
+   "valid": 957,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 1,
+   "lost": 245,
+   "opUp": 1,
+   "opDown": 245,
+   "samples": {
+    "fixed": "Explore.html#F045/qwen/main/other/forward/alternate/count/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/alternate/count/max",
+    "fixed_rule": "Explore.html#F045/qwen/main/other/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F001/qwen/main/other/forward/alternate/count/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/count/max",
+    "invalid": "Explore.html#F092/qwen/main/other/forward/short/count/min",
+    "exact": "Explore.html#F009/qwen/main/other/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/main/other/questions/end": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 183,
+   "valid": 960,
+   "incidental": 183,
+   "strictID": 1,
+   "strictOp": 0,
+   "fixed": 30,
+   "lost": 165,
+   "opUp": 0,
+   "opDown": 318,
+   "samples": {
+    "fixed": "Explore.html#F018/qwen/main/other/forward/alternate/end/max",
+    "lost": "Explore.html#F002/qwen/main/other/forward/short/end/max",
+    "lost_rule": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "accidental": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/alternate/end/min"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 164,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 93,
+   "lost": 247,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F005/qwen/main/other/forward/alternate/end/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "correct_id": "Explore.html#F003/qwen/main/other/reverse/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 318,
+   "answers": 318,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/other/forward/alternate/end/max",
+    "exact": "Explore.html#F001/qwen/main/other/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 107,
+   "valid": 960,
+   "incidental": 107,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 30,
+   "lost": 241,
+   "opUp": 0,
+   "opDown": 318,
+   "samples": {
+    "fixed": "Explore.html#F018/qwen/main/other/forward/alternate/end/max",
+    "lost": "Explore.html#F002/qwen/main/other/forward/short/end/max",
+    "lost_rule": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "accidental": "Explore.html#F001/qwen/main/other/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/alternate/end/min"
+   }
+  }
+ },
+ "qwen/main/other/questions/length": {
+  "conditional": {
+   "n": 960,
+   "exact": 239,
+   "answers": 415,
+   "valid": 959,
+   "incidental": 176,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 2,
+   "lost": 198,
+   "opUp": 0,
+   "opDown": 372,
+   "samples": {
+    "fixed": "Explore.html#F039/qwen/main/other/forward/new/length/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/length/max",
+    "lost_rule": "Explore.html#F001/qwen/main/other/forward/short/length/max",
+    "accidental": "Explore.html#F003/qwen/main/other/forward/short/length/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/length/max",
+    "invalid": "Explore.html#F121/qwen/main/other/reverse/short/length/max",
+    "exact": "Explore.html#F001/qwen/main/other/forward/new/length/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 303,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 12,
+   "strictOp": 0,
+   "fixed": 111,
+   "lost": 419,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F005/qwen/main/other/forward/alternate/length/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/length/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/length/max",
+    "correct_id": "Explore.html#F003/qwen/main/other/forward/new/length/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 611,
+   "answers": 611,
+   "valid": 959,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/other/forward/alternate/length/max",
+    "invalid": "Explore.html#F121/qwen/main/other/reverse/short/length/max",
+    "exact": "Explore.html#F001/qwen/main/other/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 9,
+   "answers": 124,
+   "valid": 960,
+   "incidental": 115,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 4,
+   "lost": 491,
+   "opUp": 1,
+   "opDown": 603,
+   "samples": {
+    "fixed": "Explore.html#F039/qwen/main/other/forward/new/length/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/length/min",
+    "fixed_rule": "Explore.html#F110/qwen/main/other/forward/short/length/max",
+    "lost_rule": "Explore.html#F001/qwen/main/other/forward/short/length/max",
+    "accidental": "Explore.html#F002/qwen/main/other/forward/new/length/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/length/min",
+    "exact": "Explore.html#F044/qwen/main/other/reverse/new/length/max"
+   }
+  }
+ },
+ "qwen/main/other/questions/start": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 221,
+   "valid": 862,
+   "incidental": 221,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 148,
+   "lost": 96,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/other/forward/new/start/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "accidental": "Explore.html#F001/qwen/main/other/forward/new/start/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "invalid": "Explore.html#F001/qwen/main/other/forward/alternate/start/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 318,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 12,
+   "strictOp": 0,
+   "fixed": 253,
+   "lost": 104,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/qwen/main/other/forward/short/start/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "correct_id": "Explore.html#F002/qwen/main/other/forward/short/start/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 169,
+   "valid": 862,
+   "incidental": 169,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/new/start/max",
+    "invalid": "Explore.html#F001/qwen/main/other/forward/alternate/start/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 198,
+   "valid": 960,
+   "incidental": 198,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 136,
+   "lost": 107,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/other/forward/new/start/max",
+    "lost": "Explore.html#F001/qwen/main/other/forward/short/start/max",
+    "accidental": "Explore.html#F001/qwen/main/other/forward/new/start/max",
+    "wrong": "Explore.html#F001/qwen/main/other/forward/short/start/max"
+   }
+  }
+ },
+ "qwen/main/text/questions/all": {
+  "conditional": {
+   "n": 3840,
+   "exact": 358,
+   "answers": 410,
+   "valid": 827,
+   "incidental": 52,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 36,
+   "lost": 20,
+   "opUp": 0,
+   "opDown": 36,
+   "samples": {
+    "fixed": "Explore.html#F021/qwen/main/text/forward/alternate/length/max",
+    "lost": "Explore.html#F028/qwen/main/text/reverse/short/end/max",
+    "lost_rule": "Explore.html#F005/qwen/main/text/forward/alternate/length/min",
+    "accidental": "Explore.html#F005/qwen/main/text/forward/alternate/length/min",
+    "wrong": "Explore.html#F001/qwen/main/text/forward/alternate/length/min",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/start/max",
+    "exact": "Explore.html#F001/qwen/main/text/forward/new/length/max"
+   }
+  },
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 183,
+   "valid": 734,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 181,
+   "lost": 392,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/text/forward/short/count/max",
+    "lost": "Explore.html#F001/qwen/main/text/forward/new/length/max",
+    "wrong": "Explore.html#F001/qwen/main/text/reverse/new/count/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/start/max",
+    "correct_id": "Explore.html#F001/qwen/main/text/forward/short/count/max"
+   }
+  },
+  "independent": {
+   "n": 3840,
+   "exact": 394,
+   "answers": 394,
+   "valid": 827,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/text/forward/alternate/length/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/start/max",
+    "exact": "Explore.html#F001/qwen/main/text/forward/new/length/max"
+   }
+  },
+  "joint": {
+   "n": 3840,
+   "exact": 771,
+   "answers": 1084,
+   "valid": 3840,
+   "incidental": 313,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 732,
+   "lost": 42,
+   "opUp": 437,
+   "opDown": 60,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/text/forward/short/end/max",
+    "lost": "Explore.html#F006/qwen/main/text/reverse/alternate/length/min",
+    "fixed_rule": "Explore.html#F001/qwen/main/text/forward/short/end/max",
+    "lost_rule": "Explore.html#F005/qwen/main/text/forward/alternate/length/min",
+    "accidental": "Explore.html#F001/qwen/main/text/forward/new/end/max",
+    "wrong": "Explore.html#F001/qwen/main/text/forward/short/start/max",
+    "exact": "Explore.html#F001/qwen/main/text/forward/short/end/max"
+   }
+  }
+ },
+ "qwen/main/text/questions/count": {
+  "conditional": {
+   "n": 960,
+   "exact": 14,
+   "answers": 14,
+   "valid": 165,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/text/reverse/short/count/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/count/max",
+    "exact": "Explore.html#F008/qwen/main/text/reverse/short/count/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 158,
+   "valid": 630,
+   "incidental": 0,
+   "strictID": 2,
+   "strictOp": 0,
+   "fixed": 156,
+   "lost": 12,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/text/forward/short/count/max",
+    "lost": "Explore.html#F008/qwen/main/text/reverse/short/count/max",
+    "wrong": "Explore.html#F001/qwen/main/text/reverse/new/count/max",
+    "invalid": "Explore.html#F001/qwen/main/text/reverse/short/count/max",
+    "correct_id": "Explore.html#F001/qwen/main/text/forward/short/count/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 14,
+   "answers": 14,
+   "valid": 165,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/text/reverse/short/count/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/count/max",
+    "exact": "Explore.html#F008/qwen/main/text/reverse/short/count/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 7,
+   "answers": 7,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 7,
+   "lost": 14,
+   "opUp": 7,
+   "opDown": 14,
+   "samples": {
+    "fixed": "Explore.html#F048/qwen/main/text/forward/alternate/count/max",
+    "lost": "Explore.html#F008/qwen/main/text/reverse/short/count/max",
+    "fixed_rule": "Explore.html#F048/qwen/main/text/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F008/qwen/main/text/reverse/short/count/max",
+    "wrong": "Explore.html#F001/qwen/main/text/forward/short/count/max",
+    "exact": "Explore.html#F048/qwen/main/text/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/main/text/questions/end": {
+  "conditional": {
+   "n": 960,
+   "exact": 14,
+   "answers": 19,
+   "valid": 27,
+   "incidental": 5,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 7,
+   "opUp": 0,
+   "opDown": 12,
+   "samples": {
+    "lost": "Explore.html#F028/qwen/main/text/reverse/short/end/max",
+    "lost_rule": "Explore.html#F028/qwen/main/text/reverse/short/end/max",
+    "accidental": "Explore.html#F042/qwen/main/text/forward/short/end/max",
+    "wrong": "Explore.html#F028/qwen/main/text/reverse/short/end/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/end/max",
+    "exact": "Explore.html#F054/qwen/main/text/reverse/short/end/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 4,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 26,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F028/qwen/main/text/reverse/short/end/max",
+    "wrong": "Explore.html#F019/qwen/main/text/reverse/new/end/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 26,
+   "answers": 26,
+   "valid": 27,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F071/qwen/main/text/forward/new/end/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/end/max",
+    "exact": "Explore.html#F028/qwen/main/text/reverse/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 112,
+   "answers": 354,
+   "valid": 960,
+   "incidental": 242,
+   "strictID": 9,
+   "strictOp": 0,
+   "fixed": 335,
+   "lost": 7,
+   "opUp": 98,
+   "opDown": 12,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/text/forward/short/end/max",
+    "lost": "Explore.html#F028/qwen/main/text/reverse/short/end/max",
+    "fixed_rule": "Explore.html#F001/qwen/main/text/forward/short/end/max",
+    "lost_rule": "Explore.html#F028/qwen/main/text/reverse/short/end/max",
+    "accidental": "Explore.html#F001/qwen/main/text/forward/new/end/max",
+    "wrong": "Explore.html#F001/qwen/main/text/forward/alternate/end/min",
+    "exact": "Explore.html#F001/qwen/main/text/forward/short/end/max"
+   }
+  }
+ },
+ "qwen/main/text/questions/length": {
+  "conditional": {
+   "n": 960,
+   "exact": 330,
+   "answers": 377,
+   "valid": 631,
+   "incidental": 47,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 36,
+   "lost": 13,
+   "opUp": 0,
+   "opDown": 24,
+   "samples": {
+    "fixed": "Explore.html#F021/qwen/main/text/forward/alternate/length/max",
+    "lost": "Explore.html#F048/qwen/main/text/forward/alternate/length/min",
+    "lost_rule": "Explore.html#F005/qwen/main/text/forward/alternate/length/min",
+    "accidental": "Explore.html#F005/qwen/main/text/forward/alternate/length/min",
+    "wrong": "Explore.html#F001/qwen/main/text/forward/alternate/length/min",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/length/max",
+    "exact": "Explore.html#F001/qwen/main/text/forward/new/length/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 1,
+   "valid": 41,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 1,
+   "lost": 354,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F147/qwen/main/text/reverse/short/length/max",
+    "lost": "Explore.html#F001/qwen/main/text/forward/new/length/max",
+    "wrong": "Explore.html#F019/qwen/main/text/reverse/short/length/min",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/length/max",
+    "correct_id": "Explore.html#F147/qwen/main/text/reverse/short/length/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 354,
+   "answers": 354,
+   "valid": 631,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/text/forward/alternate/length/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/length/max",
+    "exact": "Explore.html#F001/qwen/main/text/forward/new/length/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 648,
+   "answers": 706,
+   "valid": 960,
+   "incidental": 58,
+   "strictID": 19,
+   "strictOp": 1,
+   "fixed": 373,
+   "lost": 21,
+   "opUp": 328,
+   "opDown": 34,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/main/text/forward/short/length/max",
+    "lost": "Explore.html#F006/qwen/main/text/reverse/alternate/length/min",
+    "fixed_rule": "Explore.html#F001/qwen/main/text/forward/short/length/max",
+    "lost_rule": "Explore.html#F005/qwen/main/text/forward/alternate/length/min",
+    "accidental": "Explore.html#F005/qwen/main/text/forward/alternate/length/min",
+    "wrong": "Explore.html#F001/qwen/main/text/forward/alternate/length/min",
+    "exact": "Explore.html#F001/qwen/main/text/forward/short/length/max"
+   }
+  }
+ },
+ "qwen/main/text/questions/start": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 4,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F067/qwen/main/text/reverse/new/start/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/start/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 24,
+   "valid": 59,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 24,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F019/qwen/main/text/forward/alternate/start/max",
+    "wrong": "Explore.html#F019/qwen/main/text/reverse/short/start/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/start/max",
+    "correct_id": "Explore.html#F019/qwen/main/text/forward/alternate/start/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 4,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F067/qwen/main/text/reverse/new/start/max",
+    "invalid": "Explore.html#F001/qwen/main/text/forward/short/start/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 4,
+   "answers": 17,
+   "valid": 960,
+   "incidental": 13,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 17,
+   "lost": 0,
+   "opUp": 4,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/qwen/main/text/forward/short/start/max",
+    "fixed_rule": "Explore.html#F079/qwen/main/text/forward/short/start/max",
+    "accidental": "Explore.html#F002/qwen/main/text/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/main/text/forward/short/start/max",
+    "exact": "Explore.html#F079/qwen/main/text/forward/short/start/max"
+   }
+  }
+ },
+ "qwen/main/wrong/questions/all": {
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 408,
+   "valid": 3840,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/wrong/forward/short/start/max",
+    "correct_id": "Explore.html#F002/qwen/main/wrong/forward/new/end/max"
+   }
+  }
+ },
+ "qwen/main/wrong/questions/count": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 156,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 9,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/wrong/forward/short/count/max",
+    "correct_id": "Explore.html#F002/qwen/main/wrong/forward/new/count/max"
+   }
+  }
+ },
+ "qwen/main/wrong/questions/end": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 36,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/wrong/forward/short/end/min",
+    "correct_id": "Explore.html#F002/qwen/main/wrong/forward/new/end/max"
+   }
+  }
+ },
+ "qwen/main/wrong/questions/length": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 105,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 5,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/wrong/forward/short/length/min",
+    "correct_id": "Explore.html#F007/qwen/main/wrong/forward/short/length/max"
+   }
+  }
+ },
+ "qwen/main/wrong/questions/start": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 111,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 5,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/main/wrong/forward/short/start/max",
+    "correct_id": "Explore.html#F005/qwen/main/wrong/forward/short/start/max"
+   }
+  }
+ },
+ "qwen/restricted/matched/questions/all": {
+  "conditional": {
+   "n": 2560,
+   "exact": 603,
+   "answers": 1035,
+   "valid": 2560,
+   "incidental": 432,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 324,
+   "lost": 293,
+   "opUp": 266,
+   "opDown": 78,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "lost": "Explore.html#F001/qwen/restricted/matched/forward/short/length/max",
+    "fixed_rule": "Explore.html#F002/qwen/restricted/matched/forward/alternate/count/min",
+    "lost_rule": "Explore.html#F006/qwen/restricted/matched/forward/short/length/max",
+    "accidental": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/end/max",
+    "exact": "Explore.html#F001/qwen/restricted/matched/forward/alternate/count/max"
+   }
+  },
+  "independent": {
+   "n": 2560,
+   "exact": 415,
+   "answers": 1004,
+   "valid": 2560,
+   "incidental": 589,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/restricted/matched/forward/short/length/min",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "exact": "Explore.html#F001/qwen/restricted/matched/forward/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 2560,
+   "exact": 539,
+   "answers": 921,
+   "valid": 2560,
+   "incidental": 382,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 503,
+   "lost": 586,
+   "opUp": 328,
+   "opDown": 204,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "lost": "Explore.html#F001/qwen/restricted/matched/forward/short/length/max",
+    "fixed_rule": "Explore.html#F002/qwen/restricted/matched/forward/alternate/end/min",
+    "lost_rule": "Explore.html#F003/qwen/restricted/matched/forward/alternate/start/max",
+    "accidental": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/end/max",
+    "exact": "Explore.html#F001/qwen/restricted/matched/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/restricted/matched/questions/count": {
+  "conditional": {
+   "n": 640,
+   "exact": 339,
+   "answers": 339,
+   "valid": 640,
+   "incidental": 0,
+   "strictID": 31,
+   "strictOp": 31,
+   "fixed": 53,
+   "lost": 29,
+   "opUp": 112,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F008/qwen/restricted/matched/forward/short/count/max",
+    "lost": "Explore.html#F001/qwen/restricted/matched/forward/short/count/min",
+    "fixed_rule": "Explore.html#F002/qwen/restricted/matched/forward/alternate/count/min",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/count/min",
+    "exact": "Explore.html#F001/qwen/restricted/matched/forward/alternate/count/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 227,
+   "answers": 315,
+   "valid": 640,
+   "incidental": 88,
+   "strictID": 16,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/restricted/matched/forward/short/count/min",
+    "wrong": "Explore.html#F002/qwen/restricted/matched/forward/short/count/min",
+    "exact": "Explore.html#F001/qwen/restricted/matched/forward/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 300,
+   "answers": 301,
+   "valid": 640,
+   "incidental": 1,
+   "strictID": 7,
+   "strictOp": 6,
+   "fixed": 93,
+   "lost": 107,
+   "opUp": 112,
+   "opDown": 39,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/restricted/matched/forward/alternate/count/min",
+    "lost": "Explore.html#F001/qwen/restricted/matched/forward/short/count/max",
+    "fixed_rule": "Explore.html#F002/qwen/restricted/matched/forward/alternate/count/min",
+    "lost_rule": "Explore.html#F007/qwen/restricted/matched/forward/alternate/count/max",
+    "accidental": "Explore.html#F158/qwen/restricted/matched/reverse/short/count/max",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/count/max",
+    "exact": "Explore.html#F001/qwen/restricted/matched/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/restricted/matched/questions/end": {
+  "conditional": {
+   "n": 640,
+   "exact": 10,
+   "answers": 61,
+   "valid": 640,
+   "incidental": 51,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 28,
+   "lost": 9,
+   "opUp": 0,
+   "opDown": 32,
+   "samples": {
+    "fixed": "Explore.html#F037/qwen/restricted/matched/reverse/alternate/end/min",
+    "lost": "Explore.html#F037/qwen/restricted/matched/reverse/short/end/max",
+    "lost_rule": "Explore.html#F012/qwen/restricted/matched/reverse/short/end/max",
+    "accidental": "Explore.html#F012/qwen/restricted/matched/reverse/short/end/max",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/end/max",
+    "exact": "Explore.html#F024/qwen/restricted/matched/reverse/alternate/end/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 42,
+   "answers": 42,
+   "valid": 640,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/end/min",
+    "exact": "Explore.html#F012/qwen/restricted/matched/reverse/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 146,
+   "answers": 279,
+   "valid": 640,
+   "incidental": 133,
+   "strictID": 18,
+   "strictOp": 12,
+   "fixed": 255,
+   "lost": 18,
+   "opUp": 141,
+   "opDown": 37,
+   "samples": {
+    "fixed": "Explore.html#F002/qwen/restricted/matched/forward/short/end/min",
+    "lost": "Explore.html#F024/qwen/restricted/matched/reverse/alternate/end/max",
+    "fixed_rule": "Explore.html#F002/qwen/restricted/matched/forward/alternate/end/min",
+    "lost_rule": "Explore.html#F012/qwen/restricted/matched/reverse/short/end/max",
+    "accidental": "Explore.html#F002/qwen/restricted/matched/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/end/max",
+    "exact": "Explore.html#F002/qwen/restricted/matched/forward/alternate/end/max"
+   }
+  }
+ },
+ "qwen/restricted/matched/questions/length": {
+  "conditional": {
+   "n": 640,
+   "exact": 62,
+   "answers": 281,
+   "valid": 640,
+   "incidental": 219,
+   "strictID": 36,
+   "strictOp": 0,
+   "fixed": 117,
+   "lost": 173,
+   "opUp": 42,
+   "opDown": 35,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/restricted/matched/forward/short/length/min",
+    "lost": "Explore.html#F001/qwen/restricted/matched/forward/short/length/max",
+    "fixed_rule": "Explore.html#F019/qwen/restricted/matched/reverse/short/length/min",
+    "lost_rule": "Explore.html#F006/qwen/restricted/matched/forward/short/length/max",
+    "accidental": "Explore.html#F002/qwen/restricted/matched/forward/short/length/min",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/length/max",
+    "exact": "Explore.html#F012/qwen/restricted/matched/forward/short/length/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 55,
+   "answers": 337,
+   "valid": 640,
+   "incidental": 282,
+   "strictID": 23,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/restricted/matched/forward/short/length/min",
+    "wrong": "Explore.html#F002/qwen/restricted/matched/forward/alternate/length/max",
+    "exact": "Explore.html#F006/qwen/restricted/matched/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 74,
+   "answers": 183,
+   "valid": 640,
+   "incidental": 109,
+   "strictID": 2,
+   "strictOp": 0,
+   "fixed": 82,
+   "lost": 236,
+   "opUp": 56,
+   "opDown": 37,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/restricted/matched/forward/short/length/min",
+    "lost": "Explore.html#F001/qwen/restricted/matched/forward/short/length/max",
+    "fixed_rule": "Explore.html#F010/qwen/restricted/matched/reverse/short/length/min",
+    "lost_rule": "Explore.html#F006/qwen/restricted/matched/forward/short/length/max",
+    "accidental": "Explore.html#F003/qwen/restricted/matched/forward/short/length/max",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/length/max",
+    "exact": "Explore.html#F010/qwen/restricted/matched/reverse/short/length/max"
+   }
+  }
+ },
+ "qwen/restricted/matched/questions/start": {
+  "conditional": {
+   "n": 640,
+   "exact": 192,
+   "answers": 354,
+   "valid": 640,
+   "incidental": 162,
+   "strictID": 18,
+   "strictOp": 2,
+   "fixed": 126,
+   "lost": 82,
+   "opUp": 112,
+   "opDown": 11,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "lost": "Explore.html#F003/qwen/restricted/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F002/qwen/restricted/matched/reverse/short/start/max",
+    "lost_rule": "Explore.html#F063/qwen/restricted/matched/forward/alternate/start/max",
+    "accidental": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/alternate/start/min",
+    "exact": "Explore.html#F002/qwen/restricted/matched/reverse/short/start/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 91,
+   "answers": 310,
+   "valid": 640,
+   "incidental": 219,
+   "strictID": 46,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/qwen/restricted/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "exact": "Explore.html#F003/qwen/restricted/matched/forward/alternate/start/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 19,
+   "answers": 158,
+   "valid": 640,
+   "incidental": 139,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 73,
+   "lost": 225,
+   "opUp": 19,
+   "opDown": 91,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "lost": "Explore.html#F003/qwen/restricted/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F002/qwen/restricted/matched/reverse/short/start/max",
+    "lost_rule": "Explore.html#F003/qwen/restricted/matched/forward/alternate/start/max",
+    "accidental": "Explore.html#F001/qwen/restricted/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/restricted/matched/forward/alternate/start/max",
+    "exact": "Explore.html#F002/qwen/restricted/matched/reverse/short/start/max"
+   }
+  }
+ },
+ "qwen/tie/matched/questions/all": {
+  "conditional": {
+   "n": 2560,
+   "exact": 469,
+   "answers": 904,
+   "valid": 2560,
+   "incidental": 435,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 297,
+   "lost": 315,
+   "opUp": 197,
+   "opDown": 76,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "lost": "Explore.html#F001/qwen/tie/matched/forward/short/length/max",
+    "fixed_rule": "Explore.html#F002/qwen/tie/matched/forward/alternate/count/min",
+    "lost_rule": "Explore.html#F006/qwen/tie/matched/forward/short/length/max",
+    "accidental": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/end/max",
+    "exact": "Explore.html#F001/qwen/tie/matched/forward/alternate/count/max"
+   }
+  },
+  "independent": {
+   "n": 2560,
+   "exact": 348,
+   "answers": 922,
+   "valid": 2560,
+   "incidental": 574,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/tie/matched/forward/short/length/min",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "exact": "Explore.html#F001/qwen/tie/matched/forward/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 2560,
+   "exact": 533,
+   "answers": 934,
+   "valid": 2560,
+   "incidental": 401,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 557,
+   "lost": 545,
+   "opUp": 342,
+   "opDown": 157,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "lost": "Explore.html#F001/qwen/tie/matched/forward/short/length/max",
+    "fixed_rule": "Explore.html#F001/qwen/tie/matched/reverse/alternate/count/min",
+    "lost_rule": "Explore.html#F006/qwen/tie/matched/forward/short/length/max",
+    "accidental": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/end/max",
+    "exact": "Explore.html#F001/qwen/tie/matched/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/tie/matched/questions/count": {
+  "conditional": {
+   "n": 640,
+   "exact": 267,
+   "answers": 267,
+   "valid": 640,
+   "incidental": 0,
+   "strictID": 16,
+   "strictOp": 16,
+   "fixed": 25,
+   "lost": 41,
+   "opUp": 62,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F008/qwen/tie/matched/forward/short/count/max",
+    "lost": "Explore.html#F001/qwen/tie/matched/forward/short/count/min",
+    "fixed_rule": "Explore.html#F002/qwen/tie/matched/forward/alternate/count/min",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/count/min",
+    "exact": "Explore.html#F001/qwen/tie/matched/forward/alternate/count/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 205,
+   "answers": 283,
+   "valid": 640,
+   "incidental": 78,
+   "strictID": 14,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/tie/matched/forward/short/count/min",
+    "wrong": "Explore.html#F001/qwen/tie/matched/reverse/alternate/count/min",
+    "exact": "Explore.html#F001/qwen/tie/matched/forward/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 316,
+   "answers": 317,
+   "valid": 640,
+   "incidental": 1,
+   "strictID": 9,
+   "strictOp": 8,
+   "fixed": 125,
+   "lost": 91,
+   "opUp": 140,
+   "opDown": 29,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/tie/matched/reverse/alternate/count/min",
+    "lost": "Explore.html#F001/qwen/tie/matched/forward/short/count/max",
+    "fixed_rule": "Explore.html#F001/qwen/tie/matched/reverse/alternate/count/min",
+    "lost_rule": "Explore.html#F017/qwen/tie/matched/forward/alternate/count/max",
+    "accidental": "Explore.html#F158/qwen/tie/matched/reverse/short/count/max",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/count/max",
+    "exact": "Explore.html#F001/qwen/tie/matched/forward/alternate/count/max"
+   }
+  }
+ },
+ "qwen/tie/matched/questions/end": {
+  "conditional": {
+   "n": 640,
+   "exact": 3,
+   "answers": 46,
+   "valid": 640,
+   "incidental": 43,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 29,
+   "lost": 3,
+   "opUp": 0,
+   "opDown": 17,
+   "samples": {
+    "fixed": "Explore.html#F011/qwen/tie/matched/reverse/alternate/end/min",
+    "lost": "Explore.html#F068/qwen/tie/matched/reverse/short/end/max",
+    "lost_rule": "Explore.html#F012/qwen/tie/matched/reverse/short/end/max",
+    "accidental": "Explore.html#F011/qwen/tie/matched/reverse/alternate/end/min",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/end/max",
+    "exact": "Explore.html#F054/qwen/tie/matched/forward/alternate/end/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 20,
+   "answers": 20,
+   "valid": 640,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/end/min",
+    "exact": "Explore.html#F012/qwen/tie/matched/reverse/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 145,
+   "answers": 287,
+   "valid": 640,
+   "incidental": 142,
+   "strictID": 19,
+   "strictOp": 12,
+   "fixed": 276,
+   "lost": 9,
+   "opUp": 144,
+   "opDown": 19,
+   "samples": {
+    "fixed": "Explore.html#F002/qwen/tie/matched/forward/short/end/min",
+    "lost": "Explore.html#F054/qwen/tie/matched/forward/alternate/end/max",
+    "fixed_rule": "Explore.html#F002/qwen/tie/matched/forward/alternate/end/min",
+    "lost_rule": "Explore.html#F012/qwen/tie/matched/reverse/short/end/max",
+    "accidental": "Explore.html#F002/qwen/tie/matched/forward/short/end/max",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/end/max",
+    "exact": "Explore.html#F002/qwen/tie/matched/forward/alternate/end/max"
+   }
+  }
+ },
+ "qwen/tie/matched/questions/length": {
+  "conditional": {
+   "n": 640,
+   "exact": 33,
+   "answers": 251,
+   "valid": 640,
+   "incidental": 218,
+   "strictID": 34,
+   "strictOp": 0,
+   "fixed": 104,
+   "lost": 185,
+   "opUp": 19,
+   "opDown": 50,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/tie/matched/forward/short/length/min",
+    "lost": "Explore.html#F001/qwen/tie/matched/forward/short/length/max",
+    "fixed_rule": "Explore.html#F019/qwen/tie/matched/reverse/short/length/min",
+    "lost_rule": "Explore.html#F006/qwen/tie/matched/forward/short/length/max",
+    "accidental": "Explore.html#F003/qwen/tie/matched/forward/short/length/max",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/length/max",
+    "exact": "Explore.html#F012/qwen/tie/matched/forward/short/length/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 64,
+   "answers": 332,
+   "valid": 640,
+   "incidental": 268,
+   "strictID": 21,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F001/qwen/tie/matched/forward/short/length/min",
+    "wrong": "Explore.html#F002/qwen/tie/matched/forward/alternate/length/max",
+    "exact": "Explore.html#F006/qwen/tie/matched/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 60,
+   "answers": 176,
+   "valid": 640,
+   "incidental": 116,
+   "strictID": 2,
+   "strictOp": 0,
+   "fixed": 87,
+   "lost": 243,
+   "opUp": 46,
+   "opDown": 50,
+   "samples": {
+    "fixed": "Explore.html#F003/qwen/tie/matched/forward/short/length/min",
+    "lost": "Explore.html#F001/qwen/tie/matched/forward/short/length/max",
+    "fixed_rule": "Explore.html#F010/qwen/tie/matched/reverse/short/length/min",
+    "lost_rule": "Explore.html#F006/qwen/tie/matched/forward/short/length/max",
+    "accidental": "Explore.html#F003/qwen/tie/matched/forward/short/length/max",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/length/max",
+    "exact": "Explore.html#F010/qwen/tie/matched/reverse/short/length/max"
+   }
+  }
+ },
+ "qwen/tie/matched/questions/start": {
+  "conditional": {
+   "n": 640,
+   "exact": 166,
+   "answers": 340,
+   "valid": 640,
+   "incidental": 174,
+   "strictID": 19,
+   "strictOp": 2,
+   "fixed": 139,
+   "lost": 86,
+   "opUp": 116,
+   "opDown": 9,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "lost": "Explore.html#F003/qwen/tie/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F004/qwen/tie/matched/forward/alternate/start/max",
+    "lost_rule": "Explore.html#F014/qwen/tie/matched/forward/alternate/start/max",
+    "accidental": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/alternate/start/min",
+    "exact": "Explore.html#F004/qwen/tie/matched/forward/alternate/start/max"
+   }
+  },
+  "independent": {
+   "n": 640,
+   "exact": 59,
+   "answers": 287,
+   "valid": 640,
+   "incidental": 228,
+   "strictID": 38,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/qwen/tie/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "exact": "Explore.html#F006/qwen/tie/matched/forward/alternate/start/max"
+   }
+  },
+  "joint": {
+   "n": 640,
+   "exact": 12,
+   "answers": 154,
+   "valid": 640,
+   "incidental": 142,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 69,
+   "lost": 202,
+   "opUp": 12,
+   "opDown": 59,
+   "samples": {
+    "fixed": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "lost": "Explore.html#F003/qwen/tie/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F016/qwen/tie/matched/forward/short/start/max",
+    "lost_rule": "Explore.html#F006/qwen/tie/matched/forward/alternate/start/max",
+    "accidental": "Explore.html#F001/qwen/tie/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/qwen/tie/matched/forward/alternate/start/max",
+    "exact": "Explore.html#F016/qwen/tie/matched/forward/short/start/max"
+   }
+  }
+ },
+ "smol/extra/matched/copy/all": {
+  "conditional": {
+   "n": 1280,
+   "exact": 79,
+   "answers": 96,
+   "valid": 329,
+   "incidental": 17,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 60,
+   "lost": 3,
+   "opUp": 70,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F003/smol/extra/matched/forward/copy/length/max",
+    "lost": "Explore.html#F034/smol/extra/matched/reverse/copy/count/min",
+    "fixed_rule": "Explore.html#F003/smol/extra/matched/forward/copy/length/max",
+    "accidental": "Explore.html#F004/smol/extra/matched/reverse/copy/length/min",
+    "wrong": "Explore.html#F004/smol/extra/matched/forward/copy/end/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/start/max",
+    "exact": "Explore.html#F003/smol/extra/matched/forward/copy/length/max"
+   }
+  },
+  "independent": {
+   "n": 1280,
+   "exact": 9,
+   "answers": 39,
+   "valid": 252,
+   "incidental": 30,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/extra/matched/reverse/copy/length/max",
+    "wrong": "Explore.html#F003/smol/extra/matched/forward/copy/length/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/start/max",
+    "exact": "Explore.html#F011/smol/extra/matched/reverse/copy/end/max"
+   }
+  },
+  "joint": {
+   "n": 1280,
+   "exact": 516,
+   "answers": 569,
+   "valid": 649,
+   "incidental": 53,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 540,
+   "lost": 10,
+   "opUp": 514,
+   "opDown": 7,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/forward/copy/length/min",
+    "lost": "Explore.html#F011/smol/extra/matched/reverse/copy/end/min",
+    "fixed_rule": "Explore.html#F001/smol/extra/matched/forward/copy/length/max",
+    "lost_rule": "Explore.html#F011/smol/extra/matched/reverse/copy/end/min",
+    "accidental": "Explore.html#F001/smol/extra/matched/reverse/copy/length/max",
+    "wrong": "Explore.html#F004/smol/extra/matched/forward/copy/length/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/smol/extra/matched/forward/copy/length/max"
+   }
+  }
+ },
+ "smol/extra/matched/copy/count": {
+  "conditional": {
+   "n": 320,
+   "exact": 31,
+   "answers": 31,
+   "valid": 127,
+   "incidental": 0,
+   "strictID": 12,
+   "strictOp": 12,
+   "fixed": 20,
+   "lost": 3,
+   "opUp": 31,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F003/smol/extra/matched/forward/copy/count/max",
+    "lost": "Explore.html#F034/smol/extra/matched/reverse/copy/count/min",
+    "fixed_rule": "Explore.html#F003/smol/extra/matched/forward/copy/count/max",
+    "wrong": "Explore.html#F004/smol/extra/matched/forward/copy/count/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/count/min",
+    "exact": "Explore.html#F003/smol/extra/matched/forward/copy/count/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 0,
+   "answers": 14,
+   "valid": 65,
+   "incidental": 14,
+   "strictID": 1,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F017/smol/extra/matched/forward/copy/count/max",
+    "wrong": "Explore.html#F005/smol/extra/matched/forward/copy/count/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/count/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 303,
+   "answers": 303,
+   "valid": 303,
+   "incidental": 0,
+   "strictID": 147,
+   "strictOp": 147,
+   "fixed": 289,
+   "lost": 0,
+   "opUp": 303,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/forward/copy/count/max",
+    "fixed_rule": "Explore.html#F001/smol/extra/matched/forward/copy/count/max",
+    "invalid": "Explore.html#F018/smol/extra/matched/forward/copy/count/max",
+    "exact": "Explore.html#F001/smol/extra/matched/forward/copy/count/max"
+   }
+  }
+ },
+ "smol/extra/matched/copy/end": {
+  "conditional": {
+   "n": 320,
+   "exact": 12,
+   "answers": 12,
+   "valid": 29,
+   "incidental": 0,
+   "strictID": 4,
+   "strictOp": 4,
+   "fixed": 2,
+   "lost": 0,
+   "opUp": 3,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F098/smol/extra/matched/forward/copy/end/min",
+    "fixed_rule": "Explore.html#F071/smol/extra/matched/forward/copy/end/min",
+    "wrong": "Explore.html#F004/smol/extra/matched/forward/copy/end/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/end/max",
+    "exact": "Explore.html#F011/smol/extra/matched/reverse/copy/end/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 9,
+   "answers": 10,
+   "valid": 22,
+   "incidental": 1,
+   "strictID": 3,
+   "strictOp": 2,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F071/smol/extra/matched/forward/copy/end/min",
+    "wrong": "Explore.html#F004/smol/extra/matched/forward/copy/end/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/end/max",
+    "exact": "Explore.html#F011/smol/extra/matched/reverse/copy/end/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 80,
+   "answers": 80,
+   "valid": 81,
+   "incidental": 0,
+   "strictID": 26,
+   "strictOp": 26,
+   "fixed": 78,
+   "lost": 8,
+   "opUp": 78,
+   "opDown": 7,
+   "samples": {
+    "fixed": "Explore.html#F003/smol/extra/matched/forward/copy/end/min",
+    "lost": "Explore.html#F011/smol/extra/matched/reverse/copy/end/min",
+    "fixed_rule": "Explore.html#F003/smol/extra/matched/forward/copy/end/min",
+    "lost_rule": "Explore.html#F011/smol/extra/matched/reverse/copy/end/min",
+    "wrong": "Explore.html#F076/smol/extra/matched/reverse/copy/end/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/end/min",
+    "exact": "Explore.html#F003/smol/extra/matched/forward/copy/end/max"
+   }
+  }
+ },
+ "smol/extra/matched/copy/length": {
+  "conditional": {
+   "n": 320,
+   "exact": 33,
+   "answers": 50,
+   "valid": 169,
+   "incidental": 17,
+   "strictID": 13,
+   "strictOp": 11,
+   "fixed": 35,
+   "lost": 0,
+   "opUp": 33,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F003/smol/extra/matched/forward/copy/length/max",
+    "fixed_rule": "Explore.html#F003/smol/extra/matched/forward/copy/length/max",
+    "accidental": "Explore.html#F004/smol/extra/matched/reverse/copy/length/min",
+    "wrong": "Explore.html#F004/smol/extra/matched/forward/copy/length/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/length/min",
+    "exact": "Explore.html#F003/smol/extra/matched/forward/copy/length/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 0,
+   "answers": 15,
+   "valid": 163,
+   "incidental": 15,
+   "strictID": 2,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/extra/matched/reverse/copy/length/max",
+    "wrong": "Explore.html#F003/smol/extra/matched/forward/copy/length/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/length/min"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 133,
+   "answers": 186,
+   "valid": 265,
+   "incidental": 53,
+   "strictID": 66,
+   "strictOp": 47,
+   "fixed": 173,
+   "lost": 2,
+   "opUp": 133,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/forward/copy/length/min",
+    "lost": "Explore.html#F087/smol/extra/matched/forward/copy/length/min",
+    "fixed_rule": "Explore.html#F001/smol/extra/matched/forward/copy/length/max",
+    "accidental": "Explore.html#F001/smol/extra/matched/reverse/copy/length/max",
+    "wrong": "Explore.html#F004/smol/extra/matched/forward/copy/length/max",
+    "invalid": "Explore.html#F005/smol/extra/matched/reverse/copy/length/max",
+    "exact": "Explore.html#F001/smol/extra/matched/forward/copy/length/max"
+   }
+  }
+ },
+ "smol/extra/matched/copy/start": {
+  "conditional": {
+   "n": 320,
+   "exact": 3,
+   "answers": 3,
+   "valid": 4,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 3,
+   "lost": 0,
+   "opUp": 3,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F009/smol/extra/matched/forward/copy/start/max",
+    "fixed_rule": "Explore.html#F009/smol/extra/matched/forward/copy/start/max",
+    "wrong": "Explore.html#F112/smol/extra/matched/forward/copy/start/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/start/max",
+    "exact": "Explore.html#F009/smol/extra/matched/forward/copy/start/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 0,
+   "answers": 0,
+   "valid": 2,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F009/smol/extra/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/start/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/copy/start/max"
+   }
+  }
+ },
+ "smol/extra/matched/questions/all": {
+  "conditional": {
+   "n": 3840,
+   "exact": 777,
+   "answers": 1149,
+   "valid": 2731,
+   "incidental": 372,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 643,
+   "lost": 72,
+   "opUp": 587,
+   "opDown": 2,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/forward/short/end/min",
+    "lost": "Explore.html#F009/smol/extra/matched/forward/short/length/min",
+    "fixed_rule": "Explore.html#F001/smol/extra/matched/forward/short/end/min",
+    "lost_rule": "Explore.html#F039/smol/extra/matched/forward/short/count/max",
+    "accidental": "Explore.html#F001/smol/extra/matched/forward/new/count/min",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/alternate/start/max",
+    "exact": "Explore.html#F001/smol/extra/matched/forward/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 3840,
+   "exact": 192,
+   "answers": 578,
+   "valid": 1771,
+   "incidental": 386,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/extra/matched/reverse/alternate/length/max",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/alternate/length/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/short/start/max",
+    "exact": "Explore.html#F002/smol/extra/matched/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 3840,
+   "exact": 875,
+   "answers": 1335,
+   "valid": 2683,
+   "incidental": 460,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 923,
+   "lost": 166,
+   "opUp": 714,
+   "opDown": 31,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/forward/short/end/min",
+    "lost": "Explore.html#F005/smol/extra/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F001/smol/extra/matched/forward/short/end/min",
+    "lost_rule": "Explore.html#F021/smol/extra/matched/forward/short/end/max",
+    "accidental": "Explore.html#F001/smol/extra/matched/reverse/short/length/max",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/alternate/start/max",
+    "exact": "Explore.html#F001/smol/extra/matched/forward/short/end/max"
+   }
+  }
+ },
+ "smol/extra/matched/questions/count": {
+  "conditional": {
+   "n": 960,
+   "exact": 429,
+   "answers": 525,
+   "valid": 931,
+   "incidental": 96,
+   "strictID": 3,
+   "strictOp": 1,
+   "fixed": 363,
+   "lost": 10,
+   "opUp": 418,
+   "opDown": 2,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/forward/short/count/max",
+    "lost": "Explore.html#F010/smol/extra/matched/forward/alternate/count/min",
+    "fixed_rule": "Explore.html#F001/smol/extra/matched/forward/short/count/max",
+    "lost_rule": "Explore.html#F039/smol/extra/matched/forward/short/count/max",
+    "accidental": "Explore.html#F001/smol/extra/matched/forward/new/count/min",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/alternate/count/min",
+    "invalid": "Explore.html#F007/smol/extra/matched/forward/new/count/min",
+    "exact": "Explore.html#F001/smol/extra/matched/forward/short/count/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 13,
+   "answers": 172,
+   "valid": 547,
+   "incidental": 159,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/extra/matched/reverse/alternate/count/max",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/alternate/count/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/short/count/max",
+    "exact": "Explore.html#F009/smol/extra/matched/forward/short/count/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 468,
+   "answers": 569,
+   "valid": 705,
+   "incidental": 101,
+   "strictID": 17,
+   "strictOp": 11,
+   "fixed": 455,
+   "lost": 58,
+   "opUp": 462,
+   "opDown": 7,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/forward/alternate/count/max",
+    "lost": "Explore.html#F006/smol/extra/matched/reverse/alternate/count/min",
+    "fixed_rule": "Explore.html#F001/smol/extra/matched/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F042/smol/extra/matched/forward/short/count/max",
+    "accidental": "Explore.html#F003/smol/extra/matched/reverse/short/count/max",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/short/count/max",
+    "invalid": "Explore.html#F004/smol/extra/matched/forward/short/count/max",
+    "exact": "Explore.html#F001/smol/extra/matched/forward/alternate/count/max"
+   }
+  }
+ },
+ "smol/extra/matched/questions/end": {
+  "conditional": {
+   "n": 960,
+   "exact": 253,
+   "answers": 253,
+   "valid": 613,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 71,
+   "lost": 0,
+   "opUp": 74,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/forward/short/end/min",
+    "fixed_rule": "Explore.html#F001/smol/extra/matched/forward/short/end/min",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/new/end/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/alternate/end/max",
+    "exact": "Explore.html#F001/smol/extra/matched/forward/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 179,
+   "answers": 182,
+   "valid": 523,
+   "incidental": 3,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F059/smol/extra/matched/forward/short/end/min",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/new/end/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/short/end/min",
+    "exact": "Explore.html#F002/smol/extra/matched/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 304,
+   "answers": 324,
+   "valid": 587,
+   "incidental": 20,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 166,
+   "lost": 24,
+   "opUp": 149,
+   "opDown": 24,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/forward/short/end/min",
+    "lost": "Explore.html#F021/smol/extra/matched/forward/short/end/max",
+    "fixed_rule": "Explore.html#F001/smol/extra/matched/forward/short/end/min",
+    "lost_rule": "Explore.html#F021/smol/extra/matched/forward/short/end/max",
+    "accidental": "Explore.html#F013/smol/extra/matched/reverse/new/end/min",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/new/end/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/alternate/end/max",
+    "exact": "Explore.html#F001/smol/extra/matched/forward/short/end/max"
+   }
+  }
+ },
+ "smol/extra/matched/questions/length": {
+  "conditional": {
+   "n": 960,
+   "exact": 95,
+   "answers": 242,
+   "valid": 913,
+   "incidental": 147,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 140,
+   "lost": 62,
+   "opUp": 95,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/smol/extra/matched/forward/short/length/max",
+    "lost": "Explore.html#F009/smol/extra/matched/forward/short/length/min",
+    "fixed_rule": "Explore.html#F002/smol/extra/matched/forward/short/length/max",
+    "accidental": "Explore.html#F003/smol/extra/matched/forward/short/length/min",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/short/length/min",
+    "invalid": "Explore.html#F004/smol/extra/matched/reverse/new/length/min",
+    "exact": "Explore.html#F002/smol/extra/matched/forward/short/length/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 164,
+   "valid": 580,
+   "incidental": 164,
+   "strictID": 2,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/extra/matched/reverse/alternate/length/max",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/alternate/length/min",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 29,
+   "answers": 255,
+   "valid": 910,
+   "incidental": 226,
+   "strictID": 1,
+   "strictOp": 0,
+   "fixed": 157,
+   "lost": 66,
+   "opUp": 29,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/extra/matched/reverse/short/length/max",
+    "lost": "Explore.html#F007/smol/extra/matched/reverse/alternate/length/min",
+    "fixed_rule": "Explore.html#F008/smol/extra/matched/forward/short/length/max",
+    "accidental": "Explore.html#F001/smol/extra/matched/reverse/short/length/max",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/short/length/min",
+    "invalid": "Explore.html#F017/smol/extra/matched/reverse/new/length/min",
+    "exact": "Explore.html#F008/smol/extra/matched/forward/short/length/max"
+   }
+  }
+ },
+ "smol/extra/matched/questions/start": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 129,
+   "valid": 274,
+   "incidental": 129,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 69,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F003/smol/extra/matched/forward/short/start/min",
+    "accidental": "Explore.html#F003/smol/extra/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/alternate/start/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 60,
+   "valid": 121,
+   "incidental": 60,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F005/smol/extra/matched/forward/short/start/max",
+    "wrong": "Explore.html#F006/smol/extra/matched/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/short/start/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 74,
+   "answers": 187,
+   "valid": 481,
+   "incidental": 113,
+   "strictID": 3,
+   "strictOp": 0,
+   "fixed": 145,
+   "lost": 18,
+   "opUp": 74,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F003/smol/extra/matched/forward/short/start/min",
+    "lost": "Explore.html#F005/smol/extra/matched/forward/short/start/max",
+    "fixed_rule": "Explore.html#F006/smol/extra/matched/forward/new/start/max",
+    "accidental": "Explore.html#F003/smol/extra/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/smol/extra/matched/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/extra/matched/forward/alternate/start/max",
+    "exact": "Explore.html#F006/smol/extra/matched/forward/new/start/max"
+   }
+  }
+ },
+ "smol/main/bare/questions/all": {
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 196,
+   "valid": 3840,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/bare/forward/short/start/max",
+    "correct_id": "Explore.html#F002/smol/main/bare/forward/short/length/max"
+   }
+  }
+ },
+ "smol/main/bare/questions/count": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 50,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 1,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/bare/forward/short/count/max",
+    "correct_id": "Explore.html#F004/smol/main/bare/forward/short/count/max"
+   }
+  }
+ },
+ "smol/main/bare/questions/end": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 39,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/bare/forward/short/end/min",
+    "correct_id": "Explore.html#F013/smol/main/bare/reverse/new/end/max"
+   }
+  }
+ },
+ "smol/main/bare/questions/length": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 34,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/bare/forward/short/length/min",
+    "correct_id": "Explore.html#F002/smol/main/bare/forward/short/length/max"
+   }
+  }
+ },
+ "smol/main/bare/questions/start": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 73,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 1,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/bare/forward/short/start/max",
+    "correct_id": "Explore.html#F004/smol/main/bare/reverse/alternate/start/max"
+   }
+  }
+ },
+ "smol/main/matched/copy/all": {
+  "conditional": {
+   "n": 1280,
+   "exact": 1257,
+   "answers": 1257,
+   "valid": 1258,
+   "incidental": 0,
+   "strictID": 146,
+   "strictOp": 146,
+   "fixed": 514,
+   "lost": 14,
+   "opUp": 869,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "lost": "Explore.html#F007/smol/main/matched/reverse/copy/start/max",
+    "fixed_rule": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "wrong": "Explore.html#F069/smol/main/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F007/smol/main/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/start/max"
+   }
+  },
+  "independent": {
+   "n": 1280,
+   "exact": 388,
+   "answers": 757,
+   "valid": 1280,
+   "incidental": 369,
+   "strictID": 1,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F002/smol/main/matched/forward/copy/count/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/end/max"
+   }
+  },
+  "joint": {
+   "n": 1280,
+   "exact": 1135,
+   "answers": 1150,
+   "valid": 1173,
+   "incidental": 15,
+   "strictID": 98,
+   "strictOp": 96,
+   "fixed": 462,
+   "lost": 69,
+   "opUp": 784,
+   "opDown": 37,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "lost": "Explore.html#F005/smol/main/matched/forward/copy/start/max",
+    "fixed_rule": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "lost_rule": "Explore.html#F005/smol/main/matched/forward/copy/end/max",
+    "accidental": "Explore.html#F005/smol/main/matched/reverse/copy/end/max",
+    "wrong": "Explore.html#F010/smol/main/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F004/smol/main/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/start/max"
+   }
+  }
+ },
+ "smol/main/matched/copy/count": {
+  "conditional": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 134,
+   "lost": 0,
+   "opUp": 258,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/copy/count/min",
+    "fixed_rule": "Explore.html#F001/smol/main/matched/forward/copy/count/min",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/count/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 62,
+   "answers": 186,
+   "valid": 320,
+   "incidental": 124,
+   "strictID": 60,
+   "strictOp": 23,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F002/smol/main/matched/forward/copy/count/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/copy/count/min",
+    "exact": "Explore.html#F018/smol/main/matched/reverse/copy/count/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 134,
+   "lost": 0,
+   "opUp": 258,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/copy/count/min",
+    "fixed_rule": "Explore.html#F001/smol/main/matched/forward/copy/count/min",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/count/max"
+   }
+  }
+ },
+ "smol/main/matched/copy/end": {
+  "conditional": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/end/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 320,
+   "answers": 320,
+   "valid": 320,
+   "incidental": 0,
+   "strictID": 160,
+   "strictOp": 160,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/end/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 284,
+   "answers": 294,
+   "valid": 309,
+   "incidental": 10,
+   "strictID": 140,
+   "strictOp": 136,
+   "fixed": 0,
+   "lost": 26,
+   "opUp": 0,
+   "opDown": 36,
+   "samples": {
+    "lost": "Explore.html#F005/smol/main/matched/forward/copy/end/max",
+    "lost_rule": "Explore.html#F005/smol/main/matched/forward/copy/end/max",
+    "accidental": "Explore.html#F005/smol/main/matched/reverse/copy/end/max",
+    "wrong": "Explore.html#F019/smol/main/matched/forward/copy/end/max",
+    "invalid": "Explore.html#F005/smol/main/matched/forward/copy/end/max",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/end/max"
+   }
+  }
+ },
+ "smol/main/matched/copy/length": {
+  "conditional": {
+   "n": 320,
+   "exact": 311,
+   "answers": 311,
+   "valid": 311,
+   "incidental": 0,
+   "strictID": 152,
+   "strictOp": 152,
+   "fixed": 191,
+   "lost": 5,
+   "opUp": 310,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/copy/length/max",
+    "lost": "Explore.html#F024/smol/main/matched/forward/copy/length/min",
+    "fixed_rule": "Explore.html#F001/smol/main/matched/forward/copy/length/max",
+    "invalid": "Explore.html#F013/smol/main/matched/forward/copy/length/min",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/length/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 1,
+   "answers": 125,
+   "valid": 320,
+   "incidental": 124,
+   "strictID": 21,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/main/matched/reverse/copy/length/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/copy/length/max",
+    "exact": "Explore.html#F128/smol/main/matched/forward/copy/length/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 313,
+   "answers": 313,
+   "valid": 313,
+   "incidental": 0,
+   "strictID": 155,
+   "strictOp": 155,
+   "fixed": 193,
+   "lost": 5,
+   "opUp": 312,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/copy/length/max",
+    "lost": "Explore.html#F050/smol/main/matched/forward/copy/length/min",
+    "fixed_rule": "Explore.html#F001/smol/main/matched/forward/copy/length/max",
+    "invalid": "Explore.html#F013/smol/main/matched/forward/copy/length/min",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/length/max"
+   }
+  }
+ },
+ "smol/main/matched/copy/start": {
+  "conditional": {
+   "n": 320,
+   "exact": 306,
+   "answers": 306,
+   "valid": 307,
+   "incidental": 0,
+   "strictID": 150,
+   "strictOp": 150,
+   "fixed": 189,
+   "lost": 9,
+   "opUp": 301,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "lost": "Explore.html#F007/smol/main/matched/reverse/copy/start/max",
+    "fixed_rule": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "wrong": "Explore.html#F069/smol/main/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F007/smol/main/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/start/max"
+   }
+  },
+  "independent": {
+   "n": 320,
+   "exact": 5,
+   "answers": 126,
+   "valid": 320,
+   "incidental": 121,
+   "strictID": 42,
+   "strictOp": 1,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/main/matched/forward/copy/start/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "exact": "Explore.html#F063/smol/main/matched/forward/copy/start/max"
+   }
+  },
+  "joint": {
+   "n": 320,
+   "exact": 218,
+   "answers": 223,
+   "valid": 231,
+   "incidental": 5,
+   "strictID": 103,
+   "strictOp": 100,
+   "fixed": 135,
+   "lost": 38,
+   "opUp": 214,
+   "opDown": 1,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "lost": "Explore.html#F005/smol/main/matched/forward/copy/start/max",
+    "fixed_rule": "Explore.html#F001/smol/main/matched/forward/copy/start/max",
+    "lost_rule": "Explore.html#F079/smol/main/matched/forward/copy/start/max",
+    "accidental": "Explore.html#F022/smol/main/matched/forward/copy/start/max",
+    "wrong": "Explore.html#F010/smol/main/matched/forward/copy/start/max",
+    "invalid": "Explore.html#F004/smol/main/matched/forward/copy/start/max",
+    "exact": "Explore.html#F001/smol/main/matched/forward/copy/start/max"
+   }
+  }
+ },
+ "smol/main/matched/questions/all": {
+  "conditional": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 0,
+   "valid": 2,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 411,
+   "opUp": 0,
+   "opDown": 57,
+   "samples": {
+    "lost": "Explore.html#F002/smol/main/matched/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F007/smol/main/matched/forward/short/end/max",
+    "wrong": "Explore.html#F132/smol/main/matched/reverse/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/start/max"
+   }
+  },
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 474,
+   "valid": 3840,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 415,
+   "lost": 352,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/smol/main/matched/forward/short/start/max",
+    "lost": "Explore.html#F002/smol/main/matched/forward/alternate/count/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/start/max",
+    "correct_id": "Explore.html#F002/smol/main/matched/forward/short/start/max"
+   }
+  },
+  "followup": {
+   "n": 3840,
+   "exact": 76,
+   "answers": 554,
+   "valid": 2031,
+   "incidental": 478,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 222,
+   "lost": 79,
+   "opUp": 40,
+   "opDown": 21,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/new/length/max",
+    "lost": "Explore.html#F006/smol/main/matched/reverse/short/start/min",
+    "fixed_rule": "Explore.html#F004/smol/main/matched/reverse/short/end/max",
+    "lost_rule": "Explore.html#F018/smol/main/matched/reverse/alternate/count/max",
+    "accidental": "Explore.html#F001/smol/main/matched/forward/new/length/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/start/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/length/min",
+    "exact": "Explore.html#F004/smol/main/matched/reverse/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 3840,
+   "exact": 57,
+   "answers": 411,
+   "valid": 1449,
+   "incidental": 354,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F002/smol/main/matched/forward/alternate/count/min",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/start/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/length/max",
+    "exact": "Explore.html#F007/smol/main/matched/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 0,
+   "valid": 4,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 411,
+   "opUp": 0,
+   "opDown": 57,
+   "samples": {
+    "lost": "Explore.html#F002/smol/main/matched/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F007/smol/main/matched/forward/short/end/max",
+    "wrong": "Explore.html#F039/smol/main/matched/reverse/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/start/max"
+   }
+  }
+ },
+ "smol/main/matched/questions/count": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 2,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 130,
+   "opUp": 0,
+   "opDown": 27,
+   "samples": {
+    "lost": "Explore.html#F002/smol/main/matched/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F018/smol/main/matched/reverse/alternate/count/max",
+    "wrong": "Explore.html#F132/smol/main/matched/reverse/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/count/min"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 99,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 2,
+   "strictOp": 0,
+   "fixed": 79,
+   "lost": 110,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F005/smol/main/matched/reverse/short/count/max",
+    "lost": "Explore.html#F002/smol/main/matched/forward/alternate/count/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/count/max",
+    "correct_id": "Explore.html#F005/smol/main/matched/forward/short/count/max"
+   }
+  },
+  "followup": {
+   "n": 960,
+   "exact": 19,
+   "answers": 244,
+   "valid": 501,
+   "incidental": 225,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 122,
+   "lost": 8,
+   "opUp": 13,
+   "opDown": 21,
+   "samples": {
+    "fixed": "Explore.html#F002/smol/main/matched/forward/short/count/max",
+    "lost": "Explore.html#F018/smol/main/matched/reverse/alternate/count/max",
+    "fixed_rule": "Explore.html#F054/smol/main/matched/reverse/short/count/max",
+    "lost_rule": "Explore.html#F018/smol/main/matched/reverse/alternate/count/max",
+    "accidental": "Explore.html#F002/smol/main/matched/forward/short/count/min",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/count/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/alternate/count/max",
+    "exact": "Explore.html#F054/smol/main/matched/reverse/short/count/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 27,
+   "answers": 130,
+   "valid": 266,
+   "incidental": 103,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F002/smol/main/matched/forward/alternate/count/min",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/count/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/alternate/count/max",
+    "exact": "Explore.html#F018/smol/main/matched/reverse/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 4,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 130,
+   "opUp": 0,
+   "opDown": 27,
+   "samples": {
+    "lost": "Explore.html#F002/smol/main/matched/forward/alternate/count/max",
+    "lost_rule": "Explore.html#F018/smol/main/matched/reverse/alternate/count/max",
+    "wrong": "Explore.html#F039/smol/main/matched/reverse/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/count/min"
+   }
+  }
+ },
+ "smol/main/matched/questions/end": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 30,
+   "opUp": 0,
+   "opDown": 30,
+   "samples": {
+    "lost": "Explore.html#F007/smol/main/matched/forward/short/end/max",
+    "lost_rule": "Explore.html#F007/smol/main/matched/forward/short/end/max",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/end/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 95,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 95,
+   "lost": 30,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/smol/main/matched/reverse/new/end/max",
+    "lost": "Explore.html#F007/smol/main/matched/forward/short/end/min",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/end/min",
+    "correct_id": "Explore.html#F002/smol/main/matched/reverse/new/end/max"
+   }
+  },
+  "followup": {
+   "n": 960,
+   "exact": 57,
+   "answers": 57,
+   "valid": 443,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 27,
+   "lost": 0,
+   "opUp": 27,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F004/smol/main/matched/reverse/short/end/max",
+    "fixed_rule": "Explore.html#F004/smol/main/matched/reverse/short/end/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/end/max",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/alternate/end/max",
+    "exact": "Explore.html#F004/smol/main/matched/reverse/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 30,
+   "answers": 30,
+   "valid": 264,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/end/max",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/alternate/end/max",
+    "exact": "Explore.html#F007/smol/main/matched/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 30,
+   "opUp": 0,
+   "opDown": 30,
+   "samples": {
+    "lost": "Explore.html#F007/smol/main/matched/forward/short/end/max",
+    "lost_rule": "Explore.html#F007/smol/main/matched/forward/short/end/max",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/end/max"
+   }
+  }
+ },
+ "smol/main/matched/questions/length": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 159,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F003/smol/main/matched/reverse/alternate/length/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/length/min"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 110,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 4,
+   "strictOp": 0,
+   "fixed": 88,
+   "lost": 137,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/smol/main/matched/forward/short/length/max",
+    "lost": "Explore.html#F003/smol/main/matched/reverse/alternate/length/min",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/length/min",
+    "correct_id": "Explore.html#F002/smol/main/matched/forward/short/length/max"
+   }
+  },
+  "followup": {
+   "n": 960,
+   "exact": 0,
+   "answers": 176,
+   "valid": 684,
+   "incidental": 176,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 44,
+   "lost": 27,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F001/smol/main/matched/forward/new/length/max",
+    "lost": "Explore.html#F031/smol/main/matched/forward/alternate/length/min",
+    "accidental": "Explore.html#F001/smol/main/matched/forward/new/length/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/alternate/length/max",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/length/min"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 159,
+   "valid": 635,
+   "incidental": 159,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/main/matched/reverse/alternate/length/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/alternate/length/max",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 159,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F003/smol/main/matched/reverse/alternate/length/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/length/min"
+   }
+  }
+ },
+ "smol/main/matched/questions/start": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 92,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F005/smol/main/matched/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/start/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 170,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 153,
+   "lost": 75,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/smol/main/matched/forward/short/start/max",
+    "lost": "Explore.html#F006/smol/main/matched/reverse/short/start/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/start/max",
+    "correct_id": "Explore.html#F002/smol/main/matched/forward/short/start/max"
+   }
+  },
+  "followup": {
+   "n": 960,
+   "exact": 0,
+   "answers": 77,
+   "valid": 403,
+   "incidental": 77,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 29,
+   "lost": 44,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F003/smol/main/matched/reverse/short/start/max",
+    "lost": "Explore.html#F006/smol/main/matched/reverse/short/start/min",
+    "accidental": "Explore.html#F003/smol/main/matched/reverse/short/start/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/start/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/alternate/start/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 92,
+   "valid": 284,
+   "incidental": 92,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F005/smol/main/matched/forward/short/start/max",
+    "wrong": "Explore.html#F001/smol/main/matched/forward/short/start/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/alternate/start/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 92,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F005/smol/main/matched/forward/short/start/min",
+    "invalid": "Explore.html#F001/smol/main/matched/forward/short/start/max"
+   }
+  }
+ },
+ "smol/main/names/questions/all": {
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 38,
+   "valid": 2068,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/names/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/main/names/forward/short/length/max",
+    "correct_id": "Explore.html#F012/smol/main/names/forward/short/start/max"
+   }
+  }
+ },
+ "smol/main/names/questions/count": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 14,
+   "valid": 616,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/names/forward/short/count/max",
+    "invalid": "Explore.html#F002/smol/main/names/forward/short/count/max",
+    "correct_id": "Explore.html#F031/smol/main/names/forward/new/count/max"
+   }
+  }
+ },
+ "smol/main/names/questions/end": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 2,
+   "valid": 410,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/names/forward/short/end/min",
+    "invalid": "Explore.html#F001/smol/main/names/forward/alternate/end/max",
+    "correct_id": "Explore.html#F098/smol/main/names/forward/short/end/max"
+   }
+  }
+ },
+ "smol/main/names/questions/length": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 4,
+   "valid": 382,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/names/forward/new/length/min",
+    "invalid": "Explore.html#F001/smol/main/names/forward/short/length/max",
+    "correct_id": "Explore.html#F068/smol/main/names/forward/alternate/length/max"
+   }
+  }
+ },
+ "smol/main/names/questions/start": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 18,
+   "valid": 660,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/names/forward/short/start/max",
+    "invalid": "Explore.html#F002/smol/main/names/forward/new/start/max",
+    "correct_id": "Explore.html#F012/smol/main/names/forward/short/start/max"
+   }
+  }
+ },
+ "smol/main/other/questions/all": {
+  "conditional": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 0,
+   "valid": 7,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 406,
+   "opUp": 0,
+   "opDown": 59,
+   "samples": {
+    "lost": "Explore.html#F003/smol/main/other/reverse/alternate/length/max",
+    "lost_rule": "Explore.html#F004/smol/main/other/reverse/alternate/count/max",
+    "wrong": "Explore.html#F022/smol/main/other/forward/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/start/max"
+   }
+  },
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 498,
+   "valid": 3840,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 439,
+   "lost": 347,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/smol/main/other/forward/short/start/min",
+    "lost": "Explore.html#F003/smol/main/other/reverse/alternate/length/min",
+    "wrong": "Explore.html#F001/smol/main/other/forward/short/start/max",
+    "correct_id": "Explore.html#F002/smol/main/other/forward/short/start/max"
+   }
+  },
+  "independent": {
+   "n": 3840,
+   "exact": 59,
+   "answers": 406,
+   "valid": 1471,
+   "incidental": 347,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/main/other/reverse/alternate/length/max",
+    "wrong": "Explore.html#F001/smol/main/other/forward/alternate/length/max",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/start/max",
+    "exact": "Explore.html#F004/smol/main/other/reverse/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 0,
+   "valid": 3,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 406,
+   "opUp": 0,
+   "opDown": 59,
+   "samples": {
+    "lost": "Explore.html#F003/smol/main/other/reverse/alternate/length/min",
+    "lost_rule": "Explore.html#F004/smol/main/other/reverse/alternate/count/min",
+    "wrong": "Explore.html#F023/smol/main/other/forward/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/start/max"
+   }
+  }
+ },
+ "smol/main/other/questions/count": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 6,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 120,
+   "opUp": 0,
+   "opDown": 26,
+   "samples": {
+    "lost": "Explore.html#F003/smol/main/other/reverse/alternate/count/max",
+    "lost_rule": "Explore.html#F004/smol/main/other/reverse/alternate/count/max",
+    "wrong": "Explore.html#F022/smol/main/other/forward/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/count/min"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 108,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 3,
+   "strictOp": 0,
+   "fixed": 95,
+   "lost": 107,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F005/smol/main/other/forward/short/count/min",
+    "lost": "Explore.html#F003/smol/main/other/reverse/alternate/count/min",
+    "wrong": "Explore.html#F001/smol/main/other/forward/short/count/max",
+    "correct_id": "Explore.html#F005/smol/main/other/forward/short/count/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 26,
+   "answers": 120,
+   "valid": 259,
+   "incidental": 94,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/main/other/reverse/alternate/count/max",
+    "wrong": "Explore.html#F003/smol/main/other/forward/short/count/min",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/count/min",
+    "exact": "Explore.html#F004/smol/main/other/reverse/alternate/count/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 3,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 120,
+   "opUp": 0,
+   "opDown": 26,
+   "samples": {
+    "lost": "Explore.html#F003/smol/main/other/reverse/alternate/count/max",
+    "lost_rule": "Explore.html#F004/smol/main/other/reverse/alternate/count/min",
+    "wrong": "Explore.html#F023/smol/main/other/forward/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/count/max"
+   }
+  }
+ },
+ "smol/main/other/questions/end": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 1,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 33,
+   "opUp": 0,
+   "opDown": 33,
+   "samples": {
+    "lost": "Explore.html#F004/smol/main/other/reverse/new/end/max",
+    "lost_rule": "Explore.html#F004/smol/main/other/reverse/new/end/max",
+    "wrong": "Explore.html#F135/smol/main/other/forward/new/end/max",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/end/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 94,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 92,
+   "lost": 31,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F004/smol/main/other/forward/short/end/max",
+    "lost": "Explore.html#F004/smol/main/other/reverse/new/end/min",
+    "wrong": "Explore.html#F001/smol/main/other/forward/short/end/min",
+    "correct_id": "Explore.html#F004/smol/main/other/forward/short/end/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 33,
+   "answers": 33,
+   "valid": 293,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F002/smol/main/other/forward/new/end/max",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/end/max",
+    "exact": "Explore.html#F004/smol/main/other/reverse/new/end/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 33,
+   "opUp": 0,
+   "opDown": 33,
+   "samples": {
+    "lost": "Explore.html#F004/smol/main/other/reverse/new/end/max",
+    "lost_rule": "Explore.html#F004/smol/main/other/reverse/new/end/max",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/end/max"
+   }
+  }
+ },
+ "smol/main/other/questions/length": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 152,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F003/smol/main/other/reverse/alternate/length/max",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/length/min"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 126,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 3,
+   "strictOp": 0,
+   "fixed": 102,
+   "lost": 128,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/smol/main/other/forward/short/length/max",
+    "lost": "Explore.html#F003/smol/main/other/reverse/alternate/length/min",
+    "wrong": "Explore.html#F001/smol/main/other/forward/short/length/min",
+    "correct_id": "Explore.html#F002/smol/main/other/forward/short/length/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 152,
+   "valid": 638,
+   "incidental": 152,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F003/smol/main/other/reverse/alternate/length/max",
+    "wrong": "Explore.html#F001/smol/main/other/forward/alternate/length/max",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 152,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F003/smol/main/other/reverse/alternate/length/min",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/length/min"
+   }
+  }
+ },
+ "smol/main/other/questions/start": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 101,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F004/smol/main/other/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/start/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 170,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 2,
+   "strictOp": 0,
+   "fixed": 150,
+   "lost": 81,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F002/smol/main/other/forward/short/start/min",
+    "lost": "Explore.html#F004/smol/main/other/forward/short/start/min",
+    "wrong": "Explore.html#F001/smol/main/other/forward/short/start/max",
+    "correct_id": "Explore.html#F002/smol/main/other/forward/short/start/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 101,
+   "valid": 281,
+   "incidental": 101,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "accidental": "Explore.html#F004/smol/main/other/forward/short/start/max",
+    "wrong": "Explore.html#F002/smol/main/other/reverse/short/start/min",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/start/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 101,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "lost": "Explore.html#F004/smol/main/other/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/main/other/forward/short/start/max"
+   }
+  }
+ },
+ "smol/main/text/questions/all": {
+  "conditional": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/start/max"
+   }
+  },
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 44,
+   "valid": 2331,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 44,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F008/smol/main/text/reverse/new/start/max",
+    "wrong": "Explore.html#F001/smol/main/text/forward/short/start/max",
+    "invalid": "Explore.html#F001/smol/main/text/forward/alternate/end/min",
+    "correct_id": "Explore.html#F008/smol/main/text/reverse/new/start/max"
+   }
+  },
+  "independent": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/start/max"
+   }
+  },
+  "joint": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 0,
+   "valid": 3,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F016/smol/main/text/forward/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/start/max"
+   }
+  }
+ },
+ "smol/main/text/questions/count": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/count/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 11,
+   "valid": 674,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 11,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F066/smol/main/text/forward/new/count/max",
+    "wrong": "Explore.html#F001/smol/main/text/forward/short/count/max",
+    "invalid": "Explore.html#F002/smol/main/text/forward/alternate/count/max",
+    "correct_id": "Explore.html#F066/smol/main/text/forward/new/count/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/count/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 2,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F016/smol/main/text/forward/new/count/min",
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/count/min"
+   }
+  }
+ },
+ "smol/main/text/questions/end": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/end/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 1,
+   "valid": 489,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 1,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F057/smol/main/text/reverse/alternate/end/max",
+    "wrong": "Explore.html#F001/smol/main/text/forward/short/end/min",
+    "invalid": "Explore.html#F001/smol/main/text/forward/alternate/end/min",
+    "correct_id": "Explore.html#F057/smol/main/text/reverse/alternate/end/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/end/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 1,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F063/smol/main/text/forward/alternate/end/min",
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/end/max"
+   }
+  }
+ },
+ "smol/main/text/questions/length": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/length/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 6,
+   "valid": 417,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 6,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F113/smol/main/text/forward/short/length/max",
+    "wrong": "Explore.html#F001/smol/main/text/forward/short/length/min",
+    "invalid": "Explore.html#F001/smol/main/text/forward/alternate/length/max",
+    "correct_id": "Explore.html#F113/smol/main/text/forward/short/length/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/length/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/length/max"
+   }
+  }
+ },
+ "smol/main/text/questions/start": {
+  "conditional": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/start/max"
+   }
+  },
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 26,
+   "valid": 751,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 26,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "fixed": "Explore.html#F008/smol/main/text/reverse/new/start/max",
+    "wrong": "Explore.html#F001/smol/main/text/forward/short/start/max",
+    "invalid": "Explore.html#F002/smol/main/text/forward/short/start/min",
+    "correct_id": "Explore.html#F008/smol/main/text/reverse/new/start/max"
+   }
+  },
+  "independent": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/start/max"
+   }
+  },
+  "joint": {
+   "n": 960,
+   "exact": 0,
+   "answers": 0,
+   "valid": 0,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "invalid": "Explore.html#F001/smol/main/text/forward/short/start/max"
+   }
+  }
+ },
+ "smol/main/wrong/questions/all": {
+  "direct": {
+   "n": 3840,
+   "exact": 0,
+   "answers": 197,
+   "valid": 3840,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/wrong/forward/short/start/max",
+    "correct_id": "Explore.html#F002/smol/main/wrong/forward/alternate/length/max"
+   }
+  }
+ },
+ "smol/main/wrong/questions/count": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 49,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/wrong/forward/short/count/max",
+    "correct_id": "Explore.html#F011/smol/main/wrong/reverse/short/count/max"
+   }
+  }
+ },
+ "smol/main/wrong/questions/end": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 41,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/wrong/forward/short/end/min",
+    "correct_id": "Explore.html#F006/smol/main/wrong/forward/short/end/max"
+   }
+  }
+ },
+ "smol/main/wrong/questions/length": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 24,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 0,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/wrong/forward/short/length/min",
+    "correct_id": "Explore.html#F002/smol/main/wrong/forward/alternate/length/max"
+   }
+  }
+ },
+ "smol/main/wrong/questions/start": {
+  "direct": {
+   "n": 960,
+   "exact": 0,
+   "answers": 83,
+   "valid": 960,
+   "incidental": 0,
+   "strictID": 2,
+   "strictOp": 0,
+   "fixed": 0,
+   "lost": 0,
+   "opUp": 0,
+   "opDown": 0,
+   "samples": {
+    "wrong": "Explore.html#F001/smol/main/wrong/forward/short/start/max",
+    "correct_id": "Explore.html#F004/smol/main/wrong/reverse/alternate/start/max"
+   }
+  }
+ }
+}

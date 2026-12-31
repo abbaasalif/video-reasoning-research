@@ -1,0 +1,87 @@
+% Standard packages available in TeX Live. The document requires no build scripts.
+\usepackage[a4paper,left=22mm,right=22mm,top=23mm,bottom=23mm,headheight=24pt,headsep=9mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\usepackage{graphicx,array,tabularx,longtable,booktabs,amsmath,enumitem}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\definecolor{Ink}{HTML}{152F42}
+\definecolor{Sea}{HTML}{006C67}
+\definecolor{Mint}{HTML}{E8F4F1}
+\definecolor{Line}{HTML}{C6D5D6}
+\definecolor{Slate}{HTML}{405A68}
+\definecolor{Light}{HTML}{F1F5F6}
+\definecolor{Rust}{HTML}{A83F22}
+\definecolor{Clay}{HTML}{FBEFE8}
+\definecolor{Sky}{HTML}{24607C}
+\hypersetup{colorlinks=true,linkcolor=Sea,urlcolor=Sea,citecolor=Sea,
+bookmarksopen=false,bookmarksnumbered=false,pdfdisplaydoctitle=true,
+pdftitle={What happened first? A study of how video models use evidence over time},
+pdfsubject={Research report and experiment record, E01 to E39},
+pdfauthor={Video reasoning project}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.1pt}
+\setlength{\emergencystretch}{2.4em}
+\setlist[itemize]{leftmargin=1.45em,topsep=1pt,itemsep=3pt,parsep=0pt,label=\textcolor{Sea}{\textbullet}}
+\setlist[enumerate]{leftmargin=1.6em,topsep=2pt,itemsep=3pt,parsep=0pt,label=\textcolor{Sea}{\bfseries\arabic*.}}
+\raggedbottom
+\clubpenalty=9000
+\widowpenalty=9000
+\hyphenpenalty=380
+\newcommand{\running}{A first reading}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{{\sffamily\bfseries\fontsize{9}{11}\selectfont\color{Sea}VIDEO REASONING\enspace\textcolor{Line}{/}\enspace\textcolor{Slate}{\running}}}
+\fancyhead[R]{{\sffamily\fontsize{9}{11}\selectfont\color{Slate}RESEARCH REPORT\quad 2026}}
+\fancyfoot[L]{{\sffamily\fontsize{9}{11}\selectfont\hyperref[guide]{Guide}\enspace\textcolor{Line}{\textbar}\enspace\hyperref[studylist]{Study index}\enspace\textcolor{Line}{\textbar}\enspace\hyperref[counts]{Result tables}\enspace\textcolor{Line}{\textbar}\enspace\hyperref[sources]{Sources}}}
+\fancyfoot[R]{\sffamily\bfseries\color{Ink}\thepage}
+\renewcommand{\headrulewidth}{0.45pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{Line}\leaders\hrule height\headrulewidth\hfill}}
+\newcommand{\bodytext}{\normalfont\fontsize{11.55}{15.9}\selectfont\color{Ink}}
+\newcommand{\smallbody}{\normalfont\fontsize{10.9}{14.55}\selectfont\color{Ink}}
+\newcommand{\capfont}{\sffamily\fontsize{9.55}{12.45}\selectfont\color{Slate}}
+\newcommand{\eyebrow}[1]{{\sffamily\bfseries\fontsize{10.15}{12.6}\selectfont\color{Sea}#1\par}}
+\newcommand{\bigt}[1]{{\raggedright\sffamily\bfseries\fontsize{25.3}{28.4}\selectfont\color{Ink}#1\par}}
+\newcommand{\intro}[1]{{\raggedright\sffamily\fontsize{13.1}{17.2}\selectfont\color{Slate}#1\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\addvspace{8pt}{\raggedright\sffamily\bfseries\fontsize{13.3}{15.8}\selectfont\color{Sea}#1\par}\nobreak\vspace{-2.5pt}}
+\newcommand{\smalltitle}[1]{\par\addvspace{5pt}{\sffamily\bfseries\color{Ink}#1\par}\nobreak\vspace{-2.5pt}}
+\newcommand{\captiontext}[1]{\par{\capfont\raggedright #1\par}}
+\newcommand{\ruleline}{\par\noindent\textcolor{Line}{\rule{\linewidth}{.65pt}}\par}
+\newcommand{\studyref}[1]{\hyperref[#1]{#1}}
+\newcommand{\jump}[2]{\hyperref[#1]{#2}}
+\newcommand{\src}[2]{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/outputs/#1}{#2}}
+\newcommand{\repo}[2]{\href{https://github.com/abbaasalif/video-reasoning-research/blob/main/#1}{#2}}
+\newcommand{\anchorname}[2]{\phantomsection\label{#1}\pdfbookmark[1]{#2}{b-#1}}
+\newcommand{\newpart}[2]{\clearpage\renewcommand{\running}{#2}\pdfbookmark[0]{#2}{p-#1}}
+\newcommand{\leaf}[3]{\clearpage\bodytext\anchorname{#1}{#3}\eyebrow{#2}\vspace{1.5pt}\bigt{#3}\vspace{3pt}}
+\newcommand{\pageend}[1]{\par\vfill\captiontext{#1}}
+\newcommand{\tintbox}[3]{\par\addvspace{6pt}\noindent\begingroup\setlength{\fboxsep}{10.4pt}\colorbox{#1}{%
+ \parbox{\dimexpr\linewidth-2\fboxsep\relax}{\raggedright\sffamily\fontsize{11.1}{14.9}\selectfont\color{Ink}\textcolor{#2}{\bfseries #3}}}\par\endgroup}
+\newcommand{\take}[2]{\par\addvspace{6pt}\noindent\begingroup\setlength{\fboxsep}{10pt}\colorbox{Mint}{%
+ \parbox{\dimexpr\linewidth-2\fboxsep\relax}{\raggedright\sffamily\fontsize{11.1}{14.9}\selectfont\color{Ink}\textcolor{Sea}{\bfseries #1}\enspace #2}}\par\endgroup}
+\newcommand{\caveat}[2]{\par\addvspace{6pt}\noindent\begingroup\setlength{\fboxsep}{10pt}\colorbox{Clay}{%
+ \parbox{\dimexpr\linewidth-2\fboxsep\relax}{\raggedright\sffamily\fontsize{11.1}{14.9}\selectfont\color{Ink}\textcolor{Rust}{\bfseries #1}\enspace #2}}\par\endgroup}
+\newcommand{\tbl}{\sffamily\fontsize{10.15}{12.45}\selectfont\setlength{\tabcolsep}{4.5pt}\renewcommand{\arraystretch}{1.25}\arrayrulecolor{Line}}
+\newcommand{\headcell}[1]{\textcolor{Sea}{\bfseries #1}}
+\newcommand{\ind}[1]{\textcolor{Sea}{\bfseries #1}}
+\newcommand{\bad}[1]{\textcolor{Rust}{\bfseries #1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\study}[4]{%
+ \clearpage\bodytext\anchorname{#1}{#1. #3}
+ \eyebrow{#1\quad\textcolor{Slate}{#2}}\vspace{1pt}
+ {\raggedright\sffamily\bfseries\fontsize{22.4}{25.7}\selectfont\color{Ink}#3\par}
+ \vspace{1pt}{\sffamily\raggedright\fontsize{12.5}{16.3}\selectfont\color{Slate}#4\par}
+ \fontsize{11.35}{15.05}\selectfont
+}
+\newcommand{\studysources}[2]{\par\vfill\begingroup\color{Line}\hrule height .55pt\endgroup\vspace{4pt}
+ {\sffamily\fontsize{9.3}{11.7}\selectfont\raggedright\color{Slate}\textbf{#1 evidence}\quad #2\par}}
+\newcommand{\indexgroup}[1]{\vspace{2pt}\par{\sffamily\bfseries\fontsize{11.45}{13.4}\selectfont\color{Ink}#1\par}\nobreak}
+\newcommand{\indexstudy}[2]{{\sffamily\fontsize{10.05}{12.15}\selectfont\hyperref[#1]{\makebox[32pt][l]{\textbf{#1}}#2\nobreak\hfill\pageref*{#1}}\par}}
+\newcommand{\tally}[6]{\hyperref[#1]{\textbf{#1}}\newline\href{#5}{#6} & #2 & #3 & #4 \\[1.1pt]\hline}
+\newcommand{\guideitem}[3]{\par\addvspace{3pt}{\sffamily\fontsize{12.25}{15.2}\selectfont\hyperref[#1]{\textbf{#2}\hfill\textbf{\pageref*{#1}}}\par}\nobreak\vspace{-3pt}\captiontext{#3}}
+\newcommand{\code}[1]{{\ttfamily\small\detokenize{#1}}}

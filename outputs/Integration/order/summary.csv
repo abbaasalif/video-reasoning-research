@@ -1,0 +1,6 @@
+﻿model,arm,hits,n,both,pairs,invalid
+OpenCV,raw,74,100,37,50,20
+OpenCV,local,100,100,50,50,0
+gpt,raw,53,100,11,50,0
+gpt,local,40,100,7,50,0
+gpt,positions,100,100,50,50,0

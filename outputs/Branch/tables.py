@@ -1,0 +1,48 @@
+"""Generate the report's descriptive and inferential tables."""
+from score import *
+def table(cols,rows):
+    line=lambda row:'| '+' | '.join(str(x).replace('|',' / ').replace('\n',' ')for x in row)+' |'
+    return '\n'.join([line(cols),line(['---']*len(cols))]+[line(r)for r in rows])
+def pc(x,n):return '%.1f%%'%(100*int(x)/int(n)) if int(n)else '–'
+def point(x):return '%+.2f'%float(x)
+def ci(r):return point(r['low'])+' to '+point(r['high'])
+def report():
+    txt=[];add=txt.append
+    model={'all':'All',**titles}
+    method=dict(zip(arms,names))
+    acc=read('accuracy');pair=read('paired');sub=read('slices')
+    add('# Results for all twelve models')
+    add('[Findings](Findings.md) · [Inspect a response](Study.html) · [Download predictions](trials.csv) · [Pre-inference design](design.md)')
+    add('Each model answered 96 questions under ten conditions. Two questions share each recording. Every model also made 96 requests for more detail. The overview shows eight frames. The other conditions show 16, including the original eight. The two rightmost columns use additional review or annotation information.')
+    add('## Accuracy')
+    add(table(['Model','N']+names,[[model[r['model']],r['total']]+[pc(r[a],r['total'])for a in arms]for r in acc]))
+    add('[Counts by model](accuracy.csv) · [Results per question](per_question.csv) · [Results per video](per_clip.csv)')
+    add('## Paired comparisons')
+    add('A fix changes an incorrect answer to a correct one. A loss changes a correct answer to an incorrect one. Changes are percentage points. The intervals come from 20,000 bootstrap samples of recordings. The first three rows are the primary tests. Other rows are exploratory and have no correction for multiple comparisons.')
+    add(table(['Method','Reference','Fixes','Losses','Change','95% interval'],[[method[r['test']],method[r['reference']],r['wins'],r['losses'],point(r['delta']),ci(r)]for r in pair if r['model']=='all']))
+    add('## Who benefited from the physical pairs?')
+    add(table(['Model','Fixes vs uniform','Losses','Change','95% interval'],[[model[r['model']],r['wins'],r['losses'],point(r['delta']),ci(r)]for r in pair if r['test']=='simulation'and r['reference']=='uniform']))
+    add('[All paired changes and identical-image checks](paired.csv)')
+    add('## Hosted and open models')
+    panel=read('cohorts')
+    add(table(['Method','Hosted','Change vs uniform','95% interval','Open','Change vs uniform','95% interval'],[[method[a]]+sum(([pc(r['correct'],r['n']),point(r['vs_uniform']),ci(r)]for r in panel if r['panel']!='all' and r['method']==a),[]) for a in arms]))
+    add('Each group contains six models. Model size, compression, inference settings and image processing vary. These groups describe this panel. The experiment does not estimate an effect of making weights public.')
+    add('## Where results differ')
+    labels=dict(local='Gemini gave an interval',visible='Overview hit that interval',missing='Overview missed it',agree='Reviewer intervals overlap',review_selected='Claude gave an interval',nearer='Closer to simulation',farther='Farther from simulation',moving='Moving camera',static='Static camera')
+    groups=list(dict.fromkeys(r['group']for r in sub if r['model']=='all' and r['group']!='all'))
+    add(table(['Group','Questions']+names,[[labels.get(g,g.capitalize()),int(rs[0]['n'])//(len(acc)-1)]+[pc(r['right'],r['n']) for r in rs]for g in groups for rs in [[r for r in sub if r['model']=='all'and r['group']==g]]]))
+    add('Rows overlap. Categories come from the benchmark. Distance is measured against the simulation appearance centroid. Only one question carries the counterfactual tag and two carry the memory tag. They cannot support subgroup conclusions.')
+    add('## Time coverage and remaining errors')
+    add('Gemini gave a local interval on a subset. A hit requires one sampled time inside it. Multiple observations may be needed and either reviewer can be wrong. Counts below include each reader separately.')
+    add(table(['Method','Local trials','Hit','Correct if hit','Correct if missed','Errors with hit','Errors with miss'],[[method[r['method']],r['local'],pc(r['hits'],r['local']),pc(r['correct_hits'],r['hits']),pc(r['correct_misses'],int(r['local'])-int(r['hits'])),int(r['hits'])-int(r['correct_hits']),int(r['local'])-int(r['hits'])-int(r['correct_misses'])]for r in sub if r['group']=='local'and r['model']=='all']))
+    add('[Coverage by subgroup](slices.csv) · [Errors by model and interval](misses.csv)')
+    add('## Failure across conditions')
+    add(table(['Model','Decisions','All 9 visual conditions wrong','Only timeline right','All 10 wrong','Uniform and timeline wrong','Any matched visual right'],[[model[r['model']],r['n'],r['all_visual_fail'],r['timeline_only'],r['all_fail'],r['wrong_even_with_timeline'],r['oracle_visual']]for r in read('failure_types')]))
+    add('The last column asks whether at least one of eight 16-frame visual answers was correct. It uses hindsight, includes the reviewer and can reward lucky guesses. It cannot be implemented by a selector without knowing which answer is right.')
+    add('## Request validity')
+    add(table(['Model','Responses','Answers','Invalid answers','Invalid segment requests'],[[r['name'],r['responses'],r['answers'],r['invalid_answers'],r['invalid_plans']]for r in read('inventory')]))
+    add('Invalid answers count as errors. Invalid segment requests use the physics-pair selection. The open models used constrained generation. The API settings differ by provider. Gemini used an explicit set of allowed responses. Prompt compliance therefore depends on the interface as well as the model.')
+    add(table(['Method','Reference','Identical sheets','Trials','Answer changes','Fixes','Losses'],[[method[r['method']],method[r['base']],r['same'],r['n'],r['changed'],r['repairs'],r['losses']]for r in read('fallbacks')if r['model']=='all']))
+    add('These two comparisons have identical answer prompts. Changes on the same images measure instability across calls. The subset with identical sheets differs from the subset with different sheets. [Per-reader fallbacks](fallbacks.csv) · [Segment requests](plans.csv) · [Endpoint IDs](inventory.csv) · [All calls](calls.csv)')
+    Path('Tables.md').write_text('\n\n'.join(txt)+'\n',encoding='utf8')
+if __name__=='__main__':report()

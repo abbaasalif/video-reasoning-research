@@ -1,0 +1,8146 @@
+[
+ {
+  "id": "R001",
+  "events": [
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "C",
+    "title": "Closing something",
+    "spans": [
+     [
+      436,
+      537
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "A",
+    "title": "Dropping something on top of something",
+    "spans": [
+     [
+      372,
+      412
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "2",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      62,
+      141
+     ],
+     [
+      147,
+      203
+     ],
+     [
+      212,
+      246
+     ],
+     [
+      250,
+      297
+     ],
+     [
+      303,
+      367
+     ]
+    ]
+   }
+  ],
+  "frames": 615,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R002",
+  "events": [
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "B",
+    "title": "Pretending to cut something (with a knife or scissors)",
+    "spans": [
+     [
+      54,
+      202
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "A",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      213,
+      237
+     ],
+     [
+      240,
+      246
+     ],
+     [
+      250,
+      309
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "3",
+    "letter": "C",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      523,
+      602
+     ]
+    ]
+   }
+  ],
+  "frames": 756,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R003",
+  "events": [
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      83,
+      107
+     ],
+     [
+      444,
+      468
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "C",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      617,
+      688
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "2",
+    "letter": "A",
+    "title": "Closing something",
+    "spans": [
+     [
+      143,
+      156
+     ]
+    ]
+   }
+  ],
+  "frames": 871,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R004",
+  "events": [
+   {
+    "id": "L",
+    "row": "1",
+    "letter": "A",
+    "title": "Plugging something into something",
+    "spans": [
+     [
+      268,
+      338
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "3",
+    "letter": "B",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      179,
+      192
+     ],
+     [
+      197,
+      205
+     ],
+     [
+      209,
+      240
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "2",
+    "letter": "C",
+    "title": "Browsing through something",
+    "spans": [
+     [
+      509,
+      639
+     ]
+    ]
+   }
+  ],
+  "frames": 732,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R005",
+  "events": [
+   {
+    "id": "G",
+    "row": "1",
+    "letter": "B",
+    "title": "Closing something",
+    "spans": [
+     [
+      177,
+      225
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "3",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      0,
+      61
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "2",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      72,
+      156
+     ],
+     [
+      226,
+      378
+     ]
+    ]
+   }
+  ],
+  "frames": 410,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R006",
+  "events": [
+   {
+    "id": "T",
+    "row": "1",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      134,
+      287
+     ],
+     [
+      353,
+      507
+     ],
+     [
+      544,
+      646
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "2",
+    "letter": "C",
+    "title": "Closing something",
+    "spans": [
+     [
+      508,
+      542
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "A",
+    "title": "Opening something",
+    "spans": [
+     [
+      55,
+      121
+     ]
+    ]
+   }
+  ],
+  "frames": 662,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R007",
+  "events": [
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      54,
+      74
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "3",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      21,
+      53
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "A",
+    "title": "Closing something",
+    "spans": [
+     [
+      131,
+      152
+     ],
+     [
+      438,
+      528
+     ]
+    ]
+   }
+  ],
+  "frames": 556,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R008",
+  "events": [
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "A",
+    "title": "Opening something",
+    "spans": [
+     [
+      127,
+      169
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "2",
+    "letter": "B",
+    "title": "Closing something",
+    "spans": [
+     [
+      203,
+      240
+     ],
+     [
+      725,
+      951
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      30,
+      126
+     ]
+    ]
+   }
+  ],
+  "frames": 989,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R009",
+  "events": [
+   {
+    "id": "M",
+    "row": "2",
+    "letter": "C",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      579,
+      596
+     ],
+     [
+      642,
+      673
+     ],
+     [
+      685,
+      713
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "A",
+    "title": "Pretending to write or draw on a piece of paper",
+    "spans": [
+     [
+      54,
+      422
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "3",
+    "letter": "B",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      426,
+      569
+     ]
+    ]
+   }
+  ],
+  "frames": 1042,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R010",
+  "events": [
+   {
+    "id": "Z",
+    "row": "3",
+    "letter": "A",
+    "title": "Turning something on",
+    "spans": [
+     [
+      543,
+      567
+     ],
+     [
+      639,
+      647
+     ],
+     [
+      654,
+      662
+     ],
+     [
+      817,
+      849
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "C",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      859,
+      952
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "B",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      329,
+      418
+     ]
+    ]
+   }
+  ],
+  "frames": 1049,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R011",
+  "events": [
+   {
+    "id": "R",
+    "row": "2",
+    "letter": "A",
+    "title": "Pretending to pour from something into something",
+    "spans": [
+     [
+      434,
+      511
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "3",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      592,
+      740
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "B",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      36,
+      74
+     ],
+     [
+      85,
+      96
+     ],
+     [
+      107,
+      119
+     ],
+     [
+      129,
+      138
+     ],
+     [
+      147,
+      160
+     ]
+    ]
+   }
+  ],
+  "frames": 801,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R012",
+  "events": [
+   {
+    "id": "Z",
+    "row": "2",
+    "letter": "A",
+    "title": "Turning something on",
+    "spans": [
+     [
+      32,
+      113
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "C",
+    "title": "Turning something off",
+    "spans": [
+     [
+      333,
+      406
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      118,
+      162
+     ],
+     [
+      171,
+      236
+     ]
+    ]
+   }
+  ],
+  "frames": 407,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R013",
+  "events": [
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "C",
+    "title": "Other",
+    "spans": [
+     [
+      121,
+      209
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "B",
+    "title": "Rotating something",
+    "spans": [
+     [
+      220,
+      344
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "2",
+    "letter": "A",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      364,
+      525
+     ],
+     [
+      600,
+      636
+     ]
+    ]
+   }
+  ],
+  "frames": 915,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R014",
+  "events": [
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "A",
+    "title": "Turning something on",
+    "spans": [
+     [
+      52,
+      84
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "C",
+    "title": "Rotating something",
+    "spans": [
+     [
+      117,
+      155
+     ],
+     [
+      272,
+      334
+     ],
+     [
+      625,
+      710
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "1",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      157,
+      172
+     ]
+    ]
+   }
+  ],
+  "frames": 848,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R015",
+  "events": [
+   {
+    "id": "T",
+    "row": "3",
+    "letter": "B",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      271,
+      323
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      485,
+      494
+     ],
+     [
+      537,
+      557
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      507,
+      558
+     ]
+    ]
+   }
+  ],
+  "frames": 661,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R016",
+  "events": [
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "B",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      183,
+      360
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "C",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      9,
+      60
+     ],
+     [
+      70,
+      83
+     ],
+     [
+      89,
+      109
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "A",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      740,
+      864
+     ]
+    ]
+   }
+  ],
+  "frames": 919,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R017",
+  "events": [
+   {
+    "id": "Z",
+    "row": "2",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      70,
+      109
+     ],
+     [
+      115,
+      485
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "C",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      116,
+      134
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      2,
+      49
+     ]
+    ]
+   }
+  ],
+  "frames": 491,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R018",
+  "events": [
+   {
+    "id": "H",
+    "row": "2",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      394,
+      526
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "1",
+    "letter": "B",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      396,
+      574
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "A",
+    "title": "Clapping hands",
+    "spans": [
+     [
+      600,
+      606
+     ],
+     [
+      612,
+      618
+     ],
+     [
+      625,
+      631
+     ]
+    ]
+   }
+  ],
+  "frames": 712,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R019",
+  "events": [
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      641,
+      921
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      60,
+      98
+     ],
+     [
+      264,
+      316
+     ],
+     [
+      578,
+      624
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      109,
+      237
+     ]
+    ]
+   }
+  ],
+  "frames": 1049,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R020",
+  "events": [
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "C",
+    "title": "Plugging something into something",
+    "spans": [
+     [
+      553,
+      640
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "3",
+    "letter": "B",
+    "title": "Unplugging something from something",
+    "spans": [
+     [
+      291,
+      407
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "A",
+    "title": "Rotating something",
+    "spans": [
+     [
+      10,
+      184
+     ],
+     [
+      422,
+      538
+     ]
+    ]
+   }
+  ],
+  "frames": 658,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R021",
+  "events": [
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      579,
+      769
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      378,
+      480
+     ],
+     [
+      490,
+      574
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "A",
+    "title": "Breaking something",
+    "spans": [
+     [
+      92,
+      301
+     ]
+    ]
+   }
+  ],
+  "frames": 937,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R022",
+  "events": [
+   {
+    "id": "G",
+    "row": "1",
+    "letter": "C",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      472,
+      477
+     ],
+     [
+      481,
+      499
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      356,
+      471
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "A",
+    "title": "Breaking something",
+    "spans": [
+     [
+      0,
+      145
+     ]
+    ]
+   }
+  ],
+  "frames": 519,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R023",
+  "events": [
+   {
+    "id": "Z",
+    "row": "2",
+    "letter": "A",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      657,
+      770
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "3",
+    "letter": "C",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      2,
+      49
+     ],
+     [
+      865,
+      919
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "1",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      941,
+      1035
+     ]
+    ]
+   }
+  ],
+  "frames": 1036,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R024",
+  "events": [
+   {
+    "id": "Q",
+    "row": "3",
+    "letter": "A",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      509,
+      631
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      733,
+      831
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "C",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      252,
+      287
+     ],
+     [
+      358,
+      397
+     ]
+    ]
+   }
+  ],
+  "frames": 940,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R025",
+  "events": [
+   {
+    "id": "J",
+    "row": "1",
+    "letter": "C",
+    "title": "Closing something",
+    "spans": [
+     [
+      411,
+      440
+     ],
+     [
+      492,
+      563
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "2",
+    "letter": "B",
+    "title": "Juggling something",
+    "spans": [
+     [
+      51,
+      199
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "3",
+    "letter": "A",
+    "title": "Clicking something",
+    "spans": [
+     [
+      216,
+      343
+     ]
+    ]
+   }
+  ],
+  "frames": 564,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R026",
+  "events": [
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "A",
+    "title": "Browsing through something",
+    "spans": [
+     [
+      47,
+      104
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "1",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      118,
+      159
+     ],
+     [
+      279,
+      322
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "3",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      187,
+      266
+     ]
+    ]
+   }
+  ],
+  "frames": 438,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R027",
+  "events": [
+   {
+    "id": "K",
+    "row": "2",
+    "letter": "A",
+    "title": "Folding something",
+    "spans": [
+     [
+      422,
+      719
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "1",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      384,
+      795
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "3",
+    "letter": "B",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      59,
+      149
+     ],
+     [
+      176,
+      250
+     ],
+     [
+      268,
+      366
+     ]
+    ]
+   }
+  ],
+  "frames": 910,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R028",
+  "events": [
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      480,
+      549
+     ],
+     [
+      610,
+      764
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      10,
+      85
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "2",
+    "letter": "A",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      294,
+      448
+     ]
+    ]
+   }
+  ],
+  "frames": 884,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R029",
+  "events": [
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "B",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      337,
+      453
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      6,
+      38
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      543,
+      575
+     ],
+     [
+      594,
+      614
+     ]
+    ]
+   }
+  ],
+  "frames": 712,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R030",
+  "events": [
+   {
+    "id": "G",
+    "row": "3",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      108,
+      293
+     ],
+     [
+      381,
+      437
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "B",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      520,
+      574
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "C",
+    "title": "Closing something",
+    "spans": [
+     [
+      438,
+      519
+     ]
+    ]
+   }
+  ],
+  "frames": 723,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R031",
+  "events": [
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "C",
+    "title": "Turning something on",
+    "spans": [
+     [
+      578,
+      591
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "3",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      32,
+      103
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "2",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      117,
+      165
+     ],
+     [
+      177,
+      301
+     ],
+     [
+      315,
+      370
+     ],
+     [
+      526,
+      560
+     ]
+    ]
+   }
+  ],
+  "frames": 651,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R032",
+  "events": [
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "A",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      41,
+      81
+     ],
+     [
+      103,
+      129
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      580,
+      730
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "C",
+    "title": "Pretending to put something into something",
+    "spans": [
+     [
+      399,
+      494
+     ]
+    ]
+   }
+  ],
+  "frames": 819,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R033",
+  "events": [
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      146,
+      224
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "A",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      256,
+      374
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      628,
+      638
+     ],
+     [
+      644,
+      655
+     ]
+    ]
+   }
+  ],
+  "frames": 1005,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R034",
+  "events": [
+   {
+    "id": "P",
+    "row": "1",
+    "letter": "B",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      27,
+      99
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "A",
+    "title": "Pretending to mix",
+    "spans": [
+     [
+      276,
+      483
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      100,
+      140
+     ],
+     [
+      180,
+      254
+     ]
+    ]
+   }
+  ],
+  "frames": 565,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R035",
+  "events": [
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      175,
+      196
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "A",
+    "title": "Pretending to put something into something",
+    "spans": [
+     [
+      285,
+      324
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "B",
+    "title": "Closing something",
+    "spans": [
+     [
+      244,
+      261
+     ],
+     [
+      298,
+      311
+     ],
+     [
+      372,
+      382
+     ]
+    ]
+   }
+  ],
+  "frames": 407,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R036",
+  "events": [
+   {
+    "id": "S",
+    "row": "3",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      0,
+      26
+     ],
+     [
+      317,
+      383
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "1",
+    "letter": "A",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      630,
+      653
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      834,
+      877
+     ]
+    ]
+   }
+  ],
+  "frames": 1027,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R037",
+  "events": [
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "A",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      460,
+      555
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "3",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      12,
+      178
+     ],
+     [
+      354,
+      449
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "C",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      179,
+      352
+     ]
+    ]
+   }
+  ],
+  "frames": 758,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R038",
+  "events": [
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "C",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      74,
+      357
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "1",
+    "letter": "A",
+    "title": "Trying to close something but something prevents that",
+    "spans": [
+     [
+      431,
+      721
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "2",
+    "letter": "B",
+    "title": "Dropping something on top of something",
+    "spans": [
+     [
+      93,
+      134
+     ],
+     [
+      175,
+      221
+     ],
+     [
+      248,
+      276
+     ]
+    ]
+   }
+  ],
+  "frames": 722,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R039",
+  "events": [
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "A",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      197,
+      207
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      9,
+      37
+     ],
+     [
+      44,
+      64
+     ],
+     [
+      72,
+      98
+     ],
+     [
+      106,
+      153
+     ],
+     [
+      159,
+      190
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "3",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      211,
+      271
+     ]
+    ]
+   }
+  ],
+  "frames": 387,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R040",
+  "events": [
+   {
+    "id": "P",
+    "row": "3",
+    "letter": "B",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      508,
+      788
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "2",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      26,
+      54
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      55,
+      84
+     ],
+     [
+      94,
+      165
+     ],
+     [
+      176,
+      237
+     ]
+    ]
+   }
+  ],
+  "frames": 1034,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R041",
+  "events": [
+   {
+    "id": "M",
+    "row": "1",
+    "letter": "A",
+    "title": "Turning something on",
+    "spans": [
+     [
+      88,
+      108
+     ],
+     [
+      516,
+      539
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "3",
+    "letter": "C",
+    "title": "Pretending to unplug something from something",
+    "spans": [
+     [
+      363,
+      383
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      0,
+      53
+     ]
+    ]
+   }
+  ],
+  "frames": 641,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R042",
+  "events": [
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      173,
+      361
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "1",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      0,
+      30
+     ],
+     [
+      436,
+      457
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "3",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      465,
+      1043
+     ]
+    ]
+   }
+  ],
+  "frames": 1050,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R043",
+  "events": [
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      902,
+      993
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "C",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      427,
+      512
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      35,
+      101
+     ],
+     [
+      115,
+      180
+     ],
+     [
+      192,
+      246
+     ],
+     [
+      267,
+      326
+     ],
+     [
+      797,
+      877
+     ]
+    ]
+   }
+  ],
+  "frames": 1051,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R044",
+  "events": [
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      79,
+      669
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "3",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      238,
+      254
+     ],
+     [
+      296,
+      312
+     ],
+     [
+      363,
+      375
+     ],
+     [
+      402,
+      415
+     ],
+     [
+      482,
+      496
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "1",
+    "letter": "B",
+    "title": "Turning something on",
+    "spans": [
+     [
+      88,
+      118
+     ]
+    ]
+   }
+  ],
+  "frames": 706,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R045",
+  "events": [
+   {
+    "id": "T",
+    "row": "3",
+    "letter": "B",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      738,
+      794
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "2",
+    "letter": "C",
+    "title": "Turning something on",
+    "spans": [
+     [
+      196,
+      254
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "A",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      275,
+      459
+     ],
+     [
+      591,
+      736
+     ]
+    ]
+   }
+  ],
+  "frames": 869,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R046",
+  "events": [
+   {
+    "id": "M",
+    "row": "1",
+    "letter": "C",
+    "title": "Turning something off",
+    "spans": [
+     [
+      365,
+      393
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "3",
+    "letter": "A",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      522,
+      577
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "2",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      440,
+      464
+     ],
+     [
+      473,
+      497
+     ]
+    ]
+   }
+  ],
+  "frames": 639,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R047",
+  "events": [
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      148,
+      174
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      351,
+      486
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      528,
+      562
+     ],
+     [
+      602,
+      627
+     ],
+     [
+      666,
+      698
+     ]
+    ]
+   }
+  ],
+  "frames": 827,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R048",
+  "events": [
+   {
+    "id": "Q",
+    "row": "3",
+    "letter": "A",
+    "title": "Breaking something",
+    "spans": [
+     [
+      125,
+      369
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      784,
+      834
+     ],
+     [
+      843,
+      855
+     ],
+     [
+      864,
+      880
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      416,
+      521
+     ]
+    ]
+   }
+  ],
+  "frames": 934,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R049",
+  "events": [
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "B",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      0,
+      130
+     ],
+     [
+      148,
+      240
+     ],
+     [
+      263,
+      378
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "1",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      13,
+      380
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "2",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      431,
+      513
+     ]
+    ]
+   }
+  ],
+  "frames": 786,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R050",
+  "events": [
+   {
+    "id": "T",
+    "row": "3",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      156,
+      239
+     ],
+     [
+      301,
+      386
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "1",
+    "letter": "B",
+    "title": "Clapping hands",
+    "spans": [
+     [
+      246,
+      282
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "2",
+    "letter": "A",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      404,
+      885
+     ]
+    ]
+   }
+  ],
+  "frames": 954,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R051",
+  "events": [
+   {
+    "id": "J",
+    "row": "2",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      778,
+      1048
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      102,
+      233
+     ],
+     [
+      572,
+      687
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "3",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      702,
+      778
+     ]
+    ]
+   }
+  ],
+  "frames": 1049,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R052",
+  "events": [
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "C",
+    "title": "Unplugging something from something",
+    "spans": [
+     [
+      326,
+      375
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      479,
+      540
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "B",
+    "title": "Turning something on",
+    "spans": [
+     [
+      662,
+      684
+     ],
+     [
+      698,
+      712
+     ]
+    ]
+   }
+  ],
+  "frames": 838,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R053",
+  "events": [
+   {
+    "id": "J",
+    "row": "2",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      339,
+      411
+     ],
+     [
+      459,
+      514
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "A",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      14,
+      225
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "B",
+    "title": "Breaking something",
+    "spans": [
+     [
+      236,
+      305
+     ]
+    ]
+   }
+  ],
+  "frames": 791,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R054",
+  "events": [
+   {
+    "id": "Q",
+    "row": "3",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      259,
+      301
+     ],
+     [
+      316,
+      344
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "A",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      137,
+      174
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      6,
+      50
+     ]
+    ]
+   }
+  ],
+  "frames": 393,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R055",
+  "events": [
+   {
+    "id": "P",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      445,
+      559
+     ],
+     [
+      577,
+      634
+     ],
+     [
+      642,
+      692
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "2",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      259,
+      429
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "B",
+    "title": "Pretending to write or draw on a piece of paper",
+    "spans": [
+     [
+      0,
+      243
+     ]
+    ]
+   }
+  ],
+  "frames": 792,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R056",
+  "events": [
+   {
+    "id": "D",
+    "row": "2",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      31,
+      48
+     ],
+     [
+      471,
+      572
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "3",
+    "letter": "B",
+    "title": "Closing something",
+    "spans": [
+     [
+      588,
+      671
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "1",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      0,
+      25
+     ]
+    ]
+   }
+  ],
+  "frames": 704,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R057",
+  "events": [
+   {
+    "id": "J",
+    "row": "3",
+    "letter": "C",
+    "title": "Pretending to pour from something into something",
+    "spans": [
+     [
+      310,
+      417
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "A",
+    "title": "Closing something",
+    "spans": [
+     [
+      427,
+      493
+     ],
+     [
+      803,
+      817
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "2",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      830,
+      1050
+     ]
+    ]
+   }
+  ],
+  "frames": 1051,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R058",
+  "events": [
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "C",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      118,
+      175
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "3",
+    "letter": "B",
+    "title": "Turning something on",
+    "spans": [
+     [
+      455,
+      524
+     ],
+     [
+      554,
+      580
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      331,
+      374
+     ]
+    ]
+   }
+  ],
+  "frames": 733,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R059",
+  "events": [
+   {
+    "id": "S",
+    "row": "2",
+    "letter": "C",
+    "title": "Pretending to pour from something into something",
+    "spans": [
+     [
+      332,
+      437
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "A",
+    "title": "Opening something",
+    "spans": [
+     [
+      91,
+      165
+     ],
+     [
+      456,
+      493
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "B",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      44,
+      81
+     ]
+    ]
+   }
+  ],
+  "frames": 956,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R060",
+  "events": [
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      663,
+      687
+     ],
+     [
+      700,
+      723
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "1",
+    "letter": "A",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      337,
+      373
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "B",
+    "title": "Rotating something",
+    "spans": [
+     [
+      524,
+      545
+     ]
+    ]
+   }
+  ],
+  "frames": 837,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R061",
+  "events": [
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      187,
+      257
+     ],
+     [
+      274,
+      332
+     ],
+     [
+      349,
+      461
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "2",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      138,
+      186
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "3",
+    "letter": "C",
+    "title": "Closing something",
+    "spans": [
+     [
+      693,
+      759
+     ]
+    ]
+   }
+  ],
+  "frames": 866,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R062",
+  "events": [
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "B",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      414,
+      509
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "1",
+    "letter": "A",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      115,
+      360
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "3",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      564,
+      593
+     ],
+     [
+      619,
+      648
+     ],
+     [
+      683,
+      711
+     ]
+    ]
+   }
+  ],
+  "frames": 879,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R063",
+  "events": [
+   {
+    "id": "G",
+    "row": "1",
+    "letter": "B",
+    "title": "Rotating something",
+    "spans": [
+     [
+      0,
+      240
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "3",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      242,
+      534
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "C",
+    "title": "Turning something off",
+    "spans": [
+     [
+      316,
+      343
+     ],
+     [
+      371,
+      395
+     ],
+     [
+      420,
+      492
+     ]
+    ]
+   }
+  ],
+  "frames": 535,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R064",
+  "events": [
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      0,
+      37
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      493,
+      533
+     ],
+     [
+      572,
+      586
+     ],
+     [
+      610,
+      628
+     ],
+     [
+      634,
+      667
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "1",
+    "letter": "A",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      292,
+      419
+     ]
+    ]
+   }
+  ],
+  "frames": 932,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R065",
+  "events": [
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "A",
+    "title": "Opening something",
+    "spans": [
+     [
+      51,
+      122
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "B",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      145,
+      225
+     ],
+     [
+      231,
+      250
+     ],
+     [
+      263,
+      281
+     ],
+     [
+      286,
+      422
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "C",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      337,
+      423
+     ]
+    ]
+   }
+  ],
+  "frames": 1048,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R066",
+  "events": [
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      122,
+      159
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "C",
+    "title": "Unfolding something",
+    "spans": [
+     [
+      36,
+      119
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "A",
+    "title": "Ironing something",
+    "spans": [
+     [
+      320,
+      370
+     ],
+     [
+      440,
+      509
+     ],
+     [
+      518,
+      583
+     ],
+     [
+      666,
+      707
+     ]
+    ]
+   }
+  ],
+  "frames": 871,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R067",
+  "events": [
+   {
+    "id": "J",
+    "row": "1",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      79,
+      111
+     ],
+     [
+      126,
+      156
+     ],
+     [
+      494,
+      534
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "3",
+    "letter": "A",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      644,
+      776
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "2",
+    "letter": "B",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      305,
+      433
+     ]
+    ]
+   }
+  ],
+  "frames": 853,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R068",
+  "events": [
+   {
+    "id": "L",
+    "row": "1",
+    "letter": "C",
+    "title": "Browsing through something",
+    "spans": [
+     [
+      13,
+      167
+     ],
+     [
+      246,
+      485
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "2",
+    "letter": "A",
+    "title": "Turning something on",
+    "spans": [
+     [
+      550,
+      664
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "3",
+    "letter": "B",
+    "title": "Pretending to unplug something from something",
+    "spans": [
+     [
+      188,
+      207
+     ]
+    ]
+   }
+  ],
+  "frames": 665,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R069",
+  "events": [
+   {
+    "id": "R",
+    "row": "2",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      433,
+      594
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "C",
+    "title": "Clapping hands",
+    "spans": [
+     [
+      312,
+      320
+     ],
+     [
+      324,
+      331
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "3",
+    "letter": "A",
+    "title": "Breaking something",
+    "spans": [
+     [
+      75,
+      142
+     ]
+    ]
+   }
+  ],
+  "frames": 688,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R070",
+  "events": [
+   {
+    "id": "K",
+    "row": "2",
+    "letter": "B",
+    "title": "Turning something on",
+    "spans": [
+     [
+      75,
+      95
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      214,
+      374
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "3",
+    "letter": "C",
+    "title": "Dropping something on top of something",
+    "spans": [
+     [
+      387,
+      393
+     ],
+     [
+      484,
+      490
+     ]
+    ]
+   }
+  ],
+  "frames": 817,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R071",
+  "events": [
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      698,
+      915
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "B",
+    "title": "Pretending to put something into something",
+    "spans": [
+     [
+      583,
+      680
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "3",
+    "letter": "A",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      6,
+      37
+     ],
+     [
+      76,
+      120
+     ]
+    ]
+   }
+  ],
+  "frames": 916,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R072",
+  "events": [
+   {
+    "id": "Z",
+    "row": "2",
+    "letter": "C",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      42,
+      104
+     ],
+     [
+      112,
+      163
+     ],
+     [
+      172,
+      224
+     ],
+     [
+      230,
+      268
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "3",
+    "letter": "A",
+    "title": "Unfolding something",
+    "spans": [
+     [
+      269,
+      318
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "1",
+    "letter": "B",
+    "title": "Jingling something",
+    "spans": [
+     [
+      319,
+      419
+     ]
+    ]
+   }
+  ],
+  "frames": 455,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R073",
+  "events": [
+   {
+    "id": "M",
+    "row": "1",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      108,
+      349
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "C",
+    "title": "Launching something",
+    "spans": [
+     [
+      146,
+      198
+     ],
+     [
+      232,
+      256
+     ],
+     [
+      290,
+      316
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      351,
+      391
+     ]
+    ]
+   }
+  ],
+  "frames": 485,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R074",
+  "events": [
+   {
+    "id": "R",
+    "row": "2",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      405,
+      422
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "B",
+    "title": "Turning something on",
+    "spans": [
+     [
+      714,
+      776
+     ],
+     [
+      970,
+      1010
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "1",
+    "letter": "A",
+    "title": "Unplugging something from something",
+    "spans": [
+     [
+      342,
+      388
+     ]
+    ]
+   }
+  ],
+  "frames": 1011,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R075",
+  "events": [
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "B",
+    "title": "Turning something off",
+    "spans": [
+     [
+      409,
+      424
+     ],
+     [
+      445,
+      458
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      494,
+      527
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "3",
+    "letter": "C",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      176,
+      271
+     ]
+    ]
+   }
+  ],
+  "frames": 569,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R076",
+  "events": [
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      162,
+      233
+     ],
+     [
+      344,
+      410
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "C",
+    "title": "Breaking something",
+    "spans": [
+     [
+      40,
+      159
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "3",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      422,
+      592
+     ]
+    ]
+   }
+  ],
+  "frames": 635,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R077",
+  "events": [
+   {
+    "id": "T",
+    "row": "3",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      542,
+      575
+     ],
+     [
+      631,
+      674
+     ],
+     [
+      711,
+      757
+     ],
+     [
+      779,
+      807
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "B",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      268,
+      324
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "1",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      304,
+      469
+     ]
+    ]
+   }
+  ],
+  "frames": 914,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R078",
+  "events": [
+   {
+    "id": "P",
+    "row": "3",
+    "letter": "C",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      176,
+      245
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "2",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      57,
+      171
+     ],
+     [
+      240,
+      282
+     ],
+     [
+      293,
+      340
+     ],
+     [
+      353,
+      493
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "1",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      558,
+      581
+     ]
+    ]
+   }
+  ],
+  "frames": 615,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R079",
+  "events": [
+   {
+    "id": "Z",
+    "row": "2",
+    "letter": "B",
+    "title": "Dropping something on top of something",
+    "spans": [
+     [
+      265,
+      291
+     ],
+     [
+      353,
+      386
+     ],
+     [
+      458,
+      483
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      77,
+      196
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      426,
+      439
+     ]
+    ]
+   }
+  ],
+  "frames": 853,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R080",
+  "events": [
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "B",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      882,
+      914
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      44,
+      129
+     ],
+     [
+      604,
+      632
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "A",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      739,
+      854
+     ]
+    ]
+   }
+  ],
+  "frames": 970,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R081",
+  "events": [
+   {
+    "id": "M",
+    "row": "1",
+    "letter": "A",
+    "title": "Pretending to unplug something from something",
+    "spans": [
+     [
+      580,
+      666
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "2",
+    "letter": "B",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      303,
+      378
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "3",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      890,
+      917
+     ],
+     [
+      934,
+      991
+     ]
+    ]
+   }
+  ],
+  "frames": 992,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R082",
+  "events": [
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "C",
+    "title": "Pretending to write or draw on a piece of paper",
+    "spans": [
+     [
+      27,
+      262
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      520,
+      561
+     ],
+     [
+      575,
+      594
+     ],
+     [
+      624,
+      644
+     ],
+     [
+      729,
+      776
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "1",
+    "letter": "A",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      275,
+      418
+     ]
+    ]
+   }
+  ],
+  "frames": 925,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R083",
+  "events": [
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      106,
+      381
+     ],
+     [
+      403,
+      627
+     ],
+     [
+      651,
+      703
+     ],
+     [
+      732,
+      851
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      8,
+      81
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "3",
+    "letter": "A",
+    "title": "Closing something",
+    "spans": [
+     [
+      707,
+      730
+     ]
+    ]
+   }
+  ],
+  "frames": 852,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R084",
+  "events": [
+   {
+    "id": "Z",
+    "row": "2",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      153,
+      277
+     ],
+     [
+      412,
+      483
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      349,
+      382
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "3",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      498,
+      813
+     ]
+    ]
+   }
+  ],
+  "frames": 845,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R085",
+  "events": [
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "C",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      418,
+      605
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "3",
+    "letter": "B",
+    "title": "Working on a computer",
+    "spans": [
+     [
+      249,
+      296
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "A",
+    "title": "Other",
+    "spans": [
+     [
+      57,
+      66
+     ],
+     [
+      179,
+      219
+     ]
+    ]
+   }
+  ],
+  "frames": 695,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R086",
+  "events": [
+   {
+    "id": "G",
+    "row": "3",
+    "letter": "B",
+    "title": "Unplugging something from something",
+    "spans": [
+     [
+      121,
+      162
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "2",
+    "letter": "A",
+    "title": "Turning something off",
+    "spans": [
+     [
+      273,
+      309
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "1",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      41,
+      113
+     ],
+     [
+      170,
+      245
+     ]
+    ]
+   }
+  ],
+  "frames": 337,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R087",
+  "events": [
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "B",
+    "title": "Folding something",
+    "spans": [
+     [
+      418,
+      905
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "A",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      13,
+      66
+     ],
+     [
+      115,
+      177
+     ],
+     [
+      207,
+      255
+     ],
+     [
+      281,
+      336
+     ],
+     [
+      358,
+      410
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      67,
+      95
+     ]
+    ]
+   }
+  ],
+  "frames": 1048,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R088",
+  "events": [
+   {
+    "id": "J",
+    "row": "1",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      192,
+      304
+     ],
+     [
+      525,
+      669
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "2",
+    "letter": "A",
+    "title": "Clapping hands",
+    "spans": [
+     [
+      755,
+      1037
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      526,
+      540
+     ]
+    ]
+   }
+  ],
+  "frames": 1038,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R089",
+  "events": [
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "C",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      18,
+      141
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      142,
+      180
+     ],
+     [
+      195,
+      370
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "A",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      384,
+      771
+     ]
+    ]
+   }
+  ],
+  "frames": 899,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R090",
+  "events": [
+   {
+    "id": "J",
+    "row": "3",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      29,
+      73
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "2",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      119,
+      192
+     ],
+     [
+      401,
+      473
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "1",
+    "letter": "A",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      477,
+      573
+     ]
+    ]
+   }
+  ],
+  "frames": 699,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R091",
+  "events": [
+   {
+    "id": "V",
+    "row": "1",
+    "letter": "B",
+    "title": "Juggling something",
+    "spans": [
+     [
+      456,
+      627
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "2",
+    "letter": "C",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      19,
+      52
+     ],
+     [
+      68,
+      98
+     ],
+     [
+      115,
+      153
+     ],
+     [
+      177,
+      198
+     ],
+     [
+      219,
+      241
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "3",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      253,
+      311
+     ]
+    ]
+   }
+  ],
+  "frames": 929,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R092",
+  "events": [
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "B",
+    "title": "Pretending to write or draw on a piece of paper",
+    "spans": [
+     [
+      125,
+      281
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      468,
+      575
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      813,
+      842
+     ],
+     [
+      849,
+      855
+     ]
+    ]
+   }
+  ],
+  "frames": 908,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R093",
+  "events": [
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      497,
+      524
+     ],
+     [
+      543,
+      596
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "1",
+    "letter": "B",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      312,
+      443
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "2",
+    "letter": "C",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      62,
+      129
+     ]
+    ]
+   }
+  ],
+  "frames": 996,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R094",
+  "events": [
+   {
+    "id": "G",
+    "row": "1",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      830,
+      843
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "2",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      544,
+      693
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "B",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      110,
+      202
+     ],
+     [
+      233,
+      278
+     ],
+     [
+      304,
+      363
+     ],
+     [
+      372,
+      482
+     ]
+    ]
+   }
+  ],
+  "frames": 1049,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R095",
+  "events": [
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "C",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      573,
+      594
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      29,
+      96
+     ],
+     [
+      388,
+      456
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "3",
+    "letter": "B",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      287,
+      316
+     ]
+    ]
+   }
+  ],
+  "frames": 638,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R096",
+  "events": [
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "A",
+    "title": "Pretending to iron something",
+    "spans": [
+     [
+      204,
+      367
+     ],
+     [
+      430,
+      602
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "3",
+    "letter": "B",
+    "title": "Unfolding something",
+    "spans": [
+     [
+      58,
+      189
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "C",
+    "title": "Folding something",
+    "spans": [
+     [
+      367,
+      430
+     ]
+    ]
+   }
+  ],
+  "frames": 663,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R097",
+  "events": [
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "A",
+    "title": "Closing something",
+    "spans": [
+     [
+      665,
+      713
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      0,
+      84
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      113,
+      202
+     ],
+     [
+      267,
+      320
+     ],
+     [
+      344,
+      428
+     ],
+     [
+      462,
+      617
+     ]
+    ]
+   }
+  ],
+  "frames": 773,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R098",
+  "events": [
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "A",
+    "title": "Turning something on",
+    "spans": [
+     [
+      376,
+      392
+     ],
+     [
+      417,
+      430
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "B",
+    "title": "Unplugging something from something",
+    "spans": [
+     [
+      151,
+      164
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "3",
+    "letter": "C",
+    "title": "Tying something",
+    "spans": [
+     [
+      186,
+      344
+     ]
+    ]
+   }
+  ],
+  "frames": 555,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R099",
+  "events": [
+   {
+    "id": "V",
+    "row": "1",
+    "letter": "A",
+    "title": "Trying to close something but something prevents that",
+    "spans": [
+     [
+      257,
+      421
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "3",
+    "letter": "C",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      52,
+      78
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      21,
+      68
+     ],
+     [
+      81,
+      133
+     ],
+     [
+      193,
+      223
+     ]
+    ]
+   }
+  ],
+  "frames": 522,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R100",
+  "events": [
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      799,
+      829
+     ],
+     [
+      861,
+      896
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "B",
+    "title": "Turning something off",
+    "spans": [
+     [
+      403,
+      478
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "2",
+    "letter": "C",
+    "title": "Turning something on",
+    "spans": [
+     [
+      28,
+      73
+     ]
+    ]
+   }
+  ],
+  "frames": 1049,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R101",
+  "events": [
+   {
+    "id": "J",
+    "row": "1",
+    "letter": "C",
+    "title": "Pretending to unplug something from something",
+    "spans": [
+     [
+      267,
+      341
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "2",
+    "letter": "B",
+    "title": "Turning something on",
+    "spans": [
+     [
+      556,
+      636
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      62,
+      107
+     ],
+     [
+      197,
+      221
+     ],
+     [
+      486,
+      536
+     ]
+    ]
+   }
+  ],
+  "frames": 755,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R102",
+  "events": [
+   {
+    "id": "F",
+    "row": "3",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      21,
+      55
+     ],
+     [
+      70,
+      117
+     ],
+     [
+      131,
+      157
+     ],
+     [
+      176,
+      207
+     ],
+     [
+      335,
+      362
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "2",
+    "letter": "B",
+    "title": "Trying to close something but something prevents that",
+    "spans": [
+     [
+      388,
+      593
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "1",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      219,
+      308
+     ]
+    ]
+   }
+  ],
+  "frames": 594,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R103",
+  "events": [
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      690,
+      819
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      415,
+      469
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      226,
+      288
+     ],
+     [
+      304,
+      331
+     ],
+     [
+      344,
+      393
+     ]
+    ]
+   }
+  ],
+  "frames": 983,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R104",
+  "events": [
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      152,
+      264
+     ],
+     [
+      297,
+      375
+     ],
+     [
+      378,
+      468
+     ],
+     [
+      615,
+      647
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "A",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      664,
+      765
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "2",
+    "letter": "C",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      39,
+      138
+     ]
+    ]
+   }
+  ],
+  "frames": 840,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R105",
+  "events": [
+   {
+    "id": "M",
+    "row": "2",
+    "letter": "C",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      108,
+      168
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "3",
+    "letter": "A",
+    "title": "Pretending to put something into something",
+    "spans": [
+     [
+      419,
+      463
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      57,
+      68
+     ],
+     [
+      186,
+      258
+     ],
+     [
+      266,
+      353
+     ]
+    ]
+   }
+  ],
+  "frames": 765,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R106",
+  "events": [
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      218,
+      245
+     ],
+     [
+      340,
+      391
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "2",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      818,
+      858
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      632,
+      789
+     ]
+    ]
+   }
+  ],
+  "frames": 1027,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R107",
+  "events": [
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "C",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      127,
+      332
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "3",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      108,
+      142
+     ],
+     [
+      177,
+      207
+     ],
+     [
+      237,
+      261
+     ],
+     [
+      297,
+      318
+     ],
+     [
+      332,
+      379
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "B",
+    "title": "Trying to close something but something prevents that",
+    "spans": [
+     [
+      426,
+      530
+     ]
+    ]
+   }
+  ],
+  "frames": 715,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R108",
+  "events": [
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      68,
+      107
+     ],
+     [
+      116,
+      165
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "3",
+    "letter": "A",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      235,
+      254
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "2",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      178,
+      228
+     ]
+    ]
+   }
+  ],
+  "frames": 326,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R109",
+  "events": [
+   {
+    "id": "J",
+    "row": "3",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      55,
+      69
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      6,
+      39
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "A",
+    "title": "Launching something",
+    "spans": [
+     [
+      94,
+      123
+     ],
+     [
+      172,
+      195
+     ],
+     [
+      244,
+      270
+     ]
+    ]
+   }
+  ],
+  "frames": 362,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R110",
+  "events": [
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      97,
+      504
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "2",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      711,
+      735
+     ],
+     [
+      758,
+      779
+     ],
+     [
+      800,
+      831
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "3",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      545,
+      710
+     ]
+    ]
+   }
+  ],
+  "frames": 1044,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R111",
+  "events": [
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      159,
+      190
+     ],
+     [
+      243,
+      352
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "3",
+    "letter": "B",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      104,
+      141
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "A",
+    "title": "Other",
+    "spans": [
+     [
+      194,
+      227
+     ]
+    ]
+   }
+  ],
+  "frames": 477,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R112",
+  "events": [
+   {
+    "id": "T",
+    "row": "1",
+    "letter": "A",
+    "title": "Closing something",
+    "spans": [
+     [
+      751,
+      1051
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "B",
+    "title": "Pretending to put something into something",
+    "spans": [
+     [
+      470,
+      521
+     ],
+     [
+      530,
+      588
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "3",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      128,
+      298
+     ]
+    ]
+   }
+  ],
+  "frames": 1052,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R113",
+  "events": [
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      95,
+      396
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "2",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      164,
+      273
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "B",
+    "title": "Launching something",
+    "spans": [
+     [
+      397,
+      430
+     ],
+     [
+      467,
+      520
+     ]
+    ]
+   }
+  ],
+  "frames": 602,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R114",
+  "events": [
+   {
+    "id": "L",
+    "row": "1",
+    "letter": "B",
+    "title": "Trying to close something but something prevents that",
+    "spans": [
+     [
+      639,
+      735
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      542,
+      609
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      674,
+      685
+     ],
+     [
+      782,
+      811
+     ]
+    ]
+   }
+  ],
+  "frames": 1035,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R115",
+  "events": [
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "A",
+    "title": "Opening something",
+    "spans": [
+     [
+      68,
+      103
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      35,
+      49
+     ],
+     [
+      495,
+      594
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "C",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      603,
+      886
+     ]
+    ]
+   }
+  ],
+  "frames": 1017,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R116",
+  "events": [
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "C",
+    "title": "Turning something off",
+    "spans": [
+     [
+      434,
+      470
+     ],
+     [
+      489,
+      507
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "B",
+    "title": "Unplugging something from something",
+    "spans": [
+     [
+      326,
+      412
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "1",
+    "letter": "A",
+    "title": "Closing something",
+    "spans": [
+     [
+      719,
+      755
+     ]
+    ]
+   }
+  ],
+  "frames": 756,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R117",
+  "events": [
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "A",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      369,
+      478
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "2",
+    "letter": "B",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      59,
+      119
+     ],
+     [
+      135,
+      262
+     ],
+     [
+      276,
+      324
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      4,
+      26
+     ]
+    ]
+   }
+  ],
+  "frames": 1044,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R118",
+  "events": [
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "A",
+    "title": "Turning something off",
+    "spans": [
+     [
+      210,
+      223
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "3",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      39,
+      75
+     ],
+     [
+      86,
+      103
+     ],
+     [
+      107,
+      132
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "2",
+    "letter": "C",
+    "title": "Turning something on",
+    "spans": [
+     [
+      2,
+      21
+     ]
+    ]
+   }
+  ],
+  "frames": 320,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R119",
+  "events": [
+   {
+    "id": "T",
+    "row": "1",
+    "letter": "B",
+    "title": "Opening something",
+    "spans": [
+     [
+      44,
+      88
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "2",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      201,
+      398
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      375,
+      498
+     ],
+     [
+      608,
+      726
+     ]
+    ]
+   }
+  ],
+  "frames": 788,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R120",
+  "events": [
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      334,
+      592
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "2",
+    "letter": "A",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      23,
+      220
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "1",
+    "letter": "B",
+    "title": "Turning something on",
+    "spans": [
+     [
+      299,
+      311
+     ],
+     [
+      606,
+      645
+     ]
+    ]
+   }
+  ],
+  "frames": 822,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R121",
+  "events": [
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      449,
+      531
+     ],
+     [
+      565,
+      717
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "3",
+    "letter": "B",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      50,
+      309
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "A",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      332,
+      346
+     ]
+    ]
+   }
+  ],
+  "frames": 1052,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R122",
+  "events": [
+   {
+    "id": "J",
+    "row": "3",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      484,
+      512
+     ],
+     [
+      529,
+      569
+     ],
+     [
+      597,
+      629
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      284,
+      452
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "B",
+    "title": "Clicking something",
+    "spans": [
+     [
+      669,
+      827
+     ]
+    ]
+   }
+  ],
+  "frames": 828,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R123",
+  "events": [
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "B",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      204,
+      239
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "3",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      376,
+      402
+     ],
+     [
+      435,
+      454
+     ],
+     [
+      490,
+      505
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "A",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      240,
+      348
+     ]
+    ]
+   }
+  ],
+  "frames": 605,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R124",
+  "events": [
+   {
+    "id": "S",
+    "row": "3",
+    "letter": "A",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      118,
+      356
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "1",
+    "letter": "C",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      633,
+      659
+     ],
+     [
+      670,
+      676
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "row": "2",
+    "letter": "B",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      409,
+      594
+     ]
+    ]
+   }
+  ],
+  "frames": 813,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R125",
+  "events": [
+   {
+    "id": "F",
+    "row": "3",
+    "letter": "A",
+    "title": "Pretending to cover something",
+    "spans": [
+     [
+      368,
+      426
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "B",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      514,
+      522
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "1",
+    "letter": "C",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      81,
+      214
+     ],
+     [
+      224,
+      337
+     ]
+    ]
+   }
+  ],
+  "frames": 624,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R126",
+  "events": [
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "A",
+    "title": "Opening something",
+    "spans": [
+     [
+      29,
+      75
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "2",
+    "letter": "B",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      167,
+      255
+     ],
+     [
+      632,
+      875
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "row": "1",
+    "letter": "C",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      86,
+      134
+     ]
+    ]
+   }
+  ],
+  "frames": 987,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R127",
+  "events": [
+   {
+    "id": "P",
+    "row": "3",
+    "letter": "C",
+    "title": "Opening something",
+    "spans": [
+     [
+      699,
+      732
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "1",
+    "letter": "B",
+    "title": "Trying to close something but something prevents that",
+    "spans": [
+     [
+      538,
+      683
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      64,
+      113
+     ],
+     [
+      201,
+      241
+     ],
+     [
+      316,
+      399
+     ],
+     [
+      473,
+      523
+     ]
+    ]
+   }
+  ],
+  "frames": 853,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R128",
+  "events": [
+   {
+    "id": "D",
+    "row": "2",
+    "letter": "A",
+    "title": "Dropping something on top of something",
+    "spans": [
+     [
+      16,
+      50
+     ],
+     [
+      518,
+      550
+     ]
+    ]
+   },
+   {
+    "id": "G",
+    "row": "1",
+    "letter": "C",
+    "title": "Launching something",
+    "spans": [
+     [
+      257,
+      284
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "3",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      844,
+      923
+     ]
+    ]
+   }
+  ],
+  "frames": 982,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R129",
+  "events": [
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "B",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      214,
+      257
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "2",
+    "letter": "A",
+    "title": "Turning something on",
+    "spans": [
+     [
+      0,
+      24
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "C",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      39,
+      64
+     ],
+     [
+      70,
+      77
+     ],
+     [
+      85,
+      96
+     ]
+    ]
+   }
+  ],
+  "frames": 294,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "R130",
+  "events": [
+   {
+    "id": "V",
+    "row": "3",
+    "letter": "C",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      572,
+      725
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "row": "1",
+    "letter": "B",
+    "title": "Turning something off",
+    "spans": [
+     [
+      773,
+      858
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "2",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      92,
+      131
+     ],
+     [
+      438,
+      478
+     ],
+     [
+      486,
+      536
+     ]
+    ]
+   }
+  ],
+  "frames": 859,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R131",
+  "events": [
+   {
+    "id": "J",
+    "row": "2",
+    "letter": "A",
+    "title": "Pretending to put something into something",
+    "spans": [
+     [
+      58,
+      131
+     ],
+     [
+      182,
+      346
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "B",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      465,
+      541
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "C",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      390,
+      457
+     ]
+    ]
+   }
+  ],
+  "frames": 670,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R132",
+  "events": [
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "A",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      308,
+      653
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "1",
+    "letter": "B",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      126,
+      216
+     ],
+     [
+      222,
+      292
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "2",
+    "letter": "C",
+    "title": "Rotating something",
+    "spans": [
+     [
+      654,
+      859
+     ]
+    ]
+   }
+  ],
+  "frames": 930,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R133",
+  "events": [
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "B",
+    "title": "Trying to close something but something prevents that",
+    "spans": [
+     [
+      390,
+      535
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "2",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      223,
+      317
+     ],
+     [
+      363,
+      374
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "3",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      114,
+      138
+     ]
+    ]
+   }
+  ],
+  "frames": 607,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R134",
+  "events": [
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "A",
+    "title": "Opening something",
+    "spans": [
+     [
+      0,
+      50
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "2",
+    "letter": "C",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      90,
+      158
+     ],
+     [
+      320,
+      407
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "B",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      69,
+      85
+     ]
+    ]
+   }
+  ],
+  "frames": 443,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R135",
+  "events": [
+   {
+    "id": "R",
+    "row": "2",
+    "letter": "B",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      670,
+      808
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "3",
+    "letter": "A",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      848,
+      928
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "C",
+    "title": "Clapping hands",
+    "spans": [
+     [
+      98,
+      108
+     ],
+     [
+      111,
+      120
+     ]
+    ]
+   }
+  ],
+  "frames": 975,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R136",
+  "events": [
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "C",
+    "title": "Rotating something",
+    "spans": [
+     [
+      84,
+      223
+     ],
+     [
+      363,
+      384
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "row": "3",
+    "letter": "B",
+    "title": "Unplugging something from something",
+    "spans": [
+     [
+      250,
+      323
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "1",
+    "letter": "A",
+    "title": "Turning something off",
+    "spans": [
+     [
+      559,
+      577
+     ]
+    ]
+   }
+  ],
+  "frames": 679,
+  "pair": [
+   0,
+   2
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R137",
+  "events": [
+   {
+    "id": "P",
+    "row": "3",
+    "letter": "C",
+    "title": "Pretending to write or draw on a piece of paper",
+    "spans": [
+     [
+      14,
+      189
+     ]
+    ]
+   },
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "B",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      190,
+      342
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "2",
+    "letter": "A",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      226,
+      257
+     ],
+     [
+      279,
+      302
+     ],
+     [
+      317,
+      339
+     ]
+    ]
+   }
+  ],
+  "frames": 408,
+  "pair": [
+   2,
+   0
+  ],
+  "tie": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "R138",
+  "events": [
+   {
+    "id": "D",
+    "row": "3",
+    "letter": "B",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      736,
+      952
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "C",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      0,
+      12
+     ],
+     [
+      663,
+      684
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "1",
+    "letter": "A",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      458,
+      509
+     ]
+    ]
+   }
+  ],
+  "frames": 1050,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R139",
+  "events": [
+   {
+    "id": "G",
+    "row": "3",
+    "letter": "B",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      99,
+      238
+     ],
+     [
+      254,
+      407
+     ],
+     [
+      413,
+      544
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "row": "2",
+    "letter": "C",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      589,
+      748
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "row": "1",
+    "letter": "A",
+    "title": "Opening something",
+    "spans": [
+     [
+      0,
+      43
+     ]
+    ]
+   }
+  ],
+  "frames": 1049,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R140",
+  "events": [
+   {
+    "id": "G",
+    "row": "3",
+    "letter": "A",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      881,
+      937
+     ]
+    ]
+   },
+   {
+    "id": "D",
+    "row": "1",
+    "letter": "B",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      239,
+      478
+     ],
+     [
+      671,
+      742
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "row": "2",
+    "letter": "C",
+    "title": "Turning something off",
+    "spans": [
+     [
+      498,
+      518
+     ]
+    ]
+   }
+  ],
+  "frames": 1057,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "R141",
+  "events": [
+   {
+    "id": "D",
+    "row": "2",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      797,
+      838
+     ],
+     [
+      899,
+      928
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "B",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      524,
+      689
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      511,
+      724
+     ]
+    ]
+   }
+  ],
+  "frames": 1016,
+  "pair": [
+   1,
+   0
+  ],
+  "tie": [
+   2,
+   1
+  ]
+ },
+ {
+  "id": "R142",
+  "events": [
+   {
+    "id": "Q",
+    "row": "1",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      17,
+      88
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "row": "3",
+    "letter": "B",
+    "title": "Closing something",
+    "spans": [
+     [
+      162,
+      173
+     ],
+     [
+      258,
+      287
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "row": "2",
+    "letter": "A",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      51,
+      104
+     ]
+    ]
+   }
+  ],
+  "frames": 342,
+  "pair": [
+   2,
+   1
+  ],
+  "tie": [
+   2,
+   0
+  ]
+ },
+ {
+  "id": "R143",
+  "events": [
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "B",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      478,
+      622
+     ],
+     [
+      651,
+      698
+     ],
+     [
+      737,
+      761
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "row": "1",
+    "letter": "C",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      65,
+      289
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "row": "3",
+    "letter": "A",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      299,
+      437
+     ]
+    ]
+   }
+  ],
+  "frames": 841,
+  "pair": [
+   0,
+   1
+  ],
+  "tie": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "R144",
+  "events": [
+   {
+    "id": "H",
+    "row": "1",
+    "letter": "B",
+    "title": "Pushing something",
+    "spans": [
+     [
+      116,
+      142
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "row": "3",
+    "letter": "C",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      0,
+      13
+     ],
+     [
+      71,
+      93
+     ]
+    ]
+   },
+   {
+    "id": "F",
+    "row": "2",
+    "letter": "A",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      104,
+      278
+     ]
+    ]
+   }
+  ],
+  "frames": 279,
+  "pair": [
+   1,
+   2
+  ],
+  "tie": [
+   0,
+   2
+  ]
+ }
+]

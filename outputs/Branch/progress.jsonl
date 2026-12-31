@@ -1,0 +1,187 @@
+{"timestamp": 1798476470.1892202, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476490.219075, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476510.2598796, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476530.290737, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476550.41695, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476570.4498894, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476590.4874604, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476610.5179136, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476630.5466247, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476650.5749128, "counts": {}, "gpu": "3 MiB, 0 %", "rc": null}
+{"timestamp": 1798476670.603525, "counts": {}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798476690.6325996, "counts": {}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798476710.6612544, "counts": {}, "gpu": "19912 MiB, 2 %", "rc": null}
+{"timestamp": 1798476730.688461, "counts": {}, "gpu": "19912 MiB, 2 %", "rc": null}
+{"timestamp": 1798476750.7170284, "counts": {}, "gpu": "19912 MiB, 3 %", "rc": null}
+{"timestamp": 1798476770.745687, "counts": {"qwen4": 11}, "gpu": "21082 MiB, 88 %", "rc": null}
+{"timestamp": 1798476790.776815, "counts": {"qwen4": 51}, "gpu": "21082 MiB, 76 %", "rc": null}
+{"timestamp": 1798476810.8066645, "counts": {"qwen4": 89}, "gpu": "21082 MiB, 60 %", "rc": null}
+{"timestamp": 1798476830.8387134, "counts": {"qwen4": 134}, "gpu": "21082 MiB, 88 %", "rc": null}
+{"timestamp": 1798476850.8735406, "counts": {"qwen4": 180}, "gpu": "21098 MiB, 32 %", "rc": null}
+{"timestamp": 1798476870.90684, "counts": {"qwen4": 214}, "gpu": "21082 MiB, 88 %", "rc": null}
+{"timestamp": 1798476890.9398203, "counts": {"qwen4": 245}, "gpu": "21082 MiB, 88 %", "rc": null}
+{"timestamp": 1798476910.9741948, "counts": {"qwen4": 275}, "gpu": "21082 MiB, 88 %", "rc": null}
+{"timestamp": 1798476931.0101557, "counts": {"qwen4": 305}, "gpu": "21082 MiB, 0 %", "rc": null}
+{"timestamp": 1798476951.0471172, "counts": {"qwen4": 336}, "gpu": "21098 MiB, 17 %", "rc": null}
+{"timestamp": 1798476971.0827389, "counts": {"qwen4": 365}, "gpu": "21082 MiB, 92 %", "rc": null}
+{"timestamp": 1798476991.120848, "counts": {"qwen4": 395}, "gpu": "21100 MiB, 59 %", "rc": null}
+{"timestamp": 1798477011.161574, "counts": {"qwen4": 425}, "gpu": "21084 MiB, 95 %", "rc": null}
+{"timestamp": 1798477031.198449, "counts": {"qwen4": 455}, "gpu": "21084 MiB, 24 %", "rc": null}
+{"timestamp": 1798477051.236534, "counts": {"qwen4": 485}, "gpu": "21084 MiB, 38 %", "rc": null}
+{"timestamp": 1798477071.2747881, "counts": {"qwen4": 515}, "gpu": "21084 MiB, 25 %", "rc": null}
+{"timestamp": 1798477091.312251, "counts": {"qwen4": 545}, "gpu": "21084 MiB, 70 %", "rc": null}
+{"timestamp": 1798477111.3507435, "counts": {"qwen4": 575}, "gpu": "21084 MiB, 25 %", "rc": null}
+{"timestamp": 1798477131.3924236, "counts": {"qwen4": 605}, "gpu": "21100 MiB, 43 %", "rc": null}
+{"timestamp": 1798477151.435497, "counts": {"qwen4": 635}, "gpu": "21100 MiB, 76 %", "rc": null}
+{"timestamp": 1798477171.477922, "counts": {"qwen4": 665}, "gpu": "21104 MiB, 90 %", "rc": null}
+{"timestamp": 1798477191.5218763, "counts": {"qwen4": 695}, "gpu": "21104 MiB, 57 %", "rc": null}
+{"timestamp": 1798477211.5676858, "counts": {"qwen4": 725}, "gpu": "21088 MiB, 85 %", "rc": null}
+{"timestamp": 1798477231.6126587, "counts": {"qwen4": 755}, "gpu": "21104 MiB, 72 %", "rc": null}
+{"timestamp": 1798477251.6563566, "counts": {"qwen4": 785}, "gpu": "21088 MiB, 88 %", "rc": null}
+{"timestamp": 1798477271.702007, "counts": {"qwen4": 815}, "gpu": "21104 MiB, 87 %", "rc": null}
+{"timestamp": 1798477291.7488573, "counts": {"qwen4": 845}, "gpu": "21104 MiB, 90 %", "rc": null}
+{"timestamp": 1798477311.7953377, "counts": {"qwen4": 876}, "gpu": "21104 MiB, 87 %", "rc": null}
+{"timestamp": 1798477331.8435407, "counts": {"qwen4": 906}, "gpu": "21104 MiB, 100 %", "rc": null}
+{"timestamp": 1798477351.8898091, "counts": {"qwen4": 937}, "gpu": "21088 MiB, 56 %", "rc": null}
+{"timestamp": 1798477371.9359918, "counts": {"qwen4": 967}, "gpu": "21088 MiB, 43 %", "rc": null}
+{"timestamp": 1798477391.9835641, "counts": {"qwen4": 997}, "gpu": "21088 MiB, 89 %", "rc": null}
+{"timestamp": 1798477412.0301268, "counts": {"qwen4": 1027}, "gpu": "21088 MiB, 52 %", "rc": null}
+{"timestamp": 1798477432.0757117, "counts": {"qwen4": 1056}, "gpu": "248 MiB, 0 %", "rc": null}
+{"timestamp": 1798477452.12465, "counts": {"qwen4": 1056}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798477472.171525, "counts": {"qwen4": 1056}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798477492.2239342, "counts": {"qwen3": 160, "qwen4": 1056}, "gpu": "4902 MiB, 52 %", "rc": null}
+{"timestamp": 1798477512.2770593, "counts": {"qwen3": 317, "qwen4": 1056}, "gpu": "5178 MiB, 96 %", "rc": null}
+{"timestamp": 1798477532.3421814, "counts": {"qwen3": 461, "qwen4": 1056}, "gpu": "5258 MiB, 96 %", "rc": null}
+{"timestamp": 1798477552.4023921, "counts": {"qwen3": 606, "qwen4": 1056}, "gpu": "5258 MiB, 62 %", "rc": null}
+{"timestamp": 1798477572.4608552, "counts": {"qwen3": 747, "qwen4": 1056}, "gpu": "5342 MiB, 96 %", "rc": null}
+{"timestamp": 1798477592.5311472, "counts": {"qwen3": 889, "qwen4": 1056}, "gpu": "5342 MiB, 67 %", "rc": null}
+{"timestamp": 1798477612.593088, "counts": {"qwen3": 1031, "qwen4": 1056}, "gpu": "5342 MiB, 14 %", "rc": null}
+{"timestamp": 1798477632.653828, "counts": {"qwen3": 1056, "qwen4": 1056}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798477652.7133486, "counts": {"qwen3": 1056, "qwen4": 1056}, "gpu": "4848 MiB, 30 %", "rc": null}
+{"timestamp": 1798477672.7890835, "counts": {"smol": 320, "qwen3": 1056, "qwen4": 1056}, "gpu": "5056 MiB, 80 %", "rc": null}
+{"timestamp": 1798477692.8574688, "counts": {"smol": 571, "qwen3": 1056, "qwen4": 1056}, "gpu": "5104 MiB, 95 %", "rc": null}
+{"timestamp": 1798477712.9290676, "counts": {"smol": 817, "qwen3": 1056, "qwen4": 1056}, "gpu": "5140 MiB, 72 %", "rc": null}
+{"timestamp": 1798477733.0041544, "counts": {"smol": 1056, "qwen3": 1056, "qwen4": 1056}, "gpu": "5140 MiB, 0 %", "rc": null}
+{"timestamp": 1798477753.0877662, "counts": {"smol": 1056, "qwen3": 1056, "qwen4": 1056}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798477773.165677, "counts": {"smol": 1056, "qwen25": 40, "qwen3": 1056, "qwen4": 1056}, "gpu": "8268 MiB, 73 %", "rc": null}
+{"timestamp": 1798477793.2426767, "counts": {"smol": 1056, "qwen25": 152, "qwen3": 1056, "qwen4": 1056}, "gpu": "8360 MiB, 71 %", "rc": null}
+{"timestamp": 1798477813.330797, "counts": {"smol": 1056, "qwen25": 228, "qwen3": 1056, "qwen4": 1056}, "gpu": "8788 MiB, 78 %", "rc": null}
+{"timestamp": 1798477833.408875, "counts": {"smol": 1056, "qwen25": 282, "qwen3": 1056, "qwen4": 1056}, "gpu": "8944 MiB, 100 %", "rc": null}
+{"timestamp": 1798477853.4888756, "counts": {"smol": 1056, "qwen25": 341, "qwen3": 1056, "qwen4": 1056}, "gpu": "8944 MiB, 77 %", "rc": null}
+{"timestamp": 1798477873.569564, "counts": {"smol": 1056, "qwen25": 395, "qwen3": 1056, "qwen4": 1056}, "gpu": "8944 MiB, 81 %", "rc": null}
+{"timestamp": 1798477893.6490717, "counts": {"smol": 1056, "qwen25": 448, "qwen3": 1056, "qwen4": 1056}, "gpu": "9196 MiB, 100 %", "rc": null}
+{"timestamp": 1798477913.747434, "counts": {"smol": 1056, "qwen25": 504, "qwen3": 1056, "qwen4": 1056}, "gpu": "9196 MiB, 72 %", "rc": null}
+{"timestamp": 1798477933.8318224, "counts": {"smol": 1056, "qwen25": 562, "qwen3": 1056, "qwen4": 1056}, "gpu": "9196 MiB, 34 %", "rc": null}
+{"timestamp": 1798477953.9138248, "counts": {"smol": 1056, "qwen25": 617, "qwen3": 1056, "qwen4": 1056}, "gpu": "9196 MiB, 72 %", "rc": null}
+{"timestamp": 1798477973.9968276, "counts": {"smol": 1056, "qwen25": 671, "qwen3": 1056, "qwen4": 1056}, "gpu": "9196 MiB, 91 %", "rc": null}
+{"timestamp": 1798477994.0908558, "counts": {"smol": 1056, "qwen25": 726, "qwen3": 1056, "qwen4": 1056}, "gpu": "9460 MiB, 75 %", "rc": null}
+{"timestamp": 1798478014.1776104, "counts": {"smol": 1056, "qwen25": 782, "qwen3": 1056, "qwen4": 1056}, "gpu": "9460 MiB, 78 %", "rc": null}
+{"timestamp": 1798478034.2651978, "counts": {"smol": 1056, "qwen25": 836, "qwen3": 1056, "qwen4": 1056}, "gpu": "9460 MiB, 79 %", "rc": null}
+{"timestamp": 1798478054.350536, "counts": {"smol": 1056, "qwen25": 893, "qwen3": 1056, "qwen4": 1056}, "gpu": "9460 MiB, 78 %", "rc": null}
+{"timestamp": 1798478074.4374957, "counts": {"smol": 1056, "qwen25": 946, "qwen3": 1056, "qwen4": 1056}, "gpu": "9460 MiB, 100 %", "rc": null}
+{"timestamp": 1798478094.5263436, "counts": {"smol": 1056, "qwen25": 1002, "qwen3": 1056, "qwen4": 1056}, "gpu": "9460 MiB, 97 %", "rc": null}
+{"timestamp": 1798478114.6113677, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798478134.6981401, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798478154.8001199, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 4}, "gpu": "10118 MiB, 100 %", "rc": null}
+{"timestamp": 1798478174.8917024, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 112}, "gpu": "10434 MiB, 100 %", "rc": null}
+{"timestamp": 1798478194.9906197, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 210}, "gpu": "10838 MiB, 54 %", "rc": null}
+{"timestamp": 1798478215.0848627, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 271}, "gpu": "11482 MiB, 100 %", "rc": null}
+{"timestamp": 1798478235.1906543, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 334}, "gpu": "11482 MiB, 100 %", "rc": null}
+{"timestamp": 1798478255.2851453, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 398}, "gpu": "11482 MiB, 100 %", "rc": null}
+{"timestamp": 1798478275.3837216, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 461}, "gpu": "11928 MiB, 95 %", "rc": null}
+{"timestamp": 1798478295.487956, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 524}, "gpu": "11928 MiB, 52 %", "rc": null}
+{"timestamp": 1798478315.5843596, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 587}, "gpu": "11928 MiB, 98 %", "rc": null}
+{"timestamp": 1798478335.6822958, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 651}, "gpu": "11928 MiB, 96 %", "rc": null}
+{"timestamp": 1798478355.7796466, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 711}, "gpu": "11928 MiB, 98 %", "rc": null}
+{"timestamp": 1798478375.8772154, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 772}, "gpu": "11928 MiB, 100 %", "rc": null}
+{"timestamp": 1798478395.9811466, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 836}, "gpu": "11928 MiB, 100 %", "rc": null}
+{"timestamp": 1798478416.082296, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 896}, "gpu": "11928 MiB, 100 %", "rc": null}
+{"timestamp": 1798478436.1843905, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 960}, "gpu": "11928 MiB, 97 %", "rc": null}
+{"timestamp": 1798478456.2864978, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1024}, "gpu": "11928 MiB, 40 %", "rc": null}
+{"timestamp": 1798478476.3938107, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798478496.4952414, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "18442 MiB, 3 %", "rc": null}
+{"timestamp": 1798478516.6041763, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "18490 MiB, 3 %", "rc": null}
+{"timestamp": 1798478536.706386, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "18516 MiB, 5 %", "rc": null}
+{"timestamp": 1798478556.817837, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "18540 MiB, 3 %", "rc": null}
+{"timestamp": 1798478576.9236455, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "18564 MiB, 3 %", "rc": null}
+{"timestamp": 1798478597.0226893, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "18588 MiB, 3 %", "rc": null}
+{"timestamp": 1798478617.1301136, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "18614 MiB, 3 %", "rc": null}
+{"timestamp": 1798478637.2287276, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "18638 MiB, 3 %", "rc": null}
+{"timestamp": 1798478657.3370981, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "qwen35": 1056}, "gpu": "18658 MiB, 3 %", "rc": null}
+{"timestamp": 1798478677.4402587, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 14, "qwen35": 1056}, "gpu": "19414 MiB, 98 %", "rc": null}
+{"timestamp": 1798478697.545313, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 34, "qwen35": 1056}, "gpu": "19418 MiB, 77 %", "rc": null}
+{"timestamp": 1798478717.6483147, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 52, "qwen35": 1056}, "gpu": "19418 MiB, 77 %", "rc": null}
+{"timestamp": 1798478737.7518077, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 70, "qwen35": 1056}, "gpu": "19418 MiB, 88 %", "rc": null}
+{"timestamp": 1798478757.8552458, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 89, "qwen35": 1056}, "gpu": "19418 MiB, 94 %", "rc": null}
+{"timestamp": 1798478777.9617772, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 107, "qwen35": 1056}, "gpu": "19418 MiB, 67 %", "rc": null}
+{"timestamp": 1798478798.0656407, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 124, "qwen35": 1056}, "gpu": "19418 MiB, 99 %", "rc": null}
+{"timestamp": 1798478818.1698406, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 142, "qwen35": 1056}, "gpu": "19418 MiB, 99 %", "rc": null}
+{"timestamp": 1798478838.2735639, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 160, "qwen35": 1056}, "gpu": "19418 MiB, 99 %", "rc": null}
+{"timestamp": 1798478858.3769338, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 177, "qwen35": 1056}, "gpu": "19418 MiB, 99 %", "rc": null}
+{"timestamp": 1798478878.4830377, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 194, "qwen35": 1056}, "gpu": "19684 MiB, 99 %", "rc": null}
+{"timestamp": 1798478898.586269, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 207, "qwen35": 1056}, "gpu": "19684 MiB, 99 %", "rc": null}
+{"timestamp": 1798478918.6904283, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 221, "qwen35": 1056}, "gpu": "19684 MiB, 70 %", "rc": null}
+{"timestamp": 1798478938.7959788, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 234, "qwen35": 1056}, "gpu": "19684 MiB, 98 %", "rc": null}
+{"timestamp": 1798478958.901868, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 247, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798478979.0067213, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 260, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798478999.1144476, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 274, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479019.2200365, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 287, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479039.325138, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 301, "qwen35": 1056}, "gpu": "19694 MiB, 92 %", "rc": null}
+{"timestamp": 1798479059.4327924, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 314, "qwen35": 1056}, "gpu": "19694 MiB, 93 %", "rc": null}
+{"timestamp": 1798479079.5381331, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 327, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479099.6445243, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 340, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479119.7526119, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 354, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479139.8605332, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 367, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479159.96832, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 380, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479180.0898821, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 393, "qwen35": 1056}, "gpu": "19694 MiB, 98 %", "rc": null}
+{"timestamp": 1798479200.2111375, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 407, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479220.3185709, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 420, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479240.429731, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 434, "qwen35": 1056}, "gpu": "19694 MiB, 68 %", "rc": null}
+{"timestamp": 1798479260.5484495, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 446, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479280.654811, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 460, "qwen35": 1056}, "gpu": "19694 MiB, 93 %", "rc": null}
+{"timestamp": 1798479300.7656043, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 473, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479320.8753831, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 486, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479340.9831026, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 499, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479361.0938542, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 513, "qwen35": 1056}, "gpu": "19694 MiB, 70 %", "rc": null}
+{"timestamp": 1798479381.2022414, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 526, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479401.31164, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 539, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479421.4228592, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 553, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479441.5357163, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 566, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479461.6446218, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 579, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479481.7543483, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 593, "qwen35": 1056}, "gpu": "19694 MiB, 93 %", "rc": null}
+{"timestamp": 1798479501.865545, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 606, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479521.977028, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 619, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479542.0885746, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 633, "qwen35": 1056}, "gpu": "19694 MiB, 77 %", "rc": null}
+{"timestamp": 1798479562.1999898, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 646, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479582.324922, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 659, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479602.435477, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 673, "qwen35": 1056}, "gpu": "19694 MiB, 92 %", "rc": null}
+{"timestamp": 1798479622.5457413, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 686, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479642.6566164, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 699, "qwen35": 1056}, "gpu": "19694 MiB, 92 %", "rc": null}
+{"timestamp": 1798479662.7670715, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 712, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479682.8776424, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 725, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479702.9895191, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 739, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479723.1010118, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 752, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479743.2132761, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 765, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479763.3257868, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 778, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479783.440162, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 792, "qwen35": 1056}, "gpu": "19694 MiB, 65 %", "rc": null}
+{"timestamp": 1798479803.5530784, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 805, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479823.666291, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 818, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479843.7804334, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 831, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479863.893434, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 844, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479884.0067203, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 858, "qwen35": 1056}, "gpu": "19694 MiB, 93 %", "rc": null}
+{"timestamp": 1798479904.1187856, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 871, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479924.235002, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 884, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479944.3486068, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 897, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798479964.4637444, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 911, "qwen35": 1056}, "gpu": "19694 MiB, 92 %", "rc": null}
+{"timestamp": 1798479984.5929008, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 924, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798480004.70562, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 938, "qwen35": 1056}, "gpu": "19694 MiB, 78 %", "rc": null}
+{"timestamp": 1798480024.8198218, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 951, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798480044.9355597, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 964, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798480065.0511353, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 977, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798480085.1665888, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 991, "qwen35": 1056}, "gpu": "19694 MiB, 91 %", "rc": null}
+{"timestamp": 1798480105.283429, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 1004, "qwen35": 1056}, "gpu": "19694 MiB, 98 %", "rc": null}
+{"timestamp": 1798480125.401925, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 1017, "qwen35": 1056}, "gpu": "19694 MiB, 98 %", "rc": null}
+{"timestamp": 1798480145.5167203, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 1030, "qwen35": 1056}, "gpu": "19694 MiB, 98 %", "rc": null}
+{"timestamp": 1798480165.6330042, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 1044, "qwen35": 1056}, "gpu": "19694 MiB, 99 %", "rc": null}
+{"timestamp": 1798480185.745003, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 1056, "qwen35": 1056}, "gpu": "194 MiB, 0 %", "rc": null}
+{"timestamp": 1798480186.020823, "counts": {"smol": 1056, "qwen25": 1056, "qwen3": 1056, "qwen4": 1056, "muse": 1056, "qwen35": 1056}, "gpu": "3 MiB, 0 %", "rc": 0}

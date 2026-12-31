@@ -1,0 +1,140 @@
+{
+ "study": "E38 Operators",
+ "status": "complete",
+ "released": true,
+ "active_assignments_after_release": 0,
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+ "gpu": "NVIDIA L4",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "batch": 8,
+ "dtype": "torch.bfloat16",
+ "weights_frozen": true,
+ "training": false,
+ "cache": false,
+ "attention": "sdpa",
+ "session_count": 1,
+ "resumes": 1,
+ "repeats": 0,
+ "missing": 0,
+ "recording_count": 256,
+ "decisions": 184320,
+ "decisions_per_recording": 720,
+ "image_and_text": 163840,
+ "text_only": 20480,
+ "images_per_visual_decision": 15,
+ "plan_utc": "2026-12-30T02:12:37.558875+00:00",
+ "start_utc_approx": "2026-12-30T02:26:00.632+00:00",
+ "first_record_utc": "2026-12-30T02:27:41.342+00:00",
+ "resume_start_utc": "2026-12-30T02:29:04.240+00:00",
+ "restart": "Token validation shadowed the elapsed-time variable. Stopped at the first progress print after O001 was saved.",
+ "preserved": "ebed9e24d0871b84308441fedabcf799c87f3c63afa92d15928e9f9ff6ea31d4",
+ "restart_is_identical_to_first_block": true,
+ "finish_utc_approx": "2026-12-30T08:27:12.123+00:00",
+ "resumed_elapsed_seconds": 21487.882776260376,
+ "elapsed_seconds": 21671.491017103195,
+ "peak_gpu_gb_decimal": 4.86136832,
+ "allocation": "The first CLI L4 request produced no assignment. Colab in the browser initially fell back to a T4. We released that empty session without uploading the inputs or running any model on it. A subsequent A100 request assigned an L4. The active assignment and device were checked before inference. The pre-run balance includes this allocation process.",
+ "compute_units": {
+  "before": 217.06,
+  "after": 200.42,
+  "difference": 16.64,
+  "observed_hourly_rate": 2.73,
+  "rate_times_resumed_hours": 16.294977771997452,
+  "balance_at_model_assignment": 216.97,
+  "note": "The observed balance change includes time to prepare the model, run inference, transfer and release. Reporting may be delayed."
+ },
+ "local_prefix_checks": [
+  {
+   "through": 2,
+   "verified_utc": "2026-12-30T02:30:54.733426+00:00",
+   "member_digest": "a7b26d8240d0c02a00abd216cc6ebcfb337843813bf793f732ff1c4838988043"
+  },
+  {
+   "through": 4,
+   "verified_utc": "2026-12-30T02:34:22.404246+00:00",
+   "member_digest": "be783fcefd70a8afd36f7a534343cf738f52e97605427ebbcb4551c35440df3b"
+  },
+  {
+   "through": 16,
+   "verified_utc": "2026-12-30T02:51:07.711549+00:00",
+   "member_digest": "6b4b2c16e86cb80190b0f98bebc8f225ccd0b44de9c9ec5514f7f338da3da88d"
+  },
+  {
+   "through": 32,
+   "verified_utc": "2026-12-30T03:13:26.204170+00:00",
+   "member_digest": "18292a6717850d79b89dcceb35586c21eb9cdfc32e41423c3f32830f809d1e4a"
+  },
+  {
+   "through": 48,
+   "verified_utc": "2026-12-30T03:36:39.878510+00:00",
+   "member_digest": "910a349fbca44bf51f9afc2a715a872ac3371005b1f785978bec623c4d70ef14"
+  },
+  {
+   "through": 64,
+   "verified_utc": "2026-12-30T03:58:36.827295+00:00",
+   "member_digest": "57e3911e8a176d96d9df6cb04b16b58c9c898c91e489f1a8a64555ffaff9bde4"
+  },
+  {
+   "through": 80,
+   "verified_utc": "2026-12-30T04:21:42.869517+00:00",
+   "member_digest": "415244e1b7a477e918b51fa1167d8beb7eaa4f6bed9a2a959ed7e80c43d4264b"
+  },
+  {
+   "through": 96,
+   "verified_utc": "2026-12-30T04:43:17.030916+00:00",
+   "member_digest": "099d022de75dba7b5696eedcfe7a265dd47edbae5e5f2bacb94b1c0785287ad2"
+  },
+  {
+   "through": 112,
+   "verified_utc": "2026-12-30T05:06:22.335780+00:00",
+   "member_digest": "032dc5be9729c1f6863f65386d8887d34165307fc2a132f0e09f8631ed5b1575"
+  },
+  {
+   "through": 128,
+   "verified_utc": "2026-12-30T05:27:58.744561+00:00",
+   "member_digest": "68251f051068139bb8e9ff3d8986246d238fff49875d5462b4669c40ab4b029d"
+  },
+  {
+   "through": 144,
+   "verified_utc": "2026-12-30T05:50:59.478526+00:00",
+   "member_digest": "5d7864e3809fd71c010a673cf123455f0e2383e18d1924dbfdb02c80c8894b6c"
+  },
+  {
+   "through": 160,
+   "verified_utc": "2026-12-30T06:14:25.229208+00:00",
+   "member_digest": "1b24069f7746a470e69cca81ffd6275b5be8b9e1539296b13ddb19a6c4ae0f61"
+  },
+  {
+   "through": 176,
+   "verified_utc": "2026-12-30T06:35:50.137599+00:00",
+   "member_digest": "923d1a4d3f0636ad0303421a48313dd1314059560980cb288f4e0b98f4ee8b4f"
+  },
+  {
+   "through": 192,
+   "verified_utc": "2026-12-30T06:58:37.690104+00:00",
+   "member_digest": "d1c69356f6c2739fefb5563ad8ff7578fa83878c7e1c24596f9e80f7252cd49b"
+  },
+  {
+   "through": 208,
+   "verified_utc": "2026-12-30T07:20:18.391828+00:00",
+   "member_digest": "4d0e9ad11a7ee0fac8ed53219c0d0f72d39da5e138194c42648ad8d393269431"
+  },
+  {
+   "through": 224,
+   "verified_utc": "2026-12-30T07:43:04.037826+00:00",
+   "member_digest": "7cd4219ca804ab67552c1e05fe6a75cd2348df24ab49977f301322473f2ab90a"
+  },
+  {
+   "through": 240,
+   "verified_utc": "2026-12-30T08:05:49.229525+00:00",
+   "member_digest": "b4e852a15e868cbb3c212b65595fe02e666a95d8b76fe44bc8c9d7fb2e5a74a2"
+  },
+  {
+   "through": 256,
+   "verified_utc": "2026-12-30T08:27:33.247303+00:00",
+   "member_digest": "9fc849c17095484065366a7a1f0f7469b1cb27d9b49a85b507726887a10408fe"
+  }
+ ]
+}

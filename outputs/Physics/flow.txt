@@ -1,0 +1,18 @@
+def rounds(path):
+    bank=json.loads(Path('cases.json').read_text(encoding='utf-8-sig'))
+    def make(r,m,stage,idx):
+        if m=='memory':return inspect(r,m,stage,'',action(r,idx,m,stage))
+        if m in ['direct','adaptive','dense','blind']:return inspect(r,m,4)
+        if m=='timeline':
+            row=inspect(r,'blind',4)
+            row['prompt']=r['timeline']+'\n'+r['question']+'\nGive only the single correct option letter A, B, C or D.'
+        else:
+            row=inspect(r,'direct',4)
+            row['hashes']=[r[m]['h']]
+            if m=='identity':row['prompt']='Overlaid track labels R, B, Y, W mean red, blue, yellow, white.\n'+row['prompt']
+        row['arm']=m
+        return row
+    for m,phase in [(a,4)for a in arms[:-1]]+[('memory',i) for i in [1,2,3,4]]:
+        idx={(o['id'],o['arm'],o['phase']):o for o in records(path)}
+        yield [make(r,m,phase,idx) for k,r in bank.items()if (k,m,phase)not in idx]
+

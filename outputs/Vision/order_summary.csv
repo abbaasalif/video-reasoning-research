@@ -1,0 +1,3 @@
+reader,correct,out_of,stable,same_letter,robustly_correct,never_correct,choices
+original,194,384,54,7,39,35,"{'A': 73, 'B': 129, 'C': 182}"
+tuned,184,384,53,6,35,39,"{'A': 73, 'B': 131, 'C': 180}"

@@ -1,0 +1,49 @@
+{
+ "passed": true,
+ "main": 160,
+ "stress": 64,
+ "objects": 288,
+ "axis_cases": 448,
+ "expected_predictions": 32256,
+ "checked_masks": 4320,
+ "smallest_abs_axis": 9.619372191030834,
+ "max_displacement_error_px": 8.526512829121202e-14,
+ "duplicate_check": {
+  "min_fingerprint_distance": 0.3358024691358025,
+  "historical_banks": 1425,
+  "exact_prior_frame_hashes": 1350
+ },
+ "sign_balance": {
+  "main x 1": 88,
+  "main y -1": 81,
+  "main y 1": 79,
+  "main x -1": 72,
+  "opposite x -1": 51,
+  "opposite x 1": 51,
+  "opposite y 1": 13,
+  "opposite y -1": 13
+ },
+ "hashes": {
+  "protocol.md": "cb50aef50144ced9ff9955f905e59e8bd65268a7f72a837f1a10da5d74219f4f",
+  "prompts.py": "87477bbd96c12a2f14b4855e960ca7cdc28ed02d174d600dcd6c6931fa297329",
+  "reader.py": "a8453c3f303d8871e6c0d174c7e44ae20b9038e30b8dc5f8f3d5bfeed9edc8cd",
+  "guided.py": "7553695fb11305ece83f18da5d238a227199b7495466a8299125502d16464a65",
+  "movies.json": "999d66f99cc2b81d3a687e34f531c664a121fda4bf50d346ba5b89a8a18e93df",
+  "diagnostic.json": "4d1ed6b7f463c4b76d737085cf46f14fdf210cf68889314a89b1610883d8c229",
+  "labels.json": "3245d9bcf91afde66efb732ba976c6d9c2c0c9bf2c3fa4405bcd476724f2932d",
+  "clips.json": "ce2ad3ded3949d8525546732423c46cd1885ff7089176b5df3dc4226d46e9ddd",
+  "selected.npz": "466d3cb89c99b85032c6abfcb9b399174895ffec45b8abc963f392de697be6c8",
+  "paired_pixels.csv": "d160d03352f4c094c2fe043b98bc8b6e4aeec2b21112ebf9182180ca44f73099",
+  "historical.npz": "9a2cf7db08bda8805a55ec0dc70d4700c9066be32073e03aa8255e6829633bdf",
+  "review.json": "0126a4ee3ecd7c96342948aa16e91fea6f6b434ec8a4cfb220777a75ea4e9f4f",
+  "review.csv": "1cef7f32d77c429c0fce50ef9d9dbc03c4de1c0c63ae703009025c86620eb610",
+  "screening.csv": "33e4b54c5af66c08616c43bf9bb563d265593806df8d8e6df8c92fc41c9ef727",
+  "eligibility.csv": "8a8533339df09362505bab8ac83f53198f1ffd5bd0db6773245626aad306edb3",
+  "selection.json": "f5603bc0454963fde3ac1d267367d01edb84ffa0fcea5192df85843a99be26ad",
+  "source.json": "529c5b447b0b6eb85af0881b8ee7afd92404e14df746cf984b48a7dbd3fb138e",
+  "dataset.json": "955893e15161ab86c29ff57adcf19ebc000acb983e384abdfa2beb865a6e63c7",
+  "../Tracks/tracks.py": "2cbd905117ef5ef50105794af15fa38c66596b529c769b6cb65395040b077696",
+  "../Tracks/tracks.safetensors": "17d679e9b940b6bba12a23f7ee783fb7f4ad0155d11e247ac5beaf987fbfa6bd",
+  "../Tracks/tracker.py": "8c1c1fd1ee51728f7fbd075c4af6902a5cf7b99c77b46ef73082744437efed4f"
+ }
+}

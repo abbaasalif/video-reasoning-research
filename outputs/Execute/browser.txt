@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Before and after · Evidence review</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f6f0;color:#192e29;margin:0 auto;max-width:1400px;padding:3vw;font:16px/1.46 system-ui}header{border-top:5px solid #12493c;padding:18px 0}h1{font:clamp(38px,5vw,66px)/1.03 Georgia;margin:.22em 0}h2{font:28px Georgia;margin:.5em 0}small,label{font:600 12px/1.4 system-ui;text-transform:uppercase;letter-spacing:1.4px;color:#516960}select,button{cursor:pointer;font:15px system-ui;background:white;color:#103b30;border:1px solid #b5c9c3;border-radius:6px;padding:10px;max-width:100%}button:hover,button:focus{background:#daeee6}section{border-top:1px solid #b5c9c3;padding:16px 0}nav{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:10px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px;margin:18px 0}.card{padding:13px;background:white;border:1px solid #dfe4de;border-radius:8px}.card b{font:28px Georgia;display:block}.bar{height:5px;background:#1f7663;margin:10px 0 1px}.hit{color:#08604d;font-weight:bold}.miss{color:#994723}.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}img{width:100%;display:block}#info{white-space:pre-line}a{color:#08604d}#detail{max-width:1000px}#case{min-width:144px}#key{padding:14px;background:#e5eee8}p{max-width:910px}footer{margin:26px 0;font-size:14px}code{font-size:.96em}@media(max-width:780px){.cols{grid-template-columns:1fr}}
+</style>
+<header><small>Temporal reasoning &nbsp; / &nbsp; Private study</small><h1>Before and after</h1>Inspect model answers alongside the exact frames used for each decision. <a href="Findings.md">Report</a> · <a href="results.csv">Results</a> · <a href="control_results.csv">Controls</a></header>
+<section><h2>What improved?</h2><p>On 832 responses across eight models, the hybrid improved from <b>53.1% to 59.7%</b>. It recovered 56 initial nonanswers, corrected three wrong choices and lost four right ones. On original questions, a required best guess reached 57.5% with either view selection.</p><a href="Tables.md">All model comparisons</a></section><section><nav><select id="model" aria-label="Model"></select><select id="split" aria-label="Question set"><option value="original">40 original questions</option><option value="authored">64 matched questions</option><option value="all">All real questions</option><option value="fixed">Fixed gate</option><option value="moving">Moving gate</option></select><select id="rel" aria-label="Direction"><option value="all">Either direction</option><option>before</option><option>after</option></select><select id="src" aria-label="Dataset"><option value="all">Both datasets</option><option>NExT-QA</option><option>Video-MME</option></select></nav>
+<div class="cards" id="scores"></div><p id="caption"></p></section>
+<section><nav><select id="filter" aria-label="Outcome"><option value="all">All outcomes</option><option value="hw">Hybrid fixed</option><option value="hl">Hybrid lost</option><option value="win">Retry fixed</option><option value="lost">Focus lost</option><option value="miss">Direct miss</option><option value="map">Program fixed</option><option value="err">Program lost</option></select><button id="prev">←</button><select id="case" aria-label="Case"></select><button id="next">→</button><button id="flip">Other direction</button></nav><article id="panel"><small id="meta"></small><h2 id="detail"></h2><div class="cols"><p id="info"></p><div id="key"></div></div><nav><button id="direct">Original views</button><button id="focus">Focused views</button></nav><p id="slot"></p><div class="cols"><a id="l1" target="_blank"><img id="im1" alt="First contact sheet"></a><a id="l2" target="_blank"><img id="im2" alt="Second contact sheet"></a></div></article></section>
+<footer>Local study of masked clips. Keep these sampled frames private. NA means no prediction was available. A question mark denotes an unresolved decision. Each synthetic trial needs two correct letters.</footer>
+<script>const db=PAYLOAD
+const el=id=>document.getElementById(id),val=id=>el(id).value,put=(id,msg)=>el(id).textContent=msg
+for (let [k,v] of Object.entries(db.names))el("model").add(new Option(v,k))
+el("model").value="sonnet"
+let items=[],syn=false,arms={},view="direct"
+function set(g,x){for(let k of g)el(k).hidden=x}
+function sync(){
+ let m=val("model"),s=val("split");syn=["moving","fixed"].includes(s)
+ set(["rel","src","filter","direct","focus"],syn)
+ let rows=db.rows.filter(x=>x.model===m&&[x.origin,"all"].includes(s)&&[x.relation,"all"].includes(val("rel"))&&[x.source,"all"].includes(val("src")))
+ arms=syn?{Y:"Prior masked",D:"Prior Python",G:"Prior tracker",program:"Program",verify:"Verified"}:{direct:"Direct",focus:"Focus only",strict:"Program",retry:"Focus retry",hybrid:"Hybrid",recheck:"Recheck",forced:"Best guess",force_focus:"Focus guess"}
+ let cases=syn?db.memo.filter(x=>x.tier===s).map(x=>{let z=db.sd.filter(v=>v.id===x.id&&(v.model===m||v.model==="OpenCV"));return {...x,target:z[0].target,...Object.fromEntries(z.map(v=>[v.arm,v.pred]))}}):rows
+ el("scores").replaceChildren()
+ for(let [k,v] of Object.entries(arms)){
+  let n=cases.filter(x=>x[k]).length,h=cases.filter(x=>x[k]===x.target).length,card=document.createElement("div")
+  card.className="card";card.innerHTML='<small>'+v+'</small><b>'+(n?h+' / '+n:'NA')+'</b><div class="bar" style="width:'+(n?100*h/n:0)+'%"></div>';el("scores").append(card)
+ }
+ put("caption",syn?"Prior runs used the same motion schedules. Program orders tracker events. Verified shows the model’s final answer after seeing that proposal.":"Counts show correct answers across this selection. Program orders model-generated timestamps without fallback. Retry, Recheck and both guesses keep substantive direct answers. Hybrid can also override an answer on matched questions when exactly one event qualifies. Best guess and Focus guess remove the abstention option on retry.")
+ let f=val("filter")
+ items=cases.filter(r=>syn||f==="all"||f==="hw"&&r.hybrid===r.target&&r.direct!==r.target||f==="hl"&&r.hybrid!==r.target&&r.direct===r.target||f==="win"&&r.retry===r.target&&r.direct!==r.target||f==="lost"&&r.direct===r.target&&r.focus!==r.target||f==="miss"&&r.direct!==r.target||f==="map"&&r.strict===r.target&&r.direct!==r.target||f==="err"&&r.strict!==r.target&&r.direct===r.target)
+ el("case").replaceChildren();items.forEach(r=>el("case").add(new Option(r.id,r.id)))
+ if(!items.length)el("case").add(new Option("No matches",""))
+ detail()
+}
+function detail(){
+ let r=items[el("case").selectedIndex]
+ set(["panel"],!r);set(["flip"],!r||r.origin!=="authored");if(!r)return
+ let q=db.queries[r.id],t=db.questions[r.id]
+ put("meta",syn?r.tier+" gate":r.source+" / "+r.origin+" / "+r.relation)
+ put("detail",syn?(r.tier==="fixed"?"Last before and first after the flash":"Second to last before and second after the middle flash"):t.question)
+ put("info",syn?r.memo:t.options)
+ put("key","Key "+r.target+"   ")
+ for(let [k,n] of Object.entries(arms)){let a=document.createElement("span");a.className=r[k]===r.target?"hit":"miss";a.textContent=" · "+n+" "+(r[k]||"NA");el("key").append(a)}
+ if(!syn)el("key").append(document.createElement("br"),"View numbers for reference then options "+r.times+" · "+r.status+". Zero means unseen.")
+ let files=db.req[r.id+"_"+(syn?"verify":view)]
+ put("slot",syn?"Restored frames in chronological order":view==="direct"?"32 global views. Open either sheet to enlarge.":"Global context followed by "+r.window_count+" distinct views "+q.relation+" the estimated reference at "+q.seconds+" s ("+q.status+").")
+ files.forEach((h,i)=>{el("l"+(i+1)).href=el("im"+(i+1)).src="cache/"+h+".jpg"})
+}
+for(let id of ["model","split","src","rel","filter"])el(id).onchange=sync
+el("case").onchange=detail
+for(let k of ["direct","focus"])el(k).onclick=()=>{view=k;detail()}
+for(let [id,d] of [["prev",-1],["next",1]])el(id).onclick=()=>{if(items.length){el("case").selectedIndex=(el("case").selectedIndex+items.length+d)%items.length;detail()}}
+el("flip").onclick=()=>{let x=val("case").split("-");el("rel").value=el("filter").value="all";sync();el("case").value=x[0]+"-"+(x[1]==="after"?"before":"after");detail()}
+sync()
+</script></html>
+

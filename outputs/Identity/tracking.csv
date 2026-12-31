@@ -1,0 +1,13 @@
+clip,short,truth,seed,votes,observations,forward,reverse,stitched,arc,appearance,gated,arc_fraction,dino_links,admitted,conflicts,edits,beam_support,risk_frames
+shell_game-0001,R01,Center,Right,20,20,Right,Center,Center,Lost,Right,Center,0.1839,27,0,1,1,8,506 590 1091
+shell_game-0006,R06,Right,Right,20,20,Left,Right,Left,Lost,Left,Left,0.0186,17,0,1,0,8,315 634 1193
+shell_game-0007,R07,Left,Right,20,20,Right,Center,Left,Lost,Center,Center,0.1118,24,1,6,3,0,488 858 1149
+shell_game-0008,R08,Center,Left,20,20,Left,Left,Right,Lost,Left,Right,0.0304,22,0,2,1,0,104 732 1177
+shell_game-0009,R09,Left,Center,20,20,Right,Right,Right,Lost,Left,Center,0.1746,21,1,5,1,11,181 995 1184
+shell_game-0010,R10,Right,Left,20,20,Right,Center,Left,Lost,Right,Left,0.0315,10,0,3,2,0,510 576 1077
+shell_game_rotate-0045,S45,Right,Center,19,19,Right,Right,Right,Right,Left,Right,0.9662,12,0,0,0,16,70 286 425
+shell_game_rotate-0046,S46,Right,Center,19,19,Right,Right,Right,Lost,Center,Right,0.2866,10,0,0,0,16,146 263 426
+shell_game_rotate-0047,S47,Right,Center,19,19,Right,Right,Right,Right,Center,Right,1.0,11,0,0,0,16,112 174 320
+shell_game_rotate-0048,S48,Left,Center,19,19,Left,Left,Left,Left,Left,Left,1.0,12,0,0,0,16,109 214 346
+shell_game_rotate-0049,S49,Left,Center,19,19,Left,Left,Left,Lost,Left,Left,0.666,12,0,0,0,16,17 240 377
+shell_game_rotate-0050,S50,Right,Center,19,19,Right,Right,Right,Lost,Center,Right,0.5251,11,0,0,0,16,110 223 417

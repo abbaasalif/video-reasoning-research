@@ -1,0 +1,49 @@
+scope,left,right,clips,n,baseline,comparison,fixed,lost,switched,delta_pp,low,high,p,clip_delta_pp,better_clips,worse_clips
+footage published,original,joint,118,575,391,387,6,10,18,-0.696,-2.251,0.814,0.50989,-1.094,5,9
+footage published,static,joint,118,575,386,387,6,5,12,0.174,-0.954,1.292,1.0,-0.202,6,5
+footage published,original,static,118,575,391,386,2,7,10,-0.87,-1.905,0.162,0.17969,-0.892,2,7
+footage both directions,original,joint,27,80,14,14,2,2,6,0.0,-5.0,5.0,1.0,0.0,2,2
+footage both directions,static,joint,27,80,15,14,1,2,5,-1.25,-5.263,2.564,1.0,-1.235,1,2
+footage both directions,original,static,27,80,14,15,1,0,1,1.25,0.0,3.846,1.0,1.235,1,0
+footage single direction,original,joint,27,160,92,92,3,3,6,0.0,-3.086,3.086,1.0,0.0,3,3
+footage single direction,static,joint,27,160,93,92,2,3,5,-0.625,-3.247,1.923,1.0,-0.617,2,3
+footage single direction,original,static,27,160,92,93,1,0,1,0.625,0.0,1.923,1.0,0.617,1,0
+footage action,original,joint,87,293,271,269,1,3,5,-0.683,-2.456,0.685,0.75,-0.92,1,2
+footage action,static,joint,87,293,268,269,2,1,3,0.341,-0.704,1.46,1.0,0.23,2,1
+footage action,original,static,87,293,271,268,0,3,4,-1.024,-2.381,0.0,0.25,-1.149,0,3
+footage attribute_change,original,joint,3,9,8,8,0,0,0,0.0,0.0,0.0,1.0,0.0,0,0
+footage attribute_change,static,joint,3,9,8,8,0,0,0,0.0,0.0,0.0,1.0,0.0,0,0
+footage attribute_change,original,static,3,9,8,8,0,0,0,0.0,0.0,0.0,1.0,0.0,0,0
+footage direction,original,joint,27,83,33,32,1,2,3,-1.205,-4.938,2.439,1.0,-1.235,1,2
+footage direction,static,joint,27,83,33,32,1,2,3,-1.205,-4.938,2.469,1.0,-0.926,1,2
+footage direction,original,static,27,83,33,33,1,1,2,0.0,-3.659,3.529,1.0,-0.309,1,1
+footage order,original,joint,33,101,50,48,1,3,4,-1.98,-6.0,1.961,0.625,-2.02,1,3
+footage order,static,joint,33,101,49,48,1,2,3,-0.99,-4.854,2.02,1.0,-1.01,1,2
+footage order,original,static,33,101,50,49,0,1,1,-0.99,-3.03,0.0,1.0,-1.01,0,1
+footage speed,original,joint,24,89,29,30,3,2,6,1.124,-4.396,7.229,1.0,0.625,2,2
+footage speed,static,joint,24,89,28,30,2,0,3,2.247,0.0,5.435,0.5,1.667,2,0
+footage speed,original,static,24,89,29,28,1,2,3,-1.124,-4.878,2.326,1.0,-1.042,1,2
+all published,original,joint,204,946,643,642,10,11,25,-0.106,-1.165,0.894,1.0,-0.452,9,10
+all published,static,joint,204,946,642,642,7,7,18,0.0,-0.787,0.765,1.0,-0.178,7,7
+all published,original,static,204,946,643,642,6,7,15,-0.106,-0.855,0.638,1.0,-0.274,6,7
+all both directions,original,joint,94,290,79,79,4,4,13,0.0,-1.767,1.799,1.0,0.177,4,4
+all both directions,static,joint,94,290,78,79,5,4,14,0.345,-1.689,2.422,1.0,0.532,5,4
+all both directions,original,static,94,290,79,78,1,2,7,-0.345,-1.678,0.704,1.0,-0.355,1,2
+all single direction,original,joint,94,580,362,365,8,5,13,0.517,-0.697,1.852,0.61328,0.532,7,5
+all single direction,static,joint,94,580,363,365,8,6,14,0.345,-0.836,1.552,0.77441,0.443,7,5
+all single direction,original,static,94,580,362,363,4,3,7,0.172,-0.687,1.155,1.0,0.089,2,2
+all action,original,joint,99,338,313,310,1,4,6,-0.888,-2.639,0.308,0.5,-1.145,1,3
+all action,static,joint,99,338,310,310,2,2,4,0.0,-1.198,1.176,1.0,-0.135,2,2
+all action,original,static,99,338,313,310,0,3,4,-0.888,-2.047,0.0,0.25,-1.01,0,3
+all attribute_change,original,joint,48,144,120,121,1,0,1,0.694,0.0,2.083,1.0,0.694,1,0
+all attribute_change,static,joint,48,144,121,121,0,0,0,0.0,0.0,0.0,1.0,0.0,0,0
+all attribute_change,original,static,48,144,120,121,1,0,1,0.694,0.0,2.083,1.0,0.694,1,0
+all direction,original,joint,58,178,80,81,3,2,7,0.562,-1.705,2.857,1.0,0.575,3,2
+all direction,static,joint,58,178,81,81,2,2,6,0.0,-2.235,2.26,1.0,0.144,2,2
+all direction,original,static,58,178,80,81,2,1,3,0.562,-1.136,2.747,1.0,0.431,2,1
+all order,original,joint,43,131,67,65,1,3,4,-1.527,-4.615,1.515,0.625,-1.55,1,3
+all order,static,joint,43,131,66,65,1,2,3,-0.763,-3.704,1.538,1.0,-0.775,1,2
+all order,original,static,43,131,67,66,0,1,1,-0.763,-2.326,0.0,1.0,-0.775,0,1
+all speed,original,joint,43,155,63,65,4,2,7,1.29,-1.987,4.969,0.75,0.814,3,2
+all speed,static,joint,43,155,64,65,2,1,5,0.645,-1.333,2.721,1.0,0.465,2,1
+all speed,original,static,43,155,63,64,3,2,6,0.645,-2.013,3.356,1.0,0.349,3,2

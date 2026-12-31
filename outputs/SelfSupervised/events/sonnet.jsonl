@@ -1,0 +1,10 @@
+{"utc": "2026-12-27T18:35:26.660173+00:00", "tag": "h03  direct", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:35:27.166587+00:00", "tag": "h04  direct", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:35:27.673884+00:00", "tag": "h09  direct", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:35:29.185101+00:00", "tag": "h06  direct", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:11.180527+00:00", "tag": "h03  student", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:11.685194+00:00", "tag": "h08  student", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:12.174064+00:00", "tag": "h06  student", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:13.205217+00:00", "tag": "h07  student", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:13.711440+00:00", "tag": "h05  student", "status": 0, "reason": "ReadTimeout", "attempt": 1}
+{"utc": "2026-12-27T18:36:14.222441+00:00", "tag": "h04  student", "status": 0, "reason": "ReadTimeout", "attempt": 1}

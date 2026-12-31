@@ -1,0 +1,6710 @@
+[
+ {
+  "id": "D001",
+  "events": [
+   {
+    "id": "R",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      304,
+      509
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Jingling something",
+    "spans": [
+     [
+      257,
+      304
+     ],
+     [
+      615,
+      779
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "L"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D002",
+  "events": [
+   {
+    "id": "T",
+    "title": "Closing something",
+    "spans": [
+     [
+      105,
+      121
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Opening something",
+    "spans": [
+     [
+      12,
+      54
+     ],
+     [
+      565,
+      628
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "T"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D003",
+  "events": [
+   {
+    "id": "N",
+    "title": "Pretending to pour from something into something",
+    "spans": [
+     [
+      150,
+      238
+     ],
+     [
+      343,
+      431
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Pretending to open something",
+    "spans": [
+     [
+      51,
+      145
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "J"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D004",
+  "events": [
+   {
+    "id": "J",
+    "title": "Plugging something into something",
+    "spans": [
+     [
+      326,
+      436
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Turning something on",
+    "spans": [
+     [
+      683,
+      690
+     ],
+     [
+      913,
+      925
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "T"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D005",
+  "events": [
+   {
+    "id": "S",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      155,
+      329
+     ],
+     [
+      729,
+      798
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      67,
+      120
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "Q"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D006",
+  "events": [
+   {
+    "id": "M",
+    "title": "Juggling something",
+    "spans": [
+     [
+      0,
+      179
+     ],
+     [
+      284,
+      401
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Pretending to unplug something from something",
+    "spans": [
+     [
+      205,
+      262
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "Y"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D007",
+  "events": [
+   {
+    "id": "M",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      276,
+      381
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Rotating something",
+    "spans": [
+     [
+      109,
+      245
+     ],
+     [
+      390,
+      470
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "M"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D008",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      0,
+      74
+     ],
+     [
+      113,
+      171
+     ],
+     [
+      180,
+      220
+     ],
+     [
+      231,
+      276
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Closing something",
+    "spans": [
+     [
+      279,
+      371
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "Q"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D009",
+  "events": [
+   {
+    "id": "J",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      99,
+      185
+     ],
+     [
+      409,
+      440
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      0,
+      62
+     ],
+     [
+      217,
+      274
+     ],
+     [
+      308,
+      373
+     ],
+     [
+      467,
+      512
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "R"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D010",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      108,
+      159
+     ],
+     [
+      449,
+      501
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      210,
+      382
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "Y"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D011",
+  "events": [
+   {
+    "id": "P",
+    "title": "Closing something",
+    "spans": [
+     [
+      401,
+      648
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      118,
+      209
+     ],
+     [
+      286,
+      345
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "L"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D012",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      158,
+      188
+     ],
+     [
+      198,
+      237
+     ],
+     [
+      257,
+      328
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Opening something",
+    "spans": [
+     [
+      8,
+      44
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "Y"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D013",
+  "events": [
+   {
+    "id": "T",
+    "title": "Pretending to clap hands",
+    "spans": [
+     [
+      104,
+      121
+     ],
+     [
+      128,
+      146
+     ],
+     [
+      192,
+      203
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Clapping hands",
+    "spans": [
+     [
+      39,
+      70
+     ],
+     [
+      209,
+      216
+     ],
+     [
+      220,
+      226
+     ],
+     [
+      232,
+      249
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "T"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D014",
+  "events": [
+   {
+    "id": "W",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      774,
+      978
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      109,
+      199
+     ],
+     [
+      281,
+      374
+     ],
+     [
+      380,
+      467
+     ],
+     [
+      477,
+      592
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "W"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D015",
+  "events": [
+   {
+    "id": "T",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      228,
+      331
+     ],
+     [
+      360,
+      464
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Closing something",
+    "spans": [
+     [
+      334,
+      355
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "Y"
+  ],
+  "donor": null
+ },
+ {
+  "id": "D016",
+  "events": [
+   {
+    "id": "M",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      834,
+      864
+     ],
+     [
+      890,
+      926
+     ],
+     [
+      946,
+      992
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      641,
+      691
+     ],
+     [
+      701,
+      737
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "M"
+  ],
+  "donor": null
+ },
+ {
+  "id": "F001",
+  "events": [
+   {
+    "id": "J",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      252,
+      284
+     ],
+     [
+      291,
+      320
+     ],
+     [
+      332,
+      366
+     ],
+     [
+      607,
+      626
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Turning something on",
+    "spans": [
+     [
+      136,
+      221
+     ],
+     [
+      708,
+      767
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "J"
+  ],
+  "donor": "F055"
+ },
+ {
+  "id": "F002",
+  "events": [
+   {
+    "id": "S",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      298,
+      308
+     ],
+     [
+      606,
+      672
+     ],
+     [
+      897,
+      974
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      665,
+      866
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "S"
+  ],
+  "donor": "F150"
+ },
+ {
+  "id": "F003",
+  "events": [
+   {
+    "id": "K",
+    "title": "Turning something on",
+    "spans": [
+     [
+      601,
+      621
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      392,
+      424
+     ],
+     [
+      443,
+      481
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "K"
+  ],
+  "donor": "F002"
+ },
+ {
+  "id": "F004",
+  "events": [
+   {
+    "id": "R",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      44,
+      151
+     ],
+     [
+      164,
+      230
+     ],
+     [
+      251,
+      355
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Opening something",
+    "spans": [
+     [
+      3,
+      43
+     ],
+     [
+      366,
+      410
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "R"
+  ],
+  "donor": "F123"
+ },
+ {
+  "id": "F005",
+  "events": [
+   {
+    "id": "S",
+    "title": "Opening something",
+    "spans": [
+     [
+      21,
+      64
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      536,
+      569
+     ],
+     [
+      633,
+      658
+     ],
+     [
+      700,
+      738
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "S"
+  ],
+  "donor": "F148"
+ },
+ {
+  "id": "F006",
+  "events": [
+   {
+    "id": "J",
+    "title": "Pretending to pour from something into something",
+    "spans": [
+     [
+      216,
+      337
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Opening something",
+    "spans": [
+     [
+      45,
+      82
+     ],
+     [
+      429,
+      446
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "W"
+  ],
+  "donor": "F085"
+ },
+ {
+  "id": "F007",
+  "events": [
+   {
+    "id": "M",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      19,
+      130
+     ],
+     [
+      145,
+      166
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Pretending to pour from something into something",
+    "spans": [
+     [
+      388,
+      510
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "V"
+  ],
+  "donor": "F121"
+ },
+ {
+  "id": "F008",
+  "events": [
+   {
+    "id": "S",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      864,
+      962
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      402,
+      518
+     ],
+     [
+      705,
+      864
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "N"
+  ],
+  "donor": "F049"
+ },
+ {
+  "id": "F009",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      78,
+      382
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      98,
+      134
+     ],
+     [
+      152,
+      182
+     ],
+     [
+      202,
+      237
+     ],
+     [
+      256,
+      288
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "Z"
+  ],
+  "donor": "F117"
+ },
+ {
+  "id": "F010",
+  "events": [
+   {
+    "id": "R",
+    "title": "Turning something on",
+    "spans": [
+     [
+      705,
+      717
+     ],
+     [
+      729,
+      746
+     ],
+     [
+      760,
+      777
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      308,
+      490
+     ],
+     [
+      668,
+      806
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "R"
+  ],
+  "donor": "F006"
+ },
+ {
+  "id": "F011",
+  "events": [
+   {
+    "id": "K",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      45,
+      92
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      101,
+      138
+     ],
+     [
+      151,
+      189
+     ],
+     [
+      201,
+      228
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "K"
+  ],
+  "donor": "F143"
+ },
+ {
+  "id": "F012",
+  "events": [
+   {
+    "id": "N",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      39,
+      229
+     ],
+     [
+      267,
+      484
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      238,
+      309
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "W"
+  ],
+  "donor": "F028"
+ },
+ {
+  "id": "F013",
+  "events": [
+   {
+    "id": "V",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      335,
+      362
+     ],
+     [
+      611,
+      653
+     ],
+     [
+      663,
+      680
+     ],
+     [
+      706,
+      734
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      158,
+      206
+     ],
+     [
+      255,
+      320
+     ],
+     [
+      437,
+      516
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "N"
+  ],
+  "donor": "F046"
+ },
+ {
+  "id": "F014",
+  "events": [
+   {
+    "id": "M",
+    "title": "Rotating something",
+    "spans": [
+     [
+      400,
+      457
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Opening something",
+    "spans": [
+     [
+      65,
+      196
+     ],
+     [
+      212,
+      290
+     ],
+     [
+      302,
+      386
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "L"
+  ],
+  "donor": "F106"
+ },
+ {
+  "id": "F015",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Plugging something into something",
+    "spans": [
+     [
+      151,
+      224
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Browsing through something",
+    "spans": [
+     [
+      20,
+      135
+     ],
+     [
+      258,
+      364
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Z",
+   "S"
+  ],
+  "donor": "F127"
+ },
+ {
+  "id": "F016",
+  "events": [
+   {
+    "id": "J",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      268,
+      285
+     ],
+     [
+      514,
+      546
+     ],
+     [
+      580,
+      601
+     ],
+     [
+      670,
+      687
+     ],
+     [
+      727,
+      747
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      297,
+      457
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "J"
+  ],
+  "donor": "F079"
+ },
+ {
+  "id": "F017",
+  "events": [
+   {
+    "id": "S",
+    "title": "Opening something",
+    "spans": [
+     [
+      46,
+      71
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      71,
+      151
+     ],
+     [
+      174,
+      225
+     ],
+     [
+      240,
+      305
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "K"
+  ],
+  "donor": "F159"
+ },
+ {
+  "id": "F018",
+  "events": [
+   {
+    "id": "M",
+    "title": "Ironing something",
+    "spans": [
+     [
+      467,
+      556
+     ],
+     [
+      645,
+      699
+     ],
+     [
+      702,
+      799
+     ],
+     [
+      854,
+      897
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      218,
+      1010
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "K"
+  ],
+  "donor": "F074"
+ },
+ {
+  "id": "F019",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Launching something",
+    "spans": [
+     [
+      84,
+      181
+     ],
+     [
+      235,
+      378
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Other",
+    "spans": [
+     [
+      4,
+      35
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "Y"
+  ],
+  "donor": "F068"
+ },
+ {
+  "id": "F020",
+  "events": [
+   {
+    "id": "S",
+    "title": "Launching something",
+    "spans": [
+     [
+      55,
+      95
+     ],
+     [
+      159,
+      234
+     ],
+     [
+      284,
+      347
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Other",
+    "spans": [
+     [
+      418,
+      425
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "Y"
+  ],
+  "donor": "F098"
+ },
+ {
+  "id": "F021",
+  "events": [
+   {
+    "id": "R",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      63,
+      189
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Opening something",
+    "spans": [
+     [
+      18,
+      49
+     ],
+     [
+      564,
+      618
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "R"
+  ],
+  "donor": "F072"
+ },
+ {
+  "id": "F022",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      54,
+      89
+     ],
+     [
+      570,
+      606
+     ],
+     [
+      648,
+      693
+     ],
+     [
+      710,
+      756
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      384,
+      508
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "Z"
+  ],
+  "donor": "F061"
+ },
+ {
+  "id": "F023",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Opening something",
+    "spans": [
+     [
+      113,
+      261
+     ],
+     [
+      272,
+      405
+     ],
+     [
+      567,
+      676
+     ],
+     [
+      679,
+      791
+     ],
+     [
+      795,
+      952
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      966,
+      984
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "Z"
+  ],
+  "donor": "F139"
+ },
+ {
+  "id": "F024",
+  "events": [
+   {
+    "id": "N",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      599,
+      647
+     ],
+     [
+      689,
+      739
+     ],
+     [
+      781,
+      794
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      266,
+      554
+     ],
+     [
+      877,
+      1035
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "L"
+  ],
+  "donor": "F146"
+ },
+ {
+  "id": "F025",
+  "events": [
+   {
+    "id": "K",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      70,
+      142
+     ],
+     [
+      679,
+      756
+     ],
+     [
+      761,
+      818
+     ],
+     [
+      968,
+      993
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      109,
+      159
+     ],
+     [
+      502,
+      562
+     ],
+     [
+      671,
+      812
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "K"
+  ],
+  "donor": "F152"
+ },
+ {
+  "id": "F026",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Closing something",
+    "spans": [
+     [
+      407,
+      443
+     ],
+     [
+      598,
+      671
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      98,
+      191
+     ],
+     [
+      202,
+      270
+     ],
+     [
+      287,
+      318
+     ],
+     [
+      327,
+      391
+     ],
+     [
+      448,
+      594
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "Q"
+  ],
+  "donor": "F113"
+ },
+ {
+  "id": "F027",
+  "events": [
+   {
+    "id": "S",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      552,
+      608
+     ],
+     [
+      650,
+      690
+     ],
+     [
+      699,
+      732
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      375,
+      432
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "S"
+  ],
+  "donor": "F019"
+ },
+ {
+  "id": "F028",
+  "events": [
+   {
+    "id": "N",
+    "title": "Closing something",
+    "spans": [
+     [
+      172,
+      178
+     ],
+     [
+      609,
+      619
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      193,
+      218
+     ],
+     [
+      222,
+      248
+     ],
+     [
+      627,
+      677
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "K"
+  ],
+  "donor": "F053"
+ },
+ {
+  "id": "F029",
+  "events": [
+   {
+    "id": "V",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      92,
+      275
+     ],
+     [
+      302,
+      403
+     ],
+     [
+      420,
+      568
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      609,
+      614
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "V"
+  ],
+  "donor": "F105"
+ },
+ {
+  "id": "F030",
+  "events": [
+   {
+    "id": "W",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      61,
+      129
+     ],
+     [
+      162,
+      189
+     ],
+     [
+      219,
+      258
+     ],
+     [
+      615,
+      646
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "title": "Dropping something on top of something",
+    "spans": [
+     [
+      656,
+      687
+     ],
+     [
+      692,
+      721
+     ],
+     [
+      736,
+      751
+     ],
+     [
+      761,
+      786
+     ],
+     [
+      938,
+      943
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "Z"
+  ],
+  "donor": "F154"
+ },
+ {
+  "id": "F031",
+  "events": [
+   {
+    "id": "M",
+    "title": "Opening something",
+    "spans": [
+     [
+      173,
+      205
+     ],
+     [
+      254,
+      307
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Clapping hands",
+    "spans": [
+     [
+      340,
+      372
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "P"
+  ],
+  "donor": "F145"
+ },
+ {
+  "id": "F032",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      182,
+      333
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      305,
+      421
+     ],
+     [
+      660,
+      741
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "P"
+  ],
+  "donor": "F040"
+ },
+ {
+  "id": "F033",
+  "events": [
+   {
+    "id": "P",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      0,
+      26
+     ],
+     [
+      45,
+      595
+     ],
+     [
+      842,
+      1048
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      63,
+      137
+     ],
+     [
+      171,
+      245
+     ],
+     [
+      258,
+      325
+     ],
+     [
+      361,
+      591
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "Y"
+  ],
+  "donor": "F023"
+ },
+ {
+  "id": "F034",
+  "events": [
+   {
+    "id": "L",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      343,
+      373
+     ],
+     [
+      994,
+      1058
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      755,
+      863
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "L"
+  ],
+  "donor": "F102"
+ },
+ {
+  "id": "F035",
+  "events": [
+   {
+    "id": "J",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      114,
+      235
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      42,
+      110
+     ],
+     [
+      241,
+      282
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "W"
+  ],
+  "donor": "F067"
+ },
+ {
+  "id": "F036",
+  "events": [
+   {
+    "id": "V",
+    "title": "Folding something",
+    "spans": [
+     [
+      0,
+      324
+     ],
+     [
+      332,
+      676
+     ],
+     [
+      683,
+      835
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      835,
+      897
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "V"
+  ],
+  "donor": "F060"
+ },
+ {
+  "id": "F037",
+  "events": [
+   {
+    "id": "T",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      128,
+      292
+     ],
+     [
+      574,
+      690
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      119,
+      738
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "K"
+  ],
+  "donor": "F042"
+ },
+ {
+  "id": "F038",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      124,
+      249
+     ],
+     [
+      287,
+      335
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Opening something",
+    "spans": [
+     [
+      35,
+      122
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "Y"
+  ],
+  "donor": "F136"
+ },
+ {
+  "id": "F039",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Turning something on",
+    "spans": [
+     [
+      562,
+      593
+     ],
+     [
+      604,
+      702
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Rotating something",
+    "spans": [
+     [
+      0,
+      872
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "Q"
+  ],
+  "donor": "F066"
+ },
+ {
+  "id": "F040",
+  "events": [
+   {
+    "id": "J",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      916,
+      942
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      107,
+      256
+     ],
+     [
+      313,
+      504
+     ],
+     [
+      558,
+      729
+     ],
+     [
+      764,
+      915
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "J"
+  ],
+  "donor": "F014"
+ },
+ {
+  "id": "F041",
+  "events": [
+   {
+    "id": "W",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      76,
+      379
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      210,
+      220
+     ],
+     [
+      229,
+      234
+     ],
+     [
+      246,
+      251
+     ],
+     [
+      261,
+      267
+     ],
+     [
+      278,
+      284
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "W"
+  ],
+  "donor": "F081"
+ },
+ {
+  "id": "F042",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      553,
+      596
+     ],
+     [
+      646,
+      728
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      360,
+      394
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "V"
+  ],
+  "donor": "F099"
+ },
+ {
+  "id": "F043",
+  "events": [
+   {
+    "id": "J",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      24,
+      59
+     ],
+     [
+      411,
+      450
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      64,
+      405
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "J"
+  ],
+  "donor": "F063"
+ },
+ {
+  "id": "F044",
+  "events": [
+   {
+    "id": "P",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      363,
+      580
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      323,
+      360
+     ],
+     [
+      598,
+      743
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "P"
+  ],
+  "donor": "F073"
+ },
+ {
+  "id": "F045",
+  "events": [
+   {
+    "id": "R",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      72,
+      136
+     ],
+     [
+      301,
+      380
+     ],
+     [
+      512,
+      531
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      139,
+      300
+     ],
+     [
+      438,
+      511
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "J"
+  ],
+  "donor": "F038"
+ },
+ {
+  "id": "F046",
+  "events": [
+   {
+    "id": "L",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      107,
+      150
+     ],
+     [
+      703,
+      797
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      490,
+      656
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "L"
+  ],
+  "donor": "F052"
+ },
+ {
+  "id": "F047",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Launching something",
+    "spans": [
+     [
+      181,
+      234
+     ],
+     [
+      253,
+      281
+     ],
+     [
+      295,
+      322
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      337,
+      355
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "Y"
+  ],
+  "donor": "F078"
+ },
+ {
+  "id": "F048",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Rotating something",
+    "spans": [
+     [
+      0,
+      831
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      70,
+      271
+     ],
+     [
+      514,
+      745
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "Y"
+  ],
+  "donor": "F140"
+ },
+ {
+  "id": "F049",
+  "events": [
+   {
+    "id": "J",
+    "title": "Opening something",
+    "spans": [
+     [
+      20,
+      64
+     ],
+     [
+      98,
+      129
+     ],
+     [
+      164,
+      179
+     ],
+     [
+      224,
+      236
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      4,
+      68
+     ],
+     [
+      83,
+      130
+     ],
+     [
+      217,
+      263
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "J"
+  ],
+  "donor": "F158"
+ },
+ {
+  "id": "F050",
+  "events": [
+   {
+    "id": "R",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      212,
+      389
+     ],
+     [
+      917,
+      1043
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      128,
+      148
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "R"
+  ],
+  "donor": "F094"
+ },
+ {
+  "id": "F051",
+  "events": [
+   {
+    "id": "P",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      66,
+      170
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Opening something",
+    "spans": [
+     [
+      34,
+      56
+     ],
+     [
+      255,
+      266
+     ],
+     [
+      653,
+      695
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "P"
+  ],
+  "donor": "F119"
+ },
+ {
+  "id": "F052",
+  "events": [
+   {
+    "id": "T",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      234,
+      359
+     ],
+     [
+      599,
+      694
+     ],
+     [
+      709,
+      787
+     ],
+     [
+      805,
+      901
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Crumpling something",
+    "spans": [
+     [
+      925,
+      1049
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "T"
+  ],
+  "donor": "F118"
+ },
+ {
+  "id": "F053",
+  "events": [
+   {
+    "id": "J",
+    "title": "Opening something",
+    "spans": [
+     [
+      21,
+      59
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      261,
+      436
+     ],
+     [
+      763,
+      781
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "J"
+  ],
+  "donor": "F011"
+ },
+ {
+  "id": "F054",
+  "events": [
+   {
+    "id": "T",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      153,
+      451
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      160,
+      182
+     ],
+     [
+      251,
+      266
+     ],
+     [
+      334,
+      370
+     ],
+     [
+      406,
+      432
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "W"
+  ],
+  "donor": "F151"
+ },
+ {
+  "id": "F055",
+  "events": [
+   {
+    "id": "M",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      382,
+      595
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      718,
+      948
+     ],
+     [
+      1013,
+      1035
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "M"
+  ],
+  "donor": "F057"
+ },
+ {
+  "id": "F056",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Unplugging something from something",
+    "spans": [
+     [
+      206,
+      293
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Rotating something",
+    "spans": [
+     [
+      159,
+      193
+     ],
+     [
+      377,
+      398
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "Y"
+  ],
+  "donor": "F027"
+ },
+ {
+  "id": "F057",
+  "events": [
+   {
+    "id": "K",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      67,
+      103
+     ],
+     [
+      126,
+      222
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Opening something",
+    "spans": [
+     [
+      0,
+      67
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "P"
+  ],
+  "donor": "F064"
+ },
+ {
+  "id": "F058",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      331,
+      557
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Opening something",
+    "spans": [
+     [
+      76,
+      109
+     ],
+     [
+      739,
+      773
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "Y"
+  ],
+  "donor": "F047"
+ },
+ {
+  "id": "F059",
+  "events": [
+   {
+    "id": "N",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      155,
+      318
+     ],
+     [
+      711,
+      887
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      920,
+      997
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "R"
+  ],
+  "donor": "F016"
+ },
+ {
+  "id": "F060",
+  "events": [
+   {
+    "id": "S",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      89,
+      161
+     ],
+     [
+      515,
+      597
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      181,
+      485
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "J"
+  ],
+  "donor": "F031"
+ },
+ {
+  "id": "F061",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      55,
+      128
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      129,
+      170
+     ],
+     [
+      183,
+      216
+     ],
+     [
+      234,
+      297
+     ],
+     [
+      531,
+      586
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "M"
+  ],
+  "donor": "F111"
+ },
+ {
+  "id": "F062",
+  "events": [
+   {
+    "id": "K",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      236,
+      295
+     ],
+     [
+      322,
+      388
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      730,
+      899
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "J"
+  ],
+  "donor": "F059"
+ },
+ {
+  "id": "F063",
+  "events": [
+   {
+    "id": "L",
+    "title": "Opening something",
+    "spans": [
+     [
+      235,
+      354
+     ],
+     [
+      391,
+      501
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Rotating something",
+    "spans": [
+     [
+      601,
+      619
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "R"
+  ],
+  "donor": "F135"
+ },
+ {
+  "id": "F064",
+  "events": [
+   {
+    "id": "T",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      158,
+      214
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Launching something",
+    "spans": [
+     [
+      165,
+      239
+     ],
+     [
+      261,
+      299
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "Q"
+  ],
+  "donor": "F084"
+ },
+ {
+  "id": "F065",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      194,
+      211
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      507,
+      521
+     ],
+     [
+      537,
+      570
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Z",
+   "L"
+  ],
+  "donor": "F129"
+ },
+ {
+  "id": "F066",
+  "events": [
+   {
+    "id": "R",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      33,
+      115
+     ],
+     [
+      395,
+      498
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      670,
+      714
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "W"
+  ],
+  "donor": "F069"
+ },
+ {
+  "id": "F067",
+  "events": [
+   {
+    "id": "S",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      325,
+      355
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Launching something",
+    "spans": [
+     [
+      0,
+      31
+     ],
+     [
+      121,
+      169
+     ],
+     [
+      219,
+      273
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "K"
+  ],
+  "donor": "F114"
+ },
+ {
+  "id": "F068",
+  "events": [
+   {
+    "id": "K",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      682,
+      754
+     ],
+     [
+      768,
+      800
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Opening something",
+    "spans": [
+     [
+      84,
+      107
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "R"
+  ],
+  "donor": "F015"
+ },
+ {
+  "id": "F069",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Plugging something into something",
+    "spans": [
+     [
+      433,
+      478
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Turning something on",
+    "spans": [
+     [
+      54,
+      73
+     ],
+     [
+      793,
+      810
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "Y"
+  ],
+  "donor": "F044"
+ },
+ {
+  "id": "F070",
+  "events": [
+   {
+    "id": "M",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      250,
+      266
+     ],
+     [
+      275,
+      308
+     ],
+     [
+      317,
+      342
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      240,
+      349
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "M"
+  ],
+  "donor": "F160"
+ },
+ {
+  "id": "F071",
+  "events": [
+   {
+    "id": "N",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      101,
+      141
+     ],
+     [
+      151,
+      188
+     ],
+     [
+      201,
+      249
+     ],
+     [
+      257,
+      302
+     ],
+     [
+      311,
+      353
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      0,
+      91
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "S"
+  ],
+  "donor": "F022"
+ },
+ {
+  "id": "F072",
+  "events": [
+   {
+    "id": "V",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      247,
+      253
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      45,
+      79
+     ],
+     [
+      92,
+      126
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "V"
+  ],
+  "donor": "F138"
+ },
+ {
+  "id": "F073",
+  "events": [
+   {
+    "id": "T",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      270,
+      315
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      0,
+      32
+     ],
+     [
+      61,
+      109
+     ],
+     [
+      115,
+      159
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "S"
+  ],
+  "donor": "F093"
+ },
+ {
+  "id": "F074",
+  "events": [
+   {
+    "id": "S",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      580,
+      785
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Opening something",
+    "spans": [
+     [
+      66,
+      100
+     ],
+     [
+      164,
+      187
+     ],
+     [
+      842,
+      860
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "W"
+  ],
+  "donor": "F107"
+ },
+ {
+  "id": "F075",
+  "events": [
+   {
+    "id": "J",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      148,
+      414
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      95,
+      147
+     ],
+     [
+      507,
+      559
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "P"
+  ],
+  "donor": "F095"
+ },
+ {
+  "id": "F076",
+  "events": [
+   {
+    "id": "W",
+    "title": "Dropping something on top of something",
+    "spans": [
+     [
+      665,
+      701
+     ],
+     [
+      717,
+      743
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      622,
+      652
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "W"
+  ],
+  "donor": "F110"
+ },
+ {
+  "id": "F077",
+  "events": [
+   {
+    "id": "P",
+    "title": "Turning something on",
+    "spans": [
+     [
+      57,
+      73
+     ],
+     [
+      695,
+      730
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Pretending to unplug something from something",
+    "spans": [
+     [
+      411,
+      493
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "P"
+  ],
+  "donor": "F103"
+ },
+ {
+  "id": "F078",
+  "events": [
+   {
+    "id": "S",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      337,
+      372
+     ],
+     [
+      601,
+      855
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      625,
+      696
+     ],
+     [
+      712,
+      750
+     ],
+     [
+      763,
+      790
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "T"
+  ],
+  "donor": "F026"
+ },
+ {
+  "id": "F079",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Opening something",
+    "spans": [
+     [
+      27,
+      55
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Browsing through something",
+    "spans": [
+     [
+      78,
+      173
+     ],
+     [
+      243,
+      446
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Z",
+   "L"
+  ],
+  "donor": "F144"
+ },
+ {
+  "id": "F080",
+  "events": [
+   {
+    "id": "V",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      183,
+      317
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      462,
+      487
+     ],
+     [
+      520,
+      540
+     ],
+     [
+      572,
+      593
+     ],
+     [
+      615,
+      649
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "V"
+  ],
+  "donor": "F128"
+ },
+ {
+  "id": "F081",
+  "events": [
+   {
+    "id": "T",
+    "title": "Launching something",
+    "spans": [
+     [
+      210,
+      304
+     ],
+     [
+      356,
+      422
+     ],
+     [
+      493,
+      538
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      43,
+      171
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "T"
+  ],
+  "donor": "F097"
+ },
+ {
+  "id": "F082",
+  "events": [
+   {
+    "id": "M",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      0,
+      65
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      112,
+      155
+     ],
+     [
+      731,
+      800
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "M"
+  ],
+  "donor": "F155"
+ },
+ {
+  "id": "F083",
+  "events": [
+   {
+    "id": "N",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      67,
+      101
+     ],
+     [
+      375,
+      469
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      115,
+      346
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "N"
+  ],
+  "donor": "F017"
+ },
+ {
+  "id": "F084",
+  "events": [
+   {
+    "id": "P",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      245,
+      340
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      187,
+      209
+     ],
+     [
+      695,
+      719
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "P"
+  ],
+  "donor": "F104"
+ },
+ {
+  "id": "F085",
+  "events": [
+   {
+    "id": "T",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      68,
+      112
+     ],
+     [
+      168,
+      191
+     ],
+     [
+      502,
+      522
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      360,
+      459
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "K"
+  ],
+  "donor": "F043"
+ },
+ {
+  "id": "F086",
+  "events": [
+   {
+    "id": "S",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      861,
+      899
+     ],
+     [
+      924,
+      969
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Opening something",
+    "spans": [
+     [
+      42,
+      90
+     ],
+     [
+      138,
+      177
+     ],
+     [
+      669,
+      814
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "L"
+  ],
+  "donor": "F147"
+ },
+ {
+  "id": "F087",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      279,
+      337
+     ],
+     [
+      350,
+      376
+     ],
+     [
+      398,
+      423
+     ],
+     [
+      437,
+      472
+     ],
+     [
+      486,
+      508
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      266,
+      543
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Z",
+   "Y"
+  ],
+  "donor": "F071"
+ },
+ {
+  "id": "F088",
+  "events": [
+   {
+    "id": "N",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      507,
+      522
+     ],
+     [
+      528,
+      542
+     ],
+     [
+      548,
+      578
+     ],
+     [
+      584,
+      591
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      422,
+      495
+     ],
+     [
+      607,
+      1048
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "N"
+  ],
+  "donor": "F133"
+ },
+ {
+  "id": "F089",
+  "events": [
+   {
+    "id": "R",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      139,
+      377
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      15,
+      81
+     ],
+     [
+      434,
+      501
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "Y"
+  ],
+  "donor": "F003"
+ },
+ {
+  "id": "F090",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      377,
+      537
+     ],
+     [
+      561,
+      657
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      203,
+      689
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "M"
+  ],
+  "donor": "F035"
+ },
+ {
+  "id": "F091",
+  "events": [
+   {
+    "id": "W",
+    "title": "Turning something off",
+    "spans": [
+     [
+      319,
+      358
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Other",
+    "spans": [
+     [
+      83,
+      191
+     ],
+     [
+      246,
+      283
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "J"
+  ],
+  "donor": "F137"
+ },
+ {
+  "id": "F092",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      18,
+      139
+     ],
+     [
+      163,
+      268
+     ],
+     [
+      281,
+      375
+     ],
+     [
+      388,
+      475
+     ],
+     [
+      489,
+      602
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      150,
+      620
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "Q"
+  ],
+  "donor": "F077"
+ },
+ {
+  "id": "F093",
+  "events": [
+   {
+    "id": "L",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      241,
+      332
+     ],
+     [
+      409,
+      535
+     ],
+     [
+      567,
+      691
+     ],
+     [
+      708,
+      828
+     ],
+     [
+      832,
+      947
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      80,
+      178
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "M"
+  ],
+  "donor": "F156"
+ },
+ {
+  "id": "F094",
+  "events": [
+   {
+    "id": "J",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      131,
+      310
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Launching something",
+    "spans": [
+     [
+      0,
+      6
+     ],
+     [
+      99,
+      242
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "M"
+  ],
+  "donor": "F007"
+ },
+ {
+  "id": "F095",
+  "events": [
+   {
+    "id": "J",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      0,
+      385
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      38,
+      127
+     ],
+     [
+      146,
+      276
+     ],
+     [
+      315,
+      375
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "M"
+  ],
+  "donor": "F141"
+ },
+ {
+  "id": "F096",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      240,
+      623
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      290,
+      347
+     ],
+     [
+      362,
+      415
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "Z"
+  ],
+  "donor": "F065"
+ },
+ {
+  "id": "F097",
+  "events": [
+   {
+    "id": "M",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      716,
+      738
+     ],
+     [
+      774,
+      804
+     ],
+     [
+      833,
+      856
+     ],
+     [
+      875,
+      905
+     ],
+     [
+      925,
+      953
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Opening something",
+    "spans": [
+     [
+      8,
+      39
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "P"
+  ],
+  "donor": "F100"
+ },
+ {
+  "id": "F098",
+  "events": [
+   {
+    "id": "K",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      295,
+      321
+     ],
+     [
+      380,
+      397
+     ],
+     [
+      462,
+      501
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      229,
+      255
+     ],
+     [
+      523,
+      538
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "P"
+  ],
+  "donor": "F125"
+ },
+ {
+  "id": "F099",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Turning something on",
+    "spans": [
+     [
+      612,
+      629
+     ],
+     [
+      883,
+      920
+     ],
+     [
+      951,
+      1012
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      552,
+      1051
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "N"
+  ],
+  "donor": "F024"
+ },
+ {
+  "id": "F100",
+  "events": [
+   {
+    "id": "J",
+    "title": "Dropping something on top of something",
+    "spans": [
+     [
+      142,
+      165
+     ],
+     [
+      218,
+      228
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Closing something",
+    "spans": [
+     [
+      409,
+      572
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "J"
+  ],
+  "donor": "F157"
+ },
+ {
+  "id": "F101",
+  "events": [
+   {
+    "id": "M",
+    "title": "Covering something with something",
+    "spans": [
+     [
+      41,
+      70
+     ],
+     [
+      238,
+      252
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      91,
+      134
+     ],
+     [
+      146,
+      166
+     ],
+     [
+      177,
+      216
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "M"
+  ],
+  "donor": "F092"
+ },
+ {
+  "id": "F102",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      155,
+      328
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      85,
+      139
+     ],
+     [
+      421,
+      515
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "Y"
+  ],
+  "donor": "F096"
+ },
+ {
+  "id": "F103",
+  "events": [
+   {
+    "id": "N",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      394,
+      420
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      116,
+      219
+     ],
+     [
+      224,
+      319
+     ],
+     [
+      352,
+      394
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "N"
+  ],
+  "donor": "F051"
+ },
+ {
+  "id": "F104",
+  "events": [
+   {
+    "id": "P",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      391,
+      984
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      441,
+      589
+     ],
+     [
+      815,
+      978
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "T"
+  ],
+  "donor": "F050"
+ },
+ {
+  "id": "F105",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      130,
+      506
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      154,
+      221
+     ],
+     [
+      250,
+      325
+     ],
+     [
+      358,
+      409
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "V"
+  ],
+  "donor": "F001"
+ },
+ {
+  "id": "F106",
+  "events": [
+   {
+    "id": "T",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      490,
+      888
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      599,
+      623
+     ],
+     [
+      654,
+      679
+     ],
+     [
+      716,
+      776
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "T"
+  ],
+  "donor": "F116"
+ },
+ {
+  "id": "F107",
+  "events": [
+   {
+    "id": "S",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      402,
+      685
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Turning something off",
+    "spans": [
+     [
+      426,
+      438
+     ],
+     [
+      503,
+      526
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "S"
+  ],
+  "donor": "F083"
+ },
+ {
+  "id": "F108",
+  "events": [
+   {
+    "id": "S",
+    "title": "Plugging something into something",
+    "spans": [
+     [
+      133,
+      212
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Unplugging something from something",
+    "spans": [
+     [
+      107,
+      130
+     ],
+     [
+      489,
+      559
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "S"
+  ],
+  "donor": "F142"
+ },
+ {
+  "id": "F109",
+  "events": [
+   {
+    "id": "J",
+    "title": "Browsing through something",
+    "spans": [
+     [
+      39,
+      351
+     ],
+     [
+      526,
+      680
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Turning something on",
+    "spans": [
+     [
+      372,
+      398
+     ],
+     [
+      420,
+      442
+     ],
+     [
+      473,
+      501
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "L"
+  ],
+  "donor": "F054"
+ },
+ {
+  "id": "F110",
+  "events": [
+   {
+    "id": "R",
+    "title": "Closing something",
+    "spans": [
+     [
+      389,
+      423
+     ],
+     [
+      648,
+      775
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Opening something",
+    "spans": [
+     [
+      108,
+      130
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "R"
+  ],
+  "donor": "F082"
+ },
+ {
+  "id": "F111",
+  "events": [
+   {
+    "id": "P",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      81,
+      143
+     ],
+     [
+      154,
+      197
+     ],
+     [
+      211,
+      306
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      60,
+      318
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "K"
+  ],
+  "donor": "F131"
+ },
+ {
+  "id": "F112",
+  "events": [
+   {
+    "id": "R",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      515,
+      583
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      11,
+      130
+     ],
+     [
+      143,
+      260
+     ],
+     [
+      270,
+      372
+     ],
+     [
+      383,
+      502
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Z",
+   "R"
+  ],
+  "donor": "F010"
+ },
+ {
+  "id": "F113",
+  "events": [
+   {
+    "id": "L",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      59,
+      87
+     ],
+     [
+      112,
+      174
+     ],
+     [
+      239,
+      274
+     ],
+     [
+      337,
+      356
+     ],
+     [
+      424,
+      508
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Opening something",
+    "spans": [
+     [
+      799,
+      809
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "N"
+  ],
+  "donor": "F149"
+ },
+ {
+  "id": "F114",
+  "events": [
+   {
+    "id": "M",
+    "title": "Opening something",
+    "spans": [
+     [
+      99,
+      186
+     ],
+     [
+      290,
+      330
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      198,
+      266
+     ],
+     [
+      351,
+      413
+     ],
+     [
+      470,
+      563
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "M"
+  ],
+  "donor": "F041"
+ },
+ {
+  "id": "F115",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      183,
+      251
+     ],
+     [
+      274,
+      466
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Turning something on",
+    "spans": [
+     [
+      275,
+      295
+     ],
+     [
+      299,
+      323
+     ],
+     [
+      361,
+      372
+     ],
+     [
+      391,
+      413
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "Y"
+  ],
+  "donor": "F004"
+ },
+ {
+  "id": "F116",
+  "events": [
+   {
+    "id": "S",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      138,
+      159
+     ],
+     [
+      286,
+      312
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      165,
+      243
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "Q"
+  ],
+  "donor": "F034"
+ },
+ {
+  "id": "F117",
+  "events": [
+   {
+    "id": "J",
+    "title": "Writing or drawing something on a piece of paper",
+    "spans": [
+     [
+      66,
+      223
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Clicking something",
+    "spans": [
+     [
+      6,
+      37
+     ],
+     [
+      45,
+      53
+     ],
+     [
+      235,
+      263
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "V"
+  ],
+  "donor": "F120"
+ },
+ {
+  "id": "F118",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      223,
+      383
+     ],
+     [
+      461,
+      546
+     ],
+     [
+      621,
+      679
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      725,
+      778
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "Z"
+  ],
+  "donor": "F058"
+ },
+ {
+  "id": "F119",
+  "events": [
+   {
+    "id": "W",
+    "title": "Folding something",
+    "spans": [
+     [
+      197,
+      221
+     ]
+    ]
+   },
+   {
+    "id": "R",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      71,
+      121
+     ],
+     [
+      160,
+      182
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "W",
+   "R"
+  ],
+  "donor": "F080"
+ },
+ {
+  "id": "F120",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      36,
+      421
+     ],
+     [
+      534,
+      763
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      171,
+      208
+     ],
+     [
+      218,
+      243
+     ],
+     [
+      543,
+      626
+     ],
+     [
+      639,
+      701
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "Z"
+  ],
+  "donor": "F112"
+ },
+ {
+  "id": "F121",
+  "events": [
+   {
+    "id": "V",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      346,
+      488
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Pretending to write or draw on a piece of paper",
+    "spans": [
+     [
+      50,
+      144
+     ],
+     [
+      151,
+      205
+     ],
+     [
+      234,
+      334
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "V"
+  ],
+  "donor": "F018"
+ },
+ {
+  "id": "F122",
+  "events": [
+   {
+    "id": "L",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      64,
+      371
+     ],
+     [
+      375,
+      529
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Lifting something and placing it back down",
+    "spans": [
+     [
+      532,
+      558
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "V"
+  ],
+  "donor": "F013"
+ },
+ {
+  "id": "F123",
+  "events": [
+   {
+    "id": "V",
+    "title": "Juggling something",
+    "spans": [
+     [
+      548,
+      711
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      258,
+      274
+     ],
+     [
+      714,
+      745
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "V"
+  ],
+  "donor": "F070"
+ },
+ {
+  "id": "F124",
+  "events": [
+   {
+    "id": "V",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      207,
+      291
+     ],
+     [
+      307,
+      362
+     ]
+    ]
+   },
+   {
+    "id": "K",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      36,
+      56
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "V"
+  ],
+  "donor": "F087"
+ },
+ {
+  "id": "F125",
+  "events": [
+   {
+    "id": "K",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      588,
+      654
+     ],
+     [
+      683,
+      719
+     ],
+     [
+      733,
+      793
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      383,
+      551
+     ],
+     [
+      813,
+      1049
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "K"
+  ],
+  "donor": "F153"
+ },
+ {
+  "id": "F126",
+  "events": [
+   {
+    "id": "N",
+    "title": "Indicating a region with the hand",
+    "spans": [
+     [
+      116,
+      177
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      232,
+      272
+     ],
+     [
+      375,
+      418
+     ],
+     [
+      712,
+      742
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "J"
+  ],
+  "donor": "F032"
+ },
+ {
+  "id": "F127",
+  "events": [
+   {
+    "id": "M",
+    "title": "Opening something",
+    "spans": [
+     [
+      165,
+      250
+     ],
+     [
+      377,
+      481
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      0,
+      28
+     ],
+     [
+      211,
+      248
+     ],
+     [
+      425,
+      499
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "Q"
+  ],
+  "donor": "F056"
+ },
+ {
+  "id": "F128",
+  "events": [
+   {
+    "id": "K",
+    "title": "Working on a computer",
+    "spans": [
+     [
+      53,
+      112
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      151,
+      199
+     ],
+     [
+      214,
+      243
+     ],
+     [
+      283,
+      322
+     ],
+     [
+      331,
+      374
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "K"
+  ],
+  "donor": "F132"
+ },
+ {
+  "id": "F129",
+  "events": [
+   {
+    "id": "V",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      92,
+      130
+     ],
+     [
+      200,
+      238
+     ],
+     [
+      474,
+      520
+     ],
+     [
+      577,
+      621
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Clicking something",
+    "spans": [
+     [
+      39,
+      86
+     ],
+     [
+      162,
+      200
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "Y"
+  ],
+  "donor": "F108"
+ },
+ {
+  "id": "F130",
+  "events": [
+   {
+    "id": "R",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      226,
+      408
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Pretending to pour from something into something",
+    "spans": [
+     [
+      444,
+      729
+     ],
+     [
+      808,
+      990
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "R",
+   "P"
+  ],
+  "donor": "F005"
+ },
+ {
+  "id": "F131",
+  "events": [
+   {
+    "id": "T",
+    "title": "Other",
+    "spans": [
+     [
+      82,
+      92
+     ],
+     [
+      320,
+      334
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Browsing through something",
+    "spans": [
+     [
+      120,
+      176
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "S"
+  ],
+  "donor": "F130"
+ },
+ {
+  "id": "F132",
+  "events": [
+   {
+    "id": "K",
+    "title": "Unfolding something",
+    "spans": [
+     [
+      0,
+      186
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Pretending to iron something",
+    "spans": [
+     [
+      156,
+      285
+     ],
+     [
+      360,
+      473
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "M",
+   "K"
+  ],
+  "donor": "F029"
+ },
+ {
+  "id": "F133",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      135,
+      178
+     ],
+     [
+      192,
+      254
+     ],
+     [
+      270,
+      325
+     ],
+     [
+      340,
+      422
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      106,
+      432
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Z",
+   "J"
+  ],
+  "donor": "F076"
+ },
+ {
+  "id": "F134",
+  "events": [
+   {
+    "id": "J",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      180,
+      207
+     ],
+     [
+      227,
+      280
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Rotating something",
+    "spans": [
+     [
+      72,
+      682
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "J"
+  ],
+  "donor": "F124"
+ },
+ {
+  "id": "F135",
+  "events": [
+   {
+    "id": "Z",
+    "title": "Trying to close something but something prevents that",
+    "spans": [
+     [
+      435,
+      564
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      252,
+      327
+     ],
+     [
+      389,
+      410
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "Z"
+  ],
+  "donor": "F020"
+ },
+ {
+  "id": "F136",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      133,
+      241
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Pretending to write or draw on a piece of paper",
+    "spans": [
+     [
+      0,
+      70
+     ],
+     [
+      78,
+      87
+     ],
+     [
+      91,
+      124
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "J"
+  ],
+  "donor": "F126"
+ },
+ {
+  "id": "F137",
+  "events": [
+   {
+    "id": "N",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      87,
+      148
+     ],
+     [
+      187,
+      229
+     ],
+     [
+      322,
+      359
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Opening something",
+    "spans": [
+     [
+      21,
+      72
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "N",
+   "T"
+  ],
+  "donor": "F045"
+ },
+ {
+  "id": "F138",
+  "events": [
+   {
+    "id": "J",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      393,
+      483
+     ],
+     [
+      496,
+      522
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Pretending to write or draw on a piece of paper",
+    "spans": [
+     [
+      41,
+      270
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "J"
+  ],
+  "donor": "F122"
+ },
+ {
+  "id": "F139",
+  "events": [
+   {
+    "id": "P",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      711,
+      1023
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      772,
+      789
+     ],
+     [
+      816,
+      834
+     ],
+     [
+      865,
+      884
+     ],
+     [
+      919,
+      939
+     ],
+     [
+      963,
+      984
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "P"
+  ],
+  "donor": "F062"
+ },
+ {
+  "id": "F140",
+  "events": [
+   {
+    "id": "W",
+    "title": "Pouring something from something into something",
+    "spans": [
+     [
+      174,
+      361
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      76,
+      162
+     ],
+     [
+      594,
+      655
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "W"
+  ],
+  "donor": "F075"
+ },
+ {
+  "id": "F141",
+  "events": [
+   {
+    "id": "L",
+    "title": "Closing something",
+    "spans": [
+     [
+      275,
+      300
+     ]
+    ]
+   },
+   {
+    "id": "T",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      30,
+      133
+     ],
+     [
+      154,
+      203
+     ],
+     [
+      227,
+      274
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "L"
+  ],
+  "donor": "F134"
+ },
+ {
+  "id": "F142",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Mixing something with something",
+    "spans": [
+     [
+      519,
+      576
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      32,
+      123
+     ],
+     [
+      335,
+      415
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Q",
+   "M"
+  ],
+  "donor": "F101"
+ },
+ {
+  "id": "F143",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      707,
+      745
+     ],
+     [
+      1032,
+      1048
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Pretending to cover something",
+    "spans": [
+     [
+      752,
+      875
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "P"
+  ],
+  "donor": "F025"
+ },
+ {
+  "id": "F144",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      52,
+      171
+     ],
+     [
+      224,
+      337
+     ],
+     [
+      350,
+      400
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Pretending to put something into something",
+    "spans": [
+     [
+      437,
+      549
+     ],
+     [
+      555,
+      666
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "Y"
+  ],
+  "donor": "F088"
+ },
+ {
+  "id": "F145",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      39,
+      80
+     ],
+     [
+      96,
+      151
+     ],
+     [
+      506,
+      554
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      185,
+      219
+     ],
+     [
+      234,
+      295
+     ],
+     [
+      312,
+      348
+     ],
+     [
+      447,
+      481
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "J"
+  ],
+  "donor": "F115"
+ },
+ {
+  "id": "F146",
+  "events": [
+   {
+    "id": "L",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      569,
+      601
+     ],
+     [
+      800,
+      827
+     ]
+    ]
+   },
+   {
+    "id": "S",
+    "title": "Trying to close something but something prevents that",
+    "spans": [
+     [
+      645,
+      730
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "S",
+   "L"
+  ],
+  "donor": "F037"
+ },
+ {
+  "id": "F147",
+  "events": [
+   {
+    "id": "K",
+    "title": "Folding something",
+    "spans": [
+     [
+      58,
+      354
+     ],
+     [
+      382,
+      558
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      341,
+      355
+     ],
+     [
+      361,
+      377
+     ],
+     [
+      388,
+      400
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "Z"
+  ],
+  "donor": "F012"
+ },
+ {
+  "id": "F148",
+  "events": [
+   {
+    "id": "J",
+    "title": "Launching something",
+    "spans": [
+     [
+      0,
+      103
+     ],
+     [
+      135,
+      180
+     ],
+     [
+      226,
+      263
+     ]
+    ]
+   },
+   {
+    "id": "W",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      304,
+      342
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "W"
+  ],
+  "donor": "F048"
+ },
+ {
+  "id": "F149",
+  "events": [
+   {
+    "id": "W",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      169,
+      1049
+     ]
+    ]
+   },
+   {
+    "id": "J",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      359,
+      608
+     ],
+     [
+      622,
+      815
+     ],
+     [
+      831,
+      1041
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "J",
+   "W"
+  ],
+  "donor": "F036"
+ },
+ {
+  "id": "F150",
+  "events": [
+   {
+    "id": "Q",
+    "title": "Dropping something on top of something",
+    "spans": [
+     [
+      45,
+      59
+     ],
+     [
+      72,
+      94
+     ],
+     [
+      110,
+      118
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      6,
+      38
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "Q"
+  ],
+  "donor": "F086"
+ },
+ {
+  "id": "F151",
+  "events": [
+   {
+    "id": "T",
+    "title": "Closing something",
+    "spans": [
+     [
+      318,
+      361
+     ]
+    ]
+   },
+   {
+    "id": "V",
+    "title": "Taking something out of something",
+    "spans": [
+     [
+      18,
+      123
+     ],
+     [
+      188,
+      224
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "T"
+  ],
+  "donor": "F030"
+ },
+ {
+  "id": "F152",
+  "events": [
+   {
+    "id": "R",
+    "title": "Rotating something",
+    "spans": [
+     [
+      235,
+      300
+     ]
+    ]
+   },
+   {
+    "id": "Y",
+    "title": "Browsing through something",
+    "spans": [
+     [
+      323,
+      482
+     ],
+     [
+      826,
+      919
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "R"
+  ],
+  "donor": "F008"
+ },
+ {
+  "id": "F153",
+  "events": [
+   {
+    "id": "T",
+    "title": "Moving object(s) around",
+    "spans": [
+     [
+      397,
+      427
+     ],
+     [
+      723,
+      765
+     ]
+    ]
+   },
+   {
+    "id": "M",
+    "title": "Hitting something against/with something",
+    "spans": [
+     [
+      572,
+      706
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "M"
+  ],
+  "donor": "F089"
+ },
+ {
+  "id": "F154",
+  "events": [
+   {
+    "id": "L",
+    "title": "Shuffling objects",
+    "spans": [
+     [
+      195,
+      443
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      108,
+      172
+     ],
+     [
+      459,
+      574
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "L",
+   "Z"
+  ],
+  "donor": "F009"
+ },
+ {
+  "id": "F155",
+  "events": [
+   {
+    "id": "K",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      260,
+      290
+     ],
+     [
+      306,
+      356
+     ],
+     [
+      368,
+      448
+     ],
+     [
+      720,
+      797
+     ]
+    ]
+   },
+   {
+    "id": "Q",
+    "title": "Tearing something into pieces",
+    "spans": [
+     [
+      228,
+      259
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "K",
+   "Q"
+  ],
+  "donor": "F091"
+ },
+ {
+  "id": "F156",
+  "events": [
+   {
+    "id": "W",
+    "title": "Browsing through something",
+    "spans": [
+     [
+      127,
+      211
+     ],
+     [
+      219,
+      308
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Turning something off",
+    "spans": [
+     [
+      357,
+      417
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "P",
+   "W"
+  ],
+  "donor": "F033"
+ },
+ {
+  "id": "F157",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Opening something",
+    "spans": [
+     [
+      29,
+      107
+     ],
+     [
+      658,
+      752
+     ]
+    ]
+   },
+   {
+    "id": "P",
+    "title": "Pretending to pour from something into something",
+    "spans": [
+     [
+      263,
+      447
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Y",
+   "P"
+  ],
+  "donor": "F090"
+ },
+ {
+  "id": "F158",
+  "events": [
+   {
+    "id": "Y",
+    "title": "Turning something off",
+    "spans": [
+     [
+      309,
+      342
+     ],
+     [
+      377,
+      401
+     ]
+    ]
+   },
+   {
+    "id": "Z",
+    "title": "Holding something in a state",
+    "spans": [
+     [
+      266,
+      487
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "Z",
+   "Y"
+  ],
+  "donor": "F021"
+ },
+ {
+  "id": "F159",
+  "events": [
+   {
+    "id": "T",
+    "title": "Putting something on top of something",
+    "spans": [
+     [
+      557,
+      599
+     ],
+     [
+      616,
+      655
+     ],
+     [
+      671,
+      714
+     ]
+    ]
+   },
+   {
+    "id": "N",
+    "title": "Showing something to the camera",
+    "spans": [
+     [
+      378,
+      544
+     ],
+     [
+      715,
+      1007
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "T",
+   "N"
+  ],
+  "donor": "F109"
+ },
+ {
+  "id": "F160",
+  "events": [
+   {
+    "id": "V",
+    "title": "Opening something",
+    "spans": [
+     [
+      18,
+      48
+     ],
+     [
+      127,
+      138
+     ],
+     [
+      206,
+      220
+     ],
+     [
+      353,
+      376
+     ]
+    ]
+   },
+   {
+    "id": "L",
+    "title": "Putting something into something",
+    "spans": [
+     [
+      49,
+      80
+     ],
+     [
+      96,
+      173
+     ]
+    ]
+   }
+  ],
+  "pair": [
+   "V",
+   "L"
+  ],
+  "donor": "F039"
+ }
+]

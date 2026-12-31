@@ -1,0 +1,577 @@
+model,clip,scene,prior_demo,arm,truth,letter,prediction,correct,choices,flow,lost,duplicate,fallback,flags,seen,gap,guidance,policy,invalid
+gpt,shell_game-0001,real,1,direct,Center,B,Center,1,,0,0,0,0,,12,130,,,0
+gpt,shell_game-0001,real,1,tools,Center,B,Center,1,FF,0,0,1,0,window / window,21,130,,,0
+gpt,shell_game-0001,real,1,memory,Center,A,Left,0,FF,0,0,1,0,window / window,23,237,,,0
+gpt,shell_game-0001,real,1,evolve,Center,B,Center,1,FF,0,0,1,0,window / window,22,284,base,composition,0
+gpt,shell_game-0006,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,138,,,0
+gpt,shell_game-0006,real,0,tools,Right,C,Center,0,FF,0,0,1,0,window / window,22,138,,,0
+gpt,shell_game-0006,real,0,memory,Right,C,Center,0,FF,0,0,1,0,window / window,23,253,,,0
+gpt,shell_game-0006,real,0,evolve,Right,C,Center,0,FF,0,0,1,0,window / window,23,253,base,prior,0
+gpt,shell_game-0007,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,137,,,0
+gpt,shell_game-0007,real,0,tools,Left,B,Center,0,FF,0,0,1,0,window / window,20,137,,,0
+gpt,shell_game-0007,real,0,memory,Left,A,Right,0,FF,0,0,1,0,window / window,22,251,,,0
+gpt,shell_game-0007,real,0,evolve,Left,A,Right,0,FF,0,0,1,0,window / window,23,189,base,edit-2,0
+gpt,shell_game-0008,real,0,direct,Center,B,Center,1,,0,0,0,0,,12,147,,,0
+gpt,shell_game-0008,real,0,tools,Center,B,Center,1,FF,0,0,1,0,window / window,20,147,,,0
+gpt,shell_game-0008,real,0,memory,Center,A,Right,0,FF,0,0,1,0,window / window,22,269,,,0
+gpt,shell_game-0008,real,0,evolve,Center,B,Center,1,FF,0,0,1,0,window / window,23,202,base,edit-2,0
+gpt,shell_game-0009,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,144,,,0
+gpt,shell_game-0009,real,0,tools,Left,C,Center,0,FF,0,0,1,0,window / window,22,144,,,0
+gpt,shell_game-0009,real,0,memory,Left,B,Left,1,FF,0,0,1,0,window / window,22,263,,,0
+gpt,shell_game-0009,real,0,evolve,Left,C,Center,0,FF,0,0,1,0,window / window,23,198,base,edit-2,0
+gpt,shell_game-0010,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,134,,,0
+gpt,shell_game-0010,real,0,tools,Right,A,Right,1,FF,0,0,1,0,window / window,20,134,,,0
+gpt,shell_game-0010,real,0,memory,Right,B,Center,0,FF,0,0,1,0,window / window,22,244,,,0
+gpt,shell_game-0010,real,0,evolve,Right,A,Right,1,FF,0,0,1,0,window / window,22,244,base,prior,0
+gpt,shell_game_rotate-0045,rotation,0,direct,Right,A,Right,1,,0,0,0,0,,12,43,,,0
+gpt,shell_game_rotate-0045,rotation,0,tools,Right,A,Right,1,FF,0,0,1,0,window / window,21,43,,,0
+gpt,shell_game_rotate-0045,rotation,0,memory,Right,A,Right,1,FF,0,0,1,0,window / window,23,70,,,0
+gpt,shell_game_rotate-0045,rotation,0,evolve,Right,A,Right,1,FF,0,0,1,0,window / window,23,59,base,edit-2,0
+gpt,shell_game_rotate-0046,rotation,0,direct,Right,B,Center,0,,0,0,0,0,,12,44,,,0
+gpt,shell_game_rotate-0046,rotation,0,tools,Right,A,Right,1,EF,0,0,0,0,window / window,30,44,,,0
+gpt,shell_game_rotate-0046,rotation,0,memory,Right,B,Center,0,FE,0,0,0,0,window / window,33,79,,,0
+gpt,shell_game_rotate-0046,rotation,0,evolve,Right,A,Right,1,FF,0,0,1,0,window / window,22,79,base,prior,0
+gpt,shell_game_rotate-0047,rotation,1,direct,Right,B,Center,0,,0,0,0,0,,12,40,,,0
+gpt,shell_game_rotate-0047,rotation,1,tools,Right,B,Center,0,FF,0,0,1,0,window / window,20,40,,,0
+gpt,shell_game_rotate-0047,rotation,1,memory,Right,C,Right,1,FF,0,0,1,0,window / window,21,72,,,0
+gpt,shell_game_rotate-0047,rotation,1,evolve,Right,B,Center,0,FF,0,0,1,0,window / window,23,54,base,edit-2,0
+gpt,shell_game_rotate-0048,rotation,0,direct,Left,B,Left,1,,0,0,0,0,,12,43,,,0
+gpt,shell_game_rotate-0048,rotation,0,tools,Left,A,Center,0,FF,0,0,1,0,window / window,20,43,,,0
+gpt,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,FF,0,0,1,0,window / window,22,77,,,0
+gpt,shell_game_rotate-0048,rotation,0,evolve,Left,B,Left,1,FF,0,0,1,0,window / window,23,58,base,edit-2,0
+gpt,shell_game_rotate-0049,rotation,0,direct,Left,B,Center,0,,0,0,0,0,,12,44,,,0
+gpt,shell_game_rotate-0049,rotation,0,tools,Left,B,Center,0,DD,0,0,1,0,window / window,22,44,,,0
+gpt,shell_game_rotate-0049,rotation,0,memory,Left,B,Center,0,DD,0,0,1,0,window / window,23,65,,,0
+gpt,shell_game_rotate-0049,rotation,0,evolve,Left,A,Right,0,FB,1,1,0,0,window / lost,34,61,base,edit-2,0
+gpt,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,40,,,0
+gpt,shell_game_rotate-0050,rotation,0,tools,Right,B,Center,0,FF,0,0,1,0,window / window,20,40,,,0
+gpt,shell_game_rotate-0050,rotation,0,memory,Right,C,Left,0,FF,0,0,1,0,window / window,23,73,,,0
+gpt,shell_game_rotate-0050,rotation,0,evolve,Right,A,Right,1,DD,0,0,1,0,window / window,23,78,base,edit-1,0
+astra,shell_game-0001,real,1,direct,Center,B,Center,1,,0,0,0,0,,12,130,,,0
+astra,shell_game-0001,real,1,tools,Center,B,Center,1,DE,0,0,0,0,window / window,29,130,,,0
+astra,shell_game-0001,real,1,memory,Center,B,Center,1,CD,1,1,0,0,lost / window,34,179,,,0
+astra,shell_game-0001,real,1,evolve,Center,B,Center,1,CD,1,1,0,0,lost / window,34,221,base,composition,0
+astra,shell_game-0006,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,138,,,0
+astra,shell_game-0006,real,0,tools,Right,C,Center,0,CD,1,1,0,0,lost / window,33,138,,,0
+astra,shell_game-0006,real,0,memory,Right,C,Center,0,CB,2,2,0,0,lost / lost,34,253,,,0
+astra,shell_game-0006,real,0,evolve,Right,B,Left,0,CD,1,1,0,0,lost / window,34,253,base,prior,0
+astra,shell_game-0007,real,0,direct,Left,B,Center,0,,0,0,0,0,,12,137,,,0
+astra,shell_game-0007,real,0,tools,Left,B,Center,0,CD,1,1,0,0,lost / window,33,137,,,0
+astra,shell_game-0007,real,0,memory,Left,B,Center,0,CD,1,1,0,0,lost / window,34,185,,,0
+astra,shell_game-0007,real,0,evolve,Left,B,Center,0,CD,1,1,0,0,lost / window,34,189,base,edit-2,0
+astra,shell_game-0008,real,0,direct,Center,B,Center,1,,0,0,0,0,,12,147,,,0
+astra,shell_game-0008,real,0,tools,Center,B,Center,1,AD,1,1,0,0,lost / window,32,147,,,0
+astra,shell_game-0008,real,0,memory,Center,B,Center,1,AD,1,1,0,0,lost / window,34,268,,,0
+astra,shell_game-0008,real,0,evolve,Center,B,Center,1,AD,1,1,0,0,lost / window,33,202,base,edit-2,0
+astra,shell_game-0009,real,0,direct,Left,B,Left,1,,0,0,0,0,,12,144,,,0
+astra,shell_game-0009,real,0,tools,Left,A,Right,0,BD,1,1,0,0,lost / window,34,144,,,0
+astra,shell_game-0009,real,0,memory,Left,B,Left,1,BD,1,1,0,0,lost / window,34,263,,,0
+astra,shell_game-0009,real,0,evolve,Left,B,Left,1,BD,1,1,0,0,lost / window,34,197,base,edit-2,0
+astra,shell_game-0010,real,0,direct,Right,B,Center,0,,0,0,0,0,,12,134,,,0
+astra,shell_game-0010,real,0,tools,Right,B,Center,0,AD,1,1,0,0,lost / window,30,134,,,0
+astra,shell_game-0010,real,0,memory,Right,B,Center,0,AD,1,1,0,0,lost / window,32,244,,,0
+astra,shell_game-0010,real,0,evolve,Right,B,Center,0,AD,1,1,0,0,lost / window,32,244,base,prior,0
+astra,shell_game_rotate-0045,rotation,0,direct,Right,C,Center,0,,0,0,0,0,,12,43,,,0
+astra,shell_game_rotate-0045,rotation,0,tools,Right,A,Right,1,BD,1,0,0,0,review / window,21,43,,,0
+astra,shell_game_rotate-0045,rotation,0,memory,Right,B,Left,0,BD,1,0,0,0,review / window,32,43,,,0
+astra,shell_game_rotate-0045,rotation,0,evolve,Right,B,Left,0,DE,0,0,0,0,window / window,35,59,base,edit-2,0
+astra,shell_game_rotate-0046,rotation,0,direct,Right,B,Center,0,,0,0,0,0,,12,44,,,0
+astra,shell_game_rotate-0046,rotation,0,tools,Right,B,Center,0,DE,0,0,0,0,window / window,32,44,,,0
+astra,shell_game_rotate-0046,rotation,0,memory,Right,B,Center,0,DE,0,0,0,0,window / window,34,80,,,0
+astra,shell_game_rotate-0046,rotation,0,evolve,Right,B,Center,0,DE,0,0,0,0,window / window,34,80,base,prior,0
+astra,shell_game_rotate-0047,rotation,1,direct,Right,B,Center,0,,0,0,0,0,,12,40,,,0
+astra,shell_game_rotate-0047,rotation,1,tools,Right,C,Right,1,BD,1,0,0,0,review / window,22,40,,,0
+astra,shell_game_rotate-0047,rotation,1,memory,Right,C,Right,1,BC,2,0,0,0,review / review,24,39,,,0
+astra,shell_game_rotate-0047,rotation,1,evolve,Right,C,Right,1,BC,2,0,0,0,review / review,24,39,base,edit-2,0
+astra,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,,0,0,0,0,,12,43,,,0
+astra,shell_game_rotate-0048,rotation,0,tools,Left,A,Center,0,BF,1,1,0,0,lost / window,31,26,,,0
+astra,shell_game_rotate-0048,rotation,0,memory,Left,A,Center,0,BD,1,1,0,0,lost / window,33,52,,,0
+astra,shell_game_rotate-0048,rotation,0,evolve,Left,A,Center,0,BD,1,1,0,0,lost / window,34,58,base,edit-2,0
+astra,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,,0,0,0,0,,12,44,,,0
+astra,shell_game_rotate-0049,rotation,0,tools,Left,A,Right,0,DE,0,0,0,0,window / window,32,44,,,0
+astra,shell_game_rotate-0049,rotation,0,memory,Left,C,Left,1,BD,1,1,0,0,lost / window,33,65,,,0
+astra,shell_game_rotate-0049,rotation,0,evolve,Left,C,Left,1,BE,1,1,0,0,lost / window,35,61,base,edit-2,0
+astra,shell_game_rotate-0050,rotation,0,direct,Right,B,Center,0,,0,0,0,0,,12,40,,,0
+astra,shell_game_rotate-0050,rotation,0,tools,Right,B,Center,0,DE,0,0,0,0,window / window,28,40,,,0
+astra,shell_game_rotate-0050,rotation,0,memory,Right,B,Center,0,AB,2,1,0,0,review / lost,33,40,,,0
+astra,shell_game_rotate-0050,rotation,0,evolve,Right,A,Right,1,DE,0,0,0,0,window / window,33,59,base,edit-1,0
+claude,shell_game-0001,real,1,direct,Center,C,Right,0,,0,0,0,0,,12,130,,,0
+claude,shell_game-0001,real,1,tools,Center,C,Right,0,FF,0,0,1,0,window / window,21,130,,,0
+claude,shell_game-0001,real,1,memory,Center,C,Right,0,FF,0,0,1,0,window / window,23,237,,,0
+claude,shell_game-0001,real,1,evolve,Center,C,Right,0,FF,0,0,1,0,window / window,22,284,base,composition,0
+claude,shell_game-0006,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,138,,,0
+claude,shell_game-0006,real,0,tools,Right,A,Right,1,FF,0,0,1,0,window / window,22,138,,,0
+claude,shell_game-0006,real,0,memory,Right,A,Right,1,FF,0,0,1,0,window / window,23,253,,,0
+claude,shell_game-0006,real,0,evolve,Right,A,Right,1,FF,0,0,1,0,window / window,23,253,base,prior,0
+claude,shell_game-0007,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,137,,,0
+claude,shell_game-0007,real,0,tools,Left,A,Right,0,FF,0,0,1,0,window / window,20,137,,,0
+claude,shell_game-0007,real,0,memory,Left,C,Left,1,FF,0,0,1,0,window / window,22,251,,,0
+claude,shell_game-0007,real,0,evolve,Left,C,Left,1,FF,0,0,1,0,window / window,23,189,base,edit-2,0
+claude,shell_game-0008,real,0,direct,Center,A,Right,0,,0,0,0,0,,12,147,,,0
+claude,shell_game-0008,real,0,tools,Center,A,Right,0,FF,0,0,1,0,window / window,20,147,,,0
+claude,shell_game-0008,real,0,memory,Center,C,Left,0,FF,0,0,1,0,window / window,22,269,,,0
+claude,shell_game-0008,real,0,evolve,Center,C,Left,0,FF,0,0,1,0,window / window,23,202,base,edit-2,0
+claude,shell_game-0009,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,144,,,0
+claude,shell_game-0009,real,0,tools,Left,A,Right,0,FF,0,0,1,0,window / window,22,144,,,0
+claude,shell_game-0009,real,0,memory,Left,A,Right,0,FF,0,0,1,0,window / window,22,263,,,0
+claude,shell_game-0009,real,0,evolve,Left,A,Right,0,FF,0,0,1,0,window / window,23,198,base,edit-2,0
+claude,shell_game-0010,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,134,,,0
+claude,shell_game-0010,real,0,tools,Right,A,Right,1,FF,0,0,1,0,window / window,20,134,,,0
+claude,shell_game-0010,real,0,memory,Right,C,Left,0,FF,0,0,1,0,window / window,22,244,,,0
+claude,shell_game-0010,real,0,evolve,Right,C,Left,0,FF,0,0,1,0,window / window,22,244,base,prior,0
+claude,shell_game_rotate-0045,rotation,0,direct,Right,A,Right,1,,0,0,0,0,,12,43,,,0
+claude,shell_game_rotate-0045,rotation,0,tools,Right,A,Right,1,FF,0,0,1,0,window / window,21,43,,,0
+claude,shell_game_rotate-0045,rotation,0,memory,Right,A,Right,1,FF,0,0,1,0,window / window,23,70,,,0
+claude,shell_game_rotate-0045,rotation,0,evolve,Right,A,Right,1,FF,0,0,1,0,window / window,23,59,base,edit-2,0
+claude,shell_game_rotate-0046,rotation,0,direct,Right,A,Right,1,,0,0,0,0,,12,44,,,0
+claude,shell_game_rotate-0046,rotation,0,tools,Right,A,Right,1,FF,0,0,1,0,window / window,20,44,,,0
+claude,shell_game_rotate-0046,rotation,0,memory,Right,A,Right,1,FF,0,0,1,0,window / window,22,79,,,0
+claude,shell_game_rotate-0046,rotation,0,evolve,Right,A,Right,1,FF,0,0,1,0,window / window,22,79,base,prior,0
+claude,shell_game_rotate-0047,rotation,1,direct,Right,C,Right,1,,0,0,0,0,,12,40,,,0
+claude,shell_game_rotate-0047,rotation,1,tools,Right,C,Right,1,FF,0,0,1,0,window / window,20,40,,,0
+claude,shell_game_rotate-0047,rotation,1,memory,Right,C,Right,1,FF,0,0,1,0,window / window,21,72,,,0
+claude,shell_game_rotate-0047,rotation,1,evolve,Right,C,Right,1,FF,0,0,1,0,window / window,23,54,base,edit-2,0
+claude,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,,0,0,0,0,,12,43,,,0
+claude,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,FF,0,0,1,0,window / window,20,43,,,0
+claude,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,FF,0,0,1,0,window / window,22,77,,,0
+claude,shell_game_rotate-0048,rotation,0,evolve,Left,C,Right,0,FF,0,0,1,0,window / window,23,58,base,edit-2,0
+claude,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,,0,0,0,0,,12,44,,,0
+claude,shell_game_rotate-0049,rotation,0,tools,Left,A,Right,0,FF,0,0,1,0,window / window,20,44,,,0
+claude,shell_game_rotate-0049,rotation,0,memory,Left,A,Right,0,FF,0,0,1,0,window / window,22,80,,,0
+claude,shell_game_rotate-0049,rotation,0,evolve,Left,A,Right,0,FF,0,0,1,0,window / window,23,61,base,edit-2,0
+claude,shell_game_rotate-0050,rotation,0,direct,Right,A,Right,1,,0,0,0,0,,12,40,,,0
+claude,shell_game_rotate-0050,rotation,0,tools,Right,A,Right,1,FF,0,0,1,0,window / window,20,40,,,0
+claude,shell_game_rotate-0050,rotation,0,memory,Right,A,Right,1,FF,0,0,1,0,window / window,23,73,,,0
+claude,shell_game_rotate-0050,rotation,0,evolve,Right,A,Right,1,FA,1,0,0,0,window / review,31,40,base,edit-1,0
+sonnet,shell_game-0001,real,1,direct,Center,B,Center,1,,0,0,0,0,,12,130,,,0
+sonnet,shell_game-0001,real,1,tools,Center,B,Center,1,DE,0,0,0,0,window / window,29,130,,,0
+sonnet,shell_game-0001,real,1,memory,Center,A,Left,0,DE,0,0,0,0,window / window,32,179,,,0
+sonnet,shell_game-0001,real,1,evolve,Center,C,Right,0,DE,0,0,0,0,window / window,35,179,base,composition,0
+sonnet,shell_game-0006,real,0,direct,Right,B,Left,0,,0,0,0,0,,12,138,,,0
+sonnet,shell_game-0006,real,0,tools,Right,C,Center,0,DE,0,0,0,0,window / window,30,138,,,0
+sonnet,shell_game-0006,real,0,memory,Right,C,Center,0,DE,0,0,0,0,window / window,33,253,,,0
+sonnet,shell_game-0006,real,0,evolve,Right,C,Center,0,DE,0,0,0,0,window / window,33,253,base,prior,0
+sonnet,shell_game-0007,real,0,direct,Left,B,Center,0,,0,0,0,0,,12,137,,,0
+sonnet,shell_game-0007,real,0,tools,Left,B,Center,0,DE,0,0,0,0,window / window,32,137,,,0
+sonnet,shell_game-0007,real,0,memory,Left,B,Center,0,DE,0,0,0,0,window / window,34,143,,,0
+sonnet,shell_game-0007,real,0,evolve,Left,B,Center,0,DE,0,0,0,0,window / window,35,189,base,edit-2,0
+sonnet,shell_game-0008,real,0,direct,Center,A,Right,0,,0,0,0,0,,12,147,,,0
+sonnet,shell_game-0008,real,0,tools,Center,B,Center,1,DE,0,0,0,0,window / window,31,147,,,0
+sonnet,shell_game-0008,real,0,memory,Center,C,Left,0,DE,0,0,0,0,window / window,34,195,,,0
+sonnet,shell_game-0008,real,0,evolve,Center,B,Center,1,AD,1,1,0,0,lost / window,33,202,base,edit-2,0
+sonnet,shell_game-0009,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,144,,,0
+sonnet,shell_game-0009,real,0,tools,Left,C,Center,0,DE,0,0,0,0,window / window,33,144,,,0
+sonnet,shell_game-0009,real,0,memory,Left,B,Left,1,BD,1,1,0,0,lost / window,34,263,,,0
+sonnet,shell_game-0009,real,0,evolve,Left,A,Right,0,DE,0,0,0,0,window / window,35,132,base,edit-2,0
+sonnet,shell_game-0010,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,134,,,0
+sonnet,shell_game-0010,real,0,tools,Right,B,Center,0,DE,0,0,0,0,window / window,31,133,,,0
+sonnet,shell_game-0010,real,0,memory,Right,C,Left,0,DE,0,0,0,0,window / window,33,177,,,0
+sonnet,shell_game-0010,real,0,evolve,Right,C,Left,0,AD,1,1,0,0,lost / window,32,244,base,prior,0
+sonnet,shell_game_rotate-0045,rotation,0,direct,Right,C,Center,0,,0,0,0,0,,12,43,,,0
+sonnet,shell_game_rotate-0045,rotation,0,tools,Right,C,Center,0,DD,0,0,1,0,window / window,21,43,,,0
+sonnet,shell_game_rotate-0045,rotation,0,memory,Right,A,Right,1,DE,0,0,0,0,window / window,33,79,,,0
+sonnet,shell_game_rotate-0045,rotation,0,evolve,Right,C,Center,0,DB,1,1,0,0,window / lost,35,50,base,edit-2,0
+sonnet,shell_game_rotate-0046,rotation,0,direct,Right,B,Center,0,,0,0,0,0,,12,44,,,0
+sonnet,shell_game_rotate-0046,rotation,0,tools,Right,C,Left,0,DE,0,0,0,0,window / window,32,44,,,0
+sonnet,shell_game_rotate-0046,rotation,0,memory,Right,B,Center,0,DE,0,0,0,0,window / window,34,80,,,0
+sonnet,shell_game_rotate-0046,rotation,0,evolve,Right,B,Center,0,DE,0,0,0,0,window / window,34,80,base,prior,0
+sonnet,shell_game_rotate-0047,rotation,1,direct,Right,B,Center,0,,0,0,0,0,,12,40,,,0
+sonnet,shell_game_rotate-0047,rotation,1,tools,Right,B,Center,0,EF,0,0,0,0,window / window,30,39,,,0
+sonnet,shell_game_rotate-0047,rotation,1,memory,Right,B,Center,0,ED,0,0,0,0,window / window,33,71,,,0
+sonnet,shell_game_rotate-0047,rotation,1,evolve,Right,B,Center,0,DE,0,0,0,0,window / window,35,54,base,edit-2,0
+sonnet,shell_game_rotate-0048,rotation,0,direct,Left,A,Center,0,,0,0,0,0,,12,43,,,0
+sonnet,shell_game_rotate-0048,rotation,0,tools,Left,A,Center,0,ED,0,0,0,0,window / window,32,42,,,0
+sonnet,shell_game_rotate-0048,rotation,0,memory,Left,A,Center,0,DE,0,0,0,0,window / window,34,52,,,0
+sonnet,shell_game_rotate-0048,rotation,0,evolve,Left,A,Center,0,DE,0,0,0,0,window / window,35,58,base,edit-2,0
+sonnet,shell_game_rotate-0049,rotation,0,direct,Left,B,Center,0,,0,0,0,0,,12,44,,,0
+sonnet,shell_game_rotate-0049,rotation,0,tools,Left,B,Center,0,DE,0,0,0,0,window / window,32,44,,,0
+sonnet,shell_game_rotate-0049,rotation,0,memory,Left,A,Right,0,DE,0,0,0,0,window / window,33,62,,,0
+sonnet,shell_game_rotate-0049,rotation,0,evolve,Left,C,Left,1,DE,0,0,0,0,window / window,35,61,base,edit-2,0
+sonnet,shell_game_rotate-0050,rotation,0,direct,Right,B,Center,0,,0,0,0,0,,12,40,,,0
+sonnet,shell_game_rotate-0050,rotation,0,tools,Right,A,Right,1,DE,0,0,0,0,window / window,28,40,,,0
+sonnet,shell_game_rotate-0050,rotation,0,memory,Right,C,Left,0,DE,0,0,0,0,window / window,33,52,,,0
+sonnet,shell_game_rotate-0050,rotation,0,evolve,Right,C,Left,0,DE,0,0,0,0,window / window,33,59,base,edit-1,0
+gemini,shell_game-0001,real,1,direct,Center,B,Center,1,,0,0,0,0,,12,130,,,0
+gemini,shell_game-0001,real,1,tools,Center,C,Right,0,EE,0,0,1,0,window / window,20,130,,,0
+gemini,shell_game-0001,real,1,memory,Center,A,Left,0,FA,1,0,0,0,window / cycle consistent,32,130,,,0
+gemini,shell_game-0001,real,1,evolve,Center,B,Center,1,FF,0,0,1,0,window / window,22,284,base,composition,0
+gemini,shell_game-0006,real,0,direct,Right,C,Center,0,,0,0,0,0,,12,138,,,0
+gemini,shell_game-0006,real,0,tools,Right,A,Right,1,FC,1,1,0,0,window / lost,33,138,,,0
+gemini,shell_game-0006,real,0,memory,Right,C,Center,0,FB,1,1,0,0,window / lost,34,253,,,0
+gemini,shell_game-0006,real,0,evolve,Right,B,Left,0,FA,1,1,0,0,window / lost,35,253,base,prior,0
+gemini,shell_game-0007,real,0,direct,Left,C,Left,1,,0,0,0,0,,12,137,,,0
+gemini,shell_game-0007,real,0,tools,Left,C,Left,1,FA,1,1,0,0,window / lost,31,137,,,0
+gemini,shell_game-0007,real,0,memory,Left,C,Left,1,EA,1,1,0,0,window / lost,34,251,,,0
+gemini,shell_game-0007,real,0,evolve,Left,C,Left,1,FF,0,0,1,0,window / window,23,189,base,edit-2,0
+gemini,shell_game-0008,real,0,direct,Center,B,Center,1,,0,0,0,0,,12,147,,,0
+gemini,shell_game-0008,real,0,tools,Center,C,Left,0,EA,1,1,0,0,window / lost,33,147,,,0
+gemini,shell_game-0008,real,0,memory,Center,B,Center,1,FF,0,0,1,0,window / window,22,269,,,0
+gemini,shell_game-0008,real,0,evolve,Center,C,Left,0,FA,1,1,0,0,window / lost,34,202,base,edit-2,0
+gemini,shell_game-0009,real,0,direct,Left,B,Left,1,,0,0,0,0,,12,144,,,0
+gemini,shell_game-0009,real,0,tools,Left,A,Right,0,FE,0,0,0,0,window / window,32,144,,,0
+gemini,shell_game-0009,real,0,memory,Left,B,Left,1,FF,0,0,1,0,window / window,22,263,,,0
+gemini,shell_game-0009,real,0,evolve,Left,B,Left,1,EA,1,1,0,0,window / lost,35,198,base,edit-2,0
+gemini,shell_game-0010,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,134,,,0
+gemini,shell_game-0010,real,0,tools,Right,A,Right,1,FF,0,0,1,0,window / window,20,134,,,0
+gemini,shell_game-0010,real,0,memory,Right,C,Left,0,FA,1,1,0,0,window / lost,33,244,,,0
+gemini,shell_game-0010,real,0,evolve,Right,C,Left,0,FA,1,1,0,0,window / lost,33,244,base,prior,0
+gemini,shell_game_rotate-0045,rotation,0,direct,Right,C,Center,0,,0,0,0,0,,12,43,,,0
+gemini,shell_game_rotate-0045,rotation,0,tools,Right,A,Right,1,FF,0,0,1,0,window / window,21,43,,,0
+gemini,shell_game_rotate-0045,rotation,0,memory,Right,B,Left,0,FF,0,0,1,0,window / window,23,70,,,0
+gemini,shell_game_rotate-0045,rotation,0,evolve,Right,A,Right,1,FF,0,0,1,0,window / window,23,59,base,edit-2,0
+gemini,shell_game_rotate-0046,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,44,,,0
+gemini,shell_game_rotate-0046,rotation,0,tools,Right,A,Right,1,EE,0,0,1,0,window / window,22,44,,,0
+gemini,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,FE,0,0,0,0,window / window,33,79,,,0
+gemini,shell_game_rotate-0046,rotation,0,evolve,Right,C,Left,0,EE,0,0,1,0,window / window,23,80,base,prior,0
+gemini,shell_game_rotate-0047,rotation,1,direct,Right,C,Right,1,,0,0,0,0,,12,40,,,0
+gemini,shell_game_rotate-0047,rotation,1,tools,Right,A,Left,0,FF,0,0,1,0,window / window,20,40,,,0
+gemini,shell_game_rotate-0047,rotation,1,memory,Right,A,Left,0,FF,0,0,1,0,window / window,21,72,,,0
+gemini,shell_game_rotate-0047,rotation,1,evolve,Right,A,Left,0,FE,0,0,0,0,window / window,35,54,base,edit-2,0
+gemini,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,,0,0,0,0,,12,43,,,0
+gemini,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,FF,0,0,1,0,window / window,20,43,,,0
+gemini,shell_game_rotate-0048,rotation,0,memory,Left,B,Left,1,FE,0,0,0,0,window / window,33,77,,,0
+gemini,shell_game_rotate-0048,rotation,0,evolve,Left,A,Center,0,FD,0,0,0,0,window / window,34,58,base,edit-2,0
+gemini,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,,0,0,0,0,,12,44,,,0
+gemini,shell_game_rotate-0049,rotation,0,tools,Left,C,Left,1,FA,1,1,0,0,window / lost,31,44,,,0
+gemini,shell_game_rotate-0049,rotation,0,memory,Left,A,Right,0,FF,0,0,1,0,window / window,22,80,,,0
+gemini,shell_game_rotate-0049,rotation,0,evolve,Left,C,Left,1,FF,0,0,1,0,window / window,23,61,base,edit-2,0
+gemini,shell_game_rotate-0050,rotation,0,direct,Right,A,Right,1,,0,0,0,0,,12,40,,,0
+gemini,shell_game_rotate-0050,rotation,0,tools,Right,C,Left,0,FF,0,0,1,0,window / window,20,40,,,0
+gemini,shell_game_rotate-0050,rotation,0,memory,Right,A,Right,1,FF,0,0,1,0,window / window,23,73,,,0
+gemini,shell_game_rotate-0050,rotation,0,evolve,Right,A,Right,1,FA,1,0,0,0,window / review,31,40,base,edit-1,0
+neon,shell_game-0001,real,1,direct,Center,B,Center,1,,0,0,0,0,,12,130,,,0
+neon,shell_game-0001,real,1,tools,Center,C,Right,0,CA,2,1,0,0,lost / cycle consistent,23,130,,,0
+neon,shell_game-0001,real,1,memory,Center,B,Center,1,CA,2,1,0,0,lost / cycle consistent,34,130,,,0
+neon,shell_game-0001,real,1,evolve,Center,B,Center,1,CD,1,1,0,0,lost / window,34,221,base,composition,0
+neon,shell_game-0006,real,0,direct,Right,B,Left,0,,0,0,0,0,,12,138,,,0
+neon,shell_game-0006,real,0,tools,Right,C,Center,0,CA,2,2,0,0,lost / lost,34,138,,,0
+neon,shell_game-0006,real,0,memory,Right,C,Center,0,CA,2,2,0,0,lost / lost,35,158,,,0
+neon,shell_game-0006,real,0,evolve,Right,C,Center,0,CA,2,2,0,0,lost / lost,35,158,base,prior,0
+neon,shell_game-0007,real,0,direct,Left,B,Center,0,,0,0,0,0,,12,137,,,0
+neon,shell_game-0007,real,0,tools,Left,B,Center,0,CD,1,1,0,0,lost / window,33,137,,,0
+neon,shell_game-0007,real,0,memory,Left,B,Center,0,CA,2,2,0,0,lost / lost,34,207,,,0
+neon,shell_game-0007,real,0,evolve,Left,B,Center,0,CA,2,2,0,0,lost / lost,34,189,base,edit-2,0
+neon,shell_game-0008,real,0,direct,Center,B,Center,1,,0,0,0,0,,12,147,,,0
+neon,shell_game-0008,real,0,tools,Center,B,Center,1,AA,2,2,0,0,lost / lost,34,147,,,0
+neon,shell_game-0008,real,0,memory,Center,B,Center,1,AA,2,2,0,0,lost / lost,34,269,,,0
+neon,shell_game-0008,real,0,evolve,Center,B,Center,1,AB,2,2,0,0,lost / lost,34,202,base,edit-2,0
+neon,shell_game-0009,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,144,,,0
+neon,shell_game-0009,real,0,tools,Left,C,Center,0,BB,2,2,0,0,lost / lost,34,144,,,0
+neon,shell_game-0009,real,0,memory,Left,C,Center,0,BB,2,2,0,0,lost / lost,34,263,,,0
+neon,shell_game-0009,real,0,evolve,Left,C,Center,0,BB,2,2,0,0,lost / lost,34,198,base,edit-2,0
+neon,shell_game-0010,real,0,direct,Right,B,Center,0,,0,0,0,0,,12,134,,,0
+neon,shell_game-0010,real,0,tools,Right,B,Center,0,AB,2,2,0,0,lost / lost,34,134,,,0
+neon,shell_game-0010,real,0,memory,Right,B,Center,0,AA,2,2,0,0,lost / lost,34,244,,,0
+neon,shell_game-0010,real,0,evolve,Right,B,Center,0,AA,2,2,0,0,lost / lost,34,244,base,prior,0
+neon,shell_game_rotate-0045,rotation,0,direct,Right,B,Left,0,,0,0,0,0,,12,43,,,0
+neon,shell_game_rotate-0045,rotation,0,tools,Right,A,Right,1,DE,0,0,0,0,window / window,29,43,,,0
+neon,shell_game_rotate-0045,rotation,0,memory,Right,C,Center,0,DE,0,0,0,0,window / window,33,79,,,0
+neon,shell_game_rotate-0045,rotation,0,evolve,Right,B,Left,0,DE,0,0,0,0,window / window,35,59,base,edit-2,0
+neon,shell_game_rotate-0046,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,44,,,0
+neon,shell_game_rotate-0046,rotation,0,tools,Right,B,Center,0,DB,1,1,0,0,window / lost,33,44,,,0
+neon,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,DE,0,0,0,0,window / window,34,80,,,0
+neon,shell_game_rotate-0046,rotation,0,evolve,Right,A,Right,1,DE,0,0,0,0,window / window,34,80,base,prior,0
+neon,shell_game_rotate-0047,rotation,1,direct,Right,B,Center,0,,0,0,0,0,,12,40,,,0
+neon,shell_game_rotate-0047,rotation,1,tools,Right,A,Left,0,DE,0,0,0,0,window / window,32,39,,,0
+neon,shell_game_rotate-0047,rotation,1,memory,Right,C,Right,1,BC,2,0,0,0,review / review,24,39,,,0
+neon,shell_game_rotate-0047,rotation,1,evolve,Right,B,Center,0,DE,0,0,0,0,window / window,35,54,base,edit-2,0
+neon,shell_game_rotate-0048,rotation,0,direct,Left,B,Left,1,,0,0,0,0,,12,43,,,0
+neon,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,DE,0,0,0,0,window / window,32,42,,,0
+neon,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,DE,0,0,0,0,window / window,34,52,,,0
+neon,shell_game_rotate-0048,rotation,0,evolve,Left,A,Center,0,DE,0,0,0,0,window / window,35,58,base,edit-2,0
+neon,shell_game_rotate-0049,rotation,0,direct,Left,C,Left,1,,0,0,0,0,,12,44,,,0
+neon,shell_game_rotate-0049,rotation,0,tools,Left,B,Center,0,DB,1,1,0,0,window / lost,33,44,,,0
+neon,shell_game_rotate-0049,rotation,0,memory,Left,C,Left,1,DE,0,0,0,0,window / window,33,62,,,0
+neon,shell_game_rotate-0049,rotation,0,evolve,Left,B,Center,0,DE,0,0,0,0,window / window,35,61,base,edit-2,0
+neon,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,40,,,0
+neon,shell_game_rotate-0050,rotation,0,tools,Right,A,Right,1,DE,0,0,0,0,window / window,28,40,,,0
+neon,shell_game_rotate-0050,rotation,0,memory,Right,C,Left,0,DE,0,0,0,0,window / window,33,52,,,0
+neon,shell_game_rotate-0050,rotation,0,evolve,Right,B,Center,0,DE,0,0,0,0,window / window,33,59,base,edit-1,0
+qwen25,shell_game-0001,real,1,direct,Center,B,Center,1,,0,0,0,0,,12,130,,,0
+qwen25,shell_game-0001,real,1,tools,Center,C,Right,0,DD,0,0,1,0,window / window,21,130,,,0
+qwen25,shell_game-0001,real,1,memory,Center,C,Right,0,DB,1,1,0,0,window / lost,34,151,,,0
+qwen25,shell_game-0001,real,1,evolve,Center,C,Right,0,DF,0,0,0,0,window / window,33,221,compose,composition,0
+qwen25,shell_game-0006,real,0,direct,Right,B,Left,0,,0,0,0,0,,12,138,,,0
+qwen25,shell_game-0006,real,0,tools,Right,C,Center,0,DD,0,0,1,0,window / window,22,138,,,0
+qwen25,shell_game-0006,real,0,memory,Right,C,Center,0,DF,0,0,0,0,window / window,34,252,,,0
+qwen25,shell_game-0006,real,0,evolve,Right,C,Center,0,DF,0,0,0,0,window / window,34,252,compose,prior,0
+qwen25,shell_game-0007,real,0,direct,Left,B,Center,0,,0,0,0,0,,12,137,,,0
+qwen25,shell_game-0007,real,0,tools,Left,B,Center,0,DD,0,0,1,0,window / window,22,137,,,0
+qwen25,shell_game-0007,real,0,memory,Left,A,Right,0,DB,1,1,0,0,window / lost,34,185,,,0
+qwen25,shell_game-0007,real,0,evolve,Left,B,Center,0,DF,0,0,0,0,window / window,34,122,compose,edit-2,0
+qwen25,shell_game-0008,real,0,direct,Center,B,Center,1,,0,0,0,0,,12,147,,,0
+qwen25,shell_game-0008,real,0,tools,Center,B,Center,1,DD,0,0,1,0,window / window,21,147,,,0
+qwen25,shell_game-0008,real,0,memory,Center,A,Right,0,DB,1,1,0,0,window / lost,34,268,,,0
+qwen25,shell_game-0008,real,0,evolve,Center,B,Center,1,DF,0,0,0,0,window / window,33,201,compose,edit-2,0
+qwen25,shell_game-0009,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,144,,,0
+qwen25,shell_game-0009,real,0,tools,Left,C,Center,0,DD,0,0,1,0,window / window,23,144,,,0
+qwen25,shell_game-0009,real,0,memory,Left,B,Left,1,DF,0,0,0,0,window / window,33,263,,,0
+qwen25,shell_game-0009,real,0,evolve,Left,B,Left,1,DF,0,0,0,0,window / window,34,197,compose,edit-2,0
+qwen25,shell_game-0010,real,0,direct,Right,B,Center,0,,0,0,0,0,,12,134,,,0
+qwen25,shell_game-0010,real,0,tools,Right,B,Center,0,DD,0,0,1,0,window / window,21,134,,,0
+qwen25,shell_game-0010,real,0,memory,Right,A,Right,1,DB,1,1,0,0,window / lost,34,244,,,0
+qwen25,shell_game-0010,real,0,evolve,Right,B,Center,0,DF,0,0,0,0,window / window,33,244,compose,prior,0
+qwen25,shell_game_rotate-0045,rotation,0,direct,Right,B,Left,0,,0,0,0,0,,12,43,,,0
+qwen25,shell_game_rotate-0045,rotation,0,tools,Right,C,Center,0,DD,0,0,1,0,window / window,21,43,,,0
+qwen25,shell_game_rotate-0045,rotation,0,memory,Right,C,Center,0,DF,0,0,0,0,window / window,34,57,,,0
+qwen25,shell_game_rotate-0045,rotation,0,evolve,Right,C,Center,0,DF,0,0,0,0,window / window,34,59,compose,edit-2,0
+qwen25,shell_game_rotate-0046,rotation,0,direct,Right,B,Center,0,,0,0,0,0,,12,44,,,0
+qwen25,shell_game_rotate-0046,rotation,0,tools,Right,B,Center,0,DD,0,0,1,0,window / window,22,44,,,0
+qwen25,shell_game_rotate-0046,rotation,0,memory,Right,B,Center,0,DF,0,0,0,0,window / window,33,59,,,0
+qwen25,shell_game_rotate-0046,rotation,0,evolve,Right,B,Center,0,DF,0,0,0,0,window / window,33,59,compose,prior,0
+qwen25,shell_game_rotate-0047,rotation,1,direct,Right,C,Right,1,,0,0,0,0,,12,40,,,0
+qwen25,shell_game_rotate-0047,rotation,1,tools,Right,C,Right,1,DD,0,0,1,0,window / window,22,40,,,0
+qwen25,shell_game_rotate-0047,rotation,1,memory,Right,C,Right,1,DF,0,0,0,0,window / window,32,72,,,0
+qwen25,shell_game_rotate-0047,rotation,1,evolve,Right,C,Right,1,DF,0,0,0,0,window / window,34,54,compose,edit-2,0
+qwen25,shell_game_rotate-0048,rotation,0,direct,Left,B,Left,1,,0,0,0,0,,12,43,,,0
+qwen25,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,DD,0,0,1,0,window / window,22,43,,,0
+qwen25,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,DF,0,0,0,0,window / window,33,77,,,0
+qwen25,shell_game_rotate-0048,rotation,0,evolve,Left,A,Center,0,DF,0,0,0,0,window / window,34,58,compose,edit-2,0
+qwen25,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,,0,0,0,0,,12,44,,,0
+qwen25,shell_game_rotate-0049,rotation,0,tools,Left,B,Center,0,DD,0,0,1,0,window / window,22,44,,,0
+qwen25,shell_game_rotate-0049,rotation,0,memory,Left,B,Center,0,DF,0,0,0,0,window / window,33,65,,,0
+qwen25,shell_game_rotate-0049,rotation,0,evolve,Left,B,Center,0,DF,0,0,0,0,window / window,34,60,compose,edit-2,0
+qwen25,shell_game_rotate-0050,rotation,0,direct,Right,B,Center,0,,0,0,0,0,,12,40,,,0
+qwen25,shell_game_rotate-0050,rotation,0,tools,Right,B,Center,0,DD,0,0,1,0,window / window,20,40,,,0
+qwen25,shell_game_rotate-0050,rotation,0,memory,Right,B,Center,0,DF,0,0,0,0,window / window,34,72,,,0
+qwen25,shell_game_rotate-0050,rotation,0,evolve,Right,B,Center,0,DF,0,0,0,0,window / window,34,78,compose,edit-1,0
+qwen3,shell_game-0001,real,1,direct,Center,C,Right,0,,0,0,0,0,,12,130,,,0
+qwen3,shell_game-0001,real,1,tools,Center,C,Right,0,DA,1,0,0,0,window / cycle consistent,21,130,,,0
+qwen3,shell_game-0001,real,1,memory,Center,C,Right,0,DA,1,0,0,0,window / cycle consistent,32,129,,,0
+qwen3,shell_game-0001,real,1,evolve,Center,C,Right,0,AA,2,0,0,0,cycle consistent / cycle consistent,24,129,track,composition,0
+qwen3,shell_game-0006,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,138,,,0
+qwen3,shell_game-0006,real,0,tools,Right,A,Right,1,DA,1,1,0,0,window / lost,33,100,,,0
+qwen3,shell_game-0006,real,0,memory,Right,A,Right,1,DA,1,1,0,0,window / lost,35,100,,,0
+qwen3,shell_game-0006,real,0,evolve,Right,B,Left,0,DF,0,0,0,0,window / window,34,252,track,prior,0
+qwen3,shell_game-0007,real,0,direct,Left,C,Left,1,,0,0,0,0,,12,137,,,0
+qwen3,shell_game-0007,real,0,tools,Left,C,Left,1,DA,1,1,0,0,window / lost,33,137,,,0
+qwen3,shell_game-0007,real,0,memory,Left,C,Left,1,DA,1,1,0,0,window / lost,34,185,,,0
+qwen3,shell_game-0007,real,0,evolve,Left,C,Left,1,DF,0,0,0,0,window / window,34,122,track,edit-2,0
+qwen3,shell_game-0008,real,0,direct,Center,C,Left,0,,0,0,0,0,,12,147,,,0
+qwen3,shell_game-0008,real,0,tools,Center,C,Left,0,DA,1,1,0,0,window / lost,32,147,,,0
+qwen3,shell_game-0008,real,0,memory,Center,C,Left,0,DA,1,1,0,0,window / lost,34,268,,,0
+qwen3,shell_game-0008,real,0,evolve,Center,C,Left,0,DF,0,0,0,0,window / window,33,201,track,edit-2,0
+qwen3,shell_game-0009,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,144,,,0
+qwen3,shell_game-0009,real,0,tools,Left,A,Right,0,DA,1,1,0,0,window / lost,34,144,,,0
+qwen3,shell_game-0009,real,0,memory,Left,B,Left,1,DA,1,1,0,0,window / lost,34,263,,,0
+qwen3,shell_game-0009,real,0,evolve,Left,B,Left,1,AA,2,2,0,0,lost / lost,34,198,track,edit-2,0
+qwen3,shell_game-0010,real,0,direct,Right,C,Left,0,,0,0,0,0,,12,134,,,0
+qwen3,shell_game-0010,real,0,tools,Right,C,Left,0,DA,1,1,0,0,window / lost,32,134,,,0
+qwen3,shell_game-0010,real,0,memory,Right,C,Left,0,DA,1,1,0,0,window / lost,34,244,,,0
+qwen3,shell_game-0010,real,0,evolve,Right,C,Left,0,AA,2,2,0,0,lost / lost,34,244,track,prior,0
+qwen3,shell_game_rotate-0045,rotation,0,direct,Right,B,Left,0,,0,0,0,0,,12,43,,,0
+qwen3,shell_game_rotate-0045,rotation,0,tools,Right,A,Right,1,DA,1,1,0,0,window / lost,32,43,,,0
+qwen3,shell_game_rotate-0045,rotation,0,memory,Right,A,Right,1,DA,1,1,0,0,window / lost,35,57,,,0
+qwen3,shell_game_rotate-0045,rotation,0,evolve,Right,B,Left,0,DF,0,0,0,0,window / window,34,59,track,edit-2,0
+qwen3,shell_game_rotate-0046,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,44,,,0
+qwen3,shell_game_rotate-0046,rotation,0,tools,Right,C,Left,0,DA,1,1,0,0,window / lost,32,44,,,0
+qwen3,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,DA,1,1,0,0,window / lost,34,80,,,0
+qwen3,shell_game_rotate-0046,rotation,0,evolve,Right,C,Left,0,DF,0,0,0,0,window / window,33,59,track,prior,0
+qwen3,shell_game_rotate-0047,rotation,1,direct,Right,C,Right,1,,0,0,0,0,,12,40,,,0
+qwen3,shell_game_rotate-0047,rotation,1,tools,Right,C,Right,1,DA,1,1,0,0,window / lost,33,40,,,0
+qwen3,shell_game_rotate-0047,rotation,1,memory,Right,C,Right,1,DA,1,1,0,0,window / lost,33,72,,,0
+qwen3,shell_game_rotate-0047,rotation,1,evolve,Right,C,Right,1,DF,0,0,0,0,window / window,34,54,track,edit-2,0
+qwen3,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,,0,0,0,0,,12,43,,,0
+qwen3,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,DA,1,0,0,0,window / review,22,43,,,0
+qwen3,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,DA,1,0,0,0,window / review,33,42,,,0
+qwen3,shell_game_rotate-0048,rotation,0,evolve,Left,B,Left,1,DF,0,0,0,0,window / window,34,58,track,edit-2,0
+qwen3,shell_game_rotate-0049,rotation,0,direct,Left,C,Left,1,,0,0,0,0,,12,44,,,0
+qwen3,shell_game_rotate-0049,rotation,0,tools,Left,C,Left,1,DA,1,1,0,0,window / lost,33,44,,,0
+qwen3,shell_game_rotate-0049,rotation,0,memory,Left,C,Left,1,DA,1,1,0,0,window / lost,34,65,,,0
+qwen3,shell_game_rotate-0049,rotation,0,evolve,Left,C,Left,1,DF,0,0,0,0,window / window,34,60,track,edit-2,0
+qwen3,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,40,,,0
+qwen3,shell_game_rotate-0050,rotation,0,tools,Right,C,Left,0,DA,1,0,0,0,window / review,20,40,,,0
+qwen3,shell_game_rotate-0050,rotation,0,memory,Right,C,Left,0,DA,1,0,0,0,window / review,31,40,,,0
+qwen3,shell_game_rotate-0050,rotation,0,evolve,Right,C,Left,0,DF,0,0,0,0,window / window,34,78,track,edit-1,0
+qwen35,shell_game-0001,real,1,direct,Center,C,Right,0,,0,0,0,0,,12,130,,,0
+qwen35,shell_game-0001,real,1,tools,Center,A,Left,0,AA,2,0,0,0,cycle consistent / cycle consistent,12,130,,,0
+qwen35,shell_game-0001,real,1,memory,Center,C,Right,0,AC,2,1,0,0,cycle consistent / lost,34,130,,,0
+qwen35,shell_game-0001,real,1,evolve,Center,C,Right,0,AC,2,1,0,0,cycle consistent / lost,34,129,compose,composition,0
+qwen35,shell_game-0006,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,138,,,0
+qwen35,shell_game-0006,real,0,tools,Right,A,Right,1,AA,2,2,0,0,lost / lost,34,100,,,0
+qwen35,shell_game-0006,real,0,memory,Right,A,Right,1,AC,2,2,0,0,lost / lost,35,253,,,0
+qwen35,shell_game-0006,real,0,evolve,Right,A,Right,1,AC,2,2,0,0,lost / lost,35,253,compose,prior,0
+qwen35,shell_game-0007,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,137,,,0
+qwen35,shell_game-0007,real,0,tools,Left,A,Right,0,AC,2,2,0,0,lost / lost,34,137,,,0
+qwen35,shell_game-0007,real,0,memory,Left,C,Left,1,AC,2,2,0,0,lost / lost,35,207,,,0
+qwen35,shell_game-0007,real,0,evolve,Left,C,Left,1,AA,2,2,0,0,lost / lost,35,189,compose,edit-2,0
+qwen35,shell_game-0008,real,0,direct,Center,A,Right,0,,0,0,0,0,,12,147,,,0
+qwen35,shell_game-0008,real,0,tools,Center,C,Left,0,AA,2,2,0,0,lost / lost,34,147,,,0
+qwen35,shell_game-0008,real,0,memory,Center,A,Right,0,AC,2,2,0,0,lost / lost,34,269,,,0
+qwen35,shell_game-0008,real,0,evolve,Center,A,Right,0,AC,2,2,0,0,lost / lost,34,202,compose,edit-2,0
+qwen35,shell_game-0009,real,0,direct,Left,A,Right,0,,0,0,0,0,,12,144,,,0
+qwen35,shell_game-0009,real,0,tools,Left,A,Right,0,AC,2,2,0,0,lost / lost,34,144,,,0
+qwen35,shell_game-0009,real,0,memory,Left,A,Right,0,AC,2,2,0,0,lost / lost,34,263,,,0
+qwen35,shell_game-0009,real,0,evolve,Left,A,Right,0,AC,2,2,0,0,lost / lost,34,198,compose,edit-2,0
+qwen35,shell_game-0010,real,0,direct,Right,A,Right,1,,0,0,0,0,,12,134,,,0
+qwen35,shell_game-0010,real,0,tools,Right,C,Left,0,AC,2,2,0,0,lost / lost,34,134,,,0
+qwen35,shell_game-0010,real,0,memory,Right,C,Left,0,AC,2,2,0,0,lost / lost,34,244,,,0
+qwen35,shell_game-0010,real,0,evolve,Right,C,Left,0,AC,2,2,0,0,lost / lost,34,244,compose,prior,0
+qwen35,shell_game_rotate-0045,rotation,0,direct,Right,A,Right,1,,0,0,0,0,,12,43,,,0
+qwen35,shell_game_rotate-0045,rotation,0,tools,Right,A,Right,1,AC,2,1,0,0,lost / review,23,43,,,0
+qwen35,shell_game_rotate-0045,rotation,0,memory,Right,A,Right,1,AC,2,1,0,0,lost / review,34,43,,,0
+qwen35,shell_game_rotate-0045,rotation,0,evolve,Right,A,Right,1,AC,2,1,0,0,lost / review,33,43,compose,edit-2,0
+qwen35,shell_game_rotate-0046,rotation,0,direct,Right,A,Right,1,,0,0,0,0,,12,44,,,0
+qwen35,shell_game_rotate-0046,rotation,0,tools,Right,A,Right,1,AA,2,2,0,0,lost / lost,33,44,,,0
+qwen35,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,AA,2,2,0,0,lost / lost,34,80,,,0
+qwen35,shell_game_rotate-0046,rotation,0,evolve,Right,C,Left,0,AA,2,2,0,0,lost / lost,34,80,compose,prior,0
+qwen35,shell_game_rotate-0047,rotation,1,direct,Right,C,Right,1,,0,0,0,0,,12,40,,,0
+qwen35,shell_game_rotate-0047,rotation,1,tools,Right,C,Right,1,AC,2,1,0,0,lost / review,23,39,,,0
+qwen35,shell_game_rotate-0047,rotation,1,memory,Right,C,Right,1,AC,2,1,0,0,lost / review,35,39,,,0
+qwen35,shell_game_rotate-0047,rotation,1,evolve,Right,C,Right,1,CC,2,0,0,0,review / review,24,39,compose,edit-2,0
+qwen35,shell_game_rotate-0048,rotation,0,direct,Left,A,Center,0,,0,0,0,0,,12,43,,,0
+qwen35,shell_game_rotate-0048,rotation,0,tools,Left,B,Left,1,AA,2,0,0,0,review / review,12,43,,,0
+qwen35,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,AC,2,0,0,0,review / review,24,42,,,0
+qwen35,shell_game_rotate-0048,rotation,0,evolve,Left,C,Right,0,CC,2,0,0,0,review / review,24,42,compose,edit-2,0
+qwen35,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,,0,0,0,0,,12,44,,,0
+qwen35,shell_game_rotate-0049,rotation,0,tools,Left,A,Right,0,AA,2,2,0,0,lost / lost,33,30,,,0
+qwen35,shell_game_rotate-0049,rotation,0,memory,Left,C,Left,1,AA,2,2,0,0,lost / lost,34,30,,,0
+qwen35,shell_game_rotate-0049,rotation,0,evolve,Left,C,Left,1,AA,2,2,0,0,lost / lost,34,30,compose,edit-2,0
+qwen35,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,40,,,0
+qwen35,shell_game_rotate-0050,rotation,0,tools,Right,C,Left,0,CA,2,0,0,0,review / review,12,40,,,0
+qwen35,shell_game_rotate-0050,rotation,0,memory,Right,C,Left,0,CA,2,0,0,0,review / review,24,40,,,0
+qwen35,shell_game_rotate-0050,rotation,0,evolve,Right,C,Left,0,CA,2,0,0,0,review / review,24,40,compose,edit-1,0
+qwen4,shell_game-0001,real,1,direct,Center,A,Left,0,,0,0,0,0,,12,130,,,0
+qwen4,shell_game-0001,real,1,tools,Center,B,Center,1,CA,2,1,0,0,lost / cycle consistent,23,130,,,0
+qwen4,shell_game-0001,real,1,memory,Center,B,Center,1,CC,2,2,0,0,lost / lost,34,237,,,0
+qwen4,shell_game-0001,real,1,evolve,Center,A,Left,0,CA,2,1,0,0,lost / cycle consistent,34,129,track,composition,0
+qwen4,shell_game-0006,real,0,direct,Right,B,Left,0,,0,0,0,0,,12,138,,,0
+qwen4,shell_game-0006,real,0,tools,Right,B,Left,0,DC,1,1,0,0,window / lost,33,138,,,0
+qwen4,shell_game-0006,real,0,memory,Right,B,Left,0,DB,1,1,0,0,window / lost,34,253,,,0
+qwen4,shell_game-0006,real,0,evolve,Right,A,Right,1,CC,2,2,0,0,lost / lost,34,253,track,prior,0
+qwen4,shell_game-0007,real,0,direct,Left,C,Left,1,,0,0,0,0,,12,137,,,0
+qwen4,shell_game-0007,real,0,tools,Left,B,Center,0,AB,2,2,0,0,lost / lost,34,137,,,0
+qwen4,shell_game-0007,real,0,memory,Left,B,Center,0,DC,1,1,0,0,window / lost,34,185,,,0
+qwen4,shell_game-0007,real,0,evolve,Left,C,Left,1,AA,2,2,0,0,lost / lost,35,189,track,edit-2,0
+qwen4,shell_game-0008,real,0,direct,Center,C,Left,0,,0,0,0,0,,12,147,,,0
+qwen4,shell_game-0008,real,0,tools,Center,B,Center,1,CC,2,2,0,0,lost / lost,34,147,,,0
+qwen4,shell_game-0008,real,0,memory,Center,B,Center,1,CC,2,2,0,0,lost / lost,34,269,,,0
+qwen4,shell_game-0008,real,0,evolve,Center,B,Center,1,CA,2,2,0,0,lost / lost,34,202,track,edit-2,0
+qwen4,shell_game-0009,real,0,direct,Left,C,Center,0,,0,0,0,0,,12,144,,,0
+qwen4,shell_game-0009,real,0,tools,Left,B,Left,1,CC,2,2,0,0,lost / lost,34,144,,,0
+qwen4,shell_game-0009,real,0,memory,Left,B,Left,1,DC,1,1,0,0,window / lost,34,263,,,0
+qwen4,shell_game-0009,real,0,evolve,Left,B,Left,1,CA,2,2,0,0,lost / lost,34,198,track,edit-2,0
+qwen4,shell_game-0010,real,0,direct,Right,C,Left,0,,0,0,0,0,,12,134,,,0
+qwen4,shell_game-0010,real,0,tools,Right,A,Right,1,CC,2,2,0,0,lost / lost,34,134,,,0
+qwen4,shell_game-0010,real,0,memory,Right,B,Center,0,DC,1,1,0,0,window / lost,34,244,,,0
+qwen4,shell_game-0010,real,0,evolve,Right,C,Left,0,CA,2,2,0,0,lost / lost,34,244,track,prior,0
+qwen4,shell_game_rotate-0045,rotation,0,direct,Right,A,Right,1,,0,0,0,0,,12,43,,,0
+qwen4,shell_game_rotate-0045,rotation,0,tools,Right,B,Left,0,DD,0,0,1,0,window / window,21,43,,,0
+qwen4,shell_game_rotate-0045,rotation,0,memory,Right,B,Left,0,AC,2,1,0,0,lost / review,34,43,,,0
+qwen4,shell_game_rotate-0045,rotation,0,evolve,Right,B,Left,0,CA,2,2,0,0,lost / lost,35,59,track,edit-2,0
+qwen4,shell_game_rotate-0046,rotation,0,direct,Right,A,Right,1,,0,0,0,0,,12,44,,,0
+qwen4,shell_game_rotate-0046,rotation,0,tools,Right,B,Center,0,DD,0,0,1,0,window / window,22,44,,,0
+qwen4,shell_game_rotate-0046,rotation,0,memory,Right,B,Center,0,CC,2,2,0,0,lost / lost,34,80,,,0
+qwen4,shell_game_rotate-0046,rotation,0,evolve,Right,B,Center,0,CB,2,2,0,0,lost / lost,33,80,track,prior,0
+qwen4,shell_game_rotate-0047,rotation,1,direct,Right,A,Left,0,,0,0,0,0,,12,40,,,0
+qwen4,shell_game_rotate-0047,rotation,1,tools,Right,B,Center,0,DD,0,0,1,0,window / window,22,40,,,0
+qwen4,shell_game_rotate-0047,rotation,1,memory,Right,B,Center,0,FB,1,1,0,0,window / lost,31,72,,,0
+qwen4,shell_game_rotate-0047,rotation,1,evolve,Right,B,Center,0,EB,1,1,0,0,window / lost,35,54,track,edit-2,0
+qwen4,shell_game_rotate-0048,rotation,0,direct,Left,A,Center,0,,0,0,0,0,,12,43,,,0
+qwen4,shell_game_rotate-0048,rotation,0,tools,Left,B,Left,1,AA,2,0,0,0,review / review,12,43,,,0
+qwen4,shell_game_rotate-0048,rotation,0,memory,Left,B,Left,1,CC,2,0,0,0,review / review,24,42,,,0
+qwen4,shell_game_rotate-0048,rotation,0,evolve,Left,B,Left,1,CC,2,0,0,0,review / review,24,42,track,edit-2,0
+qwen4,shell_game_rotate-0049,rotation,0,direct,Left,A,Right,0,,0,0,0,0,,12,44,,,0
+qwen4,shell_game_rotate-0049,rotation,0,tools,Left,B,Center,0,DD,0,0,1,0,window / window,22,44,,,0
+qwen4,shell_game_rotate-0049,rotation,0,memory,Left,B,Center,0,CC,2,2,0,0,lost / lost,35,27,,,0
+qwen4,shell_game_rotate-0049,rotation,0,evolve,Left,B,Center,0,CA,2,2,0,0,lost / lost,35,27,track,edit-2,0
+qwen4,shell_game_rotate-0050,rotation,0,direct,Right,B,Center,0,,0,0,0,0,,12,40,,,0
+qwen4,shell_game_rotate-0050,rotation,0,tools,Right,A,Right,1,DD,0,0,1,0,window / window,20,40,,,0
+qwen4,shell_game_rotate-0050,rotation,0,memory,Right,B,Center,0,AA,2,0,0,0,review / review,24,40,,,0
+qwen4,shell_game_rotate-0050,rotation,0,evolve,Right,B,Center,0,FA,1,0,0,0,window / review,31,40,track,edit-1,0
+smol,shell_game-0001,real,1,direct,Center,C,Right,0,,0,0,0,0,,12,130,,,0
+smol,shell_game-0001,real,1,tools,Center,C,Right,0,CA,2,1,0,0,lost / cycle consistent,23,130,,,0
+smol,shell_game-0001,real,1,memory,Center,C,Right,0,CA,2,1,0,0,lost / cycle consistent,34,130,,,0
+smol,shell_game-0001,real,1,evolve,Center,C,Right,0,CA,2,1,0,0,lost / cycle consistent,34,129,base,composition,0
+smol,shell_game-0006,real,0,direct,Right,C,Center,0,,0,0,0,0,,12,138,,,0
+smol,shell_game-0006,real,0,tools,Right,C,Center,0,CA,2,2,0,0,lost / lost,34,138,,,0
+smol,shell_game-0006,real,0,memory,Right,C,Center,0,CA,2,2,0,0,lost / lost,35,158,,,0
+smol,shell_game-0006,real,0,evolve,Right,C,Center,0,CA,2,2,0,0,lost / lost,35,158,base,prior,0
+smol,shell_game-0007,real,0,direct,Left,C,Left,1,,0,0,0,0,,12,137,,,0
+smol,shell_game-0007,real,0,tools,Left,C,Left,1,CA,2,2,0,0,lost / lost,34,137,,,0
+smol,shell_game-0007,real,0,memory,Left,C,Left,1,CA,2,2,0,0,lost / lost,34,207,,,0
+smol,shell_game-0007,real,0,evolve,Left,C,Left,1,CA,2,2,0,0,lost / lost,34,189,base,edit-2,0
+smol,shell_game-0008,real,0,direct,Center,C,Left,0,,0,0,0,0,,12,147,,,0
+smol,shell_game-0008,real,0,tools,Center,C,Left,0,CA,2,2,0,0,lost / lost,34,147,,,0
+smol,shell_game-0008,real,0,memory,Center,C,Left,0,CA,2,2,0,0,lost / lost,34,269,,,0
+smol,shell_game-0008,real,0,evolve,Center,C,Left,0,CA,2,2,0,0,lost / lost,34,202,base,edit-2,0
+smol,shell_game-0009,real,0,direct,Left,C,Center,0,,0,0,0,0,,12,144,,,0
+smol,shell_game-0009,real,0,tools,Left,C,Center,0,CA,2,2,0,0,lost / lost,34,144,,,0
+smol,shell_game-0009,real,0,memory,Left,C,Center,0,CA,2,2,0,0,lost / lost,34,263,,,0
+smol,shell_game-0009,real,0,evolve,Left,C,Center,0,CA,2,2,0,0,lost / lost,34,198,base,edit-2,0
+smol,shell_game-0010,real,0,direct,Right,C,Left,0,,0,0,0,0,,12,134,,,0
+smol,shell_game-0010,real,0,tools,Right,C,Left,0,CA,2,2,0,0,lost / lost,34,134,,,0
+smol,shell_game-0010,real,0,memory,Right,C,Left,0,CA,2,2,0,0,lost / lost,34,244,,,0
+smol,shell_game-0010,real,0,evolve,Right,C,Left,0,CA,2,2,0,0,lost / lost,34,244,base,prior,0
+smol,shell_game_rotate-0045,rotation,0,direct,Right,C,Center,0,,0,0,0,0,,12,43,,,0
+smol,shell_game_rotate-0045,rotation,0,tools,Right,C,Center,0,CA,2,2,0,0,lost / lost,33,43,,,0
+smol,shell_game_rotate-0045,rotation,0,memory,Right,C,Center,0,CA,2,2,0,0,lost / lost,35,57,,,0
+smol,shell_game_rotate-0045,rotation,0,evolve,Right,C,Center,0,CA,2,2,0,0,lost / lost,35,59,base,edit-2,0
+smol,shell_game_rotate-0046,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,44,,,0
+smol,shell_game_rotate-0046,rotation,0,tools,Right,C,Left,0,CA,2,2,0,0,lost / lost,33,44,,,0
+smol,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,CA,2,2,0,0,lost / lost,34,80,,,0
+smol,shell_game_rotate-0046,rotation,0,evolve,Right,C,Left,0,CA,2,2,0,0,lost / lost,34,80,base,prior,0
+smol,shell_game_rotate-0047,rotation,1,direct,Right,C,Right,1,,0,0,0,0,,12,40,,,0
+smol,shell_game_rotate-0047,rotation,1,tools,Right,C,Right,1,CC,2,0,0,0,review / review,12,40,,,0
+smol,shell_game_rotate-0047,rotation,1,memory,Right,C,Right,1,CC,2,0,0,0,review / review,24,39,,,0
+smol,shell_game_rotate-0047,rotation,1,evolve,Right,C,Right,1,CC,2,0,0,0,review / review,24,39,base,edit-2,0
+smol,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,,0,0,0,0,,12,43,,,0
+smol,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,CC,2,0,0,0,review / review,12,43,,,0
+smol,shell_game_rotate-0048,rotation,0,memory,Left,C,Right,0,CC,2,0,0,0,review / review,24,42,,,0
+smol,shell_game_rotate-0048,rotation,0,evolve,Left,C,Right,0,CC,2,0,0,0,review / review,24,42,base,edit-2,0
+smol,shell_game_rotate-0049,rotation,0,direct,Left,C,Left,1,,0,0,0,0,,12,44,,,0
+smol,shell_game_rotate-0049,rotation,0,tools,Left,C,Left,1,CA,2,2,0,0,lost / lost,34,27,,,0
+smol,shell_game_rotate-0049,rotation,0,memory,Left,C,Left,1,CA,2,2,0,0,lost / lost,35,27,,,0
+smol,shell_game_rotate-0049,rotation,0,evolve,Left,C,Left,1,CA,2,2,0,0,lost / lost,35,27,base,edit-2,0
+smol,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,40,,,0
+smol,shell_game_rotate-0050,rotation,0,tools,Right,C,Left,0,CA,2,0,0,0,review / review,12,40,,,0
+smol,shell_game_rotate-0050,rotation,0,memory,Right,C,Left,0,CA,2,0,0,0,review / review,24,40,,,0
+smol,shell_game_rotate-0050,rotation,0,evolve,Right,C,Left,0,CA,2,0,0,0,review / review,24,40,base,edit-1,0
+muse,shell_game-0001,real,1,direct,Center,C,Right,0,,0,0,0,0,,12,130,,,0
+muse,shell_game-0001,real,1,tools,Center,C,Right,0,AA,2,0,0,0,cycle consistent / cycle consistent,12,130,,,0
+muse,shell_game-0001,real,1,memory,Center,C,Right,0,AA,2,0,0,0,cycle consistent / cycle consistent,24,130,,,0
+muse,shell_game-0001,real,1,evolve,Center,C,Right,0,AA,2,0,0,0,cycle consistent / cycle consistent,24,129,base,composition,0
+muse,shell_game-0006,real,0,direct,Right,B,Left,0,,0,0,0,0,,12,138,,,0
+muse,shell_game-0006,real,0,tools,Right,B,Left,0,AA,2,2,0,0,lost / lost,34,100,,,0
+muse,shell_game-0006,real,0,memory,Right,B,Left,0,AA,2,2,0,0,lost / lost,36,100,,,0
+muse,shell_game-0006,real,0,evolve,Right,B,Left,0,AA,2,2,0,0,lost / lost,36,100,base,prior,0
+muse,shell_game-0007,real,0,direct,Left,C,Left,1,,0,0,0,0,,12,137,,,0
+muse,shell_game-0007,real,0,tools,Left,C,Left,1,AA,2,2,0,0,lost / lost,34,137,,,0
+muse,shell_game-0007,real,0,memory,Left,C,Left,1,AA,2,2,0,0,lost / lost,35,207,,,0
+muse,shell_game-0007,real,0,evolve,Left,C,Left,1,AA,2,2,0,0,lost / lost,35,189,base,edit-2,0
+muse,shell_game-0008,real,0,direct,Center,C,Left,0,,0,0,0,0,,12,147,,,0
+muse,shell_game-0008,real,0,tools,Center,C,Left,0,AA,2,2,0,0,lost / lost,34,147,,,0
+muse,shell_game-0008,real,0,memory,Center,C,Left,0,AA,2,2,0,0,lost / lost,34,269,,,0
+muse,shell_game-0008,real,0,evolve,Center,C,Left,0,AA,2,2,0,0,lost / lost,34,202,base,edit-2,0
+muse,shell_game-0009,real,0,direct,Left,B,Left,1,,0,0,0,0,,12,144,,,0
+muse,shell_game-0009,real,0,tools,Left,B,Left,1,AA,2,2,0,0,lost / lost,34,144,,,0
+muse,shell_game-0009,real,0,memory,Left,B,Left,1,AA,2,2,0,0,lost / lost,34,263,,,0
+muse,shell_game-0009,real,0,evolve,Left,B,Left,1,AA,2,2,0,0,lost / lost,34,198,base,edit-2,0
+muse,shell_game-0010,real,0,direct,Right,C,Left,0,,0,0,0,0,,12,134,,,0
+muse,shell_game-0010,real,0,tools,Right,C,Left,0,AA,2,2,0,0,lost / lost,34,134,,,0
+muse,shell_game-0010,real,0,memory,Right,C,Left,0,AA,2,2,0,0,lost / lost,34,244,,,0
+muse,shell_game-0010,real,0,evolve,Right,C,Left,0,AA,2,2,0,0,lost / lost,34,244,base,prior,0
+muse,shell_game_rotate-0045,rotation,0,direct,Right,B,Left,0,,0,0,0,0,,12,43,,,0
+muse,shell_game_rotate-0045,rotation,0,tools,Right,C,Center,0,AA,2,2,0,0,lost / lost,34,43,,,0
+muse,shell_game_rotate-0045,rotation,0,memory,Right,B,Left,0,AA,2,2,0,0,lost / lost,35,57,,,0
+muse,shell_game_rotate-0045,rotation,0,evolve,Right,B,Left,0,AA,2,2,0,0,lost / lost,34,59,base,edit-2,0
+muse,shell_game_rotate-0046,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,44,,,0
+muse,shell_game_rotate-0046,rotation,0,tools,Right,C,Left,0,AA,2,2,0,0,lost / lost,33,44,,,0
+muse,shell_game_rotate-0046,rotation,0,memory,Right,C,Left,0,AA,2,2,0,0,lost / lost,34,80,,,0
+muse,shell_game_rotate-0046,rotation,0,evolve,Right,C,Left,0,AA,2,2,0,0,lost / lost,34,80,base,prior,0
+muse,shell_game_rotate-0047,rotation,1,direct,Right,C,Right,1,,0,0,0,0,,12,40,,,0
+muse,shell_game_rotate-0047,rotation,1,tools,Right,C,Right,1,AA,2,2,0,0,lost / lost,34,39,,,0
+muse,shell_game_rotate-0047,rotation,1,memory,Right,B,Center,0,AA,2,2,0,0,lost / lost,34,71,,,0
+muse,shell_game_rotate-0047,rotation,1,evolve,Right,B,Center,0,AA,2,2,0,0,lost / lost,34,54,base,edit-2,0
+muse,shell_game_rotate-0048,rotation,0,direct,Left,C,Right,0,,0,0,0,0,,12,43,,,0
+muse,shell_game_rotate-0048,rotation,0,tools,Left,C,Right,0,BB,2,2,0,0,lost / lost,34,42,,,0
+muse,shell_game_rotate-0048,rotation,0,memory,Left,B,Left,1,AA,2,0,0,0,review / review,24,42,,,0
+muse,shell_game_rotate-0048,rotation,0,evolve,Left,B,Left,1,BB,2,2,0,0,lost / lost,33,31,base,edit-2,0
+muse,shell_game_rotate-0049,rotation,0,direct,Left,C,Left,1,,0,0,0,0,,12,44,,,0
+muse,shell_game_rotate-0049,rotation,0,tools,Left,C,Left,1,AA,2,2,0,0,lost / lost,33,30,,,0
+muse,shell_game_rotate-0049,rotation,0,memory,Left,C,Left,1,AA,2,2,0,0,lost / lost,34,30,,,0
+muse,shell_game_rotate-0049,rotation,0,evolve,Left,C,Left,1,AA,2,2,0,0,lost / lost,34,30,base,edit-2,0
+muse,shell_game_rotate-0050,rotation,0,direct,Right,C,Left,0,,0,0,0,0,,12,40,,,0
+muse,shell_game_rotate-0050,rotation,0,tools,Right,C,Left,0,AA,2,0,0,0,review / review,12,40,,,0
+muse,shell_game_rotate-0050,rotation,0,memory,Right,C,Left,0,BB,2,2,0,0,lost / lost,34,72,,,0
+muse,shell_game_rotate-0050,rotation,0,evolve,Right,C,Left,0,AA,2,0,0,0,review / review,24,40,base,edit-1,0

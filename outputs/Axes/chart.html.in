@@ -1,0 +1,82 @@
+<section class="chart" id="dashboard" aria-labelledby="dashboard-title">
+<div class="eyebrow">Interactive results · 160 matched recordings</div>
+<h2 id="dashboard-title">Compare both axes on the same objects</h2>
+<p>Choose a question and a rule for scoring it. Each label opens the corresponding prompts and video frames. All counts use the same recordings.</p>
+<div class="controls">
+<label>Question<select id="kind">
+<option value="direction">Name the direction</option>
+<option value="endpoint">Choose first or last</option>
+<option value="axis">Name the axis</option>
+<option value="lookup">Select the printed number</option>
+<option value="sign">Read the sign</option>
+<option value="opposite">Choose the opposite endpoint</option>
+<option value="rename">Choose start or end</option>
+<option value="rephrase_dir">Direction, rephrased</option>
+<option value="rephrase_end">Endpoint, rephrased</option>
+</select></label>
+<label>Evidence<select id="group"></select></label>
+<label>Scoring rule<select id="scoring">
+<option value="strict">All four correct</option>
+<option value="individual">Individual answers</option>
+<option value="joint">All eight across both axes</option>
+<option value="strict_B">All four, B wins ties</option>
+<option value="swap">Answer changes on option swap</option>
+<option value="shift">Preference moves correctly</option>
+</select></label>
+</div>
+<p id="chartNote" class="chartNote"></p>
+<div id="legend" class="legend"></div>
+<div id="plot" aria-live="polite"></div>
+<p id="chartTail" class="chartNote"></p>
+<noscript>Enable JavaScript for the interactive chart or open <a href="results.csv">the complete table</a>.</noscript>
+</section>
+<script id="chart-data" type="application/json">@@PLOT_DATA@@</script>
+<script>
+'use strict';
+const ui=k=>document.getElementById(k),D=JSON.parse(ui('chart-data').textContent);
+const labels={image:'Frames alone',xy:'Both numbers · x first',yx:'Both numbers · y first',single:'One number',explicit:'Both signs explained',bare:'One number · no legend',polarity:'Sign in words',word_gloss:'Direction + legend',word:'Direction in words',positions:'Endpoint positions'};
+for(const xy of ['xy','yx'])for(const [part,label]of [['other','flip other'],['target','flip requested'],['both','flip both']])labels[xy+'_'+part]=xy[0]+' first · '+label;
+for(const s of ['xy','yx','bare','word','polarity','single','positions'])labels['text_'+s]='Text · '+labels[s];
+const groupLabels={main:'Visual · accurate cues',conflict:'Visual · altered sign',text:'Text only',all:'All conditions'};
+const classify=a=>a.startsWith('text_')?'text':/_(target|other|both)$/.test(a)?'conflict':'main';
+function groups(want){
+  const valid=new Set(D.plan[ui('kind').value].map(classify));
+  const field=ui('group');field.replaceChildren();
+  for(const [k,s]of Object.entries(groupLabels))if(valid.has(k)||k==='all')field.add(new Option(s,k));
+  field.value=valid.has(want)||want==='all'?want:'main';
+}
+function point(t,a,x,m){
+  const r=D.scores[t+'.'+a],s=r[x];
+  if(m==='joint')return [r.both,160];
+  if(m==='individual')return [s.correct,640];
+  if(m==='swap')return [s.swap_changes,320];
+  if(m==='shift')return [s.all_positive,160];
+  return [s[m],160];
+}
+function linked(x,t,a){
+  const options=D.plan[t];
+  const ref=a==='xy'?(options.includes('single')?'single':options.find(y=>y!=='xy')):'xy';
+  const before=options.includes(ref)?ref:options.find(y=>y!==a);
+  return 'Explore.html#A001-'+x+'-'+t+'.'+before+'-'+t+'.'+a+'-0-8-0';
+}
+function bar(x,t,a,m){
+  const [v,n]=point(t,a,x,m),p=100*v/n;
+  const lab=x==='x'?'Horizontal':'Vertical';
+  const title=(m==='joint'||(m==='shift'&&['lookup','axis'].includes(t))?'Both axes':lab)+' · '+v+' of '+n+' ('+p.toFixed(1)+'%)';
+  return '<a class="bar '+x+'" title="'+title+'" aria-label="'+labels[a]+', '+title+'" href="'+linked(x,t,a)+'"><span class="track"><i style="width:'+p+'%"></i></span><strong>'+v+'<small> / '+n+'</small></strong></a>';
+}
+function chart(){
+  const t=ui('kind').value,g=ui('group').value,m=ui('scoring').value;
+  const axes=['axis','lookup'].includes(t);
+  const pair=m==='joint'||(m==='shift'&&axes);
+  const names={strict:'A recording passes when all four answers are correct. In a tie A wins.',strict_B:'The same four answers are scored with B winning an exact tie.',individual:'Each recording gives four answers per axis. A fixed letter gets half right.',joint:'All eight answers must be right for the same recording, including both requested axes.',swap:'How often swapping A and B changes the selected meaning. There are two playback pairs per recording. Lower is better.',shift:axes?'The preference must shift toward the vertical field when it is requested, in both orders and both playbacks. This can happen without changing the answer.':'The preference must move toward the required meaning under reversal in both option orders. This can happen without a correct final answer.'};
+  ui('chartNote').textContent=names[m];
+  ui('legend').innerHTML='<span>Evidence</span>'+(pair?'<strong>Both axes together</strong>':'<strong>Horizontal · x</strong><strong>Vertical · y</strong>');
+  ui('legend').className='legend'+(pair?' together':'');
+  const arms=D.plan[t].filter(a=>g==='all'||classify(a)===g);
+  ui('plot').innerHTML=arms.map(a=>'<div class="line'+(pair?' together':'')+'"><a class="name" href="'+linked('y',t,a)+'">'+labels[a]+'</a>'+bar('x',t,a,m)+(pair?'':bar('y',t,a,m))+'</div>').join('');
+  ui('chartTail').textContent=arms.length+' conditions · '+(g==='text'?'Identical text can repeat across recordings. See the distinct input counts.':g==='conflict'?'Altered measurements are scored against the original movement.':'The two axes come from the same 160 recordings. Direction-word trials provide the direction directly.');
+}
+ui('kind').onchange=()=>{groups(ui('group').value);chart()};ui('group').onchange=chart;ui('scoring').onchange=chart;
+groups('main');chart();
+</script>

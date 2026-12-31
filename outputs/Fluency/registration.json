@@ -1,0 +1,25 @@
+{
+ "plan": {
+  "utc": "2026-12-30T20:04:59.126527+00:00",
+  "hashes": {
+   "development.json": "d399580f488af0e4eac99cee4adf944dead10cf49924c9ff7b5134a907e5515c",
+   "preflight.json": "dfca674c8675d1bc96858f1000d96778ff52bfd72a191cdc75aa533b204ee989",
+   "robust/development.json": "5bd4fd87eb6f2ca9c5b32a6800ff48757e349a25208ae9e09ed44ec8547c5c51",
+   "robust/protocol.md": "caab1568e5eb15ccc626dac5c31c1ef9db9ed928012e24f36f25ca6a008d86ad",
+   "interpretation.md": "ce5b2cf2daffa4a1f75cd0f2d2dd992da542a741e393e93fa27201aeede405bf",
+   "robust/measure.py": "af3f027b868529fa3fd54829a62303de05a76ab2d17d378b444fdbc69b5bd5f9",
+   "robust/lock.py": "65c2bab57ebf9ccf2ef73ccb94a648abee7d80eae5b9b1097cb9b2a08be7ed3c"
+  }
+ },
+ "prior_to_test": {
+  "utc": "2026-12-30T20:06:52.921692+00:00",
+  "hashes": {
+   "robust/preflight.json": "e0614d25833fb4ae16a5161ccaa6d844c1b71a6881fbda68de17cf9eaec99f1a",
+   "robust/selection.json": "46b75de996b110e98f6fe1652aaa4ef4fd032bff1353dd3003f469b652f269ed",
+   "robust/dev_receipt.json": "1cf32818bb28ab6b44d40cf9fe70a26f45c0d36c0f79e6fbeb47fc9f64894c4e",
+   "robust/dev_scores.csv": "7e0fe675ea225e26e9ec53bb52c9f9d8359b06dbd419adacfaba519967307bcd",
+   "selection.json": "180e71eaad1c4650d403091557419c81670359bbab45227653c0188884e023f8",
+   "dev_receipt.json": "4aad694409766d13ce1ee1fbccfd7c286c23c3f93a1d9428cd87df3b7fa6884a"
+  }
+ }
+}
