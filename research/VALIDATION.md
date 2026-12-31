@@ -196,9 +196,3 @@ The table has 146 comparisons across 38 measured entries. E20 has a status recor
 ## Checking this edition
 
 Run `python -B research/audit.py check` from the repository root using Python 3.10 or newer. The portable checker reads saved decisions without making model calls. The original archive had an additional full-file audit. See [the storage guide](../evidence/LOCAL.md) for the differences and [the comparison table](../evidence/comparisons.csv) for individual counts. Original release checks involving withheld files use the recorded digests only.
-## Checking this edition
-
-Run `python -B research/audit.py check` from the repository root using Python 3.10 or newer. The portable checker reads saved decisions without making model calls. The original archive had an additional full-file audit. See [the storage guide](../evidence/LOCAL.md) for the differences and [the comparison table](../evidence/comparisons.csv) for individual counts. Original release checks involving withheld files use the recorded digests only.
-## Checking this edition
-
-Run `python -B research/audit.py check` from the repository root using Python 3.10 or newer. The portable checker reads saved decisions without making model calls. The original archive had an additional full-file audit. See [the storage guide](../evidence/LOCAL.md) for the differences and [the comparison table](../evidence/comparisons.csv) for individual counts. Original release checks involving withheld files use the recorded digests only.

@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>What happened first? · Question browser</title>
+<style>
+:root{--ink:#152f42;--muted:#496072;--sea:#006b64;--deep:#064e4c;--mint:#e5f4ef;--gold:#8d391b;--peach:#fff1e8;--line:#d2dfe2;--paper:#fff;--bg:#f3f7f7;--sky:#235f80}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.53 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}p+p{margin-top:.65em}
+h1{font:700 clamp(26px,3vw,36px)/1.16 Georgia,serif;letter-spacing:-.025em}
+h2{font:700 clamp(24px,2.25vw,31px)/1.24 Georgia,serif;margin:14px 0 12px}
+h3{font-size:17px;line-height:1.35;margin:20px 0 9px}
+a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit}
+button,select{cursor:pointer}
+:focus-visible{outline:3px solid #327ba8;outline-offset:3px}
+button{background:var(--paper);font-size:14px;font-weight:600;border:1px solid #bdcfd0;border-radius:7px;padding:8px 13px}
+button:hover:not(:disabled){border-color:var(--sea);color:var(--deep);background:#effaf6}
+button:disabled{cursor:default;opacity:.4}
+button.primary{background:var(--sea);border-color:var(--sea);color:white}
+button.primary:hover:not(:disabled){background:var(--deep);color:white}
+button.plain{background:none;border:0;padding:5px 1px;text-decoration:underline;text-underline-offset:3px;color:var(--sea)}
+input,select{padding:10px 11px;border:1px solid #b6c8cd;border-radius:6px;min-width:0;width:100%;font-size:15px;background:#fff}
+.shell{max-width:1400px;margin:auto;padding:0 clamp(16px,4vw,62px)}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .shell,.row,.shortcuts,.links,.metadata,.wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header .shell,.row{justify-content:space-between}
+header .shell{padding-block:19px}
+header .menu{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.kicker{font-size:11.6px;font-weight:750;letter-spacing:.11em;text-transform:uppercase;color:var(--sea)}
+.meta,.small,figcaption{font-size:14px;color:var(--muted)}
+.small{font-size:13px}
+.intro{font-size:15px;color:var(--muted);margin:20px 0 10px}
+.shortcuts{margin:10px 0 22px;gap:8px}
+.shortcuts .kicker{margin-right:4px}
+.shortcuts button{padding:6px 11px;font-size:13.5px}
+main{display:grid;grid-template-columns:minmax(285px,338px) minmax(0,1fr);gap:23px;align-items:start}
+aside,article{background:#fff;border:1px solid var(--line);border-radius:11px;min-width:0}
+aside{overflow:hidden}
+.filters{padding:16px 16px 11px}
+.filters .tip{display:block;font-size:13px;font-weight:650;margin:10px 0 4px}
+.filters .row{margin-top:10px}
+#results{max-height:54vh;min-height:148px;overflow:auto;border-block:1px solid var(--line)}
+.hit{width:100%;display:block;text-align:left;border:none;border-radius:0;font-weight:400;padding:10px 16px 12px;border-bottom:1px solid var(--line)}
+.hit:last-child{border-bottom:0}
+.hit:focus-visible{outline-offset:-4px}
+.hit[aria-current=true]{background:var(--mint);box-shadow:inset 4px 0 var(--sea)}
+.hit .eyeline{font-weight:700;color:var(--sea);font-size:12px}
+.hit .snippet{margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;line-height:1.4}
+.pager{padding:12px 14px}
+.pager button{padding:4px 9px}
+article{padding:clamp(18px,2.7vw,34px)}
+.meta{font-size:14px}
+.metadata{gap:6px 14px;margin-bottom:17px}
+.metadata span{font-size:13px;color:var(--muted)}
+.hint,.notice{color:var(--muted);font-size:14px;margin-top:9px}
+.notice{border-left:3px solid #d0a17e;padding:8px 12px;background:#fdf7f3;color:#7f381d}
+.rule{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0 5px}
+.rule strong{font-size:14px}
+.compare{margin:10px 0;font-weight:650}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}
+th,td{padding:9px 10px;border-bottom:1px solid #dbe6e6;vertical-align:top}
+th{font-weight:700;font-size:13px;line-height:1.2;color:#245055;background:var(--bg);white-space:nowrap}
+td{min-width:54px;line-height:1.38}
+td:first-child,th:first-child{font-weight:650;padding-left:9px}
+.evt td:nth-child(2){min-width:150px}
+.evt td:last-child,.evt th:last-child{padding-right:13px}
+.evt td:nth-child(n+3){text-align:right}
+.winner{background:var(--mint);color:var(--deep)}
+.skipped{color:#6c7281}
+.good{color:#086456;font-weight:650}
+.miss{color:#8e3513;font-weight:650}
+.definitions{font-size:13px;color:var(--muted);margin:10px 0 13px}
+.ask{padding:18px 0;border-bottom:1px solid var(--line)}
+.outcome{margin:16px 0 3px;background:var(--mint);border-left:4px solid var(--sea);padding:14px 18px}
+.outcome h3{margin:0 0 5px}
+.outcome p{font-size:15px}
+.outcome.warn{border-left-color:var(--gold);background:var(--peach)}
+.plaintext{white-space:pre-line;overflow-wrap:anywhere}
+pre{background:#f7f9fa;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 Consolas,monospace;padding:12px 16px}
+figcaption{margin-top:6px}
+.pics{display:flex;gap:8px;margin-top:18px;justify-content:flex-start}
+.pics img{display:block;max-width:31%;object-fit:contain;min-width:0}
+.pics.four img{max-width:23%}
+details{margin-top:14px}
+summary{cursor:pointer;font-size:14px;color:var(--sea);font-weight:650}
+details p{font-size:14px;overflow-wrap:anywhere;margin-top:9px}
+.foot{border-top:1px solid var(--line);margin-top:19px;padding-top:15px}
+.links{font-size:14px;gap:8px 20px}
+.empty{padding:25px 18px;font-size:14px;color:var(--muted)}
+footer{padding:21px 0 36px;font-size:13px;color:var(--muted)}
+@media(max-width:835px){main{grid-template-columns:minmax(0,1fr);gap:14px}.filters{padding:13px 15px 7px}#results{max-height:160px;min-height:0}.pager{padding:8px 14px}article{scroll-margin-top:8px}.shortcuts{margin-bottom:15px}.filters .tip{margin-top:4px}.intro{margin-top:14px}.filters select,.filters input{padding:7px 8px}}
+@media print{body,header{background:white}.shell{padding:0}.menu,.intro,.shortcuts,aside,.rule,.pager,button,footer{display:none !important}main{display:block}article{border:none}.scroll{overflow:visible}tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="shell"><div><div class="kicker">Video reasoning · Question browser</div><h1>What happened first?</h1></div>
+<nav class="menu"><a href="../paper/main.pdf">Read the paper</a><a href="../research/BROWSE.html">Research log</a><a href="questions.csv" download>Question CSV</a></nav></div></header>
+<div class="shell">
+<p class="intro">Explore the saved tasks from 39 studies. Try a comparison before revealing its key. The browser works offline and saves no answers.</p>
+<div class="shortcuts" id="tour"><span class="kicker">Try a case</span></div>
+<main>
+<aside aria-label="Find a question">
+<div class="filters">
+<label for="query" class="tip">Search by question, source or ID</label>
+<input type="search" id="query" placeholder="Try F007 or Semaphore" autocomplete="off">
+<label for="study" class="tip">Study</label>
+<select id="study"><option value="">All 39 studies</option></select>
+<div class="row"><span class="small" id="total" aria-live="polite"></span><button type="button" class="plain" id="reset">Clear filters</button></div>
+</div>
+<div id="results" aria-label="Matching records"></div>
+<div class="row pager"><button type="button" id="prev">Previous</button><span id="page" class="small"></span><button type="button" id="next">Next</button></div>
+</aside>
+<article id="detail" tabindex="-1" aria-label="Current question"><noscript>To use this local browser, open the HTML in a browser with JavaScript enabled. The question CSV is also readable directly.</noscript></article>
+</main>
+<footer>A row can be a repeated question, an alternative presentation or a check of the software. The counts above are not independent observations. See the <a href="QUESTIONS.md">field guide</a> for how to count each study. Keep the extracted repository together so the links to the paper, synthetic examples and original result files work.</footer>
+</div>
+<script id="data" type="application/json">@@STUDY_DATA@@</script>
+<script>
+"use strict";
+const D=JSON.parse(document.getElementById("data").textContent), {studies,pool,rows,cols,scored}=D;
+const $=id=>document.getElementById(id);
+const query=$('query'),study=$('study'),results=$('results'),detail=$('detail');
+const number=n=>n.toLocaleString('en-US'), limit=16;
+function node(tag,text,cls,par){
+ const x=document.createElement(tag);
+ if(text!==undefined&&text!==null)x.textContent=text;
+ if(cls)x.className=cls;
+ if(par)par.append(x);
+ return x;
+}
+function button(parent,label,action,style=''){
+ const b=node('button',label,style,parent);b.type='button';b.addEventListener('click',action);return b;
+}
+function anchor(parent,label,path){
+ const a=node('a',label,'',parent);
+ a.href='../'+path.split('/').map(s=>encodeURIComponent(s)).join('/');
+ return a;
+}
+const read=(i,j)=>pool[rows[i][j]];
+function record(i){return Object.fromEntries(cols.map((s,j)=>[s,read(i,j)]))}
+const asText=s=>s.replaceAll('\\n','\n').replaceAll('**','');
+const entries=new Map(), searches=pool.map(x=>x.toLowerCase());
+const keyed=(a,b,c)=>[a,b,c].join('|');
+for(let i=0;i<rows.length;i++)entries.set(keyed(read(i,0),read(i,1),read(i,4)),i);
+for(const [id,[title]] of Object.entries(studies)){
+ let op=node('option',id+' · '+title,'',study);op.value=id;
+}
+const examples=[
+ ['Find the word','E01','M01','word'],['Red or blue?','E03','T01-0','motion'],['The plug','E28','v09x','published'],
+ ['First or last?','E38','O001','forward/short/start/max'],['A lucky answer','E39','F007','forward/short/start/max'],
+ ['A failed rule','E39','F001','forward/short/start/max'],['A cut-off reply','E39','F002','forward/alternate/start/max']];
+let matches=[], offset=0, selected=-1;
+function openCase(s,k,v,move=true){
+ const i=entries.get(keyed(s,k,v));
+ if(i===undefined)return;
+ study.value=s;query.value=k;filter(i,move);
+}
+for(const [label,...path]of examples)button($('tour'),label,()=>openCase(...path));
+function filter(choose,move=false){
+ const parts=query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ matches=[];
+ for(let i=0;i<rows.length;i++){
+  const r=rows[i];
+  if(study.value && read(i,0)!==study.value)continue;
+  if(parts.every(term=>[0,1,2,3,4,6,7].some(j=>searches[r[j]].includes(term))))matches.push(i);
+ }
+ selected=matches.includes(choose)?choose:matches[0]??-1;
+ offset=Math.max(0,Math.floor(matches.indexOf(selected)/limit)*limit);
+ list();show(move);
+}
+function list(){
+ $('total').textContent=number(matches.length)+' of '+number(rows.length)+' rows';
+ results.replaceChildren();
+ if(!matches.length)node('p','No rows matched. Try a shorter phrase or clear the filters.','empty',results);
+ for(const i of matches.slice(offset,offset+limit)){
+  const r=record(i);
+  const pick=button(results,'',()=>{selected=i;list();show(true)},'hit');
+  let title=r.study+' · '+r.case;
+  if(['E37','E38','E39'].includes(r.study))title+=' · '+r.variant.split('/').slice(0,-2).join(' / ');
+  node('div',title.toUpperCase(),'eyeline',pick);
+  node('div',asText(r.question),'snippet',pick);
+  if(i===selected)pick.setAttribute('aria-current','true');
+ }
+ $('page').textContent=matches.length?(offset+1)+'–'+number(Math.min(matches.length,offset+limit)):'0';
+ $('prev').disabled=!offset;$('next').disabled=offset+limit>=matches.length;
+ const active=results.querySelector('[aria-current]');
+ if(active)results.scrollTop=Math.max(0,active.getBoundingClientRect().top-results.getBoundingClientRect().top+results.scrollTop-64);
+}
+function navigate(j){
+ offset+=j*limit;selected=matches[offset];list();show(false);
+}
+$('next').onclick=()=>navigate(1);$('prev').onclick=()=>navigate(-1);
+$('reset').onclick=()=>{query.value='';study.value='';filter()};
+query.addEventListener('input',()=>filter());
+study.addEventListener('change',()=>filter());
+function table(parent,headers,lines,cls=''){
+ const box=node('div',null,'scroll',parent);
+ const t=node('table',null,cls,box),head=t.createTHead().insertRow();
+ headers.forEach(h=>{const th=node('th',h,'',head);th.scope='col'});
+ const body=t.createTBody();
+ for(const line of lines){
+  const tr=body.insertRow();
+  line.forEach(c=>{const td=tr.insertCell();if(Array.isArray(c)){td.textContent=c[0];td.className=c[1]}else td.textContent=c});
+ }
+ return t;
+}
+
+const colNames={start:'start frame',end:'finish frame',length:'active frames',count:'number of occurrences'};
+const labelRule=(q,o)=>(o==='min'?'Smaller ':'Larger ')+colNames[q];
+function comparisons(r,facts,parent){
+ const list=facts.events.slice();
+ if(r.study==='E37')list.sort((a,b)=>Number(a.row)-Number(b.row));
+ node('p','Compare action '+facts.pair.join(' with action ')+'.','compare',parent);
+ const cols=[['id','ID'],['title','Action'],['row','Row'],['letter','Letter'],['start','Start'],['end','Finish'],['length','Active frames'],['count','Count']].filter(([c])=>c in list[0]);
+ const t=table(parent,cols.map(c=>c[1]),list.map(e=>cols.map(([key])=>e[key])),'evt');
+ node('p','A frame is a picture in playback order. Starts and finishes count from zero. Active frames exclude gaps. Count means separate occurrences. The table has been reconstructed from the saved intervals.','definitions',parent);
+ return function highlight(){
+  const [,field]=r.variant.split('/').reverse();
+  const n=cols.findIndex(c=>c[0]===field);
+  for(const tr of t.tBodies[0].rows){
+   if(facts.pair.includes(tr.cells[0].textContent))tr.cells[n].classList.add('winner');
+  }
+ };
+}
+function applyRule(parent,r,facts){
+ const [op,field]=r.variant.split('/').reverse();
+ const values=facts.pair.map(a=>facts.events.find(e=>e.id===a)[field]);
+ const outcome=r.expected==='X'?'The two values are equal. X denotes a tie.':'The action with the '+(op==='min'?'smaller':'larger')+' value is '+r.expected+'.';
+ node('p','Compare the '+colNames[field]+' values. '+facts.pair.map((id,i)=>id+' has '+values[i]).join(' and ')+'. '+outcome,'',parent);
+}
+function displayModels(parent,r){
+ const [op,field]=r.variant.split('/').reverse();
+ const lines=scored[selected].map((v,j)=>{
+  const [q,o,id,reason]=v.map(x=>pool[x]);
+  let ok=reason==='valid';
+  const name=D.readers[Math.floor(j/2)], method=D.methods[j%2];
+  if(!ok)return [name,method,[reason==='cap'?'Reached limit':'Unusable format','skipped'],'—',['No decision','miss']];
+  const success=id===r.expected, exact=q===field && o===op;
+  return [name,method,labelRule(q,o),id,[!success?'Wrong ID':exact?'Both right':'Right ID, wrong rule',success&&exact?'good':'miss']];
+ });
+ node('h3','How the two readers answered',null,parent);
+ node('p','These are the scored meanings of the original replies. Both readers saw the table and 15 matching pictures. Separate requests ask for the comparison and the column independently. Prefix starts the second reply with the reader’s first decision.','meta',parent);
+ table(parent,['Reader','Method','Rule read from reply','ID','Outcome'],lines);
+ node('p','A program executed each usable rule. A complete earlier and later pair needs both IDs right. An exact pair also needs both rules right. Missing or unusable answers earn no credit.','hint',parent);
+ const links=node('div',null,'links',parent);
+ anchor(links,'Source decisions (.csv.gz)','outputs/Fluency/trials.csv.gz');
+ anchor(links,'E39 results','outputs/Fluency/Findings.md');
+}
+function pictureSet(parent,files,labels,cls=''){
+ const pics=node('div',null,'pics '+cls,parent);
+ files.forEach((file,i)=>{const img=node('img',null,'',pics);img.src='../paper/figures/'+file+'.png';img.alt=labels[i]});
+}
+function showFacts(r,raw,par){
+ let choices=raw;
+ if(Array.isArray(raw)){
+  if(!raw.length)return;
+  if(!/(\(A\)|A\. )/.test(r.question)&&r.wording==='saved'&&raw.every(a=>['number','string'].includes(typeof a))){
+   const list=node('ol',null,'',par);
+   list.type='A';raw.forEach(a=>node('li',a,'',list));return;
+  }
+  if(r.wording==='saved'&&/(\(A\)|A\. )/.test(r.question))return;
+ }
+ if(!choices)return;
+ const d=node('details',null,'',par);node('summary','Saved choices or case details','',d);
+ if(typeof choices==='string')node('p',asText(choices),'plaintext',d);else node('pre',JSON.stringify(choices,null,2),'',d);
+}
+function show(move=false){
+ detail.replaceChildren();
+ if(selected<0){node('h2','No matching question',null,detail);node('p','Clear the filters to see all studies or use one of the example buttons above.','meta',detail);return}
+ const r=record(selected), id=r.case, s=r.study, v=r.variant;
+ const [name,doc,n,explain]=studies[s];
+ const context=[s,id,r.origin].join('  ·  ');
+ node('div',context,'kicker',detail);
+ let facts=r.choices_or_facts;
+ if(/^[\[{]/.test(facts)){try{facts=JSON.parse(facts)}catch{}}
+ const timed=!!(facts?.pair&&facts?.events?.[0]&&'start' in facts.events[0]);
+ const mosaic=(s==='E01'||s==='E02')&&id==='M01';
+ const race=s==='E03'&&['T01-0','C01-0'].includes(id);
+ const hasModels=Object.hasOwn(scored,selected);
+ const text=asText(r.question);
+ const [first,...rest]=text.split('\n');
+ node('h2',first,'',detail);
+ if(rest.some(a=>a.length))node('p',rest.join('\n'),'plaintext',detail);
+ let contextBar=node('div',null,'metadata',detail);
+ const desc={saved:'Saved wording',stem:'Question stem',template:'Prompt template',diagnostic:'Coverage check'};
+ node('span',desc[r.wording]??r.wording,'',contextBar);
+ if(timed)node('span',v.split('/').slice(0,-2).join(' · ').replaceAll('_',' '),'',contextBar);
+ else if(!v.startsWith('copy/'))node('span',v,'',contextBar);
+ if(s==='E20')node('p','Superseded prototype. No reader was evaluated on this material.','notice',detail);
+ else if(s==='E16')node('p','This is a check of frame selection or an example source, not a question answered by a model.','notice',detail);
+ else if(s==='E39'&&id[0]==='D')node('p','Development only. The reader copied a supplied instruction. No example from this group contributes to test accuracy.','notice',detail);
+ else if(!timed&&!mosaic&&!race)node('p','This is a record of the task. Video, extra instructions and other inputs from the original run may be needed to solve it.','hint',detail);
+ let highlight=()=>{};
+ if(timed)highlight=comparisons(r,facts,detail);
+ else if(mosaic){
+  pictureSet(detail,[0,1,2,3].map(k=>'mosaic-'+k),[1,2,3,4].map(x=>'Masked picture '+x),'four');
+  node('p','All four pictures come from the same scene. Different areas are covered in black.','hint',detail);
+ }else if(race){
+  pictureSet(detail,['00','03','07'].map(x=>id[0]+'-'+x),['Initial view','Fourth view','Last view']);
+  node('p','Compare the red and blue disks only. These are the first, fourth and eighth pictures from the saved race.','hint',detail);
+ }else showFacts(r,facts,detail);
+ const action=node('div',null,'ask',detail), controls=node('div',null,'wrap',action);
+ const reply=node('div',null,'',action);reply.setAttribute('aria-live','polite');
+ function reveal(guess){
+  highlight();controls.replaceChildren();reply.replaceChildren();
+  const wrong=guess!==undefined&&guess!==r.expected;
+  const card=node('div',null,'outcome'+(wrong?' warn':''),reply);
+  const title=guess===undefined?'Saved key':wrong?'You selected '+guess+'. The key is':'Your choice matches the key';
+  node('h3',title+' · '+r.expected,'',card);
+  if(timed)applyRule(card,r,facts);
+  if(mosaic){pictureSet(card,['mosaic-opencv'],['Restored word']);node('p','OpenCV kept the brightest color values across the four frames at each location.','',card)}
+  if(race)node('p','Compare which colored center has crossed the line in the middle picture. The companion race shares both endpoints.','',card);
+  if(hasModels)displayModels(reply,r);
+  if(r.notes)node('p',r.notes,'hint',reply);
+  button(reply,'Hide key and try again',()=>show(),'plain');
+ }
+ if(timed){
+  node('strong','Your choice','meta',controls);
+  facts.pair.forEach(k=>button(controls,k,()=>reveal(k)));
+  if(s==='E37')button(controls,'Tie',()=>reveal('X'));
+ }else if(race){['RED','BLUE'].forEach(k=>button(controls,k,()=>reveal(k)))}
+ button(controls,hasModels?'Reveal key and model results':'Reveal saved key',()=>reveal(),'primary');
+ const swaps=node('div',null,'rule',detail);
+ function linkCase(label,variant){
+  if(entries.has(keyed(s,id,variant)))button(swaps,label,()=>openCase(s,id,variant,false));
+ }
+ if(timed){
+  node('strong','Compare','',swaps);
+  linkCase('Opposite question',v.replace(/(min|max)$/,m=>m==='min'?'max':'min'));
+  const h=v.split('/')[0];
+  const swapped={forward:'reverse',reverse:'forward',tie:'tie_reverse',tie_reverse:'tie',renamed:'reverse_renamed',reverse_renamed:'renamed'};
+  if(swapped[h])linkCase(h.includes('reverse')?'Play forward':'Reverse playback',swapped[h]+v.slice(h.length));
+  if(s!=='E37'){
+   const word=v.split('/')[1];
+   const goal=word==='short'?'alternate':word==='alternate'&&s==='E39'?'new':'short';
+   linkCase('Change wording',v.replace('/'+word+'/', '/'+goal+'/'));
+  }
+ }
+ if(race)button(swaps,'Open the other race',()=>openCase('E03',id[0]==='T'?'C01-0':'T01-0','motion'));
+ const foot=node('div',null,'foot',detail);
+ node('div',s+' · '+name,'meta',foot);
+ const more=node('details',null,'',foot);node('summary','Study context and original files','',more);
+ node('p',explain,'',more);
+ node('p','Register row for '+r.case+' · '+v+' · source '+r.source_or_clip+'. This study contributes '+number(n)+' index rows.','small',more);
+ const links=node('div',null,'links',more);
+ anchor(links,'Study notes',doc); anchor(links,r.task_file===r.key_file?'Task and key file':'Task file',r.task_file);
+ if(r.task_file!==r.key_file)anchor(links,'Key file',r.key_file);
+ anchor(links,'All comparison counts','evidence/comparisons.csv');
+ if(move && window.innerWidth<836)detail.scrollIntoView({behavior:'instant',block:'start'});
+}
+openCase('E39','F007','forward/short/start/max',false);
+</script>
+</body>
+</html>

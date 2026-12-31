@@ -76,6 +76,8 @@ def data():
 
 
 def links():
+    require((ROOT/'research/VALIDATION.md').read_text(encoding='utf8').count('## Checking this edition')==1,
+            'Unexpected portable validation section count')
     # Match Git's spelling even on Windows and never follow links out of the tree.
     files,folders=set(),set()
     for parent,dirs,names in os.walk(ROOT,followlinks=False):
@@ -85,7 +87,7 @@ def links():
         for name in names:
             files.add((part/name).as_posix())
     md=[ROOT/name for name in sorted(files) if name.endswith('.md')]
-    for f in ('README.md','REVIEW.md','paper/README.md','evidence/LOCAL.md','evidence/QUESTIONS.md'):
+    for f in ('README.md','REVIEW.md','paper/README.md','evidence/LOCAL.md','evidence/QUESTIONS.md','evidence/Questions.html','records/slides.md'):
         require(f in files,'Missing guide '+f)
     broken=[]
     count=0

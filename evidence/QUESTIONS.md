@@ -4,7 +4,17 @@ The [question register](questions.csv) is a searchable index of **56,828 tasks, 
 
 **Do not treat rows as independent examples or API calls.** One recording can contribute different questions, wordings, displays, models and retries. The index intentionally retains different uses of the same source. Some entries are diagnostic tests without a reader. The [comparison register](comparisons.csv) is the right place for scoring denominators.
 
-## Find your first example
+## Explore the results offline
+
+Open [Questions.html](Questions.html) from the extracted repository in a web browser. If GitHub shows code, open the saved file locally. The index and scores are inside the page. Its links and the illustrations for M01 and the two races use the neighboring folders. There is no server to start. Your choices are not stored.
+
+Try **A lucky answer** and **A failed rule**. In either recording you can select an action, see the reference calculation, change the wording, ask the opposite question or play the interval table backward. For E37–39, the displayed numbers come from the event records. The original pictures are not shown in these exercises. You can also search the other studies. Clear the filters to search across all 39.
+
+For all 7,680 E39 test questions the browser shows the two readers under separate and prefix requests. That makes 30,720 scored decisions. It reads the original English prompts with matching evidence and the main reply interpreter. It omits the alternative format, other evidence and other methods. The table reports the interpreted rules, not fabricated explanations of how a model arrived at them. A cutoff and an unrecognized format are both unusable and are marked separately.
+
+[The generator](../tools/question_browser.py) verifies every displayed rule against the event table and expected answer. It reassembles the start pairs and checks the four published totals. Run `python -B tools/question_browser.py --check` from the repository root to compare the saved page with this reconstruction. The page is generated from [this template](../tools/question_browser.html.in).
+
+## Find a case in the raw files
 
 1. Open the CSV locally. It is large enough that a web preview may stop early. Filter `study` to E39 and `case` to F007.
 2. Select `forward/short/start/max` in `variant`. The question asks which event starts later. The target is V. The facts are calculated from the [input intervals](../outputs/Fluency/inputs.json). Both event IDs were given.

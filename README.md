@@ -2,7 +2,7 @@
 
 **Can better software help a video model find the right moment, follow the right object and answer a question about time?** We started with a word shown one piece at a time. We ended by giving a model the two correct actions and their measured times, then checking which rule it chose.
 
-[Read the illustrated paper](paper/main.pdf) · [All 39 study notes](records/README.md) · [Research log](RESEARCH_LOG.md) · [Question guide](evidence/QUESTIONS.md) · [What to test next](research/NOTES.md)
+[Read the illustrated paper](paper/main.pdf) · [Overleaf ZIP](paper/What-happened-first.zip) · [Study notes](records/README.md) · [Research log](RESEARCH_LOG.md) · [Try a question](evidence/QUESTIONS.md) · [What to test next](research/NOTES.md)
 
 The **reader** is the model that answers. The **harness** is the software around it. A harness can select pictures, remember observations, revisit an object, call an image operation or calculate the answer from a list of events.
 
@@ -31,7 +31,9 @@ The [per-reader results](evidence/reader-changes.csv) show both fixes and losses
 
 ## Try it without a model
 
-Extract the repository or clone it. Open a terminal in the folder containing this file. Use Python 3.10 or newer with only the standard library. On Windows, `py -3` can replace `python`.
+Download the repository ZIP and extract it, or clone it with Git. For a first visit, open [evidence/Questions.html](evidence/Questions.html) from the extracted folder in your browser. GitHub shows its source rather than running it. Try **A lucky answer**. Choose an action, reveal the saved rule and switch to **A failed rule**. Each row separates what the model requested from what the program returned. No information leaves the page.
+
+To check the same examples on the command line, open a terminal in the folder containing this file. Use Python 3.10 or newer with only the standard library. On Windows, `py -3` can replace `python`.
 
 ```sh
 python -B tools/try_case.py F007
@@ -47,8 +49,10 @@ On F007, the later start and the smaller count both return V. On F001 those rule
 python -B tools/check.py
 python -B research/audit.py check
 python -B tools/question_bank.py --check
+python -B tools/question_browser.py --check
 python -B tools/reader_tables.py --check
 python -B tools/build_paper.py --check
+python -B tools/package.py --check
 ```
 
 The longer checks can take several minutes. They unpack large saved prediction streams in a temporary directory. They do not use provider keys or network access. Expect **39 registered entries, 38 measured studies, 146 result checks, 608 counts and 964 distinct Perception Test IDs**. E20 was superseded before reader evaluation. The [question index](evidence/questions.csv) includes variants and controls. Its 56,828 rows are not independent observations.
@@ -57,9 +61,9 @@ The longer checks can take several minutes. They unpack large saved prediction s
 
 | Reader goal | Starting point |
 |---|---|
-| Follow why each experiment changed | [Eight chapters of study records](records/README.md) |
+| Follow why each experiment changed | [Eight chapters of study records](records/README.md) and the [December 28 slide transcript](records/slides.md), which predates E31–39 |
 | Check whether a proposed idea has already been tried | [Study log](RESEARCH_LOG.md) and [research notes](research/NOTES.md) or run `python -B research/audit.py find tracking` |
-| Find a task, key, condition or recorded output | [Question register guide](evidence/QUESTIONS.md), [count table](evidence/comparisons.csv) and [saved study files](outputs/) |
+| Find a task, key, condition or recorded output | [Offline browser](evidence/Questions.html), [question guide](evidence/QUESTIONS.md), [count table](evidence/comparisons.csv) and [saved study files](outputs/) |
 | Edit or compile the paper | [Overleaf and local build guide](paper/README.md) and [main LaTeX file](paper/main.tex) |
 | Understand the archive boundaries | [What is in the repository and what remains local](evidence/LOCAL.md) |
 | See what the independent readers checked | [Review and revisions](REVIEW.md) |
