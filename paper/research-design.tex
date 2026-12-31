@@ -110,7 +110,11 @@ Here both ends are frame numbers and both count. For N in O001 we have
 \]
 Using the full span would give $457-52+1=406$, wrongly including the gap. The count is two. The first start is 52 and the final finish 457.
 
-\textbf{Reversal.} For a clip with $n$ frames numbered from zero, the interval $[a,b]$ becomes $[n-1-b,n-1-a]$. Reverse the order of occurrences too. Active time and count stay fixed. The first start now depends on the original last finish. The first start order need not reverse when one action surrounds another.
+\textbf{Reversal.} In a clip with $n$ frames numbered from zero, the last frame is $n-1$. A forward occurrence starting at $a$ and ending at $b$ has these new limits when the video plays backward.
+\[
+\text{New start}=n-1-b\qquad\qquad \text{New finish}=n-1-a
+\]
+Reverse the order of occurrences too. Active time and count stay fixed. The first start now depends on the original last finish. The first start order need not reverse when one action surrounds another.
 
 \take{Check it on O001.}{There are 856 frames. Reversing gives N a start of $855-457=398$ and J a start of $855-327=528$. J starts later in both playbacks because it occurs between N's two appearances.}
 \pageend{\src{Depth/labels.jsonl}{Signal questions}\quad \src{Depth/stress_labels.jsonl}{Longer cases}\quad \src{Operators/inputs.json}{Action intervals}. The \jump{firststeps}{offline exercise} performs this arithmetic.}

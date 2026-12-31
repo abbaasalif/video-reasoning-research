@@ -69,11 +69,13 @@ Copying, strict passes, alternate wording, playback and other quantities also ha
 \sub{1. Work it out on paper}
 For F007, action M begins at 19 and happens twice. V begins at 388 and happens once. For F001, J begins at 252 and happens four times. T begins at 136 and happens twice. For each recording, write down the ID with the later start. Then pick the ID with the smaller count. When do the two rules agree?
 
-\sub{2. Open the files}
-With access to the \href{https://github.com/abbaasalif/video-reasoning-research}{private repository}, download its ZIP from the Code menu and extract it, or use a Git clone. Open the folder containing \code{README.md}. In \code{outputs/Fluency/events.csv}, find F007 in the first column. Compare the two rows with the picture on page \pageref{firstcase}. CSV means one row of fields separated by commas. A spreadsheet can display the fields in columns.
+\sub{2. Try the cases without installing anything}
+With access to the \href{https://github.com/abbaasalif/video-reasoning-research}{private repository}, download its ZIP from the Code menu and extract it, or use a Git clone. In the extracted folder, open \repo{evidence/Questions.html}{\code{evidence/Questions.html}} in a browser. Choose \emph{A lucky answer} and then \emph{A failed rule}. Pick an action before revealing the result. Compare the selected rule with the returned ID.
+
+To inspect the original data, find F007 in \code{outputs/Fluency/events.csv}. Each line contains fields separated by commas. Compare both rows with the picture on page \pageref{firstcase}.
 
 \sub{3. Ask the saved data}
-Open a terminal in that same folder. On Windows use \code{py -3} in place of \code{python} if needed. Each line below is one command.
+Open a terminal in the folder containing \code{README.md} and the \code{tools} directory. On Windows use \code{py -3} in place of \code{python} if needed.
 
 {\ttfamily\small
 python -B tools/try\_case.py F007\\
@@ -99,10 +101,12 @@ Run these commands from the same folder. Leave time for the larger files to deco
 python -B tools/check.py\\
 python -B research/audit.py check\\
 python -B tools/question\_bank.py -{}-check\\
+python -B tools/question\_browser.py -{}-check\\
 python -B tools/reader\_tables.py -{}-check\\
-python -B tools/build\_paper.py -{}-check\par}
+python -B tools/build\_paper.py -{}-check\\
+python -B tools/package.py -{}-check\par}
 
-The first checks the portable files against the inventory. The second recalculates selected results across 38 measured studies, verifies the 39-entry register and checks the saved comparison table. It reads original prediction streams where the audit needs them. Other checks begin from saved scores or summaries. The last three compare the question register, reader tables and manuscript tables with their sources.
+The first checks the portable files against the inventory. The second recalculates selected results across 38 measured studies, verifies the 39-entry register and checks the comparison table. Some checks read original predictions. Others start from saved scores or summaries. The remaining commands verify the questions, offline browser, reader tables, manuscript tables and Overleaf ZIP against their sources.
 
 \sub{What a successful check means}
 The saved evidence and the reported values agree for these checks. This cannot establish that a video was annotated perfectly, that a service saw every requested picture or that running the experiment today would return identical words.

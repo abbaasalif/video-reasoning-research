@@ -35,6 +35,12 @@ That reader also found two timeline drawings that stopped short of their labeled
 
 The evidence reviewer returned to the 102-page revision. They reconciled the 608 counts, checked the three quoted replies against their original positions in the archived output, and verified 7,680 development and 506,880 test generations for E39. Their final two corrections distinguished the [supplementary copying result](outputs/Fluency/robust/dev_scores.csv) from the primary formats and restored the original CSV spelling for registered tools.
 
+## Release checks
+
+The last pass made the reversal equation easier to read on page 29 and added the [offline exercise](evidence/QUESTIONS.md) to pages 50–51. We unpacked the Overleaf ZIP into a fresh folder, compiled it there and compared it with the repository PDF. The text, destinations, illustrations and all 102 pages rendered at 120 dots per inch matched. All 697 internal links in the release resolved. The link count above refers to the draft that the fresh reader saw.
+
+We checked the offline question page against 56,828 question rows and 30,720 model decisions, including the examples on the first visit. The saved data and JavaScript syntax passed the checks. The in-app browser blocked the local file, so the interactive controls still need a visual check in a browser that allows local pages.
+
 ## Repeat the checks
 
 Read [the archive boundaries](evidence/LOCAL.md). Use the commands in the [repository guide](README.md) to verify the portable files and rerun the [saved numerical checks](research/VALIDATION.md). Run `python -B tools/package.py --check` to compare the Overleaf upload with the typeset source. No service credits are needed.
