@@ -1,4 +1,9 @@
 # Private inputs and local copies
+.olauth
+.olcli.json
+.olcli-base/
+.olcli-diff/
+.olignore.local
 .env
 .env.*
 *.pem

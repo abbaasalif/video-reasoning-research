@@ -1,10 +1,28 @@
 # Editing *What happened first?*
 
-[Read the PDF](main.pdf) · [Download the Overleaf project](What-happened-first.zip) · [Back to the research guide](../README.md)
+[Read the PDF](main.pdf) · [Open the live Overleaf project](https://www.overleaf.com/project/6b35fb0c286293f5d50af5af) · [Download the original source ZIP](What-happened-first.zip) · [Back to the research guide](../README.md)
 
 The first three pages explain the question, main result and a worked answer. Pages 4–24 tell the research story. The methods and training sections give the additional detail needed to question a comparison. Use the links in the page footer to go to the study index, tables or sources. The PDF works on its own. The links to underlying files require access to the private repository.
 
-## Open the project in Overleaf
+## Edit the shared source
+
+The [live project](https://www.overleaf.com/project/6b35fb0c286293f5d50af5af) is called **What happened first - Video reasoning experiments**. Overleaf access is separate from GitHub access. The project link does not grant permission to edit or read it. Open `main.tex` to see the reading order. In Overleaf, **Recompile** builds the complete paper.
+
+For local editing, use [olcli](https://github.com/aloth/olcli). The initial upload used version 1.4.0 with Node 24.24.0. If you have access, sign in through the separate browser window. Run the following commands from a folder outside this repository. Choose a new, empty destination for the first pull.
+
+```text
+olcli auth --browser
+olcli pull 6b35fb0c286293f5d50af5af report-edit
+cd report-edit
+olcli diff --name-only
+olcli compile
+```
+
+The CLI saves a session in its user configuration in plain text. Keep that configuration private. Once you edit the source, check `olcli diff` and `olcli push --dry-run`. If someone has edited the same files online, pull into another empty folder and reconcile the edits first. Use `olcli push` for the changes you approve. To download a fresh reading copy, use `olcli pdf -o ../report-preview.pdf`.
+
+GitHub holds the release and its supporting evidence. The two services are updated separately. Apply any agreed changes to the relevant files here before preparing the next release. Keep the CLI working folder separate so that experiment data and build files stay out of the paper.
+
+## Make an independent Overleaf copy
 
 Use **New Project → Upload Project** and select `What-happened-first.zip`. The editor should identify [main.tex](main.tex) as the main document. Use **XeLaTeX** for the closest match to the local build. If the project opens with a different compiler, check the page breaks before distributing the PDF. There are no external data fetches, shell commands, bibliography passes or Python steps inside Overleaf.
 

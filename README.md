@@ -2,7 +2,7 @@
 
 **Can better software help a video model find the right moment, follow the right object and answer a question about time?** We started with a word shown one piece at a time. We ended by giving a model the two correct actions and their measured times, then checking which rule it chose.
 
-[Read the illustrated paper](paper/main.pdf) · [Overleaf ZIP](paper/What-happened-first.zip) · [Study notes](records/README.md) · [Research log](RESEARCH_LOG.md) · [Try a question](evidence/QUESTIONS.md) · [What to test next](research/NOTES.md)
+[Read the illustrated paper](paper/main.pdf) · [Open in Overleaf](https://www.overleaf.com/project/6b35fb0c286293f5d50af5af) · [Paper source and editing guide](paper/README.md) · [Study notes](records/README.md) · [Research log](RESEARCH_LOG.md) · [Try a question](evidence/QUESTIONS.md) · [What to test next](research/NOTES.md)
 
 The **reader** is the model that answers. The **harness** is the software around it. A harness can select pictures, remember observations, revisit an object, call an image operation or calculate the answer from a list of events.
 

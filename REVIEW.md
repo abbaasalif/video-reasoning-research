@@ -41,6 +41,12 @@ The last pass made the reversal equation easier to read on page 29 and added the
 
 We checked the offline question page against 56,828 question rows and 30,720 model decisions, including the examples on the first visit. The saved data and JavaScript syntax passed the checks. The in-app browser blocked the local file, so the interactive controls still need a visual check in a browser that allows local pages.
 
+## Live Overleaf check
+
+On December 31, 2026 UTC, we uploaded the 15 TeX files and 12 illustrations to the [Overleaf project](https://www.overleaf.com/project/6b35fb0c286293f5d50af5af) using olcli. We downloaded the source into an empty directory and matched all 27 files byte for byte with the published ZIP. The linked working folder also passed `olcli diff --name-only --exit-code`. Both the default build and the explicit `main.tex` build completed with zero errors and zero warnings reported by the CLI.
+
+Overleaf used pdfTeX and produced 102 pages. All 39 study links reached the expected pages. The live PDF and the local Tectonic build had the same link destinations on every page, the same illustration data and all 146 comparison labels. Different line breaks placed three links across additional clickable regions on pages 2, 15 and 94. This accounts for the live PDF's 700 internal link regions versus the release PDF's 697. We inspected the six tables where these builds changed the order of text extracted across columns. Each page retained its values.
+
 ## Repeat the checks
 
 Read [the archive boundaries](evidence/LOCAL.md). Use the commands in the [repository guide](README.md) to verify the portable files and rerun the [saved numerical checks](research/VALIDATION.md). Run `python -B tools/package.py --check` to compare the Overleaf upload with the typeset source. No service credits are needed.
